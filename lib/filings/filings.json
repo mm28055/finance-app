@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-27T23:09:58.686Z",
+ "updated": "2026-11-28T22:03:34.501Z",
  "from": "2026-09-01",
- "to": "2026-11-27",
+ "to": "2026-11-28",
  "companiesBySector": {
   "Construction - Power": 9,
   "Pharma API": 15,
@@ -53,6 +53,102 @@
   "Tyres": 3
  },
  "filings": [
+  {
+   "company": "Turtlemint Fintech",
+   "sector": "Platform Cos",
+   "date": "2026-11-28",
+   "category": "Legal",
+   "tone": "watch",
+   "headline": "GST search at WOS Turtlemint Insurance closed; voluntary tax paid via DRC-03",
+   "summary": "GST Department, Maharashtra completed its Section 67 search at wholly owned subsidiary TIB on November 27, 2026, following the November 23 action disclosed earlier. TIB voluntarily paid tax plus interest and penalty via Form GST DRC-03 over input tax credits found ineligible; no amount was disclosed. The company says there is no material impact, but a GST search and seizure warrants attention.",
+   "url": "https://nsearchives.nseindia.in/corporate/TURTLEMINT_28112026205436_Intimation_for_GST_Search_completion.pdf",
+   "impact": "normal",
+   "impactWhy": "GST search concluded with voluntary payment; no material financial impact disclosed."
+  },
+  {
+   "company": "Finolex Inds",
+   "sector": "Plastics",
+   "date": "2026-11-28",
+   "category": "Management change",
+   "tone": "info",
+   "headline": "Promoter Prakash P. Chhabria appointed Chairman for 5 years from Dec 1, 2026",
+   "summary": "Finolex Industries' board approved appointing promoter Mr. Prakash P. Chhabria (DIN: 00016017), aged 63, as Chairman for five years effective December 1, 2026 up to November 30, 2031, not liable to retire by rotation, subject to shareholder approval. He has been associated with the company since 1992 and is the spouse of promoter-director Mrs. Ritu P. Chhabria. A top-level leadership appointment at the promoter chairman level is governance-relevant for investors.",
+   "url": "https://nsearchives.nseindia.in/corporate/FINPIPE2_28112026184602_Outcome.pdf",
+   "impact": "normal",
+   "impactWhy": "Routine promoter Chairman reappointment/appointment ensuring governance continuity without price impact."
+  },
+  {
+   "company": "Craftsman Automation",
+   "sector": "Auto Related",
+   "date": "2026-11-28",
+   "category": "Acquisition",
+   "tone": "info",
+   "headline": "Craftsman to buy 100% of EATA, precision machining firm; cap ₹150cr",
+   "summary": "Board approved a SPA to acquire 100% of EATA Private Limited plus loan settlement and growth financing, with an aggregate cap of ₹150cr. EATA is a Pune-based precision aluminium machining company with FY25-26 turnover of ₹63.04cr, and it is also acquiring Malamel Industries' undertaking (₹8.6cr turnover) via slump sale. Board separately approved up to ₹110cr capital contribution to WOS Craftsman Germany GmbH; total outlay is small versus ₹9660cr yearly sales (~1.5%).",
+   "url": "https://nsearchives.nseindia.in/corporate/CRAFTSMAN_28112026183153_Outcomesigned.pdf",
+   "impact": "normal",
+   "impactWhy": "Acquisition outlay of ₹150cr is small relative to ₹9660cr yearly sales."
+  },
+  {
+   "company": "Garware Hi-Tech",
+   "sector": "Plastics",
+   "date": "2026-11-28",
+   "category": "Legal",
+   "tone": "good",
+   "headline": "Bombay HC orders provisional ADD assessment on imports of subject product",
+   "summary": "The Bombay High Court (Aurangabad Bench) passed an ad interim order on Nov 26, 2026 directing provisional assessment of imports of the subject product, recognizing a prima facie case for Anti-Dumping Duty. This puts importers on notice of possible ADD, which would favour the domestic producer. The company states expected financial implications and quantum of claims are 'Not Applicable'.",
+   "url": "https://nsearchives.nseindia.in/corporate/GRWRHITECH_28112026182802_GHFL_Intimation_to_Stock_Exchanges_final_Signed.pdf",
+   "impact": "normal",
+   "impactWhy": "Ad-interim provisional ADD assessment order with no quantified financial impact."
+  },
+  {
+   "company": "E2E Networks",
+   "sector": "Software",
+   "date": "2026-11-28",
+   "category": "Order win",
+   "tone": "good",
+   "headline": "E2E bags USD 14.63m (₹136cr) GPU cloud order over 36 months",
+   "summary": "E2E Networks secured an international order from an AI foundation model developer for GPU cloud computing and related services, worth USD 14.63 million (approx ₹136 crore) over 36 months. The total value is about 26% of last 12 months' sales of ₹521cr (roughly ₹45cr a year), a meaningful win in its core cloud/GPU business. Not a related-party deal and no promoter interest.",
+   "url": "https://nsearchives.nseindia.in/corporate/E2E_28112026124250_E2E_SEBI_Reg30_Disclosure.pdf",
+   "impact": "high",
+   "impactWhy": "Order worth ₹136cr represents ~26% of yearly sales."
+  },
+  {
+   "company": "KEC International",
+   "sector": "Construction - Power",
+   "date": "2026-11-28",
+   "category": "Order win",
+   "tone": "good",
+   "headline": "KEC wins Rs 1,407cr orders; YTD intake ~Rs 15,000cr",
+   "summary": "KEC International secured new orders worth Rs 1,407 crores across T&D (African substations, a 765kV line in India, towers/poles in the Americas), Transportation (railway doubling in India) and Cables & Conductors. This is about 6% of last 12 months' sales of Rs 22,883cr, a meaningful addition. YTD order intake now stands at ~Rs 15,000 crores.",
+   "url": "https://nsearchives.nseindia.in/corporate/KEC_28112026071011_PressRelease.pdf",
+   "impact": "normal",
+   "impactWhy": "Order win of ₹1407cr is only ~6% of yearly sales."
+  },
+  {
+   "company": "Sacheerome",
+   "sector": "Chemicals",
+   "date": "2026-11-28",
+   "category": "Operations",
+   "tone": "good",
+   "headline": "New YEIDA robotic plant starts commercial production Nov 30; ₹184cr capex",
+   "summary": "Sacheerome received the YEIDA Completion Certificate (dated Nov 27, 2026) and will begin commercial production at its new robotic manufacturing facility from Nov 30, 2026. Total capex is about ₹184 crore (vs ~₹294cr yearly sales), built on part of a 21,250 sq.m. plot with room to expand. The existing plant is running at ~128% utilisation with substantial orders in hand, so the new capacity should drive meaningful growth.",
+   "url": "https://nsearchives.nseindia.in/corporate/SACHEEROME_28112026205529_Intimation_Commercial_Production_Sacheerome_28112026_1.pdf",
+   "impact": "high",
+   "impactWhy": "Commercial production begins at new ₹184cr plant, large vs ₹294cr sales."
+  },
+  {
+   "company": "Alpex Solar",
+   "sector": "Solar PV Cells EPC",
+   "date": "2026-11-28",
+   "category": "Operations",
+   "tone": "good",
+   "headline": "Alpex starts commercial production at 2.2 GW G12R TOPCon solar cell plant",
+   "summary": "Alpex Solar commenced commercial production of its G12R TOPCon third-generation solar cell plant with 2.2 GW in-house capacity on 28 Nov 2026. This backward-integration milestone gives greater control over a critical input for its PV modules. ALMM List-II inspection is expected next week, with the next focus on a Wafer and Ingots first phase for end-to-end supply.",
+   "url": "https://nsearchives.nseindia.in/corporate/ALPEXSOLAR_28112026185345_Solar_Cell.pdf",
+   "impact": "high",
+   "impactWhy": "Commissioned massive 2.2 GW solar cell plant, driving major backward integration."
+  },
   {
    "company": "Skipper",
    "sector": "Construction - Power",
