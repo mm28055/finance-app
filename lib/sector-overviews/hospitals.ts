@@ -392,7 +392,7 @@ export const hospitals: SectorOverview = {
                     columns: ['Company', 'Beds', 'Occupancy', 'ARPOB (per bed per day)'],
                     rows: [
                         ['Yatharth Hospital', '2,555 built; 1,820 in use; Gurugram (250) due Q1 FY28', '68% (Noida 91%, Model Town 29%)', '₹34,758 (+7%)'],
-                        ['Rainbow Children’s Medicare', '2,435 total; 1,862 in use', '41.2% (mature 45.0%, new 34.4%)', '₹67,256 (+6%); mature ₹70,662 (+10%)'],
+                        ['Rainbow Children’s Medicare', '2,435 total; 1,862 in use (Q1); Nellore 70 and Guntur 50 added 1 Sep', '41.2% in Q1 (mature 45.0%, new 34.4%); 49.2% in Q2 (mature 54%, new 27%)', '₹67,256 (+6%); mature ₹70,662 (+10%)'],
                         ['Jupiter Life Line Hospitals', '1,259 in use', 'Thane ~75%, Pune low-to-mid 60s, Indore ~50%, Dombivli 25–30%', '₹73,500 (+9.2%)'],
                         ['Artemis Medicare', 'Gurugram: 700-bed building, 544 in use; Raipur 300 opening', '65.7% (61.2% a year ago)', '₹85,690 (+7.4%)'],
                         ['GPT Healthcare (Agilus)', '719 in five hospitals; Jamshedpur (150–155) due late FY27 or early FY28', '45.5% (58.1% without Raipur; Raipur 17.4%)', '₹42,350 (+8.8%)'],
@@ -567,7 +567,7 @@ export const hospitals: SectorOverview = {
                     columns: ['Company', 'Promised in May', 'Capex', 'Track record'],
                     rows: [
                         ['Yatharth Hospital', 'Growth above FY26’s 36%; margin 24–25%; ARPOB ~10%; tax case closed with no liability', 'Gurugram 250 beds (~₹200cr); 450 extra beds at ~₹75 lakh each', '**Mixed**: revenue +51% and Sector-20 early; margin 23.3%, ARPOB +7%, ₹59.7cr tax demand'],
-                        ["Rainbow Children's Medicare", '~20% growth “while maintaining margins”; five-year plan within three months', '₹2,200cr for 2,500 beds; ₹56cr in Q1', '**Mixed**: +33% and plan delivered; margin anchor lowered to 24–25%'],
+                        ["Rainbow Children's Medicare", '~20% growth “while maintaining margins” (about 25% before rent); five-year plan within three months', '₹2,200cr for 2,500 beds; ₹56cr in Q1; 1,050 beds under construction', '**Mixed**: Q1 +33% and plan delivered; margin anchor lowered to 24–25%; Q2 +23% at 26.0% before rent'],
                         ['Jupiter Life Line Hospitals', 'Dombivli loss ₹2–3cr a month; Mira Road digging by year-end; BKC land paid in FY27', '~1,700 beds at ~₹1.5cr each; ICRA assumes ₹1,200–1,250cr to FY29', '**Kept**: Dombivli ₹9.5cr; FY27 margin now guided 20–21%'],
                         ['Artemis Medicare', 'Gurugram occupancy to 75%; Raipur break-even in 12–15 months; Tower IV 220–250 beds in H2 FY28; South Delhi in Q4 FY29–30; acquisitions and the share sale around Jan–Feb 2027', '~₹800cr over three years plus ₹250cr deposit', '**On track** (Q2): Raipur loss ₹9cr as budgeted; Gurugram margin 23.8%; share sale still pending'],
                         ['GPT Healthcare (Agilus)', 'Revenue about +15%; margin guide since raised to about 21%', 'Jamshedpur, about ₹75cr', '**Mixed**: +18%; occupancy behind'],
@@ -651,8 +651,8 @@ export const hospitals: SectorOverview = {
         {
             company: "Rainbow Children's Medicare", rank: 2, stance: 'PRICED', segment: SPECIAL,
             what: "India's leading children's and maternity hospital chain, strongest in Hyderabad, Bengaluru, Chennai and Andhra Pradesh, now expanding into Mumbai, Delhi NCR, Pune and Indore.",
-            view: "**Best-in-class speciality, margin reset under way.** Revenue +33% in Q1 (24% organic), mature ARPOB +10% and ₹613cr of cash to fund 2,500 beds. But the margin before rent is guided to 24–25% against 26.3% in FY26, occupancy is 41%, and the auditor flagged a ₹31.5cr loan to its Delhi landlord. The price asks for about {need:Rainbow Children's Medicare|24}% against my ~14%. **24 Oct 2026:** growth estimate cut from 20% to 14%: revenue can double in four years, but the lower margin, new-hospital depreciation and lease costs, and falling other income hold earnings growth near 14%.",
-            watch: 'Occupancy in the busy Q2–Q3 season; pre-rent margin staying at or above 24%; the Delhi loan.',
+            view: "**Best-in-class speciality, margin reset under way.** Revenue +33% in Q1 (24% organic), mature ARPOB +10% and ₹613cr of cash to fund 2,500 beds. But the margin before rent is guided to 24–25% against 26.3% in FY26, occupancy is 41%, and the auditor flagged a ₹31.5cr loan to its Delhi landlord. The price asks for about {need:Rainbow Children's Medicare|24}% against my ~14%. **24 Oct 2026:** growth estimate cut from 20% to 14%: revenue can double in four years, but the lower margin, new-hospital depreciation and lease costs, and falling other income hold earnings growth near 14%. **29 Nov 2026:** stays follow after the Q2 call (2 Nov). Revenue rose 23% to ₹548cr and the margin before rent was 26.0%, above the 24–25% guide, with occupancy at 49.2% even though the busy monsoon season barely came (52.0% a year ago). Nellore and Guntur opened on 1 September and 1,050 beds are under construction, but profit grew only 11% as new hospitals and leases weigh, in line with my ~14%. The Delhi loan was not discussed.",
+            watch: 'Pre-rent margin staying at or above 24% as Indore opens in Q3; occupancy back above 52% in a normal season; the Delhi loan.',
         },
         {
             company: 'Artemis Medicare', rank: 3, stance: 'PRICED', segment: REGIONAL,
