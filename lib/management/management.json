@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-11-29",
  "companies": [
   {
    "company": "Krishna Defence & Allied Industries",
@@ -27096,7 +27096,7 @@
    "company": "Garware Hi-Tech",
    "sector": "Plastics",
    "style": "Promoter-run",
-   "styleNote": "A Garware family company. Founder Dr. Shashikant B. Garware (born 1934) is Chairman & MD, and his daughter Monika Garware is Vice Chairperson & Joint MD. His daughter Sarita Garware Ramsay, also a Joint MD, died on 9 July 2026. A third daughter, Sonia Garware, is a non-executive director. Promoters own about 61%, mostly through the S. B. Garware Family Trust (38.17%). Succession rests on the next generation, and the CFO seat is filled only on an interim basis.",
+   "styleNote": "A Garware family company. Founder Dr. Shashikant B. Garware (born 1934) is Chairman & MD, and his daughter Monika Garware is Vice Chairperson & Joint MD. His daughter Sarita Garware Ramsay, also a Joint MD, died on 9 July 2026. A third daughter, Sonia Garware, is a non-executive director. Promoters own about 61%, mostly through the S. B. Garware Family Trust (38.17%). Succession rests on the next generation; a permanent CFO was appointed in November 2026 after six months with an interim one.",
    "people": [
     {
      "name": "Dr. Shashikant B. Garware",
@@ -27125,23 +27125,24 @@
      "bio": "Holds a B.E. in production engineering from VJTI Mumbai and a postgraduate diploma in finance and management from IGNOU. He has about 35 years of experience in BOPET film manufacturing: projects, process, quality control, technical services and resource management. He replaced Mohan S. Adsul, the technical whole-time director, who stepped down on 31 January 2026. Shareholders approved his appointment with 99.86% of votes in March 2026."
     },
     {
-     "name": "Prashant L. Pai",
-     "role": "Interim Chief Financial Officer",
-     "since": "Interim CFO since 6 August 2026",
+     "name": "Anand H. Sharma",
+     "role": "Chief Financial Officer",
+     "since": "26 November 2026",
      "family": false,
-     "bio": "Holds a master's degree and has about three decades of experience in accounting and finance, all with the company and other Garware group companies since the start of his career. He has handled the closing of accounts, statutory compliance, audits, cash-flow management and budgeting, and has worked on the SAP ERP system. He will serve until the board appoints a permanent CFO."
+     "bio": "A chartered accountant, company secretary and cost and management accountant with over 25 years in finance, accounts, audit, tax, risk management, cross-border acquisitions and investor relations, including raising equity through QIPs and debt from Indian and foreign banks. He previously worked at Carysil, Batliboi, Lactose (India), Konark Synthetics and the firm Bhuwania & Agrawal Associates."
     }
    ],
-   "changes": "Joint MD Sarita Garware Ramsay died on 9 July 2026. CFO Abhishek Agarwal resigned in May 2026 (left 30 May); Prashant L. Pai is interim CFO from 6 August 2026. Whole-time director Mohan S. Adsul left on 31 January 2026 and Uday V. Joshi replaced him. President – Corporate HR Yogesh Chavan resigned in April 2026; Nikhil Sharma joined as Chief People Officer. Company Secretary Awaneesh Srivastava continues.",
+   "changes": "26 Nov 2026: Anand H. Sharma appointed CFO; interim CFO Prashant L. Pai (from 6 August 2026) steps down. Joint MD Sarita Garware Ramsay died on 9 July 2026. CFO Abhishek Agarwal resigned in May 2026 (left 30 May). Whole-time director Mohan S. Adsul left on 31 January 2026 and Uday V. Joshi replaced him. President – Corporate HR Yogesh Chavan resigned in April 2026; Nikhil Sharma joined as Chief People Officer. Company Secretary Awaneesh Srivastava continues.",
    "sources": [
     "https://nsearchives.nseindia.com/annual_reports/AR_30922_GRWRHITECH_2025_2026_A_13935251_31082026185037.pdf",
     "https://nsearchives.nseindia.com/corporate/GRWRHITECH_06082026133043_Intimation_Appointment_of_CFO.pdf",
     "https://nsearchives.nseindia.com/corporate/GRWRHITECH_06052026143300_GHFL_Re-appointment_of_JtMD.pdf",
     "https://nsearchives.nseindia.com/corporate/GRWRHITECH_22012026123559_GHFL_Changes_in_Directorate.pdf",
     "https://nsearchives.nseindia.com/corporate/GRWRHITECH_10072026095510_GHFL_intimation.pdf",
-    "https://en.wikipedia.org/wiki/Shashikant_Garware"
+    "https://en.wikipedia.org/wiki/Shashikant_Garware",
+    "https://nsearchives.nseindia.com/corporate/GRWRHITECH_26112026113708_GHFL_Changes_in_Management_Sign.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-11-29"
   },
   {
    "company": "Shaily Engg. Plastic",

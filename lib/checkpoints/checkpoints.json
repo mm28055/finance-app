@@ -26190,14 +26190,18 @@
    "text": "New Haridwar lines start production",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
+   "status": "partly",
    "project": "skf-india-haridwar",
    "revisions": [
     {
      "on": "2026-11-07",
      "text": "Q2 FY27 call (5 Nov): one Haridwar line and a capacity upgrade in March 2027, a further new line in July 2027; a first new line (site not named) in the December 2026 quarter"
     }
-   ]
+   ],
+   "actual": "First channel at Haridwar started on 26 Nov 2026; more lines due March and July 2027",
+   "resolvedOn": "2026-11-29",
+   "resolvedBy": "review",
+   "outcome": "Stays wait; the sales effect is still mainly FY28"
   },
   {
    "id": "timken-india-bharuch-m1",

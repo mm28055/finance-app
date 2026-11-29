@@ -2175,9 +2175,9 @@
    "cost": "About ₹500cr over FY26–FY28 (₹170–180cr in FY27)",
    "expectedStart": "Q4 FY27",
    "adds": "Sales effect mainly in FY28; some output only replaces traded goods",
-   "status": "building",
-   "source": "Q1 FY27 call (Aug 2026): new capacity starts only in Q4 and takes time to ramp; plants over 90% loaded (AGM, Aug 2026)",
-   "updatedOn": "2026-10-23"
+   "status": "started",
+   "source": "Filing 26 Nov 2026: first channel of the Haridwar expansion inaugurated and operating; Q2 FY27 call (5 Nov): one Haridwar line and an upgrade in March 2027, another line in July 2027; Q1 FY27 call (Aug 2026)",
+   "updatedOn": "2026-11-29"
   },
   {
    "id": "timken-india-bharuch",
@@ -13180,13 +13180,13 @@
    "company": "Alpex Solar",
    "sector": "Solar PV Cells EPC",
    "name": "2.2 GW cell line, Kosi",
-   "what": "A 2.2 GW G12R TOPCon cell line at Kosi, Mathura, opened 16–17 September 2026 about a month late after a fire; the annual report says 1.4 GW first, 0.8 GW later",
+   "what": "A 2.2 GW G12R TOPCon cell line at Kosi, Mathura, opened 16–17 September 2026 about a month late after a fire; the annual report says 1.4 GW first, 0.8 GW later; commercial production began on 28 November 2026, with the ALMM List-II inspection expected the following week",
    "cost": "About ₹890cr",
    "expectedStart": "Q2 FY27",
    "adds": "1 GW of cells brings about ₹1,300–1,400cr of revenue; 35–40% cell margins guided",
    "status": "ramping",
-   "source": "Q1 FY27 call; sector note",
-   "updatedOn": "2026-09-29",
+   "source": "Filing 28 Nov 2026 (commercial production); Q1 FY27 call; sector note",
+   "updatedOn": "2026-11-29",
    "capacityAdd": "2.2 GW of cells (1.4 GW first); new step, about 92% of its 2.4 GW module base"
   },
   {
@@ -15820,13 +15820,17 @@
    "expectedStart": "Q2 FY27",
    "adds": "About ₹40–50cr of extra revenue in FY27 and about ₹50cr more in FY28 (implied by the guidance)",
    "capacityAdd": "+2,000 t a year, from about 760 t to about 2,760 t (about four times)",
-   "status": "building",
-   "source": "Oct 2026 filing: installed and commissioned, trial production from September 2026; Q4 FY26 call (Jun 2026): commercial operations from August 2026, two months late because of a steel-fabrication supplier",
-   "updatedOn": "2026-11-07",
+   "status": "started",
+   "source": "Filing 28 Nov 2026: YEIDA completion certificate dated 27 Nov 2026, commercial production from 30 Nov 2026; Oct 2026 filing: trial production from September 2026; Q4 FY26 call (Jun 2026): commercial operations from August 2026",
+   "updatedOn": "2026-11-29",
    "revisions": [
     {
      "on": "2026-11-07",
      "text": "Oct 2026 filing: trial production began in September 2026; the Q4 FY26 call had guided commercial operations from August 2026"
+    },
+    {
+     "on": "2026-11-29",
+     "text": "Filing 28 Nov 2026: commercial production starts 30 November 2026, about four months after the August start first guided"
     }
    ]
   },

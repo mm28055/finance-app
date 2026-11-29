@@ -2943,8 +2943,8 @@
   },
   {
    "company": "Alpex Solar",
-   "fingerprint": "6a813aa591010365",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "c59ef64934f9b195",
+   "checkedOn": "2026-11-29",
    "lines": {
     "heading": "How full the module lines normally run (Q1 FY27 call)",
     "items": [
@@ -3053,7 +3053,8 @@
      "tone": "next",
      "milestones": [
       "alpex-solar-kosi-cells-m1"
-     ]
+     ],
+     "text": "Commercial production began on 28 November 2026; ALMM List-II inspection expected the following week"
     },
     {
      "when": "Q4 FY27",
@@ -3090,7 +3091,7 @@
    "notes": [
     "Aluminium frame unit: about 12,000 t a year, likely to expand to 18,000 t a year from own cash (Q1 FY27 call)"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), plant inauguration notice 4 Sep 2026 (NSE) and sector note"
+   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), plant inauguration notice 4 Sep 2026 (NSE) and sector note; filing 28 Nov 2026"
   },
   {
    "company": "Amara Raja Energy",
@@ -34288,8 +34289,8 @@
   },
   {
    "company": "SKF India",
-   "fingerprint": "bf19024540e89fb7",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "4a0a33440a92e26a",
+   "checkedOn": "2026-11-29",
    "lines": {
     "heading": "How loaded the plants are (Aug 2026)",
     "items": [
@@ -34311,12 +34312,17 @@
       "sub": "₹170–180cr at least in FY27; the Q4 FY26 call had said about ₹200cr for 2026–27",
       "total": 500,
       "right": "about ₹500cr over FY26–FY28",
-      "status": "building",
+      "status": "started",
       "projectId": "skf-india-haridwar"
      }
     ]
    },
    "timeline": [
+    {
+     "when": "Q3 FY27",
+     "tone": "done",
+     "text": "First channel of the Haridwar expansion inaugurated and operating on 26 November 2026"
+    },
     {
      "when": "Q4 FY27",
      "tone": "next",
@@ -34335,7 +34341,7 @@
     "Part of the new output only replaces goods now bought from the industrial sister, so not all of it adds to sales",
     "Part of the Pune plant is shared with the industrial sister, which pays rent until its own new factory is ready"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), AGM 14 Aug 2026 (NSE transcript) and sector note",
+   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), AGM 14 Aug 2026 (NSE transcript) and sector note; filing 26 Nov 2026",
    "recheck": {
     "changes": []
    }
@@ -46580,8 +46586,8 @@
   },
   {
    "company": "Sacheerome",
-   "fingerprint": "606ecd7cc3bfde08",
-   "checkedOn": "2026-11-07",
+   "fingerprint": "4287fc54a48f8e1e",
+   "checkedOn": "2026-11-29",
    "lines": {
     "heading": "How full the Noida plant is (FY26)",
     "items": [
@@ -46625,7 +46631,7 @@
       "total": 184,
       "spent": 76.59,
       "right": "₹76.59cr of about ₹184cr (March 2026)",
-      "status": "building",
+      "status": "started",
       "projectId": "sacheerome-yeida"
      }
     ]
@@ -46638,6 +46644,12 @@
       "sacheerome-h1fy27-1"
      ],
      "sub": "Installed and commissioned; trial production from September 2026. Management changed this: the Q4 FY26 call had guided commercial operations from August, already two months late"
+    },
+    {
+     "when": "Q3 FY27",
+     "tone": "done",
+     "text": "Completion certificate on 27 November 2026; commercial production from 30 November 2026",
+     "sub": "About four months after the August start first guided (filing, 28 Nov 2026)"
     },
     {
      "when": "Q4 FY27",
@@ -46654,7 +46666,7 @@
      "milestones": []
     }
    ],
-   "source": "Q4 FY26 call (Jun 2026), Oct 2026 filing and sector note"
+   "source": "Q4 FY26 call (Jun 2026), Oct 2026 filing and sector note; filing 28 Nov 2026"
   },
   {
    "company": "Safe Enterprises Retail Fixtures",
