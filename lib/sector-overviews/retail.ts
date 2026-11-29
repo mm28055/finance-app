@@ -601,7 +601,7 @@ export const retail: SectorOverview = {
                     rows: [
                         ['V2 Retail', 'At least 50% growth funded by profits, bank lines and ending supplier prepayments (₹150–200cr); operating cash positive in FY27', 'Screener net debt ₹988cr, mostly leases; ~₹400cr share sale in Nov 2025'],
                         ['Indiamart Intermesh', 'Cash and treasury ₹3,553cr at June; pay out 40–60% of cash generated; new finance arm will arrange loans, not lend', 'Net cash ₹3,860cr'],
-                        ['Aditya Birla Lifesty', 'Capex ₹250–300cr (₹200cr retail); debt-free ‘not something that we are chasing’', 'Net debt ₹726cr before leases; ₹2,926cr on Screener'],
+                        ['Aditya Birla Lifesty', 'Capex about ₹300cr (₹200cr retail); debt-free ‘not something that we are chasing’', 'Net debt before leases ₹726cr at March, ₹956cr at September (aim: about ₹600cr by March 2027); ₹2,926cr on Screener'],
                         ['V-Mart Retail', 'Capex ₹170–180cr from profits; bank borrowing ‘near-nil’ at June; Q1 cash generation ₹76cr', 'Screener net debt ₹938cr (leases ₹858cr)'],
                         ['Aditya Vision', 'Inventory cut from ₹840cr to ₹663cr in June, then back to ₹865cr at September; borrowings ₹293cr (₹331cr in March); no equity raise', 'Screener net debt ₹444cr'],
                         ['Arvind Fashions', 'Term debt repaid first; inventory turns back to 3.7–3.8x in 18–24 months; net-debt-zero goal not repeated', 'Bank debt ~₹531cr (Mar); ₹1,272cr with leases'],
@@ -701,7 +701,7 @@ export const retail: SectorOverview = {
                     rows: [
                         ['V2 Retail', 'Revenue +50% or more; 170–200 stores; same-store 8–10%; gross margin 29–30%', '~₹1.2cr a store plus stock', '**Mixed**: H1 +42% and 106 stores; same-store −3.7% in H1, guide cut to 5–7%; gross margin 29.8% (on range); FY28 openings cut to 120–150'],
                         ['Indiamart Intermesh', '‘Double-digit growth’; no supplier guidance', 'Negligible; investments instead', '**Mixed** (Q2 call): revenue +10%; collections +9%; suppliers −615 after −1,852 in Q1'],
-                        ['Aditya Birla Lifesty', 'Double-digit revenue; same-store ~7%; 300+ gross stores, 150–200 net', '₹250–300cr', '**Delivered**: +11%, same-store 8%; stores back-ended'],
+                        ['Aditya Birla Lifesty', 'Double-digit revenue; same-store 7–8% at steady state; 300+ gross stores, 150–200 net; net debt about ₹600cr by March (Q2 call, 2 Nov 2026)', 'About ₹300cr, on track', '**Delivered**: Q1 +11%, same-store 8%; Q2 +11%, same-store 5.3%, 100+ stores added'],
                         ['V-Mart Retail', '90+ gross stores; same-store mid-to-high single digit; weaker Q2', '₹170–180cr', '**Kept**: same-store 9%; Q2 warning'],
                         ['Aditya Vision', 'Margin 8–10%; gross margin 15–15.5% normally; more than 30 stores in four states', '₹80–90 lakh a store plus stock', '**On track**: H1 +27%, margin 9.6%, same-store +18%; 214 stores'],
                         ['Arvind Fashions', 'Mid-teens revenue; margin +30–40bp; 1.5 lakh sq ft net', '₹120–150cr a year (CARE)', '**Beat**: +15.5%, +44bp; space behind'],
@@ -806,8 +806,8 @@ export const retail: SectorOverview = {
         {
             company: 'Aditya Birla Lifesty', rank: 3, stance: 'SCALEUP', segment: FASHION,
             what: "Owns Louis Philippe, Van Heusen, Allen Solly and Peter England, plus the Reebok India licence and Van Heusen innerwear; 3,362 stores; demerged from ABFRL and listed in June 2025.",
-            view: "**A healthy brand business that keeps little of its profit.** Revenue has grown 10%+ for three quarters with same-store growth of 7–8%, and CRISIL rates it AA+. But leases, depreciation and interest leave net profit at about 2% of revenue, net debt before leases fell only ₹55cr in FY26 to ₹726cr, inventory days are 252, and it may owe ABFRL ₹272cr for a pre-demerger GST demand. The price needs about {need:Aditya Birla Lifesty|23}% a year against my ~20%. 23 Oct 2026: stays follow though the price now fits; net profit is still about 2% of revenue and the ₹272cr GST question is open.",
-            watch: 'Net debt before leases falling towards ₹500cr; innerwear reaching a profitable quarter (Q3 is the target); the Karnataka High Court ruling on the GST demand.',
+            view: "**A healthy brand business that keeps little of its profit.** Revenue has grown 10%+ for three quarters with same-store growth of 7–8%, and CRISIL rates it AA+. But leases, depreciation and interest leave net profit at about 2% of revenue, net debt before leases fell only ₹55cr in FY26 to ₹726cr, inventory days are 252, and it may owe ABFRL ₹272cr for a pre-demerger GST demand. The price needs about {need:Aditya Birla Lifesty|23}% a year against my ~20%. 23 Oct 2026: stays follow though the price now fits; net profit is still about 2% of revenue and the ₹272cr GST question is open. **29 Nov 2026:** stays follow after the Q2 call (2 Nov). Revenue rose 11% to ₹2,266cr (the fourth double-digit quarter, as guided), same-store growth was 5.3%, the margin rose to 17.2% (company) and profit more than doubled to ₹53cr. Emerging brands grew 27% with their margin up to 6.8%, and it opened over 100 stores, the most in two years. But net debt was ₹956cr at September, and management now aims for about ₹600cr by March rather than ₹500cr; net profit is still only about 2% of revenue.",
+            watch: 'Net debt before leases down to about ₹600cr by March; innerwear reaching a profitable quarter (Q3 is the target); the Karnataka High Court ruling on the GST demand.',
         },
         {
             company: 'V-Mart Retail', rank: 4, stance: 'SCALEUP', segment: VALUE,
