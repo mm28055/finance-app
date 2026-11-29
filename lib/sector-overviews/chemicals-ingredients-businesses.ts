@@ -387,7 +387,7 @@ const profiles: BusinessProfile[] = [
         "segment": "Fragrance and personal-care ingredients",
         "inShort": [
             "**Creates and makes fragrances and flavours** in Noida, the scent in soaps, shampoos and detergents and the taste in food products, for Indian consumer-goods companies. Listed on NSE's SME board in 2025.",
-            "**Good:** sales grew 41% to ₹152cr in FY26 at a 24% operating margin, there is no debt, and 84% of five years' operating profit turned into cash. **Watch:** the old plant is running at 124% of rated capacity, and a ₹184cr plant (more than its whole FY26 sales) arrives two months late with about ₹60cr of new debt; management's own plan has sales doubling in three years while capacity quadruples, so returns on capital will fall for a while.",
+            "**Good:** sales grew 41% to ₹152cr in FY26 at a 24% operating margin, there is no debt, and 84% of five years' operating profit turned into cash. **Watch:** the old plant is running at 124% of rated capacity, and a ₹184cr plant (more than its whole FY26 sales) began commercial production only on 30 November 2026, about four months later than guided, with about ₹60cr of new debt; management's own plan has sales doubling in three years while capacity quadruples, so returns on capital will fall for a while.",
             "**Verdict: wait.** A good small business at a fair 33 times earnings, but I want to see the new plant running and holding the margin before buying."
         ],
         "tagline": "A Delhi-NCR fragrance and flavour house founded by perfumer Manoj Arora in the early 1980s, supplying custom scents and tastes to consumer-goods makers.",
