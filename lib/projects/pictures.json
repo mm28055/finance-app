@@ -25851,8 +25851,8 @@
   },
   {
    "company": "Neuland Laboratories",
-   "fingerprint": "2981fafe0d45c988",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "69e85bb6445f24e2",
+   "checkedOn": "2026-11-29",
    "lines": {
     "heading": "How full each unit is (Q4 FY26 call, May 2026)",
     "items": [
@@ -25874,18 +25874,18 @@
     ]
    },
    "money": {
-    "heading": "₹1,460cr approved over 13 quarters, ₹870cr spent; management says future capex will be much higher",
+    "heading": "₹1,460cr approved over 13 quarters, ₹870cr spent (₹261cr spent in H1 FY27); management says future capex will be much higher",
     "items": [
      {
       "name": "Peptide Module 1",
-      "sub": "first commercial peptide module, 7,000 litres, at its FDA-approved site; projects already lined up to fill it (size and cost from the 15 Sep 2026 press release)",
+      "sub": "first commercial peptide module, 7,000 litres, at its FDA-approved site; a couple of projects moving into it (Q2 call); idle cost until full is Neuland's (size and cost from the 15 Sep 2026 press release)",
       "right": "about $30m",
       "status": "started",
       "projectId": "neuland-laboratories-peptide-m1"
      },
      {
       "name": "Peptide Module 2",
-      "sub": "a larger second module, pulled forward for an anchor customer (15 Sep 2026 press release)",
+      "sub": "a larger second module (15 Sep 2026 press release said pulled forward for an anchor customer); management changed this on the 3 Nov 2026 call: modules 2–4 start only once Module 1 is occupied",
       "right": "cost not given",
       "status": "planned",
       "projectId": "neuland-laboratories-peptide-m2"
@@ -25928,13 +25928,13 @@
     {
      "when": "No date given",
      "tone": "later",
-     "text": "Unit 1 expansion, larger peptide Module 2 and the new Kakinada site"
+     "text": "Unit 1 expansion, larger peptide Modules 2–4 (only once Module 1 is occupied) and the new Kakinada site"
     }
    ],
    "notes": [
     "Also bought 6–7 acres next to Unit 1; adjacent land is a short-term route to grow without a new approval cycle, with larger new sites needed beyond 3–4 years"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), land purchase 7 Sep 2026 and FDA report 14 Oct 2026 (NSE), and sector note"
+   "source": "Q2 FY27 call (3 Nov 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), land purchase 7 Sep 2026 and FDA report 14 Oct 2026 (NSE), and sector note"
   },
   {
    "company": "NGL Fine-Chem",
@@ -37539,8 +37539,8 @@
   },
   {
    "company": "Syrma SGS Tech.",
-   "fingerprint": "68176dac53221e1a",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "0f4a4c107a0bfdc2",
+   "checkedOn": "2026-11-29",
    "lines": {
     "heading": "How full the plants are (Q1 FY27)",
     "items": [
@@ -37613,7 +37613,7 @@
      "milestones": [
       "syrma-sgs-tech-pcb-phase1-m1"
      ],
-     "sub": "Then samples and client approvals"
+     "sub": "Trial production, then 3–6 months of quality certification and customer approvals"
     },
     {
      "when": "Q1 FY28",
@@ -37621,7 +37621,13 @@
      "milestones": [
       "syrma-sgs-tech-pcb-phase1-m2"
      ],
-     "sub": "By April 2027. Year one at 40–50% use and under 10% margin; 80%+ use and 15–18% margin later. 50% capex subsidy claimed once production starts"
+     "sub": "Q1 FY27 call had said by April 2027. Year one at 40–50% use and under 10% margin; 80%+ use and 15–18% margin later. 50% capex subsidy claimed once production starts"
+    },
+    {
+     "when": "Q2 FY28",
+     "tone": "next",
+     "text": "Volume production of circuit boards from about September 2027",
+     "sub": "Management changed this on the 2 Nov 2026 call: the Q1 FY27 call had said sales from April 2027"
     },
     {
      "when": "Q4 FY28",
@@ -37641,7 +37647,7 @@
     "Board-assembly and box-build plants including Bangalore, Pune and Jodhpur (medical devices); capacity not given in units",
     "Each ₹400cr circuit-board phase can make sales of about 1.5x the investment at full use: about ₹600cr a year"
    ],
-   "source": "Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026), plant openings 2 and 22 Sep 2026 (NSE) and sector note",
+   "source": "Q2 FY27 call (2 Nov 2026), Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026), plant openings 2 and 22 Sep 2026 (NSE) and sector note",
    "recheck": {
     "changes": []
    }

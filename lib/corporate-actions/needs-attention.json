@@ -5750,7 +5750,8 @@
     "sector": "Pharma CDMO",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-11-29: read the Q2 call (4 Nov). Revenue ₹594cr (+8%), margin 46%, half −7%; only a 'try to deliver' double-digit FY27 aim; net cash ₹1,534cr; Unit 4 from about March 2028. View, watch, card and guidance row updated; semaglutide and big-pharma contract checkpoints missed; FY27 double-digit checkpoint added. Stays follow."
   },
   {
     "company": "Jyoti CNC Auto.",
@@ -5764,14 +5765,16 @@
     "sector": "EMS & Electronics",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-11-29: read the Q2 call (2 Nov). Revenue +73% to about ₹2,000cr, working capital back to 63 days, ₹120cr operating cash; FY27 guide raised to 40–45% (about ₹7,000cr) but margin 9.7% and FY27 now 10–10.5%; board-plant volume production slips to about Sep 2027. View, watch, card, guidance row, checkpoints, project and picture updated. Stays follow (five-year cash about a third)."
   },
   {
     "company": "Emcure Pharma",
     "sector": "Pharma",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-11-29: read the Q2 call (3 Nov). Revenue +24% to ₹2,820cr, margin 20.4%, India organic +10%; FY27 guide raised to over 20%, margin gain at the top of 75–100 bp; about 10 points of international growth was currency; net debt ₹1,317cr. View, watch, card, guidance and balance-sheet rows and checkpoint revisions updated. Stays follow."
   },
   {
     "company": "Prince Pipes",
@@ -5799,14 +5802,16 @@
     "sector": "Pharma CDMO",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-11-29: read the Q2 call (3 Nov). Total income −11% to ₹457cr at 22.9% margin; working capital 104 days; H1 +36%; growth expectations 'intact'; net cash ₹208cr; first peptide block commissioned. View, watch, card, guidance and balance-sheet rows updated; peptide module 2 checkpoint missed; Q4 margin checkpoint added. Stays follow."
   },
   {
     "company": "Aditya Birla Lifesty",
     "sector": "Retail",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-11-29: read the Q2 call (2 Nov). Revenue +11% to ₹2,266cr, same-store 5.3%, margin 17.2%, profit ₹53cr; emerging brands +27% at 6.8%; 100+ stores added; net debt ₹956cr, aim about ₹600cr by March. View, watch, card, guidance and balance-sheet rows updated; debt checkpoint revised. Stays follow (price fits, but profit still ~2% of revenue and the GST claim is open)."
   },
   {
     "company": "Aarti Industries",
@@ -6479,7 +6484,8 @@
     "sector": "EMS & Electronics",
     "subject": "Checkpoint partly: syrma-sgs-tech-q2fy27-1",
     "why": "Operating margin back inside the 10.5–11% guided band — actual 9.7% (partly).  Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-11-29: weighed with the Q2 call: margin 9.7% again below the band and FY27 guided at 10–10.5%; stays follow (outcome written)."
   },
   {
     "company": "Synergy Green",
@@ -6558,14 +6564,16 @@
     "sector": "Pharma CDMO",
     "subject": "Checkpoint missed: neuland-laboratories-q2fy27-1",
     "why": "Operating margin in Q2 at or above the 25%-plus guide — actual 21.8% (missed).  Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-11-29: weighed with the Q2 call: margin 21.8% (filed) below the 25%-plus guide on input and freight costs; H1 still +36% and guide intact, so stays follow (outcome written; Q4 margin checkpoint added)."
   },
   {
     "company": "Anthem Biosciences",
     "sector": "Pharma CDMO",
     "subject": "Checkpoint partly: anthem-biosciences-q2fy27-1",
     "why": "Q2 revenue back above ₹600cr as the promised delivery catch-up arrives — actual ₹594cr (partly). View changes for the worse (a second broken promise) Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-11-29: weighed with the Q2 call: ₹594cr is close to ₹600cr and the margin rose, but the half is still down; stays follow (outcome written)."
   },
   {
     "company": "Advanced Enzyme",
@@ -6608,7 +6616,8 @@
     "sector": "Retail",
     "subject": "Checkpoint met: aditya-birla-lifesty-q2fy27-1",
     "why": "Revenue grows in double digits, as guided — actual 11.2% (met).  Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-11-29: weighed with the Q2 call: fourth double-digit quarter; stays follow (outcome written)."
   },
   {
     "company": "Aurionpro Solutions",

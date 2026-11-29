@@ -10267,7 +10267,8 @@
    "status": "partly",
    "actual": "9.7%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "Stays follow; FY27 margin now guided at 10–10.5%"
   },
   {
    "id": "syrma-sgs-tech-q2fy27-2",
@@ -10276,7 +10277,11 @@
    "text": "Working-capital days back toward 63 (from 71) in Q2",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "met",
+   "actual": "63 days at September (from 71 in June)",
+   "resolvedOn": "2026-11-29",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "syrma-sgs-tech-q4fy27-1",
@@ -10288,7 +10293,13 @@
    "target": 30,
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "pending",
+   "revisions": [
+    {
+     "on": "2026-11-29",
+     "text": "raised the FY27 revenue guide to 40–45% (about ₹7,000cr) on the Q2 call, 2 Nov 2026"
+    }
+   ]
   },
   {
    "id": "syrma-sgs-tech-q4fy27-2",
@@ -17508,7 +17519,8 @@
    "status": "missed",
    "actual": "21.8%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "Stays follow: H1 still +36% and growth guide intact, but the margin is now a watch item"
   },
   {
    "id": "neuland-laboratories-q2fy27-2",
@@ -17517,7 +17529,11 @@
    "text": "Peptide module 2 running with its anchor customer",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "missed",
+   "actual": "Only the first peptide block was commissioned; module 2 waits until it fills (Q2 call, 3 Nov 2026)",
+   "resolvedOn": "2026-11-29",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "neuland-laboratories-q4fy27-1",
@@ -17554,7 +17570,8 @@
    "status": "partly",
    "actual": "₹594cr",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "Stays follow: ₹594cr, +8%, margin up to 46%, but the half is still down 7%"
   },
   {
    "id": "anthem-biosciences-q3fy27-1",
@@ -17575,7 +17592,11 @@
    "text": "Indian approval to sell semaglutide ingredient",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "missed",
+   "actual": "No Indian approval announced by the Q2 call (4 Nov 2026); not mentioned",
+   "resolvedOn": "2026-11-29",
+   "resolvedBy": "review",
+   "outcome": "Stays follow; still a watch item"
   },
   {
    "id": "anthem-biosciences-q2fy27-3",
@@ -17584,7 +17605,11 @@
    "text": "The new big-pharma contract signed",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "missed",
+   "actual": "No new contract announced on the Q2 call; management only said two big-pharma customers came in directly",
+   "resolvedOn": "2026-11-29",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "sai-life-sciences-q2fy27-1",
@@ -18514,7 +18539,13 @@
    "text": "Net debt peaks near ₹1,450cr in Q2 and falls after",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "pending",
+   "revisions": [
+    {
+     "on": "2026-11-29",
+     "text": "Q2 call (3 Nov 2026): net debt was ₹1,317cr at September after ₹551cr of H1 acquisition payouts, below the ₹1,450cr peak expected"
+    }
+   ]
   },
   {
    "id": "emcure-pharma-q4fy27-1",
@@ -18532,7 +18563,13 @@
    "text": "FY27 margin up the promised 70–100 basis points",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "pending",
+   "revisions": [
+    {
+     "on": "2026-11-29",
+     "text": "Q2 call (3 Nov 2026): margin gain now expected at the upper end of 75–100 basis points"
+    }
+   ]
   },
   {
    "id": "emcure-pharma-q4fy27-3",
@@ -18544,7 +18581,13 @@
    "target": 14,
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "pending",
+   "revisions": [
+    {
+     "on": "2026-11-29",
+     "text": "raised the FY27 revenue guide to over 20% on the Q2 call (3 Nov 2026)"
+    }
+   ]
   },
   {
    "id": "rubicon-research-q2fy27-1",
@@ -20930,7 +20973,8 @@
    "status": "met",
    "actual": "11.2%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "Stays follow"
   },
   {
    "id": "aditya-birla-lifesty-q3fy27-1",
@@ -20948,7 +20992,13 @@
    "text": "Net debt before leases falls towards ₹500cr",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "pending",
+   "revisions": [
+    {
+     "on": "2026-11-29",
+     "text": "Q2 call (2 Nov 2026): net debt was ₹956cr at September; management now aims for about ₹600cr at the end of Q4"
+    }
+   ]
   },
   {
    "id": "v-mart-retail-q2fy27-1",
@@ -29062,7 +29112,13 @@
    "due": "Q1 FY28",
    "createdOn": "2026-09-29",
    "status": "pending",
-   "project": "syrma-sgs-tech-pcb-phase1"
+   "project": "syrma-sgs-tech-pcb-phase1",
+   "revisions": [
+    {
+     "on": "2026-11-29",
+     "text": "Q2 call (2 Nov 2026): power-on by March, 3–6 months of approvals, volume production from about September 2027"
+    }
+   ]
   },
   {
    "id": "syrma-sgs-tech-pcb-phase2-m1",
@@ -42773,6 +42829,27 @@
    "createdOn": "2026-11-25",
    "status": "pending",
    "project": "sahajanand-medical-technologies-hyderabad-ramp"
+  },
+  {
+   "id": "anthem-biosciences-q4fy27-1",
+   "company": "Anthem Biosciences",
+   "sector": "Pharma CDMO",
+   "text": "FY27 revenue grows in double digits (above ₹2,336cr), as management said it will try to deliver on the Q2 call",
+   "due": "Q4 FY27",
+   "createdOn": "2026-11-29",
+   "status": "pending"
+  },
+  {
+   "id": "neuland-laboratories-q4fy27-3",
+   "company": "Neuland Laboratories",
+   "sector": "Pharma CDMO",
+   "text": "Operating margin back at 25% or more in Q4 FY27, after 21.8% (filed) in Q2",
+   "metric": "ebitdaMargin",
+   "op": ">=",
+   "target": 25,
+   "due": "Q4 FY27",
+   "createdOn": "2026-11-29",
+   "status": "pending"
   }
  ]
 }

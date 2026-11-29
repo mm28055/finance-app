@@ -6133,9 +6133,15 @@
    "expectedStart": "Q1 FY28",
    "adds": "sales of about 1.5x the investment at full use; 40–50% use and under 10% margin in year one, 15–18% margin at full use",
    "status": "building",
-   "source": "Q1 FY27 call (Jul 2026)",
-   "updatedOn": "2026-09-29",
-   "capacityAdd": "About ₹400cr plant at 1.5x asset turns: about ₹600cr of sales at full use (new product; 40–50% use in year one)"
+   "source": "Q2 FY27 call (2 Nov 2026); Q1 FY27 call (Jul 2026)",
+   "updatedOn": "2026-11-29",
+   "capacityAdd": "About ₹400cr plant at 1.5x asset turns: about ₹600cr of sales at full use (new product; 40–50% use in year one)",
+   "revisions": [
+    {
+     "on": "2026-11-29",
+     "text": "Q2 FY27 call (2 Nov 2026): equipment powers on by March 2027 for trial production; customer approvals take 3–6 months, so volume production starts about September 2027 (Q2 FY28), not from April 2027 as first said"
+    }
+   ]
   },
   {
    "id": "syrma-sgs-tech-pcb-phase2",
@@ -10967,10 +10973,10 @@
    "name": "Peptide Module 1",
    "what": "First commercial peptide module (7,000 litres) at its FDA-approved site; began operating on 15 September 2026, about two months late",
    "cost": "about $30m",
-   "adds": "fills from Q2 FY27 with projects already lined up",
+   "adds": "fills from Q2 FY27 with projects already lined up; on the Q2 call a couple of projects were moving into it, and idle cost until it fills is Neuland's",
    "status": "started",
-   "source": "Q1 FY27 call (Aug 2026); note",
-   "updatedOn": "2026-09-29",
+   "source": "Q2 FY27 call (3 Nov 2026); Q1 FY27 call (Aug 2026); note",
+   "updatedOn": "2026-11-29",
    "capacityAdd": "7,000 litres of commercial peptide capacity, its first"
   },
   {
@@ -10980,8 +10986,14 @@
    "name": "Peptide Module 2",
    "what": "A larger second peptide module, pulled forward for an anchor customer",
    "status": "planned",
-   "source": "Note (Q1 FY27 call and after)",
-   "updatedOn": "2026-09-29"
+   "source": "Q2 FY27 call (3 Nov 2026); note",
+   "updatedOn": "2026-11-29",
+   "revisions": [
+    {
+     "on": "2026-11-29",
+     "text": "Q2 FY27 call (3 Nov 2026): modules 2–4 will be triggered only once Module 1 is occupied and more projects come; no date given"
+    }
+   ]
   },
   {
    "id": "neuland-laboratories-unit1",
