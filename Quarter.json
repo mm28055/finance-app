@@ -336,6 +336,12 @@
   "q": "GEN"
  },
  {
+  "id": "afbe3b71-3285-4e86-9bd1-3526be82a565",
+  "name": "Special call 18 Nov 2026",
+  "year": 2027,
+  "q": "GEN"
+ },
+ {
   "id": "afd8a5e2-de2b-42b4-9768-01f29ce1393d",
   "name": "AGM 17 Sep 2026",
   "year": 2027,
@@ -344,6 +350,12 @@
  {
   "id": "b75034fb-7f86-40fb-a695-a44ea4d3db1c",
   "name": "Special call 27 Jul 2026",
+  "year": 2027,
+  "q": "GEN"
+ },
+ {
+  "id": "bc4a1a73-55d2-4678-a5ba-d003a88715a2",
+  "name": "Special call 19 Nov 2026",
   "year": 2027,
   "q": "GEN"
  },
