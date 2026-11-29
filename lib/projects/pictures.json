@@ -24880,10 +24880,10 @@
   },
   {
    "company": "MTAR Technologies",
-   "fingerprint": "0cf034d6af0e410e",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "703b578bc0ac11d7",
+   "checkedOn": "2026-11-29",
    "money": {
-    "heading": "Money: about ₹500cr of capex over FY27 and H1 FY28",
+    "heading": "Money: about ₹500cr of capex (₹100cr in FY26, ₹400cr in FY27), about ₹350cr of it for fuel cells",
     "items": [
      {
       "name": "All expansion plans",
@@ -24895,28 +24895,28 @@
      },
      {
       "name": "Hot-box Phase 2",
-      "sub": "for Bloom Energy's fuel cells; supports the 80% revenue growth guided for FY27",
+      "sub": "about 30% more hot-box capacity for Bloom Energy's fuel cells; supports the 80% revenue growth guided for FY27",
       "right": "part of the ₹500cr (the May call put the fuel-cell build-out at ₹250–300cr over FY27–FY28)",
       "status": "building",
       "projectId": "mtar-technologies-hotbox-phase2"
      },
      {
       "name": "Hot-box Phase 3",
-      "sub": "a 'multi-fold' expansion for Bloom Energy; no number given (under NDA)",
-      "right": "part of the ₹500cr",
+      "sub": "a 'multi-fold' expansion for Bloom Energy in a new dedicated facility for several products; no number given (under NDA)",
+      "right": "part of the ₹500cr (about ₹350cr for fuel cells in all)",
       "status": "building",
       "projectId": "mtar-technologies-hotbox-phase3"
      },
      {
       "name": "Oil and gas plant",
-      "sub": "up to ₹450–500cr of revenue from this one plant over 3–4 years, about half of FY26 revenue of about ₹880cr",
+      "sub": "up to ₹450–500cr of revenue from this one plant over 3–4 years, about half of FY26 revenue of about ₹880cr; first articles with Weatherford qualified, volumes from FY28",
       "right": "cost not given",
       "status": "building",
       "projectId": "mtar-technologies-oil-gas-plant"
      },
      {
       "name": "Data-centre products facility",
-      "sub": "potential needs eight times current orders; sized for eight sets a year, all export",
+      "sub": "first-article orders of about ₹45cr; potential of ₹350–450cr of revenue over two years; sized for eight sets a year, all export",
       "right": "part of the ₹500cr",
       "status": "building",
       "projectId": "mtar-technologies-data-centre-facility"
@@ -24930,13 +24930,22 @@
      "text": "Hot-box Phase 1 running; hot-box demand ahead of capacity, so orders are executed only as fast as new phases come in"
     },
     {
+     "when": "Q2 FY27",
+     "tone": "done",
+     "milestones": [
+      "mtar-technologies-oil-gas-plant-m1"
+     ],
+     "sub": "Missed: the May call had said the oil and gas plant would be commissioned by end-September"
+    },
+    {
      "when": "Q3 FY27",
      "tone": "next",
      "milestones": [
-      "mtar-technologies-oil-gas-plant-m1",
+      "mtar-technologies-oil-gas-plant-m2",
       "mtar-technologies-hotbox-phase2-m1"
      ],
-     "sub": "Oil and gas plant operational by October (Aug call; the May call said end-September). Hot-box Phase 2 by September–October, operational by October"
+     "text": "Data-centre facility ready by end of December",
+     "sub": "Management changed this on the 30 Oct 2026 call: oil and gas plant and hot-box Phase 2 now by end of November (Q1 call had said September–October for Phase 2)"
     },
     {
      "when": "Q4 FY27",
@@ -24944,15 +24953,24 @@
      "milestones": [
       "mtar-technologies-hotbox-phase3-m1"
      ],
-     "sub": "By March 2027, ramp-up straight after"
+     "text": "Data-centre facility fully running by end of March 2027",
+     "sub": "Q1 FY27 call had said Phase 3 commissioned by March 2027, ramp-up straight after"
     },
     {
-     "when": "H1 FY28",
+     "when": "FY28",
      "tone": "later",
-     "text": "Rest of the ₹500cr spent; some debt needed. Data-centre facility has no date yet"
+     "text": "Oil and gas volumes and nuclear revenue rise; rest of the capex spent, with some debt"
+    },
+    {
+     "when": "Q1 FY29",
+     "tone": "later",
+     "milestones": [
+      "mtar-technologies-hotbox-phase3-m2"
+     ],
+     "sub": "Management changed this on the 30 Oct 2026 call: overall Phase 3 expansion completed by June 2028"
     }
    ],
-   "source": "Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026) and sector note",
+   "source": "Q2 FY27 call (30 Oct 2026), Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026) and sector note",
    "recheck": {
     "changes": [
      "Money heading said 'about 70% for clean energy': in the official May text the ~70% is clean energy's share of FY27 revenue, not of the capex; removed",
@@ -29283,37 +29301,43 @@
   },
   {
    "company": "Rainbow Children's Medicare",
-   "fingerprint": "d2eb83dd4b419f07",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "14ef5e1e07464084",
+   "checkedOn": "2026-11-29",
    "lines": {
-    "heading": "How full the hospitals are (Q1 FY27)",
+    "heading": "How full the hospitals are (Q2 FY27)",
     "items": [
      {
       "name": "All hospitals",
-      "size": "1,862 beds in use of 2,435",
-      "usedPct": 41.2,
-      "usedLabel": "41.2% occupied",
+      "size": "about 2,535 beds after Nellore and Guntur",
+      "usedPct": 49.2,
+      "usedLabel": "49.2% occupied",
       "marker": {
        "pct": 57,
        "label": "desirable 56–58% across the group (dashed)"
       },
-      "note": "Children's care is seasonal; Q1 is usually a low quarter (45.3% in Q4 FY26)"
+      "note": "52.0% a year earlier and 41.2% in Q1; the busy monsoon season barely came this year"
      },
      {
-      "name": "Mature hospitals",
-      "size": "",
-      "usedPct": 45,
-      "usedLabel": "45.0% occupied",
+      "name": "Mature hospitals (14)",
+      "size": "63% of beds",
+      "usedPct": 54,
+      "usedLabel": "54% occupied",
       "marker": {
        "pct": 60,
-       "label": "60% expected for the year (May call) (dashed)"
+       "label": "about 60% is the most it can reach (Q2 call) (dashed)"
       }
      },
      {
-      "name": "New hospitals",
-      "size": "",
-      "usedPct": 34.4,
-      "usedLabel": "34.4% occupied"
+      "name": "Emerging hospitals (7)",
+      "size": "25% of beds",
+      "usedPct": 47,
+      "usedLabel": "47% occupied"
+     },
+     {
+      "name": "New hospitals (5)",
+      "size": "12% of beds",
+      "usedPct": 27,
+      "usedLabel": "27% occupied"
      }
     ]
    },
@@ -29436,6 +29460,12 @@
      "text": "Guntur 50-bed hospital opened"
     },
     {
+     "when": "Q2 FY27",
+     "tone": "done",
+     "text": "49.2% occupied; Nellore (70 beds, 55 in use) and Guntur (50 beds, 40 in use) operating from 1 September; 1,050 beds under construction",
+     "sub": "Q2 FY27 presentation (2 Nov 2026) gives 1 September as the start date for both"
+    },
+    {
      "when": "30 Sep 2026",
      "tone": "done",
      "text": "60-year lease on 2 acres in Amaravati for a 250-bed children's and maternity hospital, to be built in phases"
@@ -29490,7 +29520,7 @@
    "notes": [
     "Children's and maternity hospitals, mostly in Hyderabad, Bengaluru, Chennai and Andhra Pradesh"
    ],
-   "source": "Q1 FY27 call (July 2026), Q4 FY26 call (May 2026), filings 16 Sep and 30 Sep 2026 (NSE) and sector note",
+   "source": "Q1 FY27 call (July 2026), Q4 FY26 call (May 2026), filings 16 Sep and 30 Sep 2026 (NSE) and sector note; Q2 FY27 call and presentation (2 Nov 2026)",
    "recheck": {
     "changes": []
    }

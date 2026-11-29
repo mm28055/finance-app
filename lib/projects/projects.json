@@ -257,47 +257,65 @@
    "what": "Second phase of hot-box capacity for Bloom Energy's fuel cells",
    "cost": "Part of about ₹500cr of capex over FY27–H1 FY28",
    "expectedStart": "Q3 FY27",
-   "adds": "Supports 80% revenue growth guidance for FY27",
+   "adds": "About 30% more hot-box capacity (Q2 call); supports 80% revenue growth guidance for FY27",
    "status": "building",
-   "source": "Q1 FY27 call (Jul 2026): Phase 1 commissioned, Phase 2 by September or October",
-   "updatedOn": "2026-09-29"
+   "source": "Q2 FY27 call (30 Oct 2026); Q1 FY27 call (Jul 2026)",
+   "updatedOn": "2026-11-29",
+   "revisions": [
+    {
+     "on": "2026-11-29",
+     "text": "Q2 FY27 call (30 Oct 2026): nearing completion, operational by end of November 2026 (the Q1 call had said September or October)"
+    }
+   ]
   },
   {
    "id": "mtar-technologies-hotbox-phase3",
    "company": "MTAR Technologies",
    "sector": "Aerospace defence",
    "name": "Fuel-cell hot-box capacity, Phase 3",
-   "what": "A multi-fold expansion of hot-box capacity for Bloom Energy",
-   "cost": "Part of about ₹500cr of capex over FY27–H1 FY28",
+   "what": "A multi-fold expansion of hot-box capacity for Bloom Energy, in a new dedicated facility built to hold several products",
+   "cost": "Part of about ₹500cr of capex (₹100cr in FY26, ₹400cr in FY27), of which about ₹350cr is for fuel cells",
    "expectedStart": "Q4 FY27",
    "status": "building",
-   "source": "Q1 FY27 call (Jul 2026): to be commissioned by March 2027, with ramp-up straight after",
-   "updatedOn": "2026-10-23",
-   "capacityAdd": "A 'multi-fold' increase in hot-box capacity (no number given)"
+   "source": "Q2 FY27 call (30 Oct 2026); Q1 FY27 call (Jul 2026)",
+   "updatedOn": "2026-11-29",
+   "capacityAdd": "A 'multi-fold' increase in hot-box capacity (no number given)",
+   "revisions": [
+    {
+     "on": "2026-11-29",
+     "text": "Q2 FY27 call (30 Oct 2026): the overall expansion is now expected to be completed by June 2028; the Q1 call had said commissioning by March 2027. Management says it is on its timelines"
+    }
+   ]
   },
   {
    "id": "mtar-technologies-oil-gas-plant",
    "company": "MTAR Technologies",
    "sector": "Aerospace defence",
    "name": "Oil and gas plant",
-   "what": "New plant for oil and gas products",
+   "what": "New plant for oil and gas products; first-article qualification with Weatherford done, others in progress",
    "expectedStart": "Q3 FY27",
-   "adds": "₹450–500cr of revenue over 3–4 years",
+   "adds": "₹450–500cr of revenue over 3–4 years; volumes from FY28 (Q2 call)",
    "status": "building",
-   "source": "Q4 FY26 call (May 2026): commissioned by end-September and fully operational",
-   "updatedOn": "2026-10-23",
-   "capacityAdd": "₹450–500cr of revenue over 3–4 years, about half of FY26 revenue of about ₹880cr"
+   "source": "Q2 FY27 call (30 Oct 2026); Q4 FY26 call (May 2026)",
+   "updatedOn": "2026-11-29",
+   "capacityAdd": "₹450–500cr of revenue over 3–4 years, about half of FY26 revenue of about ₹880cr",
+   "revisions": [
+    {
+     "on": "2026-11-29",
+     "text": "Q2 FY27 call (30 Oct 2026): operational by end of November 2026 (the May call had said end-September)"
+    }
+   ]
   },
   {
    "id": "mtar-technologies-data-centre-facility",
    "company": "MTAR Technologies",
    "sector": "Aerospace defence",
    "name": "Dedicated data-centre products facility",
-   "what": "Separate facility for data-centre and infrastructure products, where potential needs are eight times current orders",
+   "what": "Separate facility for data-centre and infrastructure products; first-article orders of about ₹45cr, with potential of ₹350–450cr of revenue over two years",
    "cost": "Part of about ₹500cr of capex over FY27–H1 FY28",
    "status": "building",
-   "source": "Q1 FY27 call (Jul 2026): being set up; no date given",
-   "updatedOn": "2026-09-29"
+   "source": "Q2 FY27 call (30 Oct 2026): ready by end of December 2026, fully running by end of March 2027",
+   "updatedOn": "2026-11-29"
   },
   {
    "id": "aequs-hubballi-consumer",

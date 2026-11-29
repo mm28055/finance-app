@@ -145,7 +145,13 @@
    "text": "Phase 3 hot-box capacity on time by March 2027",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "pending",
+   "revisions": [
+    {
+     "on": "2026-11-29",
+     "text": "Q2 call (30 Oct 2026): the overall Phase 3 expansion is now expected to be completed by June 2028"
+    }
+   ]
   },
   {
    "id": "mtar-technologies-q4fy27-2",
@@ -167,7 +173,11 @@
    "due": "Q2 FY27",
    "ifMissed": "Single-customer risk rises",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "met",
+   "actual": "No second hot-box supplier mentioned on the Q2 call; demand still ahead of MTAR's capacity",
+   "resolvedOn": "2026-11-29",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "sansera-engineering-q4fy27-1",
@@ -12948,7 +12958,11 @@
    "text": "Margin before rent staying at or above 24% while new beds open",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "met",
+   "actual": "26.0% before rent (₹142.4cr on ₹548cr; Q2 presentation)",
+   "resolvedOn": "2026-11-29",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "rainbow-children-s-medicare-q2fy27-2",
@@ -12957,7 +12971,11 @@
    "text": "Occupancy climbing above 41% in the busy Q2–Q3 season",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "met",
+   "actual": "49.2% in Q2 (41.2% in Q1), though below 52.0% a year earlier",
+   "resolvedOn": "2026-11-29",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "rainbow-children-s-medicare-q2fy27-3",
@@ -14601,7 +14619,13 @@
    "due": "Q3 FY27",
    "ifMet": "Changes the view for the better",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "pending",
+   "revisions": [
+    {
+     "on": "2026-11-29",
+     "text": "Q2 call (3 Nov 2026): Awuko sold its plant and stock in October and is in final liquidation; Foskor Zirconia still runs at a low level and lost ZAR 24m in Q2"
+    }
+   ]
   },
   {
    "id": "carborundum-univer-q2fy27-1",
@@ -14610,7 +14634,11 @@
    "text": "Abrasives margin above 9% without one-offs (guide 9.5–10%)",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "missed",
+   "actual": "Consolidated abrasives PBIT ₹40cr in Q2 on roughly ₹600cr of sales (about 7%, worked out, including Awuko); full-year guide cut to 8–8.5% excluding Awuko",
+   "resolvedOn": "2026-11-29",
+   "resolvedBy": "review",
+   "outcome": "Stays follow; ceramics carries the case"
   },
   {
    "id": "carborundum-univer-q4fy27-1",
@@ -14619,7 +14647,13 @@
    "text": "The ₹400cr of FY27 capex actually spent (₹53cr in Q1)",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "pending",
+   "revisions": [
+    {
+     "on": "2026-11-29",
+     "text": "Q2 call (3 Nov 2026): ₹127cr spent in H1; ₹400cr guide kept"
+    }
+   ]
   },
   {
    "id": "carborundum-univer-q4fy27-2",
@@ -14628,7 +14662,13 @@
    "text": "Ceramics growth of 23–25% in FY27 (guidance)",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "pending",
+   "revisions": [
+    {
+     "on": "2026-11-29",
+     "text": "raised the FY27 ceramics growth guide to 25–28%, at a 22.5–23.5% margin, on the Q2 call (3 Nov 2026)"
+    }
+   ]
   },
   {
    "id": "krn-heat-exchan-q4fy27-1",
@@ -24791,7 +24831,13 @@
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
    "status": "pending",
-   "project": "mtar-technologies-hotbox-phase2"
+   "project": "mtar-technologies-hotbox-phase2",
+   "revisions": [
+    {
+     "on": "2026-11-29",
+     "text": "Q2 call (30 Oct 2026): operational by end of November 2026"
+    }
+   ]
   },
   {
    "id": "mtar-technologies-hotbox-phase3-m1",
@@ -24801,7 +24847,13 @@
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
    "status": "pending",
-   "project": "mtar-technologies-hotbox-phase3"
+   "project": "mtar-technologies-hotbox-phase3",
+   "revisions": [
+    {
+     "on": "2026-11-29",
+     "text": "Q2 call (30 Oct 2026): overall expansion to be completed by June 2028"
+    }
+   ]
   },
   {
    "id": "mtar-technologies-oil-gas-plant-m1",
@@ -24810,8 +24862,12 @@
    "text": "Oil and gas plant commissioned",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
-   "project": "mtar-technologies-oil-gas-plant"
+   "status": "missed",
+   "project": "mtar-technologies-oil-gas-plant",
+   "actual": "Not commissioned in Q2; now due end of November 2026 (Q2 call, 30 Oct)",
+   "resolvedOn": "2026-11-29",
+   "resolvedBy": "review",
+   "outcome": "Stays follow; a two-month slip"
   },
   {
    "id": "aequs-hubballi-consumer-m1",
@@ -42853,6 +42909,26 @@
    "target": 25,
    "due": "Q4 FY27",
    "createdOn": "2026-11-29",
+   "status": "pending"
+  },
+  {
+   "id": "mtar-technologies-hotbox-phase3-m2",
+   "company": "MTAR Technologies",
+   "sector": "Aerospace defence",
+   "text": "Hot-box Phase 3 expansion fully completed (management: by June 2028)",
+   "due": "Q1 FY29",
+   "createdOn": "2026-11-29",
+   "project": "mtar-technologies-hotbox-phase3",
+   "status": "pending"
+  },
+  {
+   "id": "mtar-technologies-oil-gas-plant-m2",
+   "company": "MTAR Technologies",
+   "sector": "Aerospace defence",
+   "text": "Oil and gas plant operational (management: by end of November 2026)",
+   "due": "Q3 FY27",
+   "createdOn": "2026-11-29",
+   "project": "mtar-technologies-oil-gas-plant",
    "status": "pending"
   }
  ]

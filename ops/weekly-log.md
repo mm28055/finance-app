@@ -1023,3 +1023,38 @@ No entry had an analysed call, so no checkpoints were judged from this pass.
 **Waiting entries:** nothing new for HEG's electrode company listing, Ganesh Benzoplast's sale, the UPI merchant fee or the NPPA cancer-drug caps. All are left open with today's date.
 
 **Results pass:** no unreviewed entries.
+
+## 29 November 2026 (Sunday)
+
+**Checks:** the notes check lists the same 32 problems it showed before I edited anything (companies in a sector with no verdict, such as Anawil Wire, Vivid Electromech and Simca Advertising). They were already on master and are not from this run. The type check and picture check are clean. The two old branches (weekly-review/2026-09-30 and 2026-10-18) still show as unmerged only because master's history was rebuilt; their work (for example Bajaj Healthcare and the Bobble ruling) is already in master. Everything was pushed to master in three batches.
+
+**Follow-ups handled: 12. Still open: 699** (mostly Q2 results calls, then automatically settled checkpoints, project follow-ups and call drifts; two new waiting entries were added). The own names **ICICI Bank, Ador Welding, Talbros and CMS Info Systems** and the follow names **Sobha, Kirloskar Brothers, Engineers India, V-Guard and Shriram Pistons** still have no filed Q2 transcript on Screener, so they stay open. I took the next follow names that had one. **Prasol, Clean Max, Deep Industries and Arisinfra** are next in line.
+
+**Calls changed:** none.
+
+**New results calls (transcripts read):**
+- **Anthem Biosciences** (stays follow). Revenue came back to ₹594cr (+8%), just short of the ₹600cr I wanted (checkpoint partly met). The margin rose to 46%, but the half is still down 7%. Management will only say it will "try to deliver" double-digit growth this year. Net cash fell to ₹1,534cr as Unit 4 (about March 2028) is built. Semaglutide approval and the new big-pharma contract were not mentioned (both missed).
+- **Syrma SGS** (stays follow). Revenue +73% to about ₹2,000cr. Working capital is back to 63 days, as promised (met). The FY27 revenue guide rose to 40–45% (about ₹7,000cr). But the margin was 9.7%, below the band again, and the year is now guided at 10–10.5%. Volume production at the circuit-board plant slips to about September 2027 (project and picture updated). Five years' cash conversion is still about a third.
+- **Emcure** (stays follow). Revenue +24%, margin 20.4%, Indian organic growth up to 10%. The FY27 guide was raised to over 20%. About 10 points of export growth was currency. Net debt peaked at ₹1,317cr, below the ₹1,450cr it had warned of.
+- **Neuland** (stays follow). Q2 income fell 11% at a 22.9% margin, below the 25% guide (missed), and working capital rose back to 104 days. The half is still +36% and the growth guide is "intact". Peptide module 2 will only be built once module 1 fills (missed). I added a Q4 margin checkpoint.
+- **Aditya Birla Lifestyle** (stays follow). Revenue +11% (met), margin 17.2%, profit doubled to ₹53cr, and over 100 stores opened. Net debt is ₹956cr; management now aims for about ₹600cr by March, not ₹500cr.
+- **Carborundum** (stays follow). Ceramics grew 36%, and its guide was raised again, to 25–28%. The abrasives margin guide was cut to 8–8.5% (missed). An ₹80cr Awuko closure charge cut profit to ₹12cr.
+- **MTAR** (stays follow). Margin 24.4%, working capital 50 days and ₹350cr of operating cash in H1. **But the multi-fold Phase 3 hot-box expansion is now to be completed by June 2028** (the July call said March 2027). Phase 2 and the oil and gas plant slipped to end-November (oil and gas milestone missed). New milestones were added, and the projects and picture were redrawn.
+- **Rainbow Children's** (stays follow). Revenue +23%, with a 26.0% margin before rent (met). Occupancy was 49.2% (met), despite a weak monsoon season (52.0% a year ago). Nellore and Guntur opened. Capacity and the picture were updated.
+
+**Filings pass, 25–28 November** (notes corrected):
+- **Quality Power (wait):** the QIP closed at ₹570cr (₹1,458.76 a share, about 5% more shares). The "plans a ₹700cr QIP" lines were corrected.
+- **Atlanta Electricals (own):** a ₹523cr APTRANSCO order for 95 transformers (about a quarter of a year's sales, more than all of Q2's intake). It is in the view and the card.
+- **Acutaas (follow):** CARE upgraded it to AA- from A+. Card updated.
+- **Garware Hi-Tech (follow):** Anand H. Sharma was appointed permanent CFO, replacing the interim one. The management record is updated. The Bombay High Court's interim order on anti-dumping duty is logged only, because the filing does not name the product.
+- **Plants started:** Sacheerome's YEIDA plant (commercial production from 30 Nov, about four months late), SKF India's first Haridwar channel (26 Nov; milestone partly met) and Alpex's 2.2 GW cell line (commercial production 28 Nov). Projects, pictures and cards updated.
+- **Logged only:** orders at KEC (₹1,407cr), E2E (₹136cr over three years, small against its run-rate), Patel Engineering (L1, ₹1,441cr), Viviana (L1, ₹464cr), Waaree Renewables, Refex, Juniper's NTPC power deal, OBSC, Omnitech and Bansal Wire. Craftsman's EATA purchase (up to ₹150cr). Unimech's Aurai and Q-Line's Heidelco purchases. FDA closures at Zydus (Ankleshwar API Unit 2) and Shilpa (Unit VII, VAI). Balaji Amines' pharma-grade licence and Beta Drugs' Mexico approvals. Styrenix's polystyrene debottleneck to 100,000 t (further polystyrene expansion deferred; ABS expansion continues). Related-party ballots at Power Mech, Mahindra Lifespace, SKF India and Gujarat Fluorochemicals. Arisinfra's ₹84cr deposit surety for partners' loans. A GST visit at Apar and closed GST searches at Cosmo First and Turtlemint. Finolex's chairman reappointment and Manorama's MD ballot (already recorded on 13 Nov). Small promoter trades (Minda +3.1%, Thomas Cook, HEG, Skipper, Camlin's pledge).
+
+**News pass, 25–28 November:** 27 entries had a clear reason. None was very important enough to change a note, but two are now waiting entries:
+- **SG Finserve (follow)** fell 20% on a Business Standard report that Tata Steel will buy 26.38% of APL Apollo Tubes from S Gupta Holding. APL Apollo's network is a quarter to a third of SG Finserve's book, and its ratings lean on a promoter guarantee. There is no filing yet, so a waiting entry was opened to confirm it.
+- **Action Construction Equipment (follow):** the Cabinet approved an ₹11,000cr scheme with 8–13% sales-linked incentives for construction equipment. Its value depends on rules not yet notified, so a waiting entry was opened.
+- Not acted on: the US trade office's proposal of tariffs up to 25% on Indian goods (only a proposal; Apex Frozen Foods and Paramount are passes anyway). Also Carlyle's reported 7.4% sale in Piramal Pharma and Temasek's ₹930cr Medanta sale (press only; holder changes). Also copper at an 11-month low, and ordinary moves (RMC, Jupiter Wagons, Zaggle, Ceinsys, Raymond, Supriya's buyback meeting, Sai Silks).
+
+**Waiting entries:** HEG Ltd (the electrode company) now has a Screener page but no price, so it is not trading yet. Nothing new for Ganesh Benzoplast's sale (only a court order on an ₹8.27cr guarantee claim), the UPI merchant fee or the NPPA cancer-drug caps (Beta Drugs, HCG). All are left open with today's date.
+
+**Results pass:** no unreviewed entries.
