@@ -14,7 +14,8 @@ concurrency:
   cancel-in-progress: false
 
 # The job commits lib/corporate-actions/*.json (and lib/screener-overrides.json
-# when an ISIN changes) back to the repository.
+# when an ISIN changes) back to the repository. The site is not rebuilt here: the filings job,
+# later the same evening, publishes these with its own saves.
 permissions:
   contents: write
 

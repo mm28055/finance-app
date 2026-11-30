@@ -1,17 +1,19 @@
 name: Sector Charts
 
 on:
-  schedule:
-    # 7:00am IST every day: results filed the evening before are on Screener by then.
-    - cron: '30 1 * * *'
+  # After the 7am "Collect call analyses" job, however that ended: results filed the evening before
+  # are on Screener by then, and the two jobs' saves reach the site in one rebuild.
+  workflow_run:
+    workflows: ["Collect call analyses"]
+    types: [completed]
   workflow_dispatch:          # Allow manual trigger from GitHub UI
 
 concurrency:
   group: sector-charts
   cancel-in-progress: false
 
-# The job commits lib/sector-overviews/live-metrics.json back to the repository, which redeploys
-# the site with the new chart figures.
+# The job commits lib/sector-overviews/live-metrics.json back to the repository; its last step
+# publishes the site with the new chart figures and the morning job's call notes.
 permissions:
   contents: write
 
@@ -55,3 +57,10 @@ jobs:
           git commit -m "Update sector chart figures"
           git pull --rebase
           git push
+
+      # The site is rebuilt once, after everything above is saved (the 7am job's saves go out with these).
+      - name: Publish the site
+        if: ${{ always() }}
+        run: bash scripts/publish-site.sh
+        env:
+          GH_TOKEN: ${{ github.token }}

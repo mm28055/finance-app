@@ -1,0 +1,28 @@
+name: Publish site
+
+# Runs when a person or a Claude session pushes to master. The nightly jobs' own pushes do not start
+# it (GitHub never starts a workflow from a workflow's push): they publish once, in their last
+# step. A push whose newest commit says [hold] waits for the next publish.
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:          # Publish by hand
+
+concurrency:
+  group: publish-site
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    if: github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[hold]')
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish
+        run: bash scripts/publish-site.sh
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -5,6 +5,9 @@ name: Collect call analyses
 # results note and the read on AGMs and special calls. The profile refreshes those calls need go
 # out as a second batch, saved by the 8pm job, which also collects any call batch Google had not
 # finished by now.
+#
+# Saves go to master without rebuilding the site; Sector Charts starts when this job ends and
+# publishes both (sync-sector-charts.yml).
 on:
   schedule:
     - cron: '30 1 * * *'   # 7:00am IST, every day

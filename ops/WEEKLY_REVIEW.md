@@ -24,7 +24,8 @@ entry in `ops/weekly-log.md`), and the quarter results in `lib/results/results.j
 If all are empty, stop: change nothing, commit nothing.
 
 Order of work (at most 40 follow-ups per run; the rest wait for the next run — say how many are left in the log. After every
-10 handled, run the section-3 checks, commit and push, so a run that stops early loses nothing):
+10 handled, run the section-3 checks, commit and push, so a run that stops early loses nothing; end the subject of the
+last commit of every push except the run's final one with ` [hold]`, so the site is rebuilt only once per run):
 1. Renames and sector moves (quick).
 2. New results calls — companies the notes rate own or follow first, then wait, then pass/avoid.
 3. Call drift, shareholding, demergers, new AGMs / special calls.
@@ -195,6 +196,7 @@ Then mark the entry done: add `"handled": "<YYYY-MM-DD>: <one line: what you fou
    changed (old → new, one-line reason). Plain English; the owner reads this.
 4. Commit per note ("<Sector>: <what changed>"), plus one commit for needs-attention.json and the log; end every
    commit message with the line `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
-5. Push to `master` (the site publishes itself). If checks fail and you cannot fix them, or the push to master is
+5. Push to `master` (the site publishes itself, unless the newest commit's message contains `[hold]`: the run's final
+   push must not carry it). If checks fail and you cannot fix them, or the push to master is
    refused, push to a branch `weekly-review/<YYYY-MM-DD>` instead and say so at the top of the log entry. The next run merges
    that branch first (section 1), so the work is never lost.

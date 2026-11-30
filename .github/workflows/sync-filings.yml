@@ -10,7 +10,8 @@ concurrency:
   group: daily-filings-digest
   cancel-in-progress: false
 
-# The job commits lib/filings/filings.json back to the repository, which redeploys the site.
+# Each step saves to master, which does not redeploy the site; the last step publishes everything
+# at once (scripts/publish-site.sh), including what the finance job saved earlier.
 permissions:
   contents: write
 
@@ -239,3 +240,10 @@ jobs:
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           DIRECT_URL: ${{ secrets.DIRECT_URL }}
+
+      # The site is rebuilt once, after everything above is saved (the finance job's saves go out with these).
+      - name: Publish the site
+        if: ${{ always() }}
+        run: bash scripts/publish-site.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
