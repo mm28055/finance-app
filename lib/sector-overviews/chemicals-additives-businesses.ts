@@ -362,8 +362,8 @@ const profiles: BusinessProfile[] = [
         "segment": "Adhesives and other specialty chemicals",
         "inShort": [
             "**Makes specialty chemicals from acetone and phosphorus** at Khopoli and Mahad in Maharashtra, used in paints, inks, lubricant additives, crop chemicals, medicines and personal care, for 1,600-plus customers in India and 60-plus countries. Listed in September 2026.",
-            "**Good:** a widely spread customer base (the largest buys only about 4% of sales), 22% growth in FY26, guidance of 26–34% growth for FY27, and low debt. **Watch:** Q1 FY27's 21% margin was flattered by a ₹25cr gain on cheap stock, the normal margin is closer to 11–16%, only 58% of five years' operating profit came in as cash, and the shares trade at about 35 times earnings.",
-            "**Verdict: follow.** A well-spread, well-run chemical maker, but the price already assumes this year's guidance is met; I want to see margins after the Q1 windfall fades."
+            "**Good:** a widely spread customer base (the largest buys only about 4% of sales), 22% growth in FY26, a record Q2 FY27 (revenue ₹413cr, up 39%; margin 14% without any stock gain), FY27 guidance kept, and low debt. **Watch:** Q2's growth was mostly higher prices, with only single-digit volume growth at home; working capital rose to 76 days and operating cash was negative in H1; only 58% of five years' operating profit came in as cash; and the first Phase 1 products now start around June–July 2027, a few months later than first said.",
+            "**Verdict: follow.** A well-spread, well-run chemical maker, but the price already assumes this year's guidance is met. 2 Dec 2026: stays follow after the Q2 call. The margin held at 14% once Q1's windfall was gone, but growth was mostly price and H1 cash went into stock; I want H2 profit near the guide and operating cash back above half of profit."
         ],
         "tagline": "A Navi Mumbai specialty-chemicals maker founded by Nishith Shah in 1992, built on acetone and phosphorus chemistry and making more than 150 products.",
         "revenue": "₹1,233cr (FY26, standalone)",
@@ -424,9 +424,9 @@ const profiles: BusinessProfile[] = [
         },
         "moat": "Modest but real: long customer approvals, tight purity specifications and a very wide product and customer spread. It does not own proprietary molecules; its edge is process tuning and service.",
         "salesDrivers": [
-            "**Guidance**: FY27 revenue ₹1,550–1,650cr and EBITDA ₹240–250cr (excluding Q1's ₹25cr gain), and ₹2,800–3,000cr of revenue within five years.",
-            "**Capacity**: 98,000 tonnes (Khopoli 78,800 at full use; Mahad 19,900, up from 13% use in FY24 to 44% in FY26 and 60%-plus in Q1 FY27). Phase 1 adds about 60,000 tonnes for ₹250–300cr over two years and should bring ₹500–550cr of sales at peak; Phase 2 is another ₹250–300cr for new products.",
-            "**New products**: an antibacterial ingredient made by a new 3-step process for a multinational (more than 100 tonnes a month to start, from about early 2027), mining chemicals approved in the US, lubricant additives; 13 launched in three years.",
+            "**Guidance** (kept on the Q2 FY27 call, 3 Nov 2026): FY27 revenue ₹1,550–1,650cr and EBITDA ₹240–250cr (excluding Q1's ₹25cr gain), and ₹2,800–3,000cr of revenue within five years. H1 EBITDA was ₹148cr, or about ₹122cr without the gain, so H2 needs about ₹118–128cr. October was its best month of sales ever, with crop-chemical sales up 150% as orders delayed by the weather came in.",
+            "**Capacity**: 98,000 tonnes (Khopoli 78,800; Mahad 19,900, up from 13% use in FY24 to 44% in FY26 and 60%-plus in Q1 FY27); both plants together ran at about 65–75% in Q2 FY27. Phase 1 adds about 60,000 tonnes for ₹250–300cr and should bring ₹500–550cr of sales at peak: ₹75cr was spent in H1 FY27, the first 25–30% of products should be mechanically complete by March 2027 and selling by June–July 2027, and another 25–30% in the second half of FY28. Phase 2 is another ₹250–300cr for new products in mining chemicals, lubricants and pharma, 1.5–2.5 years away because of approvals.",
+            "**New products**: an antibacterial ingredient made by a new 3-step process for a multinational (more than 100 tonnes a month to start; the plant is due around January 2027, and the customer must then requalify the new process, which takes 3–6 months), mining chemicals approved by a US lab and now in trials mine by mine, lubricant additives (fully sold; orders exceed what it can make); 13 launched in three years.",
             "**China-plus-one and European plant closures**, which management says bring multinationals to India.",
             "**Acetone and phosphorus prices**, which lift revenue when they rise."
         ],
@@ -443,11 +443,11 @@ const profiles: BusinessProfile[] = [
             }
         ],
         "position": "**A mid-sized, highly diversified specialty-chemical maker**; it says it holds more than half the Indian market in some products it first distributed and then began making.",
-        "money": "**Net debt about ₹87cr** at March 2026 (₹111cr of borrowings, about ₹24cr of cash, data provider). The September 2026 IPO's new shares raised **₹80cr**, of which ₹60cr repaid debt; management says it has since paid off the debt it set out to. Phase 1 (₹250–300cr) will be paid for from profits and possibly some new debt. **Over FY22–FY26 operating cash was ₹297cr against ₹510cr of operating profit (58%), and free cash ₹118cr.** The working-capital cycle widened from 22 days in FY22 to 58 days in FY26 as customers paid more slowly and supplier credit shortened. Promoters hold **75.25%**.",
+        "money": "**Net debt about ₹87cr** at March 2026 (₹111cr of borrowings, about ₹24cr of cash, data provider). The September 2026 IPO's new shares raised **₹80cr**, of which ₹60cr repaid debt; management says it has since paid off the debt it set out to. Phase 1 (₹250–300cr) will be paid for from profits and possibly some new debt. **Over FY22–FY26 operating cash was ₹297cr against ₹510cr of operating profit (58%), and free cash ₹118cr.** The working-capital cycle widened from 22 days in FY22 to 58 days in FY26, then to **76 days in Q2 FY27** (63 in Q1) as new raw-material suppliers gave shorter credit and it bought stock ahead of longer shipping times; **operating cash was negative in H1 FY27**. Management aims to return to 60–70 days by the end of Q3. Promoters hold **75.25%**.",
         "watch": [
-            "Q2 and Q3 FY27 margins once the Q1 stock gain is gone.",
-            "The antibacterial plant and lubricant debottlenecking on time.",
-            "Operating cash keeping pace with profit as the expansion is spent."
+            "H2 FY27 EBITDA of about ₹118–128cr, which the full-year guide needs, and how much of growth is volume rather than price.",
+            "Working capital back to 60–70 days by the end of Q3 and operating cash positive for the full year, while ₹75–100cr more goes into Phase 1.",
+            "The antibacterial plant (due around January 2027, then 3–6 months of requalification) and the first Phase 1 products selling by June–July 2027."
         ],
         charts: chemicalsCharts["Prasol Chemicals"],
     },
