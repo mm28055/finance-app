@@ -1058,3 +1058,29 @@ No entry had an analysed call, so no checkpoints were judged from this pass.
 **Waiting entries:** HEG Ltd (the electrode company) now has a Screener page but no price, so it is not trading yet. Nothing new for Ganesh Benzoplast's sale (only a court order on an ₹8.27cr guarantee claim), the UPI merchant fee or the NPPA cancer-drug caps (Beta Drugs, HCG). All are left open with today's date.
 
 **Results pass:** no unreviewed entries.
+
+## 2 December 2026 (Wednesday)
+
+**GitHub Actions is stopped.** Since 1 December GitHub has refused to start any job ("account is locked due to a billing issue"). The finance sync, filings digest, call notes and sector charts all failed, and the 30 November evening jobs never ran. So the filings and news digests end on 28 November, companies.json on 27 November, and the site's publish step (also an Action) cannot run. This run's work is on master but will not reach the site until billing is fixed (GitHub → Settings → Billing and plans). I added this to Needs a session.
+
+**Checks:** the notes check lists the same 32 problems it showed before I edited anything (companies in a sector with no verdict, such as Anawil Wire, Vivid Electromech and Simca Advertising). They were already on master and are not from this run. The type check and picture check are clean. The two old branches (weekly-review/2026-09-30 and 2026-10-18) still show as unmerged only because master's history was rebuilt; their work is already in master. Pushed to master in two batches.
+
+**Follow-ups handled: 7. Still open: 692.** The own names **ICICI Bank, Ador Welding, Talbros and CMS Info Systems**, and the follow names **Sobha, Kirloskar Brothers, Engineers India, V-Guard, Shriram Pistons, Rolex Rings and Studds**, still have no filed Q2 transcript on Screener, so they stay open. I took the next follow names that had one. **EPack Prefab, Dharmaj, Shyam Metalics, GSFC, Amara Raja, Kanohar and Sanghvi Movers** are next in line.
+
+**Calls changed:** none. **Awfis** came closest (see below).
+
+**New results calls (transcripts read):**
+- **Prasol Chemicals** (stays follow). Revenue was a record ₹413cr (+39%), but mostly from higher prices; home volume grew only in single digits. The margin held at 14% with no stock gain, and the FY27 guide was kept. H2 needs about ₹118–128cr of EBITDA. Working capital rose to 76 days and H1 operating cash was negative. **The first Phase 1 products now start around June–July 2027** (the Q1 call said before March). I logged that as a revision, added a new milestone and redrew the picture. The antibacterial plant now needs 3–6 months of customer requalification.
+- **Clean Max** (stays follow). Operating profit rose 56% to ₹524cr. Both targets were repeated: at least 1.5 GW in FY27 and at least ₹3,000cr of FY28 EBITDA. CRISIL upgraded it to AA. But only about 150 MW was added in Q2 (550 MW in H1), so about 950 MW must come in H2. Net debt rose to ₹13,838cr. Bikaner curtailment fell from about 70% to 26% by October. The price fits only just.
+- **Deep Industries** (stays follow). Revenue +34%, and standalone Indian revenue rose 19% to ₹213cr after five flat quarters (checkpoint met). The revenue guide was raised to 30–35% for FY27 and FY28. Profit is now guided at ₹350–370cr in FY27 and ₹470–500cr in FY28 (revisions logged). The operating margin was only 36%. Extra output from the ONGC field starts in Q3. **The call said nothing about the Prabha Energy loan**, which is still what keeps it from own.
+- **Arisinfra** (stays follow). Revenue +28%, slower than the 35–40% guide, so H2 must grow about 40%. The margin was 11.6% (the margin checkpoint was already met) and the margin guide was raised to 11.5–12% (new checkpoint added). Working capital fell to 54 days and H1 operating cash was ₹60cr. Partner capacity reached 11.7 million t, ahead of the Q3 milestone (met; picture redrawn). The developer-services portfolio is above ₹2,750cr.
+- **Capillary** (stays follow). Revenue +51% (43% in constant currency), ARR ₹1,085cr and a ₹22cr profit. Organic retention was 116% (met, though 109% in constant currency). The forensic-review checkpoint is partly met: no wider problem was found, but the insurance claim is still open. All Kognitiv customers are to migrate by September 2027 (new checkpoint).
+- **Awfis** (stays follow). Normalised revenue +26%. Cash EBITDA after rent rose 45% to a 10.8% margin (9.4% a year ago), and mature occupancy rose to 84.1% (checkpoint met). H1 seat additions were met. Those were the two tests the note set for own. I kept follow because both were met only just and only for one quarter, the price fits narrowly (it needs about 13% against my 12%), and H2 must bring ₹97–107cr of cash EBITDA. **If Q3 holds both, it becomes an own.**
+
+**Filings pass:** nothing new. The digest has not been updated since 28 November, and the last run covered up to then.
+
+**News pass:** nothing new, for the same reason.
+
+**Results pass:** no unreviewed entries. One thing noticed but not edited (results.json is outside what this review may change): Prasol's Q2 row compares with June 2025 instead of September 2025, so its year-on-year figures (+29% revenue) are understated. The true figure is +39%.
+
+**Waiting entries:** HEG Ltd (the electrode company) listed on 27 November, but Screener shows no price yet and the dashboard list has not been refreshed since the Actions stopped, so it is not added yet. Nothing could be checked for Ganesh Benzoplast's sale, the UPI merchant fee, the NPPA cancer-drug caps (Beta Drugs, HCG), the APL Apollo stake report (SG Finserve) or the construction-equipment scheme (ACE). All are left open.

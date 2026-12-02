@@ -5616,38 +5616,38 @@
   },
   {
    "company": "Awfis Space Solutions",
-   "fingerprint": "a666ec65402e69ef",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "73fb3ccd4af041d5",
+   "checkedOn": "2026-12-02",
    "lines": {
-    "heading": "How full the centres are (Q1 FY27)",
+    "heading": "How full the centres are (Q2 FY27)",
     "items": [
      {
       "name": "All centres",
-      "size": "242 operating centres in 18 cities, about 1.59 lakh seats (1.70 lakh with 9 centres under fit-out)",
+      "size": "244 operating centres in 18 cities, about 1.64 lakh seats (1.74 lakh with 10 centres under fit-out)",
       "usedPct": 76,
-      "usedLabel": "76% occupied",
-      "note": "Same as Q4 FY26"
+      "usedLabel": "76.2% occupied",
+      "note": "76% in Q1"
      },
      {
       "name": "Centres open over a year",
       "size": "the mature part of the network",
-      "usedPct": 83,
-      "usedLabel": "83% occupied",
-      "note": "84% in Q4 FY26; a client with about 3,000 seats in 5 centres left in May 2026 after being bought"
+      "usedPct": 84,
+      "usedLabel": "84.1% occupied",
+      "note": "83% in Q1, after a client with about 3,000 seats in 5 centres left in May 2026; 84% in Q4 FY26"
      }
     ]
    },
    "adds": [
     {
-     "heading": "What FY27 seat additions add (12,000-plus in H1; gross, before exits)",
+     "heading": "What FY27 seat additions add (about 12,000 done in H1; gross, before exits)",
      "projectId": "awfis-space-solutions-fy27-seats",
      "bars": [
       {
        "name": "Seats",
-       "sub": "all Grade A/A+; about 1,800 seats were exited in Q1 alone, so net growth is lower (FY26: 30,000 gross, about 22,000 net)",
+       "sub": "all Grade A/A+; about 1,800 seats were exited in Q1 and 2,200 in Q2, so net growth is lower (FY26: 30,000 gross, about 22,000 net)",
        "base": 159000,
        "add": 25000,
-       "baseLabel": "today 159,000 seats",
+       "baseLabel": "March 2026 base about 159,000 seats (164,000 at September)",
        "addLabel": "+22,000–25,000 expected (gross)",
        "right": "about +14–16%"
       }
@@ -5665,7 +5665,7 @@
      },
      {
       "name": "Premium developer-partnership centres",
-      "sub": "Developer partnership so far: Malpani Estates, 2 Grade A+ buildings in Pune (1.4 lakh sq ft); the developer shares fit-out capex and profit, Awfis puts in about half the fit-out. Alongside, 7 ultra-premium leased centres (2 live, 5 being built) expected to price 30–50% above the existing portfolio",
+      "sub": "39 Gold and Elite centres (29 Gold, 10 Elite) with over 33,000 seats, signing at about 35% above its flagship product; developer partnerships (first: Malpani Estates, 2 Grade A+ buildings in Pune, 1.4 lakh sq ft) where the developer funds or shares fit-out capex; 7 ultra-premium leased centres (2 live, 5 being built at August) expected to price 30–50% above the existing portfolio",
       "right": "cost shared with developers; not given",
       "status": "building",
       "projectId": "awfis-space-solutions-premium-developer"
@@ -5680,7 +5680,8 @@
     },
     {
      "when": "Q2 FY27",
-     "tone": "next",
+     "tone": "done",
+     "text": "About 7,000 gross seats and 6 centres added, 2,200 seats in 4 centres exited; Gold and Elite centres up to 39",
      "milestones": [
       "awfis-space-solutions-fy27-seats-m1"
      ]
@@ -5702,9 +5703,9 @@
     }
    ],
    "notes": [
-    "Signed supply including letters of intent: 267 centres, over 1.85 lakh seats"
+    "Signed supply including letters of intent: 270 centres, about 1.88 lakh seats (9.4 million sq ft) at September 2026"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
+   "source": "Q2 FY27 call (4 Nov 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
    "recheck": {
     "changes": []
    }

@@ -5751,7 +5751,11 @@
    "text": "Mature-centre occupancy back above 84%",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "met",
+   "actual": "84.1% at centres open over a year in Q2 FY27 (83% in Q1); 76.2% across the portfolio",
+   "resolvedOn": "2026-12-02",
+   "resolvedBy": "review",
+   "outcome": "Stays follow; own if Q3 confirms the cash margin"
   },
   {
    "id": "efc-i-q4fy27-1",
@@ -22468,7 +22472,11 @@
    "due": "Q2 FY27",
    "ifMissed": "Another control lapse would worsen the view",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "partly",
+   "actual": "KPMG's forensic review (filed 31 Oct 2026) confirmed the €3.04m loss and found no wider control failure; the insurance claim is still open and was not discussed on the Q2 call",
+   "resolvedOn": "2026-12-02",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "capillary-technologies-q2fy27-2",
@@ -22477,7 +22485,11 @@
    "text": "Organic net revenue retention back to 115% (blended 113%)",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "met",
+   "actual": "Organic net revenue retention about 116% in Q2 FY27 (109% in constant currency)",
+   "resolvedOn": "2026-12-02",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "capillary-technologies-q3fy27-1",
@@ -22495,6 +22507,17 @@
    "text": "FY27 revenue above ₹1,065cr and adjusted EBITDA above ₹172cr, as management says it will 'definitely beat'",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
+   "status": "pending"
+  },
+  {
+   "id": "capillary-technologies-q2fy28-1",
+   "company": "Capillary Technologies",
+   "sector": "Software",
+   "text": "All Kognitiv customers migrated onto Capillary's own platform by September 2027, as said on the Q2 FY27 call (2 Nov 2026)",
+   "due": "Q2 FY28",
+   "ifMet": "The migration playbook works; gross margin should rise toward the 70%-plus of its own platform",
+   "ifMissed": "Acquired books keep dragging gross margin, and the M&A model looks slower than claimed",
+   "createdOn": "2026-12-02",
    "status": "pending"
   },
   {
@@ -27740,8 +27763,12 @@
    "text": "12,000-plus new seats live in H1",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
-   "project": "awfis-space-solutions-fy27-seats"
+   "status": "met",
+   "project": "awfis-space-solutions-fy27-seats",
+   "actual": "About 12,000 gross seats and 13 new centres in H1 FY27 (about 7,000 in Q2), with about 2,200 seats exited in Q2",
+   "resolvedOn": "2026-12-02",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "awfis-space-solutions-fy27-seats-m2",
