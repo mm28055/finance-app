@@ -8842,8 +8842,8 @@
   },
   {
    "company": "Clean Max Env. Energ",
-   "fingerprint": "7a4a4f845facf9ca",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "66e15c035aee77ed",
+   "checkedOn": "2026-12-02",
    "adds": [
     {
      "heading": "What FY27's new power plants add (at least 1.5 GW, all by 1 April 2027)",
@@ -8860,14 +8860,14 @@
       }
      ],
      "notes": [
-      "About 400 MW of this was commissioned in Q1 FY27, taking operating capacity to 3,493 MW at June",
-      "2.5 GW contracted and under construction at about ₹4.00 a unit; 42% of contracted capacity is for data-centre and AI clients",
-      "EBITDA of at least ₹3,000cr guided for FY28, against ₹1,290cr in FY26"
+      "550 MW of this was commissioned in H1 FY27 (403 MW in Q1, about 150 MW in Q2), taking operating capacity to 3,638 MW at 30 September; about 950 MW is left for H2",
+      "2.6 GW contracted and under construction at about ₹4.00 a unit; 41–42% of contracted capacity is for data-centre and AI clients",
+      "EBITDA of at least ₹3,000cr guided for FY28 (reiterated in November), against ₹1,290cr in FY26"
      ]
     }
    ],
    "money": {
-    "heading": "About ₹7,000–7,500cr of capex a year",
+    "heading": "More than ₹10,000cr of capex a year (company, Q2 FY27 call)",
     "items": [
      {
       "name": "1.5 GW of new power plants in FY27",
@@ -8877,10 +8877,10 @@
       "projectId": "clean-max-env-energ-fy27-capacity"
      },
      {
-      "name": "First battery-storage project",
-      "sub": "Rajasthan; stores daytime power for the evening (about 2 hours); about ₹3.5 a unit or more expected for storage as a service",
+      "name": "Battery storage at its farms",
+      "sub": "First project approved in Rajasthan; a farm with some storage being built for state-grid customers, more contracts in Maharashtra; about ₹3.5 a unit or more expected for storage as a service",
       "right": "cost not given; not material to this year's capex",
-      "status": "planned",
+      "status": "building",
       "projectId": "clean-max-env-energ-battery"
      }
     ]
@@ -8894,14 +8894,21 @@
     {
      "when": "Q2 FY27",
      "tone": "done",
-     "text": "Raised ₹2,500cr of green bonds (28 Sep 2026)"
+     "text": "About 150 MW more commissioned (550 MW in H1); ₹2,500cr of green bonds raised (28 Sep 2026); CRISIL upgraded it to AA"
+    },
+    {
+     "when": "Q3 FY27",
+     "tone": "next",
+     "text": "First Koppal grid bay (about 220 MW) due to start",
+     "sub": "Grid ready; plant to be commissioned in phases from December"
     },
     {
      "when": "Q4 FY27",
      "tone": "next",
      "milestones": [
       "clean-max-env-energ-fy27-capacity-m1"
-     ]
+     ],
+     "sub": "Second Koppal bay (300 MW) likely in January 2027"
     },
     {
      "when": "Q4 FY28",
@@ -8912,9 +8919,9 @@
     }
    ],
    "notes": [
-    "3,493 MW of solar and wind plants selling power to companies (80% solar) and 682 MW built for clients, at June 2026; about 6 GW contracted in all"
+    "3,638 MW of solar and wind plants selling power to companies (2,899 MWp solar, 739 MW wind) and about 830 MW built for clients, at 30 September 2026; 6.3 GW contracted in all"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), green-bond filing 28 Sep 2026 (NSE) and sector note"
+   "source": "Q2 FY27 call and presentation (4 Nov 2026), Q1 FY27 call (Aug 2026), green-bond filing 28 Sep 2026 (NSE) and sector note"
   },
   {
    "company": "Clean Science",
@@ -10191,10 +10198,10 @@
   },
   {
    "company": "Deep Industries",
-   "fingerprint": "79dfaaf3dc105a6d",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "2754878ba668c9d9",
+   "checkedOn": "2026-12-02",
    "lines": {
-    "heading": "How full each line is (Q1 FY27)",
+    "heading": "How full each line is (Q2 FY27)",
     "items": [
      {
       "name": "Rigs",
@@ -10215,7 +10222,7 @@
    },
    "adds": [
     {
-     "heading": "What the new Rajahmundry wells add (contributing from Q4 FY27 or Q1 FY28)",
+     "heading": "What the new Rajahmundry wells add (ramping up from November 2026 to target levels by Q4 FY27)",
      "projectId": "deep-industries-rajahmundry-wells",
      "bars": [
       {
@@ -10230,7 +10237,7 @@
      ],
      "notes": [
       "New wells under its ₹1,402cr, 15-year ONGC production-enhancement contract, after the Mori-5 well was shut by a gas leak and fire in January 2026",
-      "Management targets more than ₹150cr of revenue from the field in FY28"
+      "₹50–60cr of revenue expected from the field in H2 FY27 and about ₹150cr in FY28 (Q2 FY27 call)"
      ]
     }
    ],
@@ -10238,23 +10245,22 @@
     "items": [
      {
       "name": "New Rajahmundry wells",
-      "sub": "ONGC production-enhancement field",
+      "sub": "ONGC production-enhancement field; may spill into FY28",
       "total": 150,
-      "right": "about ₹150cr by March 2027",
+      "right": "about ₹150cr over 12 months from Nov 2026",
       "status": "building",
       "projectId": "deep-industries-rajahmundry-wells"
      },
      {
-      "name": "New rigs and gas-processing units",
-      "sub": "bought only against won contracts; total FY27 capex ₹250–300cr",
-      "total": 150,
-      "right": "about ₹150cr in FY27",
+      "name": "New rigs, compressors and an offshore vessel",
+      "sub": "bought only against won contracts; some spent in H1 FY27; plus ₹100–200cr for a Dolphin vessel once a contract is won",
+      "right": "about ₹150cr, plus ₹100–200cr offshore",
       "status": "planned",
       "projectId": "deep-industries-rigs-gas-units"
      },
      {
       "name": "Kandla Energy & Chemicals revival",
-      "sub": "hydrocarbon-fluids plant bought under insolvency in March 2025",
+      "sub": "hydrocarbon-fluids plant bought under insolvency in March 2025; revival started",
       "right": "cost not given",
       "status": "building",
       "projectId": "deep-industries-kandla-chemicals"
@@ -10269,18 +10275,25 @@
      "sub": "Pushed the Rajahmundry plan back five to six months"
     },
     {
+     "when": "Q3 FY27",
+     "tone": "next",
+     "text": "Rig deployed and workovers resumed at Rajahmundry; extra output ramping up from November",
+     "sub": "₹50–60cr of field revenue expected in H2 FY27"
+    },
+    {
      "when": "FY27",
      "tone": "maybe",
-     "text": "New rigs (possibly 2,000 HP) and gas-processing units, about ₹150cr, only if pending bids are won",
-     "sub": "Management expects returns above 20%; growth in FY28 as the fleet grows"
+     "text": "New rigs and compressors (about ₹150cr) and a Dolphin vessel (₹100–200cr), only as contracts are won",
+     "sub": "Bigger 2,000 HP-plus rigs need a qualified overseas joint-venture partner; returns above 20% expected"
     },
     {
      "when": "Q4 FY27",
      "tone": "next",
-     "text": "About ₹150cr of new Rajahmundry wells done by March 2027",
+     "text": "Rajahmundry output at target levels",
      "milestones": [
       "deep-industries-kandla-chemicals-m1"
-     ]
+     ],
+     "sub": "Kandla: some contribution \"probably in Q4\""
     },
     {
      "when": "Q1 FY28",
@@ -10288,12 +10301,12 @@
      "milestones": [
       "deep-industries-rajahmundry-wells-m1"
      ],
-     "sub": "Q1 FY27 call: new wells contribute in Q4 FY27 or Q1 FY28. The same call's opening remarks said 'by October 2026'; in May the delay was 'one or two quarters'"
+     "sub": "Q1 FY27 call had said new wells contribute in Q4 FY27 or Q1 FY28; the Q2 call says extra output from Q3 FY27"
     },
     {
      "when": "FY28",
      "tone": "later",
-     "text": "Field revenue above ₹150cr (management target), at about 2.5–3 lakh cubic metres a day"
+     "text": "Field revenue about ₹150cr (management), at about 2.5–3 lakh cubic metres a day"
     }
    ],
    "notes": [
@@ -10302,7 +10315,7 @@
     "Won a ₹88.15cr, three-year ONGC gas compression contract at Balol, Mehsana (8 Sep 2026)",
     "The Q1 FY27 call copy is AI-made and unclear on the second offshore asset: its opening remarks say two DP2 barges, its Q&A says a barge and an anchor-handling tug; kept as two barges until an official transcript settles it"
    ],
-   "source": "Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026), ONGC order 8 Sep 2026 (NSE) and sector note"
+   "source": "Q2 FY27 call (4 Nov 2026), Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026), ONGC order 8 Sep 2026 (NSE) and sector note"
   },
   {
    "company": "Deepak Fert & Petro",
@@ -43124,54 +43137,56 @@
   },
   {
    "company": "Arisinfra Solutions",
-   "fingerprint": "ff654d033357ab75",
-   "checkedOn": "2026-11-07",
+   "fingerprint": "462688f7d91cf465",
+   "checkedOn": "2026-12-02",
    "lines": {
-    "heading": "How full the contract capacity is (Q1 FY27)",
+    "heading": "How full the contract capacity is (Q2 FY27)",
     "items": [
      {
       "name": "Contract manufacturing",
-      "size": "about 9 million t a year (partner plants)",
-      "usedPct": 68,
-      "usedLabel": "65–70% used",
-      "note": "About 8.65 lakh t of materials delivered in Q1 FY27; contract manufacturing was 53% of revenue"
+      "size": "about 11.7 million t a year (23 partner plants)",
+      "usedPct": 44,
+      "usedLabel": "42–45% used",
+      "note": "Q1 FY27: 65–70% of about 9.1 million t; contract manufacturing was 55% of H1 FY27 revenue"
      }
     ]
    },
    "adds": [
     {
-     "heading": "What the new contract capacity adds (over the next two quarters, by Q3 FY27)",
+     "heading": "What the new contract capacity added (by 30 September 2026, ahead of the Q3 FY27 aim)",
      "projectId": "arisinfra-solutions-contract-capacity",
      "bars": [
       {
-       "name": "Stone aggregates and other materials",
-       "sub": "to about 11 million t a year",
-       "base": 9,
-       "add": 2,
-       "baseLabel": "today about 9 million t",
-       "addLabel": "+2–3 million t",
-       "right": "about +22–33%"
+       "name": "Aggregates, ready-mix concrete and asphalt",
+       "sub": "to about 11.7 million t a year",
+       "base": 9.1,
+       "add": 2.6,
+       "baseLabel": "March 2026: 9.1 million t",
+       "addLabel": "+2.6 million t",
+       "right": "about +29%"
       }
      ],
      "notes": [
-      "Southern Tamil Nadu, mostly stone aggregates; done by reusing the deposits already paid to partner plants, with no capex"
+      "Mostly about eight new ready-mix concrete and asphalt plants, which run lower tonnage but carry more value per tonne; the Q1 call had planned 2–3 million t of aggregates in southern Tamil Nadu",
+      "No capex; long-term vendor deposits fell by ₹13cr while capacity grew"
      ]
     }
    ],
    "timeline": [
     {
-     "when": "Q3 FY27",
-     "tone": "next",
+     "when": "Q2 FY27",
+     "tone": "done",
+     "text": "Partner capacity reached about 11.7 million t a year",
      "milestones": [
       "arisinfra-solutions-contract-capacity-m1"
      ]
     }
    ],
    "notes": [
-    "Owns no plants: B2B material supply through 2,200-plus vendors, contract manufacturing with partner plants in Tamil Nadu and Maharashtra, and a developer-services (DaaS) arm",
-    "DaaS portfolio over ₹2,750cr of project value after the ₹250cr Transcon mandate (27 Oct 2026)"
+    "Owns no plants: B2B material supply through 2,300-plus vendors, contract manufacturing with 11 partners in four markets, and a developer-services (DaaS) arm",
+    "DaaS portfolio over ₹2,750cr of project value across 15 projects (Q2 FY27 call)"
    ],
-   "source": "Q1 FY27 call (Aug 2026) and NSE filing (27 Oct 2026)"
+   "source": "Q2 FY27 call (4 Nov 2026), Q1 FY27 call (Aug 2026) and NSE filing (27 Oct 2026)"
   },
   {
    "company": "Behari Lal Engineering",
@@ -46372,16 +46387,23 @@
   },
   {
    "company": "Prasol Chemicals",
-   "fingerprint": "55933dd79cf674b3",
-   "checkedOn": "2026-11-07",
+   "fingerprint": "7956adaa10023cd0",
+   "checkedOn": "2026-12-02",
    "lines": {
-    "heading": "How full each plant is (Q1 FY27)",
+    "heading": "How full the plants are (Q2 FY27)",
     "items": [
+     {
+      "name": "Both plants",
+      "size": "about 98,000 t a year",
+      "usedPct": 70,
+      "usedLabel": "about 65–75% used",
+      "note": "Q2 FY27, both plants together"
+     },
      {
       "name": "Mahad",
       "size": "about 19,900 t a year",
       "usedPct": 60,
-      "usedLabel": "60%-plus used",
+      "usedLabel": "60%-plus used (Q1 FY27)",
       "marker": {
        "pct": 70,
        "label": "70%-plus by March 2027"
@@ -46392,7 +46414,7 @@
    },
    "adds": [
     {
-     "heading": "What Phase 1 adds (step by step over two years from September 2026)",
+     "heading": "What Phase 1 adds (in steps: first 25–30% of products by June–July 2027, the rest over two years)",
      "projectId": "prasol-chemicals-phase1",
      "bars": [
       {
@@ -46407,7 +46429,8 @@
      ],
      "notes": [
       "10–14 existing products at Khopoli and Mahad; lubricant additives up 50%-plus by debottlenecking (new agitator designs), results expected within two to three months of September 2026",
-      "About ₹500–550cr of revenue at peak use; the company starts a new stream once a plant reaches 75–85% use"
+      "About ₹500–550cr of revenue at peak use; the company starts a new stream once a plant reaches 75–85% use",
+      "Management changed this on 2 Dec 2026 (Q2 FY27 call): first products now in commercial production around June–July 2027, after mechanical completion by March; the Q1 call had said before March 2027"
      ]
     }
    ],
@@ -46416,21 +46439,22 @@
     "items": [
      {
       "name": "Phase 1: existing products",
-      "sub": "₹50–60cr of it land and infrastructure; internal money and possibly some debt",
-      "right": "₹250–300cr",
+      "sub": "₹50–60cr of it land and infrastructure; internal money and possibly some debt; ₹75–100cr more before March 2027",
+      "right": "₹75cr spent of ₹250–300cr",
       "status": "building",
-      "projectId": "prasol-chemicals-phase1"
+      "projectId": "prasol-chemicals-phase1",
+      "spent": 75
      },
      {
       "name": "Antibacterial-ingredient plant",
-      "sub": "part of the new-product push; cost not given",
+      "sub": "part of the new-product push; cost not given. New process needs 3–6 months of customer requalification (changed 2 Dec 2026; Q1 call said 60–90 days of trials)",
       "right": "cost not given",
       "status": "building",
       "projectId": "prasol-chemicals-antibacterial"
      },
      {
       "name": "Phase 2: new R&D products",
-      "sub": "environmental clearance takes 9–12 months",
+      "sub": "mining chemicals, lubricants and pharma; 1.5–2.5 years to build because of approvals",
       "right": "₹250–300cr",
       "status": "study",
       "projectId": "prasol-chemicals-phase2"
@@ -46450,13 +46474,20 @@
      "milestones": [
       "prasol-chemicals-phase1-m1"
      ],
-     "sub": "Antibacterial plant mechanical completion around January 2027"
+     "sub": "Antibacterial plant mechanical completion around January 2027; first Phase 1 products mechanically complete by March"
     },
     {
      "when": "Q1 FY28",
      "tone": "next",
      "milestones": [
       "prasol-chemicals-antibacterial-m1"
+     ]
+    },
+    {
+     "when": "Q2 FY28",
+     "tone": "next",
+     "milestones": [
+      "prasol-chemicals-phase1-m3"
      ]
     },
     {
@@ -46470,7 +46501,7 @@
      "when": "Later",
      "tone": "maybe",
      "text": "Phase 2 plants for new products",
-     "sub": "Still at product selection, site preparation and approvals"
+     "sub": "Detailed engineering partly done; 1.5–2.5 years including approvals"
     }
    ],
    "notes": [
@@ -46478,7 +46509,7 @@
     "More than ₹25cr on floating-roof acetone storage on new land at Khopoli over the next year",
     "Spare land: about 10–12 acres at Khopoli and 20 acres at Mahad; target ₹2,800–3,000cr of revenue in five years"
    ],
-   "source": "Q1 FY27 call (Sep 2026) and sector note"
+   "source": "Q2 FY27 call (3 Nov 2026), Q1 FY27 call (Sep 2026) and sector note"
   },
   {
    "company": "Regaal Resources",

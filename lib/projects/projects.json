@@ -9979,12 +9979,12 @@
    "sector": "Oil",
    "name": "New wells at the ONGC Rajahmundry field",
    "what": "New wells under its ₹1,402cr, 15-year ONGC production-enhancement contract, after the Mori-5 well was shut by a gas leak and fire in January 2026; output to rise from about 1.44 to 2.5–3 lakh cubic metres a day",
-   "cost": "about ₹150cr by March 2027",
+   "cost": "about ₹150cr over the 12 months from November 2026 (may spill into FY28)",
    "expectedStart": "Q4 FY27",
    "adds": "more than ₹150cr of revenue from the field in FY28 (management target)",
    "status": "building",
-   "source": "Q1 FY27 call, per the note: new wells to contribute in Q4 FY27 or Q1 FY28; the opening remarks said 'by October 2026', and in May the delay was 'one or two quarters'",
-   "updatedOn": "2026-09-29",
+   "source": "Q2 FY27 call (4 Nov 2026): rig deployed, workovers resumed, new wells to be drilled soon; extra output from Q3 FY27, ramping from November to target levels by Q4; ₹50–60cr of revenue in H2 FY27 and about ₹150cr in FY28. The Mori-5 incident delayed the plan by five to six months",
+   "updatedOn": "2026-12-02",
    "capacityAdd": "Field output from about 1.44 to 2.5–3 lakh cubic metres a day (+75–110%)"
   },
   {
@@ -9992,12 +9992,12 @@
    "company": "Deep Industries",
    "sector": "Oil",
    "name": "New rigs and gas-processing units",
-   "what": "More workover and drilling rigs (possibly 2,000 HP) and gas-processing units, bought only against won contracts; all 20 rigs are already fully used",
-   "cost": "about ₹150cr in FY27 (total FY27 capex ₹250–300cr)",
+   "what": "More workover and drilling rigs, compressors and gas-processing units, bought only against won contracts (all 20 rigs are fully used), and a further vessel for Dolphin Offshore (asset identified, waiting for a contract); bigger 2,000 HP-plus rigs need a qualified overseas partner in a joint venture",
+   "cost": "about ₹150cr for rigs and compressors, against won contracts (some spent in H1 FY27), plus ₹100–200cr for a Dolphin Offshore vessel once a contract is won",
    "adds": "returns above 20% (management); growth in FY28 as the fleet grows",
    "status": "planned",
-   "source": "Q1 FY27 call and Q4 FY26 call (May 2026); depends on pending bids",
-   "updatedOn": "2026-09-29"
+   "source": "Q2 FY27 call (4 Nov 2026); Q1 FY27 call and Q4 FY26 call (May 2026); depends on pending bids",
+   "updatedOn": "2026-12-02"
   },
   {
    "id": "deep-industries-kandla-chemicals",
@@ -10007,8 +10007,8 @@
    "what": "Reviving the hydrocarbon-fluids plant bought under insolvency in March 2025, to make its own chemicals",
    "adds": "better operating margin; little separate revenue",
    "status": "building",
-   "source": "Q1 FY27 call",
-   "updatedOn": "2026-09-29"
+   "source": "Q2 FY27 call (4 Nov 2026): revival of the production facility started; some contribution \"probably in Q4\"",
+   "updatedOn": "2026-12-02"
   },
   {
    "id": "gulf-oil-lubricant-silvassa-chennai",
@@ -13113,8 +13113,8 @@
    "expectedStart": "Q4 FY27",
    "adds": "Operating capacity from 3.1 GW to at least 4.6 GW by 1 April 2027; EBITDA of at least ₹3,000cr in FY28 against ₹1,290cr in FY26",
    "status": "building",
-   "source": "Q1 FY27 call (Aug 2026); 403 MW commissioned in Q1",
-   "updatedOn": "2026-09-29",
+   "source": "Q2 FY27 call (4 Nov 2026) and presentation: 550 MW commissioned in H1 FY27 (403 MW in Q1, about 150 MW in Q2), 3,638 MW running at 30 September; at least 1.5 GW in FY27 reiterated; 2.6 GW contracted and under construction. Koppal: first grid bay (about 220 MW) in Oct–Dec 2026, second (300 MW) likely January 2027",
+   "updatedOn": "2026-12-02",
    "capacityAdd": "+at least 1.5 GW of power-sales plants (3.1 to 4.6 GW by 1 Apr 2027, about +48%)"
   },
   {
@@ -13122,11 +13122,11 @@
    "company": "Clean Max Env. Energ",
    "sector": "Solar PV Cells EPC",
    "name": "First battery-storage project",
-   "what": "First battery project approved in Rajasthan to store daytime power for the evening; three clients have signed initial agreements",
+   "what": "Battery storage added to solar and wind farms for customers connected to state grids: a first project approved in Rajasthan, and a farm with some storage being built, with more contracts in states such as Maharashtra; too small to report separately yet",
    "adds": "Management expects about ₹3.5 a unit or more for storage as a service (about 2 hours of storage)",
-   "status": "planned",
-   "source": "Q1 FY27 call (Aug 2026); sector note",
-   "updatedOn": "2026-10-23"
+   "status": "building",
+   "source": "Q2 FY27 call (4 Nov 2026): \"we are building a farm with ... some amounts of storage\"; Q1 FY27 call (Aug 2026)",
+   "updatedOn": "2026-12-02"
   },
   {
    "id": "waaree-renewables-aps",
@@ -14524,9 +14524,9 @@
    "cost": "no new capex or deposits",
    "expectedStart": "Q3 FY27",
    "capacityAdd": "+2–3 million t a year, from about 9 million to about 11 million (about +22–33%)",
-   "status": "planned",
-   "source": "Q1 FY27 call (Aug 2026): to be added this year, in the next two quarters",
-   "updatedOn": "2026-11-07"
+   "status": "started",
+   "source": "Q2 FY27 call (4 Nov 2026): reserved partner capacity rose from 9.1 to about 11.7 million t a year by 30 September, mostly about eight new ready-mix concrete and asphalt plants (lower tonnage, higher value per tonne), while long-term vendor deposits fell by ₹13cr; 42–45% of the new total used. Q1 FY27 call (Aug 2026) had planned 2–3 million t of aggregates in southern Tamil Nadu over two quarters",
+   "updatedOn": "2026-12-02"
   },
   {
    "id": "behari-lal-engineering-unit3",
@@ -15753,8 +15753,14 @@
    "adds": "About ₹500–550cr of revenue at peak use",
    "capacityAdd": "+about 60,000 t a year (about 98,000 t to about 150,000–160,000 t)",
    "status": "building",
-   "source": "Q1 FY27 call (Sep 2026): land bought, advances paid and detailed engineering done; to be completed over the next two years; first products before March 2027",
-   "updatedOn": "2026-11-07"
+   "source": "Q2 FY27 call (3 Nov 2026): ₹75cr spent in H1 FY27 and ₹75–100cr more before March 2027; first 25–30% of products mechanically complete by March 2027 and in commercial production by June–July 2027, another 25–30% in H2 FY28",
+   "updatedOn": "2026-12-02",
+   "revisions": [
+    {
+     "on": "2026-12-02",
+     "text": "Q2 FY27 call: first products now in commercial production around June–July 2027 (mechanical completion by March, then about three months of sample approval); the Q1 call had said first products before March 2027"
+    }
+   ]
   },
   {
    "id": "prasol-chemicals-antibacterial",
@@ -15765,8 +15771,14 @@
    "expectedStart": "Q1 FY28",
    "adds": "More than 100 t a month to start",
    "status": "building",
-   "source": "Q1 FY27 call (Sep 2026): mechanical completion by about January 2027, then 60–90 days of trial runs",
-   "updatedOn": "2026-11-07"
+   "source": "Q2 FY27 call (3 Nov 2026): a brand-new plant with a new process, so the customer must requalify it, which takes 3–6 months; trials so far are fine. Q1 FY27 call: mechanical completion by about January 2027",
+   "updatedOn": "2026-12-02",
+   "revisions": [
+    {
+     "on": "2026-12-02",
+     "text": "Q2 FY27 call: requalification of the new process takes 3–6 months once the plant is ready (the Q1 call said 60–90 days of trials)"
+    }
+   ]
   },
   {
    "id": "prasol-chemicals-phase2",

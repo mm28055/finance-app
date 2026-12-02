@@ -5863,7 +5863,8 @@
     "sector": "Chemicals",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-02: Q2 call read: revenue ₹413cr (+39%, mostly price), margin 14% without stock gains, FY27 guide kept; working capital 76 days and negative H1 operating cash; first Phase 1 products slip to June–July 2027 (revision and new milestone, picture redrawn); stays follow."
   },
   {
     "company": "Apollo Tyres",
@@ -5878,7 +5879,8 @@
     "sector": "Solar PV Cells EPC",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-02: Q2 call read: operating profit +56% to ₹524cr, both targets kept, but only ~150 MW added in Q2 (550 MW in H1); net debt ₹13,838cr; CRISIL AA; Bikaner curtailment down to 26%; projects, capacity and picture updated; stays follow."
   },
   {
     "company": "Updater Services",
@@ -5913,14 +5915,16 @@
     "sector": "Oil",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-02: Q2 call read: revenue +34%, standalone +19% (checkpoint met), revenue guide raised to 30–35%, profit ₹350–370cr FY27 / ₹470–500cr FY28 (revisions); margin 36%; field output from Q3; nothing said on the Prabha loan; stays follow."
   },
   {
     "company": "Arisinfra Solutions",
     "sector": "Platform Cos",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-02: Q2 call read: revenue +28% (slower than the 35–40% guide), margin 11.6%, guide raised to 11.5–12% (new checkpoint), working capital 54 days, partner capacity 11.7 Mt (milestone met, picture redrawn), DaaS ₹2,750cr+; stays follow."
   },
   {
     "company": "Rolex Rings",
@@ -6648,7 +6652,8 @@
     "sector": "Platform Cos",
     "subject": "Checkpoint met: aris-q2fy27-2",
     "why": "Operating (EBITDA) margin of at least 10.5% in Q2 FY27, the 'new baseline' of 10.5–11% management said should hold for the next few quarters (the company's margin excludes other income, the same basis as Screener's) — actual 11.7% (met). The richer mix of contract manufacturing and DaaS fees is holding Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-02: Margin 11.6–11.7% in Q2 against a 10.5% bar; outcome \"Stays follow\" recorded and noted in the verdict."
   },
   {
     "company": "Milky Mist Dairy",
