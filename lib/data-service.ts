@@ -1,4 +1,6 @@
 import { prisma } from '@/lib/prisma';
+import { unstable_cache } from 'next/cache';
+import { gzipSync, gunzipSync } from 'zlib';
 import { getCompanyFilings, getCompanyFilingHeadlines } from './filings/server';
 import { getCompanyNews, getCompanyNewsFlag } from './news/server';
 import { getCompanyEventChips } from './events/server';
@@ -82,7 +84,86 @@ function priceToSales(marketCap: any, ttmSales: any): number | undefined {
 }
 
 /**
- * Lightweight dashboard query used by the homepage.
+ * The database's change counter (scripts/install-dashboard-version.ts): Postgres moves it on
+ * every write to the tables the homepage reads. null when it can't be read (not installed yet).
+ */
+async function dashboardDataVersion(): Promise<string | null> {
+    try {
+        const [r] = await prisma.$queryRaw<{ v: string }[]>`SELECT last_value::text || is_called::text AS v FROM public.dashboard_data_version`;
+        return r.v;
+    } catch {
+        return null;
+    }
+}
+
+// A release can change how the rows are built, so each release starts its own copies.
+const RELEASE = process.env.NOTES_VERSION || 'local';
+
+/**
+ * Homepage data, read from the database only when something in it has changed.
+ *
+ * Every open of the homepage used to read all ~760 companies (about 5–10 MB of
+ * database egress each time) and was the biggest use of the free plan's 5 GB a
+ * month (4 Dec 2026). The rows are now kept in Next's data cache under the
+ * change counter: opens in between reuse the saved copy, and the first open
+ * after any write (nightly jobs, a tag or buy-price edit) reads afresh. The copy
+ * is stored gzipped because the cache refuses items over 2 MB (it is ~1.4 MB raw).
+ * The parts that come from files in the release (filings, news, events, shifts)
+ * and the portfolio section are added per request in getDashboardDataLight.
+ */
+async function dashboardRows(): Promise<SectorData[]> {
+    const version = await dashboardDataVersion();
+    if (version === null) return loadDashboardRows();
+    try {
+        const packed = await unstable_cache(
+            async (_version: string) => gzipSync(JSON.stringify(await loadDashboardRows())).toString('base64'),
+            ['dashboard-rows', RELEASE],
+            { revalidate: 86400 }
+        )(version);
+        return JSON.parse(gunzipSync(Buffer.from(packed, 'base64')).toString('utf8'));
+    } catch (e) {
+        // Outside a Next request (a script) there is no data cache: read directly.
+        if (!String(e).includes('incrementalCache')) console.error('Dashboard cache unavailable', e);
+        return loadDashboardRows();
+    }
+}
+
+/**
+ * Lightweight dashboard data used by the homepage. Database rows come from
+ * dashboardRows (saved copy while nothing has changed); the file-based chips and
+ * the portfolio section are added here on every request.
+ */
+export async function getDashboardDataLight(): Promise<SectorData[]> {
+    const sectors = await dashboardRows();
+    for (const s of sectors) {
+        for (const c of s.companies) {
+            const h = getCompanyFilingHeadlines(c.name);
+            c.filingHeadlines = h.length ? h : undefined;
+            c.newsFlag = getCompanyNewsFlag(c.name);
+            c.events = getCompanyEventChips(c.name);
+            c.shiftChip = shiftChipFor(c.name);
+        }
+    }
+
+    // Held companies again, as the same objects rather than copies, in a
+    // section of their own at the bottom.
+    const held = sectors
+        .flatMap(s => s.companies)
+        .filter(c => c.inPortfolio)
+        .sort((a, b) => (b.marketCap || 0) - (a.marketCap || 0));
+    if (held.length > 0) {
+        sectors.push({
+            sector: PORTFOLIO_SECTOR,
+            stats: { companies: held.length, avgGrowth: "+0%", sentiment: 0 },
+            companies: held
+        });
+    }
+
+    return sectors;
+}
+
+/**
+ * The homepage's database read.
  *
  * IMPORTANT: This intentionally does NOT fetch Transcripts (rawText is huge)
  * and does NOT fetch Analysis text blobs (summary, keyHighlights,
@@ -92,8 +173,9 @@ function priceToSales(marketCap: any, ttmSales: any): number | undefined {
  * SectorSnapshot aggregates keep working.
  *
  * Full per-company detail is loaded on-demand via getCompanyDetail(id).
+ * Returns plain data only (it is saved as JSON): no file-based chips, no portfolio section.
  */
-export async function getDashboardDataLight(): Promise<SectorData[]> {
+async function loadDashboardRows(): Promise<SectorData[]> {
     const companies = await prisma.company.findMany({
         where: { isVisible: true },
         select: {
@@ -259,10 +341,7 @@ export async function getDashboardDataLight(): Promise<SectorData[]> {
             // user expands a company row. `history` is included but only with
             // the bare {quarter, pdfUrl} needed to render the PDF icons.
             history: lightHistory.length > 0 ? lightHistory : undefined,
-            filingHeadlines: (() => { const h = getCompanyFilingHeadlines(co.name); return h.length ? h : undefined; })(),
-            newsFlag: getCompanyNewsFlag(co.name),
-            events: getCompanyEventChips(co.name),
-            shiftChip: shiftChipFor(co.name),
+            // filingHeadlines, newsFlag, events, shiftChip: added per request in getDashboardDataLight.
             marketCap: co.marketCap ? Number(co.marketCap) : undefined,
             currentPrice: co.currentPrice ? Number(co.currentPrice) : undefined,
             bookValue: co.bookValue ? Number(co.bookValue) : undefined,
@@ -301,21 +380,6 @@ export async function getDashboardDataLight(): Promise<SectorData[]> {
         sector.companies.sort((a, b) => (b.marketCap || 0) - (a.marketCap || 0));
     });
     sectors.sort((a, b) => a.sector.localeCompare(b.sector));
-
-    // Held companies again, as the same objects rather than copies, in a
-    // section of their own at the bottom.
-    const held = sectors
-        .flatMap(s => s.companies)
-        .filter(c => c.inPortfolio)
-        .sort((a, b) => (b.marketCap || 0) - (a.marketCap || 0));
-    if (held.length > 0) {
-        sectors.push({
-            sector: PORTFOLIO_SECTOR,
-            stats: { companies: held.length, avgGrowth: "+0%", sentiment: 0 },
-            companies: held
-        });
-    }
-
     return sectors;
 }
 
