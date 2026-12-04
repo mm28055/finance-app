@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-04",
  "checkpoints": [
   {
    "id": "krishna-defence-and-allied-industries-q3fy27-1",
@@ -5377,7 +5377,10 @@
    "target": 150,
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "partly",
+   "actual": "₹145cr",
+   "resolvedOn": "2026-12-04",
+   "resolvedBy": "auto"
   },
   {
    "id": "premier-explosives-q2fy27-2",
@@ -5389,7 +5392,10 @@
    "target": 15,
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "missed",
+   "actual": "11.7%",
+   "resolvedOn": "2026-12-04",
+   "resolvedBy": "auto"
   },
   {
    "id": "premier-explosives-q4fy27-1",
@@ -11362,7 +11368,10 @@
    "target": 9.8,
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "met",
+   "actual": "13.2%",
+   "resolvedOn": "2026-12-04",
+   "resolvedBy": "auto"
   },
   {
    "id": "venkys-india-q2fy27-1",
@@ -17425,7 +17434,10 @@
    "target": 30,
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "missed",
+   "actual": "₹23cr",
+   "resolvedOn": "2026-12-04",
+   "resolvedBy": "auto"
   },
   {
    "id": "shree-ganesh-remed-q3fy27-1",
@@ -37885,7 +37897,10 @@
    "ifMet": "Operating leverage is covering the rupee and input-cost hit",
    "ifMissed": "Input costs are eating into the margin faster than guided",
    "createdOn": "2026-10-21",
-   "status": "pending"
+   "status": "met",
+   "actual": "30.5%",
+   "resolvedOn": "2026-12-04",
+   "resolvedBy": "auto"
   },
   {
    "id": "mpimanipal-q4fy27-1",
