@@ -10511,5 +10511,47 @@
     "subject": "Waiting: scheme rules for the ₹11,000cr construction-equipment incentive",
     "why": "News of 26 Nov 2026: the Union Cabinet approved an ₹11,000cr scheme paying 8–13% sales-linked incentives to makers of construction equipment in India. Cranes and construction equipment are over 90% of Action Construction Equipment's revenue (TIL, a pass, also qualifies). Whether this moves the case depends on the rules: incremental sales over a base year or all sales, caps per company, local-content and investment conditions, and the years it runs. Each run, look for the notified scheme guidelines (Ministry of Heavy Industries) or the company's own statement; once out, work them into ACE's section and card (and TIL's card), add a checkpoint if it creates a testable expectation, and reconsider the call. 29 Nov 2026: only the Cabinet approval is reported; left open. 2 Dec 2026: no new filings or news since 28 November (GitHub billing lock); left open.",
     "addedOn": "2026-11-29"
+  },
+  {
+    "company": "HEG",
+    "sector": "Elect and Refrac",
+    "exDate": "07-Sep-2026",
+    "subject": "Demerger",
+    "why": "Possible spun-off company now listed — consider adding it (not added automatically)",
+    "candidate": {
+      "symbol": "HEGRAPHITE",
+      "name": "HEG Limited",
+      "isin": "INE0Y9J01020",
+      "listedOn": "2026-11-27"
+    },
+    "addedOn": "2026-12-04"
+  },
+  {
+    "company": "Shadowfax Tech.",
+    "sector": "Logistics",
+    "subject": "Call drift: follow → Fits",
+    "why": "Call is follow; the price check has moved from full to fits since the note — a possible upgrade to own. Revisit the call.",
+    "addedOn": "2026-12-04"
+  },
+  {
+    "company": "ZF Comm Vehic Contr",
+    "sector": "Auto Related",
+    "subject": "New results call: Q2 FY27",
+    "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
+    "addedOn": "2026-12-04"
+  },
+  {
+    "company": "Freshara Agro",
+    "sector": "Food Products",
+    "subject": "New results call: Q2 FY27",
+    "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
+    "addedOn": "2026-12-04"
+  },
+  {
+    "company": "Kalpataru Proj.",
+    "sector": "Construction - Power",
+    "subject": "New results call: Q2 FY27",
+    "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
+    "addedOn": "2026-12-04"
   }
 ]

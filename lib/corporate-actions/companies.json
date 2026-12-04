@@ -1,22 +1,22 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-12-04",
  "companies": [
   {
    "name": "Aartech Solonics",
    "sector": "Aerospace defence",
    "ticker": "AARTECH",
    "isin": "INE01C001026",
-   "price": 41.48,
-   "marketCap": 131.78,
-   "peRatio": 30.75
+   "price": 42.89,
+   "marketCap": 136.26,
+   "peRatio": 31.86
   },
   {
    "name": "Aequs",
    "sector": "Aerospace defence",
    "ticker": "AEQUS",
    "isin": "INE947N01017",
-   "price": 222.65,
-   "marketCap": 14932.37,
+   "price": 244.43,
+   "marketCap": 16393.08,
    "peRatio": null
   },
   {
@@ -24,584 +24,584 @@
    "sector": "Aerospace defence",
    "ticker": "Apollo Micro Systems",
    "isin": "INE713T01028",
-   "price": 435.5,
-   "marketCap": 16183.16,
-   "peRatio": 117.2
+   "price": 454.8,
+   "marketCap": 16900.35,
+   "peRatio": 122.39
   },
   {
    "name": "Apsis Aerocom",
    "sector": "Aerospace defence",
    "ticker": "APSISAERO",
    "isin": "INE1OOJ01011",
-   "price": 507.75,
-   "marketCap": 611.94,
-   "peRatio": 74.52
+   "price": 456.65,
+   "marketCap": 550.35,
+   "peRatio": 67.02
   },
   {
    "name": "Astra Microwave Products",
    "sector": "Aerospace defence",
    "ticker": "ASTRAMICRO",
    "isin": "INE386C01029",
-   "price": 1666.9,
-   "marketCap": 15826.38,
-   "peRatio": 73.2
+   "price": 1748.3,
+   "marketCap": 16599.24,
+   "peRatio": 76.77
   },
   {
    "name": "Avantel",
    "sector": "Aerospace defence",
    "ticker": "AVANTEL",
    "isin": "INE005B01027",
-   "price": 152.54,
-   "marketCap": 4054.15,
-   "peRatio": 205.47
+   "price": 160.37,
+   "marketCap": 4262.25,
+   "peRatio": 216.02
   },
   {
    "name": "AXISCADES Technologies",
    "sector": "Aerospace defence",
    "ticker": "AXISCADES",
    "isin": "INE555B01013",
-   "price": 1899,
-   "marketCap": 8077.11,
-   "peRatio": 1965.89
+   "price": 1924.6,
+   "marketCap": 8186,
+   "peRatio": 1992.31
   },
   {
    "name": "Azad Engineering",
    "sector": "Aerospace defence",
    "ticker": "Azad Engineering",
    "isin": "INE02IJ01035",
-   "price": 2405.6,
-   "marketCap": 15535.78,
-   "peRatio": 112.85
+   "price": 2590.9,
+   "marketCap": 16732.48,
+   "peRatio": 121.78
   },
   {
    "name": "Data Patterns (India)",
    "sector": "Aerospace defence",
    "ticker": "DATAPATTNS",
    "isin": "INE0IX101010",
-   "price": 4336.9,
-   "marketCap": 24279.69,
-   "peRatio": 99.84
+   "price": 4425,
+   "marketCap": 24772.91,
+   "peRatio": 101.87
   },
   {
    "name": "Digilogic Systems",
    "sector": "Aerospace defence",
    "ticker": "DIGILOGIC",
    "isin": "INE1OOT01028",
-   "price": 178,
-   "marketCap": 516,
-   "peRatio": 38.6
+   "price": 184,
+   "marketCap": 533,
+   "peRatio": 39.8
   },
   {
    "name": "ideaForge Technology",
    "sector": "Aerospace defence",
    "ticker": "IDEAFORGE",
    "isin": "INE349Y01013",
-   "price": 789.2,
-   "marketCap": 3923,
-   "peRatio": 130.66
+   "price": 880.15,
+   "marketCap": 4375.09,
+   "peRatio": 145.74
   },
   {
    "name": "Krishna Defence & Allied Industries",
    "sector": "Aerospace defence",
    "ticker": "KRISHNADEF",
    "isin": "INE0J5601015",
-   "price": 1284.6,
-   "marketCap": 1920.19,
-   "peRatio": 38.58
+   "price": 1432.2,
+   "marketCap": 2140.82,
+   "peRatio": 43.04
   },
   {
    "name": "Mishra Dhatu Nigam (MIDHANI)",
    "sector": "Aerospace defence",
    "ticker": "MIDHANI",
    "isin": "INE099Z01011",
-   "price": 376.85,
-   "marketCap": 7059.91,
-   "peRatio": 47.14
+   "price": 394.3,
+   "marketCap": 7386.82,
+   "peRatio": 49.32
   },
   {
    "name": "MTAR Technologies",
    "sector": "Aerospace defence",
    "ticker": "MTAR Technologies",
    "isin": "INE864I01014",
-   "price": 5800.5,
-   "marketCap": 17842.1,
-   "peRatio": 92.76
+   "price": 7026,
+   "marketCap": 21611.69,
+   "peRatio": 112.36
   },
   {
    "name": "Raymond",
    "sector": "Aerospace defence",
    "ticker": "Raymond",
    "isin": "INE301A01014",
-   "price": 1278.6,
-   "marketCap": 8512.12,
-   "peRatio": 159.83
+   "price": 1313.9,
+   "marketCap": 8747.12,
+   "peRatio": 164.24
   },
   {
    "name": "Rossell Techsys",
    "sector": "Aerospace defence",
    "ticker": "Rossell Techsys",
    "isin": "INE0OJW01016",
-   "price": 1468.8,
-   "marketCap": 5536.86,
-   "peRatio": 181.46
+   "price": 1556.9,
+   "marketCap": 6269.54,
+   "peRatio": 205.47
   },
   {
    "name": "Sansera Engineering",
    "sector": "Aerospace defence",
    "ticker": "Sansera Engineering",
    "isin": "INE953O01021",
-   "price": 4742.2,
-   "marketCap": 29593.02,
-   "peRatio": 72.35
+   "price": 5078.3,
+   "marketCap": 31690.4,
+   "peRatio": 77.48
   },
   {
    "name": "Sigma Advanced Systems",
    "sector": "Aerospace defence",
    "ticker": "SIGMAADV",
    "isin": "INE933B01012",
-   "price": 928.5,
-   "marketCap": 17594.72,
-   "peRatio": 85.7
+   "price": 1010.35,
+   "marketCap": 19145.75,
+   "peRatio": 93.25
   },
   {
    "name": "Tonbo Imaging",
    "sector": "Aerospace defence",
    "ticker": "TONBO",
    "isin": "INE0LDG01026",
-   "price": 1353.8,
-   "marketCap": 7754.85,
-   "peRatio": 92.22
+   "price": 1504.8,
+   "marketCap": 8619.81,
+   "peRatio": 102.51
   },
   {
    "name": "Unimech Aerospace",
    "sector": "Aerospace defence",
    "ticker": "Unimech Aerospace",
    "isin": "INE0U3I01011",
-   "price": 1848.9,
-   "marketCap": 9411.27,
-   "peRatio": 106.69
+   "price": 1912.8,
+   "marketCap": 9736.53,
+   "peRatio": 110.38
   },
   {
    "name": "Zen Technologies",
    "sector": "Aerospace defence",
    "ticker": "Zen Technologies",
    "isin": "INE251B01027",
-   "price": 1793.2,
-   "marketCap": 16190.87,
-   "peRatio": 76.23
+   "price": 1982.8,
+   "marketCap": 17902.77,
+   "peRatio": 84.29
   },
   {
    "name": "Chambal Fert & Chem",
    "sector": "Agrochemical & Fertilizers",
    "ticker": "Chambal Fert & Chem",
    "isin": "INE085A01013",
-   "price": 374.25,
-   "marketCap": 14994.41,
-   "peRatio": 7.82
+   "price": 355.75,
+   "marketCap": 14253.21,
+   "peRatio": 7.47
   },
   {
    "name": "Dhanuka Agritech",
    "sector": "Agrochemical & Fertilizers",
    "ticker": "Dhanuka Agritech",
    "isin": "INE435G01025",
-   "price": 911.95,
-   "marketCap": 4065.32,
-   "peRatio": 13.49
+   "price": 916.6,
+   "marketCap": 4086.05,
+   "peRatio": 13.5
   },
   {
    "name": "Dharmaj Crop Guard",
    "sector": "Agrochemical & Fertilizers",
    "ticker": "Dharmaj Crop Guard",
    "isin": "INE00OQ01016",
-   "price": 238.3,
-   "marketCap": 805.39,
-   "peRatio": 14.42
+   "price": 241.98,
+   "marketCap": 817.83,
+   "peRatio": 14.64
   },
   {
    "name": "GSFC",
    "sector": "Agrochemical & Fertilizers",
    "ticker": "GSFC",
    "isin": "INE026A01025",
-   "price": 138.34,
-   "marketCap": 5512.54,
-   "peRatio": 9.69
+   "price": 135.62,
+   "marketCap": 5404.15,
+   "peRatio": 9.5
   },
   {
    "name": "GSP Crop Science",
    "sector": "Agrochemical & Fertilizers",
    "ticker": "GSPCROP",
    "isin": "INE713R01022",
-   "price": 476.2,
-   "marketCap": 2215.22,
-   "peRatio": 24.66
+   "price": 515.05,
+   "marketCap": 2395.95,
+   "peRatio": 26.66
   },
   {
    "name": "India Pesticides",
    "sector": "Agrochemical & Fertilizers",
    "ticker": "India Pesticides",
    "isin": "INE0D6701023",
-   "price": 116.58,
-   "marketCap": 1342.58,
-   "peRatio": 14.25
+   "price": 115.64,
+   "marketCap": 1331.75,
+   "peRatio": 14.14
   },
   {
    "name": "Insecticides (India)",
    "sector": "Agrochemical & Fertilizers",
    "ticker": "INSECTICID",
    "isin": "INE070I01018",
-   "price": 566.65,
-   "marketCap": 1648.83,
-   "peRatio": 13.51
+   "price": 553.3,
+   "marketCap": 1609.98,
+   "peRatio": 13.19
   },
   {
    "name": "Krishana Phoschem",
    "sector": "Agrochemical & Fertilizers",
    "ticker": "KRISHANA",
    "isin": "INE506W01020",
-   "price": 250.4,
-   "marketCap": 7740.82,
-   "peRatio": 39.4
+   "price": 244.77,
+   "marketCap": 7566.77,
+   "peRatio": 38.51
   },
   {
    "name": "Madhya Bharat Agro Products",
    "sector": "Agrochemical & Fertilizers",
    "ticker": "MBAPL",
    "isin": "INE900L01028",
-   "price": 198.24,
-   "marketCap": 9096.4,
-   "peRatio": 58.77
+   "price": 198,
+   "marketCap": 9085.38,
+   "peRatio": 58.7
   },
   {
    "name": "Meghmani Organics",
    "sector": "Agrochemical & Fertilizers",
    "ticker": "Meghmani Organics",
    "isin": "INE0CT101020",
-   "price": 51.6,
-   "marketCap": 1312.26,
-   "peRatio": 15.21
+   "price": 50.62,
+   "marketCap": 1287.34,
+   "peRatio": 14.92
   },
   {
    "name": "Paradeep Phosphates",
    "sector": "Agrochemical & Fertilizers",
    "ticker": "Paradeep Phosphates",
    "isin": "INE088F01024",
-   "price": 141.5,
-   "marketCap": 14695.06,
-   "peRatio": 16.94
+   "price": 137.77,
+   "marketCap": 14307.69,
+   "peRatio": 16.49
   },
   {
    "name": "Punjab Chem. & Corp",
    "sector": "Agrochemical & Fertilizers",
    "ticker": "Punjab Chem. & Corp",
    "isin": "INE277B01014",
-   "price": 871.15,
-   "marketCap": 1068.22,
-   "peRatio": 17.31
+   "price": 860.25,
+   "marketCap": 1054.85,
+   "peRatio": 17.09
   },
   {
    "name": "Rallis India",
    "sector": "Agrochemical & Fertilizers",
    "ticker": "Rallis India",
    "isin": "INE613A01020",
-   "price": 187.77,
-   "marketCap": 3651.54,
-   "peRatio": 17.77
+   "price": 183.87,
+   "marketCap": 3575.7,
+   "peRatio": 17.38
   },
   {
    "name": "Sharda Cropchem",
    "sector": "Agrochemical & Fertilizers",
    "ticker": "Sharda Cropchem",
    "isin": "INE221J01015",
-   "price": 683.3,
-   "marketCap": 6164.77,
-   "peRatio": 9.58
+   "price": 682.5,
+   "marketCap": 6157.55,
+   "peRatio": 9.6
   },
   {
    "name": "Sumitomo Chemical India",
    "sector": "Agrochemical & Fertilizers",
    "ticker": "SUMICHEM",
    "isin": "INE258G01013",
-   "price": 331.75,
-   "marketCap": 16559.16,
-   "peRatio": 30.09
+   "price": 348.3,
+   "marketCap": 17385.25,
+   "peRatio": 31.59
   },
   {
    "name": "Alicon Castalloy",
    "sector": "Auto Related",
    "ticker": "Alicon Castalloy",
    "isin": "INE062D01024",
-   "price": 1018.15,
-   "marketCap": 1670.97,
-   "peRatio": 40.86
+   "price": 1019.6,
+   "marketCap": 1673.35,
+   "peRatio": 40.94
   },
   {
    "name": "Amara Raja Energy",
    "sector": "Auto Related",
    "ticker": "Amara Raja Energy",
    "isin": "INE885A01032",
-   "price": 728.8,
-   "marketCap": 13338.89,
-   "peRatio": 19.12
+   "price": 725.55,
+   "marketCap": 13279.41,
+   "peRatio": 19
   },
   {
    "name": "ASK Automotive",
    "sector": "Auto Related",
    "ticker": "ASK Automotive",
    "isin": "INE491J01022",
-   "price": 625.55,
-   "marketCap": 12332.26,
-   "peRatio": 36.47
+   "price": 611.4,
+   "marketCap": 12053.3,
+   "peRatio": 35.61
   },
   {
    "name": "Auto.Axle",
    "sector": "Auto Related",
    "ticker": "Auto.Axle",
    "isin": "INE449A01011",
-   "price": 1753.4,
-   "marketCap": 2649.73,
-   "peRatio": 12.78
+   "price": 1762,
+   "marketCap": 2662.73,
+   "peRatio": 12.84
   },
   {
    "name": "Belrise Industries",
    "sector": "Auto Related",
    "ticker": "BELRISE",
    "isin": "INE894V01022",
-   "price": 241.04,
-   "marketCap": 23312.23,
-   "peRatio": 42.83
+   "price": 241.33,
+   "marketCap": 23340.28,
+   "peRatio": 42.91
   },
   {
    "name": "Carraro India",
    "sector": "Auto Related",
    "ticker": "Carraro India",
    "isin": "INE0V7W01012",
-   "price": 492.7,
-   "marketCap": 2801.08,
-   "peRatio": 19.55
+   "price": 519.4,
+   "marketCap": 2952.87,
+   "peRatio": 20.62
   },
   {
    "name": "CIE Automotive",
    "sector": "Auto Related",
    "ticker": "CIEINDIA",
    "isin": "INE536H01010",
-   "price": 373.25,
-   "marketCap": 14159.7,
-   "peRatio": 15.26
+   "price": 401.6,
+   "marketCap": 15235.19,
+   "peRatio": 16.45
   },
   {
    "name": "Craftsman Automation",
    "sector": "Auto Related",
    "ticker": "Craftsman Automation",
    "isin": "INE00LO01017",
-   "price": 12005,
-   "marketCap": 31398.4,
-   "peRatio": 59.22
+   "price": 12368,
+   "marketCap": 32347.8,
+   "peRatio": 60.96
   },
   {
    "name": "Dhoot Transmission",
    "sector": "Auto Related",
    "ticker": "DHOOTTRANS",
    "isin": "INE01NH01023",
-   "price": 1617.7,
-   "marketCap": 33089.74,
-   "peRatio": 74.24
+   "price": 1660.4,
+   "marketCap": 33963.16,
+   "peRatio": 76.2
   },
   {
    "name": "Divgi Torqtransfer",
    "sector": "Auto Related",
    "ticker": "Divgi Torqtransfer",
    "isin": "INE753U01022",
-   "price": 755.65,
-   "marketCap": 2311,
-   "peRatio": 36.96
+   "price": 792.3,
+   "marketCap": 2423.09,
+   "peRatio": 38.79
   },
   {
    "name": "Exide Industries",
    "sector": "Auto Related",
    "ticker": "EXIDEIND",
    "isin": "INE302A01020",
-   "price": 399.1,
-   "marketCap": 33923.5,
-   "peRatio": 32.18
+   "price": 381.95,
+   "marketCap": 32465.75,
+   "peRatio": 30.81
   },
   {
    "name": "Fiem Industries",
    "sector": "Auto Related",
    "ticker": "FIEMIND",
    "isin": "INE737H01014",
-   "price": 2062.6,
-   "marketCap": 5428.69,
-   "peRatio": 19.19
+   "price": 2042,
+   "marketCap": 5374.47,
+   "peRatio": 19.03
   },
   {
    "name": "Gabriel India",
    "sector": "Auto Related",
    "ticker": "Gabriel India",
    "isin": "INE524A01029",
-   "price": 1546.8,
-   "marketCap": 27413.94,
-   "peRatio": 66.13
+   "price": 1430.2,
+   "marketCap": 27407.53,
+   "peRatio": 66.18
   },
   {
    "name": "JTEKT India",
    "sector": "Auto Related",
    "ticker": "JTEKT India",
    "isin": "INE643A01035",
-   "price": 118.89,
-   "marketCap": 3297.97,
-   "peRatio": 43.42
+   "price": 117.42,
+   "marketCap": 3257.19,
+   "peRatio": 42.88
   },
   {
    "name": "Kross",
    "sector": "Auto Related",
    "ticker": "Kross",
    "isin": "INE0O6601022",
-   "price": 273.75,
-   "marketCap": 1765.95,
-   "peRatio": 25.47
+   "price": 275.65,
+   "marketCap": 1778.2,
+   "peRatio": 25.65
   },
   {
    "name": "Lumax Auto Tech",
    "sector": "Auto Related",
    "ticker": "Lumax Auto Tech",
    "isin": "INE872H01027",
-   "price": 2327.8,
-   "marketCap": 15865.75,
-   "peRatio": 42.83
+   "price": 2344.4,
+   "marketCap": 15978.89,
+   "peRatio": 43.14
   },
   {
    "name": "Lumax Industries",
    "sector": "Auto Related",
    "ticker": "Lumax Industries",
    "isin": "INE162B01018",
-   "price": 5550,
-   "marketCap": 5187.99,
-   "peRatio": 23.84
+   "price": 5486.5,
+   "marketCap": 5128.63,
+   "peRatio": 23.57
   },
   {
    "name": "Menon Bearings",
    "sector": "Auto Related",
    "ticker": "Menon Bearings",
    "isin": "INE071D01033",
-   "price": 302.8,
-   "marketCap": 1696.89,
-   "peRatio": 32.74
+   "price": 353.05,
+   "marketCap": 1978.49,
+   "peRatio": 38.17
   },
   {
    "name": "Minda Corp",
    "sector": "Auto Related",
    "ticker": "MINDACORP",
    "isin": "INE842C01021",
-   "price": 711.55,
-   "marketCap": 17011.7,
-   "peRatio": 36.88
+   "price": 712.2,
+   "marketCap": 17027.24,
+   "peRatio": 36.91
   },
   {
    "name": "Motherson Sumi Wirin",
    "sector": "Auto Related",
    "ticker": "Motherson Sumi Wirin",
    "isin": "INE0FS801015",
-   "price": 41.99,
-   "marketCap": 27846.35,
-   "peRatio": 40.64
+   "price": 41.14,
+   "marketCap": 27282.66,
+   "peRatio": 39.82
   },
   {
    "name": "NDR Auto Components",
    "sector": "Auto Related",
    "ticker": "NDR Auto Components",
    "isin": "INE07OG01012",
-   "price": 738.65,
-   "marketCap": 1756.9,
-   "peRatio": 24.93
+   "price": 737.65,
+   "marketCap": 1754.52,
+   "peRatio": 24.9
   },
   {
    "name": "OBSC Perfection",
    "sector": "Auto Related",
    "ticker": "OBSCP",
    "isin": "INE0YHV01011",
-   "price": 764.65,
-   "marketCap": 1976.28,
-   "peRatio": 51.54
+   "price": 777.75,
+   "marketCap": 2122.11,
+   "peRatio": 55.34
   },
   {
    "name": "Poojaa Precision Engg",
    "sector": "Auto Related",
    "ticker": "PPEL",
    "isin": "INE288301026",
-   "price": 1031,
-   "marketCap": 2056,
-   "peRatio": 45.6
+   "price": 1034,
+   "marketCap": 2062,
+   "peRatio": 45.7
   },
   {
    "name": "Precision Camshafts",
    "sector": "Auto Related",
    "ticker": "Precision Camshafts",
    "isin": "INE484I01029",
-   "price": 103.08,
-   "marketCap": 979.11,
-   "peRatio": 27.92
+   "price": 102.6,
+   "marketCap": 974.55,
+   "peRatio": 27.79
   },
   {
    "name": "Pricol",
    "sector": "Auto Related",
    "ticker": "Pricol",
    "isin": "INE726V01018",
-   "price": 603.35,
-   "marketCap": 7353.72,
-   "peRatio": 25.39
+   "price": 617.5,
+   "marketCap": 7526.18,
+   "peRatio": 25.99
   },
   {
    "name": "RACL Geartech",
    "sector": "Auto Related",
    "ticker": "RACL Geartech",
    "isin": "INE704B01017",
-   "price": 1649.1,
-   "marketCap": 1943.97,
-   "peRatio": 35.13
+   "price": 1754.5,
+   "marketCap": 2068.22,
+   "peRatio": 37.38
   },
   {
    "name": "Rajratan Global",
    "sector": "Auto Related",
    "ticker": "RAJRATAN",
    "isin": "INE451D01029",
-   "price": 410.5,
-   "marketCap": 2084.15,
-   "peRatio": 25.03
+   "price": 402.6,
+   "marketCap": 2044.04,
+   "peRatio": 24.55
   },
   {
    "name": "Ramkrishna Forgings",
    "sector": "Auto Related",
    "ticker": "Ramkrishna Forgings",
    "isin": "INE399G01023",
-   "price": 781.25,
-   "marketCap": 14232.03,
-   "peRatio": 73
+   "price": 817.75,
+   "marketCap": 14896.95,
+   "peRatio": 76.41
   },
   {
    "name": "Rane (Madras)",
    "sector": "Auto Related",
    "ticker": "RML",
    "isin": "INE050H01012",
-   "price": 1112.9,
-   "marketCap": 3075.74,
-   "peRatio": 22.03
+   "price": 1145.3,
+   "marketCap": 3165.28,
+   "peRatio": 22.67
   },
   {
    "name": "Remsons Industries",
    "sector": "Auto Related",
    "ticker": "REMSONSIND",
    "isin": "INE474C01023",
-   "price": 85.23,
-   "marketCap": 297.27,
-   "peRatio": 16.1
+   "price": 81.73,
+   "marketCap": 285.06,
+   "peRatio": 15.44
   },
   {
    "name": "Rico Auto Industries",
    "sector": "Auto Related",
    "ticker": "RICOAUTO",
    "isin": "INE209B01025",
-   "price": 94.4,
-   "marketCap": 1277.09,
+   "price": 90.81,
+   "marketCap": 1228.52,
    "peRatio": null
   },
   {
@@ -609,368 +609,368 @@
    "sector": "Auto Related",
    "ticker": "Rolex Rings",
    "isin": "INE645S01024",
-   "price": 188.9,
-   "marketCap": 4955.47,
-   "peRatio": 22.18
+   "price": 184.74,
+   "marketCap": 4846.34,
+   "peRatio": 21.69
   },
   {
    "name": "Sandhar Technologies",
    "sector": "Auto Related",
    "ticker": "SANDHAR",
    "isin": "INE278H01035",
-   "price": 496.35,
-   "marketCap": 2987.57,
-   "peRatio": 15.52
+   "price": 491,
+   "marketCap": 2955.36,
+   "peRatio": 15.35
   },
   {
    "name": "Sedemac Mechatronics",
    "sector": "Auto Related",
    "ticker": "SEDEMAC",
    "isin": "INE00XB01019",
-   "price": 3257.6,
-   "marketCap": 14388.98,
-   "peRatio": 111.94
+   "price": 3416.1,
+   "marketCap": 15089.08,
+   "peRatio": 117.39
   },
   {
    "name": "Sharda Motor",
    "sector": "Auto Related",
    "ticker": "SHARDAMOTR",
    "isin": "INE597I01028",
-   "price": 1000.9,
-   "marketCap": 5745.94,
-   "peRatio": 15.92
+   "price": 1103.5,
+   "marketCap": 6334.94,
+   "peRatio": 17.59
   },
   {
    "name": "Shriram Pistons",
    "sector": "Auto Related",
    "ticker": "SHRIPISTON",
    "isin": "INE526E01018",
-   "price": 4064.1,
-   "marketCap": 18851.84,
-   "peRatio": 31.27
+   "price": 4278.3,
+   "marketCap": 19845.44,
+   "peRatio": 32.92
   },
   {
    "name": "SJS Enterprises",
    "sector": "Auto Related",
    "ticker": "SJS Enterprises",
    "isin": "INE284S01014",
-   "price": 2075.2,
-   "marketCap": 6692.42,
-   "peRatio": 32.5
+   "price": 2089.5,
+   "marketCap": 6738.54,
+   "peRatio": 32.72
   },
   {
    "name": "Sona BLW Precision",
    "sector": "Auto Related",
    "ticker": "Sona BLW Precision",
    "isin": "INE073K01018",
-   "price": 879,
-   "marketCap": 54860.89,
-   "peRatio": 70.63
+   "price": 969,
+   "marketCap": 60478.04,
+   "peRatio": 77.96
   },
   {
    "name": "Steel Strips Wheels",
    "sector": "Auto Related",
    "ticker": "Steel Strips Wheels",
    "isin": "INE802C01033",
-   "price": 488.75,
-   "marketCap": 7686.33,
-   "peRatio": 26.1
+   "price": 449.75,
+   "marketCap": 7073,
+   "peRatio": 24.02
   },
   {
    "name": "Sterling Tools",
    "sector": "Auto Related",
    "ticker": "Sterling Tools",
    "isin": "INE334A01023",
-   "price": 204.6,
-   "marketCap": 743.61,
-   "peRatio": 62.7
+   "price": 208.28,
+   "marketCap": 756.98,
+   "peRatio": 63.83
   },
   {
    "name": "Studds Accessories",
    "sector": "Auto Related",
    "ticker": "STUDDS",
    "isin": "INE00Q601028",
-   "price": 403.8,
-   "marketCap": 1589.09,
-   "peRatio": 23.09
+   "price": 426,
+   "marketCap": 1676.45,
+   "peRatio": 24.36
   },
   {
    "name": "Sundram Fasteners",
    "sector": "Auto Related",
    "ticker": "Sundram Fasteners",
    "isin": "INE387A01021",
-   "price": 1017.3,
-   "marketCap": 21376.36,
-   "peRatio": 33.34
+   "price": 1024.3,
+   "marketCap": 21523.45,
+   "peRatio": 33.57
   },
   {
    "name": "Suprajit Engineering",
    "sector": "Auto Related",
    "ticker": "Suprajit Engineering",
    "isin": "INE399C01030",
-   "price": 460.7,
-   "marketCap": 6319.85,
-   "peRatio": 33.2
+   "price": 451.75,
+   "marketCap": 6197.08,
+   "peRatio": 32.56
   },
   {
    "name": "Talbros Auto Compont",
    "sector": "Auto Related",
    "ticker": "Talbros Auto Compont",
    "isin": "INE187D01029",
-   "price": 379.15,
-   "marketCap": 2340.42,
-   "peRatio": 19.26
+   "price": 421.9,
+   "marketCap": 2604.31,
+   "peRatio": 21.39
   },
   {
    "name": "Tenneco Clean Air",
    "sector": "Auto Related",
    "ticker": "Tenneco Clean Air",
    "isin": "INE19RI01016",
-   "price": 449.7,
-   "marketCap": 18150.09,
-   "peRatio": 28.28
+   "price": 450,
+   "marketCap": 18162.19,
+   "peRatio": 28.3
   },
   {
    "name": "Uniparts India",
    "sector": "Auto Related",
    "ticker": "Uniparts India",
    "isin": "INE244O01017",
-   "price": 705.35,
-   "marketCap": 3185.43,
-   "peRatio": 16.11
+   "price": 722.95,
+   "marketCap": 3264.92,
+   "peRatio": 16.51
   },
   {
    "name": "Varroc Engineering",
    "sector": "Auto Related",
    "ticker": "Varroc Engineering",
    "isin": "INE665L01035",
-   "price": 783,
-   "marketCap": 11963.18,
-   "peRatio": 42.07
+   "price": 819.35,
+   "marketCap": 12518.55,
+   "peRatio": 44.02
   },
   {
    "name": "Wheels India",
    "sector": "Auto Related",
    "ticker": "Wheels India",
    "isin": "INE715A01015",
-   "price": 2153.5,
-   "marketCap": 5526.97,
-   "peRatio": 28.82
+   "price": 2246.8,
+   "marketCap": 5766.42,
+   "peRatio": 30.07
   },
   {
    "name": "ZF Comm Vehic Contr",
    "sector": "Auto Related",
    "ticker": "ZF Comm Vehic Contr",
    "isin": "INE342J01019",
-   "price": 2187.1,
-   "marketCap": 24890.4,
-   "peRatio": 47.4
+   "price": 2113.7,
+   "marketCap": 24055.07,
+   "peRatio": 45.81
   },
   {
    "name": "Harsha Engineers Int",
    "sector": "Bearings",
    "ticker": "Harsha Engineers Int",
    "isin": "INE0JUS01029",
-   "price": 425.75,
-   "marketCap": 3876.2,
-   "peRatio": 23.71
+   "price": 427.55,
+   "marketCap": 3892.59,
+   "peRatio": 23.81
   },
   {
    "name": "NRB Bearing",
    "sector": "Bearings",
    "ticker": "NRBBEARING",
    "isin": "INE349A01021",
-   "price": 436.7,
-   "marketCap": 4232.61,
-   "peRatio": 29.38
+   "price": 485,
+   "marketCap": 4700.75,
+   "peRatio": 32.63
   },
   {
    "name": "SKF India",
    "sector": "Bearings",
    "ticker": "SKF India",
    "isin": "INE640A01023",
-   "price": 1443.5,
-   "marketCap": 7136.37,
-   "peRatio": 44.66
+   "price": 1420.2,
+   "marketCap": 7021.18,
+   "peRatio": 43.94
   },
   {
    "name": "SKF India (Industrial)",
    "sector": "Bearings",
    "ticker": "SKFINDUSTRIAL",
    "isin": "INE2J8701016",
-   "price": 2474.3,
-   "marketCap": 12232.44,
-   "peRatio": 30.67
+   "price": 2753.1,
+   "marketCap": 13610.77,
+   "peRatio": 34.13
   },
   {
    "name": "Timken India",
    "sector": "Bearings",
    "ticker": "Timken India",
    "isin": "INE325A01013",
-   "price": 3084.5,
-   "marketCap": 23201.22,
-   "peRatio": 51.23
+   "price": 3083.3,
+   "marketCap": 23192.19,
+   "peRatio": 51.21
   },
   {
    "name": "Advait Energy",
    "sector": "Cables",
    "ticker": "Advait Energy",
    "isin": "INE0ALI01010",
-   "price": 1834.4,
-   "marketCap": 2008.74,
-   "peRatio": 30.2
+   "price": 1836,
+   "marketCap": 2010.49,
+   "peRatio": 30.23
   },
   {
    "name": "Dynamic Cables",
    "sector": "Cables",
    "ticker": "Dynamic Cables",
    "isin": "INE600Y01019",
-   "price": 329.3,
-   "marketCap": 1595.74,
-   "peRatio": 17.04
+   "price": 332.05,
+   "marketCap": 1609.07,
+   "peRatio": 17.18
   },
   {
    "name": "Finolex Cables",
    "sector": "Cables",
    "ticker": "Finolex Cables",
    "isin": "INE235A01022",
-   "price": 1183.5,
-   "marketCap": 18100.37,
-   "peRatio": 19.88
+   "price": 1208.4,
+   "marketCap": 18481.19,
+   "peRatio": 20.36
   },
   {
    "name": "HFCL",
    "sector": "Cables",
    "ticker": "HFCL",
    "isin": "INE548A01028",
-   "price": 172.48,
-   "marketCap": 26399.83,
-   "peRatio": 30.42
+   "price": 178.45,
+   "marketCap": 27313.6,
+   "peRatio": 31.47
   },
   {
    "name": "JD Cables",
    "sector": "Cables",
    "ticker": "JD Cables",
    "isin": "INE14VP01014",
-   "price": 133,
-   "marketCap": 299,
-   "peRatio": 9.32
+   "price": 134,
+   "marketCap": 303,
+   "peRatio": 9.45
   },
   {
    "name": "KSH International",
    "sector": "Cables",
    "ticker": "KSHINTL",
    "isin": "INE987S01020",
-   "price": 1018.6,
-   "marketCap": 6901.6,
-   "peRatio": 46.23
+   "price": 1020,
+   "marketCap": 6911.08,
+   "peRatio": 46.29
   },
   {
    "name": "Laser Power & Infra",
    "sector": "Cables",
    "ticker": "LASERPOWER",
    "isin": "INE17IR01028",
-   "price": 190.03,
-   "marketCap": 2667.42,
-   "peRatio": 21.53
+   "price": 194.55,
+   "marketCap": 2730.87,
+   "peRatio": 22.04
   },
   {
    "name": "Paramount Communications",
    "sector": "Cables",
    "ticker": "PARACOMM",
    "isin": "INE074B01023",
-   "price": 57.12,
-   "marketCap": 1869.19,
-   "peRatio": 26
+   "price": 61.35,
+   "marketCap": 2007.61,
+   "peRatio": 27.93
   },
   {
    "name": "RR Kabel Ltd.",
    "sector": "Cables",
    "ticker": "RR Kabel Ltd.",
    "isin": "INE777K01022",
-   "price": 1827.4,
-   "marketCap": 20668.9,
-   "peRatio": 30.55
+   "price": 1705.5,
+   "marketCap": 19290.14,
+   "peRatio": 28.52
   },
   {
    "name": "Sterlite Technologies",
    "sector": "Cables",
    "ticker": "STLTECH",
    "isin": "INE089C01029",
-   "price": 618.8,
-   "marketCap": 31809.87,
-   "peRatio": 42.51
+   "price": 669.6,
+   "marketCap": 34421.29,
+   "peRatio": 46
   },
   {
    "name": "Vidya Wires",
    "sector": "Cables",
    "ticker": "VIDYAWIRES",
    "isin": "INE14UN01029",
-   "price": 73.82,
-   "marketCap": 1570.09,
-   "peRatio": 23.42
+   "price": 68.12,
+   "marketCap": 1448.86,
+   "peRatio": 21.64
   },
   {
    "name": "Aarti Industries",
    "sector": "Chemicals",
    "ticker": "AARTIIND",
    "isin": "INE769A01020",
-   "price": 438.15,
-   "marketCap": 15887.08,
-   "peRatio": 26.22
+   "price": 460.6,
+   "marketCap": 16701.1,
+   "peRatio": 27.51
   },
   {
    "name": "Alkyl Amines",
    "sector": "Chemicals",
    "ticker": "ALKYLAMINE",
    "isin": "INE150B01039",
-   "price": 1504.5,
-   "marketCap": 7695.25,
-   "peRatio": 31.14
+   "price": 1528,
+   "marketCap": 7815.45,
+   "peRatio": 31.61
   },
   {
    "name": "Anupam Rasayan",
    "sector": "Chemicals",
    "ticker": "ANURAS",
    "isin": "INE930P01018",
-   "price": 1322.5,
-   "marketCap": 15056.64,
-   "peRatio": 83.47
+   "price": 1375.1,
+   "marketCap": 15655.49,
+   "peRatio": 86.79
   },
   {
    "name": "Archean Chemical Industries",
    "sector": "Chemicals",
    "ticker": "ARCHEAN",
    "isin": "INE128X01021",
-   "price": 449.15,
-   "marketCap": 5545.13,
-   "peRatio": 55.56
+   "price": 462.95,
+   "marketCap": 5715.51,
+   "peRatio": 57.29
   },
   {
    "name": "Balaji Amines",
    "sector": "Chemicals",
    "ticker": "Balaji Amines",
    "isin": "INE050E01027",
-   "price": 1792.4,
-   "marketCap": 5807.56,
-   "peRatio": 24.54
+   "price": 1926.1,
+   "marketCap": 6240.76,
+   "peRatio": 26.42
   },
   {
    "name": "BASF India",
    "sector": "Chemicals",
    "ticker": "BASF",
    "isin": "INE373A01013",
-   "price": 2979.6,
-   "marketCap": 12897.39,
-   "peRatio": 22.32
+   "price": 3098.6,
+   "marketCap": 13412.49,
+   "peRatio": 23.21
   },
   {
    "name": "Camlin Fine",
    "sector": "Chemicals",
    "ticker": "CAMLINFINE",
    "isin": "INE052I01032",
-   "price": 71.44,
-   "marketCap": 1372.34,
+   "price": 71.2,
+   "marketCap": 1367.73,
    "peRatio": null
   },
   {
@@ -978,17 +978,17 @@
    "sector": "Chemicals",
    "ticker": "Chembond Chemicals",
    "isin": "INE0TGX01019",
-   "price": 237.24,
-   "marketCap": 638.09,
-   "peRatio": 18.68
+   "price": 216.72,
+   "marketCap": 582.9,
+   "peRatio": 17.06
   },
   {
    "name": "Chemplast Sanmar",
    "sector": "Chemicals",
    "ticker": "Chemplast Sanmar",
    "isin": "INE488A01050",
-   "price": 253.62,
-   "marketCap": 4009.98,
+   "price": 261.3,
+   "marketCap": 4131.4,
    "peRatio": null
   },
   {
@@ -996,17 +996,17 @@
    "sector": "Chemicals",
    "ticker": "Clean Science",
    "isin": "INE227W01023",
-   "price": 685.15,
-   "marketCap": 7282.06,
-   "peRatio": 31.2
+   "price": 675.4,
+   "marketCap": 7178.43,
+   "peRatio": 30.75
   },
   {
    "name": "DCW",
    "sector": "Chemicals",
    "ticker": "DCW",
    "isin": "INE500A01029",
-   "price": 47.43,
-   "marketCap": 1399.92,
+   "price": 47.24,
+   "marketCap": 1394.31,
    "peRatio": null
   },
   {
@@ -1014,89 +1014,89 @@
    "sector": "Chemicals",
    "ticker": "DDEVPLSTIK",
    "isin": "INE0HR601026",
-   "price": 235.02,
-   "marketCap": 2431.91,
-   "peRatio": 11.4
+   "price": 228.67,
+   "marketCap": 2366.2,
+   "peRatio": 11.09
   },
   {
    "name": "Deepak Fert & Petro",
    "sector": "Chemicals",
    "ticker": "Deepak Fert & Petro",
    "isin": "INE501A01019",
-   "price": 1446.9,
-   "marketCap": 18265.35,
-   "peRatio": 15.73
+   "price": 1512.8,
+   "marketCap": 19097.26,
+   "peRatio": 16.45
   },
   {
    "name": "Deepak Nitrite",
    "sector": "Chemicals",
    "ticker": "Deepak Nitrite",
    "isin": "INE288B01029",
-   "price": 1539,
-   "marketCap": 20990.89,
-   "peRatio": 19.57
+   "price": 1593.7,
+   "marketCap": 21736.96,
+   "peRatio": 20.27
   },
   {
    "name": "Ellen. Indl. Gas",
    "sector": "Chemicals",
    "ticker": "ELLEN",
    "isin": "INE236E01022",
-   "price": 281.4,
-   "marketCap": 3965.93,
-   "peRatio": 33.14
+   "price": 289.35,
+   "marketCap": 4077.97,
+   "peRatio": 34.09
   },
   {
    "name": "Epigral",
    "sector": "Chemicals",
    "ticker": "Epigral",
    "isin": "INE071N01016",
-   "price": 923.45,
-   "marketCap": 3983.89,
-   "peRatio": 13.94
+   "price": 934.1,
+   "marketCap": 4029.83,
+   "peRatio": 14.19
   },
   {
    "name": "Excel Industries",
    "sector": "Chemicals",
    "ticker": "EXCELINDUS",
    "isin": "INE369A01029",
-   "price": 982,
-   "marketCap": 1234.44,
-   "peRatio": 15.66
+   "price": 975.25,
+   "marketCap": 1225.96,
+   "peRatio": 15.54
   },
   {
    "name": "Fairchem Organics",
    "sector": "Chemicals",
    "ticker": "Fairchem Organics",
    "isin": "INE0DNW01011",
-   "price": 648.45,
-   "marketCap": 816.78,
-   "peRatio": 33.29
+   "price": 639.35,
+   "marketCap": 805.32,
+   "peRatio": 32.82
   },
   {
    "name": "Fineotex Chemical",
    "sector": "Chemicals",
    "ticker": "Fineotex Chemical",
    "isin": "INE045J01034",
-   "price": 42.7,
-   "marketCap": 4972.42,
-   "peRatio": 38.04
+   "price": 47.62,
+   "marketCap": 5545.35,
+   "peRatio": 42.42
   },
   {
    "name": "Galaxy Surfactants",
    "sector": "Chemicals",
    "ticker": "Galaxy Surfactants",
    "isin": "INE600K01018",
-   "price": 2079.2,
-   "marketCap": 7371.75,
-   "peRatio": 17.7
+   "price": 2231.5,
+   "marketCap": 7911.73,
+   "peRatio": 19
   },
   {
    "name": "Gem Aromatics",
    "sector": "Chemicals",
    "ticker": "GEMAROMA",
    "isin": "INE06XZ01023",
-   "price": 135.12,
-   "marketCap": 705.83,
+   "price": 136.66,
+   "marketCap": 713.87,
    "peRatio": null
   },
   {
@@ -1104,243 +1104,243 @@
    "sector": "Chemicals",
    "ticker": "GHCL",
    "isin": "INE539A01019",
-   "price": 426.15,
-   "marketCap": 3926.15,
-   "peRatio": 7.76
+   "price": 429.7,
+   "marketCap": 3958.85,
+   "peRatio": 7.82
   },
   {
    "name": "GNFC",
    "sector": "Chemicals",
    "ticker": "GNFC",
    "isin": "INE113A01013",
-   "price": 451.75,
-   "marketCap": 6638.05,
-   "peRatio": 6.31
+   "price": 442.5,
+   "marketCap": 6502.13,
+   "peRatio": 6.18
   },
   {
    "name": "Gujarat Fluorochemic",
    "sector": "Chemicals",
    "ticker": "Gujarat Fluorochemic",
    "isin": "INE09N301011",
-   "price": 4824.5,
-   "marketCap": 52997.13,
-   "peRatio": 77.77
+   "price": 4981.9,
+   "marketCap": 54726.17,
+   "peRatio": 80.3
   },
   {
    "name": "Himadri Speciality",
    "sector": "Chemicals",
    "ticker": "Himadri Speciality",
    "isin": "INE019C01026",
-   "price": 549.25,
-   "marketCap": 27713.74,
-   "peRatio": 32.39
+   "price": 535.55,
+   "marketCap": 27022.47,
+   "peRatio": 31.58
   },
   {
    "name": "IG Petrochem.",
    "sector": "Chemicals",
    "ticker": "IGPL",
    "isin": "INE204A01010",
-   "price": 515.7,
-   "marketCap": 1588.09,
-   "peRatio": 9.41
+   "price": 527.1,
+   "marketCap": 1623.2,
+   "peRatio": 9.62
   },
   {
    "name": "JG Chemicals",
    "sector": "Chemicals",
    "ticker": "JGCHEM",
    "isin": "INE0MB501011",
-   "price": 501.9,
-   "marketCap": 1966.75,
-   "peRatio": 22.47
+   "price": 508.5,
+   "marketCap": 1992.61,
+   "peRatio": 22.74
   },
   {
    "name": "Jyoti Resins",
    "sector": "Chemicals",
    "ticker": "JYOTIRES",
    "isin": "INE577D01013",
-   "price": 992.25,
-   "marketCap": 1190.7,
-   "peRatio": 18.11
+   "price": 963.4,
+   "marketCap": 1156.08,
+   "peRatio": 17.58
   },
   {
    "name": "Kiri Industries",
    "sector": "Chemicals",
    "ticker": "Kiri Industries",
    "isin": "INE415I01015",
-   "price": 484.55,
-   "marketCap": 3157.72,
-   "peRatio": 4.16
+   "price": 489.6,
+   "marketCap": 3190.63,
+   "peRatio": 4.2
   },
   {
    "name": "Laxmi Organic",
    "sector": "Chemicals",
    "ticker": "LXCHEM",
    "isin": "INE576O01020",
-   "price": 151.05,
-   "marketCap": 4197.9,
-   "peRatio": 24.48
+   "price": 152.8,
+   "marketCap": 4246.54,
+   "peRatio": 24.76
   },
   {
    "name": "Navin Fluorine Intl",
    "sector": "Chemicals",
    "ticker": "Navin Fluorine Intl",
    "isin": "INE048G01026",
-   "price": 10456.5,
-   "marketCap": 53633.87,
-   "peRatio": 58.54
+   "price": 10785,
+   "marketCap": 55318.83,
+   "peRatio": 60.38
   },
   {
    "name": "Neogen Chemicals",
    "sector": "Chemicals",
    "ticker": "Neogen Chemicals",
    "isin": "INE136S01016",
-   "price": 2870.9,
-   "marketCap": 8624.88,
-   "peRatio": 212.93
+   "price": 2996.9,
+   "marketCap": 9003.41,
+   "peRatio": 223.18
   },
   {
    "name": "Nocil",
    "sector": "Chemicals",
    "ticker": "NOCIL",
    "isin": "INE163A01018",
-   "price": 137.45,
-   "marketCap": 2295.76,
-   "peRatio": 28.15
+   "price": 138.15,
+   "marketCap": 2307.45,
+   "peRatio": 28.29
   },
   {
    "name": "Oriental Aromatics",
    "sector": "Chemicals",
    "ticker": "Oriental Aromatics",
    "isin": "INE959C01023",
-   "price": 487.65,
-   "marketCap": 1641.12,
-   "peRatio": 158.58
+   "price": 502.2,
+   "marketCap": 1690.08,
+   "peRatio": 163.31
   },
   {
    "name": "PCBL Chemical",
    "sector": "Chemicals",
    "ticker": "PCBL Chemical",
    "isin": "INE602A01031",
-   "price": 262.5,
-   "marketCap": 10328.39,
-   "peRatio": 37.3
+   "price": 260.35,
+   "marketCap": 10243.8,
+   "peRatio": 36.95
   },
   {
    "name": "Prasol Chemicals",
    "sector": "Chemicals",
    "ticker": "PRASOLCHEM",
    "isin": "INE455U01024",
-   "price": 749.85,
-   "marketCap": 4437.87,
-   "peRatio": 42.38
+   "price": 788.4,
+   "marketCap": 4666.02,
+   "peRatio": 44.56
   },
   {
    "name": "Premier Explosives",
    "sector": "Chemicals",
    "ticker": "Premier Explosives",
    "isin": "INE863B01029",
-   "price": 572.65,
-   "marketCap": 3078.63,
-   "peRatio": 111.21
+   "price": 581.55,
+   "marketCap": 3126.48,
+   "peRatio": 112.96
   },
   {
    "name": "Privi Speciality Che",
    "sector": "Chemicals",
    "ticker": "Privi Speciality Che",
    "isin": "INE959A01019",
-   "price": 3666,
-   "marketCap": 14320.39,
-   "peRatio": 38.41
+   "price": 3705.5,
+   "marketCap": 14474.69,
+   "peRatio": 38.82
   },
   {
    "name": "Refex Industries",
    "sector": "Chemicals",
    "ticker": "Refex Industries",
    "isin": "INE056I01025",
-   "price": 206.27,
-   "marketCap": 2830.61,
-   "peRatio": 9.53
+   "price": 203.1,
+   "marketCap": 2787.11,
+   "peRatio": 9.38
   },
   {
    "name": "Rossari Biotech",
    "sector": "Chemicals",
    "ticker": "Rossari Biotech",
    "isin": "INE02A801020",
-   "price": 413.05,
-   "marketCap": 2288.05,
-   "peRatio": 14.99
+   "price": 404.9,
+   "marketCap": 2242.91,
+   "peRatio": 14.69
   },
   {
    "name": "Sacheerome",
    "sector": "Chemicals",
    "ticker": "SACHEEROME",
    "isin": "INE1ARD01016",
-   "price": 362,
-   "marketCap": 809.9,
-   "peRatio": 26.76
+   "price": 448.65,
+   "marketCap": 1003.76,
+   "peRatio": 33.17
   },
   {
    "name": "SH Kelkar & Co",
    "sector": "Chemicals",
    "ticker": "SHK",
    "isin": "INE500L01026",
-   "price": 127.28,
-   "marketCap": 1761.82,
-   "peRatio": 32.8
+   "price": 132.55,
+   "marketCap": 1834.77,
+   "peRatio": 34.16
   },
   {
    "name": "Sh. Pushkar Chem.",
    "sector": "Chemicals",
    "ticker": "SHREEPUSHK",
    "isin": "INE712K01011",
-   "price": 513.15,
-   "marketCap": 1659.41,
-   "peRatio": 18.5
+   "price": 471.9,
+   "marketCap": 1526.02,
+   "peRatio": 17.01
   },
   {
    "name": "Stallion India Fluor",
    "sector": "Chemicals",
    "ticker": "Stallion India Fluor",
    "isin": "INE0RYC01010",
-   "price": 174.23,
-   "marketCap": 2022.56,
-   "peRatio": 38.87
+   "price": 179.13,
+   "marketCap": 2079.44,
+   "peRatio": 39.96
   },
   {
    "name": "Steamhouse India",
    "sector": "Chemicals",
    "ticker": "STEAMHOUSE",
    "isin": "INE0FRO01022",
-   "price": 174.41,
-   "marketCap": 4820.8,
-   "peRatio": 110.65
+   "price": 167.88,
+   "marketCap": 4640.31,
+   "peRatio": 106.8
   },
   {
    "name": "Styrenix Performance",
    "sector": "Chemicals",
    "ticker": "Styrenix Performance",
    "isin": "INE189B01011",
-   "price": 1735.5,
-   "marketCap": 3051.99,
-   "peRatio": 12.1
+   "price": 1723.5,
+   "marketCap": 3030.88,
+   "peRatio": 12.02
   },
   {
    "name": "Sudarshan Chemicals",
    "sector": "Chemicals",
    "ticker": "SUDARSCHEM",
    "isin": "INE659A01023",
-   "price": 1075.05,
-   "marketCap": 8559.16,
-   "peRatio": 56.75
+   "price": 1104.3,
+   "marketCap": 8792.03,
+   "peRatio": 58.29
   },
   {
    "name": "Supreme Petrochem",
    "sector": "Chemicals",
    "ticker": "Supreme Petrochem",
    "isin": "INE663A01033",
-   "price": 697.2,
-   "marketCap": 13110.24,
-   "peRatio": 24.33
+   "price": 694.95,
+   "marketCap": 13067.93,
+   "peRatio": 24.21
   },
   {
    "name": "Tanfac Industries",
@@ -1356,8 +1356,8 @@
    "sector": "Chemicals",
    "ticker": "Tata Chemicals",
    "isin": "INE092A01019",
-   "price": 662.05,
-   "marketCap": 16866.14,
+   "price": 656.65,
+   "marketCap": 16728.57,
    "peRatio": null
   },
   {
@@ -1365,71 +1365,71 @@
    "sector": "Chemicals",
    "ticker": "TATVA",
    "isin": "INE0GK401011",
-   "price": 1590.6,
-   "marketCap": 3720.74,
-   "peRatio": 58.21
+   "price": 1691.6,
+   "marketCap": 3957,
+   "peRatio": 61.91
   },
   {
    "name": "Vishnu Chemicals",
    "sector": "Chemicals",
    "ticker": "Vishnu Chemicals",
    "isin": "INE270I01022",
-   "price": 531.4,
-   "marketCap": 3577.13,
-   "peRatio": 23.43
+   "price": 527.75,
+   "marketCap": 3552.56,
+   "peRatio": 23.27
   },
   {
    "name": "Yasho Industries",
    "sector": "Chemicals",
    "ticker": "Yasho Industries",
    "isin": "INE616Z01012",
-   "price": 3386.8,
-   "marketCap": 4083.5,
-   "peRatio": 47.19
+   "price": 3655,
+   "marketCap": 4406.87,
+   "peRatio": 50.93
   },
   {
    "name": "Awfis Space Solutions",
    "sector": "Commercial Services",
    "ticker": "AWFIS",
    "isin": "INE108V01019",
-   "price": 270.59,
-   "marketCap": 1936.43,
-   "peRatio": 19.4
+   "price": 268.6,
+   "marketCap": 1922.19,
+   "peRatio": 19.26
   },
   {
    "name": "Bluspring Enterprises",
    "sector": "Commercial Services",
    "ticker": "BLUSPRING",
    "isin": "INE0U4101014",
-   "price": 140.56,
-   "marketCap": 2101.4,
-   "peRatio": 87.9
+   "price": 145.53,
+   "marketCap": 2175.7,
+   "peRatio": 91.04
   },
   {
    "name": "CMS Info Systems",
    "sector": "Commercial Services",
    "ticker": "CMS Info Systems",
    "isin": "INE925R01014",
-   "price": 210.07,
-   "marketCap": 3362.45,
-   "peRatio": 10.92
+   "price": 218.09,
+   "marketCap": 3490.82,
+   "peRatio": 11.36
   },
   {
    "name": "EFC (I)",
    "sector": "Commercial Services",
    "ticker": "EFC (I)",
    "isin": "INE886D01026",
-   "price": 170.9,
-   "marketCap": 2528.4,
-   "peRatio": 9.04
+   "price": 173.13,
+   "marketCap": 2561.39,
+   "peRatio": 9.14
   },
   {
    "name": "Indiqube Spaces",
    "sector": "Commercial Services",
    "ticker": "Indiqube Spaces",
    "isin": "INE06ST01018",
-   "price": 179.95,
-   "marketCap": 3814.9,
+   "price": 186.13,
+   "marketCap": 3945.91,
    "peRatio": null
   },
   {
@@ -1437,548 +1437,548 @@
    "sector": "Commercial Services",
    "ticker": "KRYSTAL",
    "isin": "INE0QN801017",
-   "price": 612.65,
-   "marketCap": 855.99,
-   "peRatio": 12.11
+   "price": 589.85,
+   "marketCap": 824.14,
+   "peRatio": 11.66
   },
   {
    "name": "Manipal Payment & Identity",
    "sector": "Commercial Services",
    "ticker": "MPIMANIPAL",
    "isin": "INE241U01028",
-   "price": 306.15,
-   "marketCap": 7096.7,
-   "peRatio": 27.77
+   "price": 305.15,
+   "marketCap": 7073.52,
+   "peRatio": 27.68
   },
   {
    "name": "MSTC",
    "sector": "Commercial Services",
    "ticker": "MSTC",
    "isin": "INE255X01014",
-   "price": 658.25,
-   "marketCap": 4634.08,
-   "peRatio": 17.68
+   "price": 660.5,
+   "marketCap": 4649.92,
+   "peRatio": 17.74
   },
   {
    "name": "Nirlon",
    "sector": "Commercial Services",
    "ticker": "Nirlon",
    "isin": "INE910A01012",
-   "price": 640.7,
-   "marketCap": 5773.86,
-   "peRatio": 20.53
+   "price": 640.3,
+   "marketCap": 5770.26,
+   "peRatio": 20.52
   },
   {
    "name": "Quess Corp",
    "sector": "Commercial Services",
    "ticker": "Quess Corp",
    "isin": "INE615P01015",
-   "price": 327.15,
-   "marketCap": 4887.16,
-   "peRatio": 17.34
+   "price": 337.55,
+   "marketCap": 5042.52,
+   "peRatio": 17.95
   },
   {
    "name": "Redington",
    "sector": "Commercial Services",
    "ticker": "Redington",
    "isin": "INE891D01026",
-   "price": 335.25,
-   "marketCap": 26208.99,
-   "peRatio": 13.04
+   "price": 318.2,
+   "marketCap": 24876.06,
+   "peRatio": 12.38
   },
   {
    "name": "Sanghvi Movers",
    "sector": "Commercial Services",
    "ticker": "Sanghvi Movers",
    "isin": "INE989A01032",
-   "price": 397.9,
-   "marketCap": 3444.86,
-   "peRatio": 16.51
+   "price": 407.5,
+   "marketCap": 3527.97,
+   "peRatio": 16.91
   },
   {
    "name": "Seshaasai Technologies",
    "sector": "Commercial Services",
    "ticker": "STYL",
    "isin": "INE04VU01023",
-   "price": 280.85,
-   "marketCap": 4544.32,
-   "peRatio": 16.5
+   "price": 290.2,
+   "marketCap": 4695.61,
+   "peRatio": 17.05
   },
   {
    "name": "Smartworks Coworking",
    "sector": "Commercial Services",
    "ticker": "Smartworks Coworking",
    "isin": "INE0NAZ01010",
-   "price": 511.85,
-   "marketCap": 5854.6,
-   "peRatio": 103.51
+   "price": 490,
+   "marketCap": 5604.67,
+   "peRatio": 99.09
   },
   {
    "name": "TeamLease Services",
    "sector": "Commercial Services",
    "ticker": "TeamLease Services",
    "isin": "INE985S01024",
-   "price": 1036.7,
-   "marketCap": 1584.22,
-   "peRatio": 10.49
+   "price": 1040.6,
+   "marketCap": 1590.18,
+   "peRatio": 10.56
   },
   {
    "name": "Updater Services",
    "sector": "Commercial Services",
    "ticker": "Updater Services",
    "isin": "INE851I01011",
-   "price": 210.57,
-   "marketCap": 1409.83,
-   "peRatio": 13.63
+   "price": 219.89,
+   "marketCap": 1472.23,
+   "peRatio": 14.23
   },
   {
    "name": "WeWork India",
    "sector": "Commercial Services",
    "ticker": "WEWORK",
    "isin": "INE085001019",
-   "price": 695,
-   "marketCap": 9651.48,
-   "peRatio": 94.16
+   "price": 694.7,
+   "marketCap": 9647.31,
+   "peRatio": 94.12
   },
   {
    "name": "Afcons Infra",
    "sector": "Construction",
    "ticker": "Afcons Infra",
    "isin": "INE101I01011",
-   "price": 218.56,
-   "marketCap": 8038.3,
-   "peRatio": 57.1
+   "price": 225.43,
+   "marketCap": 8290.97,
+   "peRatio": 59.01
   },
   {
    "name": "Ahluwalia Contr.",
    "sector": "Construction",
    "ticker": "AHLUCONT",
    "isin": "INE758C01029",
-   "price": 535.05,
-   "marketCap": 3584.17,
-   "peRatio": 17.68
+   "price": 507.95,
+   "marketCap": 3402.63,
+   "peRatio": 16.78
   },
   {
    "name": "Ashoka Buildcon",
    "sector": "Construction",
    "ticker": "Ashoka Buildcon",
    "isin": "INE442H01029",
-   "price": 113.48,
-   "marketCap": 3185.65,
-   "peRatio": 5.05
+   "price": 108.34,
+   "marketCap": 3041.36,
+   "peRatio": 4.83
   },
   {
    "name": "Capacite Infraproj.",
    "sector": "Construction",
    "ticker": "Capacite Infraproj.",
    "isin": "INE264T01014",
-   "price": 162.67,
-   "marketCap": 1376.25,
-   "peRatio": 7.49
+   "price": 173.38,
+   "marketCap": 1466.86,
+   "peRatio": 7.97
   },
   {
    "name": "Ceigall India",
    "sector": "Construction",
    "ticker": "Ceigall India",
    "isin": "INE0AG901020",
-   "price": 377.95,
-   "marketCap": 6584.07,
-   "peRatio": 18.56
+   "price": 384.1,
+   "marketCap": 6691.21,
+   "peRatio": 18.86
   },
   {
    "name": "Cemindia Projects",
    "sector": "Construction",
    "ticker": "Cemindia Projects",
    "isin": "INE686A01026",
-   "price": 1405.6,
-   "marketCap": 25922.49,
-   "peRatio": 41.49
+   "price": 1287.5,
+   "marketCap": 23744.46,
+   "peRatio": 38.08
   },
   {
    "name": "Dilip Buildcon",
    "sector": "Construction",
    "ticker": "Dilip Buildcon",
    "isin": "INE917M01012",
-   "price": 389.9,
-   "marketCap": 6333.72,
-   "peRatio": 11.46
+   "price": 389.2,
+   "marketCap": 6322.35,
+   "peRatio": 11.42
   },
   {
    "name": "E to E Transportation",
    "sector": "Construction",
    "ticker": "E2ERAIL",
    "isin": "INE1CEJ01017",
-   "price": 235.5,
-   "marketCap": 406.42,
-   "peRatio": 20.8
+   "price": 240.75,
+   "marketCap": 415.48,
+   "peRatio": 21.26
   },
   {
    "name": "Engineers India",
    "sector": "Construction",
    "ticker": "Engineers India",
    "isin": "INE510A01028",
-   "price": 300.75,
-   "marketCap": 16903.42,
-   "peRatio": 18.85
+   "price": 310.45,
+   "marketCap": 17448.61,
+   "peRatio": 19.51
   },
   {
    "name": "EPack Prefab Techno.",
    "sector": "Construction",
    "ticker": "EPack Prefab Techno.",
    "isin": "INE0MLS01022",
-   "price": 202.62,
-   "marketCap": 2038.99,
-   "peRatio": 21.44
+   "price": 197.18,
+   "marketCap": 1984.24,
+   "peRatio": 20.84
   },
   {
    "name": "GK Energy",
    "sector": "Construction",
    "ticker": "GK Energy",
    "isin": "INE1AG301022",
-   "price": 96.19,
-   "marketCap": 1950.9,
-   "peRatio": 8.51
+   "price": 94.02,
+   "marketCap": 1906.89,
+   "peRatio": 8.32
   },
   {
    "name": "Glass Wall Systems",
    "sector": "Construction",
    "ticker": "GLASSWALL",
    "isin": "INE644Q01039",
-   "price": 246.09,
-   "marketCap": 2164,
-   "peRatio": 24.43
+   "price": 265.3,
+   "marketCap": 2332.92,
+   "peRatio": 26.3
   },
   {
    "name": "GPT Infraprojects",
    "sector": "Construction",
    "ticker": "GPT Infraprojects",
    "isin": "INE390G01014",
-   "price": 113.89,
-   "marketCap": 1439.17,
-   "peRatio": 15.18
+   "price": 115.52,
+   "marketCap": 1459.76,
+   "peRatio": 15.4
   },
   {
    "name": "GR Infraprojects",
    "sector": "Construction",
    "ticker": "GRINFRA",
    "isin": "INE201P01022",
-   "price": 746.2,
-   "marketCap": 7220.27,
-   "peRatio": 6.95
+   "price": 725.25,
+   "marketCap": 7017.56,
+   "peRatio": 6.72
   },
   {
    "name": "H.G. Infra Engg.",
    "sector": "Construction",
    "ticker": "H.G. Infra Engg.",
    "isin": "INE926X01010",
-   "price": 400.05,
-   "marketCap": 2607.17,
-   "peRatio": 9.09
+   "price": 392.85,
+   "marketCap": 2560.25,
+   "peRatio": 8.92
   },
   {
    "name": "Interarch Building",
    "sector": "Construction",
    "ticker": "Interarch Building",
-   "isin": "INE00M901018",
-   "price": 1526.5,
-   "marketCap": 2567.12,
-   "peRatio": 18.98
+   "isin": "INE00M901026",
+   "price": 306.2,
+   "marketCap": 2574.69,
+   "peRatio": 19.04
   },
   {
    "name": "IRB Infra.Devl.",
    "sector": "Construction",
    "ticker": "IRB",
    "isin": "INE821I01022",
-   "price": 17.3,
-   "marketCap": 20894.94,
-   "peRatio": 18.99
+   "price": 16.72,
+   "marketCap": 20194.42,
+   "peRatio": 18.33
   },
   {
    "name": "Ircon Intl.",
    "sector": "Construction",
    "ticker": "IRCON",
    "isin": "INE962Y01021",
-   "price": 110.73,
-   "marketCap": 10414.33,
-   "peRatio": 21.36
+   "price": 108.85,
+   "marketCap": 10237.51,
+   "peRatio": 21
   },
   {
    "name": "J Kumar Infra",
    "sector": "Construction",
    "ticker": "JKIL",
    "isin": "INE576I01022",
-   "price": 440.95,
-   "marketCap": 3336.47,
-   "peRatio": 8.1
+   "price": 431.6,
+   "marketCap": 3265.72,
+   "peRatio": 7.94
   },
   {
    "name": "JSW Cement",
    "sector": "Construction",
    "ticker": "JSWCEMENT",
    "isin": "INE718I01012",
-   "price": 123.9,
-   "marketCap": 16892.09,
-   "peRatio": 21.41
+   "price": 127.77,
+   "marketCap": 17419.71,
+   "peRatio": 22.09
   },
   {
    "name": "KNR Constructions",
    "sector": "Construction",
    "ticker": "KNR Constructions",
    "isin": "INE634I01029",
-   "price": 103.05,
-   "marketCap": 2898.12,
-   "peRatio": 9.55
+   "price": 100.91,
+   "marketCap": 2837.94,
+   "peRatio": 9.33
   },
   {
    "name": "M & B Engineer.",
    "sector": "Construction",
    "ticker": "MBEL",
    "isin": "INE08N601015",
-   "price": 272.6,
-   "marketCap": 1558.2,
-   "peRatio": 14.89
+   "price": 289.35,
+   "marketCap": 1653.95,
+   "peRatio": 15.8
   },
   {
    "name": "Man Infra",
    "sector": "Construction",
    "ticker": "MANINFRA",
    "isin": "INE949H01023",
-   "price": 111.06,
-   "marketCap": 4483.12,
-   "peRatio": 20.01
+   "price": 113.03,
+   "marketCap": 4562.64,
+   "peRatio": 20.36
   },
   {
    "name": "NBCC",
    "sector": "Construction",
    "ticker": "NBCC",
    "isin": "INE095N01031",
-   "price": 75.51,
-   "marketCap": 20387.7,
-   "peRatio": 27.61
+   "price": 74.6,
+   "marketCap": 20142,
+   "peRatio": 27.28
   },
   {
    "name": "NCC",
    "sector": "Construction",
    "ticker": "NCC",
    "isin": "INE868B01028",
-   "price": 130,
-   "marketCap": 8162.01,
-   "peRatio": 10.87
+   "price": 126.03,
+   "marketCap": 7912.75,
+   "peRatio": 10.54
   },
   {
    "name": "Pace Digitek",
    "sector": "Construction",
    "ticker": "PACEDIGITK",
    "isin": "INE0S3G01027",
-   "price": 168.22,
-   "marketCap": 3631.05,
-   "peRatio": 10.96
+   "price": 165.83,
+   "marketCap": 3579.46,
+   "peRatio": 10.8
   },
   {
    "name": "Patel Engineering",
    "sector": "Construction",
    "ticker": "Patel Engineering",
    "isin": "INE244B01030",
-   "price": 25.86,
-   "marketCap": 2565.68,
-   "peRatio": 6.63
+   "price": 24.95,
+   "marketCap": 2475.39,
+   "peRatio": 6.38
   },
   {
    "name": "Pennar Industries",
    "sector": "Construction",
    "ticker": "Pennar Industries",
    "isin": "INE932A01024",
-   "price": 165.85,
-   "marketCap": 2247.2,
-   "peRatio": 15.19
+   "price": 164.06,
+   "marketCap": 2222.95,
+   "peRatio": 15.03
   },
   {
    "name": "PNC Infratech",
    "sector": "Construction",
    "ticker": "PNC Infratech",
    "isin": "INE195J01029",
-   "price": 125.32,
-   "marketCap": 3214.95,
-   "peRatio": 5.14
+   "price": 116.73,
+   "marketCap": 2994.58,
+   "peRatio": 4.79
   },
   {
    "name": "Power Mech Proj.",
    "sector": "Construction",
    "ticker": "POWERMECH",
    "isin": "INE211R01019",
-   "price": 2414.6,
-   "marketCap": 7634.07,
-   "peRatio": 19.08
+   "price": 2519.6,
+   "marketCap": 7966.04,
+   "peRatio": 19.91
   },
   {
    "name": "PSP Projects",
    "sector": "Construction",
    "ticker": "PSP Projects",
    "isin": "INE488V01015",
-   "price": 775.3,
-   "marketCap": 3073.43,
-   "peRatio": 35.09
+   "price": 760.6,
+   "marketCap": 3015.15,
+   "peRatio": 34.42
   },
   {
    "name": "Rites",
    "sector": "Construction",
    "ticker": "Rites",
    "isin": "INE320J01015",
-   "price": 188.35,
-   "marketCap": 9052.17,
-   "peRatio": 22.33
+   "price": 184.93,
+   "marketCap": 8887.81,
+   "peRatio": 21.92
   },
   {
    "name": "Solarworld Energy So",
    "sector": "Construction",
    "ticker": "Solarworld Energy So",
    "isin": "INE0TY101024",
-   "price": 121.56,
-   "marketCap": 1053.59,
-   "peRatio": 9.48
+   "price": 109.1,
+   "marketCap": 945.6,
+   "peRatio": 8.51
   },
   {
    "name": "SPML Infra",
    "sector": "Construction",
    "ticker": "SPML Infra",
    "isin": "INE937A01023",
-   "price": 136.42,
-   "marketCap": 1157.44,
-   "peRatio": 12.59
+   "price": 132.29,
+   "marketCap": 1122.4,
+   "peRatio": 12.21
   },
   {
    "name": "Sterling and Wilson",
    "sector": "Construction",
    "ticker": "Sterling and Wilson",
    "isin": "INE00M201021",
-   "price": 167.53,
-   "marketCap": 3912.52,
-   "peRatio": 17
+   "price": 166.9,
+   "marketCap": 3897.81,
+   "peRatio": 16.94
   },
   {
    "name": "Welspun Enterp",
    "sector": "Construction",
    "ticker": "WELENT",
    "isin": "INE625G01013",
-   "price": 692.75,
-   "marketCap": 9588.62,
-   "peRatio": 17.05
+   "price": 703.4,
+   "marketCap": 9736.03,
+   "peRatio": 17.31
   },
   {
    "name": "Kalpataru Proj.",
    "sector": "Construction - Power",
    "ticker": "KPIL",
    "isin": "INE220B01022",
-   "price": 1324.3,
-   "marketCap": 22615.41,
-   "peRatio": 19.51
+   "price": 1307.6,
+   "marketCap": 22330.22,
+   "peRatio": 19.26
   },
   {
    "name": "Karamtara Engineering",
    "sector": "Construction - Power",
    "ticker": "KARAMTARA",
    "isin": "INE590T01012",
-   "price": 364.8,
-   "marketCap": 11740.1,
-   "peRatio": 45.99
+   "price": 416.05,
+   "marketCap": 13389.44,
+   "peRatio": 52.45
   },
   {
    "name": "KEC International",
    "sector": "Construction - Power",
    "ticker": "KEC International",
    "isin": "INE389H01022",
-   "price": 292.45,
-   "marketCap": 7785.02,
-   "peRatio": 16.55
+   "price": 290.3,
+   "marketCap": 7727.79,
+   "peRatio": 16.43
   },
   {
    "name": "Om Power Transmission",
    "sector": "Construction - Power",
    "ticker": "OMPOWER",
    "isin": "INE25E901019",
-   "price": 134.48,
-   "marketCap": 460.53,
-   "peRatio": 9.28
+   "price": 143.12,
+   "marketCap": 490.11,
+   "peRatio": 9.88
   },
   {
    "name": "Skipper",
    "sector": "Construction - Power",
    "ticker": "Skipper",
    "isin": "INE439E01022",
-   "price": 510.2,
-   "marketCap": 6230.94,
-   "peRatio": 25.37
+   "price": 530.25,
+   "marketCap": 6475.81,
+   "peRatio": 26.37
   },
   {
    "name": "Techno Electric &Eng",
    "sector": "Construction - Power",
    "ticker": "Techno Electric &Eng",
    "isin": "INE285K01026",
-   "price": 894.6,
-   "marketCap": 10404.16,
-   "peRatio": 21.37
+   "price": 990.8,
+   "marketCap": 11522.96,
+   "peRatio": 23.67
   },
   {
    "name": "Transrail Lighting",
    "sector": "Construction - Power",
    "ticker": "Transrail Lighting",
    "isin": "INE454P01035",
-   "price": 435.95,
-   "marketCap": 5852.89,
-   "peRatio": 13.58
+   "price": 421.25,
+   "marketCap": 5655.54,
+   "peRatio": 13.12
   },
   {
    "name": "Vikran Engineering",
    "sector": "Construction - Power",
    "ticker": "VIKRAN",
    "isin": "INE01R501028",
-   "price": 49.83,
-   "marketCap": 1285.17,
-   "peRatio": 15.2
+   "price": 51.87,
+   "marketCap": 1337.78,
+   "peRatio": 15.86
   },
   {
    "name": "Viviana Power Tech",
    "sector": "Construction - Power",
    "ticker": "VIVIANA",
    "isin": "INE0MEG01014",
-   "price": 710.7,
-   "marketCap": 719.57,
-   "peRatio": 11.55
+   "price": 684.45,
+   "marketCap": 692.99,
+   "peRatio": 11.12
   },
   {
    "name": "Akzo Nobel",
    "sector": "Consumer Durables",
    "ticker": "JSWDULUX",
    "isin": "INE133A01029",
-   "price": 273.35,
-   "marketCap": 12448.44,
-   "peRatio": 33.5
+   "price": 270.25,
+   "marketCap": 12307.27,
+   "peRatio": 33.12
   },
   {
    "name": "All Time Plastic",
    "sector": "Consumer Durables",
    "ticker": "ALLTIME",
    "isin": "INE0GV601021",
-   "price": 199.25,
-   "marketCap": 1305.24,
-   "peRatio": 35.24
+   "price": 196.41,
+   "marketCap": 1286.64,
+   "peRatio": 34.74
   },
   {
    "name": "Bajaj Consumer Care",
    "sector": "Consumer Durables",
    "ticker": "BAJAJCON",
    "isin": "INE933K01021",
-   "price": 391.75,
-   "marketCap": 5116.97,
-   "peRatio": 20.4
+   "price": 379.8,
+   "marketCap": 4960.88,
+   "peRatio": 19.78
   },
   {
    "name": "Bajaj Electricals",
    "sector": "Consumer Durables",
    "ticker": "Bajaj Electricals",
    "isin": "INE193E01025",
-   "price": 280.7,
-   "marketCap": 3239.94,
+   "price": 279.35,
+   "marketCap": 3224.36,
    "peRatio": null
   },
   {
@@ -1986,89 +1986,89 @@
    "sector": "Consumer Durables",
    "ticker": "BATAINDIA",
    "isin": "INE176A01028",
-   "price": 624.35,
-   "marketCap": 8024.62,
-   "peRatio": 46.36
+   "price": 609.85,
+   "marketCap": 7838.25,
+   "peRatio": 45.28
   },
   {
    "name": "Blue Star",
    "sector": "Consumer Durables",
    "ticker": "Blue Star",
    "isin": "INE472A01039",
-   "price": 1735,
-   "marketCap": 35674.17,
-   "peRatio": 66.59
+   "price": 1760,
+   "marketCap": 36188.2,
+   "peRatio": 67.55
   },
   {
    "name": "Borosil",
    "sector": "Consumer Durables",
    "ticker": "Borosil",
    "isin": "INE02PY01013",
-   "price": 310.9,
-   "marketCap": 3717.98,
-   "peRatio": 45.15
+   "price": 321.2,
+   "marketCap": 3841.15,
+   "peRatio": 46.65
   },
   {
    "name": "Campus Activewear",
    "sector": "Consumer Durables",
    "ticker": "Campus Activewear",
    "isin": "INE278Y01022",
-   "price": 190.27,
-   "marketCap": 5816.17,
-   "peRatio": 36.78
+   "price": 204.99,
+   "marketCap": 6266.13,
+   "peRatio": 39.63
   },
   {
    "name": "Carysil",
    "sector": "Consumer Durables",
    "ticker": "Carysil",
    "isin": "INE482D01024",
-   "price": 865.15,
-   "marketCap": 2460.71,
-   "peRatio": 22.67
+   "price": 887.85,
+   "marketCap": 2525.28,
+   "peRatio": 23.24
   },
   {
    "name": "Cello World",
    "sector": "Consumer Durables",
    "ticker": "Cello World",
    "isin": "INE0LMW01024",
-   "price": 379.65,
-   "marketCap": 8562.56,
-   "peRatio": 27.25
+   "price": 373.55,
+   "marketCap": 8424.98,
+   "peRatio": 26.81
   },
   {
    "name": "Century Plyboards(I)",
    "sector": "Consumer Durables",
    "ticker": "Century Plyboards(I)",
    "isin": "INE348B01021",
-   "price": 649.05,
-   "marketCap": 14420.14,
-   "peRatio": 43.93
+   "price": 619.85,
+   "marketCap": 13771.39,
+   "peRatio": 41.92
   },
   {
    "name": "Cera Sanitaryware",
    "sector": "Consumer Durables",
    "ticker": "Cera Sanitaryware",
    "isin": "INE739E01017",
-   "price": 5164.4,
-   "marketCap": 6660.81,
-   "peRatio": 32.36
+   "price": 5080,
+   "marketCap": 6551.95,
+   "peRatio": 31.78
   },
   {
    "name": "Crompt.Greaves Cons.",
    "sector": "Consumer Durables",
    "ticker": "Crompt.Greaves Cons.",
    "isin": "INE299U01018",
-   "price": 211,
-   "marketCap": 13586.6,
-   "peRatio": 27.88
+   "price": 193.57,
+   "marketCap": 12464.26,
+   "peRatio": 25.52
   },
   {
    "name": "Epack Durable",
    "sector": "Consumer Durables",
    "ticker": "EPACK",
    "isin": "INE0G5901015",
-   "price": 145.34,
-   "marketCap": 1399.29,
+   "price": 146.09,
+   "marketCap": 1406.51,
    "peRatio": null
   },
   {
@@ -2076,62 +2076,62 @@
    "sector": "Consumer Durables",
    "ticker": "Eureka Forbes",
    "isin": "INE0KCE01017",
-   "price": 375.5,
-   "marketCap": 7267.77,
-   "peRatio": 33.88
+   "price": 389.55,
+   "marketCap": 7539.71,
+   "peRatio": 35.13
   },
   {
    "name": "Euro Pratik Sales",
    "sector": "Consumer Durables",
    "ticker": "EUROPRATIK",
    "isin": "INE198501012",
-   "price": 173.37,
-   "marketCap": 1771.84,
-   "peRatio": 20.25
+   "price": 193.36,
+   "marketCap": 1976.14,
+   "peRatio": 22.58
   },
   {
    "name": "Eveready Industries India",
    "sector": "Consumer Durables",
    "ticker": "EVEREADY",
    "isin": "INE128A01029",
-   "price": 311.2,
-   "marketCap": 2262.03,
-   "peRatio": 12.9
+   "price": 323.45,
+   "marketCap": 2351.07,
+   "peRatio": 13.41
   },
   {
    "name": "Greenlam Industries",
    "sector": "Consumer Durables",
    "ticker": "Greenlam Industries",
    "isin": "INE544R01021",
-   "price": 217.74,
-   "marketCap": 5555.59,
-   "peRatio": 65.89
+   "price": 233.62,
+   "marketCap": 5960.76,
+   "peRatio": 70.67
   },
   {
    "name": "Greenpanel Inds.",
    "sector": "Consumer Durables",
    "ticker": "Greenpanel Inds.",
    "isin": "INE08ZM01014",
-   "price": 150.85,
-   "marketCap": 1849.83,
-   "peRatio": 151.97
+   "price": 154.06,
+   "marketCap": 1889.2,
+   "peRatio": 155.06
   },
   {
    "name": "Greenply Industries",
    "sector": "Consumer Durables",
    "ticker": "Greenply Industries",
    "isin": "INE461C01038",
-   "price": 271.05,
-   "marketCap": 3385.47,
-   "peRatio": 24.48
+   "price": 263.6,
+   "marketCap": 3292.42,
+   "peRatio": 23.81
   },
   {
    "name": "Hindware Home Innov.",
    "sector": "Consumer Durables",
    "ticker": "Hindware Home Innov.",
    "isin": "INE05AN01011",
-   "price": 153.08,
-   "marketCap": 1280.46,
+   "price": 171.18,
+   "marketCap": 1431.86,
    "peRatio": null
   },
   {
@@ -2139,161 +2139,161 @@
    "sector": "Consumer Durables",
    "ticker": "HONASA",
    "isin": "INE0J5401028",
-   "price": 512.55,
-   "marketCap": 16710.37,
-   "peRatio": 58.33
+   "price": 548,
+   "marketCap": 17866.13,
+   "peRatio": 62.36
   },
   {
    "name": "IFB Industries",
    "sector": "Consumer Durables",
    "ticker": "IFBIND",
    "isin": "INE559A01017",
-   "price": 1126.9,
-   "marketCap": 4566.06,
-   "peRatio": 28.86
+   "price": 1148.1,
+   "marketCap": 4651.96,
+   "peRatio": 29.4
   },
   {
    "name": "Indigo Paints",
    "sector": "Consumer Durables",
    "ticker": "Indigo Paints",
    "isin": "INE09VQ01012",
-   "price": 979.9,
-   "marketCap": 4677.32,
-   "peRatio": 30.53
+   "price": 1040.45,
+   "marketCap": 4966.34,
+   "peRatio": 32.4
   },
   {
    "name": "Jyothy Labs",
    "sector": "Consumer Durables",
    "ticker": "Jyothy Labs",
    "isin": "INE668F01031",
-   "price": 197.85,
-   "marketCap": 7265.34,
-   "peRatio": 35.18
+   "price": 201.6,
+   "marketCap": 7403.04,
+   "peRatio": 35.85
   },
   {
    "name": "Kajaria Ceramics",
    "sector": "Consumer Durables",
    "ticker": "Kajaria Ceramics",
    "isin": "INE217B01036",
-   "price": 1205.3,
-   "marketCap": 18940.45,
-   "peRatio": 29.85
+   "price": 1249.1,
+   "marketCap": 19628.74,
+   "peRatio": 30.94
   },
   {
    "name": "Kansai Nerolac",
    "sector": "Consumer Durables",
    "ticker": "KANSAINER",
    "isin": "INE531A01024",
-   "price": 196.19,
-   "marketCap": 15867.43,
-   "peRatio": 24.17
+   "price": 190.14,
+   "marketCap": 15378.12,
+   "peRatio": 23.42
   },
   {
    "name": "Mayur Uniquoters",
    "sector": "Consumer Durables",
    "ticker": "Mayur Uniquoters",
    "isin": "INE040D01038",
-   "price": 647.4,
-   "marketCap": 2813.12,
-   "peRatio": 12.59
+   "price": 663.8,
+   "marketCap": 2884.38,
+   "peRatio": 12.91
   },
   {
    "name": "Metro Brands",
    "sector": "Consumer Durables",
    "ticker": "Metro Brands",
    "isin": "INE317I01021",
-   "price": 816.3,
-   "marketCap": 22253.28,
-   "peRatio": 53.65
+   "price": 825.2,
+   "marketCap": 22495.9,
+   "peRatio": 54.23
   },
   {
    "name": "Orient Bell",
    "sector": "Consumer Durables",
    "ticker": "Orient Bell",
    "isin": "INE607D01018",
-   "price": 353.95,
-   "marketCap": 522.09,
-   "peRatio": 16.76
+   "price": 358.7,
+   "marketCap": 529.1,
+   "peRatio": 16.99
   },
   {
    "name": "Orient Electric",
    "sector": "Consumer Durables",
    "ticker": "Orient Electric",
    "isin": "INE142Z01019",
-   "price": 189.52,
-   "marketCap": 4043.71,
-   "peRatio": 30.12
+   "price": 181.45,
+   "marketCap": 3871.52,
+   "peRatio": 28.84
   },
   {
    "name": "Relaxo Footwears",
    "sector": "Consumer Durables",
    "ticker": "Relaxo Footwears",
    "isin": "INE131B01039",
-   "price": 267.65,
-   "marketCap": 6662.84,
-   "peRatio": 35.91
+   "price": 266.6,
+   "marketCap": 6636.7,
+   "peRatio": 35.77
   },
   {
    "name": "Rushil Decor",
    "sector": "Consumer Durables",
    "ticker": "Rushil Decor",
    "isin": "INE573K01025",
-   "price": 19.55,
-   "marketCap": 573.63,
-   "peRatio": 20.84
+   "price": 20.96,
+   "marketCap": 615,
+   "peRatio": 22.34
   },
   {
    "name": "Sheela Foam",
    "sector": "Consumer Durables",
    "ticker": "Sheela Foam",
    "isin": "INE916U01025",
-   "price": 577.35,
-   "marketCap": 6304.85,
-   "peRatio": 26.78
+   "price": 557.5,
+   "marketCap": 6088.08,
+   "peRatio": 25.86
   },
   {
    "name": "Sirca Paints",
    "sector": "Consumer Durables",
    "ticker": "SIRCA",
    "isin": "INE792Z01011",
-   "price": 404.3,
-   "marketCap": 2296.13,
-   "peRatio": 33.13
+   "price": 400.35,
+   "marketCap": 2273.7,
+   "peRatio": 32.81
   },
   {
    "name": "Somany Ceramics",
    "sector": "Consumer Durables",
    "ticker": "Somany Ceramics",
    "isin": "INE355A01028",
-   "price": 553.15,
-   "marketCap": 2268.62,
-   "peRatio": 16.46
+   "price": 529.7,
+   "marketCap": 2172.45,
+   "peRatio": 15.76
   },
   {
    "name": "Stove Kraft",
    "sector": "Consumer Durables",
    "ticker": "Stove Kraft",
    "isin": "INE00IN01015",
-   "price": 737.85,
-   "marketCap": 2442.82,
-   "peRatio": 49.25
+   "price": 733.25,
+   "marketCap": 2427.59,
+   "peRatio": 48.94
   },
   {
    "name": "Stylam Industrie",
    "sector": "Consumer Durables",
    "ticker": "STYLAMIND",
    "isin": "INE239C01020",
-   "price": 3248.8,
-   "marketCap": 5506.09,
-   "peRatio": 31.46
+   "price": 3282.9,
+   "marketCap": 5563.88,
+   "peRatio": 31.79
   },
   {
    "name": "Symphony",
    "sector": "Consumer Durables",
    "ticker": "Symphony",
    "isin": "INE225D01027",
-   "price": 536.35,
-   "marketCap": 3683.19,
+   "price": 527.1,
+   "marketCap": 3619.67,
    "peRatio": null
   },
   {
@@ -2301,125 +2301,125 @@
    "sector": "Consumer Durables",
    "ticker": "TTK Prestige",
    "isin": "INE690A01028",
-   "price": 530.4,
-   "marketCap": 7264.7,
-   "peRatio": 28.47
+   "price": 517.15,
+   "marketCap": 7083.22,
+   "peRatio": 27.76
   },
   {
    "name": "V-Guard Industri",
    "sector": "Consumer Durables",
    "ticker": "VGUARD",
    "isin": "INE951I01027",
-   "price": 296.25,
-   "marketCap": 12943.61,
-   "peRatio": 30.36
+   "price": 303.3,
+   "marketCap": 13251.63,
+   "peRatio": 31.08
   },
   {
    "name": "Varmora Granito",
    "sector": "Consumer Durables",
    "ticker": "VARMORA",
    "isin": "INE0M5301040",
-   "price": 125.67,
-   "marketCap": 2840.29,
-   "peRatio": 31.47
+   "price": 127.41,
+   "marketCap": 2879.62,
+   "peRatio": 31.91
   },
   {
    "name": "Voltas",
    "sector": "Consumer Durables",
    "ticker": "Voltas",
    "isin": "INE226A01021",
-   "price": 1186.8,
-   "marketCap": 39269.4,
-   "peRatio": 80.89
+   "price": 1214.3,
+   "marketCap": 40179.33,
+   "peRatio": 82.76
   },
   {
    "name": "Wakefit Innovations",
    "sector": "Consumer Durables",
    "ticker": "WAKEFIT",
    "isin": "INE0E7301029",
-   "price": 138.14,
-   "marketCap": 4581.35,
-   "peRatio": 23.31
+   "price": 135.01,
+   "marketCap": 4477.54,
+   "peRatio": 22.78
   },
   {
    "name": "Whirlpool India",
    "sector": "Consumer Durables",
    "ticker": "WHIRLPOOL",
    "isin": "INE716A01013",
-   "price": 789.55,
-   "marketCap": 10017.17,
-   "peRatio": 38.18
+   "price": 807.9,
+   "marketCap": 10249.98,
+   "peRatio": 39.07
   },
   {
    "name": "HEG",
    "sector": "Elect and Refrac",
    "ticker": "HEGAM",
    "isin": "INE545A01024",
-   "price": 285.79,
-   "marketCap": 9425.32,
-   "peRatio": 26.08
+   "price": 359.65,
+   "marketCap": 11861.22,
+   "peRatio": 32.82
   },
   {
    "name": "IFGL Refractories",
    "sector": "Elect and Refrac",
    "ticker": "IFGL Refractories",
    "isin": "INE133Y01011",
-   "price": 177.54,
-   "marketCap": 1279.68,
-   "peRatio": 22.9
+   "price": 180.54,
+   "marketCap": 1301.31,
+   "peRatio": 23.29
   },
   {
    "name": "Monolithisch India",
    "sector": "Elect and Refrac",
    "ticker": "MONOLITH",
    "isin": "INE1DV401010",
-   "price": 1535.4,
-   "marketCap": 3337.35,
-   "peRatio": 94.16
+   "price": 1628.2,
+   "marketCap": 3539.06,
+   "peRatio": 99.79
   },
   {
    "name": "RHI Magnesita",
    "sector": "Elect and Refrac",
    "ticker": "RHI Magnesita",
    "isin": "INE743M01012",
-   "price": 344.85,
-   "marketCap": 7121.2,
-   "peRatio": 33.73
+   "price": 354.5,
+   "marketCap": 7320.48,
+   "peRatio": 34.67
   },
   {
    "name": "Anawil Wire",
    "sector": "Electrical Equipment",
    "ticker": "ANAWIL",
    "isin": "INE1J5V01013",
-   "price": 390,
-   "marketCap": 974.99,
-   "peRatio": 20.01
+   "price": 377.65,
+   "marketCap": 944.12,
+   "peRatio": 19.34
   },
   {
    "name": "Apar Inds.",
    "sector": "Electrical Equipment",
    "ticker": "APARINDS",
    "isin": "INE372A01015",
-   "price": 14160,
-   "marketCap": 59291.23,
-   "peRatio": 42.28
+   "price": 15701,
+   "marketCap": 65743.76,
+   "peRatio": 46.96
   },
   {
    "name": "Elecon Engg.Co",
    "sector": "Electrical Equipment",
    "ticker": "ELECON",
    "isin": "INE205B01031",
-   "price": 440.95,
-   "marketCap": 9894.91,
-   "peRatio": 31.8
+   "price": 447.65,
+   "marketCap": 10045.26,
+   "peRatio": 32.29
   },
   {
    "name": "Exicom Tele-Sys.",
    "sector": "Electrical Equipment",
    "ticker": "EXICOM",
    "isin": "INE777F01014",
-   "price": 126.1,
-   "marketCap": 1753.8,
+   "price": 140.76,
+   "marketCap": 1957.69,
    "peRatio": null
   },
   {
@@ -2427,665 +2427,665 @@
    "sector": "Electrical Equipment",
    "ticker": "GVPIL",
    "isin": "INE878A01011",
-   "price": 565.05,
-   "marketCap": 3798.69,
-   "peRatio": 10.28
+   "price": 580.7,
+   "marketCap": 3903.9,
+   "peRatio": 10.55
   },
   {
    "name": "Genus Power",
    "sector": "Electrical Equipment",
    "ticker": "GENUSPOWER",
    "isin": "INE955D01029",
-   "price": 260.25,
-   "marketCap": 7917.91,
-   "peRatio": 11.89
+   "price": 252.45,
+   "marketCap": 7680.6,
+   "peRatio": 11.53
   },
   {
    "name": "Inox Wind",
    "sector": "Electrical Equipment",
    "ticker": "Inox Wind",
    "isin": "INE066P01011",
-   "price": 53.35,
-   "marketCap": 9220.15,
-   "peRatio": 29.61
+   "price": 52.5,
+   "marketCap": 9073.25,
+   "peRatio": 29.14
   },
   {
    "name": "KP Green Engg.",
    "sector": "Electrical Equipment",
    "ticker": "kp-green-engg.",
    "isin": "INE0QVH01025",
-   "price": 231,
-   "marketCap": 1153,
-   "peRatio": 10.3
+   "price": 226,
+   "marketCap": 1132,
+   "peRatio": 10.1
   },
   {
    "name": "Parth Electricals",
    "sector": "Electrical Equipment",
    "ticker": "PARTH",
    "isin": "INE1H7V01011",
-   "price": 470.95,
-   "marketCap": 657.82,
-   "peRatio": 38.16
+   "price": 450.1,
+   "marketCap": 628.7,
+   "peRatio": 36.47
   },
   {
    "name": "Prostarm Info Systems",
    "sector": "Electrical Equipment",
    "ticker": "PROSTARM",
    "isin": "INE0BX301013",
-   "price": 128.54,
-   "marketCap": 756.77,
-   "peRatio": 22.57
+   "price": 138.81,
+   "marketCap": 817.24,
+   "peRatio": 24.38
   },
   {
    "name": "RIR Power Electr",
    "sector": "Electrical Equipment",
    "ticker": "rir-power-electr",
    "isin": "INE302D01024",
-   "price": 138.27,
-   "marketCap": 1100.25,
-   "peRatio": 116.51
+   "price": 136.72,
+   "marketCap": 1087.91,
+   "peRatio": 115.2
   },
   {
    "name": "RMC Switchgears",
    "sector": "Electrical Equipment",
    "ticker": "RMC",
    "isin": "INE655V01019",
-   "price": 200.55,
-   "marketCap": 212.22,
-   "peRatio": 16.8
+   "price": 197.88,
+   "marketCap": 209.39,
+   "peRatio": 16.58
   },
   {
    "name": "Salzer Electronics",
    "sector": "Electrical Equipment",
    "ticker": "Salzer Electronics",
    "isin": "INE457F01013",
-   "price": 526.55,
-   "marketCap": 931.08,
-   "peRatio": 20.65
+   "price": 496.3,
+   "marketCap": 877.59,
+   "peRatio": 19.46
   },
   {
    "name": "Servotech Renew",
    "sector": "Electrical Equipment",
    "ticker": "SERVOTECH",
    "isin": "INE782X01033",
-   "price": 63.03,
-   "marketCap": 1423.5,
-   "peRatio": 31.29
+   "price": 64.33,
+   "marketCap": 1452.86,
+   "peRatio": 31.94
   },
   {
    "name": "TD Power Systems",
    "sector": "Electrical Equipment",
    "ticker": "TD Power Systems",
    "isin": "INE419M01035",
-   "price": 617.65,
-   "marketCap": 19298.9,
-   "peRatio": 57.06
+   "price": 676.7,
+   "marketCap": 21143.96,
+   "peRatio": 62.52
   },
   {
    "name": "Triveni Turbine",
    "sector": "Electrical Equipment",
    "ticker": "Triveni Turbine",
    "isin": "INE152M01016",
-   "price": 455.2,
-   "marketCap": 14470.74,
-   "peRatio": 46.83
+   "price": 478.8,
+   "marketCap": 15220.98,
+   "peRatio": 49.26
   },
   {
    "name": "Vivid Electromech",
    "sector": "Electrical Equipment",
    "ticker": "VIVIDEL",
    "isin": "INE24H301028",
-   "price": 990.85,
-   "marketCap": 880.65,
-   "peRatio": 25.05
+   "price": 1008.3,
+   "marketCap": 896.16,
+   "peRatio": 25.49
   },
   {
    "name": "Atlanta Electricals",
    "sector": "Electrical Transformers",
    "ticker": "Atlanta Electricals",
    "isin": "INE0Z4F01028",
-   "price": 1474.9,
-   "marketCap": 11341.48,
-   "peRatio": 50.34
+   "price": 1432.9,
+   "marketCap": 11018.52,
+   "peRatio": 48.89
   },
   {
    "name": "Kanohar Electricals",
    "sector": "Electrical Transformers",
    "ticker": "KANOHAR",
    "isin": "INE877D01025",
-   "price": 1028.05,
-   "marketCap": 8140.8,
-   "peRatio": 49.48
+   "price": 1051,
+   "marketCap": 8322.54,
+   "peRatio": 50.58
   },
   {
    "name": "Quality Power El",
    "sector": "Electrical Transformers",
    "ticker": "QPOWER",
    "isin": "INE0SII01026",
-   "price": 1496.8,
-   "marketCap": 11591.83,
-   "peRatio": 76.55
+   "price": 1741.3,
+   "marketCap": 13485.34,
+   "peRatio": 89.05
   },
   {
    "name": "Rishabh Instruments",
    "sector": "Electrical Transformers",
    "ticker": "Rishabh Instruments",
    "isin": "INE0N2P01017",
-   "price": 598.15,
-   "marketCap": 2314.66,
-   "peRatio": 30.13
+   "price": 598.55,
+   "marketCap": 2316.21,
+   "peRatio": 30.15
   },
   {
    "name": "Schneider Ele. Infra",
    "sector": "Electrical Transformers",
    "ticker": "Schneider Ele. Infra",
    "isin": "INE839M01018",
-   "price": 1032,
-   "marketCap": 24675.54,
-   "peRatio": 144.45
+   "price": 1127.9,
+   "marketCap": 26968.54,
+   "peRatio": 157.87
   },
   {
    "name": "Shilchar Tech.",
    "sector": "Electrical Transformers",
    "ticker": "shilchar-tech.",
    "isin": "INE024F01011",
-   "price": 3126.4,
-   "marketCap": 3576.66,
-   "peRatio": 28.72
+   "price": 3246.3,
+   "marketCap": 3713.83,
+   "peRatio": 29.82
   },
   {
    "name": "Supreme Power",
    "sector": "Electrical Transformers",
    "ticker": "SUPREMEPWR",
    "isin": "INE0QHG01026",
-   "price": 249.4,
-   "marketCap": 623.28,
-   "peRatio": 25.26
+   "price": 245.75,
+   "marketCap": 614.16,
+   "peRatio": 24.89
   },
   {
    "name": "Transformers & Rect",
    "sector": "Electrical Transformers",
    "ticker": "Transformers & Rect",
    "isin": "INE763I01026",
-   "price": 291.5,
-   "marketCap": 8749.83,
-   "peRatio": 28.75
+   "price": 302.75,
+   "marketCap": 9087.52,
+   "peRatio": 29.86
   },
   {
    "name": "Voltamp Transformers",
    "sector": "Electrical Transformers",
    "ticker": "VOLTAMP",
    "isin": "INE540H01012",
-   "price": 9663,
-   "marketCap": 9776.17,
-   "peRatio": 30.2
+   "price": 9693.5,
+   "marketCap": 9807.03,
+   "peRatio": 30.3
   },
   {
    "name": "Yash Highvoltage",
    "sector": "Electrical Transformers",
    "ticker": "Yash Highvoltage",
    "isin": "INE00GK01023",
-   "price": 1227,
-   "marketCap": 3668,
-   "peRatio": 59.7
+   "price": 1343,
+   "marketCap": 4015,
+   "peRatio": 65.3
   },
   {
    "name": "Aimtron",
    "sector": "EMS & Electronics",
    "ticker": "AIMTRON",
    "isin": "INE0RUV01018",
-   "price": 1936.45,
-   "marketCap": 4035.82,
-   "peRatio": 66.69
+   "price": 1944.25,
+   "marketCap": 4052.08,
+   "peRatio": 66.96
   },
   {
    "name": "Amber Enterprises",
    "sector": "EMS & Electronics",
    "ticker": "Amber Enterprises",
    "isin": "INE371P01015",
-   "price": 6769,
-   "marketCap": 23872.75,
-   "peRatio": 141.81
+   "price": 6771,
+   "marketCap": 23879.81,
+   "peRatio": 141.32
   },
   {
    "name": "Avalon Tech",
    "sector": "EMS & Electronics",
    "ticker": "AVALON",
    "isin": "INE0LCL01028",
-   "price": 1838,
-   "marketCap": 12292.97,
-   "peRatio": 82.83
+   "price": 2017.9,
+   "marketCap": 13496.18,
+   "peRatio": 90.94
   },
   {
    "name": "Centum Electronics",
    "sector": "EMS & Electronics",
    "ticker": "CENTUM",
    "isin": "INE320B01020",
-   "price": 3991.5,
-   "marketCap": 5892.26,
-   "peRatio": 57.74
+   "price": 4262.6,
+   "marketCap": 6292.46,
+   "peRatio": 61.65
   },
   {
    "name": "Cyient DLM",
    "sector": "EMS & Electronics",
    "ticker": "Cyient DLM",
    "isin": "INE055S01018",
-   "price": 787.5,
-   "marketCap": 6251.44,
-   "peRatio": 74.44
+   "price": 879.25,
+   "marketCap": 6979.78,
+   "peRatio": 83.19
   },
   {
    "name": "IKIO Technologies",
    "sector": "EMS & Electronics",
    "ticker": "IKIO Technologies",
    "isin": "INE0LOJ01019",
-   "price": 190.45,
-   "marketCap": 1471.81,
-   "peRatio": 30.43
+   "price": 192.76,
+   "marketCap": 1489.66,
+   "peRatio": 30.69
   },
   {
    "name": "Kaynes Technology",
    "sector": "EMS & Electronics",
    "ticker": "KAYNES",
    "isin": "INE918Z01012",
-   "price": 2725,
-   "marketCap": 18266.94,
-   "peRatio": 68.68
+   "price": 2940,
+   "marketCap": 19708.19,
+   "peRatio": 74.1
   },
   {
    "name": "Maxvolt Energy Indus",
    "sector": "EMS & Electronics",
    "ticker": "MAXVOLT",
    "isin": "INE10A501018",
-   "price": 359.55,
-   "marketCap": 392.05,
-   "peRatio": 12.45
+   "price": 363.05,
+   "marketCap": 395.87,
+   "peRatio": 12.57
   },
   {
    "name": "PG Electroplast",
    "sector": "EMS & Electronics",
    "ticker": "PG Electroplast",
    "isin": "INE457L01029",
-   "price": 571,
-   "marketCap": 16373.83,
-   "peRatio": 75.51
+   "price": 569,
+   "marketCap": 16316.48,
+   "peRatio": 75.25
   },
   {
    "name": "Sahasra Electronic",
    "sector": "EMS & Electronics",
    "ticker": "SAHASRA",
    "isin": "INE0RBQ01018",
-   "price": 327.95,
-   "marketCap": 819.64,
-   "peRatio": 45.32
+   "price": 326.1,
+   "marketCap": 815.01,
+   "peRatio": 45.06
   },
   {
    "name": "Syrma SGS Tech.",
    "sector": "EMS & Electronics",
    "ticker": "SYRMA",
    "isin": "INE0DYJ01015",
-   "price": 1502,
-   "marketCap": 28963.14,
-   "peRatio": 68.18
+   "price": 1600.7,
+   "marketCap": 30866.38,
+   "peRatio": 72.66
   },
   {
    "name": "Vinyas Innovativ",
    "sector": "EMS & Electronics",
    "ticker": "VINYAS",
    "isin": "INE0OLS01010",
-   "price": 1363.65,
-   "marketCap": 1716.12,
-   "peRatio": 48.24
+   "price": 1461,
+   "marketCap": 1838.63,
+   "peRatio": 51.68
   },
   {
    "name": "Virtuoso Optoelectro",
    "sector": "EMS & Electronics",
    "ticker": "Virtuoso Optoelectro",
    "isin": "INE0I0T01010",
-   "price": 484.15,
-   "marketCap": 1658.27,
-   "peRatio": 68.77
+   "price": 493.7,
+   "marketCap": 1690.98,
+   "peRatio": 70.13
   },
   {
    "name": "HDFC Bank",
    "sector": "Finance",
    "ticker": "HDFCBANK",
    "isin": "INE040A01034",
-   "price": 857.25,
-   "marketCap": 1321596.62,
-   "peRatio": 16.54
+   "price": 862,
+   "marketCap": 1328919.55,
+   "peRatio": 16.63
   },
   {
    "name": "ICICI Bank",
    "sector": "Finance",
    "ticker": "ICICIBANK",
    "isin": "INE090A01021",
-   "price": 1593.4,
-   "marketCap": 1143816.07,
-   "peRatio": 19.42
+   "price": 1643,
+   "marketCap": 1179421.24,
+   "peRatio": 20.02
   },
   {
    "name": "Manba Finance",
    "sector": "Finance",
    "ticker": "MANBA",
    "isin": "INE939X01013",
-   "price": 129.51,
-   "marketCap": 650.65,
-   "peRatio": 12.71
+   "price": 129.15,
+   "marketCap": 648.84,
+   "peRatio": 12.67
   },
   {
    "name": "Northern ARC Capital",
    "sector": "Finance",
    "ticker": "NORTHARC",
    "isin": "INE850M01015",
-   "price": 274.6,
-   "marketCap": 4443.24,
-   "peRatio": 9.32
+   "price": 259.75,
+   "marketCap": 4202.96,
+   "peRatio": 8.82
   },
   {
    "name": "OnEMI Technology",
    "sector": "Finance",
    "ticker": "KISSHT",
    "isin": "INE12F801023",
-   "price": 333.05,
-   "marketCap": 5903.95,
-   "peRatio": 15.49
+   "price": 327.25,
+   "marketCap": 6698.05,
+   "peRatio": 17.57
   },
   {
    "name": "Paisalo Digital",
    "sector": "Finance",
    "ticker": "PAISALO",
    "isin": "INE420C01059",
-   "price": 72.25,
-   "marketCap": 6604.73,
-   "peRatio": 24.85
+   "price": 72.95,
+   "marketCap": 6668.72,
+   "peRatio": 25.09
   },
   {
    "name": "SG Finserve",
    "sector": "Finance",
    "ticker": "SGFIN",
    "isin": "INE618R01015",
-   "price": 633.3,
-   "marketCap": 4173.13,
-   "peRatio": 22.3
+   "price": 613.7,
+   "marketCap": 4043.98,
+   "peRatio": 21.61
   },
   {
    "name": "State Bank of India",
    "sector": "Finance",
    "ticker": "SBIN",
    "isin": "INE062A01020",
-   "price": 1123.9,
-   "marketCap": 1037445.88,
-   "peRatio": 12.1
+   "price": 1116,
+   "marketCap": 1030153.57,
+   "peRatio": 12.01
   },
   {
    "name": "ADF Foods",
    "sector": "Food Products",
    "ticker": "ADF Foods",
    "isin": "INE982B01027",
-   "price": 223.28,
-   "marketCap": 2453.03,
-   "peRatio": 25.57
+   "price": 232.65,
+   "marketCap": 2555.98,
+   "peRatio": 26.73
   },
   {
    "name": "Apex Frozen Foods",
    "sector": "Food Products",
    "ticker": "Apex Frozen Foods",
    "isin": "INE346W01013",
-   "price": 283.25,
-   "marketCap": 885.16,
-   "peRatio": 17.83
+   "price": 298.4,
+   "marketCap": 932.5,
+   "peRatio": 18.78
   },
   {
    "name": "Avanti Feeds",
    "sector": "Food Products",
    "ticker": "Avanti Feeds",
    "isin": "INE871C01038",
-   "price": 710.8,
-   "marketCap": 9684.34,
-   "peRatio": 20.88
+   "price": 696.45,
+   "marketCap": 9488.83,
+   "peRatio": 20.53
   },
   {
    "name": "Bikaji Foods",
    "sector": "Food Products",
    "ticker": "BIKAJI",
    "isin": "INE00E101023",
-   "price": 527.4,
-   "marketCap": 13223.84,
-   "peRatio": 53.03
+   "price": 508.6,
+   "marketCap": 12752.45,
+   "peRatio": 51.06
   },
   {
    "name": "CCL Products",
    "sector": "Food Products",
    "ticker": "CCL",
    "isin": "INE421D01022",
-   "price": 922,
-   "marketCap": 12311.27,
-   "peRatio": 26.63
+   "price": 962.55,
+   "marketCap": 12852.73,
+   "peRatio": 27.8
   },
   {
    "name": "Freshara Agro",
    "sector": "Food Products",
    "ticker": "FRESHARA",
    "isin": "INE0SFW01015",
-   "price": 389.85,
-   "marketCap": 916.12,
-   "peRatio": 21.19
+   "price": 381,
+   "marketCap": 895.32,
+   "peRatio": 20.78
   },
   {
    "name": "Ganesh Consumer Prod",
    "sector": "Food Products",
    "ticker": "Ganesh Consumer Prod",
    "isin": "INE652V01016",
-   "price": 174.04,
-   "marketCap": 703.35,
-   "peRatio": 13.24
+   "price": 172.13,
+   "marketCap": 695.63,
+   "peRatio": 13.09
   },
   {
    "name": "Godrej Agrovet",
    "sector": "Food Products",
    "ticker": "Godrej Agrovet",
    "isin": "INE850D01014",
-   "price": 579.95,
-   "marketCap": 11158.9,
-   "peRatio": 22.68
+   "price": 590.1,
+   "marketCap": 11354.2,
+   "peRatio": 23.14
   },
   {
    "name": "Gopal Snacks",
    "sector": "Food Products",
    "ticker": "Gopal Snacks",
    "isin": "INE0L9R01028",
-   "price": 271.59,
-   "marketCap": 3385.83,
-   "peRatio": 52.51
+   "price": 267.3,
+   "marketCap": 3332.34,
+   "peRatio": 51.68
   },
   {
    "name": "Hindustan Foods",
    "sector": "Food Products",
    "ticker": "Hindustan Foods",
    "isin": "INE254N01026",
-   "price": 555,
-   "marketCap": 6724.53,
-   "peRatio": 38.96
+   "price": 569.65,
+   "marketCap": 6902.03,
+   "peRatio": 39.99
   },
   {
    "name": "Kaveri Seed Company",
    "sector": "Food Products",
    "ticker": "KSCL",
    "isin": "INE455I01029",
-   "price": 695.5,
-   "marketCap": 3577.59,
-   "peRatio": 13.91
+   "price": 711.4,
+   "marketCap": 3659.38,
+   "peRatio": 14.23
   },
   {
    "name": "KRBL",
    "sector": "Food Products",
    "ticker": "KRBL",
    "isin": "INE001B01026",
-   "price": 414.6,
-   "marketCap": 9489.77,
-   "peRatio": 11.29
+   "price": 409.05,
+   "marketCap": 9362.74,
+   "peRatio": 11.14
   },
   {
    "name": "LT Foods",
    "sector": "Food Products",
    "ticker": "LT Foods",
    "isin": "INE818H01020",
-   "price": 421.15,
-   "marketCap": 14624.56,
-   "peRatio": 22.3
+   "price": 403.55,
+   "marketCap": 14013.39,
+   "peRatio": 21.37
   },
   {
    "name": "Manorama Industries",
    "sector": "Food Products",
    "ticker": "Manorama Industries",
    "isin": "INE00VM01036",
-   "price": 1864,
-   "marketCap": 11766.01,
-   "peRatio": 41.37
+   "price": 1819,
+   "marketCap": 11481.96,
+   "peRatio": 40.37
   },
   {
    "name": "Milky Mist Dairy",
    "sector": "Food Products",
    "ticker": "MILKYMIST",
    "isin": "INE00IT01020",
-   "price": 359.75,
-   "marketCap": 27695.12,
-   "peRatio": 157.53
+   "price": 364.9,
+   "marketCap": 28091.59,
+   "peRatio": 159.79
   },
   {
    "name": "Mrs Bectors Food",
    "sector": "Food Products",
    "ticker": "BECTORFOOD",
    "isin": "INE495P01020",
-   "price": 228.76,
-   "marketCap": 7022.72,
-   "peRatio": 44.44
+   "price": 215,
+   "marketCap": 6600.3,
+   "peRatio": 41.72
   },
   {
    "name": "Orkla India",
    "sector": "Food Products",
    "ticker": "ORKLAINDIA",
    "isin": "INE16NZ01023",
-   "price": 533.35,
-   "marketCap": 7306.32,
-   "peRatio": 22.83
+   "price": 533,
+   "marketCap": 7301.53,
+   "peRatio": 22.82
   },
   {
    "name": "Piccadily Agro",
    "sector": "Food Products",
    "ticker": "PICCADIL",
    "isin": "INE546C01010",
-   "price": 518,
-   "marketCap": 5106.04,
-   "peRatio": 37.23
+   "price": 499.25,
+   "marketCap": 4921.21,
+   "peRatio": 35.88
   },
   {
    "name": "Regaal Resources",
    "sector": "Food Products",
    "ticker": "REGAAL",
    "isin": "INE0MHO01029",
-   "price": 95.25,
-   "marketCap": 981.02,
-   "peRatio": 15.15
+   "price": 93.25,
+   "marketCap": 960.42,
+   "peRatio": 14.83
   },
   {
    "name": "Venkys India",
    "sector": "Food Products",
    "ticker": "Venkys India",
    "isin": "INE398A01010",
-   "price": 1374,
-   "marketCap": 1935.6,
-   "peRatio": 9.03
+   "price": 1355.9,
+   "marketCap": 1910.1,
+   "peRatio": 8.91
   },
   {
    "name": "Vintage Coffee",
    "sector": "Food Products",
    "ticker": "VINCOFE",
    "isin": "INE498Q01014",
-   "price": 151.41,
-   "marketCap": 2217.98,
-   "peRatio": 39.9
+   "price": 149.48,
+   "marketCap": 2189.71,
+   "peRatio": 39.39
   },
   {
    "name": "Zydus Wellness",
    "sector": "Food Products",
    "ticker": "Zydus Wellness",
    "isin": "INE768C01028",
-   "price": 450.45,
-   "marketCap": 14331.55,
-   "peRatio": 57.06
+   "price": 454.25,
+   "marketCap": 14452.45,
+   "peRatio": 57.54
   },
   {
    "name": "AIA Engineering",
    "sector": "Forging",
    "ticker": "AIA Engineering",
    "isin": "INE212H01026",
-   "price": 3386.5,
-   "marketCap": 31602.94,
-   "peRatio": 25.48
+   "price": 3249.6,
+   "marketCap": 30325.39,
+   "peRatio": 24.4
   },
   {
    "name": "Behari Lal Engineering",
    "sector": "Forging",
    "ticker": "BLEL",
    "isin": "INE1EEM01017",
-   "price": 367.9,
-   "marketCap": 1556.31,
-   "peRatio": 22.76
+   "price": 388.3,
+   "marketCap": 1642.61,
+   "peRatio": 23.99
   },
   {
    "name": "Happy Forgings",
    "sector": "Forging",
    "ticker": "Happy Forgings",
    "isin": "INE330T01021",
-   "price": 1794.7,
-   "marketCap": 16942.17,
-   "peRatio": 48.18
+   "price": 1904,
+   "marketCap": 17973.98,
+   "peRatio": 51.11
   },
   {
    "name": "MM Forgings",
    "sector": "Forging",
    "ticker": "MMFL",
    "isin": "INE227C01017",
-   "price": 631.65,
-   "marketCap": 3049.71,
-   "peRatio": 22.56
+   "price": 674.6,
+   "marketCap": 3257.08,
+   "peRatio": 24.07
   },
   {
    "name": "Neetu Yoshi",
    "sector": "Forging",
    "ticker": "Neetu Yoshi",
    "isin": "INE0UZO01024",
-   "price": 191,
-   "marketCap": 760,
-   "peRatio": 29.8
+   "price": 171,
+   "marketCap": 681,
+   "peRatio": 26.7
   },
   {
    "name": "Nelcast",
    "sector": "Forging",
    "ticker": "Nelcast",
    "isin": "INE189I01024",
-   "price": 147.85,
-   "marketCap": 1286.31,
-   "peRatio": 24.46
+   "price": 160.2,
+   "marketCap": 1393.76,
+   "peRatio": 26.5
   },
   {
    "name": "Steelcast",
    "sector": "Forging",
    "ticker": "Steelcast",
    "isin": "INE124E01038",
-   "price": 351.4,
-   "marketCap": 3556.17,
-   "peRatio": 39.17
+   "price": 360.05,
+   "marketCap": 3643.71,
+   "peRatio": 40.13
   },
   {
    "name": "Synergy Green",
    "sector": "Forging",
    "ticker": "SGIL",
    "isin": "INE00QT01015",
-   "price": 529.55,
-   "marketCap": 823.08,
+   "price": 527,
+   "marketCap": 819.12,
    "peRatio": null
   },
   {
@@ -3093,35 +3093,35 @@
    "sector": "Hardware",
    "ticker": "Control Print",
    "isin": "INE663B01015",
-   "price": 614.2,
-   "marketCap": 982.36,
-   "peRatio": 29.3
+   "price": 630.2,
+   "marketCap": 1007.96,
+   "peRatio": 30.14
   },
   {
    "name": "GNG Electronics",
    "sector": "Hardware",
    "ticker": "GNG Electronics",
    "isin": "INE18JU01028",
-   "price": 521.35,
-   "marketCap": 5943.99,
-   "peRatio": 35.77
+   "price": 524.65,
+   "marketCap": 5981.61,
+   "peRatio": 36.06
   },
   {
    "name": "Rashi Peripheral",
    "sector": "Hardware",
    "ticker": "Rashi Peripheral",
    "isin": "INE0J1F01024",
-   "price": 652.7,
-   "marketCap": 4334.3,
-   "peRatio": 11.23
+   "price": 687.35,
+   "marketCap": 4564.4,
+   "peRatio": 11.83
   },
   {
    "name": "TVS Electronics",
    "sector": "Hardware",
    "ticker": "TVS Electronics",
    "isin": "INE236G01019",
-   "price": 361.8,
-   "marketCap": 674.77,
+   "price": 369.2,
+   "marketCap": 688.57,
    "peRatio": null
   },
   {
@@ -3129,342 +3129,342 @@
    "sector": "Health Products",
    "ticker": "ANONDITA",
    "isin": "INE0VTV01012",
-   "price": 1025.75,
-   "marketCap": 1953.52,
-   "peRatio": 48.56
+   "price": 1008.25,
+   "marketCap": 1920.19,
+   "peRatio": 47.7
   },
   {
    "name": "Laxmi Denta",
    "sector": "Health Products",
    "ticker": "Laxmi Denta",
    "isin": "INE0WO601020",
-   "price": 192.91,
-   "marketCap": 1061.57,
-   "peRatio": 29.23
+   "price": 186.13,
+   "marketCap": 1024.26,
+   "peRatio": 28.2
   },
   {
    "name": "OSEL Devices",
    "sector": "Health Products",
    "ticker": "OSELDEVICE",
    "isin": "INE0RMF01018",
-   "price": 314.65,
-   "marketCap": 559.91,
-   "peRatio": 17.44
+   "price": 288.75,
+   "marketCap": 513.82,
+   "peRatio": 16
   },
   {
    "name": "Poly Medicure",
    "sector": "Health Products",
    "ticker": "Poly Medicure",
    "isin": "INE205C01021",
-   "price": 1618.8,
-   "marketCap": 16408.39,
-   "peRatio": 51.95
+   "price": 1564.8,
+   "marketCap": 15861.04,
+   "peRatio": 50.18
   },
   {
    "name": "Prevest Denpro",
    "sector": "Health Products",
    "ticker": "Prevest Denpro",
    "isin": "INE0GAO01018",
-   "price": 333,
-   "marketCap": 399,
-   "peRatio": 16.9
+   "price": 343,
+   "marketCap": 412,
+   "peRatio": 17.4
   },
   {
    "name": "Sahajanand Medical Technologies",
    "sector": "Health Products",
    "ticker": "SMT",
    "isin": "INE356Y01018",
-   "price": 527.85,
-   "marketCap": 5365.43,
-   "peRatio": 74.76
+   "price": 521.35,
+   "marketCap": 5299.35,
+   "peRatio": 73.84
   },
   {
    "name": "Tarsons Products",
    "sector": "Health Products",
    "ticker": "Tarsons Products",
    "isin": "INE144Z01023",
-   "price": 292.7,
-   "marketCap": 1557.35,
-   "peRatio": 190.51
+   "price": 281,
+   "marketCap": 1495.1,
+   "peRatio": 182.89
   },
   {
    "name": "Vasa Denticity",
    "sector": "Health Products",
    "ticker": "DENTALKART",
    "isin": "INE0N5801013",
-   "price": 475,
-   "marketCap": 830.94,
-   "peRatio": 69.03
+   "price": 465,
+   "marketCap": 813.45,
+   "peRatio": 67.58
   },
   {
    "name": "3B Blackbio Diagnostics",
    "sector": "Healthcare",
    "ticker": "3b-blackbio-diagnostics",
    "isin": "INE994E01018",
-   "price": 1296,
-   "marketCap": 1112.31,
-   "peRatio": 18.98
+   "price": 1318.2,
+   "marketCap": 1131.37,
+   "peRatio": 19.33
   },
   {
    "name": "Indegene",
    "sector": "Healthcare",
    "ticker": "Indegene",
    "isin": "INE065X01017",
-   "price": 670.6,
-   "marketCap": 16159.23,
-   "peRatio": 37.94
+   "price": 684.6,
+   "marketCap": 16496.58,
+   "peRatio": 38.69
   },
   {
    "name": "Medi Assist Healthcare",
    "sector": "Healthcare",
    "ticker": "MEDIASSIST",
    "isin": "INE456Z01021",
-   "price": 276.4,
-   "marketCap": 2064.76,
-   "peRatio": 18.4
+   "price": 272.3,
+   "marketCap": 2034.13,
+   "peRatio": 18.13
   },
   {
    "name": "Molbio Diagnostics",
    "sector": "Healthcare",
    "ticker": "MOLBIO",
    "isin": "INE869T01028",
-   "price": 1475.7,
-   "marketCap": 17005.97,
-   "peRatio": 234.58
+   "price": 1449.3,
+   "marketCap": 16701.73,
+   "peRatio": 230.38
   },
   {
    "name": "Nephrocare Health",
    "sector": "Healthcare",
    "ticker": "NEPHROPLUS",
    "isin": "INE428V01029",
-   "price": 668.65,
-   "marketCap": 6723.88,
-   "peRatio": 52.45
+   "price": 683.15,
+   "marketCap": 6869.69,
+   "peRatio": 53.59
   },
   {
    "name": "Syngene International",
    "sector": "Healthcare",
    "ticker": "SYNGENE",
    "isin": "INE398R01022",
-   "price": 447.85,
-   "marketCap": 18078.32,
-   "peRatio": 67.98
+   "price": 451.95,
+   "marketCap": 18243.83,
+   "peRatio": 68.58
   },
   {
    "name": "Vimta Labs",
    "sector": "Healthcare",
    "ticker": "Vimta Labs",
    "isin": "INE579C01029",
-   "price": 496.6,
-   "marketCap": 2219.79,
-   "peRatio": 27.24
+   "price": 485.65,
+   "marketCap": 2170.85,
+   "peRatio": 26.64
   },
   {
    "name": "Dr Lal PathLabs",
    "sector": "Healthcare Diagnostic",
    "ticker": "LALPATHLAB",
    "isin": "INE600L01024",
-   "price": 1983.3,
-   "marketCap": 33289.46,
-   "peRatio": 54.99
+   "price": 1992.9,
+   "marketCap": 33450.59,
+   "peRatio": 55.2
   },
   {
    "name": "Krsnaa Diagnostics",
    "sector": "Healthcare Diagnostic",
    "ticker": "Krsnaa Diagnostics",
    "isin": "INE08LI01020",
-   "price": 513.05,
-   "marketCap": 1664.27,
-   "peRatio": 16.98
+   "price": 520.7,
+   "marketCap": 1689.08,
+   "peRatio": 17.23
   },
   {
    "name": "Metropolis Health.",
    "sector": "Healthcare Diagnostic",
    "ticker": "Metropolis Health.",
    "isin": "INE112L01020",
-   "price": 580.9,
-   "marketCap": 12047.14,
-   "peRatio": 52.22
+   "price": 625.7,
+   "marketCap": 12976.24,
+   "peRatio": 56.25
   },
   {
    "name": "Suraksha Diagnostic",
    "sector": "Healthcare Diagnostic",
    "ticker": "Suraksha Diagnostic",
    "isin": "INE877V01027",
-   "price": 311.3,
-   "marketCap": 1621.27,
-   "peRatio": 38.71
+   "price": 297.3,
+   "marketCap": 1548.36,
+   "peRatio": 37.02
   },
   {
    "name": "Thyrocare Technologies",
    "sector": "Healthcare Diagnostic",
    "ticker": "THYROCARE",
    "isin": "INE594H01019",
-   "price": 520.6,
-   "marketCap": 8286.15,
-   "peRatio": 47.33
+   "price": 525.55,
+   "marketCap": 8364.93,
+   "peRatio": 47.7
   },
   {
    "name": "Vijaya Diagnostic Centre",
    "sector": "Healthcare Diagnostic",
    "ticker": "VIJAYA",
    "isin": "INE043W01024",
-   "price": 1552.5,
-   "marketCap": 15990.4,
-   "peRatio": 78.53
+   "price": 1598.4,
+   "marketCap": 16463.15,
+   "peRatio": 80.85
   },
   {
    "name": "Artemis Medicare",
    "sector": "Hospitals",
    "ticker": "Artemis Medicare",
    "isin": "INE025R01021",
-   "price": 326.4,
-   "marketCap": 5167.12,
-   "peRatio": 44.2
+   "price": 328.05,
+   "marketCap": 5193.24,
+   "peRatio": 44.39
   },
   {
    "name": "Dr Agarwal's Health Care",
    "sector": "Hospitals",
    "ticker": "AGARWALEYE",
    "isin": "INE943P01029",
-   "price": 581.35,
-   "marketCap": 18430.32,
-   "peRatio": 102.74
+   "price": 547.55,
+   "marketCap": 17358.77,
+   "peRatio": 96.58
   },
   {
    "name": "Gaudium IVF",
    "sector": "Hospitals",
    "ticker": "GAUDIUMIVF",
    "isin": "INE0P8B01020",
-   "price": 96.5,
-   "marketCap": 702.39,
-   "peRatio": 30.27
+   "price": 96.09,
+   "marketCap": 699.41,
+   "peRatio": 30.14
   },
   {
    "name": "Global Health (Medanta)",
    "sector": "Hospitals",
    "ticker": "MEDANTA",
    "isin": "INE474Q01031",
-   "price": 1473.7,
-   "marketCap": 39623.63,
-   "peRatio": 61.22
+   "price": 1469.4,
+   "marketCap": 39508.02,
+   "peRatio": 61.04
   },
   {
    "name": "GPT Healthcare (Agilus)",
    "sector": "Hospitals",
    "ticker": "GPTHEALTH",
    "isin": "INE486R01017",
-   "price": 132.29,
-   "marketCap": 1085.5,
-   "peRatio": 20.86
+   "price": 136.67,
+   "marketCap": 1121.44,
+   "peRatio": 21.59
   },
   {
    "name": "HealthCare Global (HCG)",
    "sector": "Hospitals",
    "ticker": "HCG",
    "isin": "INE075I01017",
-   "price": 639.4,
-   "marketCap": 9546.38,
-   "peRatio": 240.36
+   "price": 645.6,
+   "marketCap": 9638.95,
+   "peRatio": 242.69
   },
   {
    "name": "Jupiter Life Line Hospitals",
    "sector": "Hospitals",
    "ticker": "JLHL",
    "isin": "INE682M01020",
-   "price": 345.3,
-   "marketCap": 11319.97,
-   "peRatio": 59.63
+   "price": 328.45,
+   "marketCap": 10767.58,
+   "peRatio": 56.72
   },
   {
    "name": "Krishna Inst.Medi",
    "sector": "Hospitals",
    "ticker": "Krishna Inst.Medi",
    "isin": "INE967H01025",
-   "price": 785.5,
-   "marketCap": 32991.51,
-   "peRatio": 162.28
+   "price": 781.8,
+   "marketCap": 32836.11,
+   "peRatio": 161.52
   },
   {
    "name": "Narayana Hrudayalaya",
    "sector": "Hospitals",
    "ticker": "NH",
    "isin": "INE410P01011",
-   "price": 1962.2,
-   "marketCap": 40099.68,
-   "peRatio": 44.3
+   "price": 2051.5,
+   "marketCap": 41924.62,
+   "peRatio": 46.32
   },
   {
    "name": "Park Medi World",
    "sector": "Hospitals",
    "ticker": "PARKHOSPS",
    "isin": "INE119201023",
-   "price": 236.34,
-   "marketCap": 10208.25,
-   "peRatio": 39.8
+   "price": 233.53,
+   "marketCap": 10086.88,
+   "peRatio": 39.33
   },
   {
    "name": "Rainbow Children's Medicare",
    "sector": "Hospitals",
    "ticker": "RAINBOW",
    "isin": "INE961O01016",
-   "price": 1272.8,
-   "marketCap": 12927.4,
-   "peRatio": 44.12
+   "price": 1341.9,
+   "marketCap": 13629.23,
+   "peRatio": 46.52
   },
   {
    "name": "Shalby",
    "sector": "Hospitals",
    "ticker": "Shalby",
    "isin": "INE597J01018",
-   "price": 129.26,
-   "marketCap": 1396.13,
-   "peRatio": 35.57
+   "price": 141.34,
+   "marketCap": 1526.61,
+   "peRatio": 38.89
   },
   {
    "name": "Yatharth Hospital",
    "sector": "Hospitals",
    "ticker": "Yatharth Hospital",
    "isin": "INE0JO301016",
-   "price": 1076.85,
-   "marketCap": 10375.92,
-   "peRatio": 54.47
+   "price": 1146,
+   "marketCap": 11042.21,
+   "peRatio": 57.97
   },
   {
    "name": "Brigade Hotel Ven.",
    "sector": "Hotels and Travels",
    "ticker": "Brigade Hotel Ven.",
    "isin": "INE03NU01014",
-   "price": 56.96,
-   "marketCap": 2163.58,
-   "peRatio": 27.36
+   "price": 56.15,
+   "marketCap": 2132.82,
+   "peRatio": 26.95
   },
   {
    "name": "Chalet Hotels",
    "sector": "Hotels and Travels",
    "ticker": "Chalet Hotels",
    "isin": "INE427F01016",
-   "price": 859.55,
-   "marketCap": 18823.64,
-   "peRatio": 31.54
+   "price": 893.15,
+   "marketCap": 19559.46,
+   "peRatio": 32.77
   },
   {
    "name": "EIH",
    "sector": "Hotels and Travels",
    "ticker": "EIH",
    "isin": "INE230A01023",
-   "price": 337.75,
-   "marketCap": 21121.68,
-   "peRatio": 27.96
+   "price": 359,
+   "marketCap": 22450.57,
+   "peRatio": 29.73
   },
   {
    "name": "Juniper Hotels",
    "sector": "Hotels and Travels",
    "ticker": "Juniper Hotels",
    "isin": "INE696F01016",
-   "price": 196.37,
-   "marketCap": 4369.28,
-   "peRatio": 21.47
+   "price": 195.77,
+   "marketCap": 4355.93,
+   "peRatio": 21.4
   },
   {
    "name": "Leela Palaces Hotels",
@@ -3480,125 +3480,125 @@
    "sector": "Hotels and Travels",
    "ticker": "Lemon Tree Hotels",
    "isin": "INE970X01018",
-   "price": 123.56,
-   "marketCap": 9789,
-   "peRatio": 36.73
+   "price": 125.41,
+   "marketCap": 9935.56,
+   "peRatio": 37.28
   },
   {
    "name": "Mahindra Holi.&Resor",
    "sector": "Hotels and Travels",
    "ticker": "Mahindra Holi.&Resor",
    "isin": "INE998I01010",
-   "price": 195.06,
-   "marketCap": 3941.55,
-   "peRatio": 80.57
+   "price": 193.67,
+   "marketCap": 3913.46,
+   "peRatio": 80
   },
   {
    "name": "Royal Orchid Hotels",
    "sector": "Hotels and Travels",
    "ticker": "Royal Orchid Hotels",
    "isin": "INE283H01019",
-   "price": 296.2,
-   "marketCap": 812.33,
-   "peRatio": 28.56
+   "price": 295.4,
+   "marketCap": 810.14,
+   "peRatio": 28.48
   },
   {
    "name": "Samhi Hotels",
    "sector": "Hotels and Travels",
    "ticker": "Samhi Hotels",
    "isin": "INE08U801020",
-   "price": 156.43,
-   "marketCap": 3478.37,
-   "peRatio": 8.23
+   "price": 152.41,
+   "marketCap": 3388.98,
+   "peRatio": 8.02
   },
   {
    "name": "Travel Food Services",
    "sector": "Hotels and Travels",
    "ticker": "TRAVELFOOD",
    "isin": "INE103V01028",
-   "price": 1108.1,
-   "marketCap": 14594.8,
-   "peRatio": 27.72
+   "price": 1116.5,
+   "marketCap": 14705.44,
+   "peRatio": 27.93
   },
   {
    "name": "Ventive Hospitality",
    "sector": "Hotels and Travels",
    "ticker": "Ventive Hospitality",
    "isin": "INE781S01027",
-   "price": 542.55,
-   "marketCap": 12670.8,
-   "peRatio": 27.86
+   "price": 531.25,
+   "marketCap": 12406.9,
+   "peRatio": 27.28
   },
   {
    "name": "Viceroy Hotels",
    "sector": "Hotels and Travels",
    "ticker": "Viceroy Hotels",
    "isin": "INE048C01025",
-   "price": 138.58,
-   "marketCap": 1064.04,
-   "peRatio": 51.5
+   "price": 136.57,
+   "marketCap": 1048.61,
+   "peRatio": 50.75
   },
   {
    "name": "Waterways Leisure Tourism",
    "sector": "Hotels and Travels",
    "ticker": "CORDELIA",
    "isin": "INE0LZF01039",
-   "price": 82.31,
-   "marketCap": 5958.79,
-   "peRatio": 82.7
+   "price": 93.1,
+   "marketCap": 6739.93,
+   "peRatio": 93.56
   },
   {
    "name": "Concord Control",
    "sector": "Industrial - Railway",
    "ticker": "concord-control",
    "isin": "INE0N0J01014",
-   "price": 2589,
-   "marketCap": 2688,
-   "peRatio": 47.9
+   "price": 2620,
+   "marketCap": 2720,
+   "peRatio": 48.5
   },
   {
    "name": "Cosmic CRF",
    "sector": "Industrial - Railway",
    "ticker": "COSMICCRF",
    "isin": "INE0ORA01015",
-   "price": 928,
-   "marketCap": 882,
-   "peRatio": 16.9
+   "price": 1072,
+   "marketCap": 1019,
+   "peRatio": 19.5
   },
   {
    "name": "Frontier Springs",
    "sector": "Industrial - Railway",
    "ticker": "Frontier Springs",
    "isin": "INE572D01014",
-   "price": 1419.1,
-   "marketCap": 1676.74,
-   "peRatio": 26.19
+   "price": 1523.6,
+   "marketCap": 1800.21,
+   "peRatio": 28.03
   },
   {
    "name": "Hind Rectifiers",
    "sector": "Industrial - Railway",
    "ticker": "HIRECT",
    "isin": "INE835D01023",
-   "price": 836.45,
-   "marketCap": 2965.94,
-   "peRatio": 96.87
+   "price": 878.85,
+   "marketCap": 3116.28,
+   "peRatio": 101.78
   },
   {
    "name": "Jupiter Wagons",
    "sector": "Industrial - Railway",
    "ticker": "Jupiter Wagons",
    "isin": "INE209L01016",
-   "price": 224.84,
-   "marketCap": 9609,
-   "peRatio": 55.79
+   "price": 203.76,
+   "marketCap": 8708.1,
+   "peRatio": 50.56
   },
   {
    "name": "MV Electrosystems",
    "sector": "Industrial - Railway",
    "ticker": "MVELECTRO",
    "isin": "INE0OWZ01020",
-   "price": 764,
-   "marketCap": 2084.4,
+   "price": 735.55,
+   "marketCap": 2006.78,
    "peRatio": null
   },
   {
@@ -3606,90 +3606,90 @@
    "sector": "Industrial - Railway",
    "ticker": "TEXRAIL",
    "isin": "INE621L01012",
-   "price": 124.85,
-   "marketCap": 5079.7,
-   "peRatio": 25.82
+   "price": 122.79,
+   "marketCap": 4995.89,
+   "peRatio": 25.39
   },
   {
    "name": "Titagarh Railsystems",
    "sector": "Industrial - Railway",
    "ticker": "Titagarh Railsystems",
    "isin": "INE615H01020",
-   "price": 751.35,
-   "marketCap": 10118.71,
-   "peRatio": 45.89
+   "price": 755.25,
+   "marketCap": 10171.24,
+   "peRatio": 46.13
   },
   {
    "name": "Bonfiglioli Transmissions",
    "sector": "Industrial Machinery",
    "ticker": "BONFIGLIOLI",
    "isin": "INE28SO01013",
-   "price": 803,
-   "marketCap": 15096.07,
-   "peRatio": 55.56
+   "price": 830.7,
+   "marketCap": 15616.81,
+   "peRatio": 57.48
   },
   {
    "name": "Jyoti CNC Auto.",
    "sector": "Industrial Machinery",
    "ticker": "JYOTICNC",
    "isin": "INE980O01024",
-   "price": 1058.65,
-   "marketCap": 24076.15,
-   "peRatio": 78.01
+   "price": 1122.3,
+   "marketCap": 25523.69,
+   "peRatio": 82.7
   },
   {
    "name": "LMW",
    "sector": "Industrial Machinery",
    "ticker": "LMW",
    "isin": "INE269B01029",
-   "price": 16974,
-   "marketCap": 18133.32,
-   "peRatio": 85.05
+   "price": 17830,
+   "marketCap": 19047.79,
+   "peRatio": 89.34
   },
   {
    "name": "Lohia Corp",
    "sector": "Industrial Machinery",
    "ticker": "LCL",
    "isin": "INE0QJW01029",
-   "price": 438.85,
-   "marketCap": 4636.45,
-   "peRatio": 20.72
+   "price": 465.2,
+   "marketCap": 4914.84,
+   "peRatio": 21.96
   },
   {
    "name": "Macpower CNC",
    "sector": "Industrial Machinery",
    "ticker": "MACPOWER",
    "isin": "INE155Z01011",
-   "price": 2082.2,
-   "marketCap": 2083.07,
-   "peRatio": 48.45
+   "price": 2504.8,
+   "marketCap": 2505.84,
+   "peRatio": 58.24
   },
   {
    "name": "Mamata Machinery",
    "sector": "Industrial Machinery",
    "ticker": "Mamata Machinery",
    "isin": "INE0TO701015",
-   "price": 328.7,
-   "marketCap": 808.86,
-   "peRatio": 150.25
+   "price": 323.6,
+   "marketCap": 796.31,
+   "peRatio": 147.92
   },
   {
    "name": "Aditya Infotech",
    "sector": "Industrials",
    "ticker": "Aditya Infotech",
    "isin": "INE819V01029",
-   "price": 4307.2,
-   "marketCap": 50954.36,
-   "peRatio": 82.48
+   "price": 4329.9,
+   "marketCap": 51222.91,
+   "peRatio": 82.91
   },
   {
    "name": "Ador Welding",
    "sector": "Industrials",
    "ticker": "Ador Welding",
    "isin": "INE045A01017",
-   "price": 1391.3,
-   "marketCap": 2421.25,
-   "peRatio": 20.59
+   "price": 1461.2,
+   "marketCap": 2542.9,
+   "peRatio": 21.57
   },
   {
    "name": "Airfloa Rail Techno.",
@@ -3697,178 +3697,178 @@
    "ticker": "AIRFLOA",
    "isin": "INE0XBS01012",
    "price": 464,
-   "marketCap": 1113,
-   "peRatio": 21.4
+   "marketCap": 1112,
+   "peRatio": 21.3
   },
   {
    "name": "Borosil Renewables",
    "sector": "Industrials",
    "ticker": "Borosil Renewables",
    "isin": "INE666D01022",
-   "price": 370.15,
-   "marketCap": 5204.02,
-   "peRatio": 12.64
+   "price": 405.55,
+   "marketCap": 5701.72,
+   "peRatio": 13.84
   },
   {
    "name": "Carborundum Univer.",
    "sector": "Industrials",
    "ticker": "Carborundum Univer.",
    "isin": "INE120A01034",
-   "price": 1001.2,
-   "marketCap": 19073.4,
-   "peRatio": 85.56
+   "price": 1033.8,
+   "marketCap": 19694.45,
+   "peRatio": 88.31
   },
   {
    "name": "DEE Development",
    "sector": "Industrials",
    "ticker": "DEEDEV",
    "isin": "INE841L01016",
-   "price": 436.75,
-   "marketCap": 3286.08,
-   "peRatio": 37.5
+   "price": 500.55,
+   "marketCap": 3766.11,
+   "peRatio": 43
   },
   {
    "name": "Diffusion Engineers",
    "sector": "Industrials",
    "ticker": "Diffusion Engineers",
    "isin": "INE184O01015",
-   "price": 427.85,
-   "marketCap": 1601.28,
-   "peRatio": 27.62
+   "price": 442.75,
+   "marketCap": 1657.05,
+   "peRatio": 28.59
   },
   {
    "name": "Everest Kanto Cylind",
    "sector": "Industrials",
    "ticker": "Everest Kanto Cylind",
    "isin": "INE184H01027",
-   "price": 100.51,
-   "marketCap": 1127.8,
-   "peRatio": 8.51
+   "price": 98.6,
+   "marketCap": 1106.37,
+   "peRatio": 8.35
   },
   {
    "name": "Fabtech Technologies",
    "sector": "Industrials",
    "ticker": "FABTECH",
    "isin": "INE0HF201011",
-   "price": 139.02,
-   "marketCap": 617.95,
-   "peRatio": 20.79
+   "price": 133.82,
+   "marketCap": 594.84,
+   "peRatio": 20
   },
   {
    "name": "Gala Precision Engi.",
    "sector": "Industrials",
    "ticker": "Gala Precision Engi.",
    "isin": "INE0RE001014",
-   "price": 1164.1,
-   "marketCap": 1491.93,
-   "peRatio": 37.02
+   "price": 1129.8,
+   "marketCap": 1447.97,
+   "peRatio": 35.94
   },
   {
    "name": "GMM Pfaudler",
    "sector": "Industrials",
    "ticker": "GMM Pfaudler",
    "isin": "INE541A01023",
-   "price": 1242.5,
-   "marketCap": 5585.94,
-   "peRatio": 47.37
+   "price": 1510.7,
+   "marketCap": 6791.69,
+   "peRatio": 57.64
   },
   {
    "name": "HBL Engineering",
    "sector": "Industrials",
    "ticker": "HBLENGINE",
    "isin": "INE292B01021",
-   "price": 757.95,
-   "marketCap": 21009.99,
-   "peRatio": 36.32
+   "price": 742.15,
+   "marketCap": 20572.02,
+   "peRatio": 35.56
   },
   {
    "name": "HLE Glascoat",
    "sector": "Industrials",
    "ticker": "HLE Glascoat",
    "isin": "INE461D01028",
-   "price": 392,
-   "marketCap": 2722.63,
-   "peRatio": 67.88
+   "price": 406.1,
+   "marketCap": 2820.56,
+   "peRatio": 70.32
   },
   {
    "name": "HPL Electric",
    "sector": "Industrials",
    "ticker": "HPL Electric",
    "isin": "INE495S01016",
-   "price": 242.39,
-   "marketCap": 1558.58,
-   "peRatio": 16.2
+   "price": 239.83,
+   "marketCap": 1542.12,
+   "peRatio": 16.03
   },
   {
    "name": "Hy-Tech Engineers",
    "sector": "Industrials",
    "ticker": "HTEL",
    "isin": "INE0LEG01024",
-   "price": 68.77,
-   "marketCap": 652.3,
-   "peRatio": 27.04
+   "price": 73.17,
+   "marketCap": 694.04,
+   "peRatio": 28.77
   },
   {
    "name": "ICE Make Refrig.",
    "sector": "Industrials",
    "ticker": "ICEMAKE",
    "isin": "INE520Y01019",
-   "price": 669.05,
-   "marketCap": 1214.15,
-   "peRatio": 95.85
+   "price": 678.95,
+   "marketCap": 1232.11,
+   "peRatio": 97.27
   },
   {
    "name": "Innomet Advanced Materials",
    "sector": "Industrials",
    "ticker": "INNOMET",
    "isin": "INE0S1D01010",
-   "price": 419.2,
-   "marketCap": 542.45,
-   "peRatio": 125.57
+   "price": 402.45,
+   "marketCap": 520.78,
+   "peRatio": 120.55
   },
   {
    "name": "Inox India",
    "sector": "Industrials",
    "ticker": "Inox India",
    "isin": "INE616N01034",
-   "price": 2139.3,
-   "marketCap": 19451.04,
-   "peRatio": 73.66
+   "price": 2240.6,
+   "marketCap": 20372.09,
+   "peRatio": 77.15
   },
   {
    "name": "Isgec Heavy Engg.",
    "sector": "Industrials",
    "ticker": "ISGEC",
    "isin": "INE858B01029",
-   "price": 1016.35,
-   "marketCap": 7473.17,
-   "peRatio": 30.94
+   "price": 986.2,
+   "marketCap": 7251.48,
+   "peRatio": 30.04
   },
   {
    "name": "Jash Engineering",
    "sector": "Industrials",
    "ticker": "Jash Engineering",
    "isin": "INE039O01029",
-   "price": 511.65,
-   "marketCap": 3233.31,
-   "peRatio": 36.16
+   "price": 541.05,
+   "marketCap": 3419.1,
+   "peRatio": 38.24
   },
   {
    "name": "JNK",
    "sector": "Industrials",
    "ticker": "JNKINDIA",
    "isin": "INE0OAF01028",
-   "price": 348.45,
-   "marketCap": 1949.71,
-   "peRatio": 25.94
+   "price": 355.35,
+   "marketCap": 1988.32,
+   "peRatio": 26.45
   },
   {
    "name": "John Cockerill",
    "sector": "Industrials",
    "ticker": "FLATPROD",
    "isin": "INE515A01019",
-   "price": 6802.5,
-   "marketCap": 3358.95,
+   "price": 7317.5,
+   "marketCap": 3613.24,
    "peRatio": null
   },
   {
@@ -3876,98 +3876,98 @@
    "sector": "Industrials",
    "ticker": "Kilburn Engg.",
    "isin": "INE338F01015",
-   "price": 384.7,
-   "marketCap": 2012.48,
-   "peRatio": 25.94
+   "price": 400.55,
+   "marketCap": 2095.39,
+   "peRatio": 27.01
   },
   {
    "name": "KRN Heat Exchan",
    "sector": "Industrials",
    "ticker": "KRN",
    "isin": "INE0Q3J01015",
-   "price": 979.3,
-   "marketCap": 6410.35,
-   "peRatio": 55.7
+   "price": 1059.3,
+   "marketCap": 6934.02,
+   "peRatio": 60.25
   },
   {
    "name": "Kusumgar",
    "sector": "Industrials",
    "ticker": "KUSUMGAR",
    "isin": "INE0ISX01025",
-   "price": 531.05,
-   "marketCap": 5575.57,
-   "peRatio": 43.61
+   "price": 529.8,
+   "marketCap": 5562.44,
+   "peRatio": 43.51
   },
   {
    "name": "Omnitech Engineering",
    "sector": "Industrials",
    "ticker": "OMNI",
    "isin": "INE0UH301010",
-   "price": 544.55,
-   "marketCap": 6734.23,
-   "peRatio": 60.16
+   "price": 591.2,
+   "marketCap": 7311.14,
+   "peRatio": 65.32
   },
   {
    "name": "Patil Automation",
    "sector": "Industrials",
    "ticker": "PATILAUTOM",
    "isin": "INE17GV01016",
-   "price": 305,
-   "marketCap": 665.53,
-   "peRatio": 31.55
+   "price": 315.95,
+   "marketCap": 689.43,
+   "peRatio": 32.68
   },
   {
    "name": "Pitti Engineering",
    "sector": "Industrials",
    "ticker": "Pitti Engineering",
    "isin": "INE450D01021",
-   "price": 886.55,
-   "marketCap": 3338.18,
-   "peRatio": 31.01
+   "price": 889.35,
+   "marketCap": 3348.72,
+   "peRatio": 31.11
   },
   {
    "name": "Praj Industries",
    "sector": "Industrials",
    "ticker": "Praj Industries",
    "isin": "INE074A01025",
-   "price": 255.64,
-   "marketCap": 4699,
-   "peRatio": 86.32
+   "price": 253.07,
+   "marketCap": 4651.76,
+   "peRatio": 85.45
   },
   {
    "name": "Shree Refrigrations",
    "sector": "Industrials",
    "ticker": "SHREEREF",
    "isin": "INE0FMZ01045",
-   "price": 275,
-   "marketCap": 984,
-   "peRatio": 36.7
+   "price": 302,
+   "marketCap": 1082,
+   "peRatio": 40.4
   },
   {
    "name": "Standard Glass",
    "sector": "Industrials",
    "ticker": "SETL",
    "isin": "INE0M4D01010",
-   "price": 359.15,
-   "marketCap": 7164.74,
-   "peRatio": 78.12
+   "price": 403.05,
+   "marketCap": 8040.51,
+   "peRatio": 87.61
   },
   {
    "name": "Subros",
    "sector": "Industrials",
    "ticker": "Subros",
    "isin": "INE287B01021",
-   "price": 644.2,
-   "marketCap": 4202.49,
-   "peRatio": 23.88
+   "price": 640.6,
+   "marketCap": 4179,
+   "peRatio": 23.75
   },
   {
    "name": "Tega Industries",
    "sector": "Industrials",
    "ticker": "Tega Industries",
    "isin": "INE011K01018",
-   "price": 1510,
-   "marketCap": 11344.28,
+   "price": 1607.7,
+   "marketCap": 12078.28,
    "peRatio": null
   },
   {
@@ -3975,206 +3975,206 @@
    "sector": "Industrials",
    "ticker": "TEMPSENS",
    "isin": "INE1KZI01025",
-   "price": 479.75,
-   "marketCap": 4021.87,
-   "peRatio": 57.29
+   "price": 522.55,
+   "marketCap": 4380.68,
+   "peRatio": 62.4
   },
   {
    "name": "The Anup Enginee",
    "sector": "Industrials",
    "ticker": "ANUP",
    "isin": "INE294Z01018",
-   "price": 1721.7,
-   "marketCap": 3448.82,
-   "peRatio": 57.14
+   "price": 1721.1,
+   "marketCap": 3447.62,
+   "peRatio": 57.1
   },
   {
    "name": "United Heat Transfer",
    "sector": "Industrials",
    "ticker": "UHTL",
    "isin": "INE0SMR01011",
-   "price": 211.15,
-   "marketCap": 401.27,
-   "peRatio": 80.01
+   "price": 213.95,
+   "marketCap": 406.59,
+   "peRatio": 81.07
   },
   {
    "name": "Vilas Transcore",
    "sector": "Industrials",
    "ticker": "VILAS",
    "isin": "INE0AZY01017",
-   "price": 305.6,
-   "marketCap": 748.11,
-   "peRatio": 18.96
+   "price": 303.1,
+   "marketCap": 741.99,
+   "peRatio": 18.8
   },
   {
    "name": "WPIL",
    "sector": "Industrials",
    "ticker": "WPIL",
    "isin": "INE765D01022",
-   "price": 342.2,
-   "marketCap": 3342.29,
-   "peRatio": 22.13
+   "price": 341.35,
+   "marketCap": 3333.99,
+   "peRatio": 22.08
   },
   {
    "name": "Aeroflex Industries",
    "sector": "Iron and Steel",
    "ticker": "AEROFLEX",
    "isin": "INE024001021",
-   "price": 484.65,
-   "marketCap": 6413.41,
-   "peRatio": 71.68
+   "price": 509,
+   "marketCap": 6735.64,
+   "peRatio": 75.25
   },
   {
    "name": "Bansal Wire Industries",
    "sector": "Iron and Steel",
    "ticker": "BANSALWIRE",
    "isin": "INE0B9K01033",
-   "price": 54.76,
-   "marketCap": 4286.5,
-   "peRatio": 26.99
+   "price": 54.78,
+   "marketCap": 4288.07,
+   "peRatio": 27
   },
   {
    "name": "Bharat Wire Ropes",
    "sector": "Iron and Steel",
    "ticker": "BHARATWIRE",
    "isin": "INE316L01019",
-   "price": 148.29,
-   "marketCap": 1019.98,
-   "peRatio": 15.8
+   "price": 145.8,
+   "marketCap": 1002.86,
+   "peRatio": 15.57
   },
   {
    "name": "Goodluck India",
    "sector": "Iron and Steel",
    "ticker": "GOODLUCK",
    "isin": "INE127I01024",
-   "price": 518.1,
-   "marketCap": 5166.26,
-   "peRatio": 24.5
+   "price": 510.65,
+   "marketCap": 5091.97,
+   "peRatio": 24.18
   },
   {
    "name": "Kirloskar Ferrous",
    "sector": "Iron and Steel",
    "ticker": "KIRLFER",
    "isin": "INE884B01025",
-   "price": 392.5,
-   "marketCap": 6473.17,
-   "peRatio": 16.34
+   "price": 382.8,
+   "marketCap": 6313.2,
+   "peRatio": 15.94
   },
   {
    "name": "Maharashtra Seamless",
    "sector": "Iron and Steel",
    "ticker": "MAHSEAMLES",
    "isin": "INE271B01025",
-   "price": 471.65,
-   "marketCap": 6320.07,
-   "peRatio": 9.21
+   "price": 476.2,
+   "marketCap": 6381.04,
+   "peRatio": 9.3
   },
   {
    "name": "Man Industries (I)",
    "sector": "Iron and Steel",
    "ticker": "MANINDS",
    "isin": "INE993A01026",
-   "price": 691.45,
-   "marketCap": 5186.54,
-   "peRatio": 22.28
+   "price": 726.5,
+   "marketCap": 5449.45,
+   "peRatio": 23.34
   },
   {
    "name": "Manaksia Coated Metals",
    "sector": "Iron and Steel",
    "ticker": "MANAKCOAT",
    "isin": "INE830Q01018",
-   "price": 165.68,
-   "marketCap": 1766.71,
-   "peRatio": 38.75
+   "price": 170.35,
+   "marketCap": 2020.93,
+   "peRatio": 44.33
   },
   {
    "name": "Ratnamani Metals",
    "sector": "Iron and Steel",
    "ticker": "RATNAMANI",
    "isin": "INE703B01027",
-   "price": 2296.4,
-   "marketCap": 16095.93,
-   "peRatio": 39.84
+   "price": 2251.4,
+   "marketCap": 15780.51,
+   "peRatio": 39.06
   },
   {
    "name": "Ratnaveer Precision",
    "sector": "Iron and Steel",
    "ticker": "RATNAVEER",
    "isin": "INE05CZ01011",
-   "price": 398.3,
-   "marketCap": 3342.79,
-   "peRatio": 43.81
+   "price": 453.4,
+   "marketCap": 3805.22,
+   "peRatio": 49.87
   },
   {
    "name": "Sambhv Steel Tubes",
    "sector": "Iron and Steel",
    "ticker": "SAMBHV",
    "isin": "INE12NJ01018",
-   "price": 177.3,
-   "marketCap": 5224.52,
-   "peRatio": 26.39
+   "price": 175.29,
+   "marketCap": 5165.3,
+   "peRatio": 26.14
   },
   {
    "name": "Scoda Tubes",
    "sector": "Iron and Steel",
    "ticker": "SCODATUBES",
    "isin": "INE090501011",
-   "price": 90.74,
-   "marketCap": 543.61,
-   "peRatio": 19.52
+   "price": 90.58,
+   "marketCap": 542.65,
+   "peRatio": 19.49
   },
   {
    "name": "Shivalik Bimetal",
    "sector": "Iron and Steel",
    "ticker": "SBCL",
    "isin": "INE386D01027",
-   "price": 1006.5,
-   "marketCap": 5797.86,
-   "peRatio": 49.61
+   "price": 1122.8,
+   "marketCap": 6467.8,
+   "peRatio": 55.34
   },
   {
    "name": "Shyam Metalics",
    "sector": "Iron and Steel",
    "ticker": "SHYAMMETL",
    "isin": "INE810G01011",
-   "price": 1305.4,
-   "marketCap": 36437.87,
-   "peRatio": 26.91
+   "price": 1364.3,
+   "marketCap": 38081.96,
+   "peRatio": 28.12
   },
   {
    "name": "Technocraft Industries",
    "sector": "Iron and Steel",
    "ticker": "TIIL",
    "isin": "INE545H01011",
-   "price": 2790.6,
-   "marketCap": 6327.07,
-   "peRatio": 16.79
+   "price": 2755.9,
+   "marketCap": 6248.4,
+   "peRatio": 16.58
   },
   {
    "name": "Usha Martin",
    "sector": "Iron and Steel",
    "ticker": "USHAMART",
    "isin": "INE228A01035",
-   "price": 464.7,
-   "marketCap": 14161.35,
-   "peRatio": 25.59
+   "price": 452.2,
+   "marketCap": 13780.42,
+   "peRatio": 24.9
   },
   {
    "name": "Vardhman Special Steels",
    "sector": "Iron and Steel",
    "ticker": "VSSL",
    "isin": "INE050M01012",
-   "price": 370.55,
-   "marketCap": 3583.26,
-   "peRatio": 22.21
+   "price": 381.35,
+   "marketCap": 3687.7,
+   "peRatio": 22.86
   },
   {
    "name": "Vedanta Iron & Steel",
    "sector": "Iron and Steel",
    "ticker": "VISL",
    "isin": "INE1CLE01013",
-   "price": 24.29,
-   "marketCap": 9498.33,
+   "price": 24.32,
+   "marketCap": 9510.06,
    "peRatio": null
   },
   {
@@ -4182,35 +4182,35 @@
    "sector": "Iron and Steel",
    "ticker": "VENUSPIPES",
    "isin": "INE0JA001018",
-   "price": 1743.8,
-   "marketCap": 3612.48,
-   "peRatio": 34.8
+   "price": 1763.8,
+   "marketCap": 3653.91,
+   "peRatio": 35.2
   },
   {
    "name": "Welspun Specialty",
    "sector": "Iron and Steel",
    "ticker": "WELSPLSOL",
    "isin": "INE731F01037",
-   "price": 43.08,
-   "marketCap": 2854.53,
-   "peRatio": 197.57
+   "price": 42.93,
+   "marketCap": 2844.59,
+   "peRatio": 196.88
   },
   {
    "name": "Aegis Logistics",
    "sector": "Logistics",
    "ticker": "AEGISLOG",
    "isin": "INE208C01025",
-   "price": 1297.9,
-   "marketCap": 45556.29,
-   "peRatio": 34.15
+   "price": 1372.4,
+   "marketCap": 52140.99,
+   "peRatio": 39.17
   },
   {
    "name": "Allcargo Global",
    "sector": "Logistics",
    "ticker": "AGL",
    "isin": "INE1YPB01014",
-   "price": 12.46,
-   "marketCap": 1224.55,
+   "price": 12.39,
+   "marketCap": 1217.67,
    "peRatio": null
   },
   {
@@ -4218,485 +4218,485 @@
    "sector": "Logistics",
    "ticker": "BLUEWATER",
    "isin": "INE0X3M01010",
-   "price": 519.7,
-   "marketCap": 571.67,
-   "peRatio": 12.24
+   "price": 506.35,
+   "marketCap": 556.99,
+   "peRatio": 11.93
   },
   {
    "name": "Delhivery",
    "sector": "Logistics",
    "ticker": "DELHIVERY",
    "isin": "INE148O01028",
-   "price": 458.6,
-   "marketCap": 34362.64,
-   "peRatio": 163.43
+   "price": 460.7,
+   "marketCap": 34519.99,
+   "peRatio": 164.23
   },
   {
    "name": "Glottis",
    "sector": "Logistics",
    "ticker": "GLOTTIS",
    "isin": "INE0TQE01026",
-   "price": 51.83,
-   "marketCap": 478.92,
-   "peRatio": 12.73
+   "price": 53.26,
+   "marketCap": 492.14,
+   "peRatio": 13.11
   },
   {
    "name": "Leap India",
    "sector": "Logistics",
    "ticker": "LEAPIND",
    "isin": "INE00GO01025",
-   "price": 128.93,
-   "marketCap": 5679.84,
-   "peRatio": 88.1
+   "price": 143.14,
+   "marketCap": 6305.84,
+   "peRatio": 97.81
   },
   {
    "name": "Shadowfax Tech.",
    "sector": "Logistics",
    "ticker": "Shadowfax Tech.",
    "isin": "INE12UN01015",
-   "price": 312.95,
-   "marketCap": 18366.66,
-   "peRatio": 81.95
+   "price": 320,
+   "marketCap": 18780.41,
+   "peRatio": 83.78
   },
   {
    "name": "Skyways Air Services",
    "sector": "Logistics",
    "ticker": "SKYWAYS",
    "isin": "INE0PX301025",
-   "price": 115.58,
-   "marketCap": 1679.88,
-   "peRatio": 29.93
+   "price": 115.44,
+   "marketCap": 1677.85,
+   "peRatio": 29.88
   },
   {
    "name": "TVS Supply Chain Sol",
    "sector": "Logistics",
    "ticker": "TVSSCS",
    "isin": "INE395N01027",
-   "price": 126.42,
-   "marketCap": 5577.95,
-   "peRatio": 61.56
+   "price": 125.46,
+   "marketCap": 5535.59,
+   "peRatio": 61.09
   },
   {
    "name": "Basilic Fly Studio",
    "sector": "Media and Entertainment",
    "ticker": "BASILIC",
    "isin": "INE0OCC01013",
-   "price": 143.5,
-   "marketCap": 362.55,
-   "peRatio": 8.98
+   "price": 137.25,
+   "marketCap": 346.76,
+   "peRatio": 8.59
   },
   {
    "name": "Saregama India",
    "sector": "Media and Entertainment",
    "ticker": "Saregama India",
    "isin": "INE979A01025",
-   "price": 618.35,
-   "marketCap": 11922.37,
-   "peRatio": 47.83
+   "price": 628.25,
+   "marketCap": 12113.26,
+   "peRatio": 48.6
   },
   {
    "name": "Simca Advertising",
    "sector": "Media and Entertainment",
    "ticker": "SIMCA",
    "isin": "INE1K4J01018",
-   "price": 501,
-   "marketCap": 599.78,
-   "peRatio": 28.37
+   "price": 488,
+   "marketCap": 584.21,
+   "peRatio": 27.63
   },
   {
    "name": "Tips Music",
    "sector": "Media and Entertainment",
    "ticker": "Tips Music",
    "isin": "INE716B01029",
-   "price": 777.5,
-   "marketCap": 9985.17,
-   "peRatio": 43.97
+   "price": 802.25,
+   "marketCap": 10303.02,
+   "peRatio": 45.37
   },
   {
    "name": "20 Microns",
    "sector": "Mining & Metals Recycle",
    "ticker": "20 Microns",
    "isin": "INE144J01027",
-   "price": 178.83,
-   "marketCap": 631.03,
-   "peRatio": 9.81
+   "price": 176.67,
+   "marketCap": 623.41,
+   "peRatio": 9.68
   },
   {
    "name": "Ardee Industries",
    "sector": "Mining & Metals Recycle",
    "ticker": "ARDEE",
    "isin": "INE0XNF01022",
-   "price": 38.3,
-   "marketCap": 1207.22,
-   "peRatio": 14.04
+   "price": 40.67,
+   "marketCap": 1281.92,
+   "peRatio": 14.91
   },
   {
    "name": "Ashapura Minechem",
    "sector": "Mining & Metals Recycle",
    "ticker": "Ashapura Minechem",
    "isin": "INE348A01023",
-   "price": 409.45,
-   "marketCap": 3911.32,
-   "peRatio": 10.64
+   "price": 421.95,
+   "marketCap": 4030.72,
+   "peRatio": 11.02
   },
   {
    "name": "Caliber Mining & Log",
    "sector": "Mining & Metals Recycle",
    "ticker": "Caliber Mining & Log",
    "isin": "INE11XY01018",
-   "price": 535.9,
-   "marketCap": 3503.49,
-   "peRatio": 20.51
+   "price": 550.25,
+   "marketCap": 3597.3,
+   "peRatio": 21.13
   },
   {
    "name": "CMR Green Tech",
    "sector": "Mining & Metals Recycle",
    "ticker": "CMRGREEN",
    "isin": "INE00WV01027",
-   "price": 197.08,
-   "marketCap": 4317.15,
-   "peRatio": 18.26
+   "price": 192.8,
+   "marketCap": 4223.39,
+   "peRatio": 17.85
   },
   {
    "name": "Godavari Power",
    "sector": "Mining & Metals Recycle",
    "ticker": "GPIL",
    "isin": "INE177H01039",
-   "price": 211.14,
-   "marketCap": 14214.77,
-   "peRatio": 18.76
+   "price": 215.5,
+   "marketCap": 14508.3,
+   "peRatio": 19.15
   },
   {
    "name": "Gravita India",
    "sector": "Mining & Metals Recycle",
    "ticker": "Gravita India",
    "isin": "INE024L01027",
-   "price": 1469.6,
-   "marketCap": 10846.89,
-   "peRatio": 27.29
+   "price": 1475.1,
+   "marketCap": 10887.48,
+   "peRatio": 27.32
   },
   {
    "name": "Jain Resource Recycling",
    "sector": "Mining & Metals Recycle",
    "ticker": "JAINREC",
    "isin": "INE0YD401026",
-   "price": 280.45,
-   "marketCap": 9677.93,
-   "peRatio": 27.08
+   "price": 277.8,
+   "marketCap": 9586.48,
+   "peRatio": 26.83
   },
   {
    "name": "Midwest",
    "sector": "Mining & Metals Recycle",
    "ticker": "MIDWESTLTD",
    "isin": "INE0XAD01024",
-   "price": 967.3,
-   "marketCap": 3497.84,
-   "peRatio": 31.13
+   "price": 974.6,
+   "marketCap": 3524.23,
+   "peRatio": 31.36
   },
   {
    "name": "MMP Industries",
    "sector": "Mining & Metals Recycle",
    "ticker": "MMP",
    "isin": "INE511Y01018",
-   "price": 449.25,
-   "marketCap": 1141.21,
-   "peRatio": 23
+   "price": 459.1,
+   "marketCap": 1166.23,
+   "peRatio": 23.47
   },
   {
    "name": "Pondy Oxides & Chem.",
    "sector": "Mining & Metals Recycle",
    "ticker": "Pondy Oxides & Chem.",
    "isin": "INE063E01061",
-   "price": 372.65,
-   "marketCap": 2842.51,
-   "peRatio": 22.06
+   "price": 372.75,
+   "marketCap": 2843.27,
+   "peRatio": 22.07
   },
   {
    "name": "Aegis Vopak Terminals",
    "sector": "Oil",
    "ticker": "AEGISVOPAK",
    "isin": "INE0INX01018",
-   "price": 284.47,
-   "marketCap": 31519.03,
-   "peRatio": 104.31
+   "price": 301.25,
+   "marketCap": 33378.24,
+   "peRatio": 110.46
   },
   {
    "name": "Asian Energy Services",
    "sector": "Oil",
    "ticker": "ASIANENE",
    "isin": "INE276G01015",
-   "price": 349.45,
-   "marketCap": 1700.52,
-   "peRatio": 21.27
+   "price": 340.5,
+   "marketCap": 1656.96,
+   "peRatio": 20.71
   },
   {
    "name": "Chennai Petroleum Corporation",
    "sector": "Oil",
    "ticker": "CHENNPETRO",
    "isin": "INE178A01016",
-   "price": 1352.5,
-   "marketCap": 20140.27,
-   "peRatio": 3.53
+   "price": 1279.9,
+   "marketCap": 19059.17,
+   "peRatio": 3.34
   },
   {
    "name": "Deep Industries",
    "sector": "Oil",
    "ticker": "Deep Industries",
    "isin": "INE0FHS01024",
-   "price": 618.3,
-   "marketCap": 3957.12,
-   "peRatio": 9.34
+   "price": 624.15,
+   "marketCap": 3994.56,
+   "peRatio": 9.43
   },
   {
    "name": "Gandhar Oil Refinery (India)",
    "sector": "Oil",
    "ticker": "GANDHAR",
    "isin": "INE717W01049",
-   "price": 251.9,
-   "marketCap": 2465.59,
-   "peRatio": 5.42
+   "price": 248.92,
+   "marketCap": 2436.42,
+   "peRatio": 5.36
   },
   {
    "name": "Ganesh Benzoplast",
    "sector": "Oil",
    "ticker": "Ganesh Benzoplast",
    "isin": "INE388A01029",
-   "price": 89.62,
-   "marketCap": 645.17,
-   "peRatio": 9.91
+   "price": 85.3,
+   "marketCap": 614.07,
+   "peRatio": 9.41
   },
   {
    "name": "Gulf Oil Lubricant",
    "sector": "Oil",
    "ticker": "Gulf Oil Lubricant",
    "isin": "INE635Q01029",
-   "price": 1150.3,
-   "marketCap": 5700.37,
-   "peRatio": 13.61
+   "price": 1102.3,
+   "marketCap": 5462.51,
+   "peRatio": 13.03
   },
   {
    "name": "Jindal Drilling and Industries",
    "sector": "Oil",
    "ticker": "JINDRILL",
    "isin": "INE742C01031",
-   "price": 494.85,
-   "marketCap": 1434.13,
-   "peRatio": 11.17
+   "price": 522.55,
+   "marketCap": 1514.41,
+   "peRatio": 11.8
   },
   {
    "name": "South West Pinnacle",
    "sector": "Oil",
    "ticker": "South West Pinnacle",
    "isin": "INE980Y01015",
-   "price": 160.65,
-   "marketCap": 479.22,
-   "peRatio": 13.49
+   "price": 160.83,
+   "marketCap": 525.13,
+   "peRatio": 14.76
   },
   {
    "name": "TruAlt Bioenergy",
    "sector": "Oil",
    "ticker": "TruAlt Bioenergy",
    "isin": "INE0MWH01014",
-   "price": 319.65,
-   "marketCap": 2741.08,
-   "peRatio": 11.98
+   "price": 302.15,
+   "marketCap": 2591.01,
+   "peRatio": 11.32
   },
   {
    "name": "Vedanta Oil & Gas",
    "sector": "Oil",
    "ticker": "VOGL",
    "isin": "INE704J01044",
-   "price": 29.43,
-   "marketCap": 11508.27,
-   "peRatio": 20.18
+   "price": 29.31,
+   "marketCap": 11461.35,
+   "peRatio": 20.1
   },
   {
    "name": "AGI Greenpac",
    "sector": "Packaging",
    "ticker": "AGI Greenpac",
    "isin": "INE415A01038",
-   "price": 649.1,
-   "marketCap": 4199.51,
-   "peRatio": 11.8
+   "price": 644.4,
+   "marketCap": 4169.1,
+   "peRatio": 11.72
   },
   {
    "name": "Cosmo First",
    "sector": "Packaging",
    "ticker": "Cosmo First",
    "isin": "INE757A01017",
-   "price": 799.15,
-   "marketCap": 2097.75,
-   "peRatio": 9.39
+   "price": 790.35,
+   "marketCap": 2074.65,
+   "peRatio": 9.29
   },
   {
    "name": "EPL",
    "sector": "Packaging",
    "ticker": "EPL",
    "isin": "INE255A01020",
-   "price": 235.59,
-   "marketCap": 7547.63,
-   "peRatio": 18.16
+   "price": 232.5,
+   "marketCap": 7448.63,
+   "peRatio": 17.84
   },
   {
    "name": "Ester Industries",
    "sector": "Packaging",
    "ticker": "ESTER",
    "isin": "INE778B01029",
-   "price": 85.1,
-   "marketCap": 887.55,
-   "peRatio": 40.5
+   "price": 83.37,
+   "marketCap": 869.51,
+   "peRatio": 39.68
   },
   {
    "name": "Huhtamaki India",
    "sector": "Packaging",
    "ticker": "Huhtamaki India",
    "isin": "INE275B01026",
-   "price": 223.68,
-   "marketCap": 1689.27,
-   "peRatio": 12.31
+   "price": 232.63,
+   "marketCap": 1756.87,
+   "peRatio": 12.8
   },
   {
    "name": "Kanpur Plastipack",
    "sector": "Packaging",
    "ticker": "Kanpur Plastipack",
    "isin": "INE694E01014",
-   "price": 241.85,
-   "marketCap": 592.02,
-   "peRatio": 11.12
+   "price": 238.54,
+   "marketCap": 583.92,
+   "peRatio": 10.9
   },
   {
    "name": "Knack Packaging",
    "sector": "Packaging",
    "ticker": "KNACK",
    "isin": "INE17QZ01016",
-   "price": 204.88,
-   "marketCap": 2507.02,
-   "peRatio": 25.63
+   "price": 199.08,
+   "marketCap": 2436.05,
+   "peRatio": 24.9
   },
   {
    "name": "Mold-Tek Pack.",
    "sector": "Packaging",
    "ticker": "MOLDTKPAC",
    "isin": "INE893J01029",
-   "price": 330.3,
-   "marketCap": 2187.95,
-   "peRatio": 26.83
+   "price": 333.3,
+   "marketCap": 2207.82,
+   "peRatio": 27.07
   },
   {
    "name": "Pyramid Technoplast",
    "sector": "Packaging",
    "ticker": "Pyramid Technoplast",
    "isin": "INE0MIS01010",
-   "price": 148.33,
-   "marketCap": 545.63,
-   "peRatio": 15.74
+   "price": 147.27,
+   "marketCap": 541.73,
+   "peRatio": 15.63
   },
   {
    "name": "TCPL Packaging",
    "sector": "Packaging",
    "ticker": "TCPL Packaging",
    "isin": "INE822C01015",
-   "price": 4356,
-   "marketCap": 3963.96,
-   "peRatio": 28.11
+   "price": 4252.7,
+   "marketCap": 3869.96,
+   "peRatio": 27.44
   },
   {
    "name": "Ajanta Pharma",
    "sector": "Pharma",
    "ticker": "Ajanta Pharma",
    "isin": "INE031B01049",
-   "price": 3360.6,
-   "marketCap": 41993.73,
-   "peRatio": 33.24
+   "price": 3350.9,
+   "marketCap": 41872.52,
+   "peRatio": 33.16
   },
   {
    "name": "Alembic Pharma",
    "sector": "Pharma",
    "ticker": "Alembic Pharma",
    "isin": "INE901L01018",
-   "price": 1013.4,
-   "marketCap": 19919.71,
-   "peRatio": 22.18
+   "price": 1035.7,
+   "marketCap": 20358.04,
+   "peRatio": 22.74
   },
   {
    "name": "Beta Drugs",
    "sector": "Pharma",
    "ticker": "BETA",
    "isin": "INE351Y01019",
-   "price": 1718.3,
-   "marketCap": 1910.97,
-   "peRatio": 36.8
+   "price": 1713.4,
+   "marketCap": 1905.52,
+   "peRatio": 36.69
   },
   {
    "name": "Caplin Point Labs",
    "sector": "Pharma",
    "ticker": "CAPLIPOINT",
    "isin": "INE475E01026",
-   "price": 2062.7,
-   "marketCap": 15678.93,
-   "peRatio": 22.72
+   "price": 2035.6,
+   "marketCap": 15472.94,
+   "peRatio": 22.44
   },
   {
    "name": "Corona Remedies",
    "sector": "Pharma",
    "ticker": "CORONA",
    "isin": "INE02ZQ01018",
-   "price": 2283.7,
-   "marketCap": 13967.13,
-   "peRatio": 63.42
+   "price": 2251.4,
+   "marketCap": 13769.58,
+   "peRatio": 62.56
   },
   {
    "name": "Emcure Pharma",
    "sector": "Pharma",
    "ticker": "Emcure Pharma",
    "isin": "INE168P01015",
-   "price": 2308.6,
-   "marketCap": 43796.6,
-   "peRatio": 39.33
+   "price": 2223.7,
+   "marketCap": 42185.96,
+   "peRatio": 37.9
   },
   {
    "name": "Eris Lifesciences",
    "sector": "Pharma",
    "ticker": "Eris Lifesciences",
    "isin": "INE406M01024",
-   "price": 1300.9,
-   "marketCap": 18028.3,
-   "peRatio": 24.18
+   "price": 1294.1,
+   "marketCap": 17934.07,
+   "peRatio": 24.02
   },
   {
    "name": "Fredun Pharma",
    "sector": "Pharma",
    "ticker": "Fredun Pharma",
    "isin": "INE194R01017",
-   "price": 1694.8,
-   "marketCap": 2802.87,
-   "peRatio": 52.91
+   "price": 1758.8,
+   "marketCap": 2908.72,
+   "peRatio": 54.94
   },
   {
    "name": "Granules India",
    "sector": "Pharma",
    "ticker": "Granules India",
    "isin": "INE101D01020",
-   "price": 825.55,
-   "marketCap": 20456.87,
-   "peRatio": 29.11
+   "price": 828.85,
+   "marketCap": 20538.65,
+   "peRatio": 29.32
   },
   {
    "name": "Gufic Biosciences",
    "sector": "Pharma",
    "ticker": "Gufic Biosciences",
    "isin": "INE742B01025",
-   "price": 422.1,
-   "marketCap": 4232.92,
-   "peRatio": 52.88
+   "price": 426.95,
+   "marketCap": 4281.56,
+   "peRatio": 53.47
   },
   {
    "name": "Indoco Remedies",
    "sector": "Pharma",
    "ticker": "Indoco Remedies",
    "isin": "INE873D01024",
-   "price": 233.15,
-   "marketCap": 2152.06,
+   "price": 229.72,
+   "marketCap": 2120.4,
    "peRatio": null
   },
   {
@@ -4704,17 +4704,17 @@
    "sector": "Pharma",
    "ticker": "Ipca Laboratories",
    "isin": "INE571A01038",
-   "price": 1782.9,
-   "marketCap": 45232.93,
-   "peRatio": 31.41
+   "price": 1828.2,
+   "marketCap": 46382.21,
+   "peRatio": 32.21
   },
   {
    "name": "Jagsonpal Pharma",
    "sector": "Pharma",
    "ticker": "Jagsonpal Pharma",
    "isin": "INE048B01035",
-   "price": 212.63,
-   "marketCap": 1402.45,
+   "price": 210.64,
+   "marketCap": 1389.33,
    "peRatio": null
   },
   {
@@ -4722,296 +4722,296 @@
    "sector": "Pharma",
    "ticker": "KPL",
    "isin": "INE552U01010",
-   "price": 4094.8,
-   "marketCap": 4248.85,
-   "peRatio": 43.95
+   "price": 4256.2,
+   "marketCap": 4416.32,
+   "peRatio": 45.68
   },
   {
    "name": "Marksans Pharma",
    "sector": "Pharma",
    "ticker": "Marksans Pharma",
    "isin": "INE750C01026",
-   "price": 276.3,
-   "marketCap": 12524.36,
-   "peRatio": 22.41
+   "price": 286.8,
+   "marketCap": 13000.31,
+   "peRatio": 23.26
   },
   {
    "name": "Natco Pharma",
    "sector": "Pharma",
    "ticker": "Natco Pharma",
    "isin": "INE987B01026",
-   "price": 799.75,
-   "marketCap": 15688.53,
-   "peRatio": 18.91
+   "price": 811.55,
+   "marketCap": 15920.01,
+   "peRatio": 19.27
   },
   {
    "name": "Orchid Pharma",
    "sector": "Pharma",
    "ticker": "Orchid Pharma",
    "isin": "INE191A01027",
-   "price": 992.35,
-   "marketCap": 5942.71,
-   "peRatio": 113.76
+   "price": 1068.2,
+   "marketCap": 6396.94,
+   "peRatio": 122.46
   },
   {
    "name": "RPG Life Sciences",
    "sector": "Pharma",
    "ticker": "RPG Life Sciences",
    "isin": "INE105J01010",
-   "price": 2527.5,
-   "marketCap": 4180.24,
-   "peRatio": 36.4
+   "price": 2711.1,
+   "marketCap": 4483.89,
+   "peRatio": 39.04
   },
   {
    "name": "Rubicon Research",
    "sector": "Pharma",
    "ticker": "Rubicon Research",
    "isin": "INE506V01022",
-   "price": 1869.3,
-   "marketCap": 30942.88,
-   "peRatio": 95.24
+   "price": 1925.3,
+   "marketCap": 31869.86,
+   "peRatio": 98.09
   },
   {
    "name": "Sai Parenterals",
    "sector": "Pharma",
    "ticker": "SAIPARENT",
    "isin": "INE0H9F01037",
-   "price": 468.85,
-   "marketCap": 2071.34,
-   "peRatio": 83.09
+   "price": 470.9,
+   "marketCap": 2080.4,
+   "peRatio": 83.45
   },
   {
    "name": "Sakar Healthcare",
    "sector": "Pharma",
    "ticker": "SAKAR",
    "isin": "INE732S01012",
-   "price": 967,
-   "marketCap": 2151.57,
-   "peRatio": 50.14
+   "price": 1001.65,
+   "marketCap": 2228.66,
+   "peRatio": 51.94
   },
   {
    "name": "Sanofi India",
    "sector": "Pharma",
    "ticker": "Sanofi India",
    "isin": "INE058A01010",
-   "price": 3249.6,
-   "marketCap": 7484.03,
-   "peRatio": 20.57
+   "price": 3336.9,
+   "marketCap": 7685.09,
+   "peRatio": 21.12
   },
   {
    "name": "Strides Pharma",
    "sector": "Pharma",
    "ticker": "STAR",
    "isin": "INE939A01011",
-   "price": 969.6,
-   "marketCap": 8937.07,
-   "peRatio": 15.45
+   "price": 970.6,
+   "marketCap": 8946.28,
+   "peRatio": 15.47
   },
   {
    "name": "Wockhardt",
    "sector": "Pharma",
    "ticker": "WOCKPHARMA",
    "isin": "INE049B01025",
-   "price": 2244.4,
-   "marketCap": 36469.74,
-   "peRatio": 91.22
+   "price": 2381.3,
+   "marketCap": 38694.26,
+   "peRatio": 96.77
   },
   {
    "name": "Zydus Lifesciences",
    "sector": "Pharma",
    "ticker": "ZYDUSLIFE",
    "isin": "INE010B01027",
-   "price": 1156.9,
-   "marketCap": 115401.22,
-   "peRatio": 25.46
+   "price": 1205.8,
+   "marketCap": 120279.01,
+   "peRatio": 26.54
   },
   {
    "name": "Aarti Drugs",
    "sector": "Pharma API",
    "ticker": "Aarti Drugs",
    "isin": "INE767A01016",
-   "price": 487.05,
-   "marketCap": 4445.31,
-   "peRatio": 19.33
+   "price": 497.9,
+   "marketCap": 4544.33,
+   "peRatio": 19.74
   },
   {
    "name": "Acutaas Chemicals",
    "sector": "Pharma API",
    "ticker": "Acutaas Chemicals",
    "isin": "INE00FF01025",
-   "price": 4075,
-   "marketCap": 33362.48,
-   "peRatio": 75.93
+   "price": 4190,
+   "marketCap": 34304,
+   "peRatio": 78.13
   },
   {
    "name": "Alivus Life Sciences",
    "sector": "Pharma API",
    "ticker": "Alivus Life Sciences",
    "isin": "INE03Q201024",
-   "price": 1413,
-   "marketCap": 17347.61,
-   "peRatio": 49.34
+   "price": 1415,
+   "marketCap": 17372.16,
+   "peRatio": 49.38
   },
   {
    "name": "Anlon Healthcare",
    "sector": "Pharma API",
    "ticker": "AHCL",
    "isin": "INE0Y8W01025",
-   "price": 24.84,
-   "marketCap": 1320.28,
-   "peRatio": 37.01
+   "price": 28.86,
+   "marketCap": 1533.95,
+   "peRatio": 43.02
   },
   {
    "name": "Bajaj Healthcare",
    "sector": "Pharma API",
    "ticker": "Bajaj Healthcare",
    "isin": "INE411U01027",
-   "price": 350.35,
-   "marketCap": 1179.46,
-   "peRatio": 20.23
+   "price": 356,
+   "marketCap": 1198.48,
+   "peRatio": 20.56
   },
   {
    "name": "Blue Jet Healthcare",
    "sector": "Pharma API",
    "ticker": "Blue Jet Healthcare",
    "isin": "INE0KBH01020",
-   "price": 516.8,
-   "marketCap": 9781.77,
-   "peRatio": 34.31
+   "price": 534.95,
+   "marketCap": 10125.3,
+   "peRatio": 35.45
   },
   {
    "name": "Concord Biotech",
    "sector": "Pharma API",
    "ticker": "Concord Biotech",
    "isin": "INE338H01029",
-   "price": 549.4,
-   "marketCap": 11495.23,
-   "peRatio": 40.36
+   "price": 572.3,
+   "marketCap": 11974.37,
+   "peRatio": 42
   },
   {
    "name": "IOL Chem & Pharma",
    "sector": "Pharma API",
    "ticker": "IOL Chem & Pharma",
    "isin": "INE485C01029",
-   "price": 172.45,
-   "marketCap": 5061.88,
-   "peRatio": 23.96
+   "price": 175.67,
+   "marketCap": 5156.4,
+   "peRatio": 24.26
   },
   {
    "name": "NGL Fine-Chem",
    "sector": "Pharma API",
    "ticker": "NGLFINE",
    "isin": "INE887E01022",
-   "price": 2802.1,
-   "marketCap": 1731.14,
-   "peRatio": 27.08
+   "price": 2781.4,
+   "marketCap": 1718.36,
+   "peRatio": 26.88
   },
   {
    "name": "Shilpa Medicare",
    "sector": "Pharma API",
    "ticker": "Shilpa Medicare",
    "isin": "INE790G01031",
-   "price": 846.25,
-   "marketCap": 16551.11,
-   "peRatio": 51.8
+   "price": 888.65,
+   "marketCap": 17380.38,
+   "peRatio": 54.4
   },
   {
    "name": "Shree Ganesh Remed.",
    "sector": "Pharma API",
    "ticker": "Shree Ganesh Remed.",
    "isin": "INE414Y01015",
-   "price": 660.25,
-   "marketCap": 847.43,
-   "peRatio": 70.01
+   "price": 688.55,
+   "marketCap": 883.75,
+   "peRatio": 73.01
   },
   {
    "name": "SMS Pharmaceuticals",
    "sector": "Pharma API",
    "ticker": "SMS Pharmaceuticals",
    "isin": "INE812G01025",
-   "price": 480.5,
-   "marketCap": 4499.98,
-   "peRatio": 38.47
+   "price": 503.05,
+   "marketCap": 4711.17,
+   "peRatio": 40.29
   },
   {
    "name": "Solara Active Pharma",
    "sector": "Pharma API",
    "ticker": "Solara Active Pharma",
    "isin": "INE624Z01016",
-   "price": 632.65,
-   "marketCap": 3041.17,
-   "peRatio": 64.25
+   "price": 638.25,
+   "marketCap": 3068.09,
+   "peRatio": 64.82
   },
   {
    "name": "Supriya Lifescience",
    "sector": "Pharma API",
    "ticker": "Supriya Lifescience",
    "isin": "INE07RO01027",
-   "price": 651.2,
-   "marketCap": 5241.04,
-   "peRatio": 29.51
+   "price": 669.85,
+   "marketCap": 5391.14,
+   "peRatio": 30.36
   },
   {
    "name": "Symbiotec Pharmalab",
    "sector": "Pharma API",
    "ticker": "SYMBIOTEC",
    "isin": "INE899I01028",
-   "price": 1514,
-   "marketCap": 9728.38,
-   "peRatio": 65.79
+   "price": 1550.4,
+   "marketCap": 9962.27,
+   "peRatio": 67.37
   },
   {
    "name": "Aarti Pharmalabs",
    "sector": "Pharma CDMO",
    "ticker": "Aarti Pharmalabs",
    "isin": "INE0LRU01027",
-   "price": 1015.15,
-   "marketCap": 9205.36,
-   "peRatio": 35.35
+   "price": 1070.7,
+   "marketCap": 9709.09,
+   "peRatio": 37.28
   },
   {
    "name": "Aether Industries",
    "sector": "Pharma CDMO",
    "ticker": "Aether Industries",
    "isin": "INE0BWX01014",
-   "price": 1761.4,
-   "marketCap": 23378.68,
-   "peRatio": 92.77
+   "price": 1934.6,
+   "marketCap": 25677.53,
+   "peRatio": 101.48
   },
   {
    "name": "Akums Drugs",
    "sector": "Pharma CDMO",
    "ticker": "AKUMS",
    "isin": "INE09XN01023",
-   "price": 756.75,
-   "marketCap": 11910.79,
-   "peRatio": 31.56
+   "price": 818.3,
+   "marketCap": 12879.55,
+   "peRatio": 34.15
   },
   {
    "name": "Anthem Biosciences",
    "sector": "Pharma CDMO",
    "ticker": "ANTHEM",
    "isin": "INE0CZ201020",
-   "price": 984.15,
-   "marketCap": 55459.61,
-   "peRatio": 87.8
+   "price": 1021.1,
+   "marketCap": 57541.85,
+   "peRatio": 91.15
   },
   {
    "name": "Cohance Lifesciences",
    "sector": "Pharma CDMO",
    "ticker": "Cohance Lifesciences",
    "isin": "INE03QK01018",
-   "price": 497.55,
-   "marketCap": 19036.13,
-   "peRatio": 389.79
+   "price": 520.45,
+   "marketCap": 19912.28,
+   "peRatio": 407.6
   },
   {
    "name": "Dishman Carbogen (Carbogen Amcis)",
    "sector": "Pharma CDMO",
    "ticker": "DCAL",
    "isin": "INE385W01011",
-   "price": 111.71,
-   "marketCap": 1751.42,
+   "price": 116.56,
+   "marketCap": 1827.46,
    "peRatio": null
   },
   {
@@ -5019,62 +5019,62 @@
    "sector": "Pharma CDMO",
    "ticker": "Gland Pharma",
    "isin": "INE068V01023",
-   "price": 3362,
-   "marketCap": 55476.65,
-   "peRatio": 44.24
+   "price": 3471.8,
+   "marketCap": 57288.47,
+   "peRatio": 45.74
   },
   {
    "name": "Innova Captab",
    "sector": "Pharma CDMO",
    "ticker": "Innova Captab",
    "isin": "INE0DUT01020",
-   "price": 986.2,
-   "marketCap": 5643.52,
-   "peRatio": 33.89
+   "price": 1001.7,
+   "marketCap": 5732.22,
+   "peRatio": 34.42
   },
   {
    "name": "Jubilant Ingrevia",
    "sector": "Pharma CDMO",
    "ticker": "Jubilant Ingrevia",
    "isin": "INE0BY001018",
-   "price": 566.65,
-   "marketCap": 9025.67,
-   "peRatio": 25.12
+   "price": 607.5,
+   "marketCap": 9676.33,
+   "peRatio": 26.92
   },
   {
    "name": "Jubilant Pharmova",
    "sector": "Pharma CDMO",
    "ticker": "JUBLPHARMA",
    "isin": "INE700A01033",
-   "price": 945.7,
-   "marketCap": 15063.22,
-   "peRatio": 51.02
+   "price": 946.4,
+   "marketCap": 15074.37,
+   "peRatio": 51.03
   },
   {
    "name": "Neuland Laboratories",
    "sector": "Pharma CDMO",
    "ticker": "Neuland Laboratories",
    "isin": "INE794A01010",
-   "price": 21435,
-   "marketCap": 27500.87,
-   "peRatio": 60.8
+   "price": 21720,
+   "marketCap": 27866.52,
+   "peRatio": 61.58
   },
   {
    "name": "Onesource Specialty",
    "sector": "Pharma CDMO",
    "ticker": "Onesource Specialty",
    "isin": "INE013P01021",
-   "price": 1538,
-   "marketCap": 17636.69,
-   "peRatio": 1541.97
+   "price": 1458.7,
+   "marketCap": 16727.33,
+   "peRatio": 1462.46
   },
   {
    "name": "Piramal Pharma",
    "sector": "Pharma CDMO",
    "ticker": "Piramal Pharma",
    "isin": "INE0DK501011",
-   "price": 231,
-   "marketCap": 30754.14,
+   "price": 252.55,
+   "marketCap": 33623.2,
    "peRatio": null
   },
   {
@@ -5082,143 +5082,143 @@
    "sector": "Pharma CDMO",
    "ticker": "Sai Life Sciences",
    "isin": "INE570L01029",
-   "price": 1806.1,
-   "marketCap": 38360.52,
-   "peRatio": 100.74
+   "price": 1855.6,
+   "marketCap": 39411.87,
+   "peRatio": 103.5
   },
   {
    "name": "Senores Pharmaceutic",
    "sector": "Pharma CDMO",
    "ticker": "Senores Pharmaceutic",
    "isin": "INE0RB801010",
-   "price": 1097,
-   "marketCap": 5052.08,
-   "peRatio": 37.81
+   "price": 1218.3,
+   "marketCap": 5610.71,
+   "peRatio": 42
   },
   {
    "name": "Windlas Biotech",
    "sector": "Pharma CDMO",
    "ticker": "Windlas Biotech",
    "isin": "INE0H5O01029",
-   "price": 931.7,
-   "marketCap": 1922.68,
-   "peRatio": 28.88
+   "price": 966,
+   "marketCap": 1993.46,
+   "peRatio": 29.94
   },
   {
    "name": "Accent Microcell",
    "sector": "Pharma Others",
    "ticker": "ACCENTMIC",
    "isin": "INE0Q5D01013",
-   "price": 563.9,
-   "marketCap": 1352.74,
-   "peRatio": 23.79
+   "price": 557.4,
+   "marketCap": 1337.15,
+   "peRatio": 23.52
   },
   {
    "name": "Advanced Enzyme",
    "sector": "Pharma Others",
    "ticker": "Advanced Enzyme",
    "isin": "INE837H01020",
-   "price": 285.6,
-   "marketCap": 3174.48,
-   "peRatio": 19.48
+   "price": 290.05,
+   "marketCap": 3223.94,
+   "peRatio": 19.84
   },
   {
    "name": "Amanta Healthcare",
    "sector": "Pharma Others",
    "ticker": "AMANTA",
    "isin": "INE084K01015",
-   "price": 208.66,
-   "marketCap": 810.21,
-   "peRatio": 44.19
+   "price": 217.55,
+   "marketCap": 844.73,
+   "peRatio": 46.07
   },
   {
    "name": "Hester Biosciences",
    "sector": "Pharma Others",
    "ticker": "Hester Biosciences",
    "isin": "INE782E01017",
-   "price": 2269.3,
-   "marketCap": 1930.46,
-   "peRatio": 32.89
+   "price": 2309.9,
+   "marketCap": 1965,
+   "peRatio": 33.48
   },
   {
    "name": "Hexagon Nutrition",
    "sector": "Pharma Others",
    "ticker": "HEXAGON",
    "isin": "INE0JUI01012",
-   "price": 61.77,
-   "marketCap": 759.27,
-   "peRatio": 19.94
+   "price": 62.26,
+   "marketCap": 765.29,
+   "peRatio": 20.1
   },
   {
    "name": "Influx Healthtech",
    "sector": "Pharma Others",
    "ticker": "INFLUX",
    "isin": "INE0MYZ01012",
-   "price": 261.95,
-   "marketCap": 606.42,
-   "peRatio": 28.73
+   "price": 258,
+   "marketCap": 597.28,
+   "peRatio": 28.3
   },
   {
    "name": "Jeena Sikho Lifecare",
    "sector": "Pharma Others",
    "ticker": "JSLL",
    "isin": "INE0J5801029",
-   "price": 326.6,
-   "marketCap": 4059.66,
-   "peRatio": 18.91
+   "price": 353.8,
+   "marketCap": 4397.76,
+   "peRatio": 20.5
   },
   {
    "name": "KRM Ayurveda",
    "sector": "Pharma Others",
    "ticker": "KRMAYURVED",
    "isin": "INE1MTV01019",
-   "price": 214.2,
-   "marketCap": 455.41,
-   "peRatio": 18.9
+   "price": 207.85,
+   "marketCap": 441.91,
+   "peRatio": 18.34
   },
   {
    "name": "Q-Line Biotech",
    "sector": "Pharma Others",
    "ticker": "QLINE",
    "isin": "INE1G2W01011",
-   "price": 380,
-   "marketCap": 886.47,
-   "peRatio": 16.2
+   "price": 397.95,
+   "marketCap": 928.35,
+   "peRatio": 16.98
   },
   {
    "name": "Sequent Scientific",
    "sector": "Pharma Others",
    "ticker": "VIYASH",
    "isin": "INE807F01027",
-   "price": 228.37,
-   "marketCap": 10085.45,
-   "peRatio": 41.61
+   "price": 225.45,
+   "marketCap": 9956.5,
+   "peRatio": 41.08
   },
   {
    "name": "Sigachi Industries",
    "sector": "Pharma Others",
    "ticker": "Sigachi Industries",
    "isin": "INE0D0K01022",
-   "price": 30.5,
-   "marketCap": 1165.46,
-   "peRatio": 44.31
+   "price": 30.62,
+   "marketCap": 1170.04,
+   "peRatio": 44.48
   },
   {
    "name": "Sudeep Pharma",
    "sector": "Pharma Others",
    "ticker": "SUDEEP",
    "isin": "INE0QPI01025",
-   "price": 1293.4,
-   "marketCap": 14608.78,
-   "peRatio": 77.6
+   "price": 1441.3,
+   "marketCap": 16279.29,
+   "peRatio": 86.47
   },
   {
    "name": "Zota Health Care",
    "sector": "Pharma Others",
    "ticker": "ZOTA",
    "isin": "INE358U01012",
-   "price": 1304.7,
-   "marketCap": 4518.51,
+   "price": 1330.5,
+   "marketCap": 4607.87,
    "peRatio": null
   },
   {
@@ -5226,8 +5226,8 @@
    "sector": "Plastics",
    "ticker": "Apollo Pipes",
    "isin": "INE126J01016",
-   "price": 472.75,
-   "marketCap": 2082.38,
+   "price": 476,
+   "marketCap": 2096.69,
    "peRatio": null
   },
   {
@@ -5235,152 +5235,152 @@
    "sector": "Plastics",
    "ticker": "Finolex Inds",
    "isin": "INE183A01024",
-   "price": 145.29,
-   "marketCap": 9014.91,
-   "peRatio": 14.88
+   "price": 141.63,
+   "marketCap": 8787.81,
+   "peRatio": 14.48
   },
   {
    "name": "Garware Hi-Tech",
    "sector": "Plastics",
    "ticker": "Garware Hi-Tech",
    "isin": "INE291A01017",
-   "price": 7580,
-   "marketCap": 17610.15,
-   "peRatio": 41.29
+   "price": 7530,
+   "marketCap": 17493.99,
+   "peRatio": 41.13
   },
   {
    "name": "Prince Pipes",
    "sector": "Plastics",
    "ticker": "PRINCEPIPE",
    "isin": "INE689W01016",
-   "price": 291.4,
-   "marketCap": 3221.75,
-   "peRatio": 23.46
+   "price": 280.6,
+   "marketCap": 3102.34,
+   "peRatio": 22.59
   },
   {
    "name": "Shaily Engg. Plastic",
    "sector": "Plastics",
    "ticker": "Shaily Engg. Plastic",
    "isin": "INE151G01028",
-   "price": 3350.5,
-   "marketCap": 15410.71,
-   "peRatio": 82.46
+   "price": 3457.3,
+   "marketCap": 15901.94,
+   "peRatio": 85.09
   },
   {
    "name": "Time Technoplast",
    "sector": "Plastics",
    "ticker": "Time Technoplast",
    "isin": "INE508G01029",
-   "price": 200.17,
-   "marketCap": 9881.1,
-   "peRatio": 19.04
+   "price": 211.04,
+   "marketCap": 10417.68,
+   "peRatio": 20.07
   },
   {
    "name": "Arisinfra Solutions",
    "sector": "Platform Cos",
    "ticker": "ARIS",
    "isin": "INE0H9P01028",
-   "price": 187.36,
-   "marketCap": 1532.49,
-   "peRatio": 21.11
+   "price": 200.43,
+   "marketCap": 1639.39,
+   "peRatio": 22.46
   },
   {
    "name": "Aurum Proptech",
    "sector": "Platform Cos",
    "ticker": "Aurum Proptech",
    "isin": "INE898S01029",
-   "price": 223.62,
-   "marketCap": 1708.96,
-   "peRatio": 145.85
+   "price": 218.85,
+   "marketCap": 1672.5,
+   "peRatio": 143.29
   },
   {
    "name": "AvenuesAI",
    "sector": "Platform Cos",
    "ticker": "CCAVENUE",
    "isin": "INE483S01038",
-   "price": 119.09,
-   "marketCap": 4155.62,
-   "peRatio": 14.18
+   "price": 124.07,
+   "marketCap": 4329.39,
+   "peRatio": 14.72
   },
   {
    "name": "BlackBuck",
    "sector": "Platform Cos",
    "ticker": "BlackBuck",
    "isin": "INE0UIZ01018",
-   "price": 515.25,
-   "marketCap": 9386.16,
-   "peRatio": 51.1
+   "price": 509.45,
+   "marketCap": 9280.51,
+   "peRatio": 50.52
   },
   {
    "name": "Cartrade Tech",
    "sector": "Platform Cos",
    "ticker": "CARTRADE",
    "isin": "INE290S01011",
-   "price": 2583.5,
-   "marketCap": 12559.66,
-   "peRatio": 52.79
+   "price": 2507.7,
+   "marketCap": 12191.15,
+   "peRatio": 51.27
   },
   {
    "name": "Macfos",
    "sector": "Platform Cos",
    "ticker": "Macfos",
    "isin": "INE0OLH01013",
-   "price": 1080,
-   "marketCap": 1119,
-   "peRatio": 38.9
+   "price": 1150,
+   "marketCap": 1191,
+   "peRatio": 41.4
   },
   {
    "name": "Matrimony.com",
    "sector": "Platform Cos",
    "ticker": "MATRIMONY",
    "isin": "INE866R01028",
-   "price": 527.45,
-   "marketCap": 1090.42,
-   "peRatio": 18.87
+   "price": 520.4,
+   "marketCap": 1075.84,
+   "peRatio": 18.62
   },
   {
    "name": "One Mobikwik Systems",
    "sector": "Platform Cos",
    "ticker": "One Mobikwik Systems",
    "isin": "INE0HLU01028",
-   "price": 210.38,
-   "marketCap": 1656.68,
-   "peRatio": 52.45
+   "price": 217.06,
+   "marketCap": 1709.28,
+   "peRatio": 54.12
   },
   {
    "name": "Physicswallah",
    "sector": "Platform Cos",
    "ticker": "PWL",
    "isin": "INE0LP301011",
-   "price": 131.43,
-   "marketCap": 38180.53,
-   "peRatio": 254.39
+   "price": 138.33,
+   "marketCap": 40184.99,
+   "peRatio": 267.75
   },
   {
    "name": "Pine Labs",
    "sector": "Platform Cos",
    "ticker": "PINELABS",
    "isin": "INE15B701018",
-   "price": 164.06,
-   "marketCap": 18930.2,
-   "peRatio": 117.12
+   "price": 173.41,
+   "marketCap": 20009.05,
+   "peRatio": 123.16
   },
   {
    "name": "Rentomojo",
    "sector": "Platform Cos",
    "ticker": "RENTOMOJO",
    "isin": "INE08T701025",
-   "price": 575.45,
-   "marketCap": 5991.29,
-   "peRatio": 76.94
+   "price": 615.6,
+   "marketCap": 6409.31,
+   "peRatio": 82.31
   },
   {
    "name": "Shiprocket",
    "sector": "Platform Cos",
    "ticker": "SHIPROCKET",
    "isin": "INE0FOO01011",
-   "price": 109.67,
-   "marketCap": 7979.34,
+   "price": 124.3,
+   "marketCap": 9043.79,
    "peRatio": null
   },
   {
@@ -5388,8 +5388,8 @@
    "sector": "Platform Cos",
    "ticker": "SWIGGY",
    "isin": "INE00H001014",
-   "price": 180,
-   "marketCap": 49685.64,
+   "price": 181.76,
+   "marketCap": 50171.46,
    "peRatio": null
   },
   {
@@ -5397,17 +5397,17 @@
    "sector": "Platform Cos",
    "ticker": "TBO Tek",
    "isin": "INE673O01025",
-   "price": 1475.8,
-   "marketCap": 16025.39,
-   "peRatio": 56.38
+   "price": 1536.1,
+   "marketCap": 16680.17,
+   "peRatio": 58.68
   },
   {
    "name": "Turtlemint Fintech",
    "sector": "Platform Cos",
    "ticker": "TURTLEMINT",
    "isin": "INE0OC301013",
-   "price": 67.76,
-   "marketCap": 1995.39,
+   "price": 66.26,
+   "marketCap": 1951.22,
    "peRatio": null
   },
   {
@@ -5415,8 +5415,8 @@
    "sector": "Platform Cos",
    "ticker": "Urban Company",
    "isin": "INE0CAZ01013",
-   "price": 174.92,
-   "marketCap": 26975.82,
+   "price": 195.89,
+   "marketCap": 33349.04,
    "peRatio": null
   },
   {
@@ -5424,161 +5424,161 @@
    "sector": "Pumps Comp & Eng",
    "ticker": "Elgi Equipments",
    "isin": "INE285A01027",
-   "price": 558.4,
-   "marketCap": 17696.2,
-   "peRatio": 37.41
+   "price": 564,
+   "marketCap": 17873.67,
+   "peRatio": 37.73
   },
   {
    "name": "Greaves Cotton",
    "sector": "Pumps Comp & Eng",
    "ticker": "Greaves Cotton",
    "isin": "INE224A01026",
-   "price": 322.69,
-   "marketCap": 7517.11,
-   "peRatio": 83.09
+   "price": 347.8,
+   "marketCap": 8102.05,
+   "peRatio": 89.59
   },
   {
    "name": "Kirloskar Brothers",
    "sector": "Pumps Comp & Eng",
    "ticker": "Kirloskar Brothers",
    "isin": "INE732A01036",
-   "price": 1560.9,
-   "marketCap": 12394.94,
-   "peRatio": 30.3
+   "price": 1567.7,
+   "marketCap": 12448.94,
+   "peRatio": 30.47
   },
   {
    "name": "Kirloskar Oil",
    "sector": "Pumps Comp & Eng",
    "ticker": "KIRLOSENG",
    "isin": "INE146L01010",
-   "price": 1771.1,
-   "marketCap": 25773.02,
-   "peRatio": 47.8
+   "price": 1841.5,
+   "marketCap": 26797.48,
+   "peRatio": 49.7
   },
   {
    "name": "Kirloskar Pneumatic",
    "sector": "Pumps Comp & Eng",
    "ticker": "Kirloskar Pneumatic",
    "isin": "INE811A01038",
-   "price": 637.25,
-   "marketCap": 8279.56,
-   "peRatio": 31.69
+   "price": 636.05,
+   "marketCap": 8263.97,
+   "peRatio": 31.63
   },
   {
    "name": "KSB",
    "sector": "Pumps Comp & Eng",
    "ticker": "KSB",
    "isin": "INE999A01023",
-   "price": 642.75,
-   "marketCap": 11186.37,
-   "peRatio": 43.82
+   "price": 643.95,
+   "marketCap": 11207.26,
+   "peRatio": 43.9
   },
   {
    "name": "Oswal Pumps",
    "sector": "Pumps Comp & Eng",
    "ticker": "Oswal Pumps",
    "isin": "INE0BYP01024",
-   "price": 216.5,
-   "marketCap": 2468.21,
-   "peRatio": 8.87
+   "price": 222.99,
+   "marketCap": 2542.2,
+   "peRatio": 9.14
   },
   {
    "name": "Powerica",
    "sector": "Pumps Comp & Eng",
    "ticker": "POWERICA",
    "isin": "INE921L01032",
-   "price": 479.05,
-   "marketCap": 6062.47,
-   "peRatio": 22.35
+   "price": 481.9,
+   "marketCap": 6098.53,
+   "peRatio": 22.48
   },
   {
    "name": "Shakti Pumps",
    "sector": "Pumps Comp & Eng",
    "ticker": "SHAKTIPUMP",
    "isin": "INE908D01010",
-   "price": 346.9,
-   "marketCap": 4280.68,
-   "peRatio": 26.75
+   "price": 382.75,
+   "marketCap": 4723.06,
+   "peRatio": 29.51
   },
   {
    "name": "Ajmera Realty",
    "sector": "Realty",
    "ticker": "AJMERA",
    "isin": "INE298G01035",
-   "price": 160.48,
-   "marketCap": 3158.18,
-   "peRatio": 18.64
+   "price": 154.11,
+   "marketCap": 3032.82,
+   "peRatio": 17.9
   },
   {
    "name": "Arihant Superstruct.",
    "sector": "Realty",
    "ticker": "Arihant Superstruct.",
    "isin": "INE643K01018",
-   "price": 200.17,
-   "marketCap": 865.74,
-   "peRatio": 21.33
+   "price": 191.22,
+   "marketCap": 827.03,
+   "peRatio": 20.45
   },
   {
    "name": "Arkade",
    "sector": "Realty",
    "ticker": "ARKADE",
    "isin": "INE0QRL01017",
-   "price": 117.47,
-   "marketCap": 2180.99,
-   "peRatio": 13.94
+   "price": 114.07,
+   "marketCap": 2117.86,
+   "peRatio": 13.53
   },
   {
    "name": "Arvind SmartSpaces",
    "sector": "Realty",
    "ticker": "ARVSMART",
    "isin": "INE034S01021",
-   "price": 632.4,
-   "marketCap": 2903.79,
-   "peRatio": 15.46
+   "price": 700.05,
+   "marketCap": 3214.42,
+   "peRatio": 17.11
   },
   {
    "name": "Ashiana Housing",
    "sector": "Realty",
    "ticker": "Ashiana Housing",
    "isin": "INE365D01021",
-   "price": 361.3,
-   "marketCap": 3631.96,
-   "peRatio": 25.67
+   "price": 347.1,
+   "marketCap": 3489.22,
+   "peRatio": 24.64
   },
   {
    "name": "Brigade Enterprises",
    "sector": "Realty",
    "ticker": "Brigade Enterprises",
    "isin": "INE791I01019",
-   "price": 617.85,
-   "marketCap": 20157.93,
-   "peRatio": 28.25
+   "price": 612.25,
+   "marketCap": 19975.22,
+   "peRatio": 28.01
   },
   {
    "name": "Eldeco Housing & Ind",
    "sector": "Realty",
    "ticker": "Eldeco Housing & Ind",
    "isin": "INE668G01021",
-   "price": 799.45,
-   "marketCap": 786.1,
-   "peRatio": 19.2
+   "price": 786.55,
+   "marketCap": 773.41,
+   "peRatio": 18.89
   },
   {
    "name": "Ganesh Housing",
    "sector": "Realty",
    "ticker": "Ganesh Housing",
    "isin": "INE460C01014",
-   "price": 652.9,
-   "marketCap": 5444.34,
-   "peRatio": 24.35
+   "price": 634.35,
+   "marketCap": 5289.66,
+   "peRatio": 23.58
   },
   {
    "name": "Horizon Industrial Parks",
    "sector": "Realty",
    "ticker": "HORIZONIND",
    "isin": "INE685T01010",
-   "price": 48.29,
-   "marketCap": 13921.54,
+   "price": 47.16,
+   "marketCap": 13595.77,
    "peRatio": null
   },
   {
@@ -5586,125 +5586,125 @@
    "sector": "Realty",
    "ticker": "KALPATARU",
    "isin": "INE227J01012",
-   "price": 239.74,
-   "marketCap": 4936.89,
-   "peRatio": 93.55
+   "price": 238.88,
+   "marketCap": 4919.18,
+   "peRatio": 93.21
   },
   {
    "name": "Keystone Realtors",
    "sector": "Realty",
    "ticker": "Keystone Realtors",
    "isin": "INE263M01029",
-   "price": 386.2,
-   "marketCap": 4875.8,
-   "peRatio": 23.28
+   "price": 387,
+   "marketCap": 4885.9,
+   "peRatio": 23.33
   },
   {
    "name": "Mahindra Life. Dev",
    "sector": "Realty",
    "ticker": "Mahindra Life. Dev",
    "isin": "INE813A01018",
-   "price": 302.8,
-   "marketCap": 6460.96,
-   "peRatio": 23.12
+   "price": 295.4,
+   "marketCap": 6303.06,
+   "peRatio": 22.55
   },
   {
    "name": "Marathon NextgenReal",
    "sector": "Realty",
    "ticker": "Marathon NextgenReal",
    "isin": "INE182D01020",
-   "price": 441.7,
-   "marketCap": 2979.03,
-   "peRatio": 17.29
+   "price": 435.45,
+   "marketCap": 2936.87,
+   "peRatio": 17.05
   },
   {
    "name": "Max Estates",
    "sector": "Realty",
    "ticker": "Max Estates",
    "isin": "INE03EI01018",
-   "price": 608,
-   "marketCap": 9945.66,
-   "peRatio": 1455.72
+   "price": 604.15,
+   "marketCap": 9882.68,
+   "peRatio": 1446.5
   },
   {
    "name": "Puravankara",
    "sector": "Realty",
    "ticker": "Puravankara",
    "isin": "INE323I01011",
-   "price": 199.39,
-   "marketCap": 4728.53,
-   "peRatio": 27.07
+   "price": 201.82,
+   "marketCap": 4786.15,
+   "peRatio": 27.4
   },
   {
    "name": "Raymond Realty",
    "sector": "Realty",
    "ticker": "Raymond Realty",
    "isin": "INE1SY401010",
-   "price": 651.6,
-   "marketCap": 4337.94,
-   "peRatio": 14.69
+   "price": 627.45,
+   "marketCap": 4177.17,
+   "peRatio": 14.15
   },
   {
    "name": "Shriram Properties",
    "sector": "Realty",
    "ticker": "Shriram Properties",
    "isin": "INE217L01019",
-   "price": 69.84,
-   "marketCap": 1191.85,
-   "peRatio": 11.39
+   "price": 68.3,
+   "marketCap": 1165.57,
+   "peRatio": 11.19
   },
   {
    "name": "Signatureglobal Ind.",
    "sector": "Realty",
    "ticker": "Signatureglobal Ind.",
    "isin": "INE903U01023",
-   "price": 846.25,
-   "marketCap": 11905.55,
-   "peRatio": 115.15
+   "price": 858.8,
+   "marketCap": 12082.12,
+   "peRatio": 116.86
   },
   {
    "name": "Sobha",
    "sector": "Realty",
    "ticker": "Sobha",
    "isin": "INE671H01015",
-   "price": 1286.3,
-   "marketCap": 13754.77,
-   "peRatio": 71.97
+   "price": 1325.9,
+   "marketCap": 14178.22,
+   "peRatio": 74.19
   },
   {
    "name": "Sri Lotus",
    "sector": "Realty",
    "ticker": "LOTUSDEV",
    "isin": "INE0V9Q01010",
-   "price": 220.11,
-   "marketCap": 10757.3,
-   "peRatio": 36.77
+   "price": 234.55,
+   "marketCap": 11463.01,
+   "peRatio": 39.18
   },
   {
    "name": "Sunteck Realty",
    "sector": "Realty",
    "ticker": "Sunteck Realty",
    "isin": "INE805D01034",
-   "price": 332.4,
-   "marketCap": 4881.03,
-   "peRatio": 21.94
+   "price": 335,
+   "marketCap": 4919.21,
+   "peRatio": 22.11
   },
   {
    "name": "Suraj Estate",
    "sector": "Realty",
    "ticker": "SURAJEST",
    "isin": "INE843S01025",
-   "price": 183.43,
-   "marketCap": 876.31,
-   "peRatio": 10.68
+   "price": 180.93,
+   "marketCap": 864.36,
+   "peRatio": 10.58
   },
   {
    "name": "Aditya Birla Fashion & Retail",
    "sector": "Retail",
    "ticker": "ABFRL",
    "isin": "INE647O01011",
-   "price": 38.36,
-   "marketCap": 4681.88,
+   "price": 38.44,
+   "marketCap": 4691.64,
    "peRatio": null
   },
   {
@@ -5712,35 +5712,35 @@
    "sector": "Retail",
    "ticker": "Aditya Birla Lifesty",
    "isin": "INE14LE01019",
-   "price": 78.8,
-   "marketCap": 9617.71,
-   "peRatio": 39.55
+   "price": 77.36,
+   "marketCap": 9441.96,
+   "peRatio": 38.83
   },
   {
    "name": "Aditya Vision",
    "sector": "Retail",
    "ticker": "Aditya Vision",
    "isin": "INE679V01027",
-   "price": 531.55,
-   "marketCap": 6864.33,
-   "peRatio": 47.2
+   "price": 547.3,
+   "marketCap": 7067.73,
+   "peRatio": 48.6
   },
   {
    "name": "Arvind Fashions",
    "sector": "Retail",
    "ticker": "Arvind Fashions",
    "isin": "INE955V01021",
-   "price": 349.15,
-   "marketCap": 4667.16,
-   "peRatio": 32.85
+   "price": 353.3,
+   "marketCap": 4722.64,
+   "peRatio": 33.24
   },
   {
    "name": "Brainbees Solutions",
    "sector": "Retail",
    "ticker": "Brainbees Solutions",
    "isin": "INE02RE01045",
-   "price": 160.17,
-   "marketCap": 8362.32,
+   "price": 174.63,
+   "marketCap": 9117.27,
    "peRatio": null
   },
   {
@@ -5748,80 +5748,80 @@
    "sector": "Retail",
    "ticker": "Crizac",
    "isin": "INE0S4R01014",
-   "price": 145.02,
-   "marketCap": 2537.6,
-   "peRatio": 12.12
+   "price": 143.91,
+   "marketCap": 2518.17,
+   "peRatio": 12.02
   },
   {
    "name": "Electronics Mart Ind",
    "sector": "Retail",
    "ticker": "Electronics Mart Ind",
    "isin": "INE02YR01019",
-   "price": 131.31,
-   "marketCap": 5052.14,
-   "peRatio": 21.96
+   "price": 141.02,
+   "marketCap": 5425.73,
+   "peRatio": 23.59
   },
   {
    "name": "Entero",
    "sector": "Retail",
    "ticker": "ENTERO",
    "isin": "INE010601016",
-   "price": 1823.4,
-   "marketCap": 7936,
-   "peRatio": 55.51
+   "price": 1800.1,
+   "marketCap": 7834.59,
+   "peRatio": 54.8
   },
   {
    "name": "Go Fashion (India) (GoColors)",
    "sector": "Retail",
    "ticker": "GOCOLORS",
    "isin": "INE0BJS01011",
-   "price": 269.98,
-   "marketCap": 1458.13,
-   "peRatio": 35.9
+   "price": 262.15,
+   "marketCap": 1415.85,
+   "peRatio": 34.83
   },
   {
    "name": "Indiamart Intermesh",
    "sector": "Retail",
    "ticker": "Indiamart Intermesh",
    "isin": "INE933S01016",
-   "price": 1540.7,
-   "marketCap": 9266.25,
-   "peRatio": 18.52
+   "price": 1546.1,
+   "marketCap": 9298.73,
+   "peRatio": 18.58
   },
   {
    "name": "Landmark Cars",
    "sector": "Retail",
    "ticker": "Landmark Cars",
    "isin": "INE559R01029",
-   "price": 450,
-   "marketCap": 1865.92,
-   "peRatio": 28.85
+   "price": 420.1,
+   "marketCap": 1741.94,
+   "peRatio": 26.93
   },
   {
    "name": "Medplus",
    "sector": "Retail",
    "ticker": "MEDPLUS",
    "isin": "INE804L01022",
-   "price": 613.4,
-   "marketCap": 7369.21,
-   "peRatio": 34.96
+   "price": 608.95,
+   "marketCap": 7315.75,
+   "peRatio": 34.71
   },
   {
    "name": "Patel Retail",
    "sector": "Retail",
    "ticker": "PATELRMART",
    "isin": "INE0R8B01010",
-   "price": 226.2,
-   "marketCap": 755.52,
-   "peRatio": 18.27
+   "price": 236.7,
+   "marketCap": 790.59,
+   "peRatio": 19.12
   },
   {
    "name": "Purple Style Labs",
    "sector": "Retail",
    "ticker": "PERNIASPOP",
    "isin": "INE0I1B01016",
-   "price": 483.15,
-   "marketCap": 3868.15,
+   "price": 482.6,
+   "marketCap": 3863.75,
    "peRatio": null
   },
   {
@@ -5829,26 +5829,26 @@
    "sector": "Retail",
    "ticker": "SAFEENTP",
    "isin": "INE17D601016",
-   "price": 196.55,
-   "marketCap": 916.01,
-   "peRatio": 17.3
+   "price": 179.85,
+   "marketCap": 838.18,
+   "peRatio": 15.83
   },
   {
    "name": "Sai Silks (Kalamandir)",
    "sector": "Retail",
    "ticker": "KALAMANDIR",
    "isin": "INE438K01021",
-   "price": 94.93,
-   "marketCap": 1455.9,
-   "peRatio": 26.77
+   "price": 96.53,
+   "marketCap": 1480.44,
+   "peRatio": 27.22
   },
   {
    "name": "Sastasundar Ventures",
    "sector": "Retail",
    "ticker": "Sastasundar Ventures",
    "isin": "INE019J01013",
-   "price": 272.4,
-   "marketCap": 866.52,
+   "price": 271,
+   "marketCap": 862.06,
    "peRatio": null
   },
   {
@@ -5856,252 +5856,252 @@
    "sector": "Retail",
    "ticker": "SG Mart",
    "isin": "INE385F01024",
-   "price": 913.15,
-   "marketCap": 11508.9,
-   "peRatio": 75.82
+   "price": 761.6,
+   "marketCap": 9598.84,
+   "peRatio": 63.24
   },
   {
    "name": "Shankara Buildpro",
    "sector": "Retail",
    "ticker": "BUILDPRO",
    "isin": "INE24OJ01029",
-   "price": 169.26,
-   "marketCap": 2052.22,
-   "peRatio": 13.76
+   "price": 163.65,
+   "marketCap": 1984.2,
+   "peRatio": 13.3
   },
   {
    "name": "Shoppers Stop",
    "sector": "Retail",
    "ticker": "Shoppers Stop",
    "isin": "INE498B01024",
-   "price": 376.35,
-   "marketCap": 4147.59,
-   "peRatio": 940.42
+   "price": 393.45,
+   "marketCap": 4336.04,
+   "peRatio": 983.28
   },
   {
    "name": "V-Mart Retail",
    "sector": "Retail",
    "ticker": "V-Mart Retail",
    "isin": "INE665J01013",
-   "price": 773.8,
-   "marketCap": 6157.54,
-   "peRatio": 46.9
+   "price": 812.45,
+   "marketCap": 6465.1,
+   "peRatio": 49.24
   },
   {
    "name": "V2 Retail",
    "sector": "Retail",
    "ticker": "V2 Retail",
    "isin": "INE945H01021",
-   "price": 145.72,
-   "marketCap": 5313.5,
-   "peRatio": 33.26
+   "price": 147.1,
+   "marketCap": 5363.82,
+   "peRatio": 33.57
   },
   {
    "name": "Vedant Fashions (Manyavar)",
    "sector": "Retail",
    "ticker": "MANYAVAR",
    "isin": "INE825V01034",
-   "price": 455.4,
-   "marketCap": 11065.23,
-   "peRatio": 28.63
+   "price": 484.8,
+   "marketCap": 11779.59,
+   "peRatio": 30.48
   },
   {
    "name": "Apcotex Inds",
    "sector": "Rubber",
    "ticker": "Apcotex Inds",
    "isin": "INE116A01032",
-   "price": 494.05,
-   "marketCap": 2561.4,
-   "peRatio": 14.69
+   "price": 488.55,
+   "marketCap": 2532.89,
+   "peRatio": 14.53
   },
   {
    "name": "GRP",
    "sector": "Rubber",
    "ticker": "GRP",
    "isin": "INE137I01015",
-   "price": 1785,
-   "marketCap": 952,
-   "peRatio": 84.48
+   "price": 1769,
+   "marketCap": 943.47,
+   "peRatio": 83.72
   },
   {
    "name": "Tinna Rubber",
    "sector": "Rubber",
    "ticker": "TINNARUBR",
    "isin": "INE015C01016",
-   "price": 896.55,
-   "marketCap": 1615.2,
-   "peRatio": 24.15
+   "price": 891.3,
+   "marketCap": 1605.74,
+   "peRatio": 24.01
   },
   {
    "name": "Affle 3i",
    "sector": "Software",
    "ticker": "Affle 3i",
    "isin": "INE00WC01027",
-   "price": 1644.2,
-   "marketCap": 23163.39,
-   "peRatio": 46.6
+   "price": 1617.6,
+   "marketCap": 22788.65,
+   "peRatio": 45.85
   },
   {
    "name": "Amagi Media Labs",
    "sector": "Software",
    "ticker": "AMAGI",
    "isin": "INE121R01077",
-   "price": 584.65,
-   "marketCap": 12871.26,
-   "peRatio": 74.04
+   "price": 565.7,
+   "marketCap": 12454.07,
+   "peRatio": 71.57
   },
   {
    "name": "Aurionpro Solutions",
    "sector": "Software",
    "ticker": "Aurionpro Solutions",
    "isin": "INE132H01018",
-   "price": 564.65,
-   "marketCap": 3120.35,
-   "peRatio": 15.26
+   "price": 550.85,
+   "marketCap": 3044.09,
+   "peRatio": 14.89
   },
   {
    "name": "Birlasoft",
    "sector": "Software",
    "ticker": "Birlasoft",
    "isin": "INE836A01035",
-   "price": 299.15,
-   "marketCap": 8366.24,
-   "peRatio": 13.1
+   "price": 290.75,
+   "marketCap": 8131.32,
+   "peRatio": 12.73
   },
   {
    "name": "Black Box",
    "sector": "Software",
    "ticker": "Black Box",
    "isin": "INE676A01027",
-   "price": 860.7,
-   "marketCap": 15285.96,
-   "peRatio": 50.7
+   "price": 944.35,
+   "marketCap": 16771.58,
+   "peRatio": 55.63
   },
   {
    "name": "Capillary Technologies",
    "sector": "Software",
    "ticker": "CAPILLARY",
    "isin": "INE0ILV01024",
-   "price": 503.05,
-   "marketCap": 4003.71,
-   "peRatio": 54.91
+   "price": 510.45,
+   "marketCap": 4062.61,
+   "peRatio": 55.7
   },
   {
    "name": "CE Info Systems",
    "sector": "Software",
    "ticker": "MAPMYINDIA",
    "isin": "INE0BV301023",
-   "price": 813.95,
-   "marketCap": 4461.6,
-   "peRatio": 28.89
+   "price": 797.45,
+   "marketCap": 4371.16,
+   "peRatio": 28.31
   },
   {
    "name": "Ceinsys Tech",
    "sector": "Software",
    "ticker": "Ceinsys Tech",
    "isin": "INE016Q01014",
-   "price": 672.1,
-   "marketCap": 1407.22,
-   "peRatio": 10
+   "price": 631.75,
+   "marketCap": 1322.74,
+   "peRatio": 9.39
   },
   {
    "name": "Cyient",
    "sector": "Software",
    "ticker": "Cyient",
    "isin": "INE136B01020",
-   "price": 1156.9,
-   "marketCap": 12118.87,
-   "peRatio": 29.39
+   "price": 1320.4,
+   "marketCap": 13831.58,
+   "peRatio": 33.62
   },
   {
    "name": "Datamatic Global Ser",
    "sector": "Software",
    "ticker": "Datamatic Global Ser",
    "isin": "INE365B01017",
-   "price": 708.75,
-   "marketCap": 4189.17,
-   "peRatio": 15.86
+   "price": 697.7,
+   "marketCap": 4123.85,
+   "peRatio": 15.6
   },
   {
    "name": "Digitide Solutions",
    "sector": "Software",
    "ticker": "Digitide Solutions",
    "isin": "INE0U4701011",
-   "price": 59.07,
-   "marketCap": 881.21,
-   "peRatio": 348.4
+   "price": 58.05,
+   "marketCap": 865.99,
+   "peRatio": 342.32
   },
   {
    "name": "E2E Networks",
    "sector": "Software",
    "ticker": "E2E",
    "isin": "INE255Z01027",
-   "price": 498.75,
-   "marketCap": 10252.55,
-   "peRatio": 145.24
+   "price": 527.25,
+   "marketCap": 10838.41,
+   "peRatio": 153.54
   },
   {
    "name": "eMudhra",
    "sector": "Software",
    "ticker": "eMudhra",
    "isin": "INE01QM01018",
-   "price": 351.7,
-   "marketCap": 2912.49,
-   "peRatio": 23.79
+   "price": 402.45,
+   "marketCap": 3332.76,
+   "peRatio": 27.22
   },
   {
    "name": "ESDS Software",
    "sector": "Software",
    "ticker": "ESDS",
    "isin": "INE0DRI01029",
-   "price": 1152.1,
-   "marketCap": 13503.88,
-   "peRatio": 104.84
+   "price": 1101.3,
+   "marketCap": 12908.44,
+   "peRatio": 100.03
   },
   {
    "name": "Excelsoft Technologies",
    "sector": "Software",
    "ticker": "EXCELSOFT",
    "isin": "INE606N01019",
-   "price": 74.34,
-   "marketCap": 855.54,
-   "peRatio": 17.9
+   "price": 76.1,
+   "marketCap": 875.79,
+   "peRatio": 18.41
   },
   {
    "name": "Expleo Solutions",
    "sector": "Software",
    "ticker": "Expleo Solutions",
    "isin": "INE201K01015",
-   "price": 760.15,
-   "marketCap": 1179.73,
-   "peRatio": 8.23
+   "price": 743.75,
+   "marketCap": 1154.28,
+   "peRatio": 8.05
   },
   {
    "name": "Fidel Softech",
    "sector": "Software",
    "ticker": "FIDEL",
    "isin": "INE0LQQ01019",
-   "price": 174.65,
-   "marketCap": 240.15,
-   "peRatio": 17.03
+   "price": 170,
+   "marketCap": 234,
+   "peRatio": 16.6
   },
   {
    "name": "Fractal Analytics",
    "sector": "Software",
    "ticker": "FRACTAL",
    "isin": "INE212S01015",
-   "price": 809.35,
-   "marketCap": 14022.4,
-   "peRatio": 37.31
+   "price": 824.3,
+   "marketCap": 14281.41,
+   "peRatio": 38.01
   },
   {
    "name": "Happiest Minds",
    "sector": "Software",
    "ticker": "HAPPSTMNDS",
    "isin": "INE419U01012",
-   "price": 290.5,
-   "marketCap": 4423.58,
-   "peRatio": 18.05
+   "price": 308.6,
+   "marketCap": 4699.2,
+   "peRatio": 19.23
   },
   {
    "name": "InfoBeans Technologies",
@@ -6117,458 +6117,458 @@
    "sector": "Software",
    "ticker": "INTELLECT",
    "isin": "INE306R01017",
-   "price": 583.9,
-   "marketCap": 8201.65,
-   "peRatio": 22.12
+   "price": 542.85,
+   "marketCap": 7625.05,
+   "peRatio": 20.56
   },
   {
    "name": "Inventurus Knowledge Solutions",
    "sector": "Software",
    "ticker": "IKS",
    "isin": "INE115Q01022",
-   "price": 1586.7,
-   "marketCap": 27223.51,
-   "peRatio": 34.01
+   "price": 1630.4,
+   "marketCap": 27973.29,
+   "peRatio": 34.95
   },
   {
    "name": "iValue Infosolutions",
    "sector": "Software",
    "ticker": "IVALUE",
    "isin": "INE056801025",
-   "price": 230.11,
-   "marketCap": 1259.94,
-   "peRatio": 12.43
+   "price": 227.49,
+   "marketCap": 1245.59,
+   "peRatio": 12.29
   },
   {
    "name": "IZMO",
    "sector": "Software",
    "ticker": "IZMO",
    "isin": "INE848A01014",
-   "price": 730.45,
-   "marketCap": 1094.24,
-   "peRatio": 20.39
+   "price": 782.3,
+   "marketCap": 1171.91,
+   "peRatio": 21.84
   },
   {
    "name": "KPIT Technologies",
    "sector": "Software",
    "ticker": "KPITTECH",
    "isin": "INE04I401011",
-   "price": 520,
-   "marketCap": 14255.48,
-   "peRatio": 24.7
+   "price": 510,
+   "marketCap": 13981.33,
+   "peRatio": 24.23
   },
   {
    "name": "Latent View Analytic",
    "sector": "Software",
    "ticker": "Latent View Analytic",
    "isin": "INE0I7C01011",
-   "price": 195.45,
-   "marketCap": 4047.44,
-   "peRatio": 20.32
+   "price": 193.32,
+   "marketCap": 4003.33,
+   "peRatio": 20.04
   },
   {
    "name": "Mastek",
    "sector": "Software",
    "ticker": "Mastek",
    "isin": "INE759A01021",
-   "price": 1475.1,
-   "marketCap": 4573.75,
-   "peRatio": 10.35
+   "price": 1456.2,
+   "marketCap": 4515.15,
+   "peRatio": 10.22
   },
   {
    "name": "Mobavenue Ai Tech",
    "sector": "Software",
    "ticker": "MOBAVENUE",
    "isin": "INE622Q01027",
-   "price": 266,
-   "marketCap": 2059,
-   "peRatio": 52.8
+   "price": 245,
+   "marketCap": 1894,
+   "peRatio": 48.6
   },
   {
    "name": "Netweb Technologies",
    "sector": "Software",
    "ticker": "Netweb Technologies",
    "isin": "INE0NT901020",
-   "price": 4131.6,
-   "marketCap": 24561.35,
-   "peRatio": 67.16
+   "price": 4478.4,
+   "marketCap": 26622.99,
+   "peRatio": 72.8
   },
   {
    "name": "Network People Services",
    "sector": "Software",
    "ticker": "NPST",
    "isin": "INE0FFK01017",
-   "price": 1772.5,
-   "marketCap": 3698.06,
-   "peRatio": 76.94
+   "price": 1800.1,
+   "marketCap": 3755.64,
+   "peRatio": 78.14
   },
   {
    "name": "Newgen Software",
    "sector": "Software",
    "ticker": "NEWGEN",
    "isin": "INE619B01017",
-   "price": 419.65,
-   "marketCap": 5980.43,
-   "peRatio": 17.15
+   "price": 411.7,
+   "marketCap": 5867.14,
+   "peRatio": 16.83
   },
   {
    "name": "Nucleus Software",
    "sector": "Software",
    "ticker": "NUCLEUS",
    "isin": "INE096B01018",
-   "price": 616.7,
-   "marketCap": 1623.48,
-   "peRatio": 14.83
+   "price": 598.35,
+   "marketCap": 1575.17,
+   "peRatio": 14.39
   },
   {
    "name": "Onward Technologies",
    "sector": "Software",
    "ticker": "ONWARDTEC",
    "isin": "INE229A01017",
-   "price": 313.8,
-   "marketCap": 698.19,
-   "peRatio": 14.03
+   "price": 356.45,
+   "marketCap": 793.08,
+   "peRatio": 15.94
   },
   {
    "name": "Protean eGov",
    "sector": "Software",
    "ticker": "PROTEAN",
    "isin": "INE004A01022",
-   "price": 693.75,
-   "marketCap": 2829.05,
-   "peRatio": 36
+   "price": 691.2,
+   "marketCap": 2818.66,
+   "peRatio": 35.87
   },
   {
    "name": "R Systems International",
    "sector": "Software",
    "ticker": "RSYSTEMS",
    "isin": "INE411H01032",
-   "price": 239.3,
-   "marketCap": 2835.61,
-   "peRatio": 11.84
+   "price": 239.08,
+   "marketCap": 2833,
+   "peRatio": 11.83
   },
   {
    "name": "Railtel Corporation of India",
    "sector": "Software",
    "ticker": "RAILTEL",
    "isin": "INE0DD101019",
-   "price": 246.74,
-   "marketCap": 7918.83,
-   "peRatio": 21.32
+   "price": 240.4,
+   "marketCap": 7715.36,
+   "peRatio": 20.77
   },
   {
    "name": "RateGain Travel Tech",
    "sector": "Software",
    "ticker": "RATEGAIN",
    "isin": "INE0CLI01024",
-   "price": 681.7,
-   "marketCap": 8080.39,
-   "peRatio": 28.4
+   "price": 626.4,
+   "marketCap": 7424.9,
+   "peRatio": 26.1
   },
   {
    "name": "Route Mobile",
    "sector": "Software",
    "ticker": "Route Mobile",
    "isin": "INE450U01017",
-   "price": 434,
-   "marketCap": 2734.33,
-   "peRatio": 7.84
+   "price": 423.3,
+   "marketCap": 2666.92,
+   "peRatio": 7.65
   },
   {
    "name": "Sagility",
    "sector": "Software",
    "ticker": "Sagility",
    "isin": "INE0W2G01015",
-   "price": 46.61,
-   "marketCap": 21819.67,
-   "peRatio": 20.52
+   "price": 43.99,
+   "marketCap": 20593.16,
+   "peRatio": 19.37
   },
   {
    "name": "Saksoft",
    "sector": "Software",
    "ticker": "Saksoft",
    "isin": "INE667G01023",
-   "price": 117.95,
-   "marketCap": 1563.44,
-   "peRatio": 12.06
+   "price": 117.73,
+   "marketCap": 1560.53,
+   "peRatio": 12.04
   },
   {
    "name": "Sonata Software",
    "sector": "Software",
    "ticker": "Sonata Software",
    "isin": "INE269A01021",
-   "price": 233.84,
-   "marketCap": 6557.45,
-   "peRatio": 13.06
+   "price": 222.01,
+   "marketCap": 6225.71,
+   "peRatio": 12.4
   },
   {
    "name": "TAC Security (Tac Infosec)",
    "sector": "Software",
    "ticker": "TAC",
    "isin": "INE0SOY01013",
-   "price": 316.45,
-   "marketCap": 665.41,
-   "peRatio": 26.58
+   "price": 272.5,
+   "marketCap": 572.99,
+   "peRatio": 22.89
   },
   {
    "name": "Tanla Platforms",
    "sector": "Software",
    "ticker": "Tanla Platforms",
    "isin": "INE483C01032",
-   "price": 617.05,
-   "marketCap": 8184.18,
-   "peRatio": 14.82
+   "price": 646.85,
+   "marketCap": 8579.43,
+   "peRatio": 15.45
   },
   {
    "name": "Tata Technologies",
    "sector": "Software",
    "ticker": "Tata Technologies",
    "isin": "INE142M01025",
-   "price": 705.2,
-   "marketCap": 28634.78,
-   "peRatio": 43.75
+   "price": 706.55,
+   "marketCap": 28689.59,
+   "peRatio": 43.83
   },
   {
    "name": "Unicomm. eSolutions",
    "sector": "Software",
    "ticker": "UNIECOM",
    "isin": "INE00U401027",
-   "price": 82.44,
-   "marketCap": 926.45,
-   "peRatio": 42.43
+   "price": 85.59,
+   "marketCap": 961.85,
+   "peRatio": 44.05
   },
   {
    "name": "Xtranet Technologies",
    "sector": "Software",
    "ticker": "XTRANET",
    "isin": "INE0NG701011",
-   "price": 257.85,
-   "marketCap": 1348.19,
-   "peRatio": 27.95
+   "price": 269.85,
+   "marketCap": 1410.93,
+   "peRatio": 29.25
   },
   {
    "name": "Zaggle Prepaid",
    "sector": "Software",
    "ticker": "ZAGGLE",
    "isin": "INE07K301024",
-   "price": 162.37,
-   "marketCap": 2183.2,
-   "peRatio": 18.36
+   "price": 158.31,
+   "marketCap": 2128.61,
+   "peRatio": 17.9
   },
   {
    "name": "Zensar Technologies",
    "sector": "Software",
    "ticker": "Zensar Technologies",
    "isin": "INE520A01027",
-   "price": 537.8,
-   "marketCap": 12239.29,
-   "peRatio": 15.3
+   "price": 551.4,
+   "marketCap": 12548.8,
+   "peRatio": 15.69
   },
   {
    "name": "Alpex Solar",
    "sector": "Solar PV Cells EPC",
    "ticker": "ALPEXSOLAR",
    "isin": "INE0R4701017",
-   "price": 620.8,
-   "marketCap": 1585.71,
-   "peRatio": 9.42
+   "price": 718.75,
+   "marketCap": 1835.9,
+   "peRatio": 10.92
   },
   {
    "name": "Australian Prem",
    "sector": "Solar PV Cells EPC",
    "ticker": "APS",
    "isin": "INE0P0001010",
-   "price": 199.8,
-   "marketCap": 402.8,
-   "peRatio": 6.46
+   "price": 204.95,
+   "marketCap": 413.18,
+   "peRatio": 6.6
   },
   {
    "name": "Clean Max Env. Energ",
    "sector": "Solar PV Cells EPC",
    "ticker": "CLEANMAX",
    "isin": "INE647U01026",
-   "price": 1251.4,
-   "marketCap": 14710.13,
-   "peRatio": 82.35
+   "price": 1302.1,
+   "marketCap": 15306.1,
+   "peRatio": 85.73
   },
   {
    "name": "Emmvee Photovoltaic Power Ltd",
    "sector": "Solar PV Cells EPC",
    "ticker": "EMMVEE",
    "isin": "INE1C6T01020",
-   "price": 268.5,
-   "marketCap": 18589.46,
-   "peRatio": 13.07
+   "price": 269.3,
+   "marketCap": 18644.85,
+   "peRatio": 13.15
   },
   {
    "name": "Fujiyama Power Systems",
    "sector": "Solar PV Cells EPC",
    "ticker": "UTLSOLAR",
    "isin": "INE12UR01024",
-   "price": 282.75,
-   "marketCap": 8677.65,
-   "peRatio": 23.16
+   "price": 310.9,
+   "marketCap": 9541.58,
+   "peRatio": 25.46
   },
   {
    "name": "Insolation Energy",
    "sector": "Solar PV Cells EPC",
    "ticker": "insolation-energy",
    "isin": "INE0LGX01024",
-   "price": 67.97,
-   "marketCap": 1498.41,
-   "peRatio": 8.16
+   "price": 69.59,
+   "marketCap": 1534.12,
+   "peRatio": 8.34
   },
   {
    "name": "Oriana Power",
    "sector": "Solar PV Cells EPC",
    "ticker": "ORIANA",
    "isin": "INE0OUT01027",
-   "price": 192.15,
-   "marketCap": 1952.16,
-   "peRatio": 7.33
+   "price": 191.95,
+   "marketCap": 1950.13,
+   "peRatio": 7.32
   },
   {
    "name": "Saatvik Green",
    "sector": "Solar PV Cells EPC",
    "ticker": "SAATVIKGL",
    "isin": "INE13B501022",
-   "price": 393.6,
-   "marketCap": 5002.85,
-   "peRatio": 26.5
+   "price": 408.75,
+   "marketCap": 5195.42,
+   "peRatio": 27.59
   },
   {
    "name": "Solex Energy",
    "sector": "Solar PV Cells EPC",
    "ticker": "SOLEX",
    "isin": "INE880Y01017",
-   "price": 600.9,
-   "marketCap": 649.12,
-   "peRatio": 8.28
+   "price": 715.6,
+   "marketCap": 773.03,
+   "peRatio": 9.86
   },
   {
    "name": "Vikram Solar",
    "sector": "Solar PV Cells EPC",
    "ticker": "Vikram Solar",
    "isin": "INE078V01014",
-   "price": 138.75,
-   "marketCap": 5027.67,
-   "peRatio": 21.08
+   "price": 139.86,
+   "marketCap": 5067.89,
+   "peRatio": 21.25
   },
   {
    "name": "Waaree Renewables",
    "sector": "Solar PV Cells EPC",
    "ticker": "Waaree Renewables",
    "isin": "INE299N01021",
-   "price": 825.7,
-   "marketCap": 8618.59,
-   "peRatio": 18.48
+   "price": 742.25,
+   "marketCap": 7747.55,
+   "peRatio": 16.66
   },
   {
    "name": "Websol Energy System Ltd",
    "sector": "Solar PV Cells EPC",
    "ticker": "WEBELSOLAR",
    "isin": "INE855C01023",
-   "price": 62.62,
-   "marketCap": 2718.73,
-   "peRatio": 7.82
+   "price": 66.91,
+   "marketCap": 2904.99,
+   "peRatio": 8.36
   },
   {
    "name": "BLS International",
    "sector": "Travel Services",
    "ticker": "BLS",
    "isin": "INE153T01027",
-   "price": 216.85,
-   "marketCap": 8928.6,
-   "peRatio": 12.49
+   "price": 229.04,
+   "marketCap": 9430.51,
+   "peRatio": 13.1
   },
   {
    "name": "Le Travenues Techno",
    "sector": "Travel Services",
    "ticker": "Le Travenues Techno",
    "isin": "INE0HV901016",
-   "price": 169.83,
-   "marketCap": 7490.95,
-   "peRatio": 63.13
+   "price": 160.22,
+   "marketCap": 7067.07,
+   "peRatio": 59.61
   },
   {
    "name": "Thomas Cook India",
    "sector": "Travel Services",
    "ticker": "THOMASCOOK",
    "isin": "INE332A01027",
-   "price": 127.51,
-   "marketCap": 5997.82,
-   "peRatio": 26.51
+   "price": 132.52,
+   "marketCap": 6233.48,
+   "peRatio": 27.55
   },
   {
    "name": "Yatra Online",
    "sector": "Travel Services",
    "ticker": "Yatra Online",
    "isin": "INE0JR601024",
-   "price": 87.87,
-   "marketCap": 1378.82,
-   "peRatio": 71.17
+   "price": 83.2,
+   "marketCap": 1305.54,
+   "peRatio": 67.39
   },
   {
    "name": "Apollo Tyres",
    "sector": "Tyres",
    "ticker": "Apollo Tyres",
    "isin": "INE438A01022",
-   "price": 426.05,
-   "marketCap": 27058.48,
-   "peRatio": 13.1
+   "price": 413.4,
+   "marketCap": 26255.07,
+   "peRatio": 12.78
   },
   {
    "name": "CEAT",
    "sector": "Tyres",
    "ticker": "CEAT",
    "isin": "INE482A01020",
-   "price": 3552.2,
-   "marketCap": 14368.68,
-   "peRatio": 25.21
+   "price": 3562.8,
+   "marketCap": 14411.56,
+   "peRatio": 25.16
   },
   {
    "name": "JK Tyre & Indust",
    "sector": "Tyres",
    "ticker": "JKTYRE",
    "isin": "INE573A01042",
-   "price": 365.3,
-   "marketCap": 10531.22,
-   "peRatio": 18.88
+   "price": 374.9,
+   "marketCap": 10807.97,
+   "peRatio": 19.38
   },
   {
    "name": "Antony Waste Hand",
    "sector": "Utilities",
    "ticker": "Antony Waste Hand",
    "isin": "INE01BK01022",
-   "price": 304.45,
-   "marketCap": 864.09,
-   "peRatio": 16.95
+   "price": 306.2,
+   "marketCap": 869.06,
+   "peRatio": 17.12
   },
   {
    "name": "EMS Limited",
    "sector": "Utilities",
    "ticker": "EMSLIMITED",
    "isin": "INE0OV601013",
-   "price": 295.15,
-   "marketCap": 1638.99,
-   "peRatio": 25.88
+   "price": 301.8,
+   "marketCap": 1675.92,
+   "peRatio": 26.46
   },
   {
    "name": "Enviro Infra Engine.",
    "sector": "Utilities",
    "ticker": "Enviro Infra Engine.",
    "isin": "INE0LLY01014",
-   "price": 163.2,
-   "marketCap": 2864.65,
-   "peRatio": 16.49
+   "price": 165.76,
+   "marketCap": 2909.59,
+   "peRatio": 16.78
   },
   {
    "name": "ION Exchage",
    "sector": "Utilities",
    "ticker": "IONEXCHANG",
    "isin": "INE570A01022",
-   "price": 273.2,
-   "marketCap": 4006.93,
+   "price": 264.2,
+   "marketCap": 3874.93,
    "peRatio": null
   },
   {
@@ -6576,53 +6576,53 @@
    "sector": "Utilities",
    "ticker": "JNPR",
    "isin": "INE05C901015",
-   "price": 236.25,
-   "marketCap": 13442.59,
-   "peRatio": 211.71
+   "price": 234.39,
+   "marketCap": 13336.75,
+   "peRatio": 210.04
   },
   {
    "name": "Va Tech Wabag",
    "sector": "Utilities",
    "ticker": "WABAG",
    "isin": "INE956G01038",
-   "price": 1801.5,
-   "marketCap": 11257.86,
-   "peRatio": 26.88
+   "price": 1799.8,
+   "marketCap": 11247.23,
+   "peRatio": 26.85
   },
   {
    "name": "Vedanta Power",
    "sector": "Utilities",
    "ticker": "VEDPOWER",
    "isin": "INE694L01019",
-   "price": 34.05,
-   "marketCap": 13314.87,
-   "peRatio": 36.34
+   "price": 34.89,
+   "marketCap": 13643.34,
+   "peRatio": 37.24
   },
   {
    "name": "Action Const.Eq.",
    "sector": "Vehicles",
    "ticker": "ACE",
    "isin": "INE731H01025",
-   "price": 1325.7,
-   "marketCap": 15786.86,
-   "peRatio": 33.37
+   "price": 1322.2,
+   "marketCap": 15745.18,
+   "peRatio": 33.26
   },
   {
    "name": "Ajax Engineering",
    "sector": "Vehicles",
    "ticker": "Ajax Engineering",
    "isin": "INE274Y01021",
-   "price": 593.6,
-   "marketCap": 6791.19,
-   "peRatio": 28.05
+   "price": 591.8,
+   "marketCap": 6770.59,
+   "peRatio": 27.96
   },
   {
    "name": "Ather Energy",
    "sector": "Vehicles",
    "ticker": "Ather Energy",
    "isin": "INE0LEZ01016",
-   "price": 1888.4,
-   "marketCap": 74803.15,
+   "price": 1978,
+   "marketCap": 78352.38,
    "peRatio": null
   },
   {
@@ -6630,17 +6630,17 @@
    "sector": "Vehicles",
    "ticker": "INDOFARM",
    "isin": "INE622H01018",
-   "price": 119,
-   "marketCap": 571.81,
-   "peRatio": 22.53
+   "price": 118.31,
+   "marketCap": 568.5,
+   "peRatio": 22.4
   },
   {
    "name": "Ola Electric",
    "sector": "Vehicles",
    "ticker": "OLAELEC",
    "isin": "INE0LXG01040",
-   "price": 32.04,
-   "marketCap": 14829.42,
+   "price": 28.84,
+   "marketCap": 13348.33,
    "peRatio": null
   },
   {
@@ -6648,17 +6648,17 @@
    "sector": "Vehicles",
    "ticker": "Olectra Greentech",
    "isin": "INE260D01016",
-   "price": 1019.6,
-   "marketCap": 8368.95,
-   "peRatio": 46.25
+   "price": 992.85,
+   "marketCap": 8149.39,
+   "peRatio": 45.04
   },
   {
    "name": "TIL",
    "sector": "Vehicles",
    "ticker": "TIL",
    "isin": "INE806C01018",
-   "price": 212.47,
-   "marketCap": 1750.3,
+   "price": 227.56,
+   "marketCap": 1874.6,
    "peRatio": null
   },
   {
@@ -6666,18 +6666,18 @@
    "sector": "Vehicles",
    "ticker": "VST Tillers Tractors",
    "isin": "INE764D01017",
-   "price": 3429,
-   "marketCap": 2967.03,
-   "peRatio": 27.9
+   "price": 3371.2,
+   "marketCap": 2917.02,
+   "peRatio": 27.43
   },
   {
    "name": "Zelio E-Mobility",
    "sector": "Vehicles",
    "ticker": "Zelio E-Mobility",
    "isin": "INE1B3501014",
-   "price": 1304,
-   "marketCap": 2758,
-   "peRatio": 59
+   "price": 1263,
+   "marketCap": 2671,
+   "peRatio": 57.2
   }
  ]
 }

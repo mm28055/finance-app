@@ -126,5 +126,13 @@
     "old": "1300",
     "new": "650",
     "source": "Bonus 1:1 (ex 04-Nov-2026), ÷2"
+  },
+  {
+    "date": "2026-12-04T06:30:48.672Z",
+    "company": "Interarch Building",
+    "field": "isin",
+    "old": "INE00M901018",
+    "new": "INE00M901026",
+    "source": "same issuer code (INE00M901…) — re-issued ISIN"
   }
 ]
