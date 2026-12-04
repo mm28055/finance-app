@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-10",
- "method": "A company is listed under a theme only when its own management said something concrete about it in its last two results calls: revenue, orders in hand, approvals, or capex it has committed. Passing mentions, analysts' questions and 'we are exploring' do not count. 'Orders or revenue now' means it already sells or holds orders; 'Building' means money committed or approvals won, but no meaningful revenue yet. Each line says what the company said and where. Read from the calls on 13–14 October 2026 (medical devices and aerospace on 24 October; aerospace split into Indian defence & space and global on 8 November; AI on 9 November) and reviewed each results season as new calls come in. A list of who is exposed to the theme, not a recommendation.",
+ "updated": "2026-12-04",
+ "method": "A company is listed under a theme only when its own management said something concrete about it in its last two results calls: revenue, orders in hand, approvals, or capex it has committed. Passing mentions, analysts' questions and 'we are exploring' do not count. 'Orders or revenue now' means it already sells or holds orders; 'Building' means money committed or approvals won, but no meaningful revenue yet. Each line says what the company said and where. Read from the calls on 13–14 October 2026 (medical devices and aerospace on 24 October; aerospace split into Indian defence & space and global on 8 November; AI on 9 November; battery components & chemicals on 4 December) and reviewed each results season as new calls come in. A list of who is exposed to the theme, not a recommendation.",
  "themes": [
   {
    "key": "defence",
@@ -1761,6 +1761,79 @@
      "company": "Sigma Advanced Systems",
      "level": "now",
      "why": "Aerospace parts were ₹296cr of Q2 FY27 revenue, from seven UK plants (Nasmyth, Bromford) and Sri City; two Rolls-Royce long-term agreements worth about ₹5,400cr, with Airbus and Boeing programmes also supplied.",
+     "source": "Q2 FY27 call, Nov 2026"
+    }
+   ]
+  },
+  {
+   "key": "battery_materials",
+   "label": "Battery components & chemicals",
+   "scope": "Companies making the materials and parts that go into batteries: cathode and anode materials, electrolyte salts, solvents and additives, separators, binders and battery-pack parts such as busbars. Battery, cell and pack makers themselves are left out (see BESS for storage systems), and so is battery recycling still at the trial stage.",
+   "companies": [
+    {
+     "company": "Neogen Chemicals",
+     "level": "now",
+     "why": "Battery chemicals (lithium electrolyte salts including LiPF6, and electrolytes) brought ₹37cr in Q2, up from ₹5cr a year earlier; commercial supply to two international customers has begun.",
+     "source": "Q2 FY27 call, Nov 2026"
+    },
+    {
+     "company": "Gujarat Fluorochemic",
+     "level": "now",
+     "why": "Sells LiPF6 electrolyte salt to five major global electrolyte makers with multi-year order visibility; LFP cathode material and PVDF binder grades are in customer qualification.",
+     "source": "Q2 FY27 call, Nov 2026"
+    },
+    {
+     "company": "Acutaas Chemicals",
+     "level": "now",
+     "why": "First commercial revenue from battery chemicals in Q2: electrolyte additives (VC, FEC and a third product); ₹45cr of second-phase additive capex in H2 FY27.",
+     "source": "Q2 FY27 call, Oct 2026"
+    },
+    {
+     "company": "Balaji Amines",
+     "level": "now",
+     "why": "Supplies dimethyl and propylene carbonate to a battery-electrolyte maker, which is now asking for 500–1,000 tonnes.",
+     "source": "Q2 FY27 call, Nov 2026"
+    },
+    {
+     "company": "Tatva Chintan",
+     "level": "now",
+     "why": "Electrolyte salts for supercapacitors and zinc batteries (not lithium): ₹6.3cr of revenue in Q1.",
+     "source": "Q1 FY27 call, Jul 2026"
+    },
+    {
+     "company": "Shivalik Bimetal",
+     "level": "now",
+     "why": "Busbar assemblies for electric two-wheeler battery packs, in steady production for one maker, with 2–3 more designs in development.",
+     "source": "Q1 and Q2 FY27 calls, Aug and Nov 2026"
+    },
+    {
+     "company": "HEG",
+     "level": "building",
+     "why": "20,000-tonne graphite anode plant at Dewas (about ₹2,350cr) is 61% complete, commissioning by June 2027; phase 2 takes it to 44,000 tonnes.",
+     "source": "Q2 FY27 call, Nov 2026"
+    },
+    {
+     "company": "Himadri Speciality",
+     "level": "building",
+     "why": "2,000-tonne LFP cathode plant due in Q3 FY27, 40,000 tonnes planned next year; synthetic graphite and silicon-carbon anode materials (stake in Sicona) at the sampling stage.",
+     "source": "Q2 FY27 call, Oct 2026"
+    },
+    {
+     "company": "Sudeep Pharma",
+     "level": "building",
+     "why": "25,000-tonne battery-grade iron phosphate plant (an LFP cathode input) at Dahej, commercial operations from April 2027.",
+     "source": "Q2 FY27 call, Oct 2026"
+    },
+    {
+     "company": "TCPL Packaging",
+     "level": "building",
+     "why": "Lithium-ion battery separator film: about ₹125cr over 18 months through a new subsidiary, commercial production targeted for Q4 FY28.",
+     "source": "Q1 and Q2 FY27 calls, Aug and Nov 2026"
+    },
+    {
+     "company": "PCBL Chemical",
+     "level": "building",
+     "why": "Silicon and silicon-carbon anode materials through its 51% Nanovace joint venture; the Palej pilot plant has started making samples for qualification, alongside conductive carbon black for batteries.",
      "source": "Q2 FY27 call, Nov 2026"
     }
    ]
