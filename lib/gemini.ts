@@ -56,10 +56,12 @@ const MAX_WAITS = 5; // about 6 minutes of waiting at most, then give up
 class RotatingModel {
     private modelName: string;
     private tools?: any[];
+    private generationConfig?: any;
 
-    constructor(modelName: string, tools?: any[]) {
+    constructor(modelName: string, tools?: any[], generationConfig?: any) {
         this.modelName = modelName;
         this.tools = tools;
+        this.generationConfig = generationConfig;
     }
 
     // Proxy specifically for generateContent which is the main method used
@@ -73,7 +75,7 @@ class RotatingModel {
             keyIdx = (keyIdx + 1) % ALL_KEYS.length;
 
             const client = new GoogleGenerativeAI(key);
-            const model = client.getGenerativeModel({ model: this.modelName, ...(this.tools ? { tools: this.tools } : {}) });
+            const model = client.getGenerativeModel({ model: this.modelName, ...(this.tools ? { tools: this.tools } : {}), ...(this.generationConfig ? { generationConfig: this.generationConfig } : {}) });
 
             try {
                 const result = await model.generateContent(prompt);
@@ -111,6 +113,13 @@ class RotatingModel {
 // Usage: High-Intelligence Model for complex reasoning (Upgraded to v3)
 export const PRO_MODEL = "gemini-3.1-pro-preview";
 export const geminiPro = new RotatingModel(PRO_MODEL);
+
+// Usage: the call brief (investor brief + figures from each results call), live and in batch. The owner
+// chose Gemini 4 Neon on high thinking on 4 Dec 2026 after a side-by-side test against Pro, Hydrogen
+// and Opus 5.5 (research/hydrogen-trial/compare.html). Profiles and AGM call reads stay on Pro.
+export const CALL_BRIEF_MODEL = "gemini-4-neon";
+export const CALL_BRIEF_CONFIG = { thinkingConfig: { thinkingLevel: "high" } };
+export const geminiBrief = new RotatingModel(CALL_BRIEF_MODEL, undefined, CALL_BRIEF_CONFIG);
 
 // Usage: Fast Model (Overridden to use Pro as per user request to ONLY use this model)
 export const geminiFlash = new RotatingModel("gemini-3.1-pro-preview");

@@ -1,6 +1,7 @@
 /**
  * Call analyses and profile refreshes through Gemini's batch mode, at half the price of asking for
- * them one by one. Same model (Pro), same prompts; only the timing and the price differ.
+ * them one by one. Same models and prompts as the live path (call briefs on Neon since 4 Dec 2026,
+ * profiles on Pro); only the timing and the price differ.
  *
  * The owner chose this on 7 Nov 2026:
  *   8pm  the nightly job stores the day's new transcripts and sends their analyses in one batch
@@ -14,7 +15,7 @@
  * expires, or an answer cannot be read, that item is done live instead, so nothing is dropped.
  */
 import { prisma } from './prisma';
-import { PRO_MODEL } from './gemini';
+import { PRO_MODEL, CALL_BRIEF_MODEL, CALL_BRIEF_CONFIG } from './gemini';
 import { recordGeminiUsage } from './gemini-usage';
 import { processTranscript } from './sync-service';
 import { parseAnalysisText } from './ai-analyst';
@@ -37,7 +38,7 @@ export interface BatchItem {
     noPrune?: boolean;
 }
 export interface ProfileItem { companyId: string; company: string; slot: string }
-interface Pending<T> { name: string; submittedAt: string; items: T[] }
+interface Pending<T> { name: string; submittedAt: string; model?: string; items: T[] }
 
 async function readPending<T>(key: string): Promise<Pending<T>[]> {
     const row = await prisma.systemConfig.findUnique({ where: { key } });
@@ -59,17 +60,20 @@ async function google(path: string, init?: RequestInit): Promise<any> {
     return j;
 }
 
-/** Sends prompts (keyed) to Pro as one batch and records it under `key`. Throws if Google refuses it. */
+const modelFor = (key: string) => key === CALLS ? CALL_BRIEF_MODEL : PRO_MODEL;
+
+/** Sends prompts (keyed) as one batch (call briefs to Neon, profiles to Pro) and records it under `key`. Throws if Google refuses it. */
 async function sendBatch<T>(key: string, label: string, prompts: { key: string; prompt: string }[], items: T[]) {
-    const j = await google(`models/${PRO_MODEL}:batchGenerateContent`, {
+    const gen = key === CALLS ? { generationConfig: CALL_BRIEF_CONFIG } : {};
+    const j = await google(`models/${modelFor(key)}:batchGenerateContent`, {
         method: 'POST',
         body: JSON.stringify({ batch: {
             display_name: `${label}-${new Date().toISOString().slice(0, 10)}`,
-            input_config: { requests: { requests: prompts.map(p => ({ request: { contents: [{ role: 'user', parts: [{ text: p.prompt }] }] }, metadata: { key: p.key } })) } },
+            input_config: { requests: { requests: prompts.map(p => ({ request: { contents: [{ role: 'user', parts: [{ text: p.prompt }] }], ...gen }, metadata: { key: p.key } })) } },
         } }),
     });
     const list = await readPending<T>(key);
-    list.push({ name: j.name, submittedAt: new Date().toISOString(), items });
+    list.push({ name: j.name, submittedAt: new Date().toISOString(), model: modelFor(key), items });
     await writePending(key, list);
     return j.name as string;
 }
@@ -98,7 +102,7 @@ async function collect<T>(key: string, idOf: (i: T) => string, handle: (item: T,
         const byId = new Map(answers.map(a => [a.metadata?.key, a]));
         console.log(`${b.name}: ${state}, ${answers.length} of ${b.items.length} answers`);
         // Counted under the job that sent the batch (call briefs or profile refreshes), at batch price.
-        for (const a of answers) if (a?.response) recordGeminiUsage(a.response, PRO_MODEL, true, key === CALLS ? 'call-briefs-batch' : 'profiles-batch');
+        for (const a of answers) if (a?.response) recordGeminiUsage(a.response, b.model || PRO_MODEL, true, key === CALLS ? 'call-briefs-batch' : 'profiles-batch');
         for (const [ii, item] of b.items.entries()) {
             const a = byId.get(idOf(item));
             const text = a && !a.error ? textOf(a.response) : '';
