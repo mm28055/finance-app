@@ -409,7 +409,15 @@ async function main() {
     const promoterOnly = process.argv.includes('--promoter-only');
     const today = new Date();
     const twoDaysAgo = new Date(Date.now() - 2 * 86400000);
-    const from = argDate('from') || ddmmyyyy(twoDaysAgo);
+    // After missed nights the run starts from the last day the digest covered, so the gap fills
+    // itself (GitHub's billing lock stopped every job from 1 to 4 Dec 2026), but never more than
+    // ten days back. Filings already read are skipped, so the overlap costs nothing.
+    const lastCovered = (() => {
+        try { const t = JSON.parse(fs.readFileSync(DATA_FILE, 'utf-8')).to; return t ? new Date(`${t}T00:00:00`) : null; } catch { return null; }
+    })();
+    const tenDaysAgo = new Date(Date.now() - 10 * 86400000);
+    const start = lastCovered && lastCovered < twoDaysAgo ? (lastCovered < tenDaysAgo ? tenDaysAgo : lastCovered) : twoDaysAgo;
+    const from = argDate('from') || ddmmyyyy(start);
     const to = argDate('to') || ddmmyyyy(today);
 
     const companies = await prisma.company.findMany({
