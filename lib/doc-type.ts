@@ -73,6 +73,12 @@ const EARNINGS_PATTERNS: RegExp[] = [
     // "Q1FY27 post results Analyst Meet", which the analyst-meet marker above
     // sent to a General slot, emptying both of its quarters.
     /\bpost[\s-]*(results?|earnings)\b[^.]{0,40}\b(call|concall|conference|meet|meeting)\b/i,
+    // A meet or webinar labelled with its quarter is that quarter's results discussion: Elgi's
+    // "Q2 2026-27 – Investor Meet", KSB's "Q3 CY '26 Institutional Investor Meet" (a calendar-year
+    // reporter), EIH's "Q2FY27 Result Webinar". All three went to Special slots in Nov 2026
+    // because the cover letter's "Analysts/Investors meet" wording hit the general marker.
+    /\bQ[1-4]\s*(FY|CY)?\s*'?\s*\d{2,4}\b[^.]{0,40}\b(meet|meeting|webinar)\b/i,
+    /\bresults?\s+webinar\b/i,
 ];
 
 export interface Classification {
@@ -243,8 +249,18 @@ export function detectStatedQuarter(rawText: string | null | undefined, callDate
     // was held in July (they had only just listed), so with nothing stated the
     // date decided, a July call read as Q1 FY27, and the real Q1 call arriving
     // in August found the quarter already taken.
-    for (const m of head.matchAll(/\b(?:Q|QTR|Quarter)\s*[-']?\s*([1-4])\s*(?:&|and)\s*(?:the\s+)?(?:(?:full[\s-]?year|year|annual)\s*)?(?:results?\s+)?(?:FY|F\.Y\.|fiscal(?:\s+year)?|financial\s+year)\s*'?\s*(\d{2,4})(?:\s*[-–/]\s*(\d{2,4}))?\b/gi))
-        found.push({ at: m.index!, name: fyName(+m[1], fyFrom(m[2], m[3])) });
+    // The same goes for "Q2 & H1 FY27 Conference Call", the usual title of a second-quarter call:
+    // a passing "Q1 FY27" in the opening remarks was the first statement found, and Premier
+    // Explosives', Electronics Mart's and DEE's Q2 FY27 calls (Nov 2026) went to Special slots.
+    // The period joined to the quarter must fit it: H1 ends with Q2, nine months with Q3. A title
+    // that does not fit is a typo and says nothing (Titagarh's Q2 call was titled "Q1 & H1 FY27").
+    const fits: Record<string, number> = { h1: 2, half: 2, '9m': 3, nine: 3 };
+    for (const m of head.matchAll(/\b(?:Q|QTR|Quarter)\s*[-']?\s*([1-4])\s*(?:&|and)\s*(?:the\s+)?(?:(full[\s-]?year|year|annual|H[12]|half[\s-]?year|9M|nine[\s-]months?)\s*)?(?:results?\s+)?(?:FY|F\.Y\.|fiscal(?:\s+year)?|financial\s+year)\s*'?\s*(\d{2,4})(?:\s*[-–/]\s*(\d{2,4}))?\b/gi)) {
+        const period = (m[2] || '').toLowerCase().replace(/[\s-].*$/, '');
+        if (fits[period] && fits[period] !== +m[1]) continue;
+        if (period === 'h2' && +m[1] !== 4) continue;
+        found.push({ at: m.index!, name: fyName(+m[1], fyFrom(m[3], m[4])) });
+    }
     for (const m of head.matchAll(/\b(first|second|third|fourth|1st|2nd|3rd|4th)\s+quarter\s+(?:of\s+)?(?:the\s+)?(?:FY|F\.Y\.|fiscal(?:\s+year)?|financial\s+year)\s*'?\s*(\d{2,4})(?:\s*[-–/]\s*(\d{2,4}))?\b/gi))
         found.push({ at: m.index!, name: fyName(ordinal[m[1].toLowerCase()], fyFrom(m[2], m[3])) });
     for (const m of head.matchAll(new RegExp(String.raw`\bquarter\s+(?:and\s+(?:the\s+)?(?:year|half[\s-]?year|nine\s+months|period)\s+)?(?:ended|ending)\s+(?:on\s+)?(?:(\d{1,2})(?:st|nd|rd|th)?\s+${MONTH_RE},?\s+(\d{4})|${MONTH_RE}\s+(?:(\d{1,2})(?:st|nd|rd|th)?,?\s+)?(\d{4}))`, 'gi'))) {

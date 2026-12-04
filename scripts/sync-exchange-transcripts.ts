@@ -216,14 +216,104 @@ async function nseDocs(from: string, to: string, companies: Company[]): Promise<
  * available at https://.../Q1-FY27-Transcript.pdf"). PDF text breaks long URLs
  * across lines, so those are rejoined first; link annotations are read too.
  */
-function transcriptLinks(text: string, buf: Buffer): string[] {
+const TRANSCRIPTISH = /transcript|concall|con-call|earning|call/i;
+
+/**
+ * Every web link a PDF gives: in its text (long URLs rejoined across line breaks) and in its
+ * link annotations. Annotations are read with pdf.js too, because most filings keep them in
+ * compressed object streams where the raw /URI text cannot be seen: Ganesh Consumer's cover
+ * letter links the word "Transcript", H.G. Infra's a bare file name (Nov 2026).
+ */
+async function pdfLinks(text: string, buf: Buffer): Promise<string[]> {
     const found = [
         ...(text.replace(/([\/_\-.])\s*\n\s*/g, '$1').match(/https?:\/\/[^\s)"'<>]+/g) || []),
         ...[...buf.toString('latin1').matchAll(/\/URI\s*\(([^)]+)\)/g)].map(m => m[1]),
-    ].map(u => u.replace(/[.,;]+$/, ''));
-    const pdfs = Array.from(new Set(found)).filter(u => /\.pdf(?:$|\?)/i.test(u));
-    // Transcript-looking names first.
-    return pdfs.sort((a, b) => Number(/transcript|concall|con-call|earning/i.test(b)) - Number(/transcript|concall|con-call|earning/i.test(a))).slice(0, 3);
+    ];
+    try {
+        // eslint-disable-next-line @typescript-eslint/no-require-imports
+        const pdfjs = require('pdf-parse/lib/pdf.js/v1.10.100/build/pdf.js');
+        const doc = await pdfjs.getDocument(new Uint8Array(buf));
+        for (let i = 1; i <= Math.min(doc.numPages, 3); i++) {
+            const page = await doc.getPage(i);
+            for (const a of await page.getAnnotations()) if (a.url) found.push(a.url);
+        }
+        doc.destroy();
+    } catch { /* text links only */ }
+    const out: string[] = [];
+    for (const raw of found) {
+        const u = raw.replace(/[.,;]+$/, '');
+        out.push(u);
+        // A line break rejoined onto the next sentence: ".../financial-results/This" (RateGain).
+        const cut = u.replace(/\/[A-Z][a-z]+$/, '/').replace(/\.[A-Z][a-z]+$/, '');
+        if (cut !== u) out.push(cut);
+    }
+    return Array.from(new Set(out)).filter(u => /^https?:\/\//i.test(u));
+}
+
+/** A cover letter's links straight to PDFs, transcript-looking names first. */
+function pdfTargets(links: string[]): string[] {
+    const pdfs = links.filter(u => /\.pdf(?:$|\?)/i.test(u));
+    return pdfs.sort((a, b) => Number(TRANSCRIPTISH.test(b)) - Number(TRANSCRIPTISH.test(a))).slice(0, 3);
+}
+
+/**
+ * A cover letter's links to web pages (the company's investor-relations page that lists the
+ * transcript). Exchange and regulator sites, and a bare home page, are left out: a home page
+ * lists no transcripts.
+ */
+function pageTargets(links: string[]): string[] {
+    return links.filter(u => !/\.pdf(?:$|\?)/i.test(u)
+        && !/nseindia|bseindia|sebi\.gov|mailto:/i.test(u)
+        && new URL(u).pathname.replace(/\/+$/, '').length > 0).slice(0, 3);
+}
+
+/** Words a transcript's file name for the quarter is likely to carry ("q2", "fy27", "2026-27", "sep-2026", "nov"). */
+function quarterHints(quarter: string, filedOn: Date): RegExp[] {
+    const m = quarter.match(/^Q([1-4]) FY(\d{2})$/);
+    if (!m) return [];
+    const q = +m[1], fy = +m[2];
+    const ord = ['first', 'second', 'third', 'fourth'][q - 1];
+    const months = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+    const filed = months[new Date(filedOn.getTime() + IST).getUTCMonth()];
+    return [
+        new RegExp(`q\\s*[-_]?\\s*${q}\\b|q${q}|${ord}`, 'i'),
+        new RegExp(`fy\\s*[-_]?\\s*(20)?${fy}|20${fy - 1}\\s*[-_]?\\s*(20)?${fy}|\\b${fy - 1}\\s*[-_]\\s*${fy}\\b`, 'i'),
+        new RegExp(filed, 'i'),
+    ];
+}
+
+/**
+ * The transcript PDFs an investor-relations page lists, best guesses first: names that look
+ * like a transcript, then names that carry the quarter. RateGain, Zensar, Ajanta, Piramal Pharma,
+ * Eris and Subros all filed only a cover letter pointing to such a page for their Q2 FY27 calls,
+ * and none of the calls was picked up (Nov 2026).
+ */
+async function pagePdfs(page: string, quarter: string, filedOn: Date): Promise<string[]> {
+    let html = '';
+    try {
+        const res = await fetch(page, { headers: { 'User-Agent': NSE_UA }, redirect: 'follow', signal: AbortSignal.timeout(30000) });
+        if (!res.ok || !/html/i.test(res.headers.get('content-type') || 'html')) return [];
+        // Pages built from embedded JSON escape their slashes (Piramal Pharma's lists "https:\/\/...pdf").
+        html = (await res.text()).replace(/\\\//g, '/');
+    } catch { return []; }
+    const hints = quarterHints(quarter, filedOn);
+    const seen = new Set<string>();
+    const scored: { url: string; score: number }[] = [];
+    for (const m of html.matchAll(/(?:(?:href|src|data-href|data-url)\s*=\s*["']([^"']+\.pdf(?:\?[^"']*)?)["']|(https?:\/\/[^"'\s<>()\\]+?\.pdf)\b)/gi)) {
+        const raw = m[1] || m[2];
+        let url: string;
+        try { url = new URL(raw.replace(/&amp;/g, '&'), page).toString(); } catch { continue; }
+        if (seen.has(url)) continue;
+        seen.add(url);
+        const name = decodeURIComponent(url.split('/').pop() || '');
+        // The link's own text counts too ("Q2 FY27 Transcript" beside a hashed file name).
+        const near = html.slice(Math.max(0, m.index! - 300), m.index! + 300).replace(/<[^>]+>/g, ' ');
+        if (!TRANSCRIPTISH.test(name) && !/transcript/i.test(near)) continue;
+        const score = (/transcript/i.test(name) ? 4 : 0) + (TRANSCRIPTISH.test(name) ? 2 : 0)
+            + hints.filter(h => h.test(name)).length * 3 + hints.filter(h => h.test(near)).length;
+        scored.push({ url, score });
+    }
+    return scored.sort((a, b) => b.score - a.score).slice(0, 6).map(s => s.url);
 }
 
 /** Downloads and reads a document; follows a cover letter's link to the transcript PDF. */
@@ -233,14 +323,41 @@ async function readDoc(d: Doc, keepBuffer: boolean) {
     let text = '';
     try { text = String((await pdfParse(buf)).text || '').replace(/\u0000/g, ''); } catch { d.error = 'unreadable PDF'; return; }
     let body = buf;
-    if (text.replace(/\s+/g, ' ').trim().length < MIN_TRANSCRIPT_CHARS) {
-        for (const link of transcriptLinks(text, buf)) {
+    const long = (t: string) => t.replace(/\s+/g, ' ').trim().length >= MIN_TRANSCRIPT_CHARS;
+    if (!long(text)) {
+        const links = await pdfLinks(text, buf);
+        const read = async (link: string) => {
             const b2 = await fetchPdf(link);
-            if (!b2 || b2.subarray(0, 5).toString('latin1') !== '%PDF-') continue;
+            if (!b2 || b2.subarray(0, 5).toString('latin1') !== '%PDF-') return null;
             try {
                 const t2 = String((await pdfParse(b2)).text || '').replace(/\u0000/g, '');
-                if (t2.replace(/\s+/g, ' ').trim().length >= MIN_TRANSCRIPT_CHARS) { text = t2; body = b2; d.via = link; break; }
-            } catch { /* try the next link */ }
+                return long(t2) ? { t2, b2 } : null;
+            } catch { return null; }
+        };
+        let found = false;
+        for (const link of pdfTargets(links)) {
+            const r = await read(link);
+            if (r) { text = r.t2; body = r.b2; d.via = link; found = true; break; }
+        }
+        // A page listing many transcripts: take the one for this call. The cover letter names the
+        // call's date ("the earnings conference call held on November 05, 2026"); the transcript
+        // must name the same day, or, when the letter gives none, a day in the six weeks before
+        // the filing. Never a transcript from another quarter.
+        if (!found) {
+            const wanted = detectCallDate(text, d.filedOn);
+            const quarter = detectStatedQuarter(text, wanted || d.filedOn) || getFinancialQuarter((wanted || d.filedOn).toISOString());
+            pages: for (const page of pageTargets(links)) {
+                for (const link of await pagePdfs(page, quarter, d.filedOn)) {
+                    const r = await read(link);
+                    if (!r) continue;
+                    const held = detectCallDate(r.t2, d.filedOn);
+                    const ok = held
+                        ? (wanted ? Math.abs(held.getTime() - wanted.getTime()) <= 3 * DAY
+                            : held.getTime() >= d.filedOn.getTime() - 42 * DAY && held.getTime() <= d.filedOn.getTime() + DAY)
+                        : detectStatedQuarter(r.t2, d.filedOn) === quarter;
+                    if (ok) { text = r.t2; body = r.b2; d.via = link; break pages; }
+                }
+            }
         }
     }
     d.text = text;
@@ -554,6 +671,24 @@ async function main() {
         }
         await sleep(1000);
     };
+
+    // --- 0. Filings named by hand (--source=docs --docs=FILE): a JSON list of
+    //        { "company": "<name or ticker>", "url": "<filed PDF>", "filedOn": "YYYY-MM-DD" },
+    //        read and stored exactly as the NSE step would. For catching up calls when the
+    //        NSE feed itself cannot be read.
+    if (source === 'docs') {
+        const list: { company: string; url: string; filedOn: string }[] = JSON.parse(fs.readFileSync(arg('docs')!, 'utf8'));
+        const docs: Doc[] = [];
+        for (const x of list) {
+            const key = x.company.trim().toLowerCase();
+            const co = companies.find(c => c.name.trim().toLowerCase() === key || c.ticker.toLowerCase() === key);
+            if (!co) { console.log(`${x.company} | - | - | skipped (no such company)`); continue; }
+            docs.push({ co, source: 'NSE', url: x.url, filedOn: new Date(`${x.filedOn}T12:00:00+05:30`), subject: 'Transcript', windowCheck: false });
+        }
+        console.log(`Docs: ${docs.length} filings named by hand`);
+        await readAll(docs, !dryRun);
+        for (const d of docs) { await handle(d); d.text = undefined; d.buffer = undefined; }
+    }
 
     // --- 1. NSE: fast, same day the transcript is filed. ---
     let resultsFiledOn = new Map<string, Date>();
