@@ -692,8 +692,14 @@ async function main() {
 
     // --- 1. NSE: fast, same day the transcript is filed. ---
     let resultsFiledOn = new Map<string, Date>();
+    // NSE refusing us (403 since early Dec 2026) must not stop the Screener backstop below:
+    // the whole step used to end on that error.
+    let nse: Awaited<ReturnType<typeof nseDocs>> | null = null;
     if (source === 'nse' || source === 'both') {
-        const r = await nseDocs(from, to, companies);
+        try { nse = await nseDocs(from, to, companies); } catch (e: any) { console.warn(`NSE feed unavailable (${e.message}) — going on with Screener only`); }
+    }
+    if (nse) {
+        const r = nse;
         resultsFiledOn = r.resultsFiledOn;
         const docs = r.docs.sort((a, b) => a.filedOn.getTime() - b.filedOn.getTime());
         console.log(`NSE: ${docs.length} possible transcript filings from our companies (${docs.filter(d => !d.probe).length} say "transcript")`);
