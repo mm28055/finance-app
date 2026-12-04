@@ -82,6 +82,20 @@ const COLUMN_HINTS: Record<string, string> = {
 };
 
 // Screener's growth summary as one quiet line under the P&L table.
+// One request per company and view, shared while it is in flight or under ten minutes old;
+// a failed one is forgotten so the next try asks again.
+const finLoads = new Map<string, { at: number; p: Promise<Financials> }>();
+function loadFinancials(companyId: string, view: string | null): Promise<Financials> {
+    const k = `${companyId}:${view || 'default'}`;
+    const hit = finLoads.get(k);
+    if (hit && Date.now() - hit.at < 10 * 60 * 1000) return hit.p;
+    const p = fetch(`/api/companies/${companyId}/financials?v=${DATA_VERSION}${view ? `&view=${view}` : ''}`)
+        .then(r => (r.ok ? r.json() : Promise.reject())) as Promise<Financials>;
+    p.catch(() => finLoads.delete(k));
+    finLoads.set(k, { at: Date.now(), p });
+    return p;
+}
+
 const growthLine = (g: Financials['growth']) => {
     const pick = (title: string, key: string) => {
         const v = g[title]?.[key];
@@ -216,11 +230,12 @@ export function CompanyNumbers({ companyId, marketCap, price }: { companyId: str
     const key = view || 'default';
     const current = data[key];
 
+    // The six tables (Qtrly to Ratio) come in one answer; load it as soon as the card opens,
+    // not on the first click, so those tabs show at once.
     React.useEffect(() => {
-        if (OWN_DATA.has(tab) || data[key] !== undefined) return;
+        if (data[key] !== undefined) return;
         let alive = true;
-        fetch(`/api/companies/${companyId}/financials?v=${DATA_VERSION}${view ? `&view=${view}` : ''}`)
-            .then(r => (r.ok ? r.json() : Promise.reject()))
+        loadFinancials(companyId, view)
             .then((d: Financials) => { if (alive) { setData(m => ({ ...m, [key]: d, [d.view]: d })); if (!view) setView(d.view); } })
             .catch(() => { if (alive) setData(m => ({ ...m, [key]: 'error' })); });
         return () => { alive = false; };

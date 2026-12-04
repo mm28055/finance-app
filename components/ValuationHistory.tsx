@@ -20,6 +20,23 @@ const TABS: { key: Metric; label: string; short?: string; unit: string; what: st
 ];
 const RANGES = [{ label: '1Y', years: 1 }, { label: '3Y', years: 3 }, { label: '5Y', years: 5 }, { label: '10Y', years: 10 }];
 
+// One request per company and measure, shared by the preload and the click; a failed one is
+// forgotten so the next click tries again. Answers are kept ten minutes (as the server allows).
+const PRELOAD: Metric[] = ['pe', 'pb'];
+const KEEP_MS = 10 * 60 * 1000;
+const loads = new Map<string, { at: number; p: Promise<Point[]> }>();
+function loadHistory(companyId: string, metric: Metric): Promise<Point[]> {
+    const k = `${companyId}:${metric}`;
+    const hit = loads.get(k);
+    if (hit && Date.now() - hit.at < KEEP_MS) return hit.p;
+    const p = fetch(`/api/companies/${companyId}/history?metric=${metric}`)
+        .then(r => (r.ok ? r.json() : Promise.reject()))
+        .then(d => d.points as Point[]);
+    p.catch(() => loads.delete(k));
+    loads.set(k, { at: Date.now(), p });
+    return p;
+}
+
 const median = (xs: number[]) => {
     const s = [...xs].sort((a, b) => a - b);
     const m = Math.floor(s.length / 2);
@@ -42,12 +59,17 @@ export function ValuationHistory({ companyId, embedded = false, marketCap = null
     React.useEffect(() => {
         if (cache[metric] !== undefined) return;
         let alive = true;
-        fetch(`/api/companies/${companyId}/history?metric=${metric}`)
-            .then(r => (r.ok ? r.json() : Promise.reject()))
-            .then(d => { if (alive) setCache(c => ({ ...c, [metric]: d.points as Point[] })); })
+        loadHistory(companyId, metric)
+            .then(points => { if (alive) setCache(c => ({ ...c, [metric]: points })); })
             .catch(() => { if (alive) setCache(c => ({ ...c, [metric]: 'error' })); });
         return () => { alive = false; };
     }, [companyId, metric, cache]);
+
+    // P/E and P/B are the most used measures: start loading them as soon as the card opens,
+    // so their tabs show at once. The other measures still load when clicked.
+    React.useEffect(() => {
+        for (const m of PRELOAD) loadHistory(companyId, m).catch(() => {});
+    }, [companyId]);
 
     // Drag across the chart to measure the change between two dates (as on Google Finance).
     // A plain click, or changing the measure or period, clears it.
