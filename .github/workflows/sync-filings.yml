@@ -4,6 +4,18 @@ on:
   schedule:
     - cron: '30 14 * * 1-6'  # 8:00pm IST, Monday to Saturday (after the day's filings)
   workflow_dispatch:          # Allow manual trigger from GitHub UI
+    # For catching up after missed nights (added 4 Dec 2026, after GitHub's billing lock stopped
+    # every job from 1 to 4 Dec). Blank = the usual nightly run.
+    inputs:
+      from:
+        description: 'Filings from (DD-MM-YYYY, blank = last two days)'
+        required: false
+      to:
+        description: 'Filings to (DD-MM-YYYY, blank = today)'
+        required: false
+      move_dates:
+        description: 'Past trading days to explain big moves for (YYYY-MM-DD, comma-separated)'
+        required: false
 
 # Never two at once: a late scheduled run and a manual one wait for each other.
 concurrency:
@@ -78,7 +90,10 @@ jobs:
         run: npm install -g @anthropic-ai/claude-code
 
       - name: Read and summarise the last two days of filings
-        run: npx tsx scripts/sync-filings.ts
+        run: >-
+          npx tsx scripts/sync-filings.ts
+          ${{ inputs.from && format('--from={0}', inputs.from) || '' }}
+          ${{ inputs.from && inputs.to && format('--to={0}', inputs.to) || '' }}
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
@@ -107,7 +122,11 @@ jobs:
         if: ${{ !cancelled() }}
         continue-on-error: true
         timeout-minutes: 45
-        run: npx tsx scripts/sync-market-news.ts
+        run: |
+          for d in $(echo "${{ inputs.move_dates }}" | tr ',' ' '); do
+            npx tsx scripts/sync-market-news.ts --date="$d" || true
+          done
+          npx tsx scripts/sync-market-news.ts
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           DIRECT_URL: ${{ secrets.DIRECT_URL }}
