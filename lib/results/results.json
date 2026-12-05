@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:19:46.716Z",
+ "updated": "2026-12-05T09:34:04.568Z",
  "results": [
   {
    "company": "Aartech Solonics",
@@ -605,6 +605,10 @@
    "reviewed": {
     "on": "2026-11-18",
     "text": "Nothing material the points miss; the overnight verdict stands."
+   },
+   "call": {
+    "text": "Management effectively cut growth guidance by walking back double-digit targets to project roughly flat H2 revenue, explaining that margins and top-line growth were dragged down by ~EUR 5M in geopolitical project deferrals in the Middle East, wage hikes, and unabsorbed bench costs. This reinforces the \"behind\" verdict rather than overturning it, confirming that underlying constant-currency revenue contracted and pushing any meaningful recovery out to future quarters.",
+    "on": "2026-12-05"
    }
   },
   {
