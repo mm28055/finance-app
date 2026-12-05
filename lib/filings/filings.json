@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T23:03:34.208Z",
+ "updated": "2026-12-05T22:10:34.025Z",
  "from": "2026-09-01",
- "to": "2026-12-04",
+ "to": "2026-12-05",
  "companiesBySector": {
   "Oil": 12,
   "Hotels and Travels": 13,
@@ -53,6 +53,54 @@
   "Tyres": 3
  },
  "filings": [
+  {
+   "company": "Sudeep Pharma",
+   "sector": "Pharma Others",
+   "date": "2026-12-05",
+   "category": "Operations",
+   "tone": "good",
+   "headline": "GPCB revokes closure order; Poicha manufacturing plant resumes operations",
+   "summary": "The Gujarat Pollution Control Board (GPCB) has revoked the closure directions issued on November 19, 2026, for the company's Poicha (Rania) manufacturing unit in Vadodara. The plant is permitted to resume operations with immediate effect. The unit will remain subject to compliance verification and inspection by GPCB over the next three months.",
+   "url": "https://nsearchives.nseindia.in/corporate/SUDEEPPHARMALIMITED_05122026192128_Intimation_for_revocation_of_closure_direction.pdf",
+   "impact": "high",
+   "impactWhy": "Pollution control board revokes plant closure order, allowing immediate resumption of operations."
+  },
+  {
+   "company": "Steamhouse India",
+   "sector": "Chemicals",
+   "date": "2026-12-05",
+   "category": "Strategy",
+   "tone": "info",
+   "headline": "Board approves alteration of MoA object clause to expand business activities",
+   "summary": "Steamhouse India's board has approved an alteration to the Object Clause of its Memorandum of Association to expand and align business activities, subject to shareholder approval via postal ballot. The board also approved the amendment and ratification of its pre-IPO ESOP 2024 scheme. The cut-off date for remote e-voting on the postal ballot has been set as December 11, 2026.",
+   "url": "https://nsearchives.nseindia.in/corporate/CAVAIBHAVGATTANI_05122026123119_OutcomeBM05122026.pdf",
+   "impact": "normal",
+   "impactWhy": "Routine alteration of MoA object clause and ESOP scheme amendments."
+  },
+  {
+   "company": "H.G. Infra Engg.",
+   "sector": "Construction",
+   "date": "2026-12-05",
+   "category": "Order win",
+   "tone": "good",
+   "headline": "Declared L-1 bidder for MP transmission project at ₹155cr/year tariff",
+   "summary": "H.G. Infra has been declared the L-1 bidder by REC Power Development and Consultancy for an intra-state transmission project in Madhya Pradesh on a BOOT basis. The contract involves transmission charges of ₹154.69 crore per year with a 24-month execution timeline. The long-term recurring annual tariff represents approximately 3.1% of the company's annual sales.",
+   "url": "https://nsearchives.nseindia.in/corporate/HGINFRA_05122026122342_FinalIntimation.pdf",
+   "impact": "normal",
+   "impactWhy": "Order represents only about 3.1% of annual sales, below 10% threshold."
+  },
+  {
+   "company": "Interarch Building",
+   "sector": "Construction",
+   "date": "2026-12-05",
+   "category": "Fund-raise",
+   "tone": "info",
+   "headline": "Interarch Building raises ₹175 crore via QIP at ₹300 per share",
+   "summary": "The company allotted 58,33,333 equity shares to qualified institutional buyers at ₹300 per share, raising ₹175 crore. The issue price is at a 4.5% discount to the current share price of ₹314.25, adding 6.9% more shares and causing a 6.5% dilution to existing shareholders. Key allottees include Magnum Equity and SBI mutual fund schemes.",
+   "url": "https://nsearchives.nseindia.in/corporate/INTERARCH1983_05122026005211_Intimation_of_Allotment.pdf",
+   "impact": "high",
+   "impactWhy": "QIP fund-raise resulting in 6.5% dilution, exceeding the 5% threshold."
+  },
   {
    "company": "Ajax Engineering",
    "sector": "Vehicles",
@@ -304,6 +352,42 @@
    "url": "https://nsearchives.nseindia.in/corporate/PINELABS_04122026002918_SEBI_Disclosure_-_TPO_Order.pdf",
    "impact": "normal",
    "impactWhy": "Tax demand of ₹73.3cr is small (~2.5% of sales)."
+  },
+  {
+   "company": "Vinyas Innovativ",
+   "sector": "EMS & Electronics",
+   "date": "2026-12-04",
+   "category": "Operations",
+   "tone": "good",
+   "headline": "Received CDSCO manufacturing licence for Class C medical devices",
+   "summary": "Vinyas Innovative Technologies has received a Form MD-9 licence from the CDSCO to manufacture Class C medical devices for sale or distribution. The approval enables the EMS company to expand its manufacturing capabilities and presence in the healthcare sector.",
+   "url": "https://nsearchives.nseindia.in/corporate/VINYAS_04122026160509_Medical_Manufacturing_Licence.pdf",
+   "impact": "normal",
+   "impactWhy": "Receipt of CDSCO manufacturing licence without immediate quantified financial impact."
+  },
+  {
+   "company": "Influx Healthtech",
+   "sector": "Pharma Others",
+   "date": "2026-12-04",
+   "category": "Operations",
+   "tone": "good",
+   "headline": "Installed new line doubling solid bar capacity to 30,000 per day",
+   "summary": "Influx Healthtech has commissioned a new protein and cereal bar line, doubling its solid bar capacity from 15,000 to approximately 30,000 bars per day. Existing capacity was operating at 90% utilisation. The expansion required an investment of ₹56.69 lakh, financed via IPO proceeds.",
+   "url": "https://nsearchives.nseindia.in/corporate/INFLUX_04122026130904_041226_IHL_Capacity_Addition_Signed.pdf",
+   "impact": "normal",
+   "impactWhy": "Capacity addition with minor capital outlay of under ₹1 crore."
+  },
+  {
+   "company": "OBSC Perfection",
+   "sector": "Auto Related",
+   "date": "2026-12-04",
+   "category": "Order win",
+   "tone": "good",
+   "headline": "OBSC Perfection secures ₹70.8cr order over 4.5 years",
+   "summary": "OBSC Perfection has won an order worth ₹70.8 crore from a domestic auto components manufacturer for supplying machined parts. The contract will be executed over 4.5 years between March 2027 and July 2031. The order represents about 23.6% of the company's annual sales of approximately ₹300 crore.",
+   "url": "https://nsearchives.nseindia.in/corporate/OBSCPERFECTION_04122026125720_OBSCP_Disclosure_Receipt_of_Nomination_Letter.pdf",
+   "impact": "high",
+   "impactWhy": "Order worth ₹70.8 crore represents 23.6% of yearly sales."
   },
   {
    "company": "Emcure Pharma",
