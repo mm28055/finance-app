@@ -1,5 +1,6 @@
 import { geminiBrief } from "./gemini";
 import { prisma } from "@/lib/prisma";
+import { briefKind, fitBriefPrompt } from "./brief-templates";
 
 export interface FinancialMetric {
     current_q: number | null;
@@ -37,8 +38,15 @@ export interface AnalysisResult {
     investibility_score?: number;
 }
 
+/** Who the call is from, and the results slides filed for it, if found. */
+export interface BriefContext {
+    company?: string | null;
+    sector?: string | null;
+    slides?: { url: string; text: string } | null;
+}
+
 /** The full analysis prompt for a transcript, exactly as the model is given it. */
-export async function buildAnalysisPrompt(transcriptText: string, previousQuarterData?: any, previousTranscriptText?: string): Promise<string> {
+export async function buildAnalysisPrompt(transcriptText: string, previousQuarterData?: any, previousTranscriptText?: string, ctx: BriefContext = {}): Promise<string> {
     const isDelta = !!previousTranscriptText;
 
     // LOAD PROMPT FROM CONFIG (DB FIRST, FALLBACK TO DEFAULTS)
@@ -179,7 +187,7 @@ Return a JSON object with two keys:
 }
 `;
 
-    config.basePrompt = config.basePrompt || defaultBasePrompt;
+    config.basePrompt = fitBriefPrompt(config.basePrompt || defaultBasePrompt, briefKind(ctx.company, ctx.sector));
 
     // Only set default deltaInstructions if not loaded from DB
     if (!config.deltaInstructions) {
@@ -205,7 +213,13 @@ ${previousTranscriptText?.substring(0, 40000)}
 
 CURRENT TRANSCRIPT (Analyze This):
 ${transcriptText.substring(0, 60000)}
-
+${ctx.slides ? `
+RESULTS PRESENTATION FOR THIS QUARTER (filed with the exchange; text pulled from the PDF):
+Use it for the figures the call did not say aloud (segment numbers, operating metrics, balance sheet, cash). Slide text
+loses its layout, so a label and its number can come out in the wrong order: use a slide figure only when the label it
+belongs to is unambiguous, and where the call and the slides disagree, say so rather than pick one.
+${ctx.slides.text}
+` : ''}
 ---
 **RESPONSE FORMAT**
 Return a JSON object with two keys:
@@ -217,8 +231,8 @@ Return a JSON object with two keys:
     return prompt;
 }
 
-export async function analyzeTranscript(transcriptText: string, previousQuarterData?: any, previousTranscriptText?: string): Promise<AnalysisResult> {
-    const prompt = await buildAnalysisPrompt(transcriptText, previousQuarterData, previousTranscriptText);
+export async function analyzeTranscript(transcriptText: string, previousQuarterData?: any, previousTranscriptText?: string, ctx: BriefContext = {}): Promise<AnalysisResult> {
+    const prompt = await buildAnalysisPrompt(transcriptText, previousQuarterData, previousTranscriptText, ctx);
     try {
         if (!process.env.GOOGLE_AI_KEY) {
             throw new Error("GOOGLE_AI_KEY is missing from environment variables.");

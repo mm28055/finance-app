@@ -1,5 +1,6 @@
 import { prisma } from './prisma';
-import { analyzeTranscript, buildAnalysisPrompt, type AnalysisResult } from './ai-analyst';
+import { analyzeTranscript, buildAnalysisPrompt, type AnalysisResult, type BriefContext } from './ai-analyst';
+import { findCallSlides } from './call-slides';
 import type { ExtractedGuidance } from './guidance-extract';
 import fs from 'fs';
 import { GENERAL_Q } from './retention';
@@ -216,6 +217,23 @@ export function parseQuartersTable(html: string): QuarterTable | null {
  * Screener often lags the concall by weeks, and silently importing the previous
  * quarter's numbers would be worse than leaving the gap visible.
  */
+/** The company's Screener page (consolidated where it has one), or null. Reuses a page already read. */
+export async function screenerCompanyPage(isin: string | null, ticker: string, name: string, aliases?: string | null): Promise<string | null> {
+    try {
+        const url = await resolveScreenerUrl(isin, ticker, name, undefined, aliases);
+        if (!url) return null;
+        const cached = screenerPageCache.get(url);
+        if (cached !== undefined) return cached;
+        const res = await pacedScreenerFetch(url);
+        if (!res.ok) return null;
+        const html = await res.text();
+        rememberPage(url, html);
+        return html;
+    } catch {
+        return null;
+    }
+}
+
 export async function fetchScreenerQuarterly(isin: string | null, ticker: string, name: string, quarterName: string, aliases?: string | null) {
     const wanted = screenerColumnFor(quarterName);
     if (!wanted) return null;
@@ -405,12 +423,19 @@ export async function processTranscript(transcriptId: string, opts: ProcessOptio
         }
     }
 
-    // 3. Run AI Analysis
+    // 3. Run AI Analysis — with the results slides listed for the call on Screener, when there are any.
+    const briefCtx: BriefContext = { company: transcript.company.name, sector: transcript.company.sector };
+    if (opts.promptOnly || !opts.aiResult) {
+        const callDate = transcript.sourceEventDate || transcript.createdAt;
+        const page = await screenerCompanyPage(transcript.company.isin, transcript.company.ticker, transcript.company.name, transcript.company.aliases);
+        briefCtx.slides = await findCallSlides(page, callDate);
+        if (briefCtx.slides) console.log(`  -> Slides read: ${briefCtx.slides.url} (${briefCtx.slides.text.length} chars)`);
+    }
     if (opts.promptOnly) {
-        return { success: true, status: 'PROMPT', prompt: await buildAnalysisPrompt(textToAnalyze, prevData, prevTranscriptText) };
+        return { success: true, status: 'PROMPT', prompt: await buildAnalysisPrompt(textToAnalyze, prevData, prevTranscriptText, briefCtx) };
     }
     if (!opts.aiResult) console.log(`  -> Running Gemini analysis for ${transcript.company.name}...`);
-    const aiResult = opts.aiResult ?? await analyzeTranscript(textToAnalyze, prevData, prevTranscriptText);
+    const aiResult = opts.aiResult ?? await analyzeTranscript(textToAnalyze, prevData, prevTranscriptText, briefCtx);
 
     // 4. Save Results
     const parseNum = (val: any): number => {
