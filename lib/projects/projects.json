@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-12-07",
  "projects": [
   {
    "id": "azad-engineering-dedicated-plants-ramp",
@@ -16687,6 +16687,33 @@
    "status": "ramping",
    "source": "Q2 FY27 call (5 Nov 2026); red herring prospectus (9 Oct 2026); CRISIL (3 Nov 2026): operating since October 2022",
    "updatedOn": "2026-11-25"
+  },
+  {
+   "id": "abs-marine-services-serenity",
+   "company": "ABS Marine Services",
+   "sector": "Oil",
+   "name": "Serenity multi-purpose support vessel",
+   "what": "Second-hand multi-purpose offshore support vessel (3,891 GT, ex-Mamola Serenity) bought abroad, delivered in April 2026, dry-docked in India (management: about half the cost of doing it in South Africa) and registered under the Indian flag on 9 June 2026; first job a 160-day charter with G R Infraprojects for pipeline and subsea work in ONGC fields off the west coast",
+   "cost": "about $10m by inference (management: about $15m for Artemis and Serenity together, Artemis about $5m)",
+   "expectedStart": "Q3 FY27",
+   "adds": "₹21.94cr including GST over 160 days, about ₹11.6 lakh a day by my arithmetic (in June management had hoped for ₹15–20 lakh a day)",
+   "status": "building",
+   "source": "H1 FY27 call and presentation (18 Nov 2026): charter signed 6 Nov 2026, delivery between 20 Nov and 10 Dec 2026; H2 FY26 call (3 Jun 2026)",
+   "updatedOn": "2026-12-07"
+  },
+  {
+   "id": "abs-marine-services-more-vessels",
+   "company": "ABS Marine Services",
+   "sector": "Oil",
+   "name": "More second-hand offshore vessels",
+   "what": "Buying 'a couple' more offshore vessels before March 2027 (Nov 2026 call) and 7–8 over two to three years (June 2026), from vessels already inspected or in negotiation; a deal is signed only once the bank loan is sanctioned, at 75:25 debt to equity. Management says second-hand prices are high but so are charter rates",
+   "cost": "not given; about ₹760cr went into the fleet from FY25 to H1 FY27",
+   "expectedStart": "Q4 FY27",
+   "adds": "more owned vessels on charter, replacing chartered-in capacity where economic",
+   "status": "planned",
+   "source": "H1 FY27 call (18 Nov 2026); H2 FY26 call (3 Jun 2026); H1 FY27 presentation",
+   "updatedOn": "2026-12-07",
+   "capacityAdd": "'A couple' of offshore vessels on the eight owned today (about +25%)"
   }
  ]
 }

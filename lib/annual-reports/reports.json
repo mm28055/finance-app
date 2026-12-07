@@ -72,6 +72,25 @@
    "researchedOn": "2026-09-27"
   },
   {
+   "company": "ABS Marine Services",
+   "sector": "Oil",
+   "year": "FY26",
+   "url": "https://archives.nseindia.com/annual_reports/SME_AR_30522_ABSMARINE_2025_2026_A_4942091_22082026195020.pdf",
+   "auditor": "N.C. Rajagopal & Co, Chennai, gave an unmodified opinion on the standalone and consolidated accounts. The only key audit matter was revenue recognition: charter hire, deductions for off-hire days and whether cost recoveries are booked gross or net. Under CARO it reported no loan defaults and no disputed statutory dues.",
+   "relatedParties": "ABS charters the vessel Erin from Oceandeep Energies, a company its key managers influence, and paid it ₹49.6cr of charter hire in FY26 (₹54.6cr in FY25) against ₹49.65cr of revenue from Erin; shareholders were asked to approve up to ₹67.1cr of such dealings. It paid its subsidiary Epsom Shipping, 21.82% owned by the Chairman personally, ₹33.6cr of charter hire for Celestial and Anokhi and earned ₹6.2cr of management fees from it. Directors drew salaries (Chairman ₹91 lakh) and rent; short-term advances to related parties were ₹8.6cr.",
+   "contingent": "₹25.97cr at March 2026 (₹31.70cr a year earlier), the same amount as the corporate guarantee ABS gave for its subsidiary Epsom Shipping. No capital commitments were shown.",
+   "outlook": "Management says FY26 was about buying vessels and FY27 is about using them: higher utilisation, turning short jobs into long charters and generating cash. It will add vessels only against identified work, at 75:25 debt to equity. It names charter-rate cycles, tender renewals, client concentration, higher debt (debt to equity 1.21 times, interest cover 3.80 times) and placing the new vessels as the main risks.",
+   "other": "One reportable segment. Owned-vessel revenue rose to ₹251cr: Celestial ₹55cr, Erin ₹50cr, AM Passion ₹44cr, Ocean Diamond ₹39cr, Emerald ₹34cr and Anokhi ₹25cr. Bank loans are secured on the vessels and backed by personal guarantees of the four promoter directors and a mortgage of the Chairman's family property. ₹78cr of profit went to the tonnage-tax reserve, which must be spent on vessels. The Chairman, 69, was put up for a five-year re-appointment with basic pay raised to ₹9.10 lakh a month. No dividend.",
+   "flags": [
+    "Promoter-linked Oceandeep Energies owns the vessel Erin and received ₹49.6cr of charter hire in FY26, about all of the ₹49.65cr Erin earned for ABS.",
+    "The Chairman personally owns 21.82% of the subsidiary Epsom Shipping, which owns Celestial and Anokhi and was paid ₹33.6cr of charter hire by ABS.",
+    "The top ten clients give about 90% of revenue.",
+    "Borrowings more than doubled to ₹377cr in FY26, cutting interest cover from 7.56 to 3.80 times.",
+    "The Chairman turns 70 in 2027, and the other promoter directors are his wife, his daughter and a relative."
+   ],
+   "researchedOn": "2026-12-07"
+  },
+  {
    "company": "Acutaas Chemicals",
    "sector": "Pharma API",
    "year": "FY26",

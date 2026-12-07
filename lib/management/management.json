@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-07",
  "companies": [
   {
    "company": "Krishna Defence & Allied Industries",
@@ -39847,6 +39847,66 @@
     "Q2 FY27 call transcript (5 Nov 2026)"
    ],
    "updatedOn": "2026-11-25"
+  },
+  {
+   "company": "ABS Marine Services",
+   "sector": "Oil",
+   "style": "Promoter-run",
+   "styleNote": "Founded in Chennai in 1992 by master mariner Capt. P.B. Narayanan (Palliyil Narayanan Balachandran), who is Chairman & Managing Director. His wife Shreelatha Narayanan is a non-executive director, their daughter Arathi Narayanan an executive director, and Capt. Jeevan Krishnan (Jeevan K. Sanjeevan), described in the filings only as a relative, a whole-time director. Promoters hold 64.04% (September 2026): Capt. Narayanan 36.66% and Shreelatha Narayanan about 22%. Part of the fleet sits with the family outside the listed company: the chartered-in vessel Erin belongs to Oceandeep Energies, a company the key managers influence, and Capt. Narayanan personally owns 21.82% of the subsidiary Epsom Shipping, which owns Celestial and Anokhi. The four promoter directors personally guarantee the bank loans. Capt. Narayanan turns 70 in 2027; the 2026 AGM was asked to re-appoint him for five years by special resolution.",
+   "people": [
+    {
+     "name": "Capt. P.B. Narayanan (Palliyil Narayanan Balachandran)",
+     "role": "Chairman & Managing Director",
+     "since": "Director since incorporation (27 Oct 1992)",
+     "family": true,
+     "relation": "Founder; husband of director Shreelatha Narayanan and father of executive director Arathi Narayanan",
+     "stake": "90,00,000 shares, 36.66% (2026 AGM notice)",
+     "bio": "Holds a B.Sc in nautical science and is a master mariner with more than 15 years at sea, five of them in command. He founded ABS in 1992 after coming ashore and has spent more than 36 years in ship management, marine services and vessel ownership; he leads vessel buying and charter decisions. He was paid ₹91 lakh in FY26, and his basic salary was raised from ₹7 lakh to ₹9.10 lakh a month from April 2026. Aged 69, he was proposed for re-appointment for five years from 16 September 2026."
+    },
+    {
+     "name": "Arathi Narayanan",
+     "role": "Executive Director",
+     "family": true,
+     "relation": "Daughter of the Chairman & MD",
+     "stake": "5,40,000 shares, about 2.2% (FY26 annual report)",
+     "bio": "A postgraduate in maritime law from the University of Southampton, she leads legal, administration and governance, and presents results on the company's calls. She was named WISTA India Personality of the Year in 2022. She was paid ₹52 lakh in FY26, and the company also paid her rent (₹23.6 lakh)."
+    },
+    {
+     "name": "Capt. Jeevan Krishnan (Jeevan K. Sanjeevan)",
+     "role": "Whole-Time Director",
+     "since": "Joined in 2016 as Manager (Operations)",
+     "family": true,
+     "relation": "Relative of the Narayanan family (the filings do not say how)",
+     "stake": "5,60,000 shares, about 2.3% (FY26 annual report)",
+     "bio": "A master mariner who served on bulk carriers, tankers, gas carriers and offshore vessels, with more than 13 years at ABS; he leads execution of vessel operations. He was paid ₹65 lakh in FY26, plus ₹22 lakh of rent."
+    },
+    {
+     "name": "V.V. Anantha Narayanan",
+     "role": "Chief Financial Officer",
+     "family": false,
+     "bio": "Has more than 21 years in financial planning and capital structuring and is a member of the Institute of Cost Accountants of India (ICMAI). He answers the financial questions on the calls, including the switch of about ₹200–250cr of rupee loans into foreign-currency loans in H1 FY27. He was paid ₹39 lakh in FY26."
+    },
+    {
+     "name": "Rajkumar Vigneshwar",
+     "role": "Chief Operating Officer",
+     "family": false,
+     "bio": "The company says he has more than 31 years of experience leading operations in global shipping."
+    },
+    {
+     "name": "Capt. Oniel V. Dhir",
+     "role": "President (Technical)",
+     "family": false,
+     "bio": "Has more than 16 years in technical supervision, safety, quality and compliance, per the company's presentation."
+    }
+   ],
+   "changes": "The Chairman & MD's re-appointment for five years from 16 September 2026 was put to the 2026 AGM as a special resolution because he turns 70 in 2027; his basic pay was raised to ₹9.10 lakh a month from April 2026. No other executive changes found.",
+   "sources": [
+    "https://archives.nseindia.com/annual_reports/SME_AR_30522_ABSMARINE_2025_2026_A_4942091_22082026195020.pdf",
+    "https://nsearchives.nseindia.in/corporate/ABSMARINE_18112026143900_IntimationtoNSEforPPTH1FY26-27.pdf",
+    "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/ABSMarineServicesLimited_June 24_ 2026_RR_398742.html",
+    "https://nsearchives.nseindia.in/corporate/ABSMARINE_24112026131537_IntimationforTranscriptoftheMeeting.pdf"
+   ],
+   "updatedOn": "2026-12-07"
   }
  ]
 }

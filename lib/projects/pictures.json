@@ -48857,6 +48857,87 @@
     "The October 2026 IPO raised no money for the company (all offer for sale)"
    ],
    "source": "Q2 FY27 call (5 Nov 2026), red herring prospectus (9 Oct 2026), CRISIL rationale (3 Nov 2026), Screener"
+  },
+  {
+   "company": "ABS Marine Services",
+   "fingerprint": "72ee7637d6553f3f",
+   "checkedOn": "2026-12-07",
+   "adds": [
+    {
+     "heading": "What the planned vessel purchases add (before March 2027)",
+     "projectId": "abs-marine-services-more-vessels",
+     "bars": [
+      {
+       "name": "Offshore and support vessels",
+       "sub": "Owned; four harbour craft and the chartered-in Erin not counted",
+       "base": 8,
+       "add": 2,
+       "baseLabel": "8 owned today",
+       "addLabel": "'a couple' more",
+       "right": "about +25%"
+      }
+     ],
+     "caveat": "'A couple' is management's word (Nov 2026 call); no purchase is signed yet, and the longer plan is 7–8 vessels over two to three years"
+    }
+   ],
+   "money": {
+    "heading": "Money",
+    "items": [
+     {
+      "name": "Serenity multi-purpose support vessel",
+      "sub": "Bought abroad, delivered April 2026, dry-docked in India, Indian flag 9 June 2026",
+      "right": "about $10m (derived from about $15m for Artemis and Serenity together)",
+      "status": "building",
+      "projectId": "abs-marine-services-serenity"
+     },
+     {
+      "name": "More second-hand offshore vessels",
+      "sub": "Signed only after bank sanction, at 75:25 debt to equity",
+      "right": "cost not given",
+      "status": "planned",
+      "projectId": "abs-marine-services-more-vessels"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "Apr 2026",
+     "tone": "done",
+     "text": "Serenity delivered; Artemis bought alongside (about $15m for the two)"
+    },
+    {
+     "when": "Jun 2026",
+     "tone": "done",
+     "text": "Serenity registered under the Indian flag (9 June)"
+    },
+    {
+     "when": "Q3 FY27",
+     "tone": "next",
+     "milestones": [
+      "abs-marine-services-serenity-m1"
+     ],
+     "sub": "Ocean Diamond (Oil India) and Emerald (ONGC) also start new long charters from December 2026"
+    },
+    {
+     "when": "Q4 FY27",
+     "tone": "next",
+     "milestones": [
+      "abs-marine-services-more-vessels-m1"
+     ]
+    },
+    {
+     "when": "Over two to three years",
+     "tone": "maybe",
+     "text": "7–8 more vessels in all (June 2026 call)"
+    }
+   ],
+   "notes": [
+    "Fleet: 12 owned vessels (eight offshore and support vessels and four harbour craft), one chartered-in vessel (Erin, from promoter-linked Oceandeep Energies) and 38 vessels managed for other owners",
+    "No fleet utilisation % given; planning assumes about 330 working days a vessel a year. Emerald was idle for about two months in H1 FY27",
+    "New charters from December 2026: Ocean Diamond to Oil India (36 + 12 months), Emerald to ONGC (three years), Serenity to G R Infraprojects (160 days); management says the rest are on long-term charters",
+    "₹193cr went into the fleet in H1 FY27, about ₹760cr from FY25 to H1 FY27"
+   ],
+   "source": "H1 FY27 call (18 Nov 2026), H2 FY26 call (3 Jun 2026), H1 FY27 presentation, FY26 annual report, ONGC award for Emerald (NSE, 26 Nov 2026)"
   }
  ]
 }

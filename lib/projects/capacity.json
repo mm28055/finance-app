@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-07",
  "capacity": [
   {
    "company": "Krishna Defence & Allied Industries",
@@ -5855,6 +5855,14 @@
    "fullUse": "Management says present capacity is enough for at least a year and a half (November 2026) and gives no peak-revenue figure, as more TAVI output at Hyderabad would earn far more per unit than more stents; it may try to give one by the next call. Gross fixed-asset turn was about 7x before the Telangana plant and 3.41x in FY26 (prospectus); raising TAVI or occluder capacity is not capex-heavy",
    "capexStatus": "About ₹70cr a year in FY27 and FY28, and not above ₹70cr for two to three years: vertical integration (nitinol processing, polymer extrusion, braiding and lamination at Hyderabad, components in validation before EU approval), automation, upkeep of the Sachin plant and small stent and balloon line additions. About ₹44cr spent in H1 FY27 (₹41cr in the opening remarks). A ₹8.67cr government grant (MISRID) is payable on reimbursement. FY26 capex was ₹98cr and capital work in progress ₹15cr at September 2026 (Screener). The October 2026 IPO raised no money for the company (all offer for sale)",
    "source": "Q2 FY27 call (5 Nov 2026), red herring prospectus (9 Oct 2026) pp. 252, 258, 260, 270, CRISIL rationale (3 Nov 2026), Screener"
+  },
+  {
+   "company": "ABS Marine Services",
+   "sector": "Oil",
+   "today": "12 owned vessels: eight offshore and support vessels (among them the platform supply vessels Ocean Diamond and Emerald, the well-stimulation vessels AM Passion and Celestial, the anchor-handling tug Artemis, the multi-purpose vessel Serenity and Anokhi) and four harbour craft; plus one chartered-in vessel (Erin, from promoter-linked Oceandeep Energies) and 38 vessels managed for other owners",
+   "utilisation": "No fleet % given; planning assumes about 330 working days a vessel a year. Emerald was idle for about two months in H1 FY27. From December 2026 Ocean Diamond (Oil India, 36 + 12 months), Emerald (ONGC, three years) and Serenity (G R Infraprojects, 160 days) start new charters; management says the rest are on long-term charters",
+   "capexStatus": "'A couple' more second-hand vessels planned before March 2027 (Nov 2026 call) and 7–8 over two to three years (June 2026), bought only after bank sanction, at 75:25 debt to equity. Artemis and Serenity cost about $15m together; ₹193cr went into the fleet in H1 FY27 (about ₹760cr from FY25 to H1 FY27)",
+   "source": "H1 FY27 call (18 Nov 2026), H2 FY26 call (3 Jun 2026), H1 FY27 presentation, FY26 annual report, ONGC award for Emerald (NSE, 26 Nov 2026)"
   }
  ]
 }

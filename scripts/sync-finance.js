@@ -473,9 +473,15 @@ function parseTtmSales(html) {
 
     // Take the last four columns that actually carry a number. A partial year
     // would understate sales and so overstate P/S — return null instead.
+    // SME pages show half-years ("Mar 2026  Sep 2026"), where a year is two columns, not four.
+    const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    const heads = cellsOf(trs[0]).map(h => h.match(/^(\w{3})\s+(\d{4})$/)).filter(Boolean)
+        .map(m => Number(m[2]) * 12 + MONTHS.indexOf(m[1]));
+    const halfYearly = heads.length >= 2 && heads[heads.length - 1] - heads[heads.length - 2] === 6;
+    const perYear = halfYearly ? 2 : 4;
     const values = row.filter(v => v !== null);
-    if (values.length < 4) return null;
-    const ttm = values.slice(-4).reduce((a, b) => a + b, 0);
+    if (values.length < perYear) return null;
+    const ttm = values.slice(-perYear).reduce((a, b) => a + b, 0);
     return ttm > 0 ? Math.round(ttm * 100) / 100 : null;
 }
 

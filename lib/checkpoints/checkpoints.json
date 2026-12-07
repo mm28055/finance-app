@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "checkpoints": [
   {
    "id": "krishna-defence-and-allied-industries-q3fy27-1",
@@ -43032,6 +43032,54 @@
    "createdOn": "2026-11-29",
    "project": "mtar-technologies-oil-gas-plant",
    "status": "pending"
+  },
+  {
+   "id": "abs-marine-services-q4fy27-1",
+   "company": "ABS Marine Services",
+   "sector": "Oil",
+   "text": "FY27 revenue up about 10% on FY26's ₹319cr, as guided in June and repeated in November (H1 was +21%)",
+   "metric": "fyRevenueGrowth",
+   "op": ">=",
+   "target": 10,
+   "due": "Q4 FY27",
+   "ifMet": "The new charters are carrying the business; supports the follow call",
+   "ifMissed": "Guidance management called conservative was missed: the lower PSU day rates or idle time cost more than it said",
+   "createdOn": "2026-12-07",
+   "status": "pending"
+  },
+  {
+   "id": "abs-marine-services-h2fy27-2",
+   "company": "ABS Marine Services",
+   "sector": "Oil",
+   "text": "H2 FY27 operating margin at least 47% (FY27 EBITDA margin guided at 47–52% in November, up from 45–50% in June)",
+   "metric": "ebitdaMargin",
+   "op": ">=",
+   "target": 47,
+   "due": "H2 FY27",
+   "ifMet": "The margin holds at the new, lower long-term charter rates",
+   "ifMissed": "The lower PSU rates are eating the margin; the case for owning weakens",
+   "createdOn": "2026-12-07",
+   "status": "pending"
+  },
+  {
+   "id": "abs-marine-services-serenity-m1",
+   "company": "ABS Marine Services",
+   "sector": "Oil",
+   "text": "Serenity delivered to G R Infraprojects and earning on its 160-day charter (delivery window 20 Nov–10 Dec 2026)",
+   "due": "Q3 FY27",
+   "createdOn": "2026-12-07",
+   "status": "pending",
+   "project": "abs-marine-services-serenity"
+  },
+  {
+   "id": "abs-marine-services-more-vessels-m1",
+   "company": "ABS Marine Services",
+   "sector": "Oil",
+   "text": "At least one more vessel bought, with its bank loan sanctioned, before March 2027 ('a couple' planned)",
+   "due": "Q4 FY27",
+   "createdOn": "2026-12-07",
+   "status": "pending",
+   "project": "abs-marine-services-more-vessels"
   }
  ]
 }

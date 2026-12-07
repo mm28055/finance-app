@@ -1247,6 +1247,78 @@ export const oilCharts: Record<string, ProfileCharts> = {
             }
         ],
         "statsAsOf": "21 Oct 2026"
+    },
+    "ABS Marine Services": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Other costs",
+                    "share": 53
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 47
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                20.0,
+                28.0,
+                45.0,
+                50.0,
+                149.0
+            ],
+            "ocf": [
+                15.0,
+                5.0,
+                11.0,
+                45.0,
+                168.0
+            ],
+            "fcf": [
+                8.0,
+                -3.0,
+                -2.0,
+                -69.0,
+                -187.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "7.0x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "5.4x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹329cr",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "84%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "47%"
+            }
+        ],
+        "statsAsOf": "4 Dec 2026"
     }
 };
 
@@ -1317,5 +1389,11 @@ export const oilValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 3250,
         "mcapAtWriting": 11356,
         "peAtWriting": 52.8
+    },
+    "ABS Marine Services": {
+        "netDebt": 329,
+        "ttmEbitda": 179.0,
+        "mcapAtWriting": 634.0,
+        "peAtWriting": 6.95
     }
 };
