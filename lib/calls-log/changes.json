@@ -1,6 +1,15 @@
 {
  "changes": [
   {
+   "date": "2026-12-08",
+   "company": "ABS Marine Services",
+   "sector": "Oil",
+   "from": null,
+   "to": "follow",
+   "price": 260.5,
+   "why": "I expect about 10% a year of earnings growth, far more than the {need:ABS Marine Services|2}% a year the price needs, so the price check fits easily; but I want the promoter-owned vessels folded in or fully explained, and the new long-term charters shown to hold a margin near 50% at their lower rates, before owning a debt-funded SME shipping company."
+  },
+  {
    "date": "2026-11-26",
    "company": "Kirloskar Pneumatic",
    "sector": "Pumps Comp & Eng",

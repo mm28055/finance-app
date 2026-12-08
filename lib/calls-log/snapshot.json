@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-08",
  "calls": {
   "Anthem Biosciences": {
    "call": "follow",
@@ -1667,6 +1667,10 @@
   },
   "Vedanta Oil & Gas": {
    "call": "wait",
+   "sector": "Oil"
+  },
+  "ABS Marine Services": {
+   "call": "follow",
    "sector": "Oil"
   },
   "Yatharth Hospital": {
