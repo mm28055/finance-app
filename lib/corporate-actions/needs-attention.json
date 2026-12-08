@@ -10714,5 +10714,47 @@
     "subject": "Checkpoint met: mpimanipal-q2fy27-1",
     "why": "Operating margin of at least 29% in Q2 FY27; on 5 October the CFO said Q2 could be 'in the similar range' to Q1's 29.6% (company and Screener both exclude other income), with the rupee and raw-material costs similar — actual 30.5% (met). Operating leverage is covering the rupee and input-cost hit Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-12-04"
+  },
+  {
+    "company": "Kitex Garments",
+    "sector": "Textile",
+    "subject": "Not in the Textile note",
+    "why": "Add a company section to the Textile note (or write the note if the sector has none).",
+    "addedOn": "2026-12-08"
+  },
+  {
+    "company": "Arvind",
+    "sector": "Textile",
+    "subject": "Not in the Textile note",
+    "why": "Add a company section to the Textile note (or write the note if the sector has none).",
+    "addedOn": "2026-12-08"
+  },
+  {
+    "company": "ABS Marine Services",
+    "sector": "Oil",
+    "subject": "New results call: Q2 FY27",
+    "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
+    "addedOn": "2026-12-08"
+  },
+  {
+    "company": "Oriana Power",
+    "sector": "Solar PV Cells EPC",
+    "subject": "New Special call 01 Dec 2026",
+    "why": "Special call 01 Dec 2026 (held after the note was written). Add any new guidance, targets or plans to this company's section.",
+    "addedOn": "2026-12-08"
+  },
+  {
+    "company": "TAC Security (Tac Infosec)",
+    "sector": "Software",
+    "subject": "New Special call 30 Nov 2026",
+    "why": "Special call 30 Nov 2026 (held after the note was written). Add any new guidance, targets or plans to this company's section.",
+    "addedOn": "2026-12-08"
+  },
+  {
+    "company": "Expleo Solutions",
+    "sector": "Software",
+    "subject": "New results call: Q2 FY27",
+    "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
+    "addedOn": "2026-12-08"
   }
 ]
