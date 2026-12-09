@@ -1,63 +1,6 @@
 {
- "updated": "2026-12-08T04:13:10.314Z",
+ "updated": "2026-12-09T01:19:28.753Z",
  "events": [
-  {
-   "company": "Apollo Micro Systems",
-   "sector": "Aerospace defence",
-   "kind": "results",
-   "date": "2026-10-24",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_15737_WebXMLFile_20261014_153618753.xml"
-  },
-  {
-   "company": "Chembond Chemicals",
-   "sector": "Chemicals",
-   "kind": "call",
-   "date": "2026-10-24",
-   "time": "15:00 hrs. IST",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/CHEMBONDSPECIALTIES_21102026134335_investorcallH1.pdf"
-  },
-  {
-   "company": "Chembond Chemicals",
-   "sector": "Chemicals",
-   "kind": "results",
-   "date": "2026-10-24",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_26029_WebXMLFile_20261013_164821809.xml"
-  },
-  {
-   "company": "Kajaria Ceramics",
-   "sector": "Consumer Durables",
-   "kind": "results",
-   "date": "2026-10-24",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_689_WebXMLFile_20261017_160724844.xml"
-  },
-  {
-   "company": "Lumax Auto Tech",
-   "sector": "Auto Related",
-   "kind": "results",
-   "date": "2026-10-24",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2505_WebXMLFile_20261013_192808109.xml"
-  },
-  {
-   "company": "Monolithisch India",
-   "sector": "Elect and Refrac",
-   "kind": "results",
-   "date": "2026-10-24",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_25174_WebXMLFile_20261012_100608521.xml"
-  },
-  {
-   "company": "Netweb Technologies",
-   "sector": "Software",
-   "kind": "results",
-   "date": "2026-10-24",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_21823_WebXMLFile_20261017_161826390.xml"
-  },
   {
    "company": "Railtel Corporation of India",
    "sector": "Software",
