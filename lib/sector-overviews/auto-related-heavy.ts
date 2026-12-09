@@ -606,7 +606,7 @@ export const autoRelatedHeavy: SectorOverview = {
         {
             company: 'Wheels India', rank: 6, stance: 'TURNAROUND', segment: TRUCK,
             what: "A TSF-group maker of steel wheels for trucks, tractors and cars, construction-machine wheels, aluminium wheels, bus air suspension, hydraulic cylinders and wind-turbine machining; about a quarter of revenue is exported.",
-            view: "**A real turnaround that has stalled at 8%.** Its margin rose from 5% to 8% in two years, return on capital reached 18.7% and operating cash has exceeded operating profit. But the Q1 margin stayed at 7.8% while capex guidance rose to ₹400–450cr, ₹469cr of bill discounting sits outside reported debt, and September's raise let promoters buy at ₹1,461 a share against ₹2,088 for institutions. The price needs about {need:Wheels India|20}% a year against my ~15%.",
+            view: "**A real turnaround that has stalled at 8%.** Its margin rose from 5% to 8% in two years, return on capital reached 18.7% and operating cash has exceeded operating profit. But the Q1 margin stayed at 7.8% while capex guidance rose to ₹400–450cr, ₹469cr of bill discounting sits outside reported debt, and September's raise let promoters buy at ₹1,461 a share against ₹2,088 for institutions. The price needs about {need:Wheels India|20}% a year against my ~15%. **9 Dec 2026:** the price briefly fitted in November but reads {label:Wheels India|full} again; with the margin still near 8% it stays wait.",
             watch: 'EBITDA margin above 9% by H2 FY27; aluminium wheels at 60,000 a month; no further rise in capex guidance.',
         },
         {
