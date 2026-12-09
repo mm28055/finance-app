@@ -204,7 +204,7 @@ export const constructionEnergy: SectorOverview = {
             cellNotes: {
                 'Sterling and Wilson': 'No figure for FY22–FY24 because operating profit was negative. Term-loan repayments are ₹615cr due in FY27.',
                 'Solarworld Energy So': 'FY22 operating profit was only ₹2cr, which inflates the ratio.',
-                'Interarch Building': 'Net cash is shrinking as reserves go into new plants; a QIP of about ₹250cr is planned.',
+                'Interarch Building': 'Net cash is shrinking as reserves go into new plants; it raised ₹175cr in a QIP in December 2026.',
             },
         },
         {
@@ -410,7 +410,7 @@ export const constructionEnergy: SectorOverview = {
                     rows: [
                         ['M & B Engineer.', 'Capex about ₹27cr in Q1 (Sanand expansion, two roofing units, 2.5 MW of solar); ₹146.69cr of ₹259.32cr IPO money used; ₹30cr heavy-steel line approved', 'Borrowings ₹84cr (FY26); Screener net cash ₹195cr; CRISIL A/Stable (Aug 2026)'],
                         ['EPack Prefab Techno.', 'FY27 capex about ₹150cr for three plants, plus ₹75cr earmarked for a data-centre products unit; ‘heading towards becoming a debt-free company’', 'Borrowings ₹115cr (FY26); Screener net cash ₹171cr; guarantees ₹212.4cr (bank) and ₹140.3cr (corporate); ICRA A+'],
-                        ['Interarch Building', 'Capex ₹230–240cr since April 2024; QIP of about ₹250cr planned for heavy-steel phases 2–3, a second Gujarat plant and the Canada unit; cash ‘back to positive’', 'Borrowings ₹18cr; Screener net cash ₹63cr; CRISIL A/Stable (Apr 2026)'],
+                        ['Interarch Building', 'Capex ₹230–240cr since April 2024; QIP for heavy-steel phases 2–3, a second Gujarat plant and the Canada unit (planned at about ₹250cr; ₹175cr raised at ₹300 a share on 5 Dec 2026); cash ‘back to positive’', 'Borrowings ₹18cr; Screener net cash ₹63cr; CRISIL A/Stable (Apr 2026)'],
                         ['GK Energy', 'IPO money funds working capital; Q1 interest ₹5cr against ₹10–11cr; spending on the battery project not yet disclosed', 'Net cash ₹240.6cr (company, FY26); borrowings ₹203cr; CARE BBB+/Stable'],
                         ['Pennar Industries', 'Debt to equity to stay at or below 0.7 (‘anything higher than 0.7 is something that we will not accept’); working capital 82 → 75 days (May call); ₹20cr of ₹50.4cr promoter warrant money received', 'Borrowings ₹1,162cr (from ₹812cr); cash about ₹206cr; Screener net debt ₹892cr; CARE A/Stable'],
                         ['Sterling and Wilson', 'Gross debt down about ₹130cr in Q1 on term-loan repayments; net debt ‘largely stable’; more than ₹3,200cr of new bank lines; ₹120–130cr of indemnity money expected in FY27', 'Borrowings ₹1,191cr (FY26); Screener net debt ₹657cr; Infomerics BBB+/Negative, liquidity ‘stretched’'],
@@ -486,7 +486,7 @@ export const constructionEnergy: SectorOverview = {
                     rows: [
                         ['M & B Engineer.', 'Revenue over +25% (was about 25%); 20%+ a year for 3–4 years; margin guidance withheld', 'Sanand +20,000t (Oct 2026); ₹30cr heavy line; Cheyyar +20,000t', '**Mixed**: revenue +22.5%; margin 11.4%; book dipped'],
                         ['EPack Prefab Techno.', 'Revenue ₹1,900cr-plus (kept, Q2 call); margin 10–10.5%; orders ₹2,000cr; 25%-plus a year for the next couple of years', 'About ₹150cr; Gujarat plant in Q4 FY27; no new capex planned for FY28', '**Mixed** (Q2): revenue +15%, H1 orders ₹1,124cr; margin 10.1%; H1 operating cash negative'],
-                        ['Interarch Building', 'Revenue ₹2,150–2,200cr (kept); FY28 ₹2,700cr (was ₹2,500cr); margin 9.5–10% in FY28', 'QIP of about ₹250cr for new plants', '**Delivered**: +21%; target raised; margin 8.6%'],
+                        ['Interarch Building', 'Revenue ₹2,150–2,200cr (kept); FY28 ₹2,700cr (was ₹2,500cr); margin 9.5–10% in FY28', 'QIP for new plants (₹175cr raised in December 2026, against about ₹250cr planned)', '**Delivered**: +21%; target raised; margin 8.6%'],
                         ['GK Energy', 'Double-digit profit margin; 35–40% growth even without PM-KUSUM 2.0, which it expects announced in Q3 (Q2 call); the earlier plan was to double to ~₹3,000cr', 'Battery project; not yet disclosed', '**Slipping** (Q2): revenue flat on the year, H1 +39%; receivables ₹1,012cr; book ₹788cr'],
                         ['Pennar Industries', 'Double-digit growth from Q2; return on capital 25%; debt to equity ≤0.7; pre-tax margin 7% in three years', 'Hyundai car-body plant; US lines', '**Mixed**: record books; revenue +3%; target reworded'],
                         ['Sterling and Wilson', 'Revenue +10–15% (was about 15%), cut to ‘up to 10%’ in Q2; EBITDA 4–5% (about 4.5%); maintenance revenue ₹400–450cr', 'Negligible', '**Cut again**: H1 revenue −11%; order book ₹12,481cr; Reliance order still awaited'],
