@@ -531,7 +531,7 @@ export const healthcare: SectorOverview = {
         {
             company: 'Nephrocare Health', rank: 4, stance: 'SCALEUP', segment: DIAL,
             what: "NephroPlus, India's largest dialysis operator: 550 clinics in five countries, with 45% of revenue now from the Philippines, Uzbekistan and elsewhere abroad; listed in December 2025.",
-            view: "**Real growth, adjusted profits.** Revenue rose 24% in Q1, it holds more than half of India's organised dialysis market, and IPO money cut borrowings from ₹261cr to ₹80cr. But it headlines adjusted profit (₹128cr in FY26 against ₹77cr filed), will not give same-clinic or country figures, provides 2–2.5% of revenue for bad debts every quarter, and its Saudi tender is now three to four quarters from any clarity. The price needs about {need:Nephrocare Health|31}% a year against my ~22%.",
+            view: "**Real growth, adjusted profits.** Revenue rose 24% in Q1, it holds more than half of India's organised dialysis market, and IPO money cut borrowings from ₹261cr to ₹80cr. But it headlines adjusted profit (₹128cr in FY26 against ₹77cr filed), will not give same-clinic or country figures, provides 2–2.5% of revenue for bad debts every quarter, and its Saudi tender is now three to four quarters from any clarity. The price needs about {need:Nephrocare Health|31}% a year against my ~22%. **9 Dec 2026:** the price briefly fitted in November but has risen back to {label:Nephrocare Health|full}, and nothing in its filings changes the adjusted-profit and Saudi questions, so it stays wait.",
             watch: 'Filed profit closing the gap with adjusted profit; the Andhra Pradesh PPP renewal; the Saudi tender result.',
         },
         {
