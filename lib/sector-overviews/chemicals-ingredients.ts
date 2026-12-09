@@ -687,7 +687,7 @@ export const chemicalsIngredients: SectorOverview = {
         {
             company: 'Galaxy Surfactants', rank: 1, stance: 'PRICED', segment: FRAG,
             what: "India's largest maker of surfactants and specialty care ingredients for soaps, shampoos and detergents, selling 2.6 lakh tonnes a year to global and regional FMCG firms from India, Egypt and the US.",
-            view: "**A quality franchise whose trailing profit is flattered.** Q1 FY27 earned a record ₹35,458 a tonne against ₹21,000–22,000 guided for the rest of the year, while volume grew only 5% and filed profit fell from ₹301cr (FY24) to ₹267cr (FY26). It holds net cash of ₹514cr and is rated AA-, but carries a ₹445.7cr Mexico guarantee. The price needs about {need:Galaxy Surfactants|14}% a year against my ~10%.",
+            view: "**A quality franchise whose trailing profit is flattered.** Q1 FY27 earned a record ₹35,458 a tonne against ₹21,000–22,000 guided for the rest of the year, while volume grew only 5% and filed profit fell from ₹301cr (FY24) to ₹267cr (FY26). It holds net cash of ₹514cr and is rated AA-, but carries a ₹445.7cr Mexico guarantee. The price needs about {need:Galaxy Surfactants|14}% a year against my ~10%. **9 Dec 2026:** the price briefly fitted in November but reads {label:Galaxy Surfactants|full} again, so own is not on the table; it stays follow.",
             watch: 'Volume growth of 6–8% with ₹21,000+ a tonne in Q2–Q3; share gained from BASF’s Dahej closure; the price and fit of any acquisition.',
         },
         {
