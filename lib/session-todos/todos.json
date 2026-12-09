@@ -1,3 +1,19 @@
 {
- "items": []
+ "items": [
+  {
+   "id": "textile-note",
+   "text": "Arvind and Kitex Garments are now in a new Textile sector that has no note; decide whether to start a Textile note (or move them to an existing one) so they can get cards.",
+   "addedOn": "2026-12-09"
+  },
+  {
+   "id": "abs-marine-card",
+   "text": "ABS Marine Services joined the Oil sector on 4 December and needs a business card (research, card data, management, capacity, projects and checkpoints); the weekly runs had no room for it.",
+   "addedOn": "2026-12-09"
+  },
+  {
+   "id": "q2-call-backlog",
+   "text": "About 480 Q2 FY27 results-call follow-ups are still open (about 100 follow names); the weekly runs clear only 10–40 a run, so a dedicated session is needed to work through them before the Q3 results in January.",
+   "addedOn": "2026-12-09"
+  }
+ ]
 }

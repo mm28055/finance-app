@@ -1084,3 +1084,74 @@ No entry had an analysed call, so no checkpoints were judged from this pass.
 **Results pass:** no unreviewed entries. One thing noticed but not edited (results.json is outside what this review may change): Prasol's Q2 row compares with June 2025 instead of September 2025, so its year-on-year figures (+29% revenue) are understated. The true figure is +39%.
 
 **Waiting entries:** HEG Ltd (the electrode company) listed on 27 November, but Screener shows no price yet and the dashboard list has not been refreshed since the Actions stopped, so it is not added yet. Nothing could be checked for Ganesh Benzoplast's sale, the UPI merchant fee, the NPPA cancer-drug caps (Beta Drugs, HCG), the APL Apollo stake report (SG Finserve) or the construction-equipment scheme (ACE). All are left open.
+
+## 9 December 2026 (Wednesday)
+
+**Checks:** the notes check lists the same 33 problems it showed before I edited anything (companies in a sector with no verdict, such as Anawil Wire, ABS Marine Services and Simca Advertising, and Remsons listed under the wrong group). They were already on master and are not from this run. The type check and picture check are clean. GitHub Actions is running again: the daily jobs updated filings, news and prices on 4–9 December. The two old branches (weekly-review/2026-09-30 and 2026-10-18) still show as unmerged only because master's history was rebuilt; their work is already in master. Pushed to master in four batches.
+
+**Follow-ups handled: 20. Still open: 712.** Almost all of the open ones (about 480) are Q2 results calls, so I added a Needs-a-session item for a dedicated session. The own names **ICICI Bank, Ador Welding, Talbros, CMS Info Systems and Zensar**, and the follow names **Sobha, Kirloskar Brothers, Engineers India, V-Guard, Rolex Rings, Studds and Keystone**, still have no Q2 transcript on Screener. **Carysil and Arvind Fashions** have one and are next in line. I also did a few quick reviews from further down the list (price drift and holder changes), because they had waited two to three weeks.
+
+**Calls changed:** none. **EPack Prefab** is now a candidate for own (see below).
+
+**New results calls (transcripts read):**
+- **EPack Prefab** (stays follow). Q2 revenue was a record ₹501cr (+15%). H1 orders rose 71% to ₹1,124cr and the order book reached ₹1,462cr. The FY27 guide of ₹1,900cr-plus was kept, with 25%-plus growth promised for the next two years. But the margin was 10.1% against the 10.5% guided (checkpoint partly met). Working capital rose to about 60 days and H1 operating cash was negative. The data-centre unit and the Gujarat plant both slipped: the plant now comes in Q4 FY27 (milestones missed). **The price now fits (it needs about 14% against my 15%), so if Q3 brings the receivables in and the margin back to 10.5%, it becomes an own.**
+- **Dharmaj Crop Guard** (stays follow). After the weakest monsoon since 2015 it **cut its FY27 sales guide from 18–20% growth to single digits**. Q2 sales fell 4%, technicals fell 27%, the margin was 7.3% and profit fell 24%. Revisions are logged on the growth checkpoints and a new single-digit checkpoint was added. I cut my growth estimate from 12% to 10%; the price still fits, just.
+- **Shyam Metalics** (stays follow). Revenue rose 33% on 26% more volume and the operating margin was 13.8%. Profit rose 96%, but part of that came from a switch to straight-line depreciation, so the note flags it. H1 operating cash (₹1,544cr) covered capex (₹1,291cr), after four years of negative free cash. The Maharashtra plant is 8–10 years out. The aluminium flat-rolled plant is still only planned (milestone missed).
+- **Zydus Lifesciences** (stays follow). Revenue rose 29% with acquisitions, but operating profit fell 6% and net profit 25%. The 24%-plus margin guide was kept. The US launch of Saroglitazar is set for about March 2027, and it passed a Phase 2b trial in fatty liver. Cash and the Baddi warning letter were not discussed, so those checkpoints stay open.
+- **GSFC** (stays follow). Sales rose 50% on DAP prices, but profit fell 38%: sulphur cost 327% more, and fertiliser profit fell from ₹224cr to ₹17cr. The converted Sikka line started on 23 October (milestone met). A ₹3,000cr Sikka acid plant has been awarded, due in 30–33 months (new milestone). The rabi subsidy rates are still not notified.
+- **Inox India** (stays follow). Revenue rose 27%, so H1 growth was about 18%, back in its 18–20% range (checkpoint met). The order book is a record ₹2,268cr, about ₹1,100cr of it for space. The margin dipped to about 19%. The Kandla plant slipped to about March 2027 (revision logged).
+- **Amara Raja Energy** (stays follow). Revenue rose 19%, but the margin fell to 8.8% and profit fell 45%. The storage plant moved to January–February 2027, so the "by end-2026" checkpoint is missed. The E-Positive lab started on 26 October (partly met). FY27 capex rose to about ₹2,200cr. I also added the new ₹2,320cr project (a 5 GWh LFP cell plant and packs from 4 to 9 GWh, within 30 months), which was a separate follow-up.
+- **Kanohar Electricals** (stays follow). Revenue rose 112% to ₹209cr at a 35% margin; H1 is 36% of the ₹950cr guide, which was kept. The order book is ₹2,711cr and receivables fell to ₹142cr. Own still waits for the H1 cash-flow statement.
+- **Sanghvi Movers** (stays follow). H1 income rose 38% and guidance was reaffirmed. The order book rose to ₹1,582cr and H1 operating cash was ₹231cr. FY27 capex was cut to ₹583cr because part of the Saudi fleet moved to FY28 (revisions logged, FY28 milestone added).
+
+**Other follow-ups:**
+- **Price drift.** The price is back to Full, so nothing changed and each got a dated sentence: **Nephrocare, Saksoft, Wheels India, Centum Electronics** (all wait) and **Galaxy Surfactants** (follow, so no upgrade).
+- **Holder changes.** **Aegis Logistics:** the funds bought into its ₹3,500cr QIP, which the note already covers. **Vinyas:** Singularity Fund crossed 5% by converting warrants. **Manaksia:** the promoters did not sell; a ₹150cr QIP of 1.2 crore shares at ₹125 diluted them from 57.8% to 51.9% (card corrected).
+- **Vinyas** met its H1 margin checkpoint (11.7%), but it stays wait until cash shows up.
+- **Madhya Bharat** (pass): its Dhule DAP/NPK plant began commercial production on 2 December, about a month late. Project, milestone and picture updated.
+
+**Filings pass, 29 November – 8 December** (notes corrected where a filing made them wrong):
+- **Management records updated:**
+  - **Azad Engineering:** its hired MD resigned on 3 December and no successor was named (added to the view).
+  - **Garware Hi-Tech:** the founder stepped down and Monika Garware became Chairman & MD (added to the view).
+  - CFO changes at **HDFC Bank** (planned handover), **Crompton** (group CFO resigned; interim head), **Ceigall** (CFO resigned for health reasons), **Ajax** (interim CFO again) and **HLE Glascoat** (Vikas Jain, its third CFO this year).
+- **Interarch** raised ₹175cr in a QIP at ₹300 after a 1:5 split, against about ₹250cr planned (Tab 1 rows and card corrected).
+- **Cohance's** Suryapet closure was lifted for three months, and **Sudeep's** Poicha closure was lifted. Their watch items are rewritten.
+- **Punjab Chemicals** (wait): Adama sued it in London for about ₹252cr, about a quarter of its market value (view, card and watch).
+- **KSH International** (wait): a three-year ₹1,850cr supply contract with Virginia Transformer.
+- **Chemplast Sanmar** (avoid): it proposes selling the PVC business to the promoter group for ₹800cr and buying half of Cabot Sanmar from it for ₹800cr. It stays avoid.
+- **Indigo Paints** (follow): a ₹200cr tender buyback at ₹1,400.
+- **Centum:** CRISIL upgraded it two notches to A-.
+- **Logged only:**
+  - **Zydus:** Sintetica and the romiplostim rights (both purchases), and nil observations at its SEZ patch plant.
+  - **Orders:** Apollo Micro (₹440cr), Skipper (₹1,143cr), Man Industries (₹1,200cr; book ₹4,500cr), Jindal Drilling (₹1,144cr from ONGC), Cyient ($145m), Shakti and Oswal (solar pumps), Solarworld (₹650cr), Refex (₹372cr), Steamhouse (₹409cr) and OBSC.
+  - **FDA closures:** Indoco, Piramal (Morpeth), Senores (Apnar) and Concord.
+  - **Ratings:** Emcure (AA, then withdrawn; a promoter-group sale of 2.9%), CCL (AA), Chalet (outlook Positive), and ICRA's removal of the negative watch at Madhya Bharat and Krishana.
+  - **Buyback:** Supriya (₹85cr).
+  - **Other:** Fiem's bank-angle-sensor exit from March 2028 (1.7% of sales); Dishman's Naroda fire; Wockhardt's cyberattack; the BASF–Aether HALS venture; Inox India's ₹500cr space MoU; Wabag's ₹250cr water-platform stake; Jash's Quest Flow purchase.
+  - **Small pledges and trades:** Zota, Paisalo and TAC.
+
+**News pass, 29 November – 8 December:** 33 entries had a clear reason, and none was very important. Most moves came from filings already covered above: Chemplast, KSH, Indigo, Centum, Solarworld, Cyient, Jindal Drilling, Crompton's CFO and Interarch's split. The rest were:
+- **Cybersecurity:** a sector rally (Saksoft, eMudhra).
+- **Copper:** RR Kabel rose on a copper rebound.
+- **Block deals and holder changes:** Anthem, Corona, Suraksha (OrbiMed's exit), Swiggy, Urban Company, Tempsens, Shilpa, Inventurus.
+- **Reports and interviews:** Data Patterns' reported AMCA role, Himadri's and Syrma's management interviews, Tata Chemicals' listing talk and Afcons' promoter liquidity.
+- **Happiest Minds:** press reports of CCI approval of the ITC Infotech deal. There was no filing yet, so I did not act on it.
+
+No note changed on news alone.
+
+**Results pass:** no unreviewed entries.
+
+**Waiting entries:** Nothing final for any of them:
+- Ganesh Benzoplast's sale
+- the UPI merchant fee
+- the NPPA cancer-drug caps (Beta Drugs, HCG)
+- the APL Apollo stake report (SG Finserve)
+- the construction-equipment scheme (ACE)
+
+**HEG Ltd** (the electrode company) is still not on the dashboard list. All are left open.
+
+**Needs a session (added):**
+- Arvind and Kitex Garments are in a new Textile sector with no note.
+- ABS Marine Services needs an Oil card.
+- The Q2 results-call backlog of about 480 entries.
