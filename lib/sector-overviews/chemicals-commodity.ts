@@ -766,7 +766,7 @@ export const chemicalsCommodity: SectorOverview = {
         {
             company: 'Chemplast Sanmar', rank: 13, stance: 'AVOID', segment: SALT,
             what: "A Sanmar-group maker of paste PVC (about 80% of Indian capacity), custom chemicals for agro and pharma innovators, caustic soda, and suspension PVC through a Cuddalore subsidiary.",
-            view: "**A good specialty business tied to a structurally loss-making one.** Paste PVC and custom chemicals have real franchises, but the PVC subsidiary buys its vinyl chloride abroad and loses money whenever duties lapse or spreads flip: ₹270cr of provisions in two quarters, three loss years, interest cover below 1, a CRISIL downgrade, a July fire and management exits. It loses money after tax, so no growth estimate.",
+            view: "**A good specialty business tied to a structurally loss-making one.** Paste PVC and custom chemicals have real franchises, but the PVC subsidiary buys its vinyl chloride abroad and loses money whenever duties lapse or spreads flip: ₹270cr of provisions in two quarters, three loss years, interest cover below 1, a CRISIL downgrade, a July fire and management exits. It loses money after tax, so no growth estimate. **9 Dec 2026:** the board proposed selling the PVC business to the promoter group for ₹800cr and buying half of the group's fumed-silica company, Cabot Sanmar, for ₹800cr; it would cut debt sharply, but both legs are priced with the promoter, so it stays avoid until minority holders see the terms tested.",
             watch: 'The strategic review separating or selling the PVC subsidiary; the PVC spread at $150+ from Q3; CRISIL’s rating.',
         },
     ],
