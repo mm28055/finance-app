@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "checkpoints": [
   {
    "id": "krishna-defence-and-allied-industries-q3fy27-1",
@@ -14893,7 +14893,10 @@
    "target": 9.5,
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "missed",
+   "actual": "7.0%",
+   "resolvedOn": "2026-12-09",
+   "resolvedBy": "auto"
   },
   {
    "id": "subros-q3fy27-1",

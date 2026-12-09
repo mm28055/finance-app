@@ -10756,5 +10756,47 @@
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-12-08"
+  },
+  {
+    "company": "Vinyas Innovativ",
+    "sector": "EMS & Electronics",
+    "subject": "Big holder change: Dec 2026",
+    "why": "Singularity Equity Fund I (DII) raised its stake from 1.74% to 5.25%. Find out why (block deal, share issue, index change, fund exit) and mention it in the company's section only if it matters.",
+    "addedOn": "2026-12-09"
+  },
+  {
+    "company": "Greenply Industries",
+    "sector": "Consumer Durables",
+    "subject": "Call drift: wait → Fits",
+    "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
+    "addedOn": "2026-12-09"
+  },
+  {
+    "company": "CMR Green Tech",
+    "sector": "Mining & Metals Recycle",
+    "subject": "New results call: Q2 FY27",
+    "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
+    "addedOn": "2026-12-09"
+  },
+  {
+    "company": "Subros",
+    "sector": "Industrials",
+    "subject": "New results call: Q2 FY27",
+    "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
+    "addedOn": "2026-12-09"
+  },
+  {
+    "company": "Indigo Paints",
+    "sector": "Consumer Durables",
+    "subject": "New Special call 04 Dec 2026",
+    "why": "Special call 04 Dec 2026 (held after the note was written). Add any new guidance, targets or plans to this company's section.",
+    "addedOn": "2026-12-09"
+  },
+  {
+    "company": "Subros",
+    "sector": "Industrials",
+    "subject": "Checkpoint missed: subros-q2fy27-1",
+    "why": "Customers compensate the wage rises: operating margin back above 9.5% — actual 7.0% (missed).  Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-09"
   }
 ]
