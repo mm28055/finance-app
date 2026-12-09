@@ -716,9 +716,15 @@
    "expectedStart": "Q4 FY27",
    "adds": "storage-system sales at a 5–8% margin; about 5 GWh of use within 6 months of completion",
    "status": "building",
-   "source": "Q1 FY27 call (Aug 2026) for cost and ramp; Q4 FY26 call gave start as end-2026 / Q4 FY27",
-   "updatedOn": "2026-09-29",
-   "capacityAdd": "Storage-system line of 10 GWh, starting at 5 GWh (new business)"
+   "source": "Q2 FY27 call (3 Nov 2026): trials December 2026, operations January–February 2027; Q1 FY27 call (Aug 2026) for cost and ramp; Q4 FY26 call gave start as end-2026 / Q4 FY27",
+   "updatedOn": "2026-12-09",
+   "capacityAdd": "Storage-system line of 10 GWh, starting at 5 GWh (new business)",
+   "revisions": [
+    {
+     "on": "2026-12-09",
+     "text": "Q2 FY27 call (3 Nov 2026): machinery acceptance done, trial runs in December 2026, operations in January or February 2027 (was end-2026); 50–60% use expected in FY28 and full use of 5 GWh in FY29; up to 30% could go to exports"
+    }
+   ]
   },
   {
    "id": "amara-raja-energy-cqp",
@@ -729,8 +735,8 @@
    "expectedStart": "Q2 FY27",
    "adds": "samples for customer approvals ahead of Giga-1",
    "status": "started",
-   "source": "Q1 FY27 call (Aug 2026): pilot plant inaugurated July 2026; lab to start this quarter",
-   "updatedOn": "2026-09-29"
+   "source": "Q2 FY27 call (3 Nov 2026): E-Positive lab started 26 Oct 2026; about 2,000 NMC B-sample cells made, to go to vehicle makers in the next couple of months; Q1 FY27 call (Aug 2026): pilot plant inaugurated July 2026",
+   "updatedOn": "2026-12-09"
   },
   {
    "id": "amara-raja-energy-16gwh",
@@ -4172,9 +4178,15 @@
    "cost": "₹652cr in FY27 (₹92cr capitalised in Q1, rest in H2)",
    "adds": "About 15% more revenue within the year (sector note); new cranes must clear 80% use and a 2% monthly yield; Gulf yields are about 4.1% a month against 2.29% in India",
    "status": "building",
-   "source": "Q1 FY27 call (Aug 2026)",
-   "updatedOn": "2026-09-29",
-   "capacityAdd": "₹652cr of new cranes, about 20% on the ₹3,300cr fleet gross block; expected to add about 15% to revenue within the year"
+   "source": "Q2 FY27 call (3 Nov 2026); Q1 FY27 call (Aug 2026)",
+   "updatedOn": "2026-12-09",
+   "capacityAdd": "₹652cr of new cranes, about 20% on the ₹3,300cr fleet gross block; expected to add about 15% to revenue within the year",
+   "revisions": [
+    {
+     "on": "2026-12-09",
+     "text": "Q2 FY27 call (3 Nov 2026): FY27 capex ceiling cut to ₹583cr (from ₹652cr; includes FY26 carry-forward); ₹182cr capitalised in H1 (₹90cr in Q2), ₹401cr due in H2; part of the Saudi (KSA) capex moved to FY28 because of shipping, vessel and port delays"
+    }
+   ]
   },
   {
    "id": "cms-info-systems-hawkeye-algo",
@@ -8802,9 +8814,15 @@
    "expectedStart": "Q4 FY27",
    "adds": "access to LNG mega-storage and large aerospace tanks it cannot build today",
    "status": "building",
-   "source": "Q4 FY26 call (May 2026): commissioning in 9–10 months (Dec 2026–Jan 2027); cost not disclosed, funded from own cash",
-   "updatedOn": "2026-09-29",
-   "capacityAdd": "Lets it build tanks up to 8–9 m wide, 60 m long and 500 t that it cannot make today (a new capability, no tonnage given)"
+   "source": "Q2 FY27 call (4 Nov 2026): construction to finish by about March 2027; Q4 FY26 call (May 2026): commissioning in 9–10 months (Dec 2026–Jan 2027); cost not disclosed, funded from own cash",
+   "updatedOn": "2026-12-09",
+   "capacityAdd": "Lets it build tanks up to 8–9 m wide, 60 m long and 500 t that it cannot make today (a new capability, no tonnage given)",
+   "revisions": [
+    {
+     "on": "2026-12-09",
+     "text": "Q2 FY27 call (4 Nov 2026): construction at Kandla to finish ‘most probably by March’ 2027, not December 2026–January 2027; full use from FY28"
+    }
+   ]
   },
   {
    "id": "inox-india-savli-new",
@@ -8813,8 +8831,8 @@
    "name": "New Savli facility",
    "what": "A further new plant at Savli which, with Kandla, is meant to make the large equipment in its biggest export orders",
    "status": "ramping",
-   "source": "Q1 FY27 call (Aug 2026): complete, with the cryogenic and keg shops in full production; no cost given",
-   "updatedOn": "2026-10-23"
+   "source": "Q2 FY27 call (4 Nov 2026): the US space subcooler order will be made at Savli, where a first water micro-factory is also being built; Q1 FY27 call (Aug 2026): complete, with the cryogenic and keg shops in full production; no cost given",
+   "updatedOn": "2026-12-09"
   },
   {
    "id": "krn-heat-exchan-hvac-plant",
@@ -14058,8 +14076,8 @@
    "expectedStart": "FY29 (in place by end-FY28)",
    "adds": "18,000 MVA a year, taking capacity from 19,200 to 37,200 MVA",
    "status": "planned",
-   "source": "Prospectus (Sep 2026), objects of the offer; Q1 FY27 call (Oct 2026) — funded from IPO proceeds",
-   "updatedOn": "2026-10-17",
+   "source": "Q2 FY27 call (3 Nov 2026): on track, completion by the beginning of FY29, possibly in phases; prospectus (Sep 2026), objects of the offer; Q1 FY27 call (Oct 2026), funded from IPO proceeds",
+   "updatedOn": "2026-12-09",
    "capacityAdd": "+18,000 MVA a year (about +94% on 19,200 MVA)"
   },
   {
@@ -16723,6 +16741,20 @@
    "source": "H1 FY27 call (18 Nov 2026); H2 FY26 call (3 Jun 2026); H1 FY27 presentation",
    "updatedOn": "2026-12-07",
    "capacityAdd": "'A couple' of offshore vessels on the eight owned today (about +25%)"
+  },
+  {
+   "id": "amara-raja-energy-lfp-cells",
+   "company": "Amara Raja Energy",
+   "sector": "Auto Related",
+   "name": "LFP prismatic cell plant (5 GWh) and pack expansion (4 to 9 GWh), Telangana",
+   "what": "A 5 GWh LFP prismatic cell gigafactory, first for storage and later for vehicles, plus pack assembly raised from 4 GWh to 9 GWh, through the new-energy subsidiary",
+   "cost": "About ₹2,320cr (board approval, 2 Nov 2026)",
+   "expectedStart": "Q1 FY30",
+   "adds": "Its second cell line after Giga-1, aimed at storage first; more pack capacity for storage and mobility",
+   "status": "planned",
+   "source": "Board approval filed 2 Nov 2026 and Q2 FY27 call (3 Nov 2026): completion within the next 30 months",
+   "updatedOn": "2026-12-09",
+   "capacityAdd": "+5 GWh of LFP cells a year and +5 GWh of packs (4 → 9 GWh)"
   }
  ]
 }

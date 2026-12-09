@@ -1343,7 +1343,11 @@
    "due": "Q3 FY27",
    "ifMet": "Part of the buy condition",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "missed",
+   "actual": "Q2 FY27 call (3 Nov 2026): trial runs in December, operations in January or February 2027, not by end-2026",
+   "resolvedOn": "2026-12-09",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "amara-raja-energy-q4fy27-1",
@@ -5730,7 +5734,13 @@
    "due": "Q4 FY27",
    "ifMet": "Saudi cranes earning: supports the follow case",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "pending",
+   "revisions": [
+    {
+     "on": "2026-12-09",
+     "text": "Q2 FY27 call (3 Nov 2026): shipping constraints, port congestion and late crane deliveries delayed the Gulf scale-up; part of the Saudi capex moved to FY28"
+    }
+   ]
   },
   {
    "id": "sanghvi-movers-q4fy27-4",
@@ -14607,7 +14617,11 @@
    "text": "H1 FY27 revenue growth back near 15–20% (Q1 was 8%)",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "met",
+   "actual": "H1 FY27 revenue ₹827cr against ₹698cr, about +18% (Screener); Q2 +27% after Q1 +9%",
+   "resolvedOn": "2026-12-09",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "inox-india-q4fy27-1",
@@ -25283,7 +25297,13 @@
    "due": "Q2 FY28",
    "createdOn": "2026-09-29",
    "status": "pending",
-   "project": "amara-raja-energy-bess"
+   "project": "amara-raja-energy-bess",
+   "revisions": [
+    {
+     "on": "2026-12-09",
+     "text": "Q2 FY27 call (3 Nov 2026): 50–60% of the 5 GWh used in FY28, full use only by FY29"
+    }
+   ]
   },
   {
    "id": "amara-raja-energy-cqp-m1",
@@ -25292,8 +25312,12 @@
    "text": "E-Positive research lab starts operations",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
-   "project": "amara-raja-energy-cqp"
+   "status": "partly",
+   "project": "amara-raja-energy-cqp",
+   "actual": "E-Positive lab began operations on 26 Oct 2026 (Q2 FY27 call), a few weeks after the quarter it was promised for",
+   "resolvedOn": "2026-12-09",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "amara-raja-energy-16gwh-m1",
@@ -27883,7 +27907,13 @@
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
    "status": "pending",
-   "project": "sanghvi-movers-fy27-cranes"
+   "project": "sanghvi-movers-fy27-cranes",
+   "revisions": [
+    {
+     "on": "2026-12-09",
+     "text": "Q2 FY27 call (3 Nov 2026): FY27 capex now ₹583cr, ₹401cr of it in H2; part of the Saudi fleet re-phased to FY28"
+    }
+   ]
   },
   {
    "id": "cms-info-systems-hawkeye-algo-m1",
@@ -30996,7 +31026,13 @@
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
    "status": "pending",
-   "project": "inox-india-kandla"
+   "project": "inox-india-kandla",
+   "revisions": [
+    {
+     "on": "2026-12-09",
+     "text": "Q2 FY27 call (4 Nov 2026): construction to finish most probably by March 2027 (was Dec 2026–Jan 2027), still within Q4 FY27"
+    }
+   ]
   },
   {
    "id": "krn-heat-exchan-hvac-plant-m1",
@@ -43155,6 +43191,26 @@
    "text": "Sikka phosphoric and sulphuric acid plants complete, 30–33 months after the EPC award (Q2 FY27 call)",
    "due": "Q2 FY30",
    "project": "gsfc-sikka-acid"
+  },
+  {
+   "createdOn": "2026-12-09",
+   "status": "pending",
+   "id": "amara-raja-energy-lfp-cells-m1",
+   "company": "Amara Raja Energy",
+   "sector": "Auto Related",
+   "text": "5 GWh LFP cell plant and 9 GWh of pack capacity completed within 30 months of the November 2026 approval",
+   "due": "Q1 FY30",
+   "project": "amara-raja-energy-lfp-cells"
+  },
+  {
+   "createdOn": "2026-12-09",
+   "status": "pending",
+   "id": "sanghvi-movers-fy28-cranes-m2",
+   "company": "Sanghvi Movers",
+   "sector": "Commercial Services",
+   "text": "The Saudi cranes moved out of FY27 delivered and earning in FY28",
+   "due": "Q4 FY28",
+   "project": "sanghvi-movers-fy27-cranes"
   }
  ]
 }

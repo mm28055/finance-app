@@ -3095,8 +3095,8 @@
   },
   {
    "company": "Amara Raja Energy",
-   "fingerprint": "b84ec935f3d2235f",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "4463a11f3cdea267",
+   "checkedOn": "2026-12-09",
    "lines": {
     "heading": "How full each line is (Q1 FY27)",
     "items": [
@@ -3130,7 +3130,7 @@
      ]
     },
     {
-     "heading": "What the storage-system plant adds (Divitipally; from end-2026)",
+     "heading": "What the storage-system plant adds (Divitipally; trials December 2026, operations January–February 2027)",
      "projectId": "amara-raja-energy-bess",
      "bars": [
       {
@@ -3144,12 +3144,39 @@
       }
      ],
      "notes": [
-      "Margin of about 5–8%; about 5 GWh of use hoped for within 6–7 months of completion"
+      "Margin of about 5–8%; about 5 GWh of use hoped for within 6–7 months of completion (Q1 call); the Q2 call expects 50–60% use in FY28 and full use only in FY29, with up to 30% for export"
+     ]
+    },
+    {
+     "heading": "What the LFP cell and pack expansion adds (approved Nov 2026; within 30 months)",
+     "projectId": "amara-raja-energy-lfp-cells",
+     "bars": [
+      {
+       "name": "Battery packs",
+       "sub": "for storage and vehicles",
+       "base": 4,
+       "add": 5,
+       "baseLabel": "today 4 GWh",
+       "addLabel": "+5 GWh",
+       "right": "about +125%"
+      },
+      {
+       "name": "LFP prismatic cells",
+       "sub": "storage first, vehicles later; a second cell line after Giga-1",
+       "base": 0,
+       "add": 5,
+       "baseLabel": "none today",
+       "addLabel": "+5 GWh a year",
+       "right": "new"
+      }
+     ],
+     "notes": [
+      "Total cost about ₹2,320cr (board, 2 Nov 2026)"
      ]
     }
    ],
    "money": {
-    "heading": "FY27 capex about ₹1,700cr (₹450cr spent in Q1): ₹1,300cr new energy, the rest lead-acid and recycling",
+    "heading": "FY27 capex about ₹2,200cr (₹800cr spent in H1): ₹1,600cr new energy, the rest lead-acid and recycling; plus ₹2,320cr approved in November for cells and packs",
     "items": [
      {
       "name": "Giga-1 cell plant",
@@ -3178,6 +3205,14 @@
       "right": "about ₹9,000–9,500cr",
       "status": "planned",
       "projectId": "amara-raja-energy-16gwh"
+     },
+     {
+      "name": "LFP cell plant and pack expansion",
+      "sub": "5 GWh of LFP prismatic cells and packs from 4 to 9 GWh, in Telangana",
+      "total": 2320,
+      "right": "about ₹2,320cr",
+      "status": "planned",
+      "projectId": "amara-raja-energy-lfp-cells"
      }
     ]
    },
@@ -3189,11 +3224,11 @@
     },
     {
      "when": "Q2 FY27",
-     "tone": "next",
+     "tone": "done",
      "milestones": [
       "amara-raja-energy-cqp-m1"
      ],
-     "sub": "Q1 FY27 call: lab to start this quarter"
+     "sub": "Q1 FY27 call: lab to start this quarter; it started on 26 Oct 2026 (Q2 call)"
     },
     {
      "when": "Q3 FY27",
@@ -3206,7 +3241,7 @@
      "milestones": [
       "amara-raja-energy-bess-m1"
      ],
-     "sub": "Q1 FY27 call: on track. Q4 FY26 call: production from the end of calendar 2026, first at 5 GWh"
+     "sub": "Q4 FY26 call: production from the end of calendar 2026, first at 5 GWh. Management changed this (Q2 FY27 call, 3 Nov 2026): trial runs in December, operations in January or February 2027"
     },
     {
      "when": "Q1 FY28",
@@ -3225,6 +3260,14 @@
      ]
     },
     {
+     "when": "Q1 FY30",
+     "tone": "later",
+     "milestones": [
+      "amara-raja-energy-lfp-cells-m1"
+     ],
+     "sub": "Board approval 2 Nov 2026: complete within 30 months"
+    },
+    {
      "when": "Q4 FY30",
      "tone": "maybe",
      "milestones": [
@@ -3238,7 +3281,7 @@
     "Car and bike battery plants are being debottlenecked",
     "₹2,500cr of initial capital covers the five new-energy facilities; anything beyond needs fresh funding decisions"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
+   "source": "Q2 FY27 call (Nov 2026), board approval 2 Nov 2026, Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
    "recheck": {
     "changes": []
    }
@@ -18178,8 +18221,8 @@
   },
   {
    "company": "Inox India",
-   "fingerprint": "fd75732fbe1abb51",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "b303f77d19a26043",
+   "checkedOn": "2026-12-09",
    "lines": {
     "heading": "How full the keg plant is (Q1 FY27)",
     "items": [
@@ -18192,12 +18235,12 @@
        "pct": 50,
        "label": "aim 50–60% by end-FY27 (dashed)"
       },
-      "note": "About one-third in May. The building can take 1 million kegs a year by adding machines"
+      "note": "About one-third in May; on track for 50–60% by year-end (Q2 call). The building can take 1 million kegs a year by adding machines"
      }
     ]
    },
    "money": {
-    "heading": "New plants (from own cash; costs not disclosed)",
+    "heading": "New plants (from own cash; costs not disclosed; ₹384cr of funds available at September)",
     "items": [
      {
       "name": "Kandla port plant",
@@ -18227,19 +18270,24 @@
      "text": "New Savli facility complete: cryogenic and keg shops in full production. Kandla civil work under way; building structures and all major machines ordered"
     },
     {
+     "when": "Q2 FY27",
+     "tone": "done",
+     "text": "Large US space subcooler order won, to be made at Savli; order book a record ₹2,268cr"
+    },
+    {
      "when": "Q4 FY27",
      "tone": "next",
      "milestones": [
       "inox-india-kandla-m1"
      ],
      "text": "Keg plant aimed at 50–60% use by year-end",
-     "sub": "Kandla: operations to start by end-December 2026 or mid-January 2027; tanks up to 8–9 m wide, 60 m long and 500 t, which it cannot make today"
+     "sub": "Kandla: the Q4 FY26 call said operations by end-December 2026 or mid-January 2027; management changed this (Q2 FY27 call, 4 Nov 2026): construction to finish most probably by March 2027. Tanks up to 8–9 m wide, 60 m long and 500 t, which it cannot make today"
     }
    ],
    "notes": [
     "Cryogenic tank and equipment plants in Gujarat. One customer's orders over the last three quarters exceed ₹1,000cr; they will be made at Kandla and the new Savli facility"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
+   "source": "Q2 FY27 call (Nov 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
    "recheck": {
     "changes": [
      "No change; the checker's Savli status mismatch comes only from the kept ramping correction (official Aug text: \"Savli we have completed everything\")"
@@ -20807,10 +20855,10 @@
   },
   {
    "company": "Kanohar Electricals",
-   "fingerprint": "239a68f94d1b2f81",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "34abecc89cf49a1e",
+   "checkedOn": "2026-12-09",
    "lines": {
-    "heading": "How full the plants are (FY26)",
+    "heading": "How full the plants are (FY26 and Q2 FY27)",
     "items": [
      {
       "name": "Overall (Gangol and Rithani, Meerut)",
@@ -20820,7 +20868,7 @@
        "pct": 90,
        "label": "about 90% in FY28 if FY27-style growth repeats (an analyst's sum; management: roughly in that range) (dashed)"
       },
-      "note": "8,830 MVA made in FY26, up from 30% use in FY25 and 16% in FY24; 1,725 MVA in Q1 FY27. Rithani (1,200 MVA) almost idle: 3 MVA in FY26"
+      "note": "8,830 MVA made in FY26, up from 30% use in FY25 and 16% in FY24; 1,725 MVA in Q1 FY27 and about 2,130 MVA in Q2 (about 44% of a quarter’s capacity, our arithmetic). Rithani (1,200 MVA) almost idle: 3 MVA in FY26"
      }
     ]
    },
@@ -20879,7 +20927,7 @@
      "milestones": [
       "kanohar-electricals-gangol-expansion-m2"
      ],
-     "sub": "Today's capacity is enough until FY28"
+     "sub": "Today's capacity is enough until FY28; the Q2 FY27 call says the expansion is on track for the start of FY29 and may come in phases"
     },
     {
      "when": "In 3–4 years",
@@ -20891,7 +20939,7 @@
     "Gangol 18,000 MVA (up to 500 MVA, 400 kV; suitable for 765 kV); Rithani 1,200 MVA (up to 25 MVA, 66 kV)",
     "Sales at full use not disclosed; at FY26's ₹6.1 lakh per MVA, 19,200 MVA would be about ₹1,170cr a year (our arithmetic; management says the figure varies with the mix)"
    ],
-   "source": "Q1 FY27 call (Oct 2026) and prospectus (Sep 2026)",
+   "source": "Q2 FY27 call (Nov 2026), Q1 FY27 call (Oct 2026) and prospectus (Sep 2026)",
    "recheck": {
     "changes": [],
     "note": "Official transcript confirms 19,200 MVA (Gangol about 18,000), 46% FY26, 1,725 MVA in Q1, 18,000 MVA brownfield by end-FY28 for FY29, capacity enough through FY28, about 90% FY28 (analyst sum, \"in that range\"), ₹6.1 lakh per MVA, about 2,500 kW solar, 765 kV three-to-four-year journey"
@@ -32020,23 +32068,21 @@
   },
   {
    "company": "Sanghvi Movers",
-   "fingerprint": "56221831a9cbde77",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "9429f5804209cdd6",
+   "checkedOn": "2026-12-09",
    "lines": {
-    "heading": "How busy the cranes are (Q1 FY27)",
+    "heading": "How busy the cranes are (H1 FY27)",
     "items": [
      {
       "name": "India and Botswana",
       "size": "most of the 492 cranes (20–1,600 t)",
-      "usedPct": 86,
-      "usedLabel": "86% used",
+      "usedPct": 78,
+      "usedLabel": "78% used",
       "marker": {
        "pct": 80,
        "label": "new cranes must clear 80% use (dashed)"
       },
-      "tight": true,
-      "tightLabel": "near full once moves and repairs are counted",
-      "note": "Earning 2.29% of crane value a month"
+      "note": "Earning 2.24% of crane value a month; 86% in Q1, eased by the monsoon in Q2 (Q2 call)"
      },
      {
       "name": "Gulf (Saudi Arabia, Qatar)",
@@ -32047,30 +32093,31 @@
        "pct": 80,
        "label": "new cranes must clear 80% use (dashed)"
       },
-      "note": "Earning 4.10% of crane value a month, the reason for investing there"
+      "note": "Earning 3.80% of crane value a month in H1 (4.10% in Q1), the reason for investing there; EBITDA margin 24%"
      }
     ]
    },
    "adds": [
     {
-     "heading": "What the FY27 crane additions add (₹92cr in Q1, the rest in H2 FY27)",
+     "heading": "What the FY27 crane additions add (₹182cr capitalised in H1, ₹401cr due in H2 FY27; part of the Saudi fleet moved to FY28)",
      "projectId": "sanghvi-movers-fy27-cranes",
      "bars": [
       {
        "name": "Crane fleet, gross block",
-       "sub": "to about ₹3,950cr",
+       "sub": "to about ₹3,880cr",
        "base": 3300,
-       "add": 652,
+       "add": 583,
        "baseLabel": "today about ₹3,300cr",
-       "addLabel": "+₹652cr",
-       "right": "about +20%"
+       "addLabel": "+₹583cr",
+       "right": "about +18%"
       }
      ],
      "notes": [
       "Expected to add about 15% to revenue within FY27; new cranes must clear 80% use and a 2% monthly yield",
-      "About ₹324cr (₹316cr of earning cranes) is for Saudi Arabia and Qatar; all Gulf orders placed with makers"
+      "About ₹324cr (₹316cr of earning cranes) is for Saudi Arabia and Qatar; all Gulf orders placed with makers",
+      "Management changed this (Q2 FY27 call, 3 Nov 2026): the FY27 capex ceiling fell from ₹652cr to ₹583cr as shipping, vessel and port delays pushed part of the Saudi capex into FY28"
      ],
-     "caveat": "The ₹3,300cr may already include the ₹92cr capitalised in Q1; on the remaining ₹560cr the rise is about 17%"
+     "caveat": "The ₹3,300cr may already include cranes capitalised in Q1; on the ₹401cr still to come the rise is about 12%"
     }
    ],
    "money": {
@@ -32078,9 +32125,9 @@
      {
       "name": "FY27 crane fleet additions (India and Gulf)",
       "sub": "all cranes; FY26 capex was ₹424cr",
-      "total": 652,
-      "spent": 92,
-      "right": "₹92cr of ₹652cr capitalised in Q1, rest in H2",
+      "total": 583,
+      "spent": 182,
+      "right": "₹182cr of ₹583cr capitalised in H1 (was ₹652cr), ₹401cr in H2",
       "status": "building",
       "projectId": "sanghvi-movers-fy27-cranes"
      }
@@ -32093,19 +32140,32 @@
      "text": "₹92cr of new cranes capitalised"
     },
     {
+     "when": "Q2 FY27",
+     "tone": "done",
+     "text": "₹90cr more capitalised (₹182cr in H1); capex ceiling cut to ₹583cr"
+    },
+    {
      "when": "Q4 FY27",
      "tone": "next",
      "milestones": [
       "sanghvi-movers-fy27-cranes-m1"
      ],
-     "sub": "Gulf cranes to start earning between Q3 and Q4; the regional supply disruption is seen as temporary"
+     "sub": "Gulf cranes to start earning between Q3 and Q4 (Q1 call); the Q2 call moved part of the Saudi fleet into FY28"
+    },
+    {
+     "when": "Q4 FY28",
+     "tone": "later",
+     "milestones": [
+      "sanghvi-movers-fy28-cranes-m2"
+     ],
+     "sub": "Saudi cranes moved out of FY27 (Q2 FY27 call)"
     }
    ],
    "notes": [
     "492 cranes (20–1,600 tonnes) in India, Saudi Arabia, Qatar and Botswana; gross block about ₹3,300cr",
     "79% used for FY26"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note"
+   "source": "Q2 FY27 call (Nov 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note"
   },
   {
    "company": "Sansera Engineering",

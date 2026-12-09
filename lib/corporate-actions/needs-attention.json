@@ -4589,7 +4589,8 @@
     "sector": "Auto Related",
     "subject": "Projects: subsidiary approved ₹2,320cr to take battery packs from 4 to 9 GWh and build an LFP cell plant in Telangana within 30 months (2 Nov 2026)",
     "why": "Filing of 2026-11-02: The company's wholly owned subsidiary has approved a ₹2,320 crore capex to increase battery pack capacity from 4 GWh to 9 GWh and build a new LFP cell plant in Telangana. This major investment equals about 16% of the company's yearly sales and will be completed within 30 months. The board also declared an interim dividend of ₹4.30 per share. Move the matching project's status on (or add the new project with 1–3 milestones), settle its due milestone, update capacity, redraw and stamp the picture, and correct the note and card once. Raised by the 4 Nov 2026 weekly review (filings pass), which had reached its 40-entry limit. Source: https://nsearchives.nseindia.com/corporate/AMARARAJA_02112026183645_BMoutcomeQ2FY27New.pdf",
-    "addedOn": "2026-11-04"
+    "addedOn": "2026-11-04",
+    "handled": "2026-12-09: Added the ₹2,320cr LFP cell (5 GWh) and pack (4→9 GWh) project with a 30-month completion milestone (Q1 FY30); capacity entry and picture redrawn."
   },
   {
     "company": "Global Health (Medanta)",
@@ -6221,7 +6222,8 @@
     "sector": "Industrials",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-09: Q2 FY27 call read (4 Nov). Revenue +27% (H1 ~+18%, checkpoint met), record ₹2,268cr order book (~₹1,100cr space), keg supply deal; margin dipped to ~19% on freight and pricing. Kandla slipped to about March 2027 (revision logged on project and milestone). Stays follow (Stretched). Capacity, projects and picture updated."
   },
   {
     "company": "Sai Parenterals",
@@ -6292,7 +6294,8 @@
     "sector": "Auto Related",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-09: Q2 FY27 call read (3 Nov). Revenue +19%, group margin 8.8% (standalone 10.1%) on input costs and new-venture spending; profit −45%. Storage plant slipped to Jan–Feb 2027 (end-2026 checkpoint missed; revisions logged); E-Positive lab started 26 Oct (partly); FY27 capex raised to ~₹2,200cr. Stays follow (price Fits, but margin and storage-plant conditions for own not met)."
   },
   {
     "company": "Patel Retail",
@@ -6313,14 +6316,16 @@
     "sector": "Electrical Transformers",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-09: Q2 FY27 call read (3 Nov). Revenue +112% to ₹209cr at 35% margin (H1 ₹346cr, 36% of the ₹950cr guide, kept); order book ₹2,711cr; receivables down to ₹142cr; Gangol on track for FY29. Stays follow (price Fits; own waits for the H1 cash statement). Capacity, project and picture updated."
   },
   {
     "company": "Sanghvi Movers",
     "sector": "Commercial Services",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-09: Q2 FY27 call read (3 Nov). H1 income +38%, EBITDA +25%, guidance reaffirmed; order book ₹1,582cr; H1 operating cash ₹231cr; Gulf DSO 165 days. FY27 capex cut to ₹583cr as part of the Saudi fleet moves to FY28 (revisions logged, FY28 milestone added). Stays follow (price Fits, but the governance question over missing board records stands). Capacity, project and picture updated."
   },
   {
     "company": "Influx Healthtech",
