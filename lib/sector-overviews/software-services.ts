@@ -765,7 +765,7 @@ export const softwareServices: SectorOverview = {
         {
             company: 'Saksoft', rank: 11, stance: 'HARVEST', segment: SERV,
             what: "A Chennai IT services firm doing application, testing, Salesforce and ServiceNow work for mid-size clients in tech, banking and logistics; 52% of revenue from the Americas.",
-            view: "**High returns, no growth.** Margins hold at about 18%, return on capital has been 24–28% for a decade and cash runs above 100% of EBITDA. But revenue has been flat at about ₹249cr for four quarters, organic constant-currency growth has been near zero for a year, headcount is falling, and management may cut its FY27 target after Q2. The price needs about {need:Saksoft|9}% a year against my ~7%.",
+            view: "**High returns, no growth.** Margins hold at about 18%, return on capital has been 24–28% for a decade and cash runs above 100% of EBITDA. But revenue has been flat at about ₹249cr for four quarters, organic constant-currency growth has been near zero for a year, headcount is falling, and management may cut its FY27 target after Q2. The price needs about {need:Saksoft|9}% a year against my ~7%. **9 Dec 2026:** the price briefly fitted in November but reads {label:Saksoft|full} again, and with revenue still flat it stays wait.",
             watch: 'Q2–Q3 revenue growth from the ₹249cr run-rate; the $28M pipeline converting; top-five client spending; whether the new US chief (Gurmeet Chahal, formerly of Genpact, from 12 October) revives the Americas, 52% of revenue.',
         },
         {
