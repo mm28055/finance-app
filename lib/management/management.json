@@ -370,7 +370,7 @@
    "company": "Azad Engineering",
    "sector": "Aerospace defence",
    "style": "Promoter-run",
-   "styleNote": "Founder Rakesh Chopdar is Executive Chairman and CEO and owns 54.88%; his wife Jyoti Chopdar is a whole-time director. Their sons Kartik and Satwik Chopdar work in the company (paid as relatives of key managers). A hired Managing Director (since January 2025) and an IIT-trained whole-time director handle operations, strategy and capital raising.",
+   "styleNote": "Founder Rakesh Chopdar is Executive Chairman and CEO and owns 54.88%; his wife Jyoti Chopdar is a whole-time director. Their sons Kartik and Satwik Chopdar work in the company (paid as relatives of key managers). The hired Managing Director (from January 2025) resigned on 3 December 2026; operations head Ashok Gentyala joined the board as a whole-time director, and no new MD has been named.",
    "people": [
     {
      "name": "Rakesh Chopdar",
@@ -383,7 +383,7 @@
     },
     {
      "name": "Murali Krishna Bhupatiraju",
-     "role": "Managing Director",
+     "role": "Managing Director until 3 December 2026 (resigned to pursue other interests)",
      "since": "January 2025",
      "family": false,
      "relation": "Not related to other directors",
@@ -416,7 +416,7 @@
     },
     {
      "name": "Ashok Gentyala",
-     "role": "Director – Technical (Head, Engineering & Operations)",
+     "role": "Whole-time Director (additional director, five years from 3 December 2026, subject to shareholder approval); Head, Engineering & Operations",
      "family": false,
      "bio": "Ashok Gentyala holds a diploma in mechanical engineering from Government Polytechnic, Hyderabad. He worked as a CNC milling operator and programmer at Rohini Auto Electricals and then in CNC milling and turning programming at SEC Industries. He now leads engineering and operations at Azad and is named as senior management (he is not a board director)."
     },
@@ -428,8 +428,9 @@
      "bio": "Praneeth Abhishek is a company secretary (qualified 2014) with a commerce degree and over 13 years in governance, compliance and M&A. He was previously deputy general manager, CS and legal, at Cohance Lifesciences (formerly Suven Pharmaceuticals), and earlier assistant company secretary at KSK Energy Ventures and Medisys Edutech. He joined Azad on 29 November 2025, replacing Ful Kumar Gautam."
     }
    ],
-   "changes": "Company Secretary Ful Kumar Gautam resigned in November 2025; G. Praneeth Abhishek replaced him. Saravanan Krishnan joined as Chief Business Officer in November 2025. In May 2026 the board re-appointed Rakesh Chopdar, Jyoti Chopdar and Vishnu Malpani for five years from 13 September 2026.",
+   "changes": "3 Dec 2026: Managing Director Murali Krishna Bhupatiraju resigned from the board and its committees to pursue other interests; Ashok Gentyala was appointed additional director and whole-time director for five years, subject to shareholder approval; no new MD named. Company Secretary Ful Kumar Gautam resigned in November 2025; G. Praneeth Abhishek replaced him. Saravanan Krishnan joined as Chief Business Officer in November 2025. In May 2026 the board re-appointed Rakesh Chopdar, Jyoti Chopdar and Vishnu Malpani for five years from 13 September 2026.",
    "sources": [
+    "https://nsearchives.nseindia.in/corporate/AZAD2356_03122026193724_Covering.pdf",
     "https://nsearchives.nseindia.com/annual_reports/AR_31803_AZAD_2025_2026_A_5826219_07092026212653.pdf",
     "https://azad.in/founder-message/",
     "https://azad.in/team/",
@@ -438,7 +439,7 @@
     "https://azad.in/team-members/ronak-jajoo/",
     "https://nsearchives.nseindia.com/corporate/AZAD2356_12052026185447_covering.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-09"
   },
   {
    "company": "Unimech Aerospace",
@@ -10032,7 +10033,7 @@
     },
     {
      "name": "Kapil Aggarwal",
-     "role": "Chief Financial Officer",
+     "role": "Chief Financial Officer until 12 December 2026 (resigned for health reasons)",
      "since": "December 2022",
      "family": false,
      "bio": "A chartered accountant who worked at the Adidas Group and E5 Infrastructure before joining Ceigall. He led finance through the August 2024 IPO."
@@ -10045,15 +10046,16 @@
      "bio": "A fellow member of the Institute of Company Secretaries of India. She spent about 20 years at the Jaypee Group in corporate governance, regulatory compliance and secretarial work before joining."
     }
    ],
-   "changes": "Whole-time director Chitwon Wason resigned on 20 May 2026. Whole-time director Dr. Sudhir Rao Hoshing, ex-IRB, resigned on 15 Jul 2026 citing family commitments. Saravanan and Pawan Kumar joined the board on 1 Jul 2026. Vice President (Strategy & Planning) Akshay Jain resigned on 31 Jul 2026. The FY26 annual report is an image file that could not be read, so family relationships beyond the shareholding pattern are not stated.",
+   "changes": "7 Dec 2026: CFO Kapil Aggarwal resigned for health reasons, effective 12 December; no successor named. Whole-time director Chitwon Wason resigned on 20 May 2026. Whole-time director Dr. Sudhir Rao Hoshing, ex-IRB, resigned on 15 Jul 2026 citing family commitments. Saravanan and Pawan Kumar joined the board on 1 Jul 2026. Vice President (Strategy & Planning) Akshay Jain resigned on 31 Jul 2026. The FY26 annual report is an image file that could not be read, so family relationships beyond the shareholding pattern are not stated.",
    "sources": [
+    "https://nsearchives.nseindia.in/corporate/ceigall_07122026163001_Resignation_CFO_07122026.pdf",
     "https://ceigall.com/about-us/",
     "https://nsearchives.nseindia.com/corporate/ceigall_29062026121017_CEIGALL.pdf",
     "https://nsearchives.nseindia.com/corporate/ceigall_07052026170041_Outcome.pdf",
     "https://nsearchives.nseindia.com/corporate/ceigall_16072026173159_CEIGALLRESGINATIONSMP.pdf",
     "https://nsearchives.nseindia.com/corporate/xbrl/SHP_1694748_17072026100720_WEB.xml"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-09"
   },
   {
    "company": "Welspun Enterp",
@@ -10455,7 +10457,7 @@
    "company": "Crompt.Greaves Cons.",
    "sector": "Consumer Durables",
    "style": "Professional",
-   "styleNote": "No promoter: the company is widely held, and its largest holders are mutual funds (HDFC Mutual Fund about 9.8% at March 2026). A hired MD & CEO, Promeet Ghosh, is the only executive director. The chairman, D. Sundaram (ex-HUL CFO and vice chairman), is non-executive. The annual report says no directors are related to each other.",
+   "styleNote": "No promoter: the company is widely held, and its largest holders are mutual funds (HDFC Mutual Fund about 9.8% at March 2026). A hired MD & CEO, Promeet Ghosh, is the only executive director; the group CFO post is held on an interim basis from 14 December 2026. The chairman, D. Sundaram (ex-HUL CFO and vice chairman), is non-executive. The annual report says no directors are related to each other.",
    "people": [
     {
      "name": "Promeet Ghosh",
@@ -10466,7 +10468,7 @@
     },
     {
      "name": "Kaleeswaran Arunachalam",
-     "role": "Group Chief Financial Officer & Head of Strategy",
+     "role": "Group Chief Financial Officer & Head of Strategy until 13 December 2026 (resigned)",
      "since": "Sep 2022",
      "family": false,
      "bio": "A chartered accountant (ICAI member) with more than two decades in corporate finance, planning, investor relations and risk. Before Crompton he was Global CFO of Eicher Motors, where he worked on Royal Enfield's financial model, pricing, cost and retail finance, and set up an internal-controls centre of excellence and a shared accounting and reporting platform. At Crompton he also heads strategy and has signed the company's exchange filings after the company secretary left in April 2026."
@@ -10505,16 +10507,23 @@
      "since": "Jul 2026",
      "family": false,
      "bio": "Has more than 35 years in supply chain and business roles at Procter & Gamble and Whirlpool. Before joining Crompton he was Executive Director and Vice President – Integrated Supply Chain at Whirlpool India, running manufacturing, quality, logistics and distribution. He has led supply-chain changes, plant turnarounds and acquisitions in India, Singapore, Indonesia and the wider Asia-Pacific region."
+    },
+    {
+     "name": "V. A. Joseph",
+     "role": "Interim head of finance from 14 December 2026 (CFO of subsidiary Butterfly Gandhimathi Appliances)",
+     "since": "14 December 2026 (interim)",
+     "family": false
     }
    ],
-   "changes": "Jul 2026 reshuffle: Sachin Phartiyal (ex-CEO of Torrent Electricals) hired to run Home Electricals; Rajat Chopra moved to group sales and service; Anand Kumar N moved to kitchen appliances; Anuj Lall (ex-Whirlpool India) hired for supply chain. Aarushi Agarwal, head of large kitchen appliances and new business, resigned (left 27 Jul 2026). Company secretary Rashmi Khandelwal left in Apr 2026; Yesha Gandani is now compliance officer.",
+   "changes": "2 Dec 2026: Group CFO Kaleeswaran Arunachalam resigned (last day 13 December) for an outside opportunity; V. A. Joseph, CFO of Butterfly Gandhimathi, takes charge of finance on an interim basis. Jul 2026 reshuffle: Sachin Phartiyal (ex-CEO of Torrent Electricals) hired to run Home Electricals; Rajat Chopra moved to group sales and service; Anand Kumar N moved to kitchen appliances; Anuj Lall (ex-Whirlpool India) hired for supply chain. Aarushi Agarwal, head of large kitchen appliances and new business, resigned (left 27 Jul 2026). Company secretary Rashmi Khandelwal left in Apr 2026; Yesha Gandani is now compliance officer.",
    "sources": [
+    "https://nsearchives.nseindia.in/corporate/Crompton123_02122026221424_ChangeinKMP-KA.pdf",
     "https://reports.crompton.co.in/shopify/public/files/Tmq9aiVt90_Integrated%20Annual%20Report_2025-26.pdf",
     "https://nsearchives.nseindia.com/corporate/Crompton123_01072026201008_ChangeinSMP.pdf",
     "https://nsearchives.nseindia.com/corporate/Crompton123_21072026114224_ChangeinSMP.pdf",
     "https://nsearchives.nseindia.com/corporate/Crompton123_13052026183704_ChangesinSMP-AarushiAgarwal.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-09"
   },
   {
    "company": "V-Guard Industri",
@@ -14990,14 +14999,14 @@
     },
     {
      "name": "Srinivasan Vaidyanathan",
-     "role": "Chief Financial Officer (retiring; hands over on 1 December 2026)",
+     "role": "Chief Financial Officer until 30 November 2026 (retired)",
      "since": "Joined from Citigroup 2018; CFO",
      "family": false,
      "bio": "A commerce graduate and fellow of the Institute of Chartered Accountants of India and the Institute of Cost Accountants of India, with an MBA and US CMA and UK AIA qualifications. He has over 30 years in financial services and joined HDFC Bank from Citigroup in 2018. As CFO he presents the quarterly results and fielded questions on the post-merger margin and funding mix. He retires in November 2026, and Puneet Sharma takes over as CFO from 1 December 2026."
     },
     {
      "name": "Puneet Sharma",
-     "role": "Chief Financial Officer – Designate (CFO from 1 December 2026)",
+     "role": "Chief Financial Officer since 1 December 2026",
      "since": "CFO-designate since 1 September 2026",
      "family": false,
      "bio": "A chartered accountant with a postgraduate diploma in management from the Indian School of Business, Hyderabad, and over 26 years in banking, financial services and strategy. He was most recently Group Executive and CFO of Axis Bank, and before that CFO of Tata Capital. HDFC Bank's board appointed him on 29 June 2026 as CFO-designate from 1 September 2026, to become CFO on 1 December 2026."
@@ -15017,8 +15026,9 @@
      "bio": "An engineering graduate from the National Institute of Technology, Karnataka, with a postgraduate diploma in management from IIM Bangalore. He has over 37 years in banking, with particular expertise in interest-rate and currency markets. He now heads the branch network, deposits, payments, treasury, marketing and digital channels, which makes him central to the bank's push to rebuild its share of cheap current and savings deposits."
     }
    ],
-   "changes": "Deputy MD Kaizad Bharucha, with the bank for over three decades and credited by the board as a principal architect of its credit framework, asked to leave from 31 Dec 2026; the board accepted on 17 Oct 2026 and sent it to the RBI. Anup Bagchi took over as MD & CEO on 27 Oct 2026, when Sashidhar Jagdishan's second term ended; the board sent two names to the RBI on 12 September 2026, and on 1 October the RBI approved Anup Bagchi (MD & CEO of ICICI Prudential Life) as MD & CEO for three years from 27 October 2026. Executive Director Bhavesh Zaveri left on 18 April 2026 at the end of his term. CFO Srinivasan Vaidyanathan retires in November 2026; Puneet Sharma (ex-Axis Bank CFO) joined as CFO-designate on 1 September. Jigar Shah (ex-KKR India) becomes General Counsel on 1 October 2026. Chairman Atanu Chakraborty resigned in March 2026; Rajiv Kumar became part-time chairman on 15 July 2026. On 12 September the board also approved Jimmy Tata as an executive director and a fourth whole-time director post, both pending RBI approval.",
+   "changes": "1 Dec 2026: Puneet Sharma took over as CFO as Srinivasan Vaidyanathan retired on 30 November after eight years, as planned. Deputy MD Kaizad Bharucha, with the bank for over three decades and credited by the board as a principal architect of its credit framework, asked to leave from 31 Dec 2026; the board accepted on 17 Oct 2026 and sent it to the RBI. Anup Bagchi took over as MD & CEO on 27 Oct 2026, when Sashidhar Jagdishan's second term ended; the board sent two names to the RBI on 12 September 2026, and on 1 October the RBI approved Anup Bagchi (MD & CEO of ICICI Prudential Life) as MD & CEO for three years from 27 October 2026. Executive Director Bhavesh Zaveri left on 18 April 2026 at the end of his term. CFO Srinivasan Vaidyanathan retires in November 2026; Puneet Sharma (ex-Axis Bank CFO) joined as CFO-designate on 1 September. Jigar Shah (ex-KKR India) becomes General Counsel on 1 October 2026. Chairman Atanu Chakraborty resigned in March 2026; Rajiv Kumar became part-time chairman on 15 July 2026. On 12 September the board also approved Jimmy Tata as an executive director and a fourth whole-time director post, both pending RBI approval.",
    "sources": [
+    "https://nsearchives.nseindia.in/corporate/HDFCBANK3_30112026203613_Stock_exchange_intimation_-_Srini_V.pdf",
     "https://www.sec.gov/Archives/edgar/data/1144967/000119312526322004/d88195d20f.htm",
     "https://www.business-standard.com/companies/news/hdfc-bank-md-ceo-shortlist-two-names-rbi-sashidhar-jagdishan-successor-126091200618_1.html",
     "https://www.investywise.com/hdfc-bank-board-approves-key-appointments-and-director-creation",
@@ -15028,7 +15038,7 @@
     "https://nsearchives.nseindia.com/corporate/HDFCBANK_17102026161248_Stockexchangeintimation_LV_KB.pdf",
     "https://nsearchives.nseindia.com/corporate/HDFCBANK_27102026080232_SEIntimation_appt_of_AB.pdf"
    ],
-   "updatedOn": "2026-10-28"
+   "updatedOn": "2026-12-09"
   },
   {
    "company": "State Bank of India",
@@ -19998,7 +20008,7 @@
     },
     {
      "name": "Amit Kalra",
-     "role": "Chief Financial Officer",
+     "role": "Chief Financial Officer from 25 September 2026 until Vikas Jain’s appointment on 1 December 2026 (the filing does not give his new role)",
      "since": "25 September 2026",
      "family": false,
      "bio": "Amit Kalra has about 22 years of experience in P&L management and corporate transformation. He was already part of HLE Glascoat's senior management, working on its strategic transformation, before being named CFO from 25 September 2026. His first task is to steer the ongoing restructuring and deal with the sharp margin fall seen in Q1 FY27."
@@ -20009,15 +20019,23 @@
      "since": "KMP",
      "family": false,
      "bio": "Achal Thakkar is the Company Secretary and Compliance Officer and one of the company's key managerial personnel."
+    },
+    {
+     "name": "Vikas Jain",
+     "role": "Chief Financial Officer",
+     "since": "1 December 2026",
+     "family": false,
+     "bio": "Has over 21 years in finance; previously CFO of Best Agrolife and of Adama (Syngenta Group), with earlier stints at PwC and KPMG (board outcome, 1 December 2026)."
     }
    ],
-   "changes": "CFO Naveen Kandpal resigned effective 3 July 2026; Amit Kalra (from within senior management) became CFO on 25 September 2026.",
+   "changes": "1 Dec 2026: Vikas Jain, ex-CFO of Best Agrolife and Adama, appointed CFO, the third CFO in 2026. CFO Naveen Kandpal resigned effective 3 July 2026; Amit Kalra (from within senior management) became CFO on 25 September 2026.",
    "sources": [
+    "https://nsearchives.nseindia.in/corporate/HLEGLASCOAT_01122026170458_522215_Outcome_BM_CIM_01122026sd.pdf",
     "https://nsearchives.nseindia.com/annual_reports/AR_31737_HLEGLAS_2025_2026_A_13538533_07092026181122.pdf",
     "https://www.sahi.com/news/hle-glascoat-appoints-amit-kalra-as-cfo-effective-september-25-2026",
     "https://scanx.trade/stock-market-news/companies/hle-glascoat-cfo-naveen-kandpal-resigns-effective-july-3-2026/44700697"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-09"
   },
   {
    "company": "Standard Glass",
@@ -27096,11 +27114,11 @@
    "company": "Garware Hi-Tech",
    "sector": "Plastics",
    "style": "Promoter-run",
-   "styleNote": "A Garware family company. Founder Dr. Shashikant B. Garware (born 1934) is Chairman & MD, and his daughter Monika Garware is Vice Chairperson & Joint MD. His daughter Sarita Garware Ramsay, also a Joint MD, died on 9 July 2026. A third daughter, Sonia Garware, is a non-executive director. Promoters own about 61%, mostly through the S. B. Garware Family Trust (38.17%). Succession rests on the next generation; a permanent CFO was appointed in November 2026 after six months with an interim one.",
+   "styleNote": "A Garware family company. Founder Dr. Shashikant B. Garware (born 1934) stepped down as Chairman & MD on 1 December 2026 to become Chairman Emeritus, and his daughter Monika Garware succeeded him as Chairman & MD. His daughter Sarita Garware Ramsay, also a Joint MD, died on 9 July 2026. A third daughter, Sonia Garware, is a non-executive director. Promoters own about 61%, mostly through the S. B. Garware Family Trust (38.17%). Succession rests on the next generation; a permanent CFO was appointed in November 2026 after six months with an interim one.",
    "people": [
     {
      "name": "Dr. Shashikant B. Garware",
-     "role": "Chairman & Managing Director",
+     "role": "Chairman Emeritus (Chairman & MD until 1 December 2026; stepped down due to advanced age)",
      "since": "Founder; started the company's polyester film business in June 1957",
      "family": true,
      "relation": "Founder; father of Monika Garware, the late Sarita Garware Ramsay and Sonia Garware",
@@ -27109,7 +27127,7 @@
     },
     {
      "name": "Monika Garware",
-     "role": "Vice Chairperson & Joint Managing Director",
+     "role": "Chairman & Managing Director (from 1 December 2026; earlier Vice Chairperson & Joint MD)",
      "since": "Long-serving executive director; current term to October 2026, re-appointed to October 2031",
      "family": true,
      "relation": "Daughter of the Chairman; sister of Sonia Garware and the late Sarita Garware Ramsay",
@@ -27132,8 +27150,9 @@
      "bio": "A chartered accountant, company secretary and cost and management accountant with over 25 years in finance, accounts, audit, tax, risk management, cross-border acquisitions and investor relations, including raising equity through QIPs and debt from Indian and foreign banks. He previously worked at Carysil, Batliboi, Lactose (India), Konark Synthetics and the firm Bhuwania & Agrawal Associates."
     }
    ],
-   "changes": "26 Nov 2026: Anand H. Sharma appointed CFO; interim CFO Prashant L. Pai (from 6 August 2026) steps down. Joint MD Sarita Garware Ramsay died on 9 July 2026. CFO Abhishek Agarwal resigned in May 2026 (left 30 May). Whole-time director Mohan S. Adsul left on 31 January 2026 and Uday V. Joshi replaced him. President – Corporate HR Yogesh Chavan resigned in April 2026; Nikhil Sharma joined as Chief People Officer. Company Secretary Awaneesh Srivastava continues.",
+   "changes": "1 Dec 2026: Dr. S. B. Garware stepped down as Chairman & MD because of advanced age and became Chairman Emeritus; Monika Garware became Chairman & MD. 26 Nov 2026: Anand H. Sharma appointed CFO; interim CFO Prashant L. Pai (from 6 August 2026) steps down. Joint MD Sarita Garware Ramsay died on 9 July 2026. CFO Abhishek Agarwal resigned in May 2026 (left 30 May). Whole-time director Mohan S. Adsul left on 31 January 2026 and Uday V. Joshi replaced him. President – Corporate HR Yogesh Chavan resigned in April 2026; Nikhil Sharma joined as Chief People Officer. Company Secretary Awaneesh Srivastava continues.",
    "sources": [
+    "https://nsearchives.nseindia.in/corporate/GRWRHITECH_01122026131831_GHFL_Changes_in_Management_Signed.pdf",
     "https://nsearchives.nseindia.com/annual_reports/AR_30922_GRWRHITECH_2025_2026_A_13935251_31082026185037.pdf",
     "https://nsearchives.nseindia.com/corporate/GRWRHITECH_06082026133043_Intimation_Appointment_of_CFO.pdf",
     "https://nsearchives.nseindia.com/corporate/GRWRHITECH_06052026143300_GHFL_Re-appointment_of_JtMD.pdf",
@@ -27142,7 +27161,7 @@
     "https://en.wikipedia.org/wiki/Shashikant_Garware",
     "https://nsearchives.nseindia.com/corporate/GRWRHITECH_26112026113708_GHFL_Changes_in_Management_Sign.pdf"
    ],
-   "updatedOn": "2026-11-29"
+   "updatedOn": "2026-12-09"
   },
   {
    "company": "Shaily Engg. Plastic",
@@ -34961,7 +34980,7 @@
    "company": "Ajax Engineering",
    "sector": "Vehicles",
    "style": "Promoter-owned, professionally run",
-   "styleNote": "Two founding families own 80%: the Vijay family (Krishnaswamy Vijay, Kalyani Vijay and their trusts, about 45.5%) and the John/Hansen family (Jacob Jiten John, Susie John and their trusts, about 34.5%). Co-founder Krishnaswamy Vijay stays on as Executive Chairman, but the business is run by a hired MD & CEO, Shubhabrata Saha, since January 2023. Jacob Jiten John left the executive role in May 2026; his family now has a non-executive nominee on the board. Three CFOs have left in the past year and the post is vacant again.",
+   "styleNote": "Two founding families own 80%: the Vijay family (Krishnaswamy Vijay, Kalyani Vijay and their trusts, about 45.5%) and the John/Hansen family (Jacob Jiten John, Susie John and their trusts, about 34.5%). Co-founder Krishnaswamy Vijay stays on as Executive Chairman, but the business is run by a hired MD & CEO, Shubhabrata Saha, since January 2023. Jacob Jiten John left the executive role in May 2026; his family now has a non-executive nominee on the board. Three CFOs have left in the past year; Ganesh B J returned as interim CFO on 4 December 2026 until a permanent one is found.",
    "people": [
     {
      "name": "Krishnaswamy Vijay",
@@ -34979,10 +34998,18 @@
      "family": false,
      "stake": "161 shares, about 0.00% (FY26 annual report); holds stock options (11.4 lakh options granted under the 2024 ESOP plan)",
      "bio": "Holds a bachelor's degree in science (engineering) from Aligarh Muslim University and a master's in management studies from Bombay University. He spent over two decades at Mahindra & Mahindra in leadership roles, ending as CEO of its Farm Division. He then joined the Adventz group as MD & CEO of Mangalore Chemicals and Fertilisers and deputy CEO of its agri business. He joined Ajax as MD & CEO in January 2023 and led it through its February 2025 listing."
+    },
+    {
+     "name": "Ganesh B J",
+     "role": "Interim Chief Financial Officer (until a permanent CFO is appointed)",
+     "since": "4 December 2026 (also interim CFO from 31 December 2025 to 2 June 2026)",
+     "family": false,
+     "bio": "A chartered accountant with more than 15 years of experience (board outcome, 4 December 2026)."
     }
    ],
-   "changes": "Heavy turnover in the finance role: CFO Tuhin Basu resigned 30 Sep 2025; interim CFO Ganesh B J (from 31 Dec 2025) resigned 2 Jun 2026; CFO Ketan Pendse (from 2 Jun 2026) resigned 7 Sep 2026 for personal reasons, and no successor has been announced. Whole-time Director Jacob Jiten John (promoter) resigned 18 May 2026; Sachin Nandgaonkar joined as a nominee of his family trusts. Chief Marketing Officer Gautam Eunny left in June 2025. Independent directors Raghavan Sadagopan (Mar 2026) and Rajan Wadhera (Jun 2026) left; Shishir Joshipura joined in Sep 2026.",
+   "changes": "4 Dec 2026: Ganesh B J appointed interim CFO until a permanent CFO is found. Heavy turnover in the finance role: CFO Tuhin Basu resigned 30 Sep 2025; interim CFO Ganesh B J (from 31 Dec 2025) resigned 2 Jun 2026; CFO Ketan Pendse (from 2 Jun 2026) resigned 7 Sep 2026 for personal reasons, and no successor has been announced. Whole-time Director Jacob Jiten John (promoter) resigned 18 May 2026; Sachin Nandgaonkar joined as a nominee of his family trusts. Chief Marketing Officer Gautam Eunny left in June 2025. Independent directors Raghavan Sadagopan (Mar 2026) and Rajan Wadhera (Jun 2026) left; Shishir Joshipura joined in Sep 2026.",
    "sources": [
+    "https://nsearchives.nseindia.in/corporate/AJAX123_04122026195159_Board_Meeting_Outcome_Ver_2_with_changes.pdf",
     "https://nsearchives.nseindia.com/annual_reports/AR_31426_AJAXENGG_2025_2026_A_14449544_04092026190602.pdf",
     "https://nsearchives.nseindia.com/corporate/AJAX123_04092026170320_AGM_Notice_sd.pdf",
     "https://nsearchives.nseindia.com/corporate/AJAX123_07092026230840_Intimation_letter_-_Resignation_of_Ketan.pdf",
@@ -34991,7 +35018,7 @@
     "https://www.ajax-engg.com/investor-relations",
     "https://b2bpurchase.com/ajax-engineering-appoints-shubhabrata-saha-as-md-ceo/"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-09"
   },
   {
    "company": "Ather Energy",

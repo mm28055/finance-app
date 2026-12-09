@@ -23261,8 +23261,8 @@
   },
   {
    "company": "Madhya Bharat Agro Products",
-   "fingerprint": "8937c469845ee2ff",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "806ee31c7ecdce80",
+   "checkedOn": "2026-12-09",
    "lines": {
     "heading": "How full each line is (Q1 FY27, on the enlarged capacity)",
     "items": [
@@ -23288,7 +23288,7 @@
    },
    "adds": [
     {
-     "heading": "What the Dhule DAP/NPK phase adds (phosphoric acid running from 28 Sep 2026; DAP/NPK due by October 2026)",
+     "heading": "What the Dhule DAP/NPK phase adds (phosphoric acid running from 28 Sep 2026; DAP/NPK in commercial production from 2 Dec 2026)",
      "projectId": "madhya-bharat-agro-products-dhule-dap",
      "bars": [
       {
@@ -23296,7 +23296,7 @@
        "sub": "to 6.6 lakh t a year (worked out)",
        "base": 3.3,
        "add": 3.3,
-       "baseLabel": "today 3.3 lakh t",
+       "baseLabel": "before it 3.3 lakh t",
        "addLabel": "+3.3 lakh t",
        "right": "+100%"
       },
@@ -23305,7 +23305,7 @@
        "sub": "to 12.3 lakh t a year",
        "base": 9,
        "add": 3.3,
-       "baseLabel": "today 9 lakh t",
+       "baseLabel": "before it 9 lakh t",
        "addLabel": "+3.3 lakh t",
        "right": "about +37%"
       }
@@ -23362,7 +23362,7 @@
       "total": 675,
       "spent": 460,
       "right": "₹460cr of ₹675cr spent by April 2026",
-      "status": "building",
+      "status": "started",
       "projectId": "madhya-bharat-agro-products-dhule-dap"
      },
      {
@@ -23394,11 +23394,12 @@
     },
     {
      "when": "Q3 FY27",
-     "tone": "next",
+     "tone": "done",
      "milestones": [
       "madhya-bharat-agro-products-dhule-dap-m1"
      ],
-     "sub": "DAP/NPK due by October 2026"
+     "sub": "Due by October 2026 (Q1 FY27 call); about a month late",
+     "text": "Dhule DAP/NPK commissioned 31 Oct 2026 and in commercial production from 2 Dec 2026 after a statutory licence"
     },
     {
      "when": "Q3 FY28",
@@ -23412,7 +23413,7 @@
    "notes": [
     "The share issue was cut to ₹300.5cr from ₹317.5cr after some investors did not subscribe; the Dhule part of it fell from ₹50cr to ₹33cr (10 Sep 2026)"
    ],
-   "source": "Q1 FY27 presentation and call (Jul 2026), Q4 FY26 call (Apr 2026), filings of 10 Sep and 28 Sep 2026 (NSE) and sector note",
+   "source": "NSE filings 31 Oct and 2 Dec 2026, Q1 FY27 presentation and call (Jul 2026), Q4 FY26 call (Apr 2026), filings of 10 Sep and 28 Sep 2026 (NSE) and sector note",
    "recheck": {
     "changes": [
      "Utilisation settled: the official Q1 FY27 text has 'SSP utilization was around 45% and NPK/DAP utilization was around 43% in Q1, right?' answered 'Yes'; the AI copy's 79%/66% was wrong; stored 45%/43% bars kept",

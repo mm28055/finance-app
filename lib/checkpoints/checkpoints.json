@@ -1206,7 +1206,11 @@
    "due": "Q3 FY27",
    "ifMissed": "Stays wait for Dhule to run",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "partly",
+   "actual": "Commissioned 31 Oct 2026 but commercial production only from 2 Dec 2026 after a statutory licence (filings 31 Oct and 2 Dec)",
+   "resolvedOn": "2026-12-09",
+   "resolvedBy": "review",
+   "outcome": "Stays pass"
   },
   {
    "id": "madhya-bharat-agro-products-q4fy27-1",
@@ -10489,7 +10493,8 @@
    "status": "met",
    "actual": "11.7%",
    "resolvedOn": "2026-11-18",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "Stays wait: margin met, but cash not yet shown"
   },
   {
    "id": "vinyas-innovativ-h2fy27-1",
@@ -25022,8 +25027,12 @@
    "text": "Dhule DAP/NPK and phosphoric acid plants commissioned",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
-   "project": "madhya-bharat-agro-products-dhule-dap"
+   "status": "met",
+   "project": "madhya-bharat-agro-products-dhule-dap",
+   "actual": "DAP/NPK plant in commercial production from 2 Dec 2026 (3.3 lakh t a year); phosphoric acid plant since 28 Sep 2026",
+   "resolvedOn": "2026-12-09",
+   "resolvedBy": "review",
+   "outcome": "Stays pass"
   },
   {
    "id": "madhya-bharat-agro-products-dhule-2-m1",
