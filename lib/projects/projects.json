@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "projects": [
   {
    "id": "azad-engineering-dedicated-plants-ramp",
@@ -530,10 +530,10 @@
    "name": "Sikka DAP line conversion to APS",
    "what": "Converting one 1,300–1,400 tonne-a-day DAP train at Sikka to make ammonium phosphate sulphate and other NPK grades",
    "expectedStart": "Q3 FY27",
-   "status": "building",
-   "source": "Q1 FY27 call (Aug 2026): more or less on schedule, commissioning within 1–2 months (was July–August)",
-   "updatedOn": "2026-09-29",
-   "capacityAdd": "No new tonnage: lets one 1,300–1,400 t-a-day DAP train make APS and other NPK grades"
+   "status": "started",
+   "source": "Q2 FY27 call (4 Nov 2026): C-train modification for 1,200 t a day of APS commissioned 23 Oct 2026; Q1 FY27 call (Aug 2026)",
+   "updatedOn": "2026-12-09",
+   "capacityAdd": "No new tonnage: lets one DAP train (1,300–1,400 t a day) make APS (1,200 t a day) and other NPK grades"
   },
   {
    "id": "gsfc-sikka-acid",
@@ -541,10 +541,13 @@
    "sector": "Agrochemical & Fertilizers",
    "name": "Phosphoric and sulphuric acid project (Sikka)",
    "what": "New 600 t-a-day phosphoric acid and 1,800 t-a-day sulphuric acid plants with offsites and utilities at Sikka, for backward integration (board approved 13 Oct 2026)",
-   "status": "planned",
-   "source": "NSE filing 13 Oct 2026 (board approval); cost to be disclosed at commissioning",
-   "updatedOn": "2026-10-14",
-   "capacityAdd": "600 t a day phosphoric acid and 1,800 t a day sulphuric acid"
+   "status": "building",
+   "source": "Q2 FY27 call (4 Nov 2026): financed at about ₹3,000cr, EPC contract awarded, 30–33 months to complete; meets about 50% of its acid needs at about a 20% margin advantage; NSE filing 13 Oct 2026 (board approval)",
+   "updatedOn": "2026-12-09",
+   "capacityAdd": "600 t a day phosphoric acid and 1,800 t a day sulphuric acid",
+   "cost": "About ₹3,000cr (Q2 FY27 call)",
+   "adds": "About half of its phosphoric and sulphuric acid needs for DAP and NPK made in-house",
+   "expectedStart": "Q2 FY30"
   },
   {
    "id": "gsfc-dahej",
@@ -565,8 +568,8 @@
    "cost": "About ₹50cr (FY27 capex, incl. small Unit 2 additions)",
    "expectedStart": "Q3 FY27",
    "status": "building",
-   "source": "Q4 FY26 call (May 2026; no Q1 call): commissioning in Q3 FY27, fully ready by February–March 2027 for kharif",
-   "updatedOn": "2026-09-29"
+   "source": "Q2 FY27 call (6 Nov 2026): on track for commissioning, CWIP ₹11.7cr at September; Q4 FY26 call (May 2026): commissioning in Q3 FY27, fully ready by February–March 2027 for kharif",
+   "updatedOn": "2026-12-09"
   },
   {
    "id": "dhanuka-agritech-nagpur",
@@ -4357,13 +4360,13 @@
    "company": "EPack Prefab Techno.",
    "sector": "Construction",
    "name": "Gujarat steel-building plant (50,000 tonnes)",
-   "what": "Greenfield pre-engineered-building plant of about 50,000 tonnes a year to serve Gujarat and Maharashtra",
+   "what": "Greenfield pre-engineered-building plant of about 50,000 tonnes a year in its first phase (two lines; the site is designed for 80,000 tonnes-plus with four to five lines) to serve Gujarat and Maharashtra",
    "cost": "Part of about ₹150cr of FY27 capex for three plants",
    "expectedStart": "Q1 FY28",
    "adds": "With the other new plants, peak revenue of ₹2,700–2,900cr against ₹1,525cr in FY26",
    "status": "building",
-   "source": "Q1 FY27 and Q4 FY26 calls (both name Vithalapur, Gujarat) and sector note",
-   "updatedOn": "2026-10-23",
+   "source": "Q2 FY27 call (4 Nov 2026): commissioning in Q4 FY27, first phase 50,000 t of an 80,000 t-plus design; Q1 FY27 and Q4 FY26 calls (both name Vithalapur, Gujarat)",
+   "updatedOn": "2026-12-09",
    "capacityAdd": "+about 50,000 t a year, about 34% on today's 1,47,122 t"
   },
   {
@@ -4374,8 +4377,8 @@
    "what": "A separate company to make factory-built data-centre parts; land and location still to be fixed",
    "cost": "₹75cr of equity earmarked; total not yet set",
    "status": "planned",
-   "source": "Q1 FY27 call (Aug 2026)",
-   "updatedOn": "2026-09-29"
+   "source": "Q2 FY27 call (4 Nov 2026): still under discussion with one large customer, timing uncertain; Q1 FY27 call (Aug 2026)",
+   "updatedOn": "2026-12-09"
   },
   {
    "id": "interarch-building-ap-heavy",
@@ -9266,8 +9269,8 @@
    "cost": "₹5,400cr (₹169cr spent); part of ₹9,580cr of announced capex over 3–4 years, mostly from own cash",
    "adds": "a large step into flat steel; a main plank of the ₹42,500cr revenue Vision 2031",
    "status": "building",
-   "source": "Q1 FY27 call (Jul 2026): all projects on track; FY28–FY29 schedule per the note",
-   "updatedOn": "2026-09-29"
+   "source": "Q2 FY27 call (2 Nov 2026): a 1.6 million t HR mill at Jamuria, to be commissioned by 2028; Q1 FY27 call (Jul 2026): all projects on track",
+   "updatedOn": "2026-12-09"
   },
   {
    "id": "shyam-metalics-stainless-flat",
@@ -9278,8 +9281,8 @@
    "cost": "₹2,940cr for all stainless projects in the June 2026 investor presentation (₹644cr spent by 31 March 2026, ₹2,296cr pending), including the ₹1,800cr expansion from 0.5 to 0.6 million t with cold rolling, precision cold rolling, hot annealing and pickling and bright annealing lines approved in May 2026",
    "adds": "stainless flat products competing with Jindal Stainless and imports",
    "status": "building",
-   "source": "June 2026 investor presentation (stainless total ₹2,940cr), Q4 FY26 call (May 2026: ₹1,800cr expansion and downstream, commissioning March 2029) and Q1 FY27 call (Jul 2026): on track",
-   "updatedOn": "2026-11-07",
+   "source": "Q2 FY27 call (2 Nov 2026): stainless expansion with downstream and the SBQ plant targeted by March 2029, stainless EBITDA about ₹1,100cr by FY31; June 2026 investor presentation (stainless total ₹2,940cr); Q4 FY26 call (May 2026)",
+   "updatedOn": "2026-12-09",
    "capacityAdd": "0.6 million t a year stainless melt shop with hot and cold rolling (a new product line)"
   },
   {
@@ -9303,10 +9306,16 @@
    "expectedStart": "Q2 FY27",
    "adds": "more of its most profitable product a tonne (₹53,661 a tonne in Q1); over 60% exported",
    "status": "ramping",
-   "source": "Q2 FY27 results press release (31 Oct 2026): 18,000 TPA foil added, total about 42,000 TPA; flat-rolled plant not yet reported commissioned; Q1 FY27 call (Jul 2026)",
-   "updatedOn": "2026-11-07",
+   "source": "Q2 FY27 call (2 Nov 2026): foil added in July (total about 42,000 t); the 60,000 t a year flat-rolled plant is still planned; Q2 results release (31 Oct 2026); Q1 FY27 call (Jul 2026)",
+   "updatedOn": "2026-12-09",
    "cost": "₹800cr for all aluminium projects (₹681cr spent by 31 March 2026: flat-rolled ₹450cr, foil ₹250cr, mill with caster ₹75cr, battery foil ₹25cr; June 2026 investor presentation)",
-   "capacityAdd": "+18,000 t a year of foil, to about 42,000 t (about +75% on the earlier about 24,000 t)"
+   "capacityAdd": "+18,000 t a year of foil, to about 42,000 t (about +75% on the earlier about 24,000 t)",
+   "revisions": [
+    {
+     "on": "2026-12-09",
+     "text": "Q2 FY27 call (2 Nov 2026): the flat-rolled plant (60,000 t a year) is still planned, not commissioned in Q2 as the Q1 call had said; no new date given"
+    }
+   ]
   },
   {
    "id": "shyam-metalics-colour-coat",

@@ -10542,8 +10542,8 @@
   },
   {
    "company": "Dharmaj Crop Guard",
-   "fingerprint": "e95e91b0d73c1410",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "90c2132a52bc96be",
+   "checkedOn": "2026-12-09",
    "lines": {
     "heading": "How full the technicals plant is (FY26)",
     "items": [
@@ -10556,7 +10556,7 @@
        "pct": 75,
        "label": "FY27 aim about 75% (dashed)"
       },
-      "note": "58% in FY25, its first year. About ₹400–450cr of outside sales at 80% use (₹250–260cr in FY26)"
+      "note": "58% in FY25, its first year. About ₹400–450cr of outside sales at 80% use (₹250–260cr in FY26). In FY27 output is being aligned to its own formulations as outside technicals sales fell 20% in H1 (Q2 FY27 call)"
      }
     ]
    },
@@ -10577,6 +10577,11 @@
      "when": "Q4 FY26",
      "tone": "done",
      "text": "Herbicide unit's civil work almost finished; machinery being ordered, about four to five months to install"
+    },
+    {
+     "when": "Q2 FY27",
+     "tone": "done",
+     "text": "Herbicide unit on track for commissioning; capital work in progress ₹11.7cr at September (₹6.2cr at March)"
     },
     {
      "when": "Q3 FY27",
@@ -10600,7 +10605,7 @@
     "The herbicide unit is a dedicated unit near the formulation plant, freeing space in the main plant and ending outside tolling",
     "A herbicide technicals plant is only being considered: tentatively ₹75–100cr (Q2 FY26 call, Nov 2025)"
    ],
-   "source": "Q4 FY26 call (May 2026), Q2 FY26 call (Nov 2025) and sector note",
+   "source": "Q2 FY27 call (Nov 2026), Q4 FY26 call (May 2026), Q2 FY26 call (Nov 2025) and sector note",
    "recheck": {
     "changes": []
    }
@@ -12041,10 +12046,10 @@
   },
   {
    "company": "EPack Prefab Techno.",
-   "fingerprint": "5ce05daf5681f9e1",
-   "checkedOn": "2026-10-30",
+   "fingerprint": "07e2b3b6cedfb3cc",
+   "checkedOn": "2026-12-09",
    "lines": {
-    "heading": "How full each line is (Q1 FY27)",
+    "heading": "How full each line is (steel buildings Q1 FY27; panels Q2 FY27)",
     "items": [
      {
       "name": "Steel buildings",
@@ -12056,19 +12061,19 @@
      {
       "name": "Sandwich-panel line (Mambattu)",
       "size": "continuous line of about 8 lakh m² a year (about 13.1 lakh m² of panel capacity in all)",
-      "usedPct": 45,
-      "usedLabel": "about 45% used",
+      "usedPct": 48,
+      "usedLabel": "47–48% used in Q2",
       "marker": {
        "pct": 70,
        "label": "FY27 target 70%-plus (dashed)"
       },
-      "note": "25% in FY26; 44–45% in Q1. Orders of 3.2 lakh m² alone would fill it 70%-plus this year"
+      "note": "25% in FY26; about 35% in Q1 (Q2 call; the Aug call had said 44–45%); over 5 lakh m² of panel orders in hand. Ghiloth’s second line started 30 Oct 2026"
      }
     ]
    },
    "adds": [
     {
-     "heading": "What the new steel-building lines add (Ghiloth started October 2026; Mambattu second line Q3 FY27; Gujarat from April 2027)",
+     "heading": "What the new steel-building lines add (Ghiloth started October 2026; Mambattu second line Q3 FY27; Gujarat commissioned in Q4 FY27)",
      "projectId": "epack-prefab-techno-gujarat-peb",
      "bars": [
       {
@@ -12092,8 +12097,9 @@
      ],
      "notes": [
       "The Gujarat (Vithalapur) plant alone adds about 34% on today's 1,47,122 t; it serves Gujarat and Maharashtra, and could bring ₹500–600cr of sales at peak (May call)",
-      "With all three new plants, peak revenue of ₹2,700–2,900cr against ₹1,525cr in FY26",
-      "Ghiloth's share is 11,300 t (filing, 28 Oct 2026), taking capacity to 1,58,422 t"
+      "With all three new plants, peak revenue of ₹2,800–3,000cr (Q2 call; ₹2,700–2,900cr earlier) against ₹1,525cr in FY26",
+      "Ghiloth's share is 11,300 t (filing, 28 Oct 2026), taking capacity to 1,58,422 t",
+      "The Gujarat site is designed for 80,000 t-plus with four to five lines; the first phase has two lines and 50,000 t (Q2 call)"
      ]
     },
     {
@@ -12136,7 +12142,7 @@
      {
       "name": "Data-centre products plant",
       "sub": "a separate company for factory-built data-centre parts; land and location still to be fixed",
-      "right": "₹75cr of equity earmarked; total not yet set",
+      "right": "₹75cr of equity earmarked; total not yet set; still under discussion with one large customer (Q2 call)",
       "status": "planned",
       "projectId": "epack-prefab-techno-datacentre-unit"
      }
@@ -12150,11 +12156,12 @@
     },
     {
      "when": "Q2 FY27",
-     "tone": "next",
+     "tone": "done",
      "milestones": [
       "epack-prefab-techno-datacentre-unit-m1"
      ],
-     "sub": "Aug call: numbers and location by the end of the quarter; no announcement seen yet"
+     "sub": "Aug call: numbers and location by the end of the quarter; the Q2 call (4 Nov) said talks with one large customer continue, timing uncertain",
+     "text": "Record revenue of ₹501cr; Mambattu panel line 47–48% used"
     },
     {
      "when": "Q3 FY27",
@@ -12164,7 +12171,7 @@
       "epack-prefab-techno-ghiloth-m1",
       "epack-prefab-techno-gujarat-peb-m1"
      ],
-     "sub": "The Gujarat plant was due now; management changed this (Aug call): commissioning in Q4 FY27, production from April 2027"
+     "sub": "The Gujarat plant was due now; management changed this (Aug call): commissioning in Q4 FY27, production from April 2027; the Q2 call (4 Nov) repeats Q4 FY27"
     },
     {
      "when": "Q1 FY28",
@@ -12177,11 +12184,11 @@
     {
      "when": "FY28",
      "tone": "maybe",
-     "text": "About ₹2,300–2,400cr of revenue if plants run at 80–85%; ₹2,700–2,900cr when full",
-     "sub": "FY27 target ₹1,900–1,950cr"
+     "text": "About ₹2,300–2,400cr of revenue if plants run at 80–85%; ₹2,800–3,000cr when full (Q2 call); no new capex planned",
+     "sub": "FY27 target ₹1,900cr-plus; 25%-plus growth a year for the next couple of years (Q2 call)"
     }
    ],
-   "source": "Ghiloth filing (28 Oct 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
+   "source": "Q2 FY27 call (4 Nov 2026), Ghiloth filing (28 Oct 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
    "recheck": {
     "changes": [
      "Removed the Q4 FY26 utilisation correction (83% → above 90%): the official May transcript gives 83% (58/77/67/83% by quarter, 'about 83%-84%'); the Aug call's 'above 90%' was an offhand recollection, so the stored 83% stands and the line note and Q4 FY26 stop show 83% with the Aug wording as an aside",
@@ -15633,8 +15640,8 @@
   },
   {
    "company": "GSFC",
-   "fingerprint": "f546828b20a655c9",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "43059903109c31c7",
+   "checkedOn": "2026-12-09",
    "lines": {
     "heading": "How full the plants are (Q4 FY26)",
     "items": [
@@ -15650,21 +15657,22 @@
     ]
    },
    "money": {
-    "heading": "Costs not yet disclosed; no long-term debt",
+    "heading": "Sikka acid plants about ₹3,000cr; other costs not disclosed; no long-term debt",
     "items": [
      {
       "name": "Sikka DAP line conversion to APS",
-      "sub": "one 1,300–1,400 t-a-day DAP train made able to switch to ammonium phosphate sulphate and other NPK grades; no new tonnage",
+      "sub": "one DAP train (1,300–1,400 t a day) converted to make 1,200 t a day of APS and other NPK grades; no new tonnage",
       "right": "cost not given",
-      "status": "building",
+      "status": "started",
       "projectId": "gsfc-sikka-aps"
      },
      {
       "name": "Phosphoric and sulphuric acid plants, Sikka",
-      "sub": "600 t a day phosphoric acid and 1,800 t a day sulphuric acid, with offsites and utilities, for backward integration",
-      "right": "cost to be disclosed near commissioning",
-      "status": "planned",
-      "projectId": "gsfc-sikka-acid"
+      "sub": "600 t a day phosphoric acid and 1,800 t a day sulphuric acid, with offsites and utilities; meets about half its acid needs, at about a 20% margin advantage over buying",
+      "right": "about ₹3,000cr (Q2 FY27 call)",
+      "status": "building",
+      "projectId": "gsfc-sikka-acid",
+      "total": 3000
      },
      {
       "name": "New integrated complex, Dahej",
@@ -15683,23 +15691,32 @@
     },
     {
      "when": "Q3 FY27",
-     "tone": "next",
+     "tone": "done",
      "milestones": [
       "gsfc-sikka-aps-m1"
      ],
-     "sub": "Q1 FY27 call (13 Aug): more or less on schedule, within 1–2 months. Q4 FY26 call had said July or August"
+     "sub": "Q1 FY27 call (13 Aug): more or less on schedule, within 1–2 months. Q4 FY26 call had said July or August",
+     "text": "Converted Sikka C-train commissioned 23 Oct 2026 (1,200 t a day of APS)"
     },
     {
-     "when": "Q2 FY27 results",
-     "tone": "maybe",
-     "text": "More project details promised, incl. the Dahej complex, once technology and financing are settled (Q1 FY27 call: 'wait for 3 months')",
-     "sub": "The Sikka acid plants' cost is to be shared only closer to commissioning (13 Oct filing)"
+     "when": "Q2 FY27 call",
+     "tone": "done",
+     "text": "Sikka acid project financed at about ₹3,000cr and EPC contract awarded; 30–33 months to complete",
+     "sub": "The 13 Oct filing had said the cost would be shared only near commissioning; no Dahej details yet"
+    },
+    {
+     "when": "Q2 FY30",
+     "tone": "later",
+     "milestones": [
+      "gsfc-sikka-acid-m1"
+     ],
+     "sub": "30–33 months from the EPC award in about November 2026 (Q2 FY27 call)"
     }
    ],
    "notes": [
     "Integrated complexes at Vadodara (Fertilizer Nagar) and Sikka: two ammonia plants, four sulphuric acid plants, the Sikka DAP train, plus caprolactam and melamine"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), board approval 13 Oct 2026 (NSE) and sector note",
+   "source": "Q2 FY27 call (Nov 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), board approval 13 Oct 2026 (NSE) and sector note",
    "recheck": {
     "changes": []
    }
@@ -33890,8 +33907,8 @@
   },
   {
    "company": "Shyam Metalics",
-   "fingerprint": "eba803b29c63f40c",
-   "checkedOn": "2026-11-07",
+   "fingerprint": "b6ff01e6e3305528",
+   "checkedOn": "2026-12-09",
    "adds": [
     {
      "heading": "What the colour-coating line added (commissioned April 2026)",
@@ -33932,11 +33949,11 @@
     }
    ],
    "money": {
-    "heading": "About ₹9,580cr of announced capex left, over 3–4 years, mostly from own cash (about ₹2,900cr in FY27; ₹575cr spent in Q1)",
+    "heading": "About ₹8,864cr of planned capex left, over 2–3 years, mostly from own cash (Q2 FY27 call; ₹1,291cr spent in H1 FY27)",
     "items": [
      {
       "name": "Hot strip mill",
-      "sub": "move from long products into hot-rolled coil, close to 2 million t; a main plank of the ₹42,500cr revenue Vision 2031",
+      "sub": "move from long products into hot-rolled coil, close to 2 million t; a main plank of the ₹42,500cr revenue Vision 2031; the Q2 FY27 call put it at 1.6 million t at Jamuria, by 2028",
       "total": 5400,
       "spent": 169,
       "right": "₹169cr of ₹5,400cr spent",
@@ -33962,7 +33979,7 @@
      },
      {
       "name": "Aluminium foil and flat-rolled, Odisha",
-      "sub": "flat-rolled ₹450cr, foil ₹250cr, mill with caster ₹75cr, battery foil ₹25cr; its most profitable product a tonne (₹53,661 a tonne in Q1); over 60% exported",
+      "sub": "flat-rolled ₹450cr, foil ₹250cr, mill with caster ₹75cr, battery foil ₹25cr; its most profitable product a tonne (₹53,661 a tonne in Q1); over 60% exported; the 60,000 t flat-rolled plant is still planned (Q2 call)",
       "right": "₹681cr of ₹800cr spent (31 Mar 2026)",
       "status": "ramping",
       "projectId": "shyam-metalics-aluminium",
@@ -33997,8 +34014,8 @@
      "milestones": [
       "shyam-metalics-aluminium-m1"
      ],
-     "sub": "Q1 FY27 call: flat-rolled plant on track for Q2. The 31 Oct results release does not mention it; the Q2 call should settle it",
-     "text": "18,000 t of foil added at Sambalpur (total about 42,000 t); 1.5 million t beneficiation plant and an 8.9 MWp solar plant at Jamuria commissioned"
+     "sub": "Q1 FY27 call: flat-rolled plant on track for Q2. The Q2 call (2 Nov) still calls the 60,000 t flat-rolled plant planned; no new date",
+     "text": "18,000 t of foil added at Sambalpur (total about 42,000 t); 1.5 million t beneficiation plant and an 8.9 MWp solar plant at Jamuria commissioned; ₹716cr of capex in the quarter, ₹1,291cr in H1, covered by ₹1,544cr of operating cash"
     },
     {
      "when": "Oct 2026",
@@ -34021,7 +34038,7 @@
       "shyam-metalics-hot-strip-mill-m1",
       "shyam-metalics-stainless-flat-m1"
      ],
-     "sub": "Q1 FY27 call: all projects on track, most commissioning in FY28–FY29. That call also spoke of the SBQ mill at Ramsarup being commissioned \"by end of next year\""
+     "sub": "Q1 FY27 call: all projects on track, most commissioning in FY28–FY29. That call also spoke of the SBQ mill at Ramsarup being commissioned \"by end of next year\". Q2 FY27 call: the 1.6 million t HR mill at Jamuria by 2028; stainless and SBQ by March 2029"
     },
     {
      "when": "FY31",
@@ -34035,7 +34052,7 @@
     "Stainless cost: the May 2026 call gave ₹1,800cr for the Sambalpur expansion (0.5 to 0.6 million t) and downstream lines, to commission by March 2029; the June 2026 investor presentation lists all stainless projects at ₹2,940cr, of which the new downstream lines, with nothing yet spent, are part",
     "Not a project yet: a non-binding MoU with Maharashtra for a 9 million t, ₹50,000cr greenfield steel plant at Chandrapur (filing 2 Oct 2026)"
    ],
-   "source": "Q2 FY27 results press release and board outcome (31 Oct 2026), Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026), June 2026 investor presentation, filings 7 Sep, 2 Oct and 13 Oct 2026 (NSE), and sector note"
+   "source": "Q2 FY27 call (2 Nov 2026), Q2 FY27 results press release and board outcome (31 Oct 2026), Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026), June 2026 investor presentation, filings 7 Sep, 2 Oct and 13 Oct 2026 (NSE), and sector note"
   },
   {
    "company": "Sigachi Industries",

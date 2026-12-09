@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "capacity": [
   {
    "company": "Krishna Defence & Allied Industries",
@@ -158,8 +158,8 @@
    "sector": "Agrochemical & Fertilizers",
    "today": "Integrated complexes at Vadodara (Fertilizer Nagar) and Sikka: two ammonia plants, four sulphuric acid plants, a DAP train of 1,300–1,400 t a day at Sikka, plus caprolactam and melamine; 22.3 lakh t of fertiliser sold in FY26 (includes traded)",
    "utilisation": "Ammonia plants at 100%; fertiliser 'at optimum level', held back at times by sulphur supply (Q4 FY26 call)",
-   "capexStatus": "Converting one Sikka DAP train to APS (within 1–2 months of Aug 2026); a 600 t-a-day phosphoric and 1,800 t-a-day sulphuric acid project at Sikka (board approved 13 Oct 2026; cost to be disclosed at commissioning) and a future complex on Dahej land; costs promised next quarter; no long-term debt",
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note; NSE filing 13 Oct 2026"
+   "capexStatus": "Sikka DAP train converted to make 1,200 t a day of APS (commissioned 23 Oct 2026); a 600 t-a-day phosphoric and 1,800 t-a-day sulphuric acid project at Sikka, about ₹3,000cr, EPC awarded, 30–33 months (Q2 FY27 call); a future complex on Dahej land; no long-term debt",
+   "source": "Q2 FY27 call (Nov 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note; NSE filing 13 Oct 2026"
   },
   {
    "company": "Rallis India",
@@ -173,10 +173,10 @@
    "company": "Dharmaj Crop Guard",
    "sector": "Agrochemical & Fertilizers",
    "today": "A formulation plant and a technicals (active ingredient) plant at Saykha, Gujarat; net block about ₹310cr",
-   "utilisation": "Technicals plant about 65–70% in FY26, aiming for about 75% in FY27",
+   "utilisation": "Technicals plant about 65–70% in FY26, aiming for about 75% in FY27; in FY27 output is being aligned to its own formulations as outside technicals sales fell 20% in H1 (Q2 call)",
    "fullUse": "Technicals plant about ₹400–450cr of outside sales at 80% use (₹250–260cr in FY26); fixed-asset turn about 4x",
    "capexStatus": "About ₹50cr in FY27 for a new herbicide formulation unit (Unit 3, due Q3 FY27) and small Unit 2 additions; a herbicide technicals plant only being considered",
-   "source": "Q4 FY26 call (May 2026), Q2 FY26 call (Nov 2025) and sector note"
+   "source": "Q2 FY27 call (Nov 2026), Q4 FY26 call (May 2026), Q2 FY26 call (Nov 2025) and sector note"
   },
   {
    "company": "Krishana Phoschem",
@@ -1385,10 +1385,10 @@
    "company": "EPack Prefab Techno.",
    "sector": "Construction",
    "today": "Steel buildings 1,58,422 t a year across five plants after Ghiloth started (28 Oct 2026; 1,47,122 t before); insulated sandwich panels about 21.1 lakh m² a year (13.1 lakh before), including 8 lakh m² continuous lines at Mambattu and Ghiloth",
-   "utilisation": "Steel buildings 75%-plus in Q1 FY27, with all four plants near full (83% in Q4 FY26); panel line about 45% (25% in FY26)",
-   "fullUse": "About ₹2,700–2,900cr of peak revenue once today's plants and the three new ones are full (FY26: ₹1,525cr)",
-   "capexStatus": "About ₹150cr in FY27 for three plants: Ghiloth started October 2026 (₹100cr, IPO money); Mambattu fabrication line; 50,000 t Gujarat plant from April 2027. ₹75cr earmarked for a data-centre products unit",
-   "source": "Ghiloth filing (28 Oct 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call and sector note"
+   "utilisation": "Steel buildings 75%-plus in Q1 FY27, with all four plants then near full (83% in Q4 FY26); Mambattu panel line 47–48% in Q2 FY27 (about 35% in Q1 by the Q2 call, 25% in FY26)",
+   "fullUse": "About ₹2,800–3,000cr of peak revenue once today’s plants, Ghiloth and the Gujarat plant are full (Q2 FY27 call; ₹2,700–2,900cr earlier; FY26: ₹1,525cr)",
+   "capexStatus": "About ₹150cr in FY27 for three plants: Ghiloth started October 2026 (₹100cr, IPO money); Mambattu fabrication line; 50,000 t first phase of the Gujarat plant to be commissioned in Q4 FY27. No new capex planned for FY28. ₹75cr earmarked for a data-centre products unit, still under discussion",
+   "source": "Q2 FY27 call (4 Nov 2026), Ghiloth filing (28 Oct 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call and sector note"
   },
   {
    "company": "Interarch Building",
@@ -3212,9 +3212,9 @@
    "company": "Shyam Metalics",
    "sector": "Iron and Steel",
    "today": "16.93 million t a year across the chain (pellets, sponge iron, billets, finished steel, ferro alloys) with 467 MW of captive power; cold rolling 0.4 million t; aluminium foil about 42,000 t a year (18,000 t added at Sambalpur in Q2 FY27); a 1.5 million t beneficiation plant commissioned at Sambalpur in Q2 FY27; Pithampur stainless long products",
-   "utilisation": "No figure given; sold 49.46 lakh t in FY26 and 13.83 lakh t in Q1 FY27",
-   "capexStatus": "Heavy: about ₹9,580cr over 3–4 years (about ₹2,900cr in FY27, ₹575cr spent in Q1), mostly own cash, for hot-rolled coil, stainless flat steel, special bars and aluminium; big plants start FY28–FY29. Plus ₹183.6cr (51% of ₹360cr) to develop the captive Phutamura coal block, mining from July 2027",
-   "source": "Q2 FY27 results press release and board outcome (31 Oct 2026), Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026), June 2026 investor presentation and sector note"
+   "utilisation": "No company-wide figure; sold 49.46 lakh t in FY26, 13.83 lakh t in Q1 FY27 and 15.49 lakh t in Q2 (+26%). Mittal Corp about 85% (Q2 call)",
+   "capexStatus": "Heavy: ₹8,864cr of planned capex left (₹9,921cr spent of ₹18,785cr since listing), over 2–3 years from own cash; ₹1,291cr spent in H1 FY27 (₹716cr in Q2), covered by ₹1,544cr of operating cash. Big plants (1.6 million t HR mill at Jamuria by 2028; stainless and the Kharagpur bar mill by March 2029) start FY28–FY29. Plus ₹183.6cr (51% of ₹360cr) for the Phutamura coal block, mining from July 2027. A non-binding 9 million t Maharashtra plan is 8–10 years out",
+   "source": "Q2 FY27 call (2 Nov 2026), Q2 FY27 results press release and board outcome (31 Oct 2026), Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026), June 2026 investor presentation and sector note"
   },
   {
    "company": "Man Industries (I)",

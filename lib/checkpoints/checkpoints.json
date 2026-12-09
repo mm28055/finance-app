@@ -903,7 +903,13 @@
    "target": 18,
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "pending",
+   "revisions": [
+    {
+     "on": "2026-12-09",
+     "text": "Q2 FY27 call (6 Nov 2026): FY27 growth now guided at single digits, so H2 is no longer expected to approach 18–20%"
+    }
+   ]
   },
   {
    "id": "dharmaj-crop-guard-q4fy27-1",
@@ -915,7 +921,13 @@
    "target": 18,
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "pending",
+   "revisions": [
+    {
+     "on": "2026-12-09",
+     "text": "Cut FY27 revenue guide from 18–20% growth to single digits in the Q2 FY27 call (6 Nov 2026), citing the weakest monsoon since 2015 and weak technicals demand"
+    }
+   ]
   },
   {
    "id": "dharmaj-crop-guard-q3fy27-2",
@@ -6603,7 +6615,11 @@
    "text": "Margin back to 10.5% from Q2 FY27 as guided",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "partly",
+   "actual": "Q2 FY27 margin 10.1% (Screener: ₹51cr on ₹501cr), up from 9.4% in Q1 but short of 10.5%",
+   "resolvedOn": "2026-12-09",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "epack-prefab-techno-q4fy27-1",
@@ -25092,8 +25108,12 @@
    "text": "Converted Sikka line commissioned",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
-   "project": "gsfc-sikka-aps"
+   "status": "met",
+   "project": "gsfc-sikka-aps",
+   "actual": "Q2 FY27 call (4 Nov 2026): the converted Sikka C-train, making 1,200 t a day of APS instead of DAP, was commissioned on 23 Oct 2026",
+   "resolvedOn": "2026-12-09",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "dharmaj-crop-guard-herbicide-unit-m1",
@@ -28000,14 +28020,18 @@
    "text": "Gujarat plant starts production",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
+   "status": "missed",
    "project": "epack-prefab-techno-gujarat-peb",
    "revisions": [
     {
      "on": "2026-10-30",
      "text": "Q1 FY27 call (Aug 2026): commissioning in Q4 FY27 and production from April 2027"
     }
-   ]
+   ],
+   "actual": "Q2 call (4 Nov 2026): the Gujarat plant is to be commissioned in Q4 FY27, not in Q3",
+   "resolvedOn": "2026-12-09",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "epack-prefab-techno-datacentre-unit-m1",
@@ -28016,8 +28040,12 @@
    "text": "Location and total investment announced",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
-   "project": "epack-prefab-techno-datacentre-unit"
+   "status": "missed",
+   "project": "epack-prefab-techno-datacentre-unit",
+   "actual": "Q2 call (4 Nov 2026): still under discussion with one large customer; no location or investment announced",
+   "resolvedOn": "2026-12-09",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "interarch-building-ap-heavy-m1",
@@ -31351,14 +31379,18 @@
    "text": "Aluminium flat-rolled plant commissioned",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
+   "status": "missed",
    "project": "shyam-metalics-aluminium",
    "revisions": [
     {
      "on": "2026-11-07",
      "text": "Q2 FY27 results release (31 Oct 2026) reports 18,000 TPA of foil added (total about 42,000 TPA) but does not say the flat-rolled plant was commissioned; judge on the Q2 FY27 call"
     }
-   ]
+   ],
+   "actual": "Q2 FY27 call (2 Nov 2026): 18,000 t of foil commissioned in July, but the 60,000 t flat-rolled plant is still described as planned",
+   "resolvedOn": "2026-12-09",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "sambhv-steel-tubes-kesda-m1",
@@ -43083,6 +43115,46 @@
    "createdOn": "2026-12-07",
    "status": "pending",
    "project": "abs-marine-services-more-vessels"
+  },
+  {
+   "createdOn": "2026-12-09",
+   "status": "pending",
+   "id": "epack-prefab-techno-q3fy27-1",
+   "company": "EPack Prefab Techno.",
+   "sector": "Construction",
+   "text": "Working capital back towards 40–55 days and operating cash positive in Q3 FY27, as letter-of-credit receivables are collected (Q2 call promise)",
+   "due": "Q3 FY27"
+  },
+  {
+   "createdOn": "2026-12-09",
+   "status": "pending",
+   "id": "dharmaj-crop-guard-q4fy27-3",
+   "company": "Dharmaj Crop Guard",
+   "sector": "Agrochemical & Fertilizers",
+   "text": "FY27 revenue growth in single digits (above zero) as guided in the Q2 call",
+   "metric": "fyRevenueGrowth",
+   "op": ">",
+   "target": 0,
+   "due": "Q4 FY27"
+  },
+  {
+   "createdOn": "2026-12-09",
+   "status": "pending",
+   "id": "zydus-lifesciences-q4fy27-2",
+   "company": "Zydus Lifesciences",
+   "sector": "Pharma",
+   "text": "FY27 operating margin of 24% or more as guided (kept on the Q2 call), despite Saroglitazar launch spending",
+   "due": "Q4 FY27"
+  },
+  {
+   "createdOn": "2026-12-09",
+   "status": "pending",
+   "id": "gsfc-sikka-acid-m1",
+   "company": "GSFC",
+   "sector": "Agrochemical & Fertilizers",
+   "text": "Sikka phosphoric and sulphuric acid plants complete, 30–33 months after the EPC award (Q2 FY27 call)",
+   "due": "Q2 FY30",
+   "project": "gsfc-sikka-acid"
   }
  ]
 }
