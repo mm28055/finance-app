@@ -225,7 +225,7 @@ export const industrialsProcess: SectorOverview = {
             { key: 'price', label: 'Pricing power', description: 'A = raised prices this year without losing customers; D = prices falling.' },
         ],
         rows: [
-            { company: 'Inox India', trend: 'widening', trendNote: 'Space, semiconductor and LNG orders; a new port plant from January.',
+            { company: 'Inox India', trend: 'widening', trendNote: 'Record ₹2,268cr order book (about ₹1,100cr space); Q2 revenue +27%; Kandla port plant now by March 2027.',
                 grades: { after: { grade: 'B', note: 'Tanks last decades; customers return' }, qual: { grade: 'A', note: 'One of two suppliers worldwide of the largest tanks' }, price: { grade: 'B', note: 'Global gas and space customers' }, pass: { grade: 'A', note: 'Raw-material formula with a ±3% band' }, tech: { grade: 'A', note: 'Own cryogenic engineering' } } },
             { company: 'GMM Pfaudler', trend: 'stable', trendNote: 'Record order book on pharma; chemicals and Europe weak.',
                 grades: { qual: { grade: 'B', note: 'Global brand in glass-lined equipment' }, tech: { grade: 'A', note: 'Owns Pfaudler glass formulations' }, after: { grade: 'B', note: 'Services, mixing and filtration' }, pass: { grade: 'B', note: 'Standard reactors face price pressure' }, price: { grade: 'B', note: 'About half the Indian market' } } },
@@ -450,7 +450,7 @@ export const industrialsProcess: SectorOverview = {
                     badgeColumn: 3,
                     columns: ['Company', 'Guidance now', 'Capex', 'Track record'],
                     rows: [
-                        ['Inox India', 'FY27 growth 18–20%; ₹450–500cr of orders a quarter; margin 21–24% (own basis)', 'Kandla from Dec 2026–Jan 2027; cost not disclosed', '**Mixed**: orders beat; revenue +8% missed; ISRO and Highview slipped'],
+                        ['Inox India', 'Growth 18–20% “minimum”; margin 21–24% (own basis; H1 22.3%)', 'Kandla construction to finish by about March 2027 (was Dec 2026–Jan 2027); cost not disclosed', '**On track** (Q2): revenue +27%, H1 +18%; order book ₹2,268cr; margin dipped to 19% (Screener)'],
                         ['GMM Pfaudler', 'No numbers; 15% margin an aim with no date', 'Below depreciation; acquisitions “largely behind us”', '**Missed**: margin 10.1% against 12.7% a year ago; tax fix pushed out'],
                         ['The Anup Enginee', 'Revenue +5–10%; margin about 15%; orders ₹200–250cr a quarter', '₹40–50cr a year (CARE)', '**Cautious**: record intake and net cash; Q1 revenue −29%'],
                         ['Kilburn Engg.', 'Revenue about ₹700cr (was ₹750–800cr); margin 20% (was 22–23%)', 'About ₹40cr; plants due end-October', '**Walked back**: guidance cut; orders ₹190cr against ₹450–500cr promised'],
@@ -521,8 +521,8 @@ export const industrialsProcess: SectorOverview = {
         {
             company: 'Inox India', rank: 1, stance: 'PRICED', segment: PLANT,
             what: "Cryogenic tanks, trailers, cylinders and systems for industrial gases, LNG, space launch and big-science projects, plus beverage kegs; 58% of Q1 revenue was exported.",
-            view: "**The deepest technology here, at a full price.** It holds 70–75% of Indian cryogenic tanks, a record ₹1,686cr order book and over ₹1,000cr of US space orders, and a pass-through formula held margins at 20–22%. But Q1 grew 8% against 18–20% guidance, operating cash has sat near ₹120cr for three years as project work builds up, and a US non-compete runs to November 2028. The price needs about {need:Inox India|30}% a year against my ~22%.",
-            watch: 'H1 FY27 revenue growth back near 15–20%; Kandla starting on time; operating cash above ₹200cr in FY27.',
+            view: "**The deepest technology here, at a full price.** It holds 70–75% of Indian cryogenic tanks and a pass-through formula held margins at 20–22%. On the Q2 call (4 Nov 2026) revenue rose 27% after Q1's 8%, taking H1 growth to about 18%, back in its 18–20% range, and the order book reached a record ₹2,268cr (72% export, about ₹1,100cr for space, including a large order for propellant subcoolers from a US space company); a three-year keg supply deal with a global brewer was signed. But the Q2 margin slipped to about 19% (Screener) on freight and keener pricing for standard tanks, which management calls temporary, operating cash has sat near ₹120cr for three years as project work builds up, the Kandla port plant slipped to about March 2027, and a US non-compete runs to November 2028. The price needs about {need:Inox India|30}% a year against my ~22%.",
+            watch: 'The margin back at 21–22% in H2; Kandla finished by March 2027; operating cash above ₹200cr in FY27; the US space orders shipping on time.',
         },
         {
             company: 'GMM Pfaudler', rank: 2, stance: 'CYCLICAL', segment: GLASS,
