@@ -43220,6 +43220,84 @@
    "text": "The Saudi cranes moved out of FY27 delivered and earning in FY28",
    "due": "Q4 FY28",
    "project": "sanghvi-movers-fy27-cranes"
+  },
+  {
+   "id": "arvind-q4fy27-1",
+   "company": "Arvind",
+   "sector": "Textile",
+   "text": "Garment revenue growing about 15% in H2 FY27 as new capacity and a richer product mix come in, as guided on the Q2 FY27 call (Q2 FY27: +9%)",
+   "due": "Q4 FY27",
+   "ifMet": "Stays follow; candidate for own if the price also fits",
+   "ifMissed": "Drop to wait",
+   "createdOn": "2026-12-07",
+   "status": "pending"
+  },
+  {
+   "id": "arvind-q3fy27-1",
+   "company": "Arvind",
+   "sector": "Textile",
+   "text": "Advanced materials growing 18% or more in Q3 FY27, as guided on the Q2 FY27 call (Q2 FY27 India business +23%)",
+   "due": "Q3 FY27",
+   "ifMet": "Stays follow",
+   "ifMissed": "Stays follow; re-check the defence and industrial order flow",
+   "createdOn": "2026-12-07",
+   "status": "pending"
+  },
+  {
+   "id": "arvind-q1fy28-1",
+   "company": "Arvind",
+   "sector": "Textile",
+   "text": "The roughly ₹1,000cr Dalco-GFT acquisition loan repaid by May 2027, with term loans back to about ₹350–400cr (Q2 FY27 call; net debt ₹2,063cr in September 2026)",
+   "due": "Q1 FY28",
+   "ifMet": "Stays follow",
+   "ifMissed": "Drop to wait",
+   "createdOn": "2026-12-07",
+   "status": "pending",
+   "project": "arvind-dalco-gft"
+  },
+  {
+   "id": "arvind-varanasi-garments-m1",
+   "company": "Arvind",
+   "sector": "Textile",
+   "text": "Varanasi phase 1 ramped up within 6–8 months of its Q2 FY27 start, towards about ₹250cr of yearly sales",
+   "due": "Q1 FY28",
+   "createdOn": "2026-12-07",
+   "status": "pending",
+   "project": "arvind-varanasi-garments"
+  },
+  {
+   "id": "kitex-garments-q4fy27-1",
+   "company": "Kitex Garments",
+   "sector": "Textile",
+   "text": "FY27 revenue back to the FY25 level (₹983cr), as the FY26 annual report expects export orders to return (FY26: ₹667cr, so about +47%)",
+   "metric": "fyRevenueGrowth",
+   "op": ">=",
+   "target": 47,
+   "due": "Q4 FY27",
+   "ifMet": "Re-check: could move from avoid to pass if debt and dilution are also clear",
+   "ifMissed": "Stays avoid",
+   "createdOn": "2026-12-07",
+   "status": "pending"
+  },
+  {
+   "id": "kitex-garments-sitarampur-m1",
+   "company": "Kitex Garments",
+   "sector": "Textile",
+   "text": "Construction of the Sitarampur plant started in H2 FY27, as the FY26 annual report says",
+   "due": "Q4 FY27",
+   "createdOn": "2026-12-07",
+   "status": "pending",
+   "project": "kitex-garments-sitarampur"
+  },
+  {
+   "id": "kitex-garments-warangal-m1",
+   "company": "Kitex Garments",
+   "sector": "Textile",
+   "text": "Warangal fully implemented in FY28, with lines added in FY27 (FY26 annual report)",
+   "due": "Q4 FY28",
+   "createdOn": "2026-12-07",
+   "status": "pending",
+   "project": "kitex-garments-warangal"
   }
  ]
 }

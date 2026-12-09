@@ -39934,6 +39934,92 @@
     "https://nsearchives.nseindia.in/corporate/ABSMARINE_24112026131537_IntimationforTranscriptoftheMeeting.pdf"
    ],
    "updatedOn": "2026-12-07"
+  },
+  {
+   "company": "Arvind",
+   "sector": "Textile",
+   "style": "Promoter-run",
+   "styleNote": "Run by the Lalbhai family, which founded Arvind in 1931: Sanjay Lalbhai is Chairman and Managing Director, and his sons Punit and Kulin are Vice Chairmen, Punit over the manufacturing businesses (textiles, advanced materials, water) that make up this company. Finance is led by long-serving professionals. Promoters hold 38.1% (September 2026).",
+   "people": [
+    {
+     "name": "Sanjay S. Lalbhai",
+     "role": "Chairman & Managing Director",
+     "family": true,
+     "relation": "Promoter",
+     "bio": "Sanjay Lalbhai heads the Lalbhai group and is both Chairman and Managing Director of Arvind (FY26 corporate governance report). He signs the FY26 directors' report. His FY26 pay was 188 times the median employee's, the highest of the directors (FY26 annual report)."
+    },
+    {
+     "name": "Punit Lalbhai",
+     "role": "Vice Chairman (Executive Director)",
+     "since": "On the board since 26 July 2012",
+     "family": true,
+     "relation": "Son of the Chairman; brother of Kulin Lalbhai",
+     "stake": "3,714 shares in his own name (FY26 AGM notice)",
+     "bio": "Punit Lalbhai (born 1982) holds a B.Sc. in conservation biology from the University of California, an MES in environmental science from Yale and an MBA from INSEAD. He looks after the group's manufacturing businesses (textiles, advanced materials and environmental solutions), drives product innovation and sustainability, and leads the earnings calls. He sits on the boards of the advanced-materials and composites subsidiaries and of The Anup Engineering (FY26 AGM notice)."
+    },
+    {
+     "name": "Kulin Lalbhai",
+     "role": "Vice Chairman (Executive Director)",
+     "since": "On the board since 26 July 2012",
+     "family": true,
+     "relation": "Son of the Chairman; brother of Punit Lalbhai",
+     "bio": "Kulin Lalbhai (born 1985) holds a B.Sc. in electrical engineering from Stanford and an MBA from Harvard Business School. He drives the group's consumer businesses and digital initiatives and its corporate affairs, and sits on the boards of Arvind Fashions, Arvind SmartSpaces, Zydus Wellness and The Anup Engineering (FY26 AGM notice)."
+    },
+    {
+     "name": "Jayesh Shah",
+     "role": "Whole-Time Director & Group Chief Financial Officer",
+     "family": false,
+     "bio": "Jayesh Shah is the group's finance head and a whole-time director, and attends the earnings calls (Q1 and Q2 FY27). The FY26 annual report gives his pay at 79 times the median employee's; it does not give his earlier career."
+    },
+    {
+     "name": "Nigam Shah",
+     "role": "Executive Director & Chief Financial Officer",
+     "since": "Whole-time director from 3 April 2026, for five years",
+     "family": false,
+     "bio": "Nigam Shah was appointed a whole-time director designated Executive Director from 3 April 2026 (FY26 directors' report) and is the company's CFO; on the Q2 FY27 call he set out the debt plan (term loans of ₹350–400cr, net working capital within 60 days, the Dalco-GFT loan repaid by May 2027)."
+    }
+   ],
+   "changes": "Susheel Kaul ceased to be Managing Director & President (Textiles) at the close of 9 March 2026; Nigam Shah became Executive Director and Pritesh Shah Company Secretary from 3 April 2026 (FY26 directors' report).",
+   "sources": [
+    "https://nsearchives.nseindia.com/annual_reports/AR_30677_ARVIND_2025_2026_A_24686383_26082026183424.pdf",
+    "https://www.arvind.com/sites/default/files/quatery_reports/Concall%20Transcript%20for%20Q2_2.pdf",
+    "https://www.arvind.com/sites/default/files/quatery_reports/Arvind-Earnings-Aug13-2026.pdf"
+   ],
+   "updatedOn": "2026-12-07"
+  },
+  {
+   "company": "Kitex Garments",
+   "sector": "Textile",
+   "style": "Promoter-run",
+   "styleNote": "Founded in 1992 by Sabu M. Jacob, son of the group's founder M.C. Jacob, who is Chairman and Managing Director and also Managing Director of the Telangana subsidiary Kitex Apparel Parks. His family's private Kitex Childrenswear (99.99% held by him and relatives) owns 30% of that subsidiary and trades with the company. Promoters hold 56.7%.",
+   "people": [
+    {
+     "name": "Sabu M. Jacob",
+     "role": "Chairman & Managing Director",
+     "since": "Promoter director since 16 August 1993; re-appointed for 2020–2025 and again from August 2025",
+     "family": true,
+     "relation": "Promoter; son of founder M.C. Jacob",
+     "stake": "6.82 crore shares in his own name (about 34%), plus the promoter group's other holdings (FY26 annual report)",
+     "bio": "Sabu M. Jacob started Kitex Garments in 1992, building on the Kitex group his father began with an aluminium unit at Kizhakkambalam, Kerala, in 1968 (FY26 annual report). He is also Managing Director of Kitex Apparel Parks, which is building the ₹3,550cr Telangana project, and holds 9.47 lakh of the 9.50 lakh shares of Kitex Childrenswear, the promoter company that owns 30% of that subsidiary (FY26 AGM notice)."
+    },
+    {
+     "name": "Sindhu Chandrasekharan",
+     "role": "Whole-Time Director (Executive Director)",
+     "family": false,
+     "bio": "Sindhu Chandrasekharan is an executive director of Kitex Garments and also a director of Kitex Apparel Parks; she holds a few shares in Kitex Childrenswear (FY26 AGM notice). The annual report does not give her earlier career."
+    },
+    {
+     "name": "Boby Michael",
+     "role": "Chief Financial Officer",
+     "family": false,
+     "bio": "Boby Michael is the company's Chief Financial Officer (FY26 annual report); no further background is published."
+    }
+   ],
+   "changes": "No change in executive directors or CFO reported in FY26.",
+   "sources": [
+    "https://nsearchives.nseindia.com/annual_reports/AR_31278_KITEX_2025_2026_A_4747790_03092026184139.pdf"
+   ],
+   "updatedOn": "2026-12-07"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25T13:26:34.220Z",
+ "updated": "2026-12-07T13:31:56.365Z",
  "reports": [
   {
    "company": "Aartech Solonics",
@@ -649,6 +649,24 @@
     "The auditor flagged that the accounting software's audit trail was not enabled at the database level."
    ],
    "researchedOn": "2026-09-27"
+  },
+  {
+   "company": "Arvind",
+   "sector": "Textile",
+   "year": "FY26",
+   "url": "https://nsearchives.nseindia.com/annual_reports/AR_30677_ARVIND_2025_2026_A_24686383_26082026183424.pdf",
+   "auditor": "The auditor gave an unmodified opinion on the standalone accounts and reported no key audit matters for FY26.",
+   "relatedParties": "Dealings with Lalbhai group companies, including Arvind Fashions and Arvind SmartSpaces, were at arm's length. Director pay was high compared to the median employee. Sanjay Lalbhai was paid 188 times the median, Punit and Kulin Lalbhai 149 times each, and Jayesh Shah 79 times. Susheel Kaul, who left in March 2026, was paid 227 times.",
+   "contingent": "Contingent liabilities include ₹11.06 crore for labour cases and disputed indirect taxes of ₹4.77 crore for excise and customs, ₹5.24 crore for GST, and ₹1.8–2.0 crore for others. Income tax demands of ₹5.75 crore are offset against a ₹27.06 crore MAT credit written off under the new tax regime. Capital commitments increased to ₹147.93 crore from ₹104.71 crore.",
+   "outlook": "Management noted that the Middle East conflict has raised input costs, disrupted supply chains, and impacted currency. In May 2026, Arvind agreed to buy about 61% of US-based Dalco GFT. Dalco has about US$100 million in revenue, 17% EBITDA margins, and 40% ROCE. This deal is expected to boost margins and EPS from year one.",
+   "other": "Consolidated revenue for FY26 was ₹9,303 crore. The company declared a final dividend of ₹4.50 per share, totaling about ₹118 crore. After the financial year ended, Nigam Shah became Executive Director and Pritesh Shah became Company Secretary on 3 April 2026.",
+   "flags": [
+    "Susheel Kaul resigned as Managing Director & President (Textiles) just before the financial year ended on 9 March 2026.",
+    "Director compensation is very high, ranging from 79 to 227 times the pay of the median employee.",
+    "The Middle East conflict has negatively impacted input costs and disrupted supply chains.",
+    "Capital commitments jumped to ₹147.93 crore compared to ₹104.71 crore the previous year."
+   ],
+   "researchedOn": "2026-12-07"
   },
   {
    "company": "Arvind SmartSpaces",
@@ -3816,6 +3834,23 @@
     "Promoter shareholding is relatively low at 38.81% and is drifting down slightly due to ESOP dilution."
    ],
    "researchedOn": "2026-09-27"
+  },
+  {
+   "company": "Kitex Garments",
+   "sector": "Textile",
+   "year": "FY26",
+   "url": "https://nsearchives.nseindia.com/annual_reports/AR_31278_KITEX_2025_2026_A_4747790_03092026184139.pdf",
+   "auditor": "The auditor gave a qualified opinion regarding a ₹27.76 crore investment in associate Kitex USA LLC. The associate has continuous losses and a fully eroded net worth. Management claims the value is recoverable based on cash flows but gave the auditor no corroborating evidence. Additionally, inventory valuation of ₹130.47 crore, representing 9% of assets and valued manually, was named a key audit matter.",
+   "relatedParties": "Subsidiary Kitex Apparel Parks (KAPL) is 70% owned by the company and 30% by Kitex Childrenswear. Kitex Childrenswear is 99.99% owned by promoter Sabu M. Jacob and relatives. Shareholders were asked to approve dealings up to ₹1,992 crore with KAPL for investments, loans, guarantees, sales, and purchases. Proposed dealings with Kitex Childrenswear totaled up to ₹248 crore. Kitex Childrenswear's textile division is also being merged into the company.",
+   "contingent": "The company guarantees a ₹2,023 crore consortium bank loan for KAPL, led by Axis Bank alongside five other banks. KAPL had borrowed about ₹990.6 crore against this facility by March 2026. The company also holds loans of ₹199.45 crore and investments of ₹574.34 crore in its subsidiaries.",
+   "outlook": "Management expects a bounce-back in FY27, with export orders returning to FY25 levels as US tariffs normalise and EU and UK trade agreements begin. The Warangal plant started production in August 2025 with a 160 million piece annual capacity, targeting full implementation by FY28. Sitarampur construction starts in the second half of FY27 for commissioning in FY29. Total project costs are ₹3,550 crore, funded 70:30 by debt and equity. The group targets ₹7,000 crore in turnover once Sitarampur is full.",
+   "other": "Consolidated revenue fell to ₹666.95 crore in FY26 from ₹982.80 crore. The company posted a consolidated net loss of ₹13.21 crore, down from a profit of ₹135.75 crore last year, while standalone profit dropped 63% to ₹56.90 crore. Exports make up about 90% of revenue. Shareholders were asked to approve raising up to ₹3,000 crore in new shares. Additionally, KAPL holds a ₹463 crore capital subsidy as a deferred grant. The company declared a dividend of ₹0.50 per share.",
+   "flags": [
+    "The auditor issued a qualified opinion over the investment in associate Kitex USA LLC due to continuous losses and eroded net worth.",
+    "Shareholders were asked to approve a massive share issue of up to ₹3,000 crore, which roughly equals the company's entire market value.",
+    "There are large proposed related-party dealings with promoter-owned Kitex Childrenswear, which owns a 30% stake in the company's main growth subsidiary."
+   ],
+   "researchedOn": "2026-12-07"
   },
   {
    "company": "KNR Constructions",

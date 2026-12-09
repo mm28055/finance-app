@@ -49016,6 +49016,145 @@
     "₹193cr went into the fleet in H1 FY27, about ₹760cr from FY25 to H1 FY27"
    ],
    "source": "H1 FY27 call (18 Nov 2026), H2 FY26 call (3 Jun 2026), H1 FY27 presentation, FY26 annual report, ONGC award for Emerald (NSE, 26 Nov 2026)"
+  },
+  {
+   "company": "Arvind",
+   "fingerprint": "0e379624b361be98",
+   "checkedOn": "2026-12-07",
+   "money": {
+    "heading": "Money",
+    "items": [
+     {
+      "name": "FY27 growth capex (India)",
+      "sub": "About ₹200cr advanced materials, ₹120–150cr garments, the rest fabric and upkeep; Dalco-GFT has its own programme",
+      "total": 500,
+      "spent": 372,
+      "right": "₹372cr of more than ₹500cr in H1 FY27",
+      "status": "building",
+      "projectId": "arvind-fy27-capex"
+     },
+     {
+      "name": "Varanasi garment plant, phase 1",
+      "sub": "Essentials and knits; about ₹250cr of yearly sales when full; double-digit margin and 20%-plus return on capital expected",
+      "total": 75,
+      "right": "about ₹75cr including land",
+      "status": "ramping",
+      "projectId": "arvind-varanasi-garments"
+     },
+     {
+      "name": "Dalco-GFT acquisition (US)",
+      "sub": "About 61% bought; ₹416cr option liability for the founders' remaining 39%; loan to be repaid by May 2027",
+      "right": "about $110 million (about ₹1,000cr) borrowed",
+      "status": "started",
+      "projectId": "arvind-dalco-gft"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "May 2026",
+     "tone": "done",
+     "text": "Dalco-GFT consolidated from 6 May",
+     "sub": "₹256cr of revenue in Q2 FY27, its first full quarter"
+    },
+    {
+     "when": "Q2 FY27",
+     "tone": "done",
+     "text": "Varanasi phase 1 and a fourth needle-felt line (about ₹70cr a year of sales) start; ₹372cr of capex spent in H1",
+     "sub": "The needle-felt line came a quarter and a half late"
+    },
+    {
+     "when": "Q3 FY27",
+     "tone": "next",
+     "text": "First denim deliveries from Egypt"
+    },
+    {
+     "when": "Q1 FY28",
+     "tone": "next",
+     "milestones": [
+      "arvind-varanasi-garments-m1",
+      "arvind-q1fy28-1"
+     ]
+    },
+    {
+     "when": "Not yet announced",
+     "tone": "maybe",
+     "text": "A much larger garment expansion (a '25% growth model') being drawn up"
+    }
+   ],
+   "notes": [
+    "In-house capacity: denim about 70 million metres a year (close to full) and woven about 140–150 million metres a year (fully used only in October–March); partner mills cover peaks",
+    "Garments: about 11 million pieces a quarter in India, plus contract sewing in Bangladesh; Varanasi adds about 25 million small essentials pieces over both phases, not counted in that figure",
+    "About 10% more fabric capacity is coming from small upgrades (faster looms, a machine here and there); corduroy capacity doubled and flannel added",
+    "Advanced materials India: human protection and composites close to full; carbon weaving and pultrusion added for drones, aerospace, defence and vehicles, a few tens of crores of sales in the next couple of years",
+    "Management rule of thumb: a year's capex earns about 2.5–3 times its cost in sales once used, half of that in the first year"
+   ],
+   "source": "Q2 FY27 call (28 Oct 2026) and presentation; Q1 FY27 call (13 Aug 2026); FY26 annual report"
+  },
+  {
+   "company": "Kitex Garments",
+   "fingerprint": "281a928c7f488c1c",
+   "checkedOn": "2026-12-07",
+   "money": {
+    "heading": "Money",
+    "items": [
+     {
+      "name": "Warangal plant (Kitex Apparel Parks)",
+      "sub": "About 160 million pieces a year installed; 70% owned by Kitex, 30% by the promoters' Kitex Childrenswear",
+      "total": 2000,
+      "spent": 1800,
+      "right": "₹1,800cr of ₹2,000cr (March 2026)",
+      "status": "ramping",
+      "projectId": "kitex-garments-warangal"
+     },
+     {
+      "name": "Sitarampur plant (Hyderabad), phase II",
+      "sub": "The rest of the ₹3,550cr project; deferred in FY26",
+      "total": 1550,
+      "right": "about ₹1,550cr (₹3,550cr less Warangal's ₹2,000cr)",
+      "status": "planned",
+      "projectId": "kitex-garments-sitarampur"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "Q2 FY26",
+     "tone": "done",
+     "text": "Warangal starts production (August 2025; operational 15 September 2025)"
+    },
+    {
+     "when": "FY27",
+     "tone": "next",
+     "text": "More production lines added at Warangal"
+    },
+    {
+     "when": "Q4 FY27",
+     "tone": "next",
+     "milestones": [
+      "kitex-garments-sitarampur-m1"
+     ]
+    },
+    {
+     "when": "Q4 FY28",
+     "tone": "later",
+     "milestones": [
+      "kitex-garments-warangal-m1"
+     ]
+    },
+    {
+     "when": "FY29",
+     "tone": "later",
+     "text": "Sitarampur to be commissioned, 18–24 months after construction starts"
+    }
+   ],
+   "notes": [
+    "Kerala (Kizhakkambalam): about 4.32 lakh garments a day and about 50 tonnes a day of fabric processing",
+    "Utilisation is not disclosed; the FY26 annual report says Warangal's use should improve from FY27",
+    "The ₹3,550cr project is funded 70:30 by debt and equity: an Axis Bank-led consortium loan of ₹2,023cr guaranteed by Kitex, and equity shared 70:30 by Kitex and Kitex Childrenswear",
+    "Management targets ₹7,000cr of group turnover once Sitarampur is also fully used (FY26 sales: ₹667cr)"
+   ],
+   "source": "FY26 annual report (directors' report, MD&A and notes)"
   }
  ]
 }

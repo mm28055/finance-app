@@ -16755,6 +16755,70 @@
    "source": "Board approval filed 2 Nov 2026 and Q2 FY27 call (3 Nov 2026): completion within the next 30 months",
    "updatedOn": "2026-12-09",
    "capacityAdd": "+5 GWh of LFP cells a year and +5 GWh of packs (4 → 9 GWh)"
+  },
+  {
+   "id": "arvind-varanasi-garments",
+   "company": "Arvind",
+   "sector": "Textile",
+   "name": "Varanasi greenfield garment plant",
+   "what": "A new garment plant at Varanasi making essentials and knitted basics, its most profitable garment segment; phase 1 commissioned in Q2 FY27, adding about 25 million small pieces a year across both phases",
+   "cost": "About ₹75cr for phase 1, including land",
+   "expectedStart": "Q2 FY27 (phase 1)",
+   "adds": "About ₹250cr of yearly revenue from phase 1 when full; management expects a double-digit EBITDA margin and 20%-plus return on capital once scaled up, after a 6–8 month ramp-up",
+   "status": "ramping",
+   "source": "Q2 FY27 call (28 Oct 2026) and presentation",
+   "updatedOn": "2026-12-07"
+  },
+  {
+   "id": "arvind-fy27-capex",
+   "company": "Arvind",
+   "sector": "Textile",
+   "name": "FY27 growth capex programme",
+   "what": "Rolling capex across businesses: advanced-materials lines (a fourth needle-felt non-woven line started in Q2 FY27 after a delay of about a quarter and a half; carbon weaving and pultrusion), garment brownfield lines, denim and woven upgrades (about 10% more fabric capacity; corduroy capacity doubled, flannel added)",
+   "cost": "More than ₹500cr in FY27 in India (₹372cr spent in H1): about ₹200cr advanced materials, ₹120–150cr garments, the rest fabric and upkeep",
+   "adds": "Management: about 2.5–3 times the spend in yearly sales once used (half of that in the first year); the needle-felt line alone about ₹70cr a year",
+   "status": "building",
+   "source": "Q2 FY27 call (28 Oct 2026) and presentation",
+   "updatedOn": "2026-12-07"
+  },
+  {
+   "id": "arvind-dalco-gft",
+   "company": "Arvind",
+   "sector": "Textile",
+   "name": "Dalco-GFT acquisition (US technical fabrics)",
+   "what": "Bought control of Dalco-GFT, a US maker of synthetic technical fabrics, consolidated from 6 May 2026; its founders keep 39%, with an option for Arvind to buy it",
+   "cost": "About $110 million of loans ($60 million in India, $50 million at Dalco US; about ₹1,000cr), to be repaid by May 2027; an option liability of ₹416cr for the remaining 39%",
+   "expectedStart": "May 2026",
+   "adds": "₹256cr of revenue in Q2 FY27, its first full quarter (a 16.3% EBITDA margin in the full Q1 quarter); management expects about 9–10% growth a year",
+   "status": "started",
+   "source": "Q1 FY27 call (13 Aug 2026); Q2 FY27 call and presentation (28 Oct 2026)",
+   "updatedOn": "2026-12-07"
+  },
+  {
+   "id": "kitex-garments-warangal",
+   "company": "Kitex Garments",
+   "sector": "Textile",
+   "name": "Warangal integrated garment plant (Kitex Apparel Parks)",
+   "what": "A yarn-to-garment plant for children's wear at the Kakatiya Mega Textile Park, Warangal, Telangana, owned 70:30 by Kitex and the promoters' Kitex Childrenswear; installed capacity about 160 million pieces a year; more lines being added in FY27",
+   "cost": "₹2,000cr planned, ₹1,800cr spent (March 2026); part of a ₹3,550cr two-site project funded 70:30 by debt (Axis Bank-led consortium, ₹2,023cr sanctioned, guaranteed by Kitex) and equity; ₹463cr of capital subsidy booked as a deferred grant",
+   "expectedStart": "August–September 2025",
+   "adds": "Fully implemented in FY28, management says; the group targets ₹7,000cr of turnover once Sitarampur is also full",
+   "status": "ramping",
+   "source": "FY26 annual report (directors' report, MD&A, notes)",
+   "updatedOn": "2026-12-07"
+  },
+  {
+   "id": "kitex-garments-sitarampur",
+   "company": "Kitex Garments",
+   "sector": "Textile",
+   "name": "Sitarampur (Hyderabad) garment plant, phase II",
+   "what": "The second Telangana site, at Sitarampur Industrial Park near Hyderabad; deferred in FY26 because of geopolitical unrest and to settle Warangal first",
+   "cost": "The rest of the ₹3,550cr project (about ₹1,550cr), on the same 70:30 debt-equity plan; shareholders have approved raising up to ₹3,000cr in new shares",
+   "expectedStart": "Construction from H2 FY27 over 18–24 months; commissioning in FY29",
+   "adds": "With Warangal, the basis for the ₹7,000cr turnover target",
+   "status": "planned",
+   "source": "FY26 annual report (MD&A and AGM notice)",
+   "updatedOn": "2026-12-07"
   }
  ]
 }
