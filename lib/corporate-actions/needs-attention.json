@@ -10818,5 +10818,33 @@
     "subject": "Checkpoint missed: subros-q2fy27-1",
     "why": "Customers compensate the wage rises: operating margin back above 9.5% — actual 7.0% (missed).  Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-12-09"
+  },
+  {
+    "company": "HEG",
+    "sector": "Elect and Refrac",
+    "exDate": "07-Sep-2026",
+    "subject": "Demerger",
+    "why": "Possible spun-off company now listed — consider adding it (not added automatically)",
+    "candidate": {
+      "symbol": "HEGRAPHITE",
+      "name": "HEG Limited",
+      "isin": "INE0Y9J01020",
+      "listedOn": "2026-11-27"
+    },
+    "addedOn": "2026-12-10"
+  },
+  {
+    "company": "Suraksha Diagnostic",
+    "sector": "Healthcare Diagnostic",
+    "subject": "Call drift: wait → Fits",
+    "why": "Call is wait; the price check has moved from stretched to fits since the note. Revisit the call.",
+    "addedOn": "2026-12-10"
+  },
+  {
+    "company": "Gandhar Oil Refinery (India)",
+    "sector": "Oil",
+    "subject": "Call drift: wait → Fits",
+    "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
+    "addedOn": "2026-12-10"
   }
 ]
