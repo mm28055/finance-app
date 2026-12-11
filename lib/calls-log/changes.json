@@ -1,6 +1,24 @@
 {
  "changes": [
   {
+   "date": "2026-12-11",
+   "company": "Arvind",
+   "sector": "Textile",
+   "from": null,
+   "to": "follow",
+   "price": 534.4,
+   "why": "A well-run business, but the price asks for a little more growth than I expect; I would buy about a tenth lower."
+  },
+  {
+   "date": "2026-12-11",
+   "company": "Kitex Garments",
+   "sector": "Textile",
+   "from": null,
+   "to": "avoid",
+   "price": 172.73,
+   "why": "The new plant may fill, but the debt, the dilution ahead and the governance gaps carry too much risk."
+  },
+  {
    "date": "2026-12-08",
    "company": "ABS Marine Services",
    "sector": "Oil",

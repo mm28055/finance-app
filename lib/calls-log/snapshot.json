@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "calls": {
   "Anthem Biosciences": {
    "call": "follow",
@@ -2972,6 +2972,14 @@
   "Simca Advertising": {
    "call": "pass",
    "sector": "Media and Entertainment"
+  },
+  "Arvind": {
+   "call": "follow",
+   "sector": "Textile"
+  },
+  "Kitex Garments": {
+   "call": "avoid",
+   "sector": "Textile"
   }
  }
 }
