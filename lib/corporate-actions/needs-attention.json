@@ -10846,5 +10846,19 @@
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
     "addedOn": "2026-12-10"
+  },
+  {
+    "company": "Galaxy Surfactants",
+    "sector": "Chemicals",
+    "subject": "New results call: Q2 FY27",
+    "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
+    "addedOn": "2026-12-12"
+  },
+  {
+    "company": "Galaxy Surfactants",
+    "sector": "Chemicals",
+    "subject": "New Special call 12 Nov 2026",
+    "why": "Special call 12 Nov 2026 (held after the note was written). Add any new guidance, targets or plans to this company's section.",
+    "addedOn": "2026-12-12"
   }
 ]
