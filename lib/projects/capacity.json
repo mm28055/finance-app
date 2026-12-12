@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-12",
  "capacity": [
   {
    "company": "Krishna Defence & Allied Industries",
@@ -5881,6 +5881,15 @@
    "fullUse": "Management targets ₹7,000cr of group turnover once Sitarampur also reaches optimal use (FY26 annual report), against ₹667cr of sales in FY26",
    "capexStatus": "Telangana project about ₹3,550cr in all, funded 70:30 debt to equity: Warangal ₹1,800cr spent of ₹2,000cr; Sitarampur (Hyderabad) deferred, construction from H2 FY27 over 18–24 months, commissioning FY29",
    "source": "FY26 annual report (directors' report and MD&A)"
+  },
+  {
+   "company": "Vardhman Textiles",
+   "sector": "Textile",
+   "today": "Yarn: more than 1.25 million spindles, about 70,000 tonnes a quarter (about 700 tonnes a day); grey fabric about 1,550 looms; processed fabric about 240 million metres a year; synthetic performance fabric about 15 lakh metres a month (from March 2026); garments about 7,500 shirts a day",
+   "utilisation": "Spinning about 100% (always full, management says); processed fabric 70–75% in Q2 FY27 and about 80% in November 2026 after a capacity rise of more than 25%; synthetic plant 35–40%",
+   "fullUse": "Fabric at 90–95% use would add at least 15% to fabric revenue (management); the synthetic plant breaks even at about 50% use and should be full in six to eight months",
+   "capexStatus": "₹3,660cr of announced capex mostly done; still building a 50-tonne-a-day open-end yarn plant (about ₹500cr, six to seven months from November 2026) and doubling shirt capacity to 4.5 million a year (about ₹125cr, by the end of FY27); land taken at PM MITRA Park, Dhar (MP), delayed by eight to nine months, no project approved",
+   "source": "Q2 FY27 call (6 Nov 2026) and presentation"
   }
  ]
 }

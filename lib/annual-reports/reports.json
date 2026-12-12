@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:31:56.365Z",
+ "updated": "2026-12-12T15:12:46.249Z",
  "reports": [
   {
    "company": "Aartech Solonics",
@@ -7211,6 +7211,20 @@
     "The recently acquired Sunflame business is operating at a low 5.3% margin, and its formal merger into V-Guard is not yet completed."
    ],
    "researchedOn": "2026-09-27"
+  },
+  {
+   "company": "Vardhman Textiles",
+   "sector": "Textile",
+   "year": "FY26",
+   "url": "https://nsearchives.nseindia.com/corporate/VTL_25082026193317_VTXL_AR.pdf",
+   "auditor": "Deloitte Haskins & Sells LLP gave an unmodified, clean opinion on the standalone accounts. They noted two key audit matters: uncertain income-tax positions under dispute, and the capitalisation of large capital spending during the year when assets were ready for use.",
+   "contingent": "The company has disputed income tax of ₹227.56 crore, though ₹227.91 crore is already deposited. Disputed sales tax and excise amount to ₹9.11 crore, with other disputes at ₹3.79 crore. Bank guarantees and letters of credit are ₹169.68 crore. Capital commitments fell to ₹311 crore from ₹1,246 crore as a major capex programme finished. It also has export obligations of ₹3,950 crore to meet future exports, against ₹1,033 crore of duty saved on imported machinery.",
+   "outlook": "Management noted that demand for Indian yarn improved from late 2025 due to Chinese buying and local capacity closures. However, the government allowing duty-free cotton imports only for short windows creates uncertainty. The long-run target is 5 to 8% annual sales growth and a 16 to 20% operating margin. The previously announced ₹3,660 crore capex is mostly complete. The next big growth phase depends on the PM MITRA Park land at Dhar, which is currently delayed.",
+   "other": "Subsidiary Vardhman Acrylics posted FY26 revenue of ₹318.57 crore and a profit of ₹27.33 crore. Associate Vardhman Yarns & Threads posted revenue of ₹1,247 crore and a profit of ₹254 crore. Chairman S.P. Oswal received ₹22.0 crore in pay. Suchita Jain was paid ₹3.5 crore and Neeraj Jain ₹3.9 crore. The board recommended a dividend of ₹5 per share.",
+   "flags": [
+    "The chairman's pay of ₹22.0 crore is 421 times the median employee pay, which is very high for a company earning a high-single-digit return on capital."
+   ],
+   "researchedOn": "2026-12-12"
   },
   {
    "company": "Varroc Engineering",

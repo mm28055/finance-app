@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-12",
  "checkpoints": [
   {
    "id": "krishna-defence-and-allied-industries-q3fy27-1",
@@ -43298,6 +43298,59 @@
    "createdOn": "2026-12-07",
    "status": "pending",
    "project": "kitex-garments-warangal"
+  },
+  {
+   "id": "vardhman-textiles-q4fy27-1",
+   "company": "Vardhman Textiles",
+   "sector": "Textile",
+   "text": "Processed-fabric use up to 90–95% within a few quarters, as said on the Q2 FY27 call (70–75% in Q2, about 80% in November 2026)",
+   "due": "Q4 FY27",
+   "ifMet": "Stays pass unless growth plans change",
+   "ifMissed": "Stays pass",
+   "createdOn": "2026-12-12",
+   "status": "pending"
+  },
+  {
+   "id": "vardhman-textiles-q4fy27-2",
+   "company": "Vardhman Textiles",
+   "sector": "Textile",
+   "text": "The synthetic performance-fabric plant operating-profit positive in H2 FY27, as guided on the Q2 FY27 call",
+   "due": "Q4 FY27",
+   "createdOn": "2026-12-12",
+   "status": "pending",
+   "project": "vardhman-textiles-performance-fabric"
+  },
+  {
+   "id": "vardhman-textiles-q4fy27-3",
+   "company": "Vardhman Textiles",
+   "sector": "Textile",
+   "text": "Shirt capacity doubled to 4.5 million a year by the end of FY27 (Q2 FY27 presentation)",
+   "due": "Q4 FY27",
+   "createdOn": "2026-12-12",
+   "status": "pending",
+   "project": "vardhman-textiles-garments"
+  },
+  {
+   "id": "vardhman-textiles-q1fy28-1",
+   "company": "Vardhman Textiles",
+   "sector": "Textile",
+   "text": "Open-end yarn plant of about 50 tonnes a day running by about May–June 2027 (Q2 FY27 call)",
+   "due": "Q1 FY28",
+   "createdOn": "2026-12-12",
+   "status": "pending",
+   "project": "vardhman-textiles-open-end"
+  },
+  {
+   "id": "vardhman-textiles-q2fy28-1",
+   "company": "Vardhman Textiles",
+   "sector": "Textile",
+   "text": "Dhar (PM MITRA Park) land handed over and a large plant approved by the board, after the eight-to-nine-month delay given on the Q2 FY27 call",
+   "due": "Q2 FY28",
+   "ifMet": "Re-check: a funded large plant could lift growth above management's 5–8% and change the call",
+   "ifMissed": "Stays pass",
+   "createdOn": "2026-12-12",
+   "status": "pending",
+   "project": "vardhman-textiles-dhar"
   }
  ]
 }

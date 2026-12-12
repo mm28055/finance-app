@@ -15,9 +15,13 @@ const intro: OverviewSection[] = [
     {
         heading: 'The businesses, in plain words',
         body: [
-            "Two steps of the same chain: turning cotton into cloth, and sewing cloth into clothes for foreign shops.",
+            "Three steps of the same chain: spinning cotton into yarn, turning yarn into cloth, and sewing cloth into clothes for foreign shops.",
         ],
         points: [
+            {
+                label: 'Yarn',
+                text: "Spinning raw cotton into thread (yarn) and selling it by the kilo to weavers and knitters in India, Bangladesh, China and elsewhere. Cotton is over half the cost, and the money is in the gap between yarn and cotton prices, which swings with world cotton prices, Chinese demand and how much spinning capacity India has. Mills that bought cotton before a price rise book extra profit for a quarter or two (Vardhman).",
+            },
             {
                 label: 'Fabric',
                 text: "Spinning cotton into yarn, weaving or knitting it into cloth and dyeing it: denim for jeans, shirting and trouser cloth. Sold by the metre to garment factories that make clothes for brands. Cotton is about half the cost, so the margin depends on how fast price rises can be passed on.",
@@ -85,6 +89,56 @@ const profiles: BusinessProfile[] = [
             "The Dalco-GFT loan repaid by May 2027, and how the larger garment expansion would be paid for.",
         ],
         charts: textileCharts['Arvind'],
+    },
+    {
+        company: 'Vardhman Textiles',
+        segment: 'Yarn and fabric mills',
+        inShort: [
+            "**India's largest maker of cotton yarn** (about 1.25 million spindles), which also weaves and dyes fabric and sews a few shirts; about half of sales are exports.",
+            "**Good:** H1 FY27 profit up about two-thirds as yarn prices rose, spinning always full, and no net debt. **Watch:** part of that profit came from cotton bought cheaply a year ago, which management says will not repeat; fabric is under-used after an expansion, and management itself guides to only 5–8% growth a year.",
+            "**Verdict: pass.** A steady, cash-rich mill, but its own plan is for slow growth, and its profits rise and fall with cotton. I would look again if it approves a large plant on its new Madhya Pradesh land.",
+        ],
+        tagline: "A Ludhiana textile group (Oswal family) spinning cotton and blended yarn, weaving and processing fabric, and making shirts, with mills in Punjab, Himachal Pradesh and Madhya Pradesh.",
+        revenue: '₹9,869cr (FY26, consolidated)',
+        products: [
+            { name: 'Yarn', text: "Cotton and blended yarn from more than 1.25 million spindles, about 70,000 tonnes a quarter (Q2 FY27), always run full. Sold to fabric and knitwear makers in India and abroad; Bangladesh takes about a third of its exports. 72% of sales in Q2 FY27." },
+            { name: 'Fabric', text: "Woven grey fabric from about 1,550 looms and about 240 million metres a year of dyed and finished fabric, for shirts and trousers made for global brands. Processing capacity grew by more than 25% in FY26 and was only 70–75% used in Q2 FY27 (about 80% in November). 28% of sales in Q2 FY27." },
+            { name: 'Performance fabrics', text: "A new synthetic woven-fabric plant (about 15 lakh metres a month) started in March 2026 for sportswear and outdoor brands; about 35–40% used in Q2 FY27, breaking even at about 50%." },
+            { name: 'Garments', text: "Shirts, about 7,000–7,500 a day (about ₹150cr a year); capacity is being doubled to 4.5 million a year for about ₹125cr by the end of FY27." },
+        ],
+        revenueText: "In Q2 FY27, **yarn was 72% of sales and fabric 28%** (69% and 31% in Q1), and **exports about half** (company presentation). Standalone revenue was ₹2,793cr (+16%) and profit after tax ₹364cr (+92%). The company does not give profit by segment; management said yarn did much better than fabric, where volumes and margins fell.",
+        mixes: [
+            { caption: 'Revenue by product, Q2 FY27 (company presentation)', parts: [{ label: 'Yarn', share: 72 }, { label: 'Fabric', share: 28 }] },
+        ],
+        customers: [
+            "**Fabric and knitwear makers** in India and abroad, who buy yarn about three months ahead for export and 45 days for India. Bangladesh's garment industry is the largest export market; Chinese garment makers have been buying more Indian yarn since late 2025.",
+            "**Garment exporters and global brands** for its fabric, in the US, Europe and Australia. US tariff uncertainty made buyers skip a season of sampling in 2026, which cut fabric exports.",
+            "**Sportswear and outdoor brands** for the new synthetic fabrics; two have approved the plant and placed orders.",
+        ],
+        difficulty: { level: 'Low', text: "Spinning is a mature trade with thousands of mills in India alone, and yarn is sold on price. Scale, modern machines, cheap power and buying cotton well are what separate the best mills. Fabric for global brands is harder: buyers audit factories and trace cotton back to the farm." },
+        moat: "Cost and reliability: the largest spinner, almost no debt, renewable power and decades of buying cotton well. It cannot set yarn prices; when the cotton-to-yarn gap narrows, its margins fall with everyone's.",
+        salesDrivers: [
+            "**The yarn–cotton gap**: yarn prices rose from late 2025 on Chinese demand and because 12–13 million of India's spindles shut for good in three loss-making years; management says the gap in Q3 FY27 is about the same as in Q2.",
+            "**Cotton prices**: Indian cotton rose from about ₹55,000 to ₹65,000 a candy with New York prices; management expects it to stay around ₹64,000–66,000 and India's crop to fall short of use.",
+            "**Filling fabric capacity**: management expects fabric use to rise from about 80% to 90–95% in a few quarters, worth at least 15% more fabric revenue, and the synthetic plant to be fully used in six to eight months.",
+            "**New capacity**: a 50-tonne-a-day open-end yarn plant (about ₹500cr, about 8% more yarn) in six to seven months, and double the shirt capacity by the end of FY27. Nothing larger is announced; a big plant on its new PM MITRA Park land at Dhar waits for the land, now delayed by eight to nine months.",
+            "**Trade deals and tariffs**: the EU and UK agreements and a calmer US tariff picture should help fabric exports, management says.",
+        ],
+        inputs: "**Raw cotton is the main input**, bought from Indian farms and the Cotton Corporation of India and imported from Brazil, Australia and the US; then power and labour. Materials were 55% of sales in FY26.",
+        costEffect: "**Passed on through yarn prices, usually within a quarter**, because yarn is priced off today's cotton; fabric passes rises on more slowly. **Rule of thumb:** a 10% rise in cotton not matched by yarn prices would cut the margin by about 5 points. **What happened:** India's raw-cotton price index was flat for two years and rose about 9% in Q1 FY27; the operating margin went from 8.6% in Q2 FY24 to 19.6% in Q2 FY27 (Screener), because yarn prices rose faster and Vardhman had bought cotton cheaply beforehand. Management warns those inventory gains will fade.",
+        competitors: [
+            { name: 'Trident, Nitin Spinners, KPR Mill, Sutlej Textiles', note: 'Indian spinners; Trident is also taking land in the same PM MITRA Park.' },
+            { name: 'Arvind, Raymond', note: 'Indian woven-fabric makers selling to the same garment exporters and brands.' },
+            { name: 'Mills in China, Vietnam and Pakistan', note: 'The main foreign rivals in yarn exports; Chinese mills pay much more for cotton today.' },
+        ],
+        position: "**India's largest spinner**, with about 6–7% of the country's roughly 40 million working spindles, and one of its larger woven-fabric makers.",
+        money: "Screener shows borrowings of ₹1,855cr in March 2026 against ₹1,911cr of cash and treasury investments, so **no net debt**; borrowings were ₹1,795cr in September 2026 (presentation). Capex was heavy in FY26 (₹1,738cr on fabric processing, the synthetic plant, modernisation and green power), which made free cash flow negative that year; ₹3,660cr of announced capex is mostly done. Management says its large investment book keeps return on capital in high single digits. Promoters hold **65.1%**, up from 64.1% in December 2023. The chairman, S.P. Oswal, was paid ₹22cr in FY26, 421 times the median employee.",
+        watch: [
+            "Margins once the cheaply bought cotton is used up: management's long-run band is 16–20%.",
+            "Fabric and synthetic-plant use, and whether fabric margins recover.",
+            "A board decision on the Dhar (PM MITRA Park) plant, which would change the growth picture.",
+        ],
+        charts: textileCharts['Vardhman Textiles'],
     },
     {
         company: 'Kitex Garments',

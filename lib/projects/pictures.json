@@ -49155,6 +49155,88 @@
     "Management targets ₹7,000cr of group turnover once Sitarampur is also fully used (FY26 sales: ₹667cr)"
    ],
    "source": "FY26 annual report (directors' report, MD&A and notes)"
+  },
+  {
+   "company": "Vardhman Textiles",
+   "fingerprint": "4351e46e247b6d3e",
+   "checkedOn": "2026-12-12",
+   "money": {
+    "heading": "Money",
+    "items": [
+     {
+      "name": "Open-end yarn plant",
+      "sub": "About 50 tonnes a day, about 8% more yarn on a base of about 700 tonnes a day",
+      "total": 500,
+      "right": "about ₹500cr",
+      "status": "building",
+      "projectId": "vardhman-textiles-open-end"
+     },
+     {
+      "name": "Doubling shirt capacity",
+      "sub": "2.2 million to 4.5 million shirts a year, with automation",
+      "total": 125,
+      "right": "about ₹125cr",
+      "status": "building",
+      "projectId": "vardhman-textiles-garments"
+     },
+     {
+      "name": "Synthetic performance-fabric plant",
+      "sub": "About 15 lakh metres a month; 35–40% used in Q2 FY27, break-even at about 50%",
+      "right": "running since March 2026",
+      "status": "ramping",
+      "projectId": "vardhman-textiles-performance-fabric"
+     },
+     {
+      "name": "PM MITRA Park, Dhar",
+      "sub": "Land for a future large plant; nothing approved. A 100,000-spindle plant costs at least ₹1,000cr",
+      "right": "not announced",
+      "status": "planned",
+      "projectId": "vardhman-textiles-dhar"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "FY26",
+     "tone": "done",
+     "text": "Processed-fabric capacity up more than 25%, modernisation and green power; ₹1,738cr of capex in the year",
+     "sub": "₹3,660cr of announced capex is mostly done"
+    },
+    {
+     "when": "March 2026",
+     "tone": "done",
+     "text": "Synthetic performance-fabric plant starts"
+    },
+    {
+     "when": "Q4 FY27",
+     "tone": "next",
+     "milestones": [
+      "vardhman-textiles-q4fy27-2",
+      "vardhman-textiles-q4fy27-3"
+     ]
+    },
+    {
+     "when": "Q1 FY28",
+     "tone": "next",
+     "milestones": [
+      "vardhman-textiles-q1fy28-1"
+     ]
+    },
+    {
+     "when": "Q2 FY28",
+     "tone": "maybe",
+     "milestones": [
+      "vardhman-textiles-q2fy28-1"
+     ]
+    }
+   ],
+   "notes": [
+    "Yarn: more than 1.25 million spindles, about 70,000 tonnes a quarter, run at about 100% for decades (management)",
+    "Fabric: about 1,550 looms and about 240 million metres a year of processed fabric; 70–75% used in Q2 FY27 and about 80% in November, aiming for 90–95% in a few quarters",
+    "Garments: about 7,000–7,500 shirts a day (about ₹150cr a year)",
+    "Management: to grow 10% a year the company would need about ₹1,500cr of capex a year, of which ₹400–500cr is upkeep and modernisation that adds no sales"
+   ],
+   "source": "Q2 FY27 call (6 Nov 2026) and presentation; Q1 FY27 call (31 Jul 2026)"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-12",
  "companies": [
   {
    "company": "Krishna Defence & Allied Industries",
@@ -40020,6 +40020,60 @@
     "https://nsearchives.nseindia.com/annual_reports/AR_31278_KITEX_2025_2026_A_4747790_03092026184139.pdf"
    ],
    "updatedOn": "2026-12-07"
+  },
+  {
+   "company": "Vardhman Textiles",
+   "sector": "Textile",
+   "style": "Promoter-run",
+   "styleNote": "Run by the Oswal family, which founded the group in Ludhiana in 1965: S.P. Oswal (84) has been Chairman and Managing Director for decades, his daughter Suchita Jain is Vice-Chairperson and Managing Director, and a younger family member, Sagrika Vir, is an Executive Director. Day-to-day operations and the earnings calls are led by Neeraj Jain, a long-serving professional made Managing Director in April 2026. Promoters hold 65.1% (September 2026).",
+   "people": [
+    {
+     "name": "S.P. Oswal",
+     "role": "Chairman & Managing Director",
+     "since": "With the company since October 1973",
+     "family": true,
+     "relation": "Promoter",
+     "stake": "29,87,955 shares in his own name (FY26 annual report)",
+     "bio": "Shri S.P. Oswal (born about 1942, M.Com), a Padma Bhushan awardee, has led Vardhman for more than five decades and built it into India's largest spinner (FY26 annual report). His FY26 pay was ₹22.0cr, 421 times the median employee's and far above the other directors'."
+    },
+    {
+     "name": "Suchita Jain",
+     "role": "Vice-Chairperson & Managing Director",
+     "since": "With the company since January 2010; Managing Director for five years from 1 April 2026",
+     "family": true,
+     "relation": "Daughter of the Chairman",
+     "bio": "Suchita Jain (M.Com, 58) has worked across the group's businesses and was Vice-Chairperson and Joint Managing Director before being made Managing Director from April 2026 (FY26 annual report). FY26 pay ₹3.5cr."
+    },
+    {
+     "name": "Neeraj Jain",
+     "role": "Managing Director",
+     "since": "Joined March 2010; Managing Director for five years from 1 April 2026 (Joint Managing Director before)",
+     "family": false,
+     "bio": "Neeraj Jain (B.Com and chartered accountant, 59) has about 35 years' experience in finance and yarn manufacturing (FY26 annual report). He leads the earnings calls and gives the cotton and yarn outlook; FY26 pay ₹3.9cr."
+    },
+    {
+     "name": "Sagrika Vir",
+     "role": "Executive Director",
+     "since": "Joined August 2022",
+     "family": true,
+     "relation": "Promoter family (the annual report lists her as related to the directors)",
+     "bio": "Sagrika Vir (31) holds a B.Sc. in economics and finance and an MBA and worked at Arpwood Capital before joining (FY26 annual report). She presents the fabric business on the calls (Q2 FY27)."
+    },
+    {
+     "name": "Rajeev Thapar",
+     "role": "Chief Financial Officer",
+     "since": "Joined June 1990",
+     "family": false,
+     "bio": "Rajeev Thapar (B.Com Hons. and chartered accountant, 58) joined from S.C. Vasudeva & Co. and has spent 36 years at Vardhman (FY26 annual report)."
+    }
+   ],
+   "changes": "From 1 April 2026 Suchita Jain became Vice-Chairperson & Managing Director and Neeraj Jain Managing Director (both earlier Joint Managing Directors), approved by the board on 7 May 2026 (FY26 directors' report).",
+   "sources": [
+    "https://nsearchives.nseindia.com/corporate/VTL_25082026193317_VTXL_AR.pdf",
+    "https://www.bseindia.com/xml-data/corpfiling/AttachHis/a9deab1c-9664-4d97-b6c1-d0ed2ce24377.pdf",
+    "https://www.bseindia.com/xml-data/corpfiling/AttachHis/85d08c74-f582-4ecf-a3f3-30fa452d210d.pdf"
+   ],
+   "updatedOn": "2026-12-12"
   }
  ]
 }

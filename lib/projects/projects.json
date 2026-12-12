@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-12",
  "projects": [
   {
    "id": "azad-engineering-dedicated-plants-ramp",
@@ -16819,6 +16819,57 @@
    "status": "planned",
    "source": "FY26 annual report (MD&A and AGM notice)",
    "updatedOn": "2026-12-07"
+  },
+  {
+   "id": "vardhman-textiles-open-end",
+   "company": "Vardhman Textiles",
+   "sector": "Textile",
+   "name": "Open-end yarn plant (about 50 tonnes a day)",
+   "what": "A new open-end spinning plant of about 50–55 tonnes a day; construction started in July 2026",
+   "cost": "About ₹500cr",
+   "expectedStart": "About May–June 2027 (six to seven months from the Q2 FY27 call); FY28 in the presentation",
+   "adds": "About 8% more yarn volume on a base of about 700 tonnes a day (management)",
+   "status": "building",
+   "source": "Q1 FY27 call (31 Jul 2026), Q2 FY27 call (6 Nov 2026) and presentation",
+   "updatedOn": "2026-12-12"
+  },
+  {
+   "id": "vardhman-textiles-garments",
+   "company": "Vardhman Textiles",
+   "sector": "Textile",
+   "name": "Doubling shirt capacity",
+   "what": "Expanding the existing garment unit from 2.2 million to 4.5 million shirts a year, with modernisation and automation",
+   "cost": "About ₹125cr",
+   "expectedStart": "End of FY27",
+   "adds": "About ₹150cr more yearly sales when full; management aims to lift the garment margin from 7–8% to 13–14%",
+   "status": "building",
+   "source": "Q2 FY27 call (6 Nov 2026) and presentation",
+   "updatedOn": "2026-12-12"
+  },
+  {
+   "id": "vardhman-textiles-performance-fabric",
+   "company": "Vardhman Textiles",
+   "sector": "Textile",
+   "name": "Vardhman Performance Fabric (synthetic woven)",
+   "what": "A filament-based synthetic woven-fabric plant (about 15 lakh metres a month) for sportswear, outdoor and possibly defence customers, later coated nylon and polyester",
+   "expectedStart": "March 2026",
+   "adds": "Breaks even at about 50% use; management expects it to be operating-profit positive in H2 FY27 and full in six to eight months from November 2026; expansion only after stable use",
+   "status": "ramping",
+   "source": "Q1 FY27 and Q2 FY27 calls",
+   "updatedOn": "2026-12-12"
+  },
+  {
+   "id": "vardhman-textiles-dhar",
+   "company": "Vardhman Textiles",
+   "sector": "Textile",
+   "name": "PM MITRA Park site, Dhar (Madhya Pradesh)",
+   "what": "A large plot in the government's PM MITRA textile park at Dhar for a future spinning plant and other products; the land is still being developed and no project has been approved by the board",
+   "cost": "Not announced; management says a 100,000-spindle plant costs at least ₹1,000cr and a 200,000-spindle plant about ₹2,500cr",
+   "expectedStart": "Land handover delayed by eight to nine months from the November–December 2026 expected earlier; then 12–14 months of construction",
+   "adds": "Management says the company's next big growth phase can only come from this site, as its other locations are full",
+   "status": "planned",
+   "source": "Q1 FY27 and Q2 FY27 calls",
+   "updatedOn": "2026-12-12"
   }
  ]
 }

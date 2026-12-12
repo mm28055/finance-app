@@ -19,12 +19,13 @@ export const textile: SectorOverview = {
         // My base-case earnings growth, % a year over three to five years (null: loss-making).
         myGrowth: {
             'Arvind': 15,
+            'Vardhman Textiles': 7,
             'Kitex Garments': null,
         },
     },
     standfirst:
-        "Two Indian textile companies that earn in very different ways. Arvind spins, weaves and dyes cotton into denim and shirting fabric, sews more of it into garments for global brands, and has a fast-growing technical-fabrics arm (protective gear, composites, industrial fabrics). Kitex Garments knits and sews babies' and children's clothes for US and European retailers, and is in the middle of a ₹3,550cr expansion in Telangana. Both sell mostly to foreign brands, so cotton prices, US tariffs and trade deals move their margins. Every chart uses filed results.",
-    lastUpdated: '2026-12-07',
+        "Three Indian textile companies that earn in very different ways. Vardhman Textiles is India's largest cotton-yarn maker, selling about half abroad, with a smaller fabric business; Arvind spins, weaves and dyes cotton into denim and shirting fabric, sews more of it into garments for global brands, and has a fast-growing technical-fabrics arm (protective gear, composites, industrial fabrics). Kitex Garments knits and sews babies' and children's clothes for US and European retailers, and is in the middle of a ₹3,550cr expansion in Telangana. All three sell heavily to foreign buyers, so cotton prices, US tariffs and trade deals move their margins. Every chart uses filed results.",
+    lastUpdated: '2026-12-12',
     asOfQuarter: 'Q2 FY27',
 
     metrics: [
@@ -143,7 +144,7 @@ export const textile: SectorOverview = {
             points: [
                 {
                     label: 'Full',
-                    text: "**Arvind**: the price needs about {need:Arvind|18}% a year against my ~15%. My figure rests on management's own plan: garments growing about 15% a year, technical fabrics 18% or more, and the operating margin rising about half a point a year once cotton and chemical costs settle. Higher interest and amortisation from the Dalco-GFT purchase, and the ₹500cr share issue of 2026, hold profit growth below sales growth for now. It would fit after a fall of roughly a tenth, or if the larger garment expansion management is drawing up is announced and funded from cash.",
+                    text: "**Arvind**: the price needs about {need:Arvind|18}% a year against my ~15%. My figure rests on management's own plan: garments growing about 15% a year, technical fabrics 18% or more, and the operating margin rising about half a point a year once cotton and chemical costs settle. Higher interest and amortisation from the Dalco-GFT purchase, and the ₹500cr share issue of 2026, hold profit growth below sales growth for now. It would fit after a fall of roughly a tenth, or if the larger garment expansion management is drawing up is announced and funded from cash. **Vardhman Textiles**: the price needs about {need:Vardhman Textiles|10}% a year against my ~7%. Management's own long-run guide is 5–8% a year of sales growth and a 16–20% operating margin; the last two quarters ran at the top of that band partly on gains from cotton bought cheaply a year earlier, which management says will not repeat. New capacity (a ₹500cr open-end yarn plant, double the shirt capacity) adds only a few per cent of sales. It would look different only if the board approves a large plant on its new PM MITRA Park land at Dhar, now delayed by eight to nine months.",
                 },
                 {
                     label: 'Not measurable',
@@ -151,7 +152,7 @@ export const textile: SectorOverview = {
                 },
                 {
                     label: 'What EV/EBITDA changes',
-                    text: "For **Arvind**, a little: after borrowing about ₹1,000cr for Dalco-GFT its debt (with leases) is a little over two years of operating profit, which the EV/EBITDA figure already counts. The table does not include the ₹416cr it may pay for the 39% of Dalco it does not yet own. For **Kitex**, everything: debt, not profit, sets its value.",
+                    text: "For **Arvind**, a little: after borrowing about ₹1,000cr for Dalco-GFT its debt (with leases) is a little over two years of operating profit, which the EV/EBITDA figure already counts. The table does not include the ₹416cr it may pay for the 39% of Dalco it does not yet own. For **Vardhman**, little: its borrowings of about ₹1,800cr are matched by cash and treasury investments, so the two yardsticks agree. For **Kitex**, everything: debt, not profit, sets its value.",
                 },
             ],
             embed: 'valuation',
@@ -166,6 +167,10 @@ export const textile: SectorOverview = {
         { label: 'Arvind earnings call transcript, Q1 FY27 (13 Aug 2026) — Arvind', url: 'https://www.arvind.com/sites/default/files/quatery_reports/Arvind-Earnings-Aug13-2026.pdf' },
         { label: 'Arvind investor presentation, Q2 FY27 — BSE', url: 'https://www.bseindia.com/xml-data/corpfiling/AttachHis/6bb873bd-871b-49ad-924b-900ef8854747.pdf' },
         { label: 'Arvind Integrated Annual Report FY26 — NSE', url: 'https://nsearchives.nseindia.com/annual_reports/AR_30677_ARVIND_2025_2026_A_24686383_26082026183424.pdf' },
+        { label: 'Vardhman Textiles earnings call transcript, Q2 FY27 (6 Nov 2026) — BSE', url: 'https://www.bseindia.com/xml-data/corpfiling/AttachHis/a9deab1c-9664-4d97-b6c1-d0ed2ce24377.pdf' },
+        { label: 'Vardhman Textiles earnings call transcript, Q1 FY27 (31 Jul 2026) — BSE', url: 'https://www.bseindia.com/xml-data/corpfiling/AttachHis/85d08c74-f582-4ecf-a3f3-30fa452d210d.pdf' },
+        { label: 'Vardhman Textiles investor presentation, Q2 FY27 — BSE', url: 'https://www.bseindia.com/xml-data/corpfiling/AttachHis/69841cb0-89b0-427a-b043-9108b081f58a.pdf' },
+        { label: 'Vardhman Textiles Annual Report FY26 — NSE', url: 'https://nsearchives.nseindia.com/corporate/VTL_25082026193317_VTXL_AR.pdf' },
         { label: 'Kitex Garments Annual Report FY26 — NSE', url: 'https://nsearchives.nseindia.com/annual_reports/AR_31278_KITEX_2025_2026_A_4747790_03092026184139.pdf' },
         { label: 'Kitex Garments Q2 FY27 results — Business Standard', url: 'https://www.business-standard.com/companies/quarterly-results/kitex-garments-ltd-quarterly-results-4621' },
         { label: 'Kitex Apparel Parks starts commercial production in Telangana — Business Standard, Aug 2025', url: 'https://www.business-standard.com/amp/markets/capital-market-news/kitex-garments-gains-as-arm-starts-commercial-production-in-telangana-125082900609_1.html' },
