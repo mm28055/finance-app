@@ -725,7 +725,7 @@ export const agrochemicalFertilizers: SectorOverview = {
         {
             company: 'Meghmani Organics', rank: 14, stance: 'TURNAROUND', segment: MAKERS,
             what: "Makes crop-protection technicals (mostly exported) and phthalocyanine pigments, a small nano-fertiliser line, and owns a titanium-dioxide plant (Kilburn Chemicals) shut since November 2025.",
-            view: "**Recovering margins, stranded capital.** Crop protection earned 19.9% in Q1 and finance costs halved, but volume fell 17%, debt rose to ₹732cr despite repayments, the auditor flags Kilburn's eroded net worth while ₹666cr is carried unimpaired, and CRISIL's outlook is negative. The price needs about {need:Meghmani Organics|15–16}% a year against my ~10%.",
+            view: "**Recovering margins, stranded capital.** Crop protection earned 19.9% in Q1 and finance costs halved, but volume fell 17%, debt rose to ₹732cr despite repayments, the auditor flags Kilburn's eroded net worth while ₹666cr is carried unimpaired, and CRISIL's outlook is negative. The price needs about {need:Meghmani Organics|15–16}% a year against my ~10%. **13 Dec 2026:** the price now reads {label:Meghmani Organics|fits}, but price was never the objection: debt, the Kilburn write-down question and CRISIL's negative outlook are unchanged and no filing addresses them, so it stays pass.",
             watch: 'Debt falling by ₹130cr in FY27; the Kilburn merger and any impairment; crop-protection volumes returning.',
         },
     ],
