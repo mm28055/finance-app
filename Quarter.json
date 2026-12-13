@@ -186,6 +186,12 @@
   "q": "GEN"
  },
  {
+  "id": "578f307f-7bf1-4225-bd0e-c9306a33a938",
+  "name": "Special call 07 Dec 2026",
+  "year": 2027,
+  "q": "GEN"
+ },
+ {
   "id": "57d000b4-f3c9-4fc9-82b1-3da0c07b8cd9",
   "name": "Special call 01 Jun 2026",
   "year": 2027,
@@ -238,6 +244,12 @@
   "name": "Q1 FY25",
   "year": 2025,
   "q": "Q1"
+ },
+ {
+  "id": "7152e498-4bd5-45ac-b7ce-70dd6b21c94a",
+  "name": "Special call 12 Nov 2026",
+  "year": 2027,
+  "q": "GEN"
  },
  {
   "id": "759838e8-ac38-4611-8854-8d5fffc9bb2e",
@@ -446,6 +458,12 @@
  {
   "id": "e2299903-b14e-4038-9f89-9e43859f640a",
   "name": "AGM 12 Aug 2026",
+  "year": 2027,
+  "q": "GEN"
+ },
+ {
+  "id": "e746a691-315d-4bce-b760-b1471337a0ed",
+  "name": "Special call 04 Dec 2026",
   "year": 2027,
   "q": "GEN"
  },
