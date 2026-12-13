@@ -621,7 +621,7 @@ export const chemicalsAdditives: SectorOverview = {
         {
             company: 'JG Chemicals', rank: 5, stance: 'SCALEUP', segment: RUBBER,
             what: "India's largest zinc oxide maker (about 31% share), recycling zinc scrap into 90+ grades for tyre makers (85% of sales), pharma, ceramics and fertiliser, from plants in West Bengal and Andhra Pradesh.",
-            view: "**Clean and debt-free, but a thin spread.** It has about ₹150cr of net cash, supplies every Indian tyre major and nine of the top ten globally, and its ₹100cr Dahej plant could add about ₹900cr of sales. But its margin has stayed at 7–11% for five years, customers above 10% of sales take 51% of revenue, Q1 was helped by rising zinc, and Dahej slipped with FY28 use cut to 50–60%. The price needs about {need:JG Chemicals|19}% a year against my ~15%.",
+            view: "**Clean and debt-free, but a thin spread.** It has about ₹150cr of net cash, supplies every Indian tyre major and nine of the top ten globally, and its ₹100cr Dahej plant could add about ₹900cr of sales. But its margin has stayed at 7–11% for five years, customers above 10% of sales take 51% of revenue, Q1 was helped by rising zinc, and Dahej slipped with FY28 use cut to 50–60%. The price needs about {need:JG Chemicals|19}% a year against my ~15%. **13 Dec 2026:** the price now reads {label:JG Chemicals|fits}; no filing yet confirms that Dahej was commissioned in November, so it stays wait until it is and margins hold.",
             watch: 'Dahej commissioned in November; filed margin above 10% once zinc stops rising; first ceramics orders from Morbi.',
         },
         {
