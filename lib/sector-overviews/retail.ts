@@ -848,7 +848,7 @@ export const retail: SectorOverview = {
         {
             company: 'Electronics Mart Ind', rank: 10, stance: 'CYCLICAL', segment: DURABLE,
             what: "Sells appliances and phones from 227 large stores under the Bajaj Electronics name, mostly in Hyderabad, Telangana and Andhra Pradesh, with 35 stores around Delhi and Kolkata next.",
-            view: "**A record summer, not a new normal.** Q1 revenue rose 39% and profit to ₹121cr, more than all of FY26, younger stores' margins rose to 8.1%, and stock loans fell by ₹560cr. But FY26 profit had fallen 33%, part of Q1's margin was a ‘temporary upside’ from buying ahead of price rises, phones face a weak H2, and promoters guarantee its bank lines. The price needs about {need:Electronics Mart Ind|20–21}% a year against my ~15%.",
+            view: "**A record summer, not a new normal.** Q1 revenue rose 39% and profit to ₹121cr, more than all of FY26, younger stores' margins rose to 8.1%, and stock loans fell by ₹560cr. But FY26 profit had fallen 33%, part of Q1's margin was a ‘temporary upside’ from buying ahead of price rises, phones face a weak H2, and promoters guarantee its bank lines. The price needs about {need:Electronics Mart Ind|20–21}% a year against my ~15%. **13 Dec 2026:** the price now reads {label:Electronics Mart Ind|fits} after a fall; Q2 standalone revenue rose 19% and profit 149% to ₹40cr (filing), but whether the margin settles near the guide shows only over the festive and winter quarters, so it stays wait.",
             watch: 'Q2–Q3 gross margin settling near 15%; Kolkata stores opening by Diwali; FY27 margin landing in the 7.5–8% guide.',
         },
         {
@@ -884,7 +884,7 @@ export const retail: SectorOverview = {
         {
             company: 'Landmark Cars', rank: 16, stance: 'CYCLICAL', segment: DURABLE,
             what: "A multi-brand car dealer with 141 showrooms and workshops in 12 states, selling Mercedes-Benz, Honda, Volkswagen, MG, BYD, Mahindra, Kia and others.",
-            view: "**Recovering from a low base, on thin margins.** Q1 revenue rose 22%, profit roughly doubled, costs fell as a share of sales and cash conversion is about 95%. But net profit is about 1% of revenue, return on capital is about 9%, net debt is ₹581cr, gross margin fell, some insurance and advertising business goes through promoter-linked firms, and luxury car demand is flat until the EU trade deal. The price needs about {need:Landmark Cars|23}% a year against my ~18%.",
+            view: "**Recovering from a low base, on thin margins.** Q1 revenue rose 22%, profit roughly doubled, costs fell as a share of sales and cash conversion is about 95%. But net profit is about 1% of revenue, return on capital is about 9%, net debt is ₹581cr, gross margin fell, some insurance and advertising business goes through promoter-linked firms, and luxury car demand is flat until the EU trade deal. The price needs about {need:Landmark Cars|23}% a year against my ~18%. **13 Dec 2026:** the price now reads {label:Landmark Cars|fits} after a fall, but profit is still far from the FY23 peak and no filing since the note changes the case, so it stays wait.",
             watch: 'Profit heading back to the FY23 peak of ₹85cr; workshop revenue growing at the newer brands; the Supreme Court GST-cess ruling.',
         },
         {
