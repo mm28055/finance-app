@@ -4959,8 +4959,8 @@
   },
   {
    "company": "ASK Automotive",
-   "fingerprint": "5d538e2c4408bb98",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "ea4d5666b1b901de",
+   "checkedOn": "2026-12-13",
    "lines": {
     "heading": "How full each plant is (Q1 FY27)",
     "items": [
@@ -4987,7 +4987,7 @@
     ]
    },
    "money": {
-    "heading": "FY27 capex about ₹700cr (maintenance ₹40–50cr), up from ₹400–500cr guided earlier; own cash plus some loans",
+    "heading": "FY27 capex about ₹700cr (maintenance ₹40–50cr), up from ₹400–500cr guided earlier, and about ₹500cr in FY28 (Q2 FY27 call); own cash plus some loans",
     "items": [
      {
       "name": "New Bengaluru plant",
@@ -5009,7 +5009,7 @@
     {
      "when": "By Aug 2026",
      "tone": "done",
-     "text": "First high-pressure die-cast alloy wheels supplied from Karoli to the Japanese customer, ahead of the H2 FY27 start given in May"
+     "text": "Regular supply of high-pressure die-cast alloy wheels from Karoli to the Japanese customer began on 3 August 2026, ahead of the H2 FY27 start given in May"
     },
     {
      "when": "Sep 2026",
@@ -5023,7 +5023,7 @@
       "ask-automotive-south-plant-m1",
       "ask-automotive-alloy-wheels-m1"
      ],
-     "sub": "New Bengaluru plant decided less than two weeks before the August call (‘not even a 15 days development’) and built ‘at a war footing’, to run before March 2027"
+     "sub": "New Bengaluru plant (its 20th, the fourth in Bengaluru) decided less than two weeks before the August call and built ‘at a war footing’; the Q2 call (Nov 2026) puts commissioning on 14 or 15 January 2027"
     },
     {
      "when": "FY28",
