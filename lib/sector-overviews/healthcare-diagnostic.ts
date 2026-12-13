@@ -456,7 +456,7 @@ export const healthcareDiagnostic: SectorOverview = {
                     rows: [
                         ['Dr Lal PathLabs', 'Revenue +13–15% (leaning mid-teens); margin 27–28%', '₹140–150cr (from ₹100–120cr)', '**Beat**: +19% and 31%; price rise deferred'],
                         ['Vijaya Diagnostic Centre', 'Revenue ‘high double digit’; margin above 40%', '₹190–195cr (from ₹140–150cr)', '**Beat**: +23% and 42.7%; 1–1.5% price rise dropped'],
-                        ['Metropolis Health.', 'Revenue +14–15%; margin +100–150bp', 'About ₹65cr', '**Beat**: +17% and +210bp; guide held'],
+                        ['Metropolis Health.', 'Revenue +14–15%; margin +100–150bp', 'About ₹65cr', '**Beat**: +17% and +210bp; guide held. **Q2 FY27:** H1 +16.2% and Q2 margin +180bp, both above guide; similar pace expected in H2'],
                         ['Thyrocare Technologies', 'Revenue mid- to high-teens; margin flat', 'About ₹40cr', '**Beat** (Q2 call): revenue +25%; record franchisee additions; ₹45cr one-off Nueclear write-down'],
                         ['Suraksha Diagnostic', 'Revenue +15%; margin at least 34% (raised)', '₹70–80cr (from ₹70cr)', '**Beat**: +21% and 36%'],
                         ['Krsnaa Diagnostics', 'Rajasthan ₹100–150cr; profit margin back to ‘double digits’', 'About ₹500cr capitalised', '**Walked back**: profit margin 7% against about 13%'],
@@ -538,8 +538,8 @@ export const healthcareDiagnostic: SectorOverview = {
         {
             company: 'Metropolis Health.', rank: 2, stance: 'PRICED', segment: PATH,
             what: "A specialty-led pathology chain with 209 labs and 5,003 centres, strongest in the West and South, plus labs in Kenya and four other African markets; 43% of revenue comes from labs, hospitals and other businesses.",
-            view: "**Improving fast, but paid for.** Q1 revenue rose 17%, patients 10% and margin 210 basis points without a price rise, and CRISIL moved its outlook to positive. But goodwill and brands are 51% of assets, Core Diagnostics lost ₹3.1cr in FY26 and its margin target keeps being reworded, and management held guidance at 14–15% despite the beat. The price needs about {need:Metropolis Health.|26}% a year against my ~17%.",
-            watch: "Core Diagnostics' margin; whether a price rise holds volumes; the ratio of centres to labs rising from 24 towards 30.",
+            view: "**Improving fast, but paid for.** Q1 revenue rose 17%, patients 10% and margin 210 basis points without a price rise, and CRISIL moved its outlook to positive. But goodwill and brands are 51% of assets, Core Diagnostics lost ₹3.1cr in FY26 and its margin target keeps being reworded, and management held guidance at 14–15% despite the beat. The price needs about {need:Metropolis Health.|26}% a year against my ~17%. **13 Dec 2026 (Q2 call):** H1 revenue rose 16.2%, above the 14–15% guide, with patient volume up 10% and no price rise; the Q2 margin was 27.2%, up 180 basis points against a guided 125–170. Core Diagnostics, at break-even when bought, now earns a margin near 10%, management says. Management expects 'similar growth and margin' for the rest of the year. It stays follow: the business is beating its plan, but the price already asks for more.",
+            watch: "Growth holding near 16% without a price rise in H2; Core Diagnostics' margin moving past 10%; the ratio of centres to labs rising from 24 towards 30.",
         },
         {
             company: 'Thyrocare Technologies', rank: 3, stance: 'PRICED', segment: PATH,
@@ -556,7 +556,7 @@ export const healthcareDiagnostic: SectorOverview = {
         {
             company: 'Suraksha Diagnostic', rank: 5, stance: 'SCALEUP', segment: INTG,
             what: "An integrated diagnostic and polyclinic chain of 72 centres in eastern India, with 95.5% of revenue from West Bengal; entering Jharkhand, Tripura and Bihar.",
-            view: "**Young centres turning profitable, in one state.** Q1 revenue rose 21% and margin reached 36%, as centres under two years old moved from −19.6% to +6.5% in five quarters and mature ones earn 40.9%. But test growth halved to 10–11%, the margin on the old basis is 28%, borrowings rose about 46% in FY26 with directors' personal guarantees, and revenue guidance stays at 15%. The price needs about {need:Suraksha Diagnostic|24–25}% a year against my ~18%.",
+            view: "**Young centres turning profitable, in one state.** Q1 revenue rose 21% and margin reached 36%, as centres under two years old moved from −19.6% to +6.5% in five quarters and mature ones earn 40.9%. But test growth halved to 10–11%, the margin on the old basis is 28%, borrowings rose about 46% in FY26 with directors' personal guarantees, and revenue guidance stays at 15%. The price needs about {need:Suraksha Diagnostic|24–25}% a year against my ~18%. **13 Dec 2026:** the price now reads {label:Suraksha Diagnostic|fits} after a fall, but it is still a one-state business with test growth at 10–11%, and no filing shows hubs outside West Bengal, so it stays wait.",
             watch: 'Test-volume growth back towards 20%; the first hubs in new states; margin holding at 34% or more.',
         },
         {
