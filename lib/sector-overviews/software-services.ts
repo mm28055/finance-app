@@ -777,7 +777,7 @@ export const softwareServices: SectorOverview = {
         {
             company: 'Xtranet Technologies', rank: 13, stance: 'SCALEUP', segment: DOM,
             what: "A Bhopal system integrator that builds and runs data centres and network centres for Indian government bodies, implements ERP and runs XtraTrust, a licensed digital-signature authority; listed July 2026.",
-            view: "**Improving, but priced for promises from a company with a patchy record.** Margins rose from 6% to 17% as services grew, and the IPO repaired a stretched balance sheet. But Q1 grew 10.5% against a 35–40% target, 42% of the order book sits with one prime contractor, ₹33.6cr of receivables are over three years old with almost no provision, and it skipped eight years of consolidated filings. The price needs about {need:Xtranet Technologies|20}% a year against my ~15%.",
+            view: "**Improving, but priced for promises from a company with a patchy record.** Margins rose from 6% to 17% as services grew, and the IPO repaired a stretched balance sheet. But Q1 grew 10.5% against a 35–40% target, 42% of the order book sits with one prime contractor, ₹33.6cr of receivables are over three years old with almost no provision, and it skipped eight years of consolidated filings. The price needs about {need:Xtranet Technologies|20}% a year against my ~15%. **13 Dec 2026:** the price now reads {label:Xtranet Technologies|fits}, but the objection is governance (old receivables, missing consolidated filings), and no filing since the note changes it, so it stays pass.",
             watch: 'H1 revenue of at least ₹200cr; old receivables collected or provided for; a clean first annual report as a listed company.',
         },
     ],
