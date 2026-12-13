@@ -2224,7 +2224,11 @@
    "text": "Debt stays below half of equity at Q2 FY27",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "partly",
+   "actual": "Borrowings ₹741cr against equity of ₹1,461cr at September 2026, about 0.51x (Screener, leases included)",
+   "resolvedOn": "2026-12-13",
+   "resolvedBy": "review",
+   "outcome": "Stays follow; management keeps the 0.5x ceiling"
   },
   {
    "id": "ask-automotive-q4fy27-1",
@@ -8446,7 +8450,11 @@
    "text": "Double-digit growth excluding Pril and Fa, as guided",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "met",
+   "actual": "12.4% value growth excluding Pril and Fa in Q2 FY27 (10.2% in H1)",
+   "resolvedOn": "2026-12-13",
+   "resolvedBy": "review",
+   "outcome": "Stays follow; the margin fell to 2.5%"
   },
   {
    "id": "jyothy-labs-q2fy27-2",
@@ -8455,7 +8463,11 @@
    "text": "Volume growth staying high single-digit without Pril",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "met",
+   "actual": "8.1% volume growth excluding Pril and Fa in Q2 FY27 (6.2% in H1)",
+   "resolvedOn": "2026-12-13",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "bajaj-consumer-care-q2fy27-1",
@@ -12632,7 +12644,11 @@
    "due": "Q2 FY27",
    "ifMissed": "Stays follow",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "met",
+   "actual": "Core Diagnostics now earns a margin near 10% (Q2 FY27 call), from break-even at purchase",
+   "resolvedOn": "2026-12-13",
+   "resolvedBy": "review",
+   "outcome": "Stays follow; price Stretched"
   },
   {
    "id": "gpt-healthcare-agilus-q4fy27-1",
@@ -43405,6 +43421,18 @@
    "createdOn": "2026-12-13",
    "status": "pending",
    "project": "navin-fluorine-intl-adv-materials"
+  },
+  {
+   "id": "jyothy-labs-q4fy27-2",
+   "company": "Jyothy Labs",
+   "sector": "Consumer Durables",
+   "text": "Operating margin back above 10% by Q4 FY27 (Q2 FY27: 2.5%)",
+   "metric": "ebitdaMargin",
+   "op": ">=",
+   "target": 10,
+   "due": "Q4 FY27",
+   "createdOn": "2026-12-13",
+   "status": "pending"
   }
  ]
 }

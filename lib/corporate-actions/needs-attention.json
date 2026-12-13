@@ -5195,7 +5195,8 @@
     "sector": "Plastics",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-13: Prince Pipes stays wait: price Fits (needs ~13.9% vs my 15%), but no filing shows volume growth or stock falling; dated sentence added."
   },
   {
     "company": "Ratnaveer Precision",
@@ -5664,7 +5665,7 @@
     "company": "Shriram Pistons",
     "sector": "Auto Related",
     "subject": "New results call: Q2 FY27",
-    "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
+    "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants. 13 Dec 2026: the Q2 transcript is only on the company website (shrirampistons.com), which this session could not reach; left open.",
     "addedOn": "2026-11-09"
   },
   {
@@ -6733,14 +6734,16 @@
     "sector": "Retail",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
-    "addedOn": "2026-11-10"
+    "addedOn": "2026-11-10",
+    "handled": "2026-12-13: Electronics Mart stays wait: price Fits; Q2 revenue +19%, profit +149% (filing), but the margin test needs the festive quarters; dated sentence added."
   },
   {
     "company": "Meghmani Organics",
     "sector": "Agrochemical & Fertilizers",
     "subject": "Call drift: pass → Fits",
     "why": "Call is pass; the price check has moved from full to fits since the note. Revisit the call.",
-    "addedOn": "2026-11-10"
+    "addedOn": "2026-11-10",
+    "handled": "2026-12-13: Meghmani stays pass: price Fits, but debt, Kilburn and the negative CRISIL outlook are unchanged; dated sentence added."
   },
   {
     "company": "Sigma Advanced Systems",
@@ -6864,7 +6867,8 @@
     "sector": "Consumer Durables",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
-    "addedOn": "2026-11-10"
+    "addedOn": "2026-11-10",
+    "handled": "2026-12-13: Q2 call read (4 Nov). Growth excluding Pril and Fa 12.4% (volume 8.1%), both Q2 checkpoints met; but gross margin 34.8% and operating margin 2.5%, no guide; ₹147cr buyback at ₹215. View, watch, card and guidance row updated; a Q4 margin checkpoint added. Stays follow (price Stretched), myGrowth 11."
   },
   {
     "company": "Datamatic Global Ser",
@@ -6886,7 +6890,8 @@
     "sector": "Auto Related",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
-    "addedOn": "2026-11-10"
+    "addedOn": "2026-11-10",
+    "handled": "2026-12-13: Q2 call read. Net revenue +29.5% vs two-wheeler output +16.5%, profit +27%, guides kept; debt about 0.51x equity (checkpoint partly met); fourth Bengaluru plant due 14–15 Jan 2027; FY28 capex ~₹500cr. Projects and picture updated and stamped; view, watch, card and guidance row updated. Stays follow (price Full), myGrowth 16."
   },
   {
     "company": "Balaji Amines",
@@ -6936,7 +6941,8 @@
     "sector": "Food Products",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
-    "addedOn": "2026-11-11"
+    "addedOn": "2026-11-11",
+    "handled": "2026-12-13: Ganesh Consumer stays wait: price Fits; Q2 profit +69% and Hyderabad plant sale (filings), volume not yet back; dated sentence added."
   },
   {
     "company": "Bansal Wire Industries",
@@ -6975,14 +6981,16 @@
     "sector": "Construction",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
-    "addedOn": "2026-11-11"
+    "addedOn": "2026-11-11",
+    "handled": "2026-12-13: Q2 call read. Revenue +32% at 8.8%, profit +19%, guides kept; receivables 53 days, unbilled ₹7,174cr; consolidated net debt up to ₹3,887cr, cash ₹178cr; order book ₹80,167cr. View, watch, card and guidance row updated. The Uttar Pradesh dues checkpoint stays pending: the call gave only an all-states Jal Jeevan figure (₹2,246cr). Stays follow (price Fits, but cash not yet turned), myGrowth 9."
   },
   {
     "company": "Metropolis Health.",
     "sector": "Healthcare Diagnostic",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
-    "addedOn": "2026-11-11"
+    "addedOn": "2026-11-11",
+    "handled": "2026-12-13: Q2 call read. H1 revenue +16.2% (guide 14–15%), Q2 margin 27.2% (+180bp vs guide 125–170bp), no price rise; Core Diagnostics near 10% margin (checkpoint met). View, watch, card and guidance row updated. Stays follow (price Stretched), myGrowth 17."
   },
   {
     "company": "Exide Industries",
@@ -6996,7 +7004,8 @@
     "sector": "Commercial Services",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
-    "addedOn": "2026-11-11"
+    "addedOn": "2026-11-11",
+    "handled": "2026-12-13: Q2 call read. Revenue +1%, operating EBITDA +5%, reported margin 1.2%; general-staffing headcount down ~5,500 to 2.85 lakh after a planned exit of a loss-making client; specialised India margin 7.6%. No Q2 checkpoint due. View, watch, card and guidance row updated. Stays follow (price Fits), myGrowth 6."
   },
   {
     "company": "SJS Enterprises",
@@ -7327,7 +7336,8 @@
     "sector": "Industrials",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
-    "addedOn": "2026-11-12"
+    "addedOn": "2026-11-12",
+    "handled": "2026-12-13: Patil Automation stays wait: price Fits; H1 revenue +36%, but order book and cash not updated; dated sentence added."
   },
   {
     "company": "MMP Industries",
@@ -8764,14 +8774,16 @@
     "sector": "Software",
     "subject": "Call drift: pass → Fits",
     "why": "Call is pass; the price check has moved from full to fits since the note. Revisit the call.",
-    "addedOn": "2026-11-17"
+    "addedOn": "2026-11-17",
+    "handled": "2026-12-13: Xtranet stays pass: price Fits, governance objections unchanged; dated sentence added."
   },
   {
     "company": "Landmark Cars",
     "sector": "Retail",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
-    "addedOn": "2026-11-17"
+    "addedOn": "2026-11-17",
+    "handled": "2026-12-13: Landmark Cars stays wait: price Fits, no new filing; dated sentence added."
   },
   {
     "company": "Saksoft",
@@ -8941,21 +8953,24 @@
     "sector": "Food Products",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
-    "addedOn": "2026-11-18"
+    "addedOn": "2026-11-18",
+    "handled": "2026-12-13: Venkys stays wait: price Fits, disclosure and group receivables unchanged; dated sentence added."
   },
   {
     "company": "IG Petrochem.",
     "sector": "Chemicals",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
-    "addedOn": "2026-11-18"
+    "addedOn": "2026-11-18",
+    "handled": "2026-12-13: IG Petrochem stays wait: price Fits on peak-spread profit; Q2 profit ₹90cr, GST search closed with ₹8.05cr paid (filings); dated sentence added."
   },
   {
     "company": "JG Chemicals",
     "sector": "Chemicals",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
-    "addedOn": "2026-11-18"
+    "addedOn": "2026-11-18",
+    "handled": "2026-12-13: JG Chemicals stays wait: price Fits; no filing confirms Dahej commissioning; dated sentence added."
   },
   {
     "company": "Laser Power & Infra",
@@ -9198,7 +9213,8 @@
     "sector": "Pharma CDMO",
     "subject": "Call drift: follow → Fits",
     "why": "Call is follow; the price check has moved from full to fits since the note — a possible upgrade to own. Revisit the call.",
-    "addedOn": "2026-11-20"
+    "addedOn": "2026-11-20",
+    "handled": "2026-12-13: Innova Captab stays follow (not own yet): price Fits; Q2 revenue +30.5%, profit +43% (filing); Jammu run-rate and incentive collection to be checked with its open Q2 results-call entry; dated sentence added."
   },
   {
     "company": "Talbros Auto Compont",
@@ -9700,7 +9716,8 @@
     "sector": "Auto Related",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
-    "addedOn": "2026-11-20"
+    "addedOn": "2026-11-20",
+    "handled": "2026-12-13: Rane (Madras) stays wait: price Fits, no double-digit margin yet; dated sentence added."
   },
   {
     "company": "GSP Crop Science",
@@ -10095,14 +10112,16 @@
     "sector": "Auto Related",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
-    "addedOn": "2026-11-24"
+    "addedOn": "2026-11-24",
+    "handled": "2026-12-13: Steel Strips stays wait: price Fits; record monthly sales in Oct/Nov (filings), but exports, Bhuj and factoring unchanged; dated sentence added."
   },
   {
     "company": "Sambhv Steel Tubes",
     "sector": "Iron and Steel",
     "subject": "Call drift: follow → Fits",
     "why": "Call is follow; the price check has moved from full to fits since the note — a possible upgrade to own. Revisit the call.",
-    "addedOn": "2026-11-24"
+    "addedOn": "2026-11-24",
+    "handled": "2026-12-13: Sambhv stays follow (not own yet): price Fits, Kesda not yet visibly on time; dated sentence added."
   },
   {
     "company": "OSEL Devices",
@@ -10556,7 +10575,8 @@
     "sector": "Logistics",
     "subject": "Call drift: follow → Fits",
     "why": "Call is follow; the price check has moved from full to fits since the note — a possible upgrade to own. Revisit the call.",
-    "addedOn": "2026-12-04"
+    "addedOn": "2026-12-04",
+    "handled": "2026-12-13: Shadowfax stays follow (not own yet): price Fits, customer concentration still undisclosed; small WeFast purchase logged; dated sentence added."
   },
   {
     "company": "ZF Comm Vehic Contr",
@@ -10798,7 +10818,8 @@
     "sector": "Consumer Durables",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
-    "addedOn": "2026-12-09"
+    "addedOn": "2026-12-09",
+    "handled": "2026-12-13: Greenply stays wait: price Fits, one of the two plywood quarters asked for; dated sentence added."
   },
   {
     "company": "CMR Green Tech",
@@ -10848,14 +10869,16 @@
     "sector": "Healthcare Diagnostic",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from stretched to fits since the note. Revisit the call.",
-    "addedOn": "2026-12-10"
+    "addedOn": "2026-12-10",
+    "handled": "2026-12-13: Suraksha stays wait: price Fits, still one state and 10–11% test growth; dated sentence added."
   },
   {
     "company": "Gandhar Oil Refinery (India)",
     "sector": "Oil",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
-    "addedOn": "2026-12-10"
+    "addedOn": "2026-12-10",
+    "handled": "2026-12-13: Gandhar stays wait: Fits only on peak-spread profit; small promoter buying (₹10cr) logged; dated sentence added."
   },
   {
     "company": "Galaxy Surfactants",
