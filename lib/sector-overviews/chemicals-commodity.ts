@@ -730,7 +730,7 @@ export const chemicalsCommodity: SectorOverview = {
         {
             company: 'IG Petrochem.', rank: 7, stance: 'CYCLICAL', segment: STYR,
             what: "India's largest phthalic-anhydride maker (about half the market) and only maleic-anhydride maker, at one Taloja site, adding a 75,000-tonne plasticiser plant.",
-            view: "**A genuine cost edge, but earnings are the spread and governance needs answers.** It earns $100–120 a tonne above the market spread and its duty was extended for five years. But profit swung from ₹2cr in FY26 to ₹66cr in one quarter, volume is stuck near 2 lakh tonnes, the plasticiser plant is six months late, and a loss-making Dubai arm holds ₹158cr. The price needs about {need:IG Petrochem.|15}% a year against my ~10%.",
+            view: "**A genuine cost edge, but earnings are the spread and governance needs answers.** It earns $100–120 a tonne above the market spread and its duty was extended for five years. But profit swung from ₹2cr in FY26 to ₹66cr in one quarter, volume is stuck near 2 lakh tonnes, the plasticiser plant is six months late, and a loss-making Dubai arm holds ₹158cr. The price needs about {need:IG Petrochem.|15}% a year against my ~10%. **13 Dec 2026:** the price now reads {label:IG Petrochem.|fits}; Q2 profit jumped to ₹90cr on the spread and a ₹10 dividend was paid, and a GST search ended with ₹8.05cr paid (filings). Peak-spread profit is what this note warns against valuing, and the Dubai questions remain, so it stays wait.",
             watch: 'Phthalic volume back to 50,000 tonnes a quarter; first plasticiser sales and margin; an explanation of the Dubai subsidiary.',
         },
         {
