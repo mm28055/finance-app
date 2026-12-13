@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T07:26:22.527Z",
+ "updated": "2026-12-13T05:52:03.784Z",
  "from": "2026-09-01",
- "to": "2026-12-12",
+ "to": "2026-12-13",
  "companiesBySector": {
   "Construction - Power": 9,
   "Oil": 12,
@@ -26,7 +26,7 @@
   "Agrochemical & Fertilizers": 15,
   "Consumer Durables": 45,
   "Chemicals": 53,
-  "Textile": 2,
+  "Textile": 3,
   "Retail": 23,
   "Pharma CDMO": 16,
   "Food Products": 22,
@@ -77,6 +77,78 @@
    "url": "https://nsearchives.nseindia.in/corporate/APOLLO_12122026000301_AMS_Outcome_of_allotment_Committee_Meeting.pdf",
    "impact": "high",
    "impactWhy": "Fund-raise with equity and warrants exceeds 5% dilution threshold."
+  },
+  {
+   "company": "Suraksha Diagnostic",
+   "sector": "Healthcare Diagnostic",
+   "date": "2026-12-12",
+   "category": "Promoter trade",
+   "tone": "good",
+   "headline": "Promoter group bought 0.38% (₹5.9cr) at about ₹291",
+   "summary": "Promoter and promoter group members Ritu Mittal, Sarla Kejriwal, Raman Kejriwal, and Somnath Chatterjee bought a 0.38% stake (2,01,500 shares) via market purchases for ₹5.9cr at an average price of ₹291, compared to the current price of ₹284. The purchase increased their holding from 29.8% to 30.2%.",
+   "url": "https://nsearchives.nseindia.in/corporate/ixbrl/IT_24149_20261212_173552345_WEB.html",
+   "impact": "high",
+   "impactWhy": "Promoter group purchased 0.38% stake via market purchases."
+  },
+  {
+   "company": "Zen Technologies",
+   "sector": "Aerospace defence",
+   "date": "2026-12-12",
+   "category": "Legal",
+   "tone": "watch",
+   "headline": "Subsidiary ARI debarred from DGMA maritime training tender",
+   "summary": "DGMA debarred Zen Technologies' wholly owned subsidiary Applied Research International (ARI) from participating in its Maritime Training Ecosystem project, where ARI's consortium was L1 with a ₹24.21 crore quote (2.9% of annual sales). The order is specific to this engagement and does not apply to other tenders, departments, or existing contracts. ARI disputes the findings and has challenged the proceedings before the Bombay High Court.",
+   "url": "https://nsearchives.nseindia.in/corporate/ZENTEC_12122026230502_Zen_SE_Intimation_ARI_DGMA_Order_Signed.pdf",
+   "impact": "normal",
+   "impactWhy": "Debarment is limited to single tender representing under 3% of sales."
+  },
+  {
+   "company": "Travel Food Services",
+   "sector": "Hotels and Travels",
+   "date": "2026-12-12",
+   "category": "Management change",
+   "tone": "watch",
+   "headline": "CFO & Whole-Time Director Vikas Kapoor resigns; named Nominee Director",
+   "summary": "Vikas Kapoor has stepped down as Whole-time Director, Chief Financial Officer, and Key Managerial Personnel effective December 11, 2026, citing personal career aspirations. Following his resignation, the Board approved his appointment as a Non-Executive, Non-Independent Nominee Director effective December 12, 2026. The company did not announce an incoming CFO in the filing.",
+   "url": "https://nsearchives.nseindia.in/corporate/TRAVELFOOD_12122026210456_TFSUpdateonresignationofCFOandWTD12122026.pdf",
+   "impact": "high",
+   "impactWhy": "Exit of Chief Financial Officer Vikas Kapoor."
+  },
+  {
+   "company": "Max Estates",
+   "sector": "Realty",
+   "date": "2026-12-12",
+   "category": "Acquisition",
+   "tone": "watch",
+   "headline": "Allots ₹420.2cr shares to acquire 84.7-acre Delhi land",
+   "summary": "Max Estates completed the acquisition of nine land-owning companies holding an 84.7-acre land platform in Najafgarh, Delhi, via a share swap worth ₹420.23 crore. The company allotted 70,33,162 shares at ₹597.50 each (versus the current share price of ₹606.70), primarily to promoter entities, expanding equity by 4.30% (diluting existing holders by 4.12%). The deal value is more than double the company's yearly sales of ₹204 crore.",
+   "url": "https://nsearchives.nseindia.in/corporate/MEL_12122026193542_Allotment_Intimation_of_pref_issue_12122026.pdf",
+   "impact": "normal",
+   "impactWhy": "Land acquisition equity dilution is under 5%."
+  },
+  {
+   "company": "Affle 3i",
+   "sector": "Software",
+   "date": "2026-12-12",
+   "category": "Acquisition",
+   "tone": "watch",
+   "headline": "Perion receives competing buyout proposal; $14.7m breakup fee payable",
+   "summary": "Perion Network received a competing proposal from a third party prior to the go-shop deadline under its merger agreement with Affle 3i. While Perion's board has designated the bidder an Excluded Party without changing its recommendation, Affle would receive a ~$14.7m termination fee if Perion accepts a superior proposal. Affle is currently reviewing the proposal to evaluate its options.",
+   "url": "https://nsearchives.nseindia.in/corporate/AFFLE_12122026181740_Intimation_Update_on_Perion_acquisition.pdf",
+   "impact": "normal",
+   "impactWhy": "Interim merger process update regarding a competing bid."
+  },
+  {
+   "company": "Rubicon Research",
+   "sector": "Pharma",
+   "date": "2026-12-12",
+   "category": "Operations",
+   "tone": "good",
+   "headline": "US FDA issues EIR closing Pithampur plant inspection",
+   "summary": "Rubicon Research received an Establishment Inspection Report (EIR) from the US FDA formally closing the pre-approval inspection of its Pithampur facility. The inspection, conducted in July 2026, had concluded with two procedural Form 483 observations. The clearance clears the regulatory hurdle for commercial ramp-up at the facility in CY2027.",
+   "url": "https://nsearchives.nseindia.in/corporate/9823522970_12122026143107_RRLSEIntimationPithampurUSFDA12Dec2026.pdf",
+   "impact": "high",
+   "impactWhy": "US FDA EIR formally closes inspection, clearing plant for commercial ramp-up."
   },
   {
    "company": "Sandhar Technologies",
