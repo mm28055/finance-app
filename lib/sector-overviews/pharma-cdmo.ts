@@ -751,7 +751,7 @@ export const pharmaCdmo: SectorOverview = {
         {
             company: 'Innova Captab', rank: 7, stance: 'SCALEUP', segment: CONVERT,
             what: "Contract maker of formulations for Indian brand owners (70% of revenue) plus its own branded generics, with a new Jammu plant for antibiotics.",
-            view: "**Fast growth with a new plant filling.** Revenue +34%, volume about 22%, and Jammu turned EBITDA-positive as promised, with a peak of ₹1,400cr in view. But management caps the long-run margin at 17–18%, part of profit is Jammu tax incentives (₹55cr still to collect), and returns fell from 31% to 15% while Jammu was built. The price needs about {need:Innova Captab|23}% a year against my ~18%.",
+            view: "**Fast growth with a new plant filling.** Revenue +34%, volume about 22%, and Jammu turned EBITDA-positive as promised, with a peak of ₹1,400cr in view. But management caps the long-run margin at 17–18%, part of profit is Jammu tax incentives (₹55cr still to collect), and returns fell from 31% to 15% while Jammu was built. The price needs about {need:Innova Captab|23}% a year against my ~18%. **13 Dec 2026:** the price now reads {label:Innova Captab|fits} and Q2 revenue rose 30.5% and profit 43% (filing), but Jammu's quarterly sales and the collection of its tax incentives, my conditions for owning it, await the Q2 call review, so it stays follow for now.",
             watch: 'Jammu reaching ₹150cr a quarter; incentives collected in cash; export approvals for Jammu by end-FY27.',
         },
         {
