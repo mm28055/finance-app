@@ -151,9 +151,12 @@ Use bullet points extensively for metrics, targets, and key findings to ensure h
 - **Growth Drivers**: Provide a numbered list of the specific long-term growth drivers mentioned (e.g., new products, market expansion, M&A).
 
 ## Financial Performance & Segment Analysis
-- **Segment/Business Unit Split**: Use bullets for Revenue/EBITDA contribution by segment.
-- **Margin Dynamics**: Analyze Pricing Power vs. Cost Inflation. Did they pass costs on to customers?
-- **One-time Items**: Call out non-recurring gains/costs.
+Keep this section easy to scan: two small tables and a few short lines. Outside the tables, no more than 120 words. Quarter figures only (no half-year or nine-month repeats). Round to whole crores (₹2,919cr) and percentages to whole numbers (margins to one decimal). Leave out per-unit prices, volumes and sub-segment detail unless the quarter's story turns on them, and never repeat a figure given elsewhere in the brief. Do not comment on how the slides are laid out or extracted; if a figure is unclear, leave it out.
+- **Quarter at a Glance**: a markdown table with exactly these columns: | | <quarter, e.g. Q2 FY27> | vs last year | vs last quarter |, and three rows: Revenue, EBITDA (margin in brackets, e.g. "₹331cr (11.4%)"), PAT. Say in a few words under the table if the figures are standalone rather than consolidated, or if PAT includes an exceptional item.
+- **What Drove It**: 2 short sub-bullets in plain words, one key number each.
+- **Segments**: a markdown table | Segment | Revenue | vs last year | EBITDA margin |, at most 5 rows, biggest first; use "–" where a figure is not given. If the company gives no segment figures, write one line saying so and give the revenue mix only if it is clearly stated.
+- **Margin Dynamics**: 1–2 sentences: did prices keep up with costs?
+- **One-time Items**: one line, or "None".
 
 ## Order Book & Revenue Visibility
 - **Current Order Book**: Total value and breakdown (use bullets).
