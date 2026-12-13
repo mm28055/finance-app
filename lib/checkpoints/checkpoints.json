@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "checkpoints": [
   {
    "id": "krishna-defence-and-allied-industries-q3fy27-1",
@@ -4956,7 +4956,11 @@
    "text": "Chemours data-centre cooling-fluid plant started by the end of Q2 FY27",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "missed",
+   "actual": "Not started by end of Q2 FY27; the Q2 call moved commissioning to Q3 FY27",
+   "resolvedOn": "2026-12-13",
+   "resolvedBy": "review",
+   "outcome": "Stays follow; a short, deliberate delay with orders in hand"
   },
   {
    "id": "navin-fluorine-intl-q3fy27-1",
@@ -4965,7 +4969,11 @@
    "text": "15,000 tonnes of extra R-32 capacity commissioned in Q3 FY27",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "met",
+   "actual": "Commercial operation of up to 15,000 t R-32-equivalent began at Surat on 12 Nov 2026 (NSE filing)",
+   "resolvedOn": "2026-12-13",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "navin-fluorine-intl-q4fy27-1",
@@ -8110,7 +8118,11 @@
    "ifMet": "Move up to own",
    "ifMissed": "Stays follow",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "met",
+   "actual": "Stock ₹257cr at September against ₹259cr in March while H1 sales rose 15%",
+   "resolvedOn": "2026-12-13",
+   "resolvedBy": "review",
+   "outcome": "Stays follow: quartz volume, the other condition for own, grew only 10%"
   },
   {
    "id": "carysil-q2fy27-2",
@@ -8119,7 +8131,11 @@
    "text": "Quartz-sink volume growth back above 15% in Q2 once delayed containers ship",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "missed",
+   "actual": "Quartz-sink volume +10% in Q2 FY27 (2.17 lakh sinks)",
+   "resolvedOn": "2026-12-13",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "carysil-q4fy27-1",
@@ -27489,8 +27505,12 @@
    "text": "Extra 15,000t R-32 capacity commissioned",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
-   "project": "navin-fluorine-intl-r32"
+   "status": "met",
+   "project": "navin-fluorine-intl-r32",
+   "actual": "Commercial operation began 12 Nov 2026, ramping up progressively (NSE filing)",
+   "resolvedOn": "2026-12-13",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "navin-fluorine-intl-cgmp4-ph2-m1",
@@ -27509,8 +27529,12 @@
    "text": "Chemours plant completed",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
-   "project": "navin-fluorine-intl-chemours"
+   "status": "missed",
+   "project": "navin-fluorine-intl-chemours",
+   "actual": "Not completed in Q2 FY27; now due in Q3 FY27 (Q2 call)",
+   "resolvedOn": "2026-12-13",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "navin-fluorine-intl-adv-materials-m1",
@@ -27520,7 +27544,13 @@
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
    "status": "pending",
-   "project": "navin-fluorine-intl-adv-materials"
+   "project": "navin-fluorine-intl-adv-materials",
+   "revisions": [
+    {
+     "on": "2026-12-13",
+     "text": "Q2 FY27 call: the advanced-materials capacity is now expected to commission by Q2 FY28"
+    }
+   ]
   },
   {
    "id": "navin-fluorine-intl-dahej-mpp-m1",
@@ -27529,8 +27559,12 @@
    "text": "Dahej MPP debottlenecking completed",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
-   "project": "navin-fluorine-intl-dahej-mpp"
+   "status": "met",
+   "project": "navin-fluorine-intl-dahej-mpp",
+   "actual": "Commercial production and dispatches began 29 Sep 2026 (NSE filing), ahead of the Q3 FY27 target",
+   "resolvedOn": "2026-12-13",
+   "resolvedBy": "review",
+   "outcome": "Stays follow"
   },
   {
    "id": "gujarat-fluorochemic-battery-materials-m1",
@@ -43351,6 +43385,26 @@
    "createdOn": "2026-12-12",
    "status": "pending",
    "project": "vardhman-textiles-dhar"
+  },
+  {
+   "id": "navin-fluorine-intl-chemours-m2",
+   "company": "Navin Fluorine Intl",
+   "sector": "Chemicals",
+   "text": "Chemours plant commissioned in Q3 FY27 (Q2 FY27 call)",
+   "due": "Q3 FY27",
+   "createdOn": "2026-12-13",
+   "status": "pending",
+   "project": "navin-fluorine-intl-chemours"
+  },
+  {
+   "id": "navin-fluorine-intl-adv-materials-m2",
+   "company": "Navin Fluorine Intl",
+   "sector": "Chemicals",
+   "text": "Advanced-materials capacity commissioned by Q2 FY28 (Q2 FY27 call)",
+   "due": "Q2 FY28",
+   "createdOn": "2026-12-13",
+   "status": "pending",
+   "project": "navin-fluorine-intl-adv-materials"
   }
  ]
 }

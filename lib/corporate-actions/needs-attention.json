@@ -4,7 +4,7 @@
     "sector": "Elect and Refrac",
     "exDate": "07-Sep-2026",
     "subject": "Demerger",
-    "why": "Demerger — note updated 28 Sep 2026. Still open: add the electrode company (HEG Graphite Ltd, renamed HEG Limited on 12 Oct 2026; listing expected second half of October 2026) to Elect and Refrac once it trades, and put HEG Advanced Materials into the live table once it files results of its own. Not listed as of 16 Oct. 18 Oct 2026: still not listed (no Screener page yet). 21 Oct 2026: still not listed (Screener finds only HEG Advanced Materials). 23 Oct 2026: still not listed (Screener finds only HEG Advanced Materials). 25 Oct 2026: still not listed (Screener finds only HEG Advanced Materials). 28 Oct 2026: still not listed (Screener finds only HEG Advanced Materials). 30 Oct 2026: still not listed (Screener finds only HEG Advanced Materials). 1 Nov 2026: the electrode company is still not on the dashboard list (companies.json shows only HEG); left open. 4 Nov 2026: the electrode company is still not on the dashboard list (companies.json shows only HEG); on 3 Nov the board approved ₹2,581cr of new carbon-materials capex (noted in the HEG section); left open. 7 Nov 2026: still not listed (NSE's equity list and Screener show only HEG Advanced Materials). When it trades: business card only (no Tab 1 section, per Manish 7 Nov), plus the ₹650cr electrode expansion to 115,000 tonnes (due early 2028) as a project. 8 Nov 2026: HEG Limited (the electrode company) is still not in the company list or filings, so not yet trading; left open. 11 Nov 2026: still not listed (Screener finds only HEG Advanced Materials). 15 Nov 2026: still not listed (the company list has only HEG, ticker HEGAM); left open. 18 Nov 2026: still not listed (the company list has only HEG, ticker HEGAM; the 16 Nov filing is a non-binding anode MoU by TACC); left open. 22 Nov 2026: still not listed (the company list has only HEG); left open. 25 Nov 2026: still not listed (Screener finds only HEG Advanced Materials); left open. 29 Nov 2026: Screener now has a page for HEG Ltd (HEGRAPHITE) but it shows no price, and the dashboard list still has only HEG (HEG Advanced Materials); not yet trading; left open. 2 Dec 2026: HEG Ltd (HEGRAPHITE) listed on 27 Nov 2026, but Screener still shows no price and it is not in the dashboard list, which has not been refreshed since 27 Nov because the daily sync is stopped by a GitHub billing lock; left open until it is on the list. 9 Dec 2026: HEG Ltd (the electrode company) is still not in the dashboard list (companies.json, refreshed 9 Dec, has only HEG, ticker HEGAM); left open.",
+    "why": "Demerger — note updated 28 Sep 2026. Still open: add the electrode company (HEG Graphite Ltd, renamed HEG Limited on 12 Oct 2026; listing expected second half of October 2026) to Elect and Refrac once it trades, and put HEG Advanced Materials into the live table once it files results of its own. Not listed as of 16 Oct. 18 Oct 2026: still not listed (no Screener page yet). 21 Oct 2026: still not listed (Screener finds only HEG Advanced Materials). 23 Oct 2026: still not listed (Screener finds only HEG Advanced Materials). 25 Oct 2026: still not listed (Screener finds only HEG Advanced Materials). 28 Oct 2026: still not listed (Screener finds only HEG Advanced Materials). 30 Oct 2026: still not listed (Screener finds only HEG Advanced Materials). 1 Nov 2026: the electrode company is still not on the dashboard list (companies.json shows only HEG); left open. 4 Nov 2026: the electrode company is still not on the dashboard list (companies.json shows only HEG); on 3 Nov the board approved ₹2,581cr of new carbon-materials capex (noted in the HEG section); left open. 7 Nov 2026: still not listed (NSE's equity list and Screener show only HEG Advanced Materials). When it trades: business card only (no Tab 1 section, per Manish 7 Nov), plus the ₹650cr electrode expansion to 115,000 tonnes (due early 2028) as a project. 8 Nov 2026: HEG Limited (the electrode company) is still not in the company list or filings, so not yet trading; left open. 11 Nov 2026: still not listed (Screener finds only HEG Advanced Materials). 15 Nov 2026: still not listed (the company list has only HEG, ticker HEGAM); left open. 18 Nov 2026: still not listed (the company list has only HEG, ticker HEGAM; the 16 Nov filing is a non-binding anode MoU by TACC); left open. 22 Nov 2026: still not listed (the company list has only HEG); left open. 25 Nov 2026: still not listed (Screener finds only HEG Advanced Materials); left open. 29 Nov 2026: Screener now has a page for HEG Ltd (HEGRAPHITE) but it shows no price, and the dashboard list still has only HEG (HEG Advanced Materials); not yet trading; left open. 2 Dec 2026: HEG Ltd (HEGRAPHITE) listed on 27 Nov 2026, but Screener still shows no price and it is not in the dashboard list, which has not been refreshed since 27 Nov because the daily sync is stopped by a GitHub billing lock; left open until it is on the list. 9 Dec 2026: HEG Ltd (the electrode company) is still not in the dashboard list (companies.json, refreshed 9 Dec, has only HEG, ticker HEGAM); left open. 13 Dec 2026: HEG Ltd trades (Screener HEGRAPHITE, about ₹11,700cr) but is still not in companies.json; left open until the daily sync adds it.",
     "addedOn": "2026-09-28"
   },
   {
@@ -6093,7 +6093,8 @@
     "sector": "Chemicals",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-13: Q2 call read (30 Oct). Revenue +57%, margin 34.2%, profit +81%; FY27 margin to hold near H1; CDMO on time for US$100m; Solstice HFO contract to Dec 2032; Chemours slipped to Q3 FY27, advanced materials to Q2 FY28. Checkpoints judged (Chemours missed; R-32 and Dahej met), revisions and two new milestones added, projects, capacity and picture redrawn; view, watch, card and guidance row updated. Stays follow (price Stretched), myGrowth 20."
   },
   {
     "company": "JG Chemicals",
@@ -6819,7 +6820,8 @@
     "sector": "Consumer Durables",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
-    "addedOn": "2026-11-10"
+    "addedOn": "2026-11-10",
+    "handled": "2026-12-13: Q2 call read (5 Nov). Revenue +15%, guides kept (15% growth, 18–20% margin), margin 19.4%, quartz volume +10%, stock flat while sales grew, CFO left. Both Q2 checkpoints judged (stock days met, quartz volume missed); view, watch, card and section-1/6 rows updated. Stays follow, myGrowth 16."
   },
   {
     "company": "KSH International",
@@ -6840,7 +6842,8 @@
     "sector": "Retail",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
-    "addedOn": "2026-11-10"
+    "addedOn": "2026-11-10",
+    "handled": "2026-12-13: Q2 call read (3 Nov). Sales +10% (about 15% adjusted for festive timing), margin +0.7 points, profit +29%; guides kept. Stock up to about ₹1,828cr; turns now promised in 12–18 months; ₹150–175cr H2 free cash promised for debt. View, watch, card and guidance row updated. No pending checkpoint due in Q2 (four already pending, so no new one). Price now reads Fits, but it stays follow until stock falls; myGrowth 18."
   },
   {
     "company": "Balaji Amines",
@@ -7672,7 +7675,8 @@
     "sector": "Chemicals",
     "subject": "Projects: started commercial operation of up to 15,000 tonnes a year of new R32-equivalent HFC capacity at Surat (₹236.5cr; 12 Nov 2026)",
     "why": "Filing of 2026-11-12: commercial operations began at the additional HFC (R32) capacity at Surat, to ramp up progressively. Move the matching project's status on (or add it with 1–3 milestones), settle its due milestone, update capacity, redraw and stamp the picture, and correct the note and card once; best handled together with the open Q2 FY27 results-call entry. Raised by the 13 Nov 2026 weekly review (filings pass), which stopped at 25 follow-ups. Source: https://nsearchives.nseindia.com/corporate/NAVINFLUOR_12112026192025_Intimation_under_Reg30commercialisation_of_R32Final.pdf",
-    "addedOn": "2026-11-13"
+    "addedOn": "2026-11-13",
+    "handled": "2026-12-13: R-32 project moved to started (commercial operation 12 Nov 2026), its Q3 FY27 milestone and checkpoint met, capacity and picture redrawn and stamped, note and card updated, together with the Q2 results call."
   },
   {
     "company": "Man Industries (I)",
@@ -10459,7 +10463,8 @@
       "isin": "INE0Y9J01020",
       "listedOn": "2026-11-27"
     },
-    "addedOn": "2026-11-26"
+    "addedOn": "2026-11-26",
+    "handled": "2026-12-13: Duplicate of the open 28 Sep 2026 HEG demerger entry, which carries the work. HEG Ltd (HEGRAPHITE) now trades (Screener: ₹606, market value about ₹11,700cr) but is still not in the dashboard list (companies.json has only HEG Advanced Materials, ticker HEGAM), so it cannot be added yet."
   },
   {
     "company": "Mishra Dhatu Nigam (MIDHANI)",
@@ -10543,7 +10548,8 @@
       "isin": "INE0Y9J01020",
       "listedOn": "2026-11-27"
     },
-    "addedOn": "2026-12-04"
+    "addedOn": "2026-12-04",
+    "handled": "2026-12-13: Duplicate of the open 28 Sep 2026 HEG demerger entry, which carries the work. HEG Ltd (HEGRAPHITE) now trades (Screener: ₹606, market value about ₹11,700cr) but is still not in the dashboard list (companies.json has only HEG Advanced Materials, ticker HEGAM), so it cannot be added yet."
   },
   {
     "company": "Shadowfax Tech.",
@@ -10578,7 +10584,8 @@
     "sector": "Oil",
     "subject": "Not in the Oil note",
     "why": "Add a company section to the Oil note (or write the note if the sector has none). 9 Dec 2026: no card yet; no room this run, so added to Needs a session; left open.",
-    "addedOn": "2026-12-04"
+    "addedOn": "2026-12-04",
+    "handled": "2026-12-13: ABS Marine Services card, card data, management, capacity and checkpoints were added on 9 Dec 2026 (commit \"Commercial Services: Sanghvi Movers Q2 FY27 call\"); nothing left to do."
   },
   {
     "company": "Ajanta Pharma",
@@ -10739,14 +10746,16 @@
     "sector": "Textile",
     "subject": "Not in the Textile note",
     "why": "Add a company section to the Textile note (or write the note if the sector has none). 9 Dec 2026: no Textile note exists; added to Needs a session; left open.",
-    "addedOn": "2026-12-08"
+    "addedOn": "2026-12-08",
+    "handled": "2026-12-13: The Textile note was started on 9 Dec 2026 with a Kitex Garments card (avoid), card data, management, capacity and checkpoints; Tab 1 skipped by the owner's rule. Done."
   },
   {
     "company": "Arvind",
     "sector": "Textile",
     "subject": "Not in the Textile note",
     "why": "Add a company section to the Textile note (or write the note if the sector has none). 9 Dec 2026: no Textile note exists; added to Needs a session; left open.",
-    "addedOn": "2026-12-08"
+    "addedOn": "2026-12-08",
+    "handled": "2026-12-13: The Textile note was started on 9 Dec 2026 with an Arvind card (follow), card data, management, capacity and checkpoints; Tab 1 skipped by the owner's rule. Done."
   },
   {
     "company": "ABS Marine Services",
@@ -10831,7 +10840,8 @@
       "isin": "INE0Y9J01020",
       "listedOn": "2026-11-27"
     },
-    "addedOn": "2026-12-10"
+    "addedOn": "2026-12-10",
+    "handled": "2026-12-13: Duplicate of the open 28 Sep 2026 HEG demerger entry, which carries the work. HEG Ltd (HEGRAPHITE) now trades (Screener: ₹606, market value about ₹11,700cr) but is still not in the dashboard list (companies.json has only HEG Advanced Materials, ticker HEGAM), so it cannot be added yet."
   },
   {
     "company": "Suraksha Diagnostic",
