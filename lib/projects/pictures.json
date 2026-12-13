@@ -25252,13 +25252,13 @@
   },
   {
    "company": "Navin Fluorine Intl",
-   "fingerprint": "4263cf02d143d926",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "7981d0b5aba8986f",
+   "checkedOn": "2026-12-13",
    "lines": {
     "heading": "How full each line is (Q4 FY26 call)",
     "items": [
      {
-      "name": "HFO plant for Honeywell",
+      "name": "HFO plant for Solstice (formerly Honeywell)",
       "size": "sales about ₹460–470cr a year so far (analyst's figure, from the annual report)",
       "usedPct": 80,
       "usedLabel": "about 80% used"
@@ -25267,7 +25267,7 @@
    },
    "adds": [
     {
-     "heading": "What the R-32 expansion adds (Q3 FY27, before the December 2027 quota cut-off)",
+     "heading": "What the R-32 expansion adds (commercial operation since 12 Nov 2026, ramping up; before the December 2027 quota cut-off)",
      "projectId": "navin-fluorine-intl-r32",
      "bars": [
       {
@@ -25276,7 +25276,7 @@
        "base": 9500,
        "add": 15000,
        "baseLabel": "today about 9,500 t (9,000–10,000 t)",
-       "addLabel": "+15,000 t",
+       "addLabel": "+15,000 t (started 12 Nov 2026)",
        "right": "about +150–167%"
       }
      ],
@@ -25292,13 +25292,13 @@
       "name": "R-32 expansion",
       "sub": "own cash",
       "total": 236.5,
-      "right": "₹236.5cr",
-      "status": "building",
+      "right": "₹236.5cr, running since 12 Nov 2026",
+      "status": "started",
       "projectId": "navin-fluorine-intl-r32"
      },
      {
       "name": "cGMP4 Phase 2 (drug manufacturing)",
-      "sub": "own cash; part of the ₹288cr cGMP4 programme approved Feb 2024; for a European partner. At the targeted 3x asset turn it could support about ₹375cr of sales",
+      "sub": "own cash; part of the ₹288cr cGMP4 programme approved Feb 2024; for a European partner. At the targeted 3x asset turn it could support about ₹375cr of sales; Q2 FY27 call: on plan for end of Q4 FY27",
       "total": 125,
       "right": "₹125cr",
       "status": "building",
@@ -25306,14 +25306,14 @@
      },
      {
       "name": "Chemours cooling-fluid plant",
-      "sub": "two-phase immersion-cooling fluid for data centres; Navin is the only supplier; initial capacity to test market size",
+      "sub": "two-phase immersion-cooling fluid for data centres; Navin is the only supplier; initial capacity to test market size; Q2 FY27 call: commissioning in Q3 FY27, a delay management calls a deliberate choice of process route, with orders in hand",
       "right": "US$14m (US$5m paid by Chemours)",
       "status": "building",
       "projectId": "navin-fluorine-intl-chemours"
      },
      {
       "name": "Advanced materials capacity",
-      "sub": "own cash; in two phases, at Surat; chip, display and defence (DRDO) fluorine products; for growth beyond FY28",
+      "sub": "own cash; in two phases, at Surat; chip, display and defence (DRDO) fluorine products; for growth beyond FY28; Q2 FY27 call: commissioning by Q2 FY28",
       "total": 90,
       "right": "₹90cr",
       "status": "building",
@@ -25337,11 +25337,11 @@
     },
     {
      "when": "Q2 FY27",
-     "tone": "next",
+     "tone": "done",
      "milestones": [
       "navin-fluorine-intl-chemours-m1"
      ],
-     "sub": "Q1 FY27 call: by end of Q2 FY27. Q4 FY26 call had said end-June or early July. No completion filing seen by 23 Oct 2026"
+     "sub": "Missed: the Q1 FY27 call had said by end of Q2 FY27 (the Q4 FY26 call, end-June or early July); the Q2 FY27 call moved it to Q3 FY27"
     },
     {
      "when": "29 Sep 2026",
@@ -25352,12 +25352,20 @@
      "sub": "Commercial production and dispatches started (NSE filing), ahead of the Q3 FY27 target"
     },
     {
-     "when": "Q3 FY27",
-     "tone": "next",
+     "when": "12 Nov 2026",
+     "tone": "done",
      "milestones": [
       "navin-fluorine-intl-r32-m1"
      ],
-     "sub": "'Remains on track' in both calls"
+     "sub": "Commercial operation began at Surat (NSE filing), ramping up progressively; on time for Q3 FY27"
+    },
+    {
+     "when": "Q3 FY27",
+     "tone": "next",
+     "milestones": [
+      "navin-fluorine-intl-chemours-m2"
+     ],
+     "sub": "Management changed this on 30 Oct 2026 (Q2 FY27 call), from end of Q2 FY27"
     },
     {
      "when": "Q4 FY27",
@@ -25366,7 +25374,14 @@
       "navin-fluorine-intl-cgmp4-ph2-m1",
       "navin-fluorine-intl-adv-materials-m1"
      ],
-     "sub": "Advanced materials first phase about the middle of Q4 FY27; second phase after that (analysts on the call spoke of Q2 FY28)"
+     "sub": "Advanced materials: the Q1 FY27 call put the first phase about mid-Q4 FY27; management changed this on 30 Oct 2026 to Q2 FY28"
+    },
+    {
+     "when": "Q2 FY28",
+     "tone": "next",
+     "milestones": [
+      "navin-fluorine-intl-adv-materials-m2"
+     ]
     },
     {
      "when": "FY28",
@@ -25376,16 +25391,16 @@
     {
      "when": "FY29",
      "tone": "later",
-     "text": "cGMP4 block aimed at about 3x asset turns"
+     "text": "cGMP4 block aimed at about 3x asset turns; Phases 1 and 2 together could bring about ₹900–1,000cr a year by FY28–FY29 (Q2 FY27 call)"
     }
    ],
    "notes": [
-    "Today: HF acid 60,000 t a year (Surat and Dahej), 'good enough for the next four to five years'; R-32 about 9,000–10,000 t; a dedicated HFO plant for Honeywell; multipurpose specialty plants at Dahej and Surat",
+    "Today: HF acid 60,000 t a year (Surat and Dahej), 'good enough for the next four to five years'; R-32 about 9,000–10,000 t plus the new 15,000 t; a dedicated HFO plant for Solstice (formerly Honeywell), whose contract was extended on 29 Oct 2026 by four years to December 2032, adding about US$180m of revenue potential; multipurpose specialty plants at Dahej and Surat",
     "Management sees visibility for almost 80% capacity use in FY27 (said in the Q4 FY26 call while discussing agrochemical specialty)",
     "Contract drug manufacturing aimed at US$100m in FY27 ('very much on track') and more beyond FY28",
-    "More than ₹3,000cr spent on plants over the last five years (an analyst's figure on the Q1 FY27 call) and about as much again planned over the next three to four years; all current projects are paid from own cash"
+    "More than ₹3,000cr spent on plants over the last five years (an analyst's figure on the Q1 FY27 call); about ₹700cr of capex in FY27 (₹300–310cr in H1) within a ₹700–1,000cr a year frame (Q2 FY27 call); all current projects are paid from own cash"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (Apr 2026), Dahej commissioning 29 Sep 2026 (NSE) and sector note"
+   "source": "Q2 FY27 call (Oct 2026), R-32 filing (12 Nov 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (Apr 2026), Dahej commissioning 29 Sep 2026 (NSE) and sector note"
   },
   {
    "company": "NCC",

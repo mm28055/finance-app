@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "projects": [
   {
    "id": "azad-engineering-dedicated-plants-ramp",
@@ -3582,9 +3582,9 @@
    "what": "Extra HFC capacity equal to up to 15,000 tonnes of R-32, on top of about 9,000–10,000 tonnes now, landing before the December 2027 quota cut-off",
    "cost": "₹236.5cr, own cash",
    "expectedStart": "Q3 FY27",
-   "status": "building",
-   "source": "Q1 FY27 call (Jul 2026): 'remains on track' for Q3 FY27",
-   "updatedOn": "2026-09-29",
+   "status": "started",
+   "source": "NSE filing of 12 Nov 2026: commercial operation began at Surat, to ramp up progressively; Q2 FY27 call (30 Oct 2026) had said 'on track for commissioning shortly'",
+   "updatedOn": "2026-12-13",
    "capacityAdd": "+15,000 t R-32 a year on about 9,000–10,000 t today (about 2.5x); about ₹600–825cr of sales at peak"
   },
   {
@@ -3597,8 +3597,8 @@
    "expectedStart": "Q4 FY27",
    "adds": "supports contract manufacturing of US$100m in FY27 and more beyond FY28",
    "status": "building",
-   "source": "Q1 FY27 call (Jul 2026)",
-   "updatedOn": "2026-09-29",
+   "source": "Q2 FY27 call (Oct 2026): progressing as planned, operational by end of Q4 FY27",
+   "updatedOn": "2026-12-13",
    "capacityAdd": "Second phase of the cGMP4 drug block; at the targeted 3x asset turn, ₹125cr could support about ₹375cr of sales"
   },
   {
@@ -3610,8 +3610,14 @@
    "cost": "US$14m (US$5m paid by Chemours)",
    "expectedStart": "Q2 FY27",
    "status": "building",
-   "source": "Q1 FY27 call (Jul 2026): completion by end of Q2 FY27, slipped from end-June/early July (Q4 FY26 call)",
-   "updatedOn": "2026-09-29"
+   "source": "Q2 FY27 call (Oct 2026): commissioning in Q3 FY27; Q1 FY27 call had said by end of Q2 FY27",
+   "updatedOn": "2026-12-13",
+   "revisions": [
+    {
+     "on": "2026-12-13",
+     "text": "Q2 FY27 call (30 Oct 2026): now progressing towards commissioning in Q3 FY27; management calls the delay a conscious choice of process route, with purchase orders already in hand for future quarters"
+    }
+   ]
   },
   {
    "id": "navin-fluorine-intl-adv-materials",
@@ -3623,8 +3629,14 @@
    "expectedStart": "Q4 FY27",
    "adds": "growth beyond FY28",
    "status": "building",
-   "source": "Q1 FY27 call (Jul 2026): board approved; first phase about the middle of Q4 FY27",
-   "updatedOn": "2026-09-29"
+   "source": "Q2 FY27 call (Oct 2026): commission by Q2 FY28; Q1 FY27 call (Jul 2026): board approved, first phase about mid-Q4 FY27",
+   "updatedOn": "2026-12-13",
+   "revisions": [
+    {
+     "on": "2026-12-13",
+     "text": "Q2 FY27 call (30 Oct 2026): expected to commission by Q2 FY28, 'as per schedule'; the Q1 FY27 call had put the first phase about the middle of Q4 FY27"
+    }
+   ]
   },
   {
    "id": "navin-fluorine-intl-dahej-mpp",
