@@ -568,7 +568,7 @@ export const commercialServices: SectorOverview = {
                         ['CMS Info Systems', 'Services ₹2,650–2,750cr (cut); margin ~27% (raised)', '₹100–125cr (from ₹351cr)', '**Missed**: ₹625cr against ₹650cr run-rate; margin beat'],
                         ['MSTC', 'Double-digit fee growth; EPR and TReDS awaiting approval', 'Little', '**Beat**: fees +28%; EPR slipped again'],
                         ['Redington', 'Margin ex-Turkey 2.2–2.4%; ROCE above 18%', 'Little', '**Delivered**: 2.28% and 22%; Turkey losses rose'],
-                        ['TeamLease Services', 'EBITDA “over 20%” now “may or may not”', '~₹20cr a year', '**Walked back**: Q1 EBITDA +3%'],
+                        ['TeamLease Services', 'EBITDA “over 20%” now “may or may not”', '~₹20cr a year', '**Walked back**: Q1 EBITDA +3%. **Q2 FY27:** revenue +1%, operating EBITDA +5%; planned exit of ~10,000 low-margin workers done'],
                         ['Nirlon', 'None; dividend ₹30 for FY26', 'Upgrades only', '**Steady**: no numbers promised'],
                         ['Sanghvi Movers', 'Income ₹1,400–1,500cr; EBITDA ₹525–575cr (both reaffirmed, Q2 call)', '₹583cr in FY27 (was ₹652cr)', '**On track** (Q2): H1 income +38%, EBITDA +25%; Saudi cranes delayed by shipping'],
                         ['EFC (I)', '18,000–20,000 seats; design-and-build ~50%', 'Buildings bought with loans', '**Mixed**: seats on plan; furniture ~7% against 25%'],
@@ -672,8 +672,8 @@ export const commercialServices: SectorOverview = {
         {
             company: 'TeamLease Services', rank: 4, stance: 'HARVEST', segment: PEOPLE,
             what: "Employs about 3.4 lakh people on its payroll for clients, with IT staffing for GCCs, degree apprenticeships and education and compliance services.",
-            view: "**Cheap and cash-rich, but its target is gone.** It holds about ₹350cr of net cash after a ₹238cr buyback and collects in six days. But group EBITDA rose 3% in Q1 against an ‘over 20%’ promise the new CEO has abandoned, mark-ups are lower than in FY18, and PF claims of ₹184.6cr and ₹395cr hang over it, plus a third EPFO demand of ₹180.65cr (10 Nov 2026) over its old PF trust's losses, which it calls untenable. The price needs about {need:TeamLease Services|7–8}% a year against my ~6%.",
-            watch: 'Staffing margin rising in Q3–Q4; the two PF court cases; specialised margins back to 8–9%.',
+            view: "**Cheap and cash-rich, but its target is gone.** It holds about ₹350cr of net cash after a ₹238cr buyback and collects in six days. But group EBITDA rose 3% in Q1 against an ‘over 20%’ promise the new CEO has abandoned, mark-ups are lower than in FY18, and PF claims of ₹184.6cr and ₹395cr hang over it, plus a third EPFO demand of ₹180.65cr (10 Nov 2026) over its old PF trust's losses, which it calls untenable. The price needs about {need:TeamLease Services|7–8}% a year against my ~6%. **13 Dec 2026 (Q2 call):** revenue was flat at ₹3,086cr (+1%) and operating EBITDA rose 5% to ₹44cr; reported EBITDA was ₹36cr, a 1.2% margin, after brand and buyback costs, and profit ₹26cr. General-staffing headcount fell by about 5,500 to 2.85 lakh as a loss-making client with over 7,000 workers left, as planned. Specialised staffing earned 7.6% in India. It stays follow: cheap and cash-rich, but still not growing.",
+            watch: 'Staffing margin rising in Q3–Q4 now that loss-making mandates have gone; general-staffing headcount growing again from 2.85 lakh; the PF court cases and the ₹180.65cr EPFO demand; specialised margins back to 8–9% (India 7.6% in Q2).',
         },
         {
             company: 'Nirlon', rank: 5, stance: 'HARVEST', segment: SPACE,
