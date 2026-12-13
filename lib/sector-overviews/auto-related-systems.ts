@@ -712,7 +712,7 @@ export const autoRelatedSystems: SectorOverview = {
         {
             company: 'Rane (Madras)', rank: 8, stance: 'TURNAROUND', segment: RIDE,
             what: "Steering and suspension linkages and steering gears, brake linings, engine valves and aluminium die-castings, after merging two group companies in 2025; 17 plants including one in Mexico.",
-            view: "**Good orders, old margin problem.** Revenue rose 18.8% in Q1, it won ₹2,040cr of lifetime orders, 54% for export, and bought a friction business earning 13–14%. But the margin has been 8–9% for three years against an 11–12% promise, debt heads to ₹1,100cr, and the castings unit has no impairment headroom left. The price needs about {need:Rane (Madras)|18}% a year against my ~14%.",
+            view: "**Good orders, old margin problem.** Revenue rose 18.8% in Q1, it won ₹2,040cr of lifetime orders, 54% for export, and bought a friction business earning 13–14%. But the margin has been 8–9% for three years against an 11–12% promise, debt heads to ₹1,100cr, and the castings unit has no impairment headroom left. The price needs about {need:Rane (Madras)|18}% a year against my ~14%. **13 Dec 2026:** the price now reads {label:Rane (Madras)|fits}, but the double-digit margin I am waiting for has not been reported, so it stays wait.",
             watch: 'A double-digit margin in Q3 or Q4 FY27; debt below ₹1,000cr by March 2027 as land money arrives; no further castings write-down.',
         },
         {
