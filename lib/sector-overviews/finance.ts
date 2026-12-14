@@ -30,10 +30,11 @@ export const finance: SectorOverview = {
             'Northern ARC Capital': 14,
             'OnEMI Technology': 19,
             'Manba Finance': 12,
+            'Go Digit General Insurance': 12,
         },
     },
     standfirst:
-        "Six lenders: India's three biggest banks and three non-bank lenders. ICICI Bank, HDFC Bank and State Bank of India take deposits from savers and lend to everyone; Northern Arc lends to small businesses, consumers and other lenders; OnEMI (the Kissht app) makes digital personal loans, more than half of them on partner lenders' books; Manba Finance makes two-wheeler loans through vehicle dealers. Two more non-banks, SG Finserve and Paisalo Digital, were added on 2 October 2026 with cards and verdicts; they join the tables and charts at the next quarterly refresh. Lenders are judged on different measures from other companies: lending margin, bad loans, return on equity and how much they borrow against their own money, and they are valued on price ÷ book. This update draws on the June-quarter calls (checked against the official transcripts, since several stored copies were machine-written), annual reports, rating reports and RBI, ICRA, India Ratings, Crisil and CRIF data.",
+        "Six lenders: India's three biggest banks and three non-bank lenders. ICICI Bank, HDFC Bank and State Bank of India take deposits from savers and lend to everyone; Northern Arc lends to small businesses, consumers and other lenders; OnEMI (the Kissht app) makes digital personal loans, more than half of them on partner lenders' books; Manba Finance makes two-wheeler loans through vehicle dealers. Two more non-banks, SG Finserve and Paisalo Digital, were added on 2 October 2026 with cards and verdicts; they join the tables and charts at the next quarterly refresh. Go Digit, a general insurer, was added on 14 December 2026 with a card only; the lending measures do not describe it. Lenders are judged on different measures from other companies: lending margin, bad loans, return on equity and how much they borrow against their own money, and they are valued on price ÷ book. This update draws on the June-quarter calls (checked against the official transcripts, since several stored copies were machine-written), annual reports, rating reports and RBI, ICRA, India Ratings, Crisil and CRIF data.",
     lastUpdated: '2026-09-23',
     asOfQuarter: 'Q1 FY27',
 
@@ -493,6 +494,10 @@ export const finance: SectorOverview = {
                     label: 'Dilution the P/E does not yet show',
                     text: "**OnEMI**'s issue adds about 15% more shares and **Manba**'s about 15% once its promoters' warrants convert (about 13% of each enlarged total). Both fund growth, but profit per share will lag profit for a year or two. My growth estimates for both are after this dilution.",
                 },
+                {
+                    label: 'Go Digit: an insurer, judged apart',
+                    text: "**Go Digit General Insurance** (added 14 December 2026, card only) is a general insurer, not a lender, so the lending charts do not apply to it. At about 28 times earnings and 2.8 times its Ind AS book the price needs about {need:Go Digit General Insurance|17}% a year against my ~12%: well run and clean, but premiums fell 1.8% in H1 FY27 while the industry grew 8.9%, and the motor market it lives on is soft. **Follow**; I would buy near ₹188, or sooner if premiums grow again with the combined ratio under 98%. Fairfax's plan to move its stake into IDBI Bank needs three regulators' approval.",
+                },
             ],
             embed: 'valuation',
         },
@@ -554,6 +559,7 @@ export const finance: SectorOverview = {
         body: [
             "**Banks.** **ICICI Bank: own**, the best-run of the three, though its price already reflects that. **HDFC Bank: own**, for a clean book and a strong franchise at a price that asks for about the 10% I expect, while watching the leadership change closely. **State Bank of India: own**, for the price, knowing its profits follow the credit cycle.",
             "**Non-bank lenders.** **Northern ARC Capital: follow** until its margin and return on equity rise and its accounts settle. **OnEMI Technology: follow** until its loans have been through a downturn and its funding cost falls. **SG Finserve: follow** (added 2 October) until its clean book has been through a slowdown. **Paisalo Digital: wait** (added 2 October) until the promoter pledges are gone and bad loans stay low after its burst of lending. **Manba Finance: pass** on loan quality, concentration and capital.",
+            "**Insurer.** **Go Digit General Insurance: follow** (added 14 December), a well-run general insurer shrinking by choice in a soft market; buy near ₹188 or once premiums grow again.",
             "**What would change my view.** For the better: a smooth start for HDFC Bank's new CEO and a steadier margin; SBI disclosing a small ECL cost; Northern Arc's margin reaching 9.5–10%; a rating upgrade and cheaper borrowing for OnEMI. For the worse: bad loans rising in unsecured personal loans, which would hit OnEMI first; SBI's early-overdue loans turning bad; rate rises lifting non-bank funding costs; ICICI's deposits falling further behind its loans.",
             "**What to watch next quarter.** The banks' ECL estimates; how much FCNR money each bank raised and at what cost; Anup Bagchi's plan for HDFC Bank, due about a month after the 17 October call; the OnEMI and Manba share-issue votes on 14 and 19 October; Manba's festive-season growth.",
         ],

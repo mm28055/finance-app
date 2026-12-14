@@ -465,6 +465,13 @@
    "priceAtSetting": 502,
    "group": "needs a fall",
    "revised": "2026-12-07: added with the new Textile sector (my growth 15%)"
+  },
+  {
+   "company": "Go Digit General Insurance",
+   "target": 188,
+   "priceAtSetting": 243.45,
+   "group": "needs a fall",
+   "revised": "2026-12-14: added in Finance (insurer card), my growth 12%"
   }
  ]
 }

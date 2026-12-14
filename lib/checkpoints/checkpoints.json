@@ -43433,6 +43433,46 @@
    "due": "Q4 FY27",
    "createdOn": "2026-12-13",
    "status": "pending"
+  },
+  {
+   "company": "Go Digit General Insurance",
+   "sector": "Finance",
+   "createdOn": "2026-12-14",
+   "status": "pending",
+   "id": "go-digit-general-insurance-q4fy27-1",
+   "text": "Premium growth positive again in H2 FY27 (H1: −1.8% against the industry's +8.9%), as management said the decline was narrowing in Q2",
+   "due": "Q4 FY27",
+   "ifMet": "Could move from follow to own if the combined ratio also stays below 98%",
+   "ifMissed": "Stays follow"
+  },
+  {
+   "company": "Go Digit General Insurance",
+   "sector": "Finance",
+   "createdOn": "2026-12-14",
+   "status": "pending",
+   "id": "go-digit-general-insurance-q4fy27-2",
+   "text": "Combined insurance service ratio back below 98% for H2 FY27 without flood losses (97.4% in Q2 excluding floods)",
+   "due": "Q4 FY27"
+  },
+  {
+   "company": "Go Digit General Insurance",
+   "sector": "Finance",
+   "createdOn": "2026-12-14",
+   "status": "pending",
+   "id": "go-digit-general-insurance-q4fy27-3",
+   "text": "Private-car own-damage loss ratio keeps improving from 81.1% (Q2 FY27, before floods), as management said the tide has turned",
+   "due": "Q4 FY27"
+  },
+  {
+   "company": "Go Digit General Insurance",
+   "sector": "Finance",
+   "createdOn": "2026-12-14",
+   "status": "pending",
+   "id": "go-digit-general-insurance-q2fy28-1",
+   "text": "Approvals (RBI, SEBI, IRDAI) for Fairfax contributing its Digit stake to IDBI Bank, and the terms for minority holders",
+   "due": "Q2 FY28",
+   "ifMet": "Revisit the call for the new owner and any bank channel",
+   "ifMissed": "Stays follow"
   }
  ]
 }

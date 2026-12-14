@@ -40074,6 +40074,50 @@
     "https://www.bseindia.com/xml-data/corpfiling/AttachHis/85d08c74-f582-4ecf-a3f3-30fa452d210d.pdf"
    ],
    "updatedOn": "2026-12-12"
+  },
+  {
+   "company": "Go Digit General Insurance",
+   "sector": "Finance",
+   "style": "Professional, promoter-backed",
+   "styleNote": "Founded in 2016 by Kamesh Goyal, a former Allianz executive, with Fairfax as the main backer. Goyal is the non-executive chairman and takes no pay; the business is run by MD & CEO Jasleen Kohli and a professional team. Promoters hold 72.96% through Go Digit Infoworks, which is being merged into the company; Fairfax plans to move its stake into IDBI Bank (announced 14 October 2026), with the management unchanged.",
+   "people": [
+    {
+     "name": "Kamesh Goyal",
+     "role": "Founder and Non-Executive Chairman",
+     "since": "Director since the company was formed in 2016",
+     "family": false,
+     "relation": "Promoter",
+     "bio": "Founded Digit after a long career at Allianz, including running its Indian general-insurance joint venture. He leads the results calls and sets the underwriting stance; he draws no pay from the company (FY26 annual report)."
+    },
+    {
+     "name": "Jasleen Kohli",
+     "role": "Managing Director & CEO",
+     "since": "MD & CEO since April 2022; with Digit since its early years",
+     "family": false,
+     "bio": "Runs the business day to day. Her FY26 pay was 87 times the median employee's and rose 16% (FY26 annual report)."
+    },
+    {
+     "name": "Ravi Khetan",
+     "role": "Chief Financial Officer",
+     "since": "CFO",
+     "family": false,
+     "bio": "Handles the move to Ind AS reporting and investor questions on the accounts."
+    },
+    {
+     "name": "Adarsh Agarwal",
+     "role": "Appointed Actuary",
+     "since": "Appointed Actuary",
+     "family": false,
+     "bio": "Sets reserves and the discount rates used under Ind AS; explained the method on the Q2 FY27 call."
+    },
+    {
+     "name": "Michael Wallace and Gopalakrishnan Soundarajan",
+     "role": "Non-executive directors (Fairfax nominees)",
+     "since": "Wallace from 1 November 2025",
+     "family": false,
+     "bio": "Represent the Fairfax group on the board and draw no pay from the company."
+    }
+   ]
   }
  ]
 }

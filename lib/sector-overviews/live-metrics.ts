@@ -230,7 +230,8 @@ const YEARLY: Record<string, Calc> = {
     },
     roe: (b, p) => ratio(yv(b, 'np', p), avg(b, 'equity', p)) ?? yv(b, 'roe', p) ?? null,
     roa: (b, p) => ratio(yv(b, 'np', p), avg(b, 'assets', p), 100, 2),
-    margin: (b, p) => { const s = yv(b, 'sales', p), i = yv(b, 'interest', p); return s === undefined || i === undefined ? null : ratio(s - i, avg(b, 'assets', p), 100, 1); },
+    // Lending margin needs interest paid: an insurer in a lenders' note pays none, and its premiums are not a margin.
+    margin: (b, p) => { const s = yv(b, 'sales', p), i = yv(b, 'interest', p); return s === undefined || i === undefined || i <= 0 ? null : ratio(s - i, avg(b, 'assets', p), 100, 1); },
 };
 YEARLY.turn = YEARLY.turnover;
 

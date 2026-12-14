@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:12:46.249Z",
+ "updated": "2026-12-14T04:37:43.778Z",
  "reports": [
   {
    "company": "Aartech Solonics",
@@ -2687,6 +2687,25 @@
     "A 2012 demerger of the VSAT and ISP business remains unsettled because the required licence transfer was never approved by regulators."
    ],
    "researchedOn": "2026-09-27"
+  },
+  {
+   "company": "Go Digit General Insurance",
+   "sector": "Finance",
+   "year": "FY26",
+   "url": "https://www.godigit.com/content/dam/godigit/general/investor-relations/annual-reports/annual-report-for-fy2025-26-gdgil.pdf",
+   "auditor": "Joint statutory auditors Kirtane & Pandit LLP and PKF Sridhar & Santhanam LLP gave a clean opinion on the FY26 accounts. The key audit matter was estimating claims reserves, relying on the actuary's certificate. The secretarial auditor noted a few forms filed late with the Registrar and some IRDAI submissions made after extensions.",
+   "relatedParties": "The report states there were no materially significant related-party transactions. The board approved a plan on 19 December 2025 to merge the promoter, Go Digit Infoworks Services, into the company. This will make its shareholders, including Fairfax, Kamesh Goyal, and Oben Ventures, direct owners.",
+   "contingent": "Certain material income tax effects from moving to the new Ind AS accounting standard remain unresolved. The company sought a one-year IRDAI forbearance for FY27. It still keeps statutory accounts under old Indian GAAP while publishing Ind AS pro-forma results.",
+   "outlook": "Management prioritized profitability over growth in a soft market. They noted falling prices in most lines, high commissions, and no third-party motor price rise in five years. The company keeps a solvency ratio of about 2.4x against the 1.5x minimum.",
+   "other": "Gross written premium was ₹11,294 crore in FY26. Market share was 3.4% overall and 6.3% in motor. The company has 4,589 employees. The chairman and Fairfax-nominee directors draw no pay. The MD & CEO's pay was 87 times the median, rising 16%, while median pay rose 5.1%. About 15 ESOP allotments were made, and no dividend was paid.",
+   "flags": [
+    "The income tax treatment for the change to the new Ind AS accounting standard remains unresolved.",
+    "Profit under the new Ind AS accounting depends heavily on discount rates and market-value swings.",
+    "The ownership structure is changing, with the promoter merging in and Fairfax planning to move its stake into IDBI Bank.",
+    "The secretarial auditor noted late filings of forms with the Registrar and delayed submissions to the IRDAI.",
+    "CRISIL placed the company's credit rating on watch with developing implications in December 2025."
+   ],
+   "researchedOn": "2026-12-14"
   },
   {
    "company": "Godrej Agrovet",

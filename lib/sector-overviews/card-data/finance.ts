@@ -308,6 +308,62 @@ export const financeCharts: Record<string, ProfileCharts> = {
             "note": "Filed profit and loss (Screener, standalone), FY26. Income = interest earned plus other income (fees, treasury). Costs include provisions for bad loans."
         }
     },
+    "Go Digit General Insurance": {
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "27.8x"
+            },
+            {
+                "label": "P/B",
+                "value": "2.8x",
+                "note": "on Ind AS net worth of ₹8,137cr; about 4.7x on the older accounting"
+            },
+            {
+                "label": "Return on equity",
+                "value": "11%",
+                "note": "H1 FY27 profit before market-value swings, annualised, ÷ Ind AS net worth"
+            },
+            {
+                "label": "Combined ratio",
+                "value": "98.4%",
+                "note": "H1 FY27 (97.2% without floods); below 100% means an underwriting profit"
+            },
+            {
+                "label": "Solvency",
+                "value": "2.40x",
+                "note": "September 2026; regulatory minimum 1.5x"
+            }
+        ],
+        "statsAsOf": "14 Dec 2026",
+        "costSplit": {
+            "year": "FY26",
+            "base": "income",
+            "parts": [
+                {
+                    "label": "Claims",
+                    "share": 54
+                },
+                {
+                    "label": "Commissions and running costs",
+                    "share": 28
+                },
+                {
+                    "label": "Reinsurance (net cost)",
+                    "share": 8
+                },
+                {
+                    "label": "Tax",
+                    "share": 3
+                },
+                {
+                    "label": "Net profit",
+                    "share": 7
+                }
+            ],
+            "note": "Ind AS figures from the company's Q2 FY27 presentation, FY26. Income = insurance revenue (₹10,988cr) plus investment income net of the interest charged on claims reserves; claims 58.6% and costs 30.2% of insurance revenue, reinsurance the rest of the 97.3% combined ratio. Profit excludes market-value swings on investments (₹919cr)."
+        }
+    },
     "SG Finserve": {
         "stats": [
             {
@@ -415,6 +471,13 @@ export const financeCharts: Record<string, ProfileCharts> = {
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page. Book value is consolidated net worth
 // at March 2026 (OnEMI: after its May 2026 listing, as reported by the company).
 export const financeValuationInputs: Record<string, ValuationInput> = {
+    "Go Digit General Insurance": {
+        "netDebt": null,
+        "ttmEbitda": null,
+        "mcapAtWriting": 22523,
+        "peAtWriting": 27.8,
+        "bookValue": 8137
+    },
     "HDFC Bank": {
         "netDebt": null,
         "ttmEbitda": null,

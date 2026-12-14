@@ -8,7 +8,7 @@
 // commodity sectors keep the prompt exactly as stored.
 // -----------------------------------------------------------------------------
 
-export type BriefKind = 'platform' | 'lender' | 'consumer' | 'services' | 'realty';
+export type BriefKind = 'platform' | 'lender' | 'insurer' | 'consumer' | 'services' | 'realty';
 
 const SECTOR_KIND: Record<string, BriefKind> = {
     'Platform Cos': 'platform',
@@ -32,6 +32,7 @@ const SECTOR_KIND: Record<string, BriefKind> = {
 const COMPANY_KIND: Record<string, BriefKind | null> = {
     'Le Travenues Techno': 'platform', // ixigo: online travel bookings
     'Yatra Online': 'platform',
+    'Go Digit General Insurance': 'insurer', // general insurer in the Finance sector
 };
 
 export function briefKind(company?: string | null, sector?: string | null): BriefKind | null {
@@ -42,6 +43,7 @@ export function briefKind(company?: string | null, sector?: string | null): Brie
 const LABEL: Record<BriefKind, string> = {
     platform: 'an internet platform or marketplace (orders, users and transaction value drive revenue; profit depends on unit economics and cash burn)',
     lender: 'a bank or lender (EBITDA, order book and capex do not apply; loan growth, margins, asset quality and capital do)',
+    insurer: 'a general insurer (EBITDA, order book and capex do not apply; premiums written, loss and combined ratios, investment income, solvency and return on equity do)',
     consumer: 'a consumer brand or retailer (volumes, pricing, distribution, ad spend and gross margin drive results)',
     services: 'a services business (demand, utilisation, pricing and people drive results, not an order book of goods)',
     realty: 'a real-estate developer (pre-sales, collections and launches matter more than reported revenue, which lags)',
@@ -62,6 +64,13 @@ const SECTION: Record<BriefKind, string> = {
 - **Capital**: Capital adequacy and Tier 1; whether new equity will be needed.
 - **Returns**: RoA and RoE against management's targets.
 (For this lender, read "margins" in the other sections as net interest margin, and leave order book and EBITDA out.)`,
+    insurer: `## Premiums, Claims & Solvency
+- **Premium Growth**: Gross written premium (GWP) for the quarter, YoY, against the industry, and the mix by line (motor, health, fire, crop and others), including any accounting change (such as the 1/n rule on long-term policies) that distorts growth.
+- **Claims & Costs**: Loss (claims) ratio, expense ratio and combined ratio, with the trend and the reasons; reserving changes or large one-off claims.
+- **Investment Income**: Investment book, yield, and realised gains in the quarter.
+- **Solvency & Capital**: Solvency ratio against the 1.5x regulatory minimum; whether new capital will be needed.
+- **Distribution**: Share of business from agents, brokers, banks, motor dealers and online partners; changes in commissions.
+(For this insurer, in "Quarter at a Glance" use the rows Gross written premium, Combined ratio and PAT instead of Revenue, EBITDA and PAT, and leave order book and EBITDA out of the other sections.)`,
     consumer: `## Demand, Volumes & Brand Health
 - **Volume vs Price**: Volume growth against price and mix growth, by category (bullets).
 - **Channels & Reach**: Distribution points or stores added; same-store sales for retailers; the share of general trade, modern trade, e-commerce and quick commerce.
