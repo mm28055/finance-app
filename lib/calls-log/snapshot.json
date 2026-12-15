@@ -1,5 +1,5 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-15",
  "calls": {
   "Anthem Biosciences": {
    "call": "follow",
@@ -1895,6 +1895,10 @@
   },
   "Manba Finance": {
    "call": "pass",
+   "sector": "Finance"
+  },
+  "Go Digit General Insurance": {
+   "call": "follow",
    "sector": "Finance"
   },
   "Poly Medicure": {
