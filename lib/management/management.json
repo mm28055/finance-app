@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-16",
  "companies": [
   {
    "company": "Krishna Defence & Allied Industries",
@@ -9630,20 +9630,12 @@
    "people": [
     {
      "name": "Digambar C. Bagde",
-     "role": "Executive Chairman",
+     "role": "Executive Chairman (also holding the MD & CEO charge since 15 Dec 2026)",
      "since": "Founder (1984); reappointed Executive Chairman 1 October 2023",
      "family": false,
      "relation": "Founder-promoter",
      "stake": "0.67% (8,98,540 shares, FY26 annual report); promoters together 71.12%, mainly via Ajanma Holdings (69.91%)",
      "bio": "A civil engineering graduate from the Maharaja Sayajirao University of Baroda with five decades in power transmission and distribution. After about a decade at another T&D company he started Transrail in 1984 and has led it since, building it into a maker of towers, conductors and poles and an EPC contractor for transmission lines in India and abroad. He leads the board and management on growth strategy."
-    },
-    {
-     "name": "Randeep Narang",
-     "role": "Managing Director & CEO",
-     "since": "MD & CEO since at least 2023; current term as MD from 15 December 2025",
-     "family": false,
-     "stake": "nil (FY26 annual report)",
-     "bio": "A Delhi University commerce graduate with a postgraduate diploma in marketing from the Institute of Marketing Management, New Delhi, and over 36 years of experience. He was Chief Operating Officer (West) at Bharti Airtel and MD & CEO of CEAT Kelani Holdings in Sri Lanka. Before Transrail his last job was President - International (T&D, Solar) and Cables at KEC International. He is the highest-paid director (58.7 times the median employee's pay in FY26); shareholders approved a pay rise for him in September 2023."
     },
     {
      "name": "Suryanarayana Dhulipala",
@@ -9668,11 +9660,12 @@
      "bio": "Listed by the company as senior management with the title Chief Strategy Officer & Group CFO, above the company CFO. The annual report gives no biography."
     }
    ],
-   "changes": "Deputy MD Raman Rajagopalan (appointed 5 Aug 2025) left the post on 31 Jul 2026. Independent director Vinod Dasari left the board on 9 Aug 2026. Company Secretary changed in May 2025 (Monica Gandhi replaced Gandhali Upadhye); CHRO Sonal Raj joined Aug 2025. Ex-POWERGRID CMD I. S. Jha became a non-executive (non-independent) director from 2 Feb 2026 because he also advises the company.",
+   "changes": "MD & CEO Randeep Narang’s tenure ended on 14 Dec 2026 and Executive Chairman Digambar C. Bagde took over his charge; no separate MD or CEO was named. R. N. Singh (President – Operations) and Manish Jain (President – Commercial) were named senior management the same day, and independent director Ravita Punwani completed her second term. Deputy MD Raman Rajagopalan (appointed 5 Aug 2025) left the post on 31 Jul 2026. Independent director Vinod Dasari left the board on 9 Aug 2026. Company Secretary changed in May 2025 (Monica Gandhi replaced Gandhali Upadhye); CHRO Sonal Raj joined Aug 2025. Ex-POWERGRID CMD I. S. Jha became a non-executive (non-independent) director from 2 Feb 2026 because he also advises the company.",
    "sources": [
-    "https://nsearchives.nseindia.com/annual_reports/AR_31070_TRANSRAILL_2025_2026_A_16650235_02092026123658.pdf"
+    "https://nsearchives.nseindia.com/annual_reports/AR_31070_TRANSRAILL_2025_2026_A_16650235_02092026123658.pdf",
+    "https://nsearchives.nseindia.in/corporate/TRANSRAIL_14122026090111_IntimationtoSEforApptSMPCessationofDirectors.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-16"
   },
   {
    "company": "Engineers India",
@@ -12203,6 +12196,22 @@
      "bio": "A chemical engineer from the University of Mumbai with an MMS in marketing from SP Jain Institute of Management and Research, who has also attended programmes at Harvard Business School, INSEAD and IMD. He has over 30 years in consumer goods, lubricants and telecom, with leadership roles at Hindustan Unilever, BP/Castrol India and Bharti Airtel. He joined AkzoNobel in 2013 as head of sales and marketing for decorative paints, became India country head in 2014, and ran performance coatings for the Middle East and Africa from 2017. He became MD in 2018 and now runs the company under JSW ownership. He is 58."
     },
     {
+     "name": "Ritesh Bhansali",
+     "role": "Whole-time Director & Chief Financial Officer",
+     "since": "15 December 2026 (five years, subject to a postal ballot)",
+     "family": false,
+     "relation": "Not related to any director",
+     "bio": "Previously CFO of Yokohama India (company filing, 15 Dec 2026)."
+    },
+    {
+     "name": "Rahul Mahajan",
+     "role": "Whole-time Director & Chief Business Officer",
+     "since": "15 December 2026 (five years, subject to a postal ballot)",
+     "family": false,
+     "relation": "Not related to any director",
+     "bio": "Previously Vice President – Sales at Britannia (company filing, 15 Dec 2026)."
+    },
+    {
      "name": "Ritika Chopra",
      "role": "Head – Human Resources",
      "since": "Senior management since 13 May 2026",
@@ -12211,16 +12220,17 @@
      "bio": "Leads the people and organisation agenda. She earlier headed HR for the non-platform business at the beauty company Purplle and worked at Amazon on Prime Video and Music in India and as an HR programme leader for Asia-Pacific and Middle East–Africa. She began her career in the Aditya Birla Group's leadership programme in fashion and retail, including as zonal HR head (West) at Pantaloons. She holds an MBA in human resources."
     }
    ],
-   "changes": "Wholetime Director & CFO Krishna Rallapalli resigned in August 2026 with effect from 14 October 2026, and Wholetime Director Rohit Totla resigned with effect from 17 November 2026, both citing personal and professional reasons; no successor CFO has been announced. HR Director Neelima Kataria left on 6 May 2026 and Ritika Chopra became Head HR. Independent director Hemant Sahai left the board on 2 August 2026. Renamed from Akzo Nobel India to JSW Dulux in March 2026.",
+   "changes": "Ritesh Bhansali (ex-CFO, Yokohama India) joined as whole-time director and CFO and Rahul Mahajan (ex-Britannia sales) as whole-time director and Chief Business Officer on 15 Dec 2026, filling the seats left by Rallapalli and Totla; both need holder approval by postal ballot. Wholetime Director & CFO Krishna Rallapalli resigned in August 2026 with effect from 14 October 2026, and Wholetime Director Rohit Totla resigned with effect from 17 November 2026, both citing personal and professional reasons; no successor CFO has been announced. HR Director Neelima Kataria left on 6 May 2026 and Ritika Chopra became Head HR. Independent director Hemant Sahai left the board on 2 August 2026. Renamed from Akzo Nobel India to JSW Dulux in March 2026.",
    "sources": [
     "https://nsearchives.nseindia.com/annual_reports/AR_29397_JSWDULUX_2025_2026_A_11807934_16062026155518.pdf",
     "https://nsearchives.nseindia.com/corporate/AKZOINDIA_09012026201954_AkzoIndiaBoardMeetingOutcome9Jan26.pdf",
     "https://nsearchives.nseindia.com/corporate/AKZOINDIA_23032026182656_JSWDuluxOutcomeofBoardMeeting_23March2026.pdf",
     "https://nsearchives.nseindia.com/corporate/AKZOINDIA_13052026230751_JSWDuluxOutcomeofBoardMeeting13May26.pdf",
     "https://nsearchives.nseindia.com/corporate/AKZOINDIA_14082026154512_JSWDuluxRegulation30Disclosure_Cessation.pdf",
-    "https://nsearchives.nseindia.com/corporate/AKZOINDIA_21082026155714_JSWDuluxRegulation30Disclosure_Cessation_210826.pdf"
+    "https://nsearchives.nseindia.com/corporate/AKZOINDIA_21082026155714_JSWDuluxRegulation30Disclosure_Cessation_210826.pdf",
+    "https://nsearchives.nseindia.in/corporate/AKZOINDIA_15122026124938_JSWDuluxOutcomeOfBoardMeeting15Dec26.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-16"
   },
   {
    "company": "Sirca Paints",
@@ -23340,7 +23350,7 @@
     },
     {
      "name": "Ajay Kumar Dubey",
-     "role": "Chief Financial Officer",
+     "role": "Chief Financial Officer (resigned; leaves 10 Feb 2027)",
      "since": "Joined May 2025; CFO since 1 July 2025",
      "family": false,
      "stake": "nil (prospectus)",
@@ -23354,14 +23364,15 @@
      "bio": "Holds an M.Com and an LL.M and is an associate member of the Institute of Company Secretaries of India. He has more than 15 years of experience in company secretarial work, regulatory compliance, corporate affairs and treasury. He joined as company secretary a month after the listing."
     }
    ],
-   "changes": "Company secretary Saloni Hurkat resigned with effect from 24 July 2026, moving to another role in the Knack group; Ravikumar Pasi was appointed company secretary from 9 August 2026. The company listed on 8 July 2026; the promoters sold about 16.5 lakh shares in the IPO and their shares are under lock-in.",
+   "changes": "CFO Ajay Kumar Dubey resigned on 9 Dec 2026 to become CFO elsewhere and leaves on 10 Feb 2027; no successor named yet. Company secretary Saloni Hurkat resigned with effect from 24 July 2026, moving to another role in the Knack group; Ravikumar Pasi was appointed company secretary from 9 August 2026. The company listed on 8 July 2026; the promoters sold about 16.5 lakh shares in the IPO and their shares are under lock-in.",
    "sources": [
     "https://www.knackpackaging.com/INV/Knack-Prospectus.pdf (prospectus, July 2026)",
     "https://www.knackpackaging.com/INV/2026/Board_Meeting_Outcome_09-08-2026.pdf",
     "https://scanx.trade/stock-market-news/companies/knack-packaging-accepts-resignation-of-saloni-ghanshyambhai-hurkat-as-company-secretary/46670530",
-    "https://www.chittorgarh.com/ipo/knack-packaging-ipo/2592/"
+    "https://www.chittorgarh.com/ipo/knack-packaging-ipo/2592/",
+    "https://nsearchives.nseindia.in/corporate/KNACK_6101_09122026174640_CFORESIGNATION.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-16"
   },
   {
    "company": "Cosmo First",
@@ -25508,6 +25519,14 @@
      "bio": "Sudipta Chakraborty, 44, became an executive director on 1 March 2026 for three years and leads the legal function. She graduated from the National Law School of India University, Bengaluru, in 2005 (BA LLB Hons). She has more than two decades of legal, compliance and tax experience across Asia-Pacific and China. Her last role was Vice President, Group Legal & Compliance at the Aditya Birla Group."
     },
     {
+     "name": "Kashyap Shah",
+     "role": "Interim Chief Financial Officer (also head of taxation)",
+     "since": "15 December 2026",
+     "family": false,
+     "relation": "Company employee",
+     "bio": "A chartered accountant with about 31 years of experience who heads the company’s taxation function; interim CFO until a permanent one joins (company filing, 15 Dec 2026)."
+    },
+    {
      "name": "Haresh Vala",
      "role": "Company Secretary & Compliance Officer",
      "since": "September 2025",
@@ -25515,16 +25534,17 @@
      "bio": "Haresh Vala became Company Secretary and Compliance Officer in September 2025, replacing Arjun Thakkar. He is a member of the Institute of Company Secretaries of India."
     }
    ],
-   "changes": "CFO and Whole-time Director Rachid Ayari steps down on 30 Sep 2026 to move to another Sanofi role; a successor has not been named. Rodolfo Hrosz stepped down as MD in April 2025 (left the board Feb 2026); Rachid Ayari was interim MD from Jul to Oct 2025. Suresh Babu (Diabetes sales head) left in Feb 2026 and Debajit Roy replaced him in Jun 2026.",
+   "changes": "Tax head Kashyap Shah became interim CFO on 15 Dec 2026, about ten weeks after Rachid Ayari left; a permanent CFO is still to be named. CFO and Whole-time Director Rachid Ayari steps down on 30 Sep 2026 to move to another Sanofi role; a successor has not been named. Rodolfo Hrosz stepped down as MD in April 2025 (left the board Feb 2026); Rachid Ayari was interim MD from Jul to Oct 2025. Suresh Babu (Diabetes sales head) left in Feb 2026 and Debajit Roy replaced him in Jun 2026.",
    "sources": [
     "https://nsearchives.nseindia.com/annual_reports/AR_29240_SANOFI_2025_2025_A_4061980_02042026153621.pdf",
     "https://www.sanofi.com/en/india/about-us/sanofi-india-leadership-team/deepak-arora",
     "https://nsearchives.nseindia.com/corporate/COSECSANOFI_27102025172044_BSENSEUPLOAD.pdf",
     "https://nsearchives.nseindia.com/corporate/COSECSANOFI_31072025184941_SignedBSENSEUploadOutcomeofBM.pdf",
     "https://nsearchives.nseindia.com/corporate/COSECSANOFI_23072026103829_BSENSEUPLOAD.pdf",
-    "https://nsearchives.nseindia.com/corporate/COSECSANOFI_28042026190438_BSENSEUpload.pdf"
+    "https://nsearchives.nseindia.com/corporate/COSECSANOFI_28042026190438_BSENSEUpload.pdf",
+    "https://nsearchives.nseindia.in/corporate/COSECSANOFI_15122026134005_BSENSEUPLOAD15122026.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-16"
   },
   {
    "company": "Indoco Remedies",
@@ -28309,8 +28329,16 @@
      "bio": "Aged 40 and a US national. He has a BA in economics and philosophy from the University of Michigan and an MBA in marketing from Cornell. He began in internal audit at Target Corporation in 2008, then worked on the Snickers brand at Mars Chocolate North America. He joined Elgi in 2015 to lead marketing in India, moved to Elgi North America in 2018, joined the board in 2020, and was President of North America in 2022. Since 2023 he has been COO in India, leading growth initiatives. Shareholders are asked to re-appoint him for five years from August 2026."
     },
     {
-     "name": "Indranil Sen",
+     "name": "Shweta Munjal",
      "role": "Chief Financial Officer",
+     "since": "14 December 2026",
+     "family": false,
+     "relation": "Not related to the promoters",
+     "bio": "Previously Global CFO of the Hydraulics and Water businesses at Wipro Enterprises; earlier spent 16 years at GE and worked at Honeywell (company filing, 14 Dec 2026)."
+    },
+    {
+     "name": "Indranil Sen",
+     "role": "Executive President & Business Head – US, Europe & Australia (CFO March 2024 – 13 Dec 2026)",
      "since": "CFO (date of joining not disclosed)",
      "family": false,
      "bio": "A commerce graduate and chartered accountant. He held finance roles at EY, KPMG and PwC and worked at the US-based IT company Symphony Teleca. Immediately before Elgi he was CFO of Biocon Ltd. He runs the company's finance function."
@@ -28344,14 +28372,15 @@
      "bio": "Holds a B.Tech in materials science and metallurgy from IIT Kanpur, a PhD in materials science from Delft University of Technology, and the one-year MBA (PGPX) from IIM Ahmedabad. He worked at Toyota Motor Europe and Roland Berger, and was Vice President – Strategy at JK Paper before joining Elgi in March 2023. He leads corporate strategy for Elgi and its subsidiaries, product management and digital."
     }
    ],
-   "changes": "No top-level exits since the annual report. Vikas Thiruvalluru (ex-COO Jayem Automotives, ex-MD Rexnord India) joined in March 2026 and was named senior management as President & Head – GPMO on 1 September 2026. Varun Jay Varadaraj joined the board as a non-executive director on 27 May 2026. Operations head Bheemsingh Melchisedec retired in October 2025. Company Secretary Rohit Gupte replaced Devika Sathyanarayana in August 2025.",
+   "changes": "Shweta Munjal (ex-Wipro Enterprises, GE and Honeywell) became CFO on 14 Dec 2026; CFO Indranil Sen moved to run the US, Europe and Australia business, a planned handover. No top-level exits since the annual report. Vikas Thiruvalluru (ex-COO Jayem Automotives, ex-MD Rexnord India) joined in March 2026 and was named senior management as President & Head – GPMO on 1 September 2026. Varun Jay Varadaraj joined the board as a non-executive director on 27 May 2026. Operations head Bheemsingh Melchisedec retired in October 2025. Company Secretary Rohit Gupte replaced Devika Sathyanarayana in August 2025.",
    "sources": [
     "https://nsearchives.nseindia.com/annual_reports/AR_29898_ELGIEQUIP_2025_2026_A_11230253_20072026133144.pdf",
     "https://www.elgi.com/in/company-leadership/",
     "https://nsearchives.nseindia.com/corporate/xbrl/SHP_1694212_16072026041137_WEB.xml",
-    "https://nsearchives.nseindia.com/corporate/ELGIEQUIP_01092026113817_Intimation_-_SMP_Appointment.pdf"
+    "https://nsearchives.nseindia.com/corporate/ELGIEQUIP_01092026113817_Intimation_-_SMP_Appointment.pdf",
+    "https://nsearchives.nseindia.in/corporate/ELGIEQUIP_14122026110357_Intimation_CFO_SMP.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-16"
   },
   {
    "company": "Kirloskar Brothers",
@@ -33646,7 +33675,7 @@
     },
     {
      "name": "Sunil Rathi",
-     "role": "Whole-time Director (sales)",
+     "role": "Non-Executive Director (whole-time director until 12 Dec 2026)",
      "since": "Board since March 2023; Whole-time Director since August 2025",
      "family": false,
      "stake": "nil (FY26 AGM notice)",
@@ -33672,15 +33701,24 @@
      "since": "Named in FY26 annual report leadership team",
      "family": false,
      "bio": "A production engineer (BE) with a diploma in export-import management. He has over 28 years in supply chain across solar, building services, logistics and auto parts, with past roles at Blue Star, DHL and the ASTARC Group as well as within Waaree. He runs sourcing, procurement and logistics."
+    },
+    {
+     "name": "Madhavan Venkataveera Raghavan",
+     "role": "Chief Executive Officer",
+     "since": "14 December 2026",
+     "family": false,
+     "relation": "Not a promoter",
+     "bio": "An engineering-projects executive with more than 34 years in capital projects, who has handled projects worth over ₹45,000cr; previously Chief of Operations for Tata Projects’ large EPC portfolio (company filing, 12 Dec 2026)."
     }
    ],
-   "changes": "Kamlesh Harchandani, CEO of the new data-centre business, resigned effective 9 Jan 2026. No KMP changes since the annual report.",
+   "changes": "Madhavan V. Raghavan, ex-Tata Projects, became CEO on 14 Dec 2026, the company’s first CEO below the MD. Whole-time director Sunil Rathi stepped down as a whole-time director on 12 Dec 2026 to take a managerial role at another group company and stays on the board as a non-executive director. Kamlesh Harchandani, CEO of the new data-centre business, resigned effective 9 Jan 2026. No KMP changes since the annual report.",
    "sources": [
     "https://nsearchives.nseindia.com/annual_reports/AR_30942_WAAREERTL_2025_2026_A_8829723_31082026212354.pdf",
     "https://nsearchives.nseindia.com/corporate/WAAREERTL_10012026210730_Resignation.pdf",
-    "https://waaree.com/upload/media/waaree_energies_limited_prospectus_1755519127.pdf"
+    "https://waaree.com/upload/media/waaree_energies_limited_prospectus_1755519127.pdf",
+    "https://nsearchives.nseindia.in/corporate/WAAREERTL_12122026122420_Intimation-s.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-16"
   },
   {
    "company": "Oriana Power",
@@ -34057,7 +34095,7 @@
     },
     {
      "name": "Ravi Dusad",
-     "role": "Chief Financial Officer",
+     "role": "Senior leadership role (CFO until 14 Dec 2026; role not specified)",
      "since": "CEO Sep 2024–Mar 2025; CFO since 22 March 2025",
      "family": false,
      "bio": "A chartered accountant with nearly two decades in manufacturing and services, with senior roles at Gravita India, TAB India Granites and ICICI Lombard General Insurance. He joined as CEO in September 2024, stepped down from that post in March 2025 and became CFO the next day. He is also CFO of the subsidiary Insolation Green Energy and runs financial planning and governance."
@@ -34070,15 +34108,16 @@
      "bio": "Holds an MBA in oil and gas and has over 15 years in the energy sector across government, private and Chinese and Indian manufacturing firms. Most recently he was Director - South Asia at Chinese solar maker Anhui Huasun Energy. He leads business development, sales and market entry."
     }
    ],
-   "changes": "Independent director Pallavi Mishra resigned on 30 Jun 2026; Usha Sharma joined as an independent director on 28 Sep 2026. No KMP changes since the annual report.",
+   "changes": "CFO Ravi Dusad gave up the CFO post on 14 Dec 2026 in what the company calls an internal restructuring and moves to an unspecified senior role; no new CFO has been named. Independent director Pallavi Mishra resigned on 30 Jun 2026; Usha Sharma joined as an independent director on 28 Sep 2026. No KMP changes since the annual report.",
    "sources": [
     "https://nsearchives.nseindia.com/annual_reports/AR_31392_INA_2025_2026_A_13954050_04092026165629.pdf",
     "https://nsearchives.nseindia.com/corporate/INA_12082026165548_BSE_NSE_Outcome_12_08_2026.pdf",
     "https://insolationenergy.in/management/ravi-dusad",
     "https://insolationenergy.in/management/abhishek-kaushal",
-    "https://www.business-standard.com/markets/capital-market-news/insolation-energy-gains-on-appointing-ravi-dusad-as-cfo-125032400260_1.html"
+    "https://www.business-standard.com/markets/capital-market-news/insolation-energy-gains-on-appointing-ravi-dusad-as-cfo-125032400260_1.html",
+    "https://nsearchives.nseindia.in/corporate/INA_14122026162718_BSE_NSE_CFO_Resignation_14_12_2026.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-16"
   },
   {
    "company": "Saatvik Green",
@@ -38283,7 +38322,7 @@
     },
     {
      "name": "Vikas Vinod Kapoor",
-     "role": "Whole-Time Director and Chief Financial Officer",
+     "role": "Non-Executive Nominee Director (Whole-Time Director and CFO until 11 Dec 2026)",
      "since": "With the company since August 2019; CFO since November 2024",
      "family": false,
      "bio": "A commerce graduate of the University of Mumbai and company secretary who also cleared the CA final, with a strategy certificate from IIM Kozhikode and about 25 years in finance. He was earlier SVP Finance at Tata Sky and finance director at Invensys India."
@@ -38303,14 +38342,15 @@
      "bio": "A Delhi University commerce graduate with an MBA from the University of Greenwich and over 18 years in sales, marketing and strategy at Bharti Airtel, Reliance Communications and BTA Cellcom."
     }
    ],
-   "changes": "Board rebuilt ahead of the July 2025 IPO: independent chairman Ashwani Kumar Puri, independent director Geeta Mathur and non-executive director Sonu Halan Bhasin joined in November 2024, when Vikas Kapoor also became whole-time director and CFO. Neeta Arvind Singh became Company Secretary in October 2024. No senior exits reported since.",
+   "changes": "Whole-time director and CFO Vikas Kapoor stepped down on 11 Dec 2026, citing career aspirations, and was made a non-executive nominee director the next day; no new CFO has been named. Board rebuilt ahead of the July 2025 IPO: independent chairman Ashwani Kumar Puri, independent director Geeta Mathur and non-executive director Sonu Halan Bhasin joined in November 2024, when Vikas Kapoor also became whole-time director and CFO. Neeta Arvind Singh became Company Secretary in October 2024. No senior exits reported since.",
    "sources": [
     "https://www.travelfoodservices.com/investors",
     "https://www.indmoney.com/ipo/travel-food-services-ltd-ipo",
     "https://moodiedavittreport.com/?p=450881",
-    "Q1 FY27 results call, 14 August 2026 (database transcript)"
+    "Q1 FY27 results call, 14 August 2026 (database transcript)",
+    "https://nsearchives.nseindia.in/corporate/TRAVELFOOD_12122026210456_TFSUpdateonresignationofCFOandWTD12122026.pdf"
    ],
-   "updatedOn": "2026-10-21"
+   "updatedOn": "2026-12-16"
   },
   {
    "company": "Lohia Corp",
