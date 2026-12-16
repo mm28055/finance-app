@@ -1798,7 +1798,8 @@
    "status": "met",
    "actual": "₹379cr",
    "resolvedOn": "2026-11-13",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "Stays own"
   },
   {
    "id": "uniparts-india-q4fy27-1",
@@ -1843,7 +1844,8 @@
    "status": "met",
    "actual": "21.9%",
    "resolvedOn": "2026-11-13",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "Stays own"
   },
   {
    "id": "uniparts-india-q4fy27-2",
@@ -2174,7 +2176,8 @@
    "status": "met",
    "actual": "43.5%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "Stays follow; candidate for own once the Q2 transcript is read (price just fits)"
   },
   {
    "id": "rolex-rings-q4fy27-1",
@@ -2735,7 +2738,8 @@
    "status": "met",
    "actual": "₹16,500cr",
    "resolvedOn": "2026-11-11",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "Stays follow until the value-added margin turns up"
   },
   {
    "id": "tenneco-clean-air-q2fy27-2",
@@ -3232,7 +3236,8 @@
    "status": "met",
    "actual": "17.4%",
    "resolvedOn": "2026-11-13",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "Stays follow"
   },
   {
    "id": "nrb-bearing-q2fy27-2",
@@ -4965,7 +4970,8 @@
    "status": "met",
    "actual": "34.2%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "Stays follow; price still needs more growth"
   },
   {
    "id": "navin-fluorine-intl-q2fy27-2",
@@ -8194,7 +8200,8 @@
    "status": "met",
    "actual": "21.0%",
    "resolvedOn": "2026-11-12",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "Stays follow; price still needs more than expected"
   },
   {
    "id": "ttk-prestige-q3fy27-1",
@@ -17134,7 +17141,8 @@
    "status": "met",
    "actual": "16.3%",
    "resolvedOn": "2026-11-11",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "Stays follow"
   },
   {
    "id": "aarti-drugs-q2fy27-2",
@@ -19795,7 +19803,8 @@
    "status": "met",
    "actual": "17.4%",
    "resolvedOn": "2026-11-17",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "Stays follow"
   },
   {
    "id": "matrimony-com-q2fy27-3",
@@ -19810,7 +19819,8 @@
    "status": "met",
    "actual": "162.5%",
    "resolvedOn": "2026-11-17",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "Stays follow"
   },
   {
    "id": "matrimony-com-q2fy27-4",

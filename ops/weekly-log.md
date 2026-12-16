@@ -1155,3 +1155,78 @@ No note changed on news alone.
 - Arvind and Kitex Garments are in a new Textile sector with no note.
 - ABS Marine Services needs an Oil card.
 - The Q2 results-call backlog of about 480 entries.
+
+## 16 December 2026 (Wednesday)
+
+**Checks:** the notes check lists the same 35 problems it showed before I edited anything (companies in a sector with no verdict, such as Anawil Wire, ABS Marine Services, Simca Advertising and the three Textile companies, and Remsons listed under the wrong group). They were already on master and are not from this run. The type check and picture check are clean. The two old branches (weekly-review/2026-09-30 and 2026-10-18) still show as unmerged only because master's history was rebuilt; their work is already in master. Pushed to master in three batches.
+
+**Follow-ups handled: 16. Still open: 671.** About 475 of the open ones are Q2 results calls. This time I checked Screener for every own name and the first follow names. The own names **ICICI Bank, Ador Welding, Talbros, CMS Info Systems and Zensar** still have no Q2 transcript, and nor do **Sobha, Kirloskar Brothers, Engineers India, V-Guard, Rolex Rings, Studds and Keystone**. **Shriram Pistons**' transcript sits on its own website, which I could not reach from here. Transcripts are now filed for **Diffusion Engineers, V-Mart, Stylam** and others further down the list, so those are next.
+
+**Calls changed:** none. **Rolex Rings** is now a candidate for own: Q2 revenue rose 43.5% and the price just fits. I am waiting for its call transcript to check that the growth is real.
+
+**New results calls (transcripts read):**
+- **Lohia Corp** (stays follow). Q2 revenue rose 42% to ₹594cr at a 19.4% margin, and the order book reached a record of about ₹2,000cr (checkpoint met). Net cash is ₹123cr. Management expects ₹1,200–1,300cr of revenue in H2, which means about ₹2,300–2,400cr for FY27, well above the 20–25% growth it guided in August. But it expects FY28 growth of only 10–15%, and order growth to slow a little. It now gives a 19–21% margin band; metal prices took this quarter's margin just below 20% (checkpoint partly met). I logged a revision and added a checkpoint for FY27 revenue of ₹2,300cr or more.
+- **SJS Enterprises** (stays follow). Revenue rose 17% to a record ₹283cr at a 31% margin. That is only about 1.3 times industry growth, so management cut the FY27 growth guide to 1.2–1.5 times industry (from 1.5–2 times) and raised the margin guide to 29–30% (from 27–28%). The margin checkpoint was met and the growth checkpoint missed; I added two FY27 checkpoints. It still said nothing about the regulator's inquiry at Walter Pack India. My ~14% growth estimate stays.
+- **Dr Lal PathLabs** (stays follow). Revenue rose 19.6%, its fastest in five years, at a 32% margin; patient numbers rose 9% and net cash reached ₹1,746cr. The FY27 guide went up to "high teens" (from 13–15%). It paid ₹168cr for 70% of S N GeneLab, a genomics lab in Surat. It still has not raised list prices in four years. The price still needs about 26% a year against my 16%.
+- **NBCC** (stays follow). Q2 revenue was ₹3,396cr, short of the ₹4,000cr checkpoint. Management kept every target (₹15,000–16,000cr of revenue and ₹1,100–1,200cr of profit), but after an H1 of ₹5,655cr and ₹368cr, H2 must nearly double. The five Delhi colonies are still waiting for Cabinet approval: that checkpoint is missed and moved to Q4.
+
+**Checkpoints met (one dated line each, call unchanged):**
+- **Uniparts** (own): both Q2 checkpoints met; it stays own.
+- **Rolex Rings** (see above).
+- **Navin Fluorine:** margin 34.2%.
+- **Tenneco:** order book ₹16,500cr against the ₹12,400cr checkpoint.
+- **Aarti Drugs:** margin 16.3%.
+- **TTK Prestige:** revenue +21%.
+- **NRB Bearing:** margin 17.4%.
+- **Matrimony.com:** revenue +17%, profit +163%.
+
+**Filings pass, 9–15 December** (notes corrected where a filing made them wrong):
+- **HFCL** (avoid): the board approved demerging the loss-making EPC business (₹1,662cr, about 37% of turnover) into a separately listed company. This settles the "restructuring decision" watch item. It stays avoid, because the cash record is unchanged.
+- **Happiest Minds** (wait): the founder's trust sold the first 11% to ITC Infotech under the August agreement.
+- **ixigo** (wait) and **Yatra** (pass): ixigo agreed to buy 55.59% of Yatra at ₹110 a share, with an open offer for up to 26%. That is up to ₹1,408cr in cash, about a year of ixigo's revenue. For a Yatra holder, the offer is the exit.
+- **Black Box** (wait): its largest order, over $500m (about ₹5,000cr), from a US hyperscale data-centre client; $300m of it is new business.
+- **Patel Engineering** (wait): lowest bidder for ₹4,534cr of Bhutan's Dorjilung project, about 88% of a year's revenue. This is not yet an award.
+- **Pace Digitek** (avoid): a ₹1,074cr battery-storage order from Coal India; the order book is now ₹14,520cr.
+- **Apollo Micro** (avoid): the share issue was allotted at ₹416.60, up to ₹2,265cr. Promoter-family members took ₹1,087cr of warrants, only a quarter paid so far. Dilution is about 12.8%.
+- **Transrail** (follow): the hired MD & CEO left, and the founder-chairman took over his duties with no successor named. It stays follow, but the "best-run" case is weaker until a new chief executive is named.
+- **Affle** (follow): a rival bidder appeared for Perion. Affle may raise its offer, walk away with a $14.7m break fee, or close as planned.
+- **Time Technoplast** (own): new household LPG connections may now be given only with composite cylinders, which it supplies to the oil companies. No order size is known yet.
+- **Rubicon** (follow): the FDA closed the Satara inspection and the Pithampur pre-approval inspection.
+- **Vedanta Oil & Gas** (wait): the Delhi High Court set aside part of a Rajasthan cost-recovery award. The company has not put a figure on it.
+- **NPST** (pass): a ₹109cr five-year payment-switch order.
+- **Management records updated:**
+  - **Transrail:** MD exit.
+  - **Waaree Renewables:** new CEO, ex-Tata Projects.
+  - **Elgi:** new CFO, ex-Wipro.
+  - **JSW Dulux (Akzo Nobel):** new CFO and business head.
+  - **Sanofi:** interim CFO.
+  - **Travel Food Services, Insolation and Knack:** the CFO left, with no successor named.
+- **Logged only:**
+  - **Promoter trades:** Anthem (minor promoter-group members sold 2.7%), Shilpa (1.5%), HFCL (bought 0.1%), Suraksha (bought), BlackBuck (small pledge).
+  - **Orders:** Aurionpro (₹150cr), Railtel (₹525cr), Rossell (first semiconductor order, $6.7m), Kalpataru (₹2,534cr), H.G. Infra, Om Power, Refex, GPT, E to E, Vinyas, PNC, Asian Energy.
+  - **Property:** Signatureglobal (₹1,284cr West Delhi land, plus HDFC Capital funding) and Ashiana (Jaipur and Bengaluru projects).
+  - **Ratings:** Arvind Fashions (A+), Inox India (AA), Juniper.
+  - **Other:** Navin's share split; Zydus's biosimilar rights; Strides and Gland FDA approvals; Zen's subsidiary debarred from one tender; Apex Frozen's US anti-dumping hit; Vedanta Iron & Steel's ESL merger; MTAR's Telangana MoU; Carborundum's SiC plan with Infineon.
+  - **Plants (project records not updated this run; picture redraws left for a later run):** Milky Mist's ₹925cr capex, Minda Corp's ₹127cr capex, Shakti's module plant now running, Vidya Wires' new conductor line on trial.
+
+**News pass, 9–15 December:** 13 entries had a clear reason, and none was very important:
+- **Cybersecurity:** a sector rally (eMudhra, TAC).
+- **Holders:** Ola's new investor, Vijay Kedia's TAC sale, and Tips Music promoters selling 7.6%.
+- **Aluminium foil:** anti-dumping duties extended for five years (MMP).
+- **Already covered by filings:** ixigo's Yatra deal and Vidya Wires' line.
+- **India–US interim trade pact (15 Dec):** it lifted Apex Frozen, Kitex and Rico Auto. I have not seen the official tariff schedule, so I treated it as news, not a settled change. It is worth checking once the text is out.
+
+No note changed on news alone.
+
+**Results pass:** no unreviewed entries.
+
+**Waiting entries:** nothing final for any of them:
+- Ganesh Benzoplast's sale
+- the UPI merchant fee
+- the NPPA cancer-drug caps (Beta Drugs, HCG)
+- the APL Apollo stake report (SG Finserve)
+- the construction-equipment scheme (ACE)
+
+**HEG Ltd** now trades (about ₹11,000cr) but is still not on the dashboard list. All are left open.
+
+**Needs a session:** I added Vardhman Textiles to the Textile item. The Q2 call backlog item stands.
