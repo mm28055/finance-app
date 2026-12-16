@@ -165,8 +165,8 @@ const profiles: BusinessProfile[] = [
         "segment": "Textile and packaging machinery — process lines and spares",
         "inShort": [
             "**Makes the machines that turn plastic granules into woven sacks and fabric**: tape lines, circular looms, winders, coating and bag-making machines used for cement, fertiliser and food-grain bags, bulk bags, tarpaulins and geotextiles, sold to about 2,000 customers in India and roughly 100 developing countries.",
-            "**Good:** a leading global maker with a ₹1,778cr order book backed by about 20% advances, revenue up 60% in Q1 FY27 at a **20% operating margin**, and net cash. **Watch:** the margin was about 8% as recently as FY24, the order book tripled in a year (customers' capex comes in cycles), stock is held about 150 days, and only two years of figures are filed.",
-            "**Verdict: follow.** A strong niche leader at about 24 times earnings, but today's profit comes near the top of a capital-spending cycle; I want to see the 20% margin and orders hold for a few quarters."
+            "**Good:** a leading global maker with a record order book of about ₹2,000cr (September 2026) backed by about 20% advances, H1 FY27 revenue up 50% at a **19.7% operating margin**, and ₹123cr of net cash. **Watch:** the margin was about 8% as recently as FY24, management now expects order growth to slow next year as its customers' new capacity comes on, stock is held about 150 days, and only two years of figures are filed.",
+            "**Verdict: follow.** A strong niche leader, but today's profit comes near the top of a capital-spending cycle. **16 Dec 2026:** Q2 kept the order book rising and the margin just under 20%, but management itself guides growth down to 10–15% in FY28, so it stays follow."
         ],
         "tagline": "A Kanpur-based maker of machinery for woven plastic sacks and technical textiles, run by the Lohia family and listed in July 2026.",
         "revenue": "₹1,717cr (FY26, consolidated)",
@@ -184,18 +184,18 @@ const profiles: BusinessProfile[] = [
                 "text": "Polyolefin plastic recycling machines and monofilament lines, about 5–6% of revenue; shredding and granulating lines are planned."
             }
         ],
-        "revenueText": "Revenue comes from machine orders executed over 6–9 months, plus spares. **Exports were about 41% of Q1 FY27 revenue** (historically 45–55%), but only about 30% of the current order book, because Indian customers are expanding faster; management expects exports to return to about half. Management's target mix is 80–85% machines, 10–12% spares and 5–6% new products. FY26 revenue rose 25% to ₹1,717cr and Q1 FY27 rose 60% to ₹503cr. The order book was ₹1,778cr at June 2026, up from ₹1,358cr in March and about ₹769cr in FY24.",
+        "revenueText": "Revenue comes from machine orders executed over 6–9 months, plus spares. **Exports were about 41% of Q1 FY27 revenue** (historically 45–55%), but only about 30% of the current order book, because Indian customers are expanding faster; management expects exports to return to about half. Management's target mix is 80–85% machines, 10–12% spares and 5–6% new products. FY26 revenue rose 25% to ₹1,717cr. Q1 FY27 rose 60% to ₹503cr and Q2 rose 42% to ₹594cr, so H1 was ₹1,097cr (+50%). In Q2 domestic sales rose 83% to ₹375cr while exports rose only 2% to ₹218cr. The order book was about ₹2,000cr at September 2026 (₹500cr-plus of it exports, a record), up from ₹1,778cr in June and about ₹1,000cr a year earlier. **Guidance (Q2 call, 6 Nov 2026):** ₹1,200–1,300cr of revenue in H2, which implies about ₹2,300–2,400cr for FY27 (34–40% growth, well above the 20–25% guided in August), then 10–15% growth in FY28; the order book to stay at ₹2,000–2,200cr by March. Recycling machines should bring ₹30–35cr this year and double next year.",
         "mixes": [
             {
-                "caption": "Revenue by market, Q1 FY27 (results call)",
+                "caption": "Revenue by market, Q2 FY27 (results call)",
                 "parts": [
                     {
                         "label": "India",
-                        "share": 59
+                        "share": 63
                     },
                     {
                         "label": "Exports",
-                        "share": 41
+                        "share": 37
                     }
                 ]
             },
@@ -234,7 +234,7 @@ const profiles: BusinessProfile[] = [
             "**Exports and the rupee**: export prices are 12–15% higher than in India, and a weaker rupee helps against Starlinger and Chinese rivals."
         ],
         "inputs": "**Steel, castings, electronic and bought-in parts**, partly made in-house and partly by a large vendor base; shares of cost are not disclosed in what I read. Research spending is about 3% of revenue.",
-        "costEffect": "**Partly protected, with a lag.** Order prices are fixed when booked but material purchases are not, so a cost spike between order and delivery (6–9 months) hits margins. The company re-prices new orders to current input costs, signs short- and medium-term supply deals and adjusts discounts. **What happened:** the margin was about 8.4% in FY24, 16% in FY25, 11% in Q1 FY26 and 20% in Q1 FY27 as volumes recovered.",
+        "costEffect": "**Partly protected, with a lag.** Order prices are fixed when booked but material purchases are not, so a cost spike between order and delivery (6–9 months) hits margins. The company re-prices new orders to current input costs, signs short- and medium-term supply deals and adjusts discounts. **What happened:** the margin was about 8.4% in FY24, 16% in FY25, 11% in Q1 FY26 and 20% in Q1 FY27 as volumes recovered; in Q2 FY27 higher metal prices took it to 19.4%. Management now gives a 19–21% band, with 20% as its internal target.",
         "competitors": [
             {
                 "name": "Starlinger (Austria)",
@@ -246,11 +246,12 @@ const profiles: BusinessProfile[] = [
             }
         ],
         "position": "**Calls itself a leading global maker of woven-plastic machinery and has a large share of the Indian market**, where it has sold for about 40 years; capacity use is about 70–75%.",
-        "money": "Screener shows **₹175cr of borrowings against ₹157cr of investments at March 2026**, plus cash it does not split out; the company says it is net cash. Operating cash was ₹325cr in FY26 against ₹321cr of operating profit, and ₹141cr in FY25 against ₹221cr (86% over the two years filed). About 20% customer advances fund the order book, but stock is held about 150 days and the cash cycle is about 126 days. Little capex is needed until revenue nears ₹2,500cr. No dividend yet. Promoters hold **68.66%**.",
+        "money": "At September 2026 the company reported **₹123cr of net cash** (₹238cr of cash and current investments against ₹115cr of borrowings); Screener showed ₹175cr of borrowings against ₹157cr of investments at March 2026. The net working-capital cycle rose to about 92 days from 84 in March. Capex is about ₹75cr this year (balancing machines and the conversion and recycling lines). Operating cash was ₹325cr in FY26 against ₹321cr of operating profit, and ₹141cr in FY25 against ₹221cr (86% over the two years filed). About 20% customer advances fund the order book, but stock is held about 150 days and the cash cycle is about 126 days. Little capex is needed until revenue nears ₹2,500cr. No dividend yet. Promoters hold **68.66%**.",
         "watch": [
-            "Q2 FY27 results (board meets 4 November): a margin of 20% or more and an order book still above ₹1,778cr.",
-            "Exports recovering toward half of sales, which carry higher prices.",
-            "Signs that customers' capex is peaking, such as falling orders or bigger discounts."
+            "H2 FY27 revenue of ₹1,200–1,300cr as guided, at a margin inside the 19–21% band despite metal prices.",
+            "The order book holding at ₹2,000–2,200cr by March; management already expects orders to slow a little next year.",
+            "Exports recovering toward half of sales from 37% in Q2, which carry higher prices.",
+            "Revenue nearing the ₹2,500cr the plants can make, and what capex follows for FY28."
         ],
         charts: industrialMachineryCharts["Lohia Corp"],
     },
