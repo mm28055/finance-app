@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-16",
  "checkpoints": [
   {
    "id": "krishna-defence-and-allied-industries-q3fy27-1",
@@ -2836,7 +2836,11 @@
    "text": "Company EBITDA margin within the 27–28% guide",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "met",
+   "actual": "31.0% (company EBITDA, Q2 FY27); Screener 29%",
+   "resolvedOn": "2026-12-16",
+   "resolvedBy": "review",
+   "outcome": "Stays follow; margin guide raised to 29–30%"
   },
   {
    "id": "sjs-enterprises-q2fy27-3",
@@ -2845,7 +2849,17 @@
    "text": "Growth at 1.5–2 times the industry, as guided",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "missed",
+   "actual": "Revenue +17% against industry output +13% (about 1.3 times); auto business +21.7% against 17.8%",
+   "resolvedOn": "2026-12-16",
+   "resolvedBy": "review",
+   "outcome": "Stays follow; FY27 growth guide cut to 1.2–1.5 times industry",
+   "revisions": [
+    {
+     "on": "2026-12-16",
+     "text": "Q2 FY27 call (5 Nov 2026): FY27 growth guide cut to 1.2–1.5 times passenger-vehicle and motorcycle industry growth, from 1.5–2 times"
+    }
+   ]
   },
   {
    "id": "lumax-auto-tech-q4fy27-1",
@@ -7184,7 +7198,8 @@
    "status": "missed",
    "actual": "₹3,396cr",
    "resolvedOn": "2026-11-11",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "Stays follow; guide kept but now leans on a much bigger H2"
   },
   {
    "id": "nbcc-q3fy27-1",
@@ -7218,7 +7233,11 @@
    "due": "Q2 FY27",
    "ifMet": "View improves",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "missed",
+   "actual": "Still ‘in the process of approval of Cabinet’ (Q2 call, 6 Nov 2026)",
+   "resolvedOn": "2026-12-16",
+   "resolvedBy": "review",
+   "outcome": "Stays follow; moved to a Q4 FY27 checkpoint"
   },
   {
    "id": "rites-q2fy27-1",
@@ -12601,7 +12620,13 @@
    "target": 13,
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "pending",
+   "revisions": [
+    {
+     "on": "2026-12-16",
+     "text": "Q2 FY27 call (4 Nov 2026): FY27 revenue guide raised to ‘high teens’ (H1: +19.4%); margin expected slightly above FY26. Kept as one checkpoint because the company already has four pending"
+    }
+   ]
   },
   {
    "id": "dr-lal-pathlabs-q4fy27-2",
@@ -38847,7 +38872,8 @@
    "status": "partly",
    "actual": "19.4%",
    "resolvedOn": "2026-11-10",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "Stays follow: 19.4% is inside the new 19–21% band; metal prices, not discounts, took the margin down"
   },
   {
    "id": "lcl-q2fy27-2",
@@ -38858,7 +38884,11 @@
    "ifMet": "Customers are still expanding; FY28 visibility holds",
    "ifMissed": "Orders are being executed faster than they are replaced; the capex cycle may be turning",
    "createdOn": "2026-10-21",
-   "status": "pending"
+   "status": "met",
+   "actual": "About ₹2,000cr at 30 Sep 2026 (₹1,778cr in June)",
+   "resolvedOn": "2026-12-16",
+   "resolvedBy": "review",
+   "outcome": "Stays follow; management now expects orders to slow a little in FY28"
   },
   {
    "id": "lcl-q4fy27-1",
@@ -38872,7 +38902,13 @@
    "ifMet": "The order book is converting on time",
    "ifMissed": "Execution or orders are slipping",
    "createdOn": "2026-10-21",
-   "status": "pending"
+   "status": "pending",
+   "revisions": [
+    {
+     "on": "2026-12-16",
+     "text": "Q2 FY27 call (6 Nov 2026): H2 revenue of ₹1,200–1,300cr, which implies ₹2,300–2,400cr for FY27 (about 34–40% growth); FY28 growth guided at 10–15%"
+    }
+   ]
   },
   {
    "id": "lcl-q4fy27-2",
@@ -43473,6 +43509,53 @@
    "due": "Q2 FY28",
    "ifMet": "Revisit the call for the new owner and any bank channel",
    "ifMissed": "Stays follow"
+  },
+  {
+   "id": "lcl-q4fy27-3",
+   "company": "Lohia Corp",
+   "sector": "Industrial Machinery",
+   "text": "FY27 revenue of about ₹2,300cr or more (34%-plus growth), as implied by the ₹1,200–1,300cr H2 guided on the Q2 call (H1: ₹1,097cr)",
+   "metric": "fyRevenueGrowth",
+   "op": ">=",
+   "target": 34,
+   "due": "Q4 FY27",
+   "ifMet": "The bigger order book is converting on time",
+   "ifMissed": "Execution or customer deliveries are slipping",
+   "createdOn": "2026-12-16",
+   "status": "pending"
+  },
+  {
+   "id": "sjs-enterprises-q4fy27-1",
+   "company": "SJS Enterprises",
+   "sector": "Auto Related",
+   "text": "FY27 revenue growth of 1.2–1.5 times passenger-vehicle and motorcycle industry growth, as re-guided on the Q2 call (5 Nov 2026)",
+   "due": "Q4 FY27",
+   "ifMet": "The new capacity is filling and the pruning is done",
+   "ifMissed": "Decorative content is losing share as well as low-margin work",
+   "createdOn": "2026-12-16",
+   "status": "pending"
+  },
+  {
+   "id": "sjs-enterprises-q4fy27-2",
+   "company": "SJS Enterprises",
+   "sector": "Auto Related",
+   "text": "FY27 company EBITDA margin of 29–30%, as raised on the Q2 call (H1: 30.5%)",
+   "due": "Q4 FY27",
+   "ifMet": "The richer mix is holding",
+   "ifMissed": "The record Q2 margin was a peak",
+   "createdOn": "2026-12-16",
+   "status": "pending"
+  },
+  {
+   "id": "nbcc-q4fy27-2",
+   "company": "NBCC",
+   "sector": "Construction",
+   "text": "Cabinet approval of the five Delhi GPRA colonies (said on 6 Nov 2026 to be in process)",
+   "due": "Q4 FY27",
+   "ifMet": "View improves: the largest unstarted part of the book can move",
+   "ifMissed": "The redevelopment pipeline keeps slipping",
+   "createdOn": "2026-12-16",
+   "status": "pending"
   }
  ]
 }
