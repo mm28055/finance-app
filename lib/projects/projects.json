@@ -5641,26 +5641,26 @@
    "company": "HEG",
    "sector": "Elect and Refrac",
    "name": "TACC battery-anode plant",
-   "what": "20,000-tonne graphite anode plant for lithium-ion batteries, held by the listed HEG (now HEG Advanced Materials); about 85% procured, 90–95% of spending in FY27",
-   "cost": "₹2,200–2,300cr (₹1,240cr SBI loan, rest own funds)",
-   "expectedStart": "Q1 FY28",
+   "what": "20,000-tonne graphite anode plant at Dewas for lithium-ion batteries, held by HEG Advanced Materials (stored as HEG); 61% complete at November 2026",
+   "cost": "About ₹2,350cr (₹1,240cr SBI loan, rest own funds; ₹609.5cr ECMS incentive approved)",
+   "expectedStart": "By June 2027",
    "adds": "Anode revenue ₹600–700cr in FY28, over ₹1,200cr in year two, ₹1,500–1,600cr in year three at about 35% EBITDA margin; 40–50% use in year one",
    "status": "building",
-   "source": "Q1 FY27 call (Jul 2026): commercial production starts Q1 of next year; about 70% of capacity to be contracted within 1–1.5 months (no contract announced by 28 Sep); buyers so far are non-binding MOUs",
-   "updatedOn": "2026-10-23",
+   "source": "Q2 FY27 call (5 Nov 2026): 61% complete, commissioning by June 2027; customer MOUs for over 100,000 t in advanced discussion, none signed",
+   "updatedOn": "2026-12-16",
    "capacityAdd": "+20,000 t a year of battery anode, a new business; about ₹1,500–1,600cr of revenue by year three"
   },
   {
    "id": "heg-hydro-solar",
    "company": "HEG",
    "sector": "Elect and Refrac",
-   "name": "75 MW hydro and 300 MWp solar project",
-   "what": "New hydro and solar power capacity from the merged Bhilwara Energy, added to 292 MW already operating",
-   "adds": "About ₹200cr of EBITDA a year",
-   "status": "building",
-   "source": "Sector note (from the merger filings and Q1 FY27 call, Jul 2026); no cost or start date given",
-   "updatedOn": "2026-10-23",
-   "capacityAdd": "+75 MW hydro and +300 MWp solar on 292 MW operating (more than doubles nameplate megawatts); about ₹200cr of EBITDA a year"
+   "name": "300 MW solar project (new hydro dropped)",
+   "what": "A 300 MW standalone solar plant selling to businesses (C&I); the 75 MW hydro project was dropped (Q2 FY27 call)",
+   "status": "planned",
+   "source": "Q2 FY27 call (5 Nov 2026): hydro project not going ahead; solar to proceed once the power contract is signed",
+   "updatedOn": "2026-12-16",
+   "capacityAdd": "+300 MW solar on 292 MW of hydro and wind",
+   "cost": "About ₹1,200cr"
   },
   {
    "id": "rhi-magnesita-quartzite-mines",
@@ -16882,6 +16882,32 @@
    "status": "planned",
    "source": "Q1 FY27 and Q2 FY27 calls",
    "updatedOn": "2026-12-12"
+  },
+  {
+   "id": "heg-anode-phase2",
+   "company": "HEG",
+   "sector": "Elect and Refrac",
+   "name": "Anode expansion to 44,000 t, crucible and graphene plants",
+   "what": "A further 24,000 t of anode capacity (₹1,600cr), an 80,000-unit crucible plant (₹475cr) so crucibles need not be imported from China, and a ₹500cr graphene plant; approved by the board on 3 Nov 2026",
+   "cost": "About ₹2,575cr",
+   "status": "planned",
+   "source": "Board approval 3 Nov 2026 (NSE filing) and Q2 FY27 call (5 Nov 2026)",
+   "updatedOn": "2026-12-16",
+   "capacityAdd": "Anode from 20,000 t to 44,000 t a year; crucibles lift anode margin to about 35% (management)"
+  },
+  {
+   "id": "heg-graphite-electrode-115k",
+   "company": "HEG Graphite",
+   "sector": "Elect and Refrac",
+   "name": "Electrode plant to 115,000 tonnes",
+   "what": "Brownfield expansion of the Mandideep (Bhopal) electrode plant by 15,000 t a year",
+   "cost": "₹650cr, from its own cash",
+   "expectedStart": "Early 2028 (March–April 2028)",
+   "adds": "About 15% more electrode volume; management expects to stay at mid-90s utilisation",
+   "status": "building",
+   "source": "Post-demerger business-update call (4 Dec 2026)",
+   "updatedOn": "2026-12-16",
+   "capacityAdd": "+15,000 t a year on 100,000 t"
   }
  ]
 }

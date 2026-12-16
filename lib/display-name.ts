@@ -8,6 +8,10 @@ const SHOWN_AS: Record<string, string> = {
     'Dishman Carbogen (Carbogen Amcis)': 'Dishman Carbogen',
     'TAC Security (Tac Infosec)': 'TAC Security',
     'GPT Healthcare (Agilus)': 'GPT Healthcare',
+    // HEG split on 1 Sep 2026: the stored 'HEG' (HEGAM) is HEG Advanced Materials; the electrode company
+    // listed as HEG Limited (HEGRAPHITE) is stored as 'HEG Graphite', its name until 12 Oct 2026.
+    'HEG': 'HEG Advanced Materials',
+    'HEG Graphite': 'HEG Ltd (electrodes)',
 };
 
 export function displayCase(name: string): string {

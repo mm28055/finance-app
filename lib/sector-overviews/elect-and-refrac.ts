@@ -9,6 +9,7 @@ const FY = ['FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 // Segment labels. The metric grid, the moat table and the company cards are grouped by these.
 const ELECTRODE = 'Graphite electrodes — a global oligopoly';
 const REFRAC = 'Refractories — many suppliers, sticky customers';
+const AM = 'Battery materials and clean power';
 
 export const electAndRefrac: SectorOverview = {
     sector: 'Elect and Refrac',
@@ -21,16 +22,17 @@ export const electAndRefrac: SectorOverview = {
         writtenOn: '23 Sep 2026',
         inputs: electAndRefracValuationInputs,
         // My base-case earnings growth, % a year over three to five years (section 6).
-        // HEG: null because the listed share is now HEG Advanced Materials (demerged 1 Sep 2026);
-        // the dashboard's market value and P/E are pre-split and describe neither new company.
+        // HEG (stored name; now HEG Advanced Materials): null until the anode plant runs and has signed
+        // buyers; today's profit is mostly hydro power. HEG Graphite (listed as HEG Limited) holds the electrodes.
         myGrowth: {
             'HEG': null,
+            'HEG Graphite': 12,
             'RHI Magnesita': 14,
             'IFGL Refractories': 15,
         },
     },
     standfirst:
-        "Three companies that sell things steelmakers burn up. RHI Magnesita and IFGL make refractories, the heat-proof linings of furnaces, ladles and casters, mostly for Indian steel and cement plants, in an industry with too much capacity. HEG made graphite electrodes for electric arc furnaces, one of a handful of producers outside China, but on 1 September 2026 it split in two: the listed share is now HEG Advanced Materials (battery materials and green power), and the electrode business moves to HEG Graphite, which lists in late October. Every chart uses filed results; HEG's history is the company before the split.",
+        "Three companies that sell things steelmakers burn up. RHI Magnesita and IFGL make refractories, the heat-proof linings of furnaces, ladles and casters, mostly for Indian steel and cement plants, in an industry with too much capacity. HEG made graphite electrodes for electric arc furnaces, one of a handful of producers outside China, but on 1 September 2026 it split in two: HEG Advanced Materials (battery materials and green power) and the electrode company, HEG Limited (shown here as HEG Graphite), which listed on 27 November 2026 and was added on 16 December. Every chart uses filed results; HEG's history is the company before the split.",
     lastUpdated: '2026-09-27',
     asOfQuarter: 'Q1 FY27',
 
@@ -481,8 +483,8 @@ export const electAndRefrac: SectorOverview = {
             ],
             points: [
                 {
-                    label: 'HEG: the live numbers are pre-split',
-                    text: "The dashboard values **HEG** (NSE symbol HEGAM since 22 September) at about ₹4,613cr: today's share price (about ₹239, down from ₹728 before the ex-date) times the old 19.3cr shares. After the merger there are about 32.97cr shares, so the listed company is worth about ₹7,900cr. Its P/E divides that price by the old company's profit, which came mostly from electrodes the listed company no longer owns, and its EV/EBITDA uses pre-split operating profit and cash. **Neither number means anything for HEG Advanced Materials or HEG Graphite, so I have set no growth estimate and there is no price check.** I will value both once HEG Graphite lists in late October and each files results of its own.",
+                    label: 'HEG: two companies now',
+                    text: "Since the 1 September 2026 split there are two listed companies. **HEG** on the dashboard (NSE symbol HEGAM) is HEG Advanced Materials, worth about ₹11,100cr. The electrode business listed on 27 November 2026 as HEG Limited (NSE symbol HEGRAPHITE), shown here as **HEG Graphite**, worth about ₹11,300cr. Together they are worth about two and a half times the old HEG of March 2025, by the chairman's count. HEG's charts before Q2 FY27 are the pre-split company, which was almost all electrodes.",
                 },
                 {
                     label: 'What EV/EBITDA changes',
@@ -494,15 +496,15 @@ export const electAndRefrac: SectorOverview = {
                 },
                 {
                     label: 'Full',
-                    text: "**IFGL** needs about {need:IFGL Refractories|19}% a year against my ~15%. FY27 profit will jump because goodwill amortisation has ended, which will make the P/E look lower without the business improving. With the margin at 7%, Europe loss-making, growth capex on hold and a qualified governance certificate, I would not pay a full price; it is a pass.",
+                    text: "**HEG Graphite** (the electrode company, added 16 December) needs about {need:HEG Graphite|15}% a year against my ~12%, on H1 FY27 profit doubled since it has no full year of its own: a strong plant entering a price upturn (2027 prices booked 20–30% higher), but volume is capped until early 2028 and electrode profits swing with the steel cycle, so the price already assumes much of the upturn. **IFGL** needs about {need:IFGL Refractories|19}% a year against my ~15%. FY27 profit will jump because goodwill amortisation has ended, which will make the P/E look lower without the business improving. With the margin at 7%, Europe loss-making, growth capex on hold and a qualified governance certificate, I would not pay a full price; it is a pass.",
                 },
                 {
                     label: 'Stretched',
                     text: "**RHI Magnesita** needs about {need:RHI Magnesita|22}% a year against my ~14%, even measured on profit before the write-down. A fall of about 15% from the price when this note was written would make it Full; a fall of about 40% would bring it within reach of my estimate. Alternatively, two quarters of 13%+ margins with 7–8% volume and the mines working would justify a higher estimate. Dalmia's exit at ₹360 cleared the main share overhang, which removes a reason to wait but not the valuation gap.",
                 },
                 {
-                    label: 'Not measurable: HEG',
-                    text: "**HEG** (now HEG Advanced Materials) is still not measured live: Screener's P/E of about 13 is the old company's profit on the old share count, and the listed company has not yet filed results of its own. Its value rests on an anode plant with no revenue until FY28, hydro cash of ₹320–350cr a year and about ₹1,500cr of debt by March 2027. HEG Graphite, the electrode company, lists later; at the next update I will judge it on its own profit and cash.",
+                    label: 'Not measurable: HEG Advanced Materials',
+                    text: "**HEG** (HEG Advanced Materials) trades at about 31 times trailing profit, but that profit is mostly hydro power, and the anode plant that carries its value has no revenue until FY28 and no signed buyers. I will set a growth estimate once offtake contracts are signed and the plant runs.",
                 },
             ],
             embed: 'valuation',
@@ -517,10 +519,10 @@ export const electAndRefrac: SectorOverview = {
             watch: 'Q2–Q3 volume back to +7–8% with margins at 13% or more; the coke-oven order signed and in production, and quartzite savings in H2; the first BSR-audited results and the new CEO’s plan.',
         },
         {
-            company: 'HEG', rank: 2, stance: 'SCALEUP', segment: ELECTRODE,
-            what: "Since 1 September 2026 the listed ‘HEG’ is HEG Advanced Materials: a 20,000-tonne battery-anode plant being built (production from Q1 FY28), a battery-pack business (Replus, 74%) and 292 MW of hydro and wind power. The graphite-electrode plant moved to HEG Graphite, which lists in late October.",
-            view: "**A different company under the same name, so the dashboard's numbers no longer describe it.** Its market value and P/E are pre-split, so I have set no growth estimate and there is no price check. The listed company's value rests on a ₹2,200–2,300cr anode plant whose buyers have signed only non-binding MOUs, hydro cash of ₹320–350cr a year, about ₹1,500cr of debt by March 2027, and a merger that lifted promoters to 60.7%. The electrode business it left behind is in its best shape in years (22% core margin, plants above 90% full), but faces a US duty case on 17% of its sales. **4 Nov 2026:** the board approved ₹2,581cr of new spending through subsidiaries: ₹1,606cr to take the anode project to 44,000 tonnes, a ₹475cr crucible plant and a ₹500cr graphene plant. **6 Nov 2026:** the anode subsidiary TACC was approved for a ₹609.5cr incentive under the government's electronics-component scheme (ECMS) for the Dewas plant, which eases the funding of that spending.",
-            watch: 'HEG Limited’s (the electrode company’s) listing, still not trading on 8 November, and each company’s first results of its own; how much of the ₹609.5cr ECMS incentive is paid and when; signed anode offtake contracts (promised for about 70% of capacity); US final duties by about 7 December and electrode price rises in October–December bookings.',
+            company: 'HEG', rank: 2, stance: 'SCALEUP', segment: AM,
+            what: "HEG Advanced Materials (shown as HEG), the listed company left after the 1 September 2026 split: 292 MW of hydro and wind power, a 20,000-tonne battery-anode plant being built at Dewas (to start by June 2027), a battery-pack business (Replus, 74%) and planned graphene and crucible plants. The electrode business is now HEG Limited, shown here as HEG Graphite.",
+            view: "**A battery-materials bet carried by hydro cash.** In Q2 FY27 it earned ₹209cr, mostly from hydro power in the monsoon, and holds ₹1,300cr of cash against ₹1,036cr of long-term loans. But the anode plant has no signed buyers (MOUs for over 100,000 tonnes are still 'advanced discussions'), total planned spending is about ₹5,500cr (₹2,300cr this year), and the Bhilwara Energy merger lifted promoters to 60.7% on terms outsiders cannot check. It trades at about 31 times trailing profit that is mostly hydro, so I set no growth estimate until the anode plant runs. **16 Dec 2026:** rewritten for the two companies; the ₹609.5cr ECMS incentive approved in November eases the funding.",
+            watch: 'Signed anode offtake contracts in place of the MOUs; the Dewas plant starting by June 2027; debt as the ₹5,500cr plan is spent; how much of the ₹609.5cr incentive is paid.',
         },
         {
             company: 'IFGL Refractories', rank: 3, stance: 'TURNAROUND', segment: REFRAC,

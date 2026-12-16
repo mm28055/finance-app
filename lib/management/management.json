@@ -40158,6 +40158,44 @@
      "bio": "Represent the Fairfax group on the board and draw no pay from the company."
     }
    ]
+  },
+  {
+   "company": "HEG Graphite",
+   "sector": "Elect and Refrac",
+   "style": "Promoter-run",
+   "styleNote": "Part of the Jhunjhunwala family's LNJ Bhilwara group. Ravi Jhunjhunwala, who ran HEG as MD from 1989, is Chairman, MD and CEO of the electrode company (listed as HEG Limited since 27 November 2026); his son Riju, who runs HEG Advanced Materials, is Vice Chairman. Shareholders got one share for each HEG share held on 7 September 2026, so the promoter group's holding mirrors the old HEG's.",
+   "people": [
+    {
+     "name": "Ravi Jhunjhunwala",
+     "role": "Chairman, Managing Director & CEO",
+     "since": "Ran HEG as MD from 1989; heads the electrode company since the 2026 split",
+     "family": true,
+     "relation": "Promoter; son of group founder L.N. Jhunjhunwala",
+     "bio": "Led HEG for more than three decades and built the Mandideep plant into the world's largest single-site electrode plant. Led the December 2026 business-update call."
+    },
+    {
+     "name": "Riju Jhunjhunwala",
+     "role": "Vice Chairman",
+     "since": "Since the 2026 split",
+     "family": true,
+     "relation": "Son of Ravi Jhunjhunwala; also Chairman, MD & CEO of HEG Advanced Materials",
+     "bio": "Third generation of the family; runs the battery-materials company and sits on this board."
+    },
+    {
+     "name": "Manish Gulati",
+     "role": "Executive Director",
+     "since": "Long-serving HEG executive",
+     "family": false,
+     "bio": "Handles sales and markets; on the December 2026 call he gave the 2027 price rises (about $1,000 a tonne in the US, $600–700 elsewhere so far)."
+    },
+    {
+     "name": "Ravi Tripathi",
+     "role": "Chief Financial Officer",
+     "since": "CFO of the electrode company",
+     "family": false,
+     "bio": "Presented the restated Q2 FY27 results and the ₹868cr treasury on the December 2026 call."
+    }
+   ]
   }
  ]
 }

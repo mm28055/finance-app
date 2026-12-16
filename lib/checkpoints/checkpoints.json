@@ -9409,10 +9409,12 @@
    "sector": "Elect and Refrac",
    "text": "HEG Graphite lists in late October at a price that asks only for ordinary cyclical growth",
    "due": "Q2 FY27",
-   "ifMet": "Revisit the wait label",
-   "ifMissed": "No change to the view",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "missed",
+   "actual": "HEG Graphite listed on 27 Nov 2026 as HEG Limited (not October), at about ₹580; on H1 FY27 profit doubled the price needs about 15% a year against my ~12%",
+   "resolvedOn": "2026-12-16",
+   "resolvedBy": "session",
+   "outcome": "Added to the sector on 16 Dec 2026 as HEG Graphite; the price already assumes much of the 2027 electrode price upturn"
   },
   {
    "id": "heg-q3fy27-1",
@@ -9426,7 +9428,7 @@
   },
   {
    "id": "heg-q3fy27-2",
-   "company": "HEG",
+   "company": "HEG Graphite",
    "sector": "Elect and Refrac",
    "text": "US final anti-dumping duties (due about 7 December) not well above the preliminary 6.99%",
    "due": "Q3 FY27",
@@ -9436,7 +9438,7 @@
   },
   {
    "id": "heg-q3fy27-3",
-   "company": "HEG",
+   "company": "HEG Graphite",
    "sector": "Elect and Refrac",
    "text": "Electrode price rises holding in October–December bookings against rising needle-coke costs",
    "due": "Q3 FY27",
@@ -43566,6 +43568,34 @@
    "ifMissed": "The redevelopment pipeline keeps slipping",
    "createdOn": "2026-12-16",
    "status": "pending"
+  },
+  {
+   "company": "HEG Graphite",
+   "sector": "Elect and Refrac",
+   "createdOn": "2026-12-16",
+   "status": "pending",
+   "id": "heg-graphite-q4fy27-1",
+   "text": "Electrode prices in Q4 FY27 revenue up about 20–30% on the year, as booked for 2027 (US about $1,000 a tonne higher), with the margin above Q2 FY27’s 34%",
+   "due": "Q4 FY27"
+  },
+  {
+   "company": "HEG Graphite",
+   "sector": "Elect and Refrac",
+   "createdOn": "2026-12-16",
+   "status": "pending",
+   "id": "heg-graphite-q1fy28-1",
+   "text": "Plant use held at 95% or more while the 15,000-tonne expansion is built",
+   "due": "Q1 FY28"
+  },
+  {
+   "company": "HEG Graphite",
+   "sector": "Elect and Refrac",
+   "createdOn": "2026-12-16",
+   "status": "pending",
+   "id": "heg-graphite-electrode-115k-m1",
+   "text": "The 15,000-tonne expansion to 115,000 tonnes starts production by about April 2028",
+   "due": "Q1 FY29",
+   "project": "heg-graphite-electrode-115k"
   }
  ]
 }

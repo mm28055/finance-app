@@ -1918,11 +1918,11 @@
   {
    "company": "HEG",
    "sector": "Elect and Refrac",
-   "today": "Since the 1 Sep 2026 split the listed HEG (HEG Advanced Materials) owns 292 MW of operating hydro and wind power, the Replus battery-pack business and a 20,000-tonne battery-anode plant under construction; the 100,000-tonne electrode plant near Bhopal moved to HEG Graphite",
-   "utilisation": "Electrode plant (now HEG Graphite) above 90% in Q1 FY27 and all of FY26; anode plant expected at 40–50% in its first year",
+   "today": "HEG Advanced Materials (stored as HEG) owns 292 MW of operating hydro and wind power (about 1 billion units a year), the Replus battery-pack business (1 GWh, going to 6 GWh) and a 20,000-tonne battery-anode plant 61% built at Dewas; the electrode plant is now HEG Graphite's",
+   "utilisation": "Hydro depends on rainfall, highest in the monsoon quarters; anode plant expected at 40–50% in its first year",
    "fullUse": "Anode plant: about ₹1,500–1,600cr of revenue by year three (₹600–700cr in FY28); hydro plants about ₹320–350cr of free cash a year",
-   "capexStatus": "Heavy: ₹2,200–2,300cr anode plant (85% procured, 90–95% of spend in FY27; ₹1,240cr SBI loan), a 75 MW hydro and 300 MWp solar project, and a possible second phase to 30,000 t (₹3,100cr in all); gross debt about ₹1,500cr by March 2027",
-   "source": "Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026) and sector note"
+   "capexStatus": "Heavy: about ₹5,500cr planned in all (₹2,300cr this year, ₹1,600–1,700cr next): anode plant (about ₹2,350cr), expansion to 44,000 t (₹1,600cr), crucibles (₹475cr), graphene (₹500cr), Replus (₹250cr), a ₹230cr battery-storage power project and a 300 MW solar plant; the new hydro project was dropped",
+   "source": "Q2 FY27 call (5 Nov 2026) and board approval of 3 Nov 2026"
   },
   {
    "company": "IFGL Refractories",
@@ -5890,6 +5890,15 @@
    "fullUse": "Fabric at 90–95% use would add at least 15% to fabric revenue (management); the synthetic plant breaks even at about 50% use and should be full in six to eight months",
    "capexStatus": "₹3,660cr of announced capex mostly done; still building a 50-tonne-a-day open-end yarn plant (about ₹500cr, six to seven months from November 2026) and doubling shirt capacity to 4.5 million a year (about ₹125cr, by the end of FY27); land taken at PM MITRA Park, Dhar (MP), delayed by eight to nine months, no project approved",
    "source": "Q2 FY27 call (6 Nov 2026) and presentation"
+  },
+  {
+   "company": "HEG Graphite",
+   "sector": "Elect and Refrac",
+   "today": "100,000 t a year of graphite electrodes at Mandideep near Bhopal, the world's largest single-site plant, with about 80 MW of captive power",
+   "utilisation": "95% or more for four to five quarters (4 Dec 2026 call)",
+   "fullUse": "Already full; 15,000 t more from early 2028, which management expects to fill at mid-90s use",
+   "capexStatus": "₹650cr expansion to 115,000 t (early 2028) from its own cash; maintenance about ₹25–27cr a year; a further expansion, possibly at another site, being considered",
+   "source": "Post-demerger business-update call (4 Dec 2026)"
   }
  ]
 }

@@ -3,6 +3,31 @@ import { ProfileCharts, ValuationInput } from '../types';
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const electAndRefracCharts: Record<string, ProfileCharts> = {
     "HEG": {
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "30.8x",
+                "note": "Screener, trailing; earnings are mostly hydro power until the anode plant runs."
+            },
+            {
+                "label": "Cash vs loans",
+                "value": "₹1,300cr vs ₹1,036cr",
+                "note": "Cash and bank balances against long-term borrowings, September 2026 (company)."
+            },
+            {
+                "label": "Operating margin H1 FY27",
+                "value": "50%",
+                "note": "₹438cr ÷ total income of ₹871cr, continuing businesses (company); 57% in Q2."
+            },
+            {
+                "label": "Spending planned",
+                "value": "≈₹5,500cr",
+                "note": "Anode to 44,000 t, crucibles, graphene, Replus and power projects; ₹2,300cr this year."
+            }
+        ],
+        "statsAsOf": "16 Dec 2026"
+    },
+    "HEG Graphite": {
         "costSplit": {
             "year": "FY26",
             "parts": [
@@ -27,7 +52,7 @@ export const electAndRefracCharts: Record<string, ProfileCharts> = {
                     "share": 16
                 }
             ],
-            "note": "Filed expense split (Screener). Materials include changes in stock."
+            "note": "Filed expense split (Screener) of the pre-split HEG, almost all electrodes. Materials include changes in stock."
         },
         "marginVsInput": {
             "input": "Petroleum coke price",
@@ -111,29 +136,26 @@ export const electAndRefracCharts: Record<string, ProfileCharts> = {
         "stats": [
             {
                 "label": "P/E",
-                "value": "12.8x"
-            },
-            {
-                "label": "EV/EBITDA",
-                "value": "8.5x",
-                "note": "Market value minus net cash, ÷ operating profit over the last year excluding the ~₹230cr loss on the GrafTech stake in Q4 FY26."
+                "value": "22.5x",
+                "note": "Market value ÷ H1 FY27 profit (₹252cr) doubled; it has not filed a full year on its own."
             },
             {
                 "label": "Net debt",
-                "value": "₹312cr net cash",
-                "note": "Borrowings of ₹796cr minus ₹250cr of cash and the ₹858cr treasury the company reports (FY26). The GrafTech and Bhilwara Energy stakes are not counted."
+                "value": "No long-term debt",
+                "note": "₹868cr treasury at September 2026 (company, after the split)."
             },
             {
-                "label": "Cash conversion, 5 yrs",
-                "value": "49%",
-                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+                "label": "Operating margin Q2 FY27",
+                "value": "34%",
+                "note": "₹253cr on ₹740cr of revenue, company's EBITDA (restated for the split)."
             },
             {
-                "label": "Operating margin FY26",
-                "value": "16%"
+                "label": "Plant use",
+                "value": "95%+",
+                "note": "100,000 t a year; 115,000 t from early 2028."
             }
         ],
-        "statsAsOf": "23 Sep 2026",
+        "statsAsOf": "16 Dec 2026",
         "workingCapital": {
             "fromYear": "FY22",
             "toYear": "FY26",
@@ -571,6 +593,12 @@ export const electAndRefracCharts: Record<string, ProfileCharts> = {
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const electAndRefracValuationInputs: Record<string, ValuationInput> = {
+    "HEG Graphite": {
+        "netDebt": -868,
+        "ttmEbitda": null,
+        "mcapAtWriting": 11340,
+        "peAtWriting": 22.5
+    },
     "RHI Magnesita": {
         "netDebt": 57,
         "ttmEbitda": 477.0,

@@ -16544,62 +16544,50 @@
   },
   {
    "company": "HEG",
-   "fingerprint": "760bf7872ab6ac99",
-   "checkedOn": "2026-10-23",
-   "lines": {
-    "heading": "How full the electrode plant is (Q1 FY27; now HEG Graphite)",
-    "items": [
-     {
-      "name": "Graphite electrodes, near Bhopal",
-      "size": "100,000 t a year",
-      "usedPct": 90,
-      "usedLabel": "over 90% used",
-      "marker": {
-       "pct": 92.5,
-       "label": "FY27 expected 90–95% (midpoint 92.5%, dashed)"
-      },
-      "tight": true,
-      "tightLabel": "about as full as it gets",
-      "note": "Above 90% in all of FY26 too. Moved to HEG Graphite in the 1 Sep 2026 split, so no longer in the listed HEG"
-     }
-    ]
-   },
+   "fingerprint": "22f66ea2417b60a2",
+   "checkedOn": "2026-12-16",
    "adds": [
     {
-     "heading": "What the new hydro and solar projects add (solar in about 18 months, hydro in about 2.5 years)",
-     "projectId": "heg-hydro-solar",
+     "heading": "What the anode expansion adds (approved 3 Nov 2026)",
+     "projectId": "heg-anode-phase2",
      "bars": [
       {
-       "name": "Hydro and wind power",
-       "sub": "to 367 MW, plus 300 MWp of solar",
-       "base": 292,
-       "add": 75,
-       "baseLabel": "today 292 MW",
-       "addLabel": "+75 MW hydro",
-       "right": "about +26%"
+       "name": "Battery anode",
+       "sub": "to 44,000 t a year",
+       "base": 20000,
+       "add": 24000,
+       "baseLabel": "first plant 20,000 t (building)",
+       "addLabel": "+24,000 t",
+       "right": "+120%"
       }
      ],
      "notes": [
-      "Both new projects together: about ₹200cr of EBITDA a year. The new 75 MW hydro plant (Statkraft's share bought out) is about 30% built",
-      "Today's hydro plants (about 300 MW on the call; 292 MW of hydro and wind in the stored figure) give about ₹320–350cr of free cash a year and carry no debt"
-     ],
-     "caveat": "Solar (300 MWp, measured on the panel side) is not added into the bar, as it is not comparable with hydro megawatts"
+      "₹1,600cr for the extra 24,000 t, plus a ₹475cr crucible plant and a ₹500cr graphene plant",
+      "No anode buyers signed yet: MOUs for over 100,000 t are in 'advanced discussions' (Q2 FY27 call)"
+     ]
     }
    ],
    "money": {
     "items": [
      {
       "name": "TACC battery-anode plant (20,000 t)",
-      "sub": "about 85% procured; ₹1,240cr SBI loan, rest own funds; 4–5 year payback",
-      "right": "₹2,200–2,300cr; about 40% spent by July, 90–95% by end FY27",
+      "sub": "Dewas; 61% complete in Nov 2026; ₹1,240cr SBI loan; ₹609.5cr ECMS incentive approved",
+      "right": "about ₹2,350cr",
       "status": "building",
       "projectId": "heg-tacc-anode"
      },
      {
-      "name": "75 MW hydro and 300 MWp solar",
-      "sub": "from the merged Bhilwara Energy",
-      "right": "cost not given",
-      "status": "building",
+      "name": "Anode to 44,000 t, crucibles, graphene",
+      "sub": "approved 3 Nov 2026",
+      "right": "about ₹2,575cr",
+      "status": "planned",
+      "projectId": "heg-anode-phase2"
+     },
+     {
+      "name": "300 MW solar (new hydro dropped)",
+      "sub": "goes ahead once the power contract is signed",
+      "right": "about ₹1,200cr",
+      "status": "planned",
       "projectId": "heg-hydro-solar"
      }
     ]
@@ -16608,7 +16596,7 @@
     {
      "when": "1 Sep 2026",
      "tone": "done",
-     "text": "Split takes effect: the listed company, renamed HEG Advanced Materials, keeps power, Replus battery packs and the anode plant; electrodes move to HEG Graphite; Bhilwara Energy merged in",
+     "text": "Split takes effect: this company, renamed HEG Advanced Materials, keeps power, Replus battery packs and the anode plant; electrodes moved to HEG Graphite (listed as HEG Limited on 27 Nov 2026)",
      "sub": "Exchange filing 3 Sep 2026"
     },
     {
@@ -16617,12 +16605,7 @@
      "milestones": [
       "heg-tacc-anode-m1"
      ],
-     "sub": "Promised within 1–1.5 months of the July call; no contract announced by 28 Sep. Buyers so far are non-binding MOUs"
-    },
-    {
-     "when": "Q4 FY27",
-     "tone": "next",
-     "text": "Most of the anode spending done; gross debt about ₹1,500cr by March 2027"
+     "sub": "Still not met at the 5 Nov call: MOUs for over 100,000 t in advanced discussion, none signed"
     },
     {
      "when": "Q1 FY28",
@@ -16630,31 +16613,25 @@
      "milestones": [
       "heg-tacc-anode-m2"
      ],
-     "sub": "Last ~10% of payments; about 40–50% use in year one"
+     "sub": "Commissioning by June 2027 (Q2 FY27 call)"
     },
     {
      "when": "Q4 FY28",
      "tone": "later",
      "milestones": [
       "heg-tacc-anode-m3"
-     ],
-     "text": "300 MWp solar project due (about 18 months from July 2026; management also said 'if it comes up')"
+     ]
     },
     {
      "when": "FY29",
      "tone": "later",
-     "text": "Anode plant at full use; revenue over ₹1,200cr in year two, ₹1,500–1,600cr in year three at about 35% EBITDA margin"
-    },
-    {
-     "when": "By 2029–30",
-     "tone": "maybe",
-     "text": "Possible second anode phase to 30,000 t (about ₹800cr more, ₹3,100cr in all, 70% debt), decided after phase 1; new hydro plant running"
+     "text": "Anode revenue over ₹1,200cr in year two, ₹1,500–1,600cr in year three at about 35% margin (management)"
     }
    ],
    "notes": [
     "Replus battery-pack business won a ₹217.56cr order for lithium-ion battery banks from Indus Towers, to be delivered by March 2027 (18 Sep 2026)"
    ],
-   "source": "Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026), both official NSE transcripts, demerger and order filings Sep 2026 (NSE) and sector note"
+   "source": "Q2 FY27 call (5 Nov 2026), board approval 3 Nov 2026 (NSE), Q1 FY27 call (Jul 2026) and demerger filings"
   },
   {
    "company": "Hester Biosciences",
@@ -49252,6 +49229,83 @@
     "Management: to grow 10% a year the company would need about ₹1,500cr of capex a year, of which ₹400–500cr is upkeep and modernisation that adds no sales"
    ],
    "source": "Q2 FY27 call (6 Nov 2026) and presentation; Q1 FY27 call (31 Jul 2026)"
+  },
+  {
+   "company": "HEG Graphite",
+   "fingerprint": "7ad6023560bd92b7",
+   "checkedOn": "2026-12-16",
+   "lines": {
+    "heading": "How full the electrode plant is (Q2 FY27)",
+    "items": [
+     {
+      "name": "Graphite electrodes, near Bhopal",
+      "size": "100,000 t a year",
+      "usedPct": 95,
+      "usedLabel": "95% or more used",
+      "tight": true,
+      "tightLabel": "about as full as it gets",
+      "note": "95%+ for four to five quarters (4 Dec 2026 call); no room to sell more until the expansion"
+     }
+    ]
+   },
+   "adds": [
+    {
+     "heading": "What the expansion adds (early 2028)",
+     "projectId": "heg-graphite-electrode-115k",
+     "bars": [
+      {
+       "name": "Graphite electrodes",
+       "sub": "to 115,000 t a year",
+       "base": 100000,
+       "add": 15000,
+       "baseLabel": "today 100,000 t",
+       "addLabel": "+15,000 t",
+       "right": "+15%"
+      }
+     ],
+     "notes": [
+      "₹650cr from its own cash; management expects to keep the plant at mid-90s use after the expansion"
+     ]
+    }
+   ],
+   "money": {
+    "items": [
+     {
+      "name": "Electrode plant to 115,000 t",
+      "sub": "brownfield, Mandideep",
+      "right": "₹650cr, own cash",
+      "status": "building",
+      "projectId": "heg-graphite-electrode-115k"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "27 Nov 2026",
+     "tone": "done",
+     "text": "Listed as HEG Limited (NSE HEGRAPHITE), one share for each HEG share held on 7 Sep 2026",
+     "sub": "Business-update call 4 Dec 2026"
+    },
+    {
+     "when": "2027",
+     "tone": "next",
+     "text": "2027 electrode prices booked about $1,000 a tonne higher in the US (about 30%), $600–700 elsewhere so far"
+    },
+    {
+     "when": "Q1 FY29",
+     "tone": "later",
+     "milestones": [
+      "heg-graphite-electrode-115k-m1"
+     ],
+     "sub": "Expected March–April 2028"
+    },
+    {
+     "when": "Later",
+     "tone": "maybe",
+     "text": "A further expansion, possibly at another site, if rival closures continue (management, 4 Dec 2026)"
+    }
+   ],
+   "source": "Post-demerger business-update call (4 Dec 2026, BSE transcript)"
   }
  ]
 }
