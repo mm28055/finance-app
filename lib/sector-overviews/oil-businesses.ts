@@ -403,11 +403,12 @@ const profiles: BusinessProfile[] = [
             }
         ],
         "position": "**India's largest private crude producer**, about a quarter of the country's crude output, with about 1.3 billion barrels of oil equivalent of reserves and resources across 44 blocks.",
-        "money": "CRISIL put **net debt at ₹488cr at March 2026**, with about ₹5,358cr of cash; at June the company reported net debt 'near zero' and ₹2,859cr of cash and liquid investments, after a corrected presentation first showed ₹1,126cr. About ₹1,000cr of debt falls due in FY27. Capex is about ₹3,000cr a year, mostly from its own cash. Reported FY26 profit was **−₹493cr** after exploration write-offs of ₹1,252cr; Q1 FY27 profit of ₹945cr included a one-off ₹1,097cr gain from the demerger, and continuing operations lost ₹152cr after a ₹345cr impairment and demerger costs. Contingent claims on the Rajasthan contract total about ₹9,545cr (sub judice). CRISIL and ICRA rate it AA+. Vedanta Resources owns **56.38%**; group firms are expected to pay it dividends and brand fees. Screener had no balance sheet or cash flow for the new company.",
+        "money": "CRISIL put **net debt at ₹488cr at March 2026**, with about ₹5,358cr of cash; at June the company reported net debt 'near zero' and ₹2,859cr of cash and liquid investments, after a corrected presentation first showed ₹1,126cr. About ₹1,000cr of debt falls due in FY27. Capex is about ₹3,000cr a year, mostly from its own cash. Reported FY26 profit was **−₹493cr** after exploration write-offs of ₹1,252cr; Q1 FY27 profit of ₹945cr included a one-off ₹1,097cr gain from the demerger, and continuing operations lost ₹152cr after a ₹345cr impairment and demerger costs. Contingent claims on the Rajasthan contract total about ₹9,545cr (sub judice). On 10 Dec 2026 the Delhi High Court set aside the part of a 2023 arbitration award that let it recover Rajasthan exploration costs spent after the exploration period; the company has not put a figure on it and is weighing an appeal. CRISIL and ICRA rate it AA+. Vedanta Resources owns **56.38%**; group firms are expected to pay it dividends and brand fees. Screener had no balance sheet or cash flow for the new company.",
         "watch": [
             "Any government decision to extend the Rajasthan licence beyond May 2030.",
             "Output: whether decline slows from 17% a year.",
-            "Dividends and fees paid up to Vedanta Resources, and the Rajasthan and Cambay disputes."
+            "The size of the Rajasthan cost-recovery loss after the Delhi High Court ruling of 10 Dec 2026, and whether an appeal follows.",
+            "Dividends and fees paid up to Vedanta Resources, and the Cambay dispute."
         ],
         charts: oilCharts["Vedanta Oil & Gas"],
     },
