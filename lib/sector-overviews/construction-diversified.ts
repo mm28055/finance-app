@@ -629,8 +629,8 @@ export const constructionDiversified: SectorOverview = {
         {
             company: 'Patel Engineering', rank: 6, stance: 'TURNAROUND', segment: DIV_URBAN,
             what: "A Mumbai-based builder of hydro dams, tunnels and powerhouses, with irrigation tunnels and some roads; 62% of its ₹14,636cr order book is hydropower, mostly for central government companies.",
-            view: "**Cheap because of its owners, not its work.** Debt fell after a ₹400cr rights issue, Infomerics upgraded it to A, interest cost is falling and five-year free cash is 9% of revenue. But promoters own 31.49% and have pledged 86.6% of it, the auditor flagged going-concern doubts at four subsidiaries, it lost the Dibang package on price, and it pays no dividend. The price needs about {need:Patel Engineering|2}% a year against my ~10%.",
-            watch: 'The promoter pledge falling by the promised 15–20% or more; a Kalai-II or Kamla award at a sensible price; no further write-downs.',
+            view: "**Cheap because of its owners, not its work.** Debt fell after a ₹400cr rights issue, Infomerics upgraded it to A, interest cost is falling and five-year free cash is 9% of revenue. But promoters own 31.49% and have pledged 86.6% of it, the auditor flagged going-concern doubts at four subsidiaries, it lost the Dibang package on price, and it pays no dividend. On 11 Dec 2026 it came lowest bidder for three main packages of Bhutan's 1,125 MW Dorjilung project (₹4,534cr, about 88% of a year's revenue); the Druk Green–Tata Power owner may split them, so this is not yet an order. The price needs about {need:Patel Engineering|2}% a year against my ~10%.",
+            watch: 'The promoter pledge falling by the promised 15–20% or more; how much of the ₹4,534cr Dorjilung bid is actually awarded, and at what margin; a Kalai-II or Kamla award at a sensible price; no further write-downs.',
         },
         {
             company: 'Afcons Infra', rank: 7, stance: 'TURNAROUND', segment: DIV_URBAN,
