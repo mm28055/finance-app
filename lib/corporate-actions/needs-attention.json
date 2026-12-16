@@ -10930,5 +10930,40 @@
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-12-15"
+  },
+  {
+    "company": "Indiamart Intermesh",
+    "sector": "Retail",
+    "subject": "Call drift: follow → Fits",
+    "why": "Call is follow; the price check has moved from full to fits since the note — a possible upgrade to own. Revisit the call.",
+    "addedOn": "2026-12-16"
+  },
+  {
+    "company": "Usha Martin",
+    "sector": "Iron and Steel",
+    "subject": "Call drift: follow → Fits",
+    "why": "Call is follow; the price check has moved from full to fits since the note — a possible upgrade to own. Revisit the call.",
+    "addedOn": "2026-12-16"
+  },
+  {
+    "company": "TVS Supply Chain Sol",
+    "sector": "Logistics",
+    "subject": "Call drift: wait → Fits",
+    "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
+    "addedOn": "2026-12-16"
+  },
+  {
+    "company": "Vimta Labs",
+    "sector": "Healthcare",
+    "subject": "Call drift: follow → Fits",
+    "why": "Call is follow; the price check has moved from full to fits since the note — a possible upgrade to own. Revisit the call.",
+    "addedOn": "2026-12-16"
+  },
+  {
+    "company": "Chemplast Sanmar",
+    "sector": "Chemicals",
+    "subject": "New Special call 07 Dec 2026",
+    "why": "Special call 07 Dec 2026 (held after the note was written). Add any new guidance, targets or plans to this company's section.",
+    "addedOn": "2026-12-16"
   }
 ]
