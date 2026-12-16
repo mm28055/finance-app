@@ -59,7 +59,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Pitti Engineering',
-        inShort: ["**Makes the magnetic core of electric motors and generators**: electrical-steel laminations, finished stator and rotor assemblies, castings and machined parts for Wabtec, Siemens, Cummins, ABB and Nidec.", "**Good:** designed into customers' motors, steel costs passed on, and lamination and assembly volumes up 26% in Q2 FY27. **Bad:** about ₹539cr of net debt at September, a margin that slipped to 15.8% in Q2, and heavy spending on land and buildings have pulled returns on capital down from 19% to about 15%, and net leverage sits above the level Ind-Ra says could trigger a downgrade while a mostly debt-funded ₹290cr plant is built.", "**Verdict: own.** A qualified supplier to growing motor and generator markets, with a clear path to about ₹2,500cr of sales in FY28."],
+        inShort: ["**Makes the magnetic core of electric motors and generators**: electrical-steel laminations, finished stator and rotor assemblies, castings and machined parts for Wabtec, Siemens, Cummins, ABB and Nidec.", "**Good:** designed into customers' motors, steel costs passed on, and lamination and assembly volumes up 26% in Q2 FY27. **Bad:** about ₹539cr of net debt at September, a margin that slipped to 15.8% in Q2, and heavy spending on land and buildings have pulled returns on capital down from 19% to about 15%, and net leverage sits above the level Ind-Ra says could trigger a downgrade while a mostly debt-funded ₹290cr plant is built.", "**Verdict:** A qualified supplier to growing motor and generator markets, with a clear path to about ₹2,500cr of sales in FY28."],
         tagline: "India's leading maker of motor and generator laminations, moving up to complete stator and rotor assemblies with its own castings and machining.",
         revenue: '₹1,913cr (FY26, consolidated)',
         products: [
@@ -90,7 +90,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Gala Precision Engi.',
-        inShort: ["**Makes disc springs, coil springs and high-strength fasteners** for wind turbines and industrial machinery, sold directly to Vestas, Siemens, ABB, Schaeffler and John Deere.", "**Good:** hard-won vendor approvals, Q2 FY27 revenue up 31% at a 16.8% margin, orders up 44% and ₹12cr of net cash. **Watch:** working capital of about 180 days by its own count (294 on Screener's), negative free cash in FY25 and FY26 (KPMG's fixes start only in early FY28), an income-tax search in August, a Nord-Lock patent suit, and the Chennai plant's second phase and the Wada expansion, both running late.", "**Verdict: own.** A small, well-placed supplier taking share from European makers and guiding to 20–25% growth a year."],
+        inShort: ["**Makes disc springs, coil springs and high-strength fasteners** for wind turbines and industrial machinery, sold directly to Vestas, Siemens, ABB, Schaeffler and John Deere.", "**Good:** hard-won vendor approvals, Q2 FY27 revenue up 31% at a 16.8% margin, orders up 44% and ₹12cr of net cash. **Watch:** working capital of about 180 days by its own count (294 on Screener's), negative free cash in FY25 and FY26 (KPMG's fixes start only in early FY28), an income-tax search in August, a Nord-Lock patent suit, and the Chennai plant's second phase and the Wada expansion, both running late.", "**Verdict:** A small, well-placed supplier taking share from European makers and guiding to 20–25% growth a year."],
         tagline: "An Indian maker of safety-critical springs and fasteners, taking share from European suppliers in wind energy and industrial machinery.",
         revenue: '₹314cr (FY26, consolidated)',
         products: [
@@ -121,7 +121,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'KRN Heat Exchan',
-        inShort: ["**KRN Heat Exchanger and Refrigeration makes fin-and-tube coils** for commercial air-conditioning, data centres and refrigeration, and has added bus air-conditioning and railway products.", "**Good:** revenue doubled in Q1 FY27, data-centre sales tripled and copper and aluminium costs pass straight to customers. **Watch:** free cash of −₹312cr in FY26, ₹700cr of equity raised in about 18 months to fund growth and stock, an auditor's flag on how it books revenue, no published order book, and Screener has only three years of figures.", "**Verdict: wait.** Its profit is not arriving as cash: operating cash was −₹76cr against ₹168cr of profit over FY24–FY26 (the three years on record), and −₹114cr in FY26 alone. The data-centre growth is real, but it returns to follow only when operating cash turns positive and converts most of its profit, with Vertiv ordering in volume."],
+        inShort: ["**KRN Heat Exchanger and Refrigeration makes fin-and-tube coils** for commercial air-conditioning, data centres and refrigeration, and has added bus air-conditioning and railway products.", "**Good:** revenue doubled in Q1 FY27, data-centre sales tripled and copper and aluminium costs pass straight to customers. **Watch:** free cash of −₹312cr in FY26, ₹700cr of equity raised in about 18 months to fund growth and stock, an auditor's flag on how it books revenue, no published order book, and Screener has only three years of figures.", "**Verdict:** Its profit is not arriving as cash: operating cash was −₹76cr against ₹168cr of profit over FY24–FY26 (the three years on record), and −₹114cr in FY26 alone. The data-centre growth is real, but I'd look again only when operating cash turns positive and converts most of its profit, with Vertiv ordering in volume."],
         tagline: "A Rajasthan maker of heat exchangers for commercial and industrial cooling, selling only to equipment makers in India and abroad.",
         revenue: '₹600cr (FY26, consolidated)',
         products: [
@@ -145,7 +145,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Omnitech Engineering',
-        inShort: ["**A Rajkot precision machining company** that makes components and sub-assemblies to five-micron tolerances, mainly for US oilfield-services firms.", "**Good:** a margin around 30%, rare for machining, and an order book above ₹3,000cr. **Watch:** the margin slid from 38% to 30% in three quarters and Q1 profit leaned on a depreciation change, energy is half of revenue, customers own the designs, cash flow has been negative, and Screener has only four years of figures.", "**Verdict: wait.** Its profit is not arriving as cash: operating cash was −₹11cr against ₹174cr of profit over FY23–FY26 (the four years on record), and −₹2cr in FY26. A strong order book, but it depends on oilfield customers; it returns to follow when operating cash turns positive and converts most of its profit at a 30% margin."],
+        inShort: ["**A Rajkot precision machining company** that makes components and sub-assemblies to five-micron tolerances, mainly for US oilfield-services firms.", "**Good:** a margin around 30%, rare for machining, and an order book above ₹3,000cr. **Watch:** the margin slid from 38% to 30% in three quarters and Q1 profit leaned on a depreciation change, energy is half of revenue, customers own the designs, cash flow has been negative, and Screener has only four years of figures.", "**Verdict:** Its profit is not arriving as cash: operating cash was −₹11cr against ₹174cr of profit over FY23–FY26 (the four years on record), and −₹2cr in FY26. A strong order book, but it depends on oilfield customers; I'd look again when operating cash turns positive and converts most of its profit at a 30% margin."],
         tagline: "An export-focused contract manufacturer of high-precision machined parts and assemblies for energy, automation and industrial equipment makers.",
         revenue: '₹511cr (FY26, consolidated)',
         products: [
@@ -173,7 +173,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Tempsens Instruments',
-        inShort: ["**Makes temperature sensors, specialised cables and electric industrial heaters** from Udaipur, with 15 units including five abroad; listed in August 2026.", "**Good:** sales more than doubled in four years, 60% of revenue comes from customers buying more than one product, and no end-market is above 22%. **Watch:** the margin slipped to 20% in Q1 FY27 as staff costs rose 45%, the cash cycle is 210 days, and the cost of four new plants is not disclosed.", "**Verdict: wait.** The right kind of business; it must now show its margin and cash as a listed company."],
+        inShort: ["**Makes temperature sensors, specialised cables and electric industrial heaters** from Udaipur, with 15 units including five abroad; listed in August 2026.", "**Good:** sales more than doubled in four years, 60% of revenue comes from customers buying more than one product, and no end-market is above 22%. **Watch:** the margin slipped to 20% in Q1 FY27 as staff costs rose 45%, the cash cycle is 210 days, and the cost of four new plants is not disclosed.", "**Verdict:** The right kind of business; it must now show its margin and cash as a listed company."],
         tagline: "A temperature-sensing, electric-heating and specialised-cable maker, recently listed, with 15 units, five of them abroad.",
         revenue: '₹445cr (FY26, consolidated)',
         products: [
@@ -199,7 +199,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Patil Automation',
-        inShort: ["**Builds complete robotic production lines** in Pune for car body welding, electric-vehicle and engine assembly, ammunition making and battery packs.", "**Good:** fast growth, a net margin of about 10% and a new plant that roughly doubles capacity. **Bad:** each order is a one-off project, the order book covers less than half of this year's target, cash is tied up in unfinished work, rent to its MD and a director is about 29% of standalone profit, and it is changing how its IPO money is used.", "**Verdict: wait.** Guidance needs orders it has not yet won."],
+        inShort: ["**Builds complete robotic production lines** in Pune for car body welding, electric-vehicle and engine assembly, ammunition making and battery packs.", "**Good:** fast growth, a net margin of about 10% and a new plant that roughly doubles capacity. **Bad:** each order is a one-off project, the order book covers less than half of this year's target, cash is tied up in unfinished work, rent to its MD and a director is about 29% of standalone profit, and it is changing how its IPO money is used.", "**Verdict:** Guidance needs orders it has not yet won."],
         tagline: "A Pune maker of turnkey robotic and automated production lines, mostly for car and electric-vehicle makers, with growing defence and battery work.",
         revenue: '₹150cr (FY26, standalone)',
         products: [
@@ -228,7 +228,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Subros',
-        inShort: ["**India's biggest maker of car and truck air-conditioners**, including its own compressors, built on Denso technology and sold mostly to Maruti Suzuki.", "**Good:** 41% of the car and truck AC market, and a new government rule that makes truck makers fit air-conditioning. **Bad:** 82% of sales go to related parties, chiefly Maruti, margins are about 8-9%, cost increases reach prices only with a delay, and in Q1 FY27 operating profit fell while revenue rose, so it withdrew its revenue guidance.", "**Verdict: pass.** A solid supplier, but its biggest customer sets its margin."],
+        inShort: ["**India's biggest maker of car and truck air-conditioners**, including its own compressors, built on Denso technology and sold mostly to Maruti Suzuki.", "**Good:** 41% of the car and truck AC market, and a new government rule that makes truck makers fit air-conditioning. **Bad:** 82% of sales go to related parties, chiefly Maruti, margins are about 8-9%, cost increases reach prices only with a delay, and in Q1 FY27 operating profit fell while revenue rose, so it withdrew its revenue guidance.", "**Verdict:** A solid supplier, but its biggest customer sets its margin."],
         tagline: "Car, truck, bus and railway air-conditioning systems and compressors, part-owned by Denso and Suzuki, with Maruti Suzuki as the main customer.",
         revenue: '₹3,756cr (FY26, consolidated)',
         products: [
@@ -257,7 +257,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Vilas Transcore',
-        inShort: ["**Makes the magnetic core that sits inside an electricity transformer**, from imported special steel, and is adding radiators and copper windings to sell more to the same transformer makers.", "**Good:** tripled capacity into a transformer shortage, and has net cash. **Bad:** it is a price-taker on imported steel, earns thin margins, cut its FY27 revenue guide within four months, buys ₹35cr a year from its MD's own company and has turned little of its profit into cash for two years.", "**Verdict: pass.** A capable supplier, but its customers and trade rules decide its margin."],
+        inShort: ["**Makes the magnetic core that sits inside an electricity transformer**, from imported special steel, and is adding radiators and copper windings to sell more to the same transformer makers.", "**Good:** tripled capacity into a transformer shortage, and has net cash. **Bad:** it is a price-taker on imported steel, earns thin margins, cut its FY27 revenue guide within four months, buys ₹35cr a year from its MD's own company and has turned little of its profit into cash for two years.", "**Verdict:** A capable supplier, but its customers and trade rules decide its margin."],
         tagline: "A Vadodara maker of transformer cores from grain-oriented electrical steel, adding radiators, nanocrystalline cores, copper conductors and bushings.",
         revenue: '₹461cr (FY26, standalone)',
         products: [
@@ -282,7 +282,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Everest Kanto Cylind',
-        inShort: ["**India's leading maker of high-pressure seamless gas cylinders**, for CNG vehicles, city-gas stations and industrial gases, with plants in India, the US, Dubai and now Egypt.", "**Good:** CNG demand is strong and the Indian business earned a 16% margin in FY26. **Bad:** margin fell from 16.2% to 11.1% in one quarter after being called sustainable, guidance was dropped, Q1 FY27 revenue fell 10%, FY26 profit was lifted by about ₹30cr of deferred-tax credit and a ₹12.6cr US refund, and borrowings rose to ₹267cr from ₹41cr two years ago.", "**Verdict: pass.** A steel cylinder is close to a commodity, and a ₹351cr GST demand hangs over a company worth about ₹1,240cr."],
+        inShort: ["**India's leading maker of high-pressure seamless gas cylinders**, for CNG vehicles, city-gas stations and industrial gases, with plants in India, the US, Dubai and now Egypt.", "**Good:** CNG demand is strong and the Indian business earned a 16% margin in FY26. **Bad:** margin fell from 16.2% to 11.1% in one quarter after being called sustainable, guidance was dropped, Q1 FY27 revenue fell 10%, FY26 profit was lifted by about ₹30cr of deferred-tax credit and a ₹12.6cr US refund, and borrowings rose to ₹267cr from ₹41cr two years ago.", "**Verdict:** A steel cylinder is close to a commodity, and a ₹351cr GST demand hangs over a company worth about ₹1,240cr."],
         tagline: "Seamless steel and composite high-pressure cylinders and cascades for compressed natural gas, industrial gases and specialist uses.",
         revenue: '₹1,471cr (FY26, consolidated)',
         products: [
@@ -309,7 +309,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Airfloa Rail Techno.',
-        inShort: ["**Airfloa Rail Technology fits out train coaches in Chennai**: interiors, seating and structural assemblies for Vande Bharat, Amrit Bharat and metro trains.", "**Good:** revenue grew 66% to ₹320cr and the railway market is large. **Bad:** receivables are two-thirds of a year's sales, cash flow is negative, it will put research spending on the balance sheet, and the promises run ahead of the order book.", "**Verdict: avoid.** The profit has not yet turned into cash."],
+        inShort: ["**Airfloa Rail Technology fits out train coaches in Chennai**: interiors, seating and structural assemblies for Vande Bharat, Amrit Bharat and metro trains.", "**Good:** revenue grew 66% to ₹320cr and the railway market is large. **Bad:** receivables are two-thirds of a year's sales, cash flow is negative, it will put research spending on the balance sheet, and the promises run ahead of the order book.", "**Verdict:** The profit has not yet turned into cash."],
         tagline: "A Chennai maker of coach interiors, seating and structural assemblies for Indian Railways and metros, trying to add defence and aerospace work.",
         revenue: '₹320cr (FY26, standalone)',
         products: [
@@ -341,7 +341,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**Makes hydraulic fittings**, the small high-pressure steel connectors used in excavators, loaders, tractors and plastic-moulding machines, for about 170 OEMs in India and exports to the US and Europe.",
             "**Good:** a leader in India with a rival less than half its size, no customer above 15%, and a steady 22% operating margin. **Watch:** growth was only 13% in Q1 against a 20% guide, money is tied up for about 171 days in stock and receivables, only about 55% of operating profit turned into cash over the four years filed, and a quarter of sales go to the US.",
-            "**Verdict: wait.** A well-run niche supplier, but the price already assumes the guided 20% growth and 24–25% margin; I want to see Q2 deliver the margin rebound first."
+            "**Verdict:** A well-run niche supplier, but the price already assumes the guided 20% growth and 24–25% margin; I want to see Q2 deliver the margin rebound first."
         ],
         "tagline": "A Maharashtra-based maker of hydraulic hose fittings and adaptors for construction, farm and industrial machinery makers, founded in 1978 and listed in September 2026.",
         "revenue": "₹189cr (FY26, consolidated)",
@@ -433,7 +433,7 @@ const profiles: BusinessProfile[] = [
     {
         company: 'Innomet Advanced Materials',
         segment: "Qualified suppliers to equipment makers",
-        inShort: ["**Makes specialty metal powders and tungsten heavy alloy parts** in Hyderabad: copper, bronze, nickel and other powders for parts makers, diamond tools and coatings (68% of H1 FY27 sales), and dense tungsten pieces for rockets, aircraft and radiation shields (32%), with the Pinaka rocket and Astra missile among the users.", "**Good:** H1 FY27 sales more than doubled to ₹55.7cr, exports rose to 46% of sales, the margin recovered to 14.7% from 4.5%, and it bought its tungsten-powder supplier for ₹1.5cr. **Bad:** a small SME-listed company earning only 4–7% on its equity; over FY22–FY26 operating cash was −₹3cr against ₹22cr of operating profit, and H1 FY27 used another ₹7cr as stock rose ₹20cr; ₹4.9cr of FY26 entries were written back; four of its seven directors are one family, with promoter loans and a ₹6cr building contract for a relative's firm; and warrants will add about 17% more shares.", "**Verdict: wait.** I expect earnings per share to grow about 26% a year to FY30, counted from about ₹7.9cr of normal yearly profit (not the ₹4.3cr left after last year's write-backs) and within management's plan of 30–50% sales growth; the price needs about {need:Innomet Advanced Materials|33}% a year, and five years of cash have not matched the profit. I would look again once H2 FY27 turns the stock build into cash."],
+        inShort: ["**Makes specialty metal powders and tungsten heavy alloy parts** in Hyderabad: copper, bronze, nickel and other powders for parts makers, diamond tools and coatings (68% of H1 FY27 sales), and dense tungsten pieces for rockets, aircraft and radiation shields (32%), with the Pinaka rocket and Astra missile among the users.", "**Good:** H1 FY27 sales more than doubled to ₹55.7cr, exports rose to 46% of sales, the margin recovered to 14.7% from 4.5%, and it bought its tungsten-powder supplier for ₹1.5cr. **Bad:** a small SME-listed company earning only 4–7% on its equity; over FY22–FY26 operating cash was −₹3cr against ₹22cr of operating profit, and H1 FY27 used another ₹7cr as stock rose ₹20cr; ₹4.9cr of FY26 entries were written back; four of its seven directors are one family, with promoter loans and a ₹6cr building contract for a relative's firm; and warrants will add about 17% more shares.", "**Verdict:** I expect earnings per share to grow about 26% a year to FY30, counted from about ₹7.9cr of normal yearly profit (not the ₹4.3cr left after last year's write-backs) and within management's plan of 30–50% sales growth; the price needs about {need:Innomet Advanced Materials|33}% a year, and five years of cash have not matched the profit. I would look again once H2 FY27 turns the stock build into cash."],
         tagline: "A Hyderabad maker of specialty metal powders and, by its own account, India's first private maker of tungsten heavy alloys, now adding its own tungsten-powder plant.",
         revenue: '₹53.8cr (FY26, standalone)',
         products: [

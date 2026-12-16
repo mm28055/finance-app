@@ -59,7 +59,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Alivus Life Sciences',
-        inShort: ["**Makes the active ingredient inside other companies' medicines** (the chemical that makes a pill work), mainly for heart, nervous-system and cancer drugs sold in the US, Europe and Japan. It was Glenmark's ingredient arm and is now controlled by Nirma.", "**Good:** named in over 630 regulatory filings, clean US inspections, a margin of about 39% in Q2 FY27 (FY27 guide raised to 35–36%) and ₹1,012cr of cash. **Bad:** Glenmark still bought ₹742cr in FY26 (29% of sales), on longer credit terms, and expects only ₹700–750cr in FY27; part of the margin jump comes from new launches whose high prices last only 18–24 months.", "**Verdict: own.** The price asks for about {need:Alivus Life Sciences|17}% a year of earnings growth, which rising margins and idle cash make reachable."],
+        inShort: ["**Makes the active ingredient inside other companies' medicines** (the chemical that makes a pill work), mainly for heart, nervous-system and cancer drugs sold in the US, Europe and Japan. It was Glenmark's ingredient arm and is now controlled by Nirma.", "**Good:** named in over 630 regulatory filings, clean US inspections, a margin of about 39% in Q2 FY27 (FY27 guide raised to 35–36%) and ₹1,012cr of cash. **Bad:** Glenmark still bought ₹742cr in FY26 (29% of sales), on longer credit terms, and expects only ₹700–750cr in FY27; part of the margin jump comes from new launches whose high prices last only 18–24 months.", "**Verdict:** The price asks for about {need:Alivus Life Sciences|17}% a year of earnings growth, which rising margins and idle cash make reachable."],
         tagline: "A debt-free maker of complex, low-volume active pharmaceutical ingredients (APIs) for regulated markets, with a small contract-manufacturing arm.",
         revenue: '₹2,552cr (FY26, standalone)',
         products: [
@@ -91,7 +91,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Concord Biotech',
-        inShort: ["**Grows active ingredients with microbes (fermentation)** rather than building them by chemistry: transplant drugs, cancer drugs, anti-infectives and antifungals. It also sells finished injections and tablets.", "**Good:** the low-cost producer in its main molecules, 1,250 cubic metres of fermenters already built, and no debt. **Bad:** FY26 sales fell 12%, stock on hand reached 485 days of sales, ₹68cr of receivables were more than six months overdue, and Q1's share gains were partly bought with price cuts. Q2 FY27 revenue rose 25%, but solvent costs cut the gross margin about 4 points and the injectables plant still runs at 5%.", "**Verdict: follow.** A rare asset, but the price needs about {need:Concord Biotech|26}% a year of growth straight after a year of decline."],
+        inShort: ["**Grows active ingredients with microbes (fermentation)** rather than building them by chemistry: transplant drugs, cancer drugs, anti-infectives and antifungals. It also sells finished injections and tablets.", "**Good:** the low-cost producer in its main molecules, 1,250 cubic metres of fermenters already built, and no debt. **Bad:** FY26 sales fell 12%, stock on hand reached 485 days of sales, ₹68cr of receivables were more than six months overdue, and Q1's share gains were partly bought with price cuts. Q2 FY27 revenue rose 25%, but solvent costs cut the gross margin about 4 points and the injectables plant still runs at 5%.", "**Verdict:** A rare asset, but the price needs about {need:Concord Biotech|26}% a year of growth straight after a year of decline."],
         tagline: "A leading maker of fermentation-based active pharmaceutical ingredients (APIs), moving into finished injectables, US sales and contract manufacturing.",
         revenue: '₹1,055cr (FY26, consolidated)',
         products: [
@@ -124,7 +124,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Supriya Lifescience',
-        inShort: ["**Makes niche active ingredients** (the chemical that makes a medicine work) for anaesthetics, antihistamines, vitamins, anti-anxiety and ADHD drugs, and exports 81% of them. It makes the starting materials itself for 72% of sales.", "**Good:** leading positions in niche molecules and 35%-plus margins until this year. **Bad:** a water shortage and higher power costs cut the Q1 margin to 25%, and a lapsed export permit put a general manager in custody.", "**Verdict: wait.** The franchise is sound, but it has to show the margin back above 30% and tighter controls first. The price moved into the fits band on 9 Oct 2026; I still wait for the Q2 margin, the November EU audit and the customs case, now before the Supreme Court."],
+        inShort: ["**Makes niche active ingredients** (the chemical that makes a medicine work) for anaesthetics, antihistamines, vitamins, anti-anxiety and ADHD drugs, and exports 81% of them. It makes the starting materials itself for 72% of sales.", "**Good:** leading positions in niche molecules and 35%-plus margins until this year. **Bad:** a water shortage and higher power costs cut the Q1 margin to 25%, and a lapsed export permit put a general manager in custody.", "**Verdict:** The franchise is sound, but it has to show the margin back above 30% and tighter controls first. The price moved into the fits band on 9 Oct 2026; I still wait for the Q2 margin, the November EU audit and the customs case, now before the Supreme Court."],
         tagline: "A backward-integrated maker of niche active pharmaceutical ingredients (APIs), mainly anaesthetics, antihistamines and vitamins, now adding finished anaesthetics and contract manufacturing.",
         revenue: '₹828cr (FY26, standalone)',
         products: [
@@ -157,7 +157,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Shilpa Medicare',
-        inShort: ["**Makes cancer active ingredients and complex finished medicines**: skin patches, dissolving films, injectables, biosimilars (copies of biological drugs) and parts for antibody-drug conjugates. It also licenses its products to partners.", "**Good:** revenue up 43% in Q1, margins steady near 29%, and net debt down from 6.7 to 1.3 times a year's operating profit. **Bad:** return on capital was 1–11% for five years, its Jadcherla formulation plant has been under a US import alert since 2021, and recent profits were lifted by one-offs.", "**Verdict: wait.** The payback from years of spending has started, but the price already assumes it arrives in full, and the Jadcherla re-inspection comes first."],
+        inShort: ["**Makes cancer active ingredients and complex finished medicines**: skin patches, dissolving films, injectables, biosimilars (copies of biological drugs) and parts for antibody-drug conjugates. It also licenses its products to partners.", "**Good:** revenue up 43% in Q1, margins steady near 29%, and net debt down from 6.7 to 1.3 times a year's operating profit. **Bad:** return on capital was 1–11% for five years, its Jadcherla formulation plant has been under a US import alert since 2021, and recent profits were lifted by one-offs.", "**Verdict:** The payback from years of spending has started, but the price already assumes it arrives in full, and the Jadcherla re-inspection comes first."],
         tagline: "A cancer-API maker turned integrated drug developer, spanning active ingredients, complex formulations, biologics and contract work.",
         revenue: '₹1,535cr (FY26, consolidated)',
         products: [
@@ -189,7 +189,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'NGL Fine-Chem',
-        inShort: ["**Makes active ingredients for animal medicines**, mostly dewormers and anti-parasite drugs for farm animals, sold largely in unregulated markets in India, Asia and Latin America.", "**Good:** revenue up 36% in FY26 and the margin back to 16–17% after a price war. **Bad:** about 60 Indian and Chinese rivals, a new plant that cost 31% more than planned and came a quarter late, borrowings of ₹123cr against a promised ₹95cr cap, and free cash flow negative in four of five years.", "**Verdict: wait.** The recovery is real, but the MD does not expect 20%-plus margins for two to three years."],
+        inShort: ["**Makes active ingredients for animal medicines**, mostly dewormers and anti-parasite drugs for farm animals, sold largely in unregulated markets in India, Asia and Latin America.", "**Good:** revenue up 36% in FY26 and the margin back to 16–17% after a price war. **Bad:** about 60 Indian and Chinese rivals, a new plant that cost 31% more than planned and came a quarter late, borrowings of ₹123cr against a promised ₹95cr cap, and free cash flow negative in four of five years.", "**Verdict:** The recovery is real, but the MD does not expect 20%-plus margins for two to three years."],
         tagline: "A veterinary API maker trying to move from price-driven unregulated markets into regulated US and European supply.",
         revenue: '₹501cr (FY26, consolidated)',
         products: [
@@ -220,7 +220,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Acutaas Chemicals',
-        inShort: ["**Makes advanced intermediates**, the last chemical steps before a medicine's active ingredient, for drug innovators and generic makers, plus battery-electrolyte additives and semiconductor chemicals. It will not make the final ingredient: “we do not compete with our customers”.", "**Good:** revenue up 59% in Q1 and 43% in Q2, FY27 guidance raised to about 30% growth at a 38–40% margin, contract revenue of ₹1,000cr expected a year early, and a battery plant fully contracted for three years. **Bad:** contract growth leans on one anchor product, and free cash flow was negative in each of the last five years.", "**Verdict: follow.** The best growth in the group, but the price already assumes about {need:Acutaas Chemicals|29}% a year."],
+        inShort: ["**Makes advanced intermediates**, the last chemical steps before a medicine's active ingredient, for drug innovators and generic makers, plus battery-electrolyte additives and semiconductor chemicals. It will not make the final ingredient: “we do not compete with our customers”.", "**Good:** revenue up 59% in Q1 and 43% in Q2, FY27 guidance raised to about 30% growth at a 38–40% margin, contract revenue of ₹1,000cr expected a year early, and a battery plant fully contracted for three years. **Bad:** contract growth leans on one anchor product, and free cash flow was negative in each of the last five years.", "**Verdict:** The best growth in the group, but the price already assumes about {need:Acutaas Chemicals|29}% a year."],
         tagline: "Formerly Ami Organics: a maker of advanced pharmaceutical intermediates and contract-made molecules, adding battery and semiconductor chemicals.",
         revenue: '₹1,339cr (FY26, consolidated)',
         products: [
@@ -252,7 +252,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Blue Jet Healthcare',
-        inShort: ["**Makes the chemical building blocks for the dyes used in X-ray and CT scans** (contrast media), plus an intermediate for a cholesterol drug and artificial sweeteners, mostly for customers in Europe and North America.", "**Good:** hard iodine chemistry, 31% margins, ₹357cr of net cash in March and ₹800cr more raised in July. **Bad:** FY26 revenue fell 8% and Q1 FY27 fell 17% on the year, two customers were 71% of FY26 product sales, and Divi's is signing contrast-media contracts.", "**Verdict: wait.** Revenue is shrinking while it commits more than a year's sales to a new site; I want to see growth return first."],
+        inShort: ["**Makes the chemical building blocks for the dyes used in X-ray and CT scans** (contrast media), plus an intermediate for a cholesterol drug and artificial sweeteners, mostly for customers in Europe and North America.", "**Good:** hard iodine chemistry, 31% margins, ₹357cr of net cash in March and ₹800cr more raised in July. **Bad:** FY26 revenue fell 8% and Q1 FY27 fell 17% on the year, two customers were 71% of FY26 product sales, and Divi's is signing contrast-media contracts.", "**Verdict:** Revenue is shrinking while it commits more than a year's sales to a new site; I want to see growth return first."],
         tagline: "India's leading maker of intermediates for iodinated contrast media, with a cardiovascular-drug intermediate, artificial sweeteners and a growing contract-manufacturing arm.",
         revenue: '₹947cr (FY26, standalone)',
         products: [
@@ -284,7 +284,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Shree Ganesh Remed.',
-        inShort: ["**A very small Ankleshwar maker of drug intermediates and specialty chemicals**, trying to become a contract manufacturer for European agrochemical and pharma companies and Japanese electronics firms.", "**Good:** multi-step chemistry and margins of about 32% in FY26. **Bad:** revenue has sat at ₹90–120cr for four years, fell 42% in Q1 FY27, and the new contracts, customers and sizes are withheld.", "**Verdict: avoid.** The base business has stalled and the growth that is meant to replace it cannot be checked."],
+        inShort: ["**A very small Ankleshwar maker of drug intermediates and specialty chemicals**, trying to become a contract manufacturer for European agrochemical and pharma companies and Japanese electronics firms.", "**Good:** multi-step chemistry and margins of about 32% in FY26. **Bad:** revenue has sat at ₹90–120cr for four years, fell 42% in Q1 FY27, and the new contracts, customers and sizes are withheld.", "**Verdict:** The base business has stalled and the growth that is meant to replace it cannot be checked."],
         tagline: "A small maker of pharmaceutical intermediates and specialty chemicals, moving from generic intermediates to contract manufacturing for overseas customers. Listed only on the BSE.",
         revenue: '₹109cr (FY26, consolidated)',
         products: [
@@ -315,7 +315,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Aarti Drugs',
-        inShort: ["**A high-volume maker of common active ingredients** (APIs, the part of a medicine that does the work): antibiotics, metformin for diabetes, anti-infectives and painkillers, plus specialty chemicals and a small formulations arm.", "**Good:** now makes its own methylamines, the key metformin raw material, and has its first US FDA-approved API plant. **Bad:** Q1 FY27 growth was mostly price (+16–17%), not volume (+3.5%), and management expects prices to ease; net debt is ₹568cr, and about ₹159cr of tax is in dispute (a key audit matter).", "**Verdict: follow.** The cheapest stock in the group, but part of today's profit is war pricing."],
+        inShort: ["**A high-volume maker of common active ingredients** (APIs, the part of a medicine that does the work): antibiotics, metformin for diabetes, anti-infectives and painkillers, plus specialty chemicals and a small formulations arm.", "**Good:** now makes its own methylamines, the key metformin raw material, and has its first US FDA-approved API plant. **Bad:** Q1 FY27 growth was mostly price (+16–17%), not volume (+3.5%), and management expects prices to ease; net debt is ₹568cr, and about ₹159cr of tax is in dispute (a key audit matter).", "**Verdict:** The cheapest stock in the group, but part of today's profit is war pricing."],
         tagline: "A large Indian maker of bulk APIs and specialty chemicals, backward-integrated into its own raw materials, with a formulations subsidiary.",
         revenue: '₹2,565cr (FY26, consolidated)',
         products: [
@@ -348,7 +348,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'IOL Chem & Pharma',
-        inShort: ["**The world's largest ibuprofen maker**, integrated back into its own acetic-acid chemicals, now adding paracetamol, clopidogrel, metformin and other painkiller and chronic-disease ingredients, with a second business selling ethyl acetate and acetic anhydride.", "**Good:** Q2 FY27 revenue +40% and profit more than doubled at a 14.4% margin (company), products other than ibuprofen grew about 70% to 45% of pharma sales, and FY27 guidance was raised to about 25% growth. **Watch:** returns have sat at 9–14% for four years, the 14–15% margin is above its usual 10–12%, short-term borrowing rose to about ₹200cr for working capital, it is adding 50% more ibuprofen into a slow market, and purchases from promoter-linked firms rose 31% to ₹131.9cr.", "**Verdict: follow.** Well run and candid, but earning above its average, and the price needs years of growth."],
+        inShort: ["**The world's largest ibuprofen maker**, integrated back into its own acetic-acid chemicals, now adding paracetamol, clopidogrel, metformin and other painkiller and chronic-disease ingredients, with a second business selling ethyl acetate and acetic anhydride.", "**Good:** Q2 FY27 revenue +40% and profit more than doubled at a 14.4% margin (company), products other than ibuprofen grew about 70% to 45% of pharma sales, and FY27 guidance was raised to about 25% growth. **Watch:** returns have sat at 9–14% for four years, the 14–15% margin is above its usual 10–12%, short-term borrowing rose to about ₹200cr for working capital, it is adding 50% more ibuprofen into a slow market, and purchases from promoter-linked firms rose 31% to ₹131.9cr.", "**Verdict:** Well run and candid, but earning above its average, and the price needs years of growth."],
         tagline: "A large integrated maker of bulk APIs, led by ibuprofen, with a chemicals business built on acetic acid.",
         revenue: '₹2,319cr (FY26, consolidated)',
         products: [
@@ -379,7 +379,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'SMS Pharmaceuticals',
-        inShort: ["**A mid-sized maker of ibuprofen, HIV (antiretroviral), anti-ulcer and older diabetes ingredients**, partly integrated into its own intermediates, which also owns about 35% of the formulation maker VKT Pharma.", "**Good:** integration lifted the margin to 20% in FY26 and ibuprofen capacity is rising 60%. **Bad:** it turns only 43% of profit into cash over five years, borrowings rise every year, one customer is 28% of sales, and Q1 FY27 grew 6% against 15% guidance.", "**Verdict: pass.** The price needs growth the company is not delivering, and the cash record is the weakest in the group."],
+        inShort: ["**A mid-sized maker of ibuprofen, HIV (antiretroviral), anti-ulcer and older diabetes ingredients**, partly integrated into its own intermediates, which also owns about 35% of the formulation maker VKT Pharma.", "**Good:** integration lifted the margin to 20% in FY26 and ibuprofen capacity is rising 60%. **Bad:** it turns only 43% of profit into cash over five years, borrowings rise every year, one customer is 28% of sales, and Q1 FY27 grew 6% against 15% guidance.", "**Verdict:** The price needs growth the company is not delivering, and the cash record is the weakest in the group."],
         tagline: "A mid-sized, partly integrated maker of bulk APIs, led by ibuprofen and antiretrovirals, with 55+ APIs and 120+ drug master files.",
         revenue: '₹887cr (FY26, consolidated)',
         products: [
@@ -410,7 +410,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Bajaj Healthcare',
-        inShort: ["**A Thane-based maker of volume active ingredients, nutraceutical ingredients and formulations**, led by vitamin C and its salts, which also processes opium for the Government of India and is building a peptide plant.", "**Good:** revenue +12.6% in FY26 and +18.9% in Q2 FY27 at a 17–18% margin, formulations up 82% on its cenobamate launch, net debt down to about 2 times operating profit, and a rating upgrade to A in August. **Bad:** it reversed ₹33.2cr of income booked the year before, its cash cycle is 256 days, and both new plants have slipped about a year.", "**Verdict: wait.** It needs a year of clean profit and cash, and the peptide plant on time."],
+        inShort: ["**A Thane-based maker of volume active ingredients, nutraceutical ingredients and formulations**, led by vitamin C and its salts, which also processes opium for the Government of India and is building a peptide plant.", "**Good:** revenue +12.6% in FY26 and +18.9% in Q2 FY27 at a 17–18% margin, formulations up 82% on its cenobamate launch, net debt down to about 2 times operating profit, and a rating upgrade to A in August. **Bad:** it reversed ₹33.2cr of income booked the year before, its cash cycle is 256 days, and both new plants have slipped about a year.", "**Verdict:** It needs a year of clean profit and cash, and the peptide plant on time."],
         tagline: "A mid-sized Indian maker of bulk active ingredients, intermediates, nutraceutical ingredients and tablets and capsules, selling mostly in India.",
         revenue: '₹611cr (FY26, standalone; it has no subsidiaries)',
         products: [
@@ -442,7 +442,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Solara Active Pharma',
-        inShort: ["**Two businesses in one:** about 70 niche active ingredients (APIs, the part of a medicine that does the work) earning about 25% margins, and a large ibuprofen operation that loses money.", "**Good:** the base business passed ₹300cr a quarter, grew 18–19% excluding cost pass-through and has clean US inspections; net debt fell 22% in Q1. **Bad:** about ₹700cr of capital sits in ibuprofen, which lost ₹10–15cr a quarter until war-driven prices took it near break-even in Q2 FY27, and a write-down is likely; ₹365cr of goodwill and a ₹162cr tax demand also hang over equity, and a quarter of revenue goes to promoter-group Strides.", "**Verdict: wait.** Reported profit is still too small to value it on; the ibuprofen decision, delayed from Q2 to about January 2027, will show what the base business is worth."],
+        inShort: ["**Two businesses in one:** about 70 niche active ingredients (APIs, the part of a medicine that does the work) earning about 25% margins, and a large ibuprofen operation that loses money.", "**Good:** the base business passed ₹300cr a quarter, grew 18–19% excluding cost pass-through and has clean US inspections; net debt fell 22% in Q1. **Bad:** about ₹700cr of capital sits in ibuprofen, which lost ₹10–15cr a quarter until war-driven prices took it near break-even in Q2 FY27, and a write-down is likely; ₹365cr of goodwill and a ₹162cr tax demand also hang over equity, and a quarter of revenue goes to promoter-group Strides.", "**Verdict:** Reported profit is still too small to value it on; the ibuprofen decision, delayed from Q2 to about January 2027, will show what the base business is worth."],
         tagline: "A pure-play API maker with a profitable niche portfolio and a loss-making ibuprofen business under strategic review.",
         revenue: '₹1,369cr (FY26, consolidated)',
         products: [
@@ -477,7 +477,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**One of the world's largest makers of steroid and hormone active ingredients** (corticosteroids such as prednisolone and dexamethasone, and hormones such as progesterone and testosterone), made from soyabean sterols through its own fermentation, plus two new businesses: contract fermentation and ready-to-use injectables.",
             "**Good:** about 38% of world corticosteroid API volume by its IPO filing, 44 US drug master files, long customer relationships and a near-30% API margin. **Bad:** the API business grows only in high single digits, about ₹1,000cr has gone into new plants that earn nothing yet and cost ₹34cr a quarter, Q1 profit fell to ₹14cr, the top ten customers buy about 58%, and 13% of shares were pledged for a family-company loan.",
-            "**Verdict: wait.** A strong niche franchise, but at about 78 times trailing earnings the price already counts on the new businesses working; I want to see their first revenue and milestone income first."
+            "**Verdict:** A strong niche franchise, but at about 78 times trailing earnings the price already counts on the new businesses working; I want to see their first revenue and milestone income first."
         ],
         "tagline": "An Indore-based, backward-integrated maker of corticosteroid and steroid-hormone APIs, founded by Anil Satwani in 1995 and listed in September 2026, now adding biotech contract manufacturing and complex injectables.",
         "revenue": "₹869cr (FY26, consolidated)",
@@ -584,7 +584,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**A small Rajkot maker of painkiller ingredients** (loxoprofen, ketoprofen, dexketoprofen) and their intermediates, listed in August 2025, which has since bought two chemical makers and a small tablet maker to grow fast.",
             "**Good:** sales of ₹87.6cr in Q1 FY27, up from ₹33.3cr, and a few hard-to-make NSAID ingredients with Brazilian and Chinese approvals. **Bad:** operating cash flow has been negative every year since FY21 (−₹59cr in FY26), customers take about 220 days to pay and stock sits for 393 days, the Q1 margin fell to 17.9% against a promised 24–25%, and the founders are selling their own stakes in the acquired companies to Anlon for new shares at many times what Anlon paid for its first stakes months earlier.",
-            "**Verdict: avoid.** The profit has never turned into cash, and the way the subsidiaries are being bought from the promoters puts their interests ahead of outside shareholders'."
+            "**Verdict:** The profit has never turned into cash, and the way the subsidiaries are being bought from the promoters puts their interests ahead of outside shareholders'."
         ],
         "tagline": "A Rajkot-based maker of pain-relief APIs and pharmaceutical intermediates, founded in 2013 and listed in 2025, expanding by acquisition into fine chemicals, formulations, peptides and implants.",
         "revenue": "₹172cr (FY26, consolidated)",

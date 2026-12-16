@@ -2,44 +2,38 @@
 import React from 'react';
 import { ExternalLink, Search } from 'lucide-react';
 import { companyHref } from '@/lib/company-link';
-import { Takeaway, ReasonList, type ResultRow, type CallRow, type CallChangeRow } from './ResultsCallsFeeds';
+import { Takeaway, type ResultRow, type CallRow } from './ResultsCallsFeeds';
 
 // The Filings panel's "My portfolio" tab, by date: what is coming up for the holdings, then day by
-// day what happened (filings, news and price moves, results, calls, call changes), newest first,
+// day what happened (filings, news and price moves, results, calls), newest first,
 // and at the end what is being watched for each holding (folded) and which holdings were quiet.
 
 export type Holding = {
-    company: string; sector: string; call?: string;
+    company: string; sector: string;
     upcoming: { kind: 'results' | 'call'; date: string; time?: string }[];
     watching: { text: string; due: string }[];
     settled: { text: string; status: string; actual?: string; on?: string }[];
 };
-type Item = { company: string; date: string; kind: string; title: string; detail?: string; points?: string[]; reason?: string; url?: string };
+type Item = { company: string; date: string; kind: string; title: string; detail?: string; points?: string[]; url?: string };
 type Loose = { company: string; inPortfolio?: boolean; [k: string]: any };
 
-const CALL_TONE: Record<string, string> = {
-    own: 'bg-emerald-50 text-emerald-700', follow: 'bg-[#EAF2FB] text-[#4A7AAF]', wait: 'bg-gray-100 text-gray-600',
-    pass: 'bg-gray-100 text-gray-400', avoid: 'bg-rose-50 text-rose-500',
-};
 const KIND_TONE: Record<string, string> = {
     Filing: 'bg-[#EAF2FA] text-[#35577A] border-[#C9DCEF]', News: 'bg-[#FDF6E7] text-[#946200] border-[#F0DDAE]',
     Results: 'bg-emerald-50 text-emerald-700 border-emerald-200', Call: 'bg-[#E7F5EC] text-[#1F7A45] border-[#BFE3CC]',
-    'Call change': 'bg-violet-50 text-violet-700 border-violet-200',
 };
 const VERDICT_WORD: Record<string, string> = { ahead: 'Ahead', 'in line': 'In line', behind: 'Behind', mixed: 'Mixed' };
 const longDay = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short' });
 const shortDay = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
 const chip = (active: boolean) => `px-2.5 py-1 rounded-lg border text-[11px] ${active ? 'bg-gray-800 text-white border-gray-800' : 'bg-white text-gray-600 border-gray-200 hover:border-[#A5C4E2]'}`;
 
-export function PortfolioFeed({ holdings, filings, news, results, calls, callChanges }: {
-    holdings: Holding[]; filings: Loose[]; news: Loose[]; results: ResultRow[]; calls: CallRow[]; callChanges: CallChangeRow[];
+export function PortfolioFeed({ holdings, filings, news, results, calls }: {
+    holdings: Holding[]; filings: Loose[]; news: Loose[]; results: ResultRow[]; calls: CallRow[];
 }) {
     const [days, setDays] = React.useState(30);
     const [q, setQ] = React.useState('');
     const since = new Date(Date.now() - days * 86400000).toISOString().slice(0, 10);
     const holds = holdings.filter(h => !q || h.company.toLowerCase().includes(q.toLowerCase()));
     const held = new Set(holds.map(h => h.company));
-    const callOf = new Map(holdings.map(h => [h.company, h.call]));
     const mine = <T extends { company: string }>(rows: T[]) => rows.filter(r => held.has(r.company));
     const items: Item[] = [
         ...mine(filings).map(f => ({ company: f.company, date: f.date, kind: 'Filing', title: f.headline, detail: f.summary, url: f.url })),
@@ -53,7 +47,6 @@ export function PortfolioFeed({ holdings, filings, news, results, calls, callCha
             // A special call's read is one line; a results call's takeaways are listed, each led by its bold heading.
             detail: c.read?.change, points: c.read?.change ? undefined : c.points, url: c.source?.url,
         })),
-        ...mine(callChanges).map(c => ({ company: c.company, date: c.date, kind: 'Call change', title: `${c.from ?? 'new'} → ${c.to ?? 'no longer covered'}`, reason: c.why })),
     ].filter(i => i.date >= since).sort((a, b) => b.date.localeCompare(a.date));
     const dates = [...new Set(items.map(i => i.date))];
     const upcoming = holds.flatMap(h => h.upcoming.map(u => ({ ...u, company: h.company }))).sort((a, b) => a.date.localeCompare(b.date));
@@ -78,7 +71,7 @@ export function PortfolioFeed({ holdings, filings, news, results, calls, callCha
                         {upcoming.map((u, k) => (
                             <li key={k} className="flex gap-2 text-[12px] text-gray-700">
                                 <span className="w-12 shrink-0 text-[11px] text-[#35577A] font-medium">{shortDay(u.date)}</span>
-                                <span><Company name={u.company} call={callOf.get(u.company)} /> · {u.kind === 'results' ? 'Results' : 'Earnings call'}{u.time ? `, ${u.time}` : ''}</span>
+                                <span><Company name={u.company} /> · {u.kind === 'results' ? 'Results' : 'Earnings call'}{u.time ? `, ${u.time}` : ''}</span>
                             </li>
                         ))}
                     </ul>
@@ -91,13 +84,12 @@ export function PortfolioFeed({ holdings, filings, news, results, calls, callCha
                         {items.filter(i => i.date === day).map((i, k) => (
                             <li key={k} className="px-3 py-2">
                                 <div className="flex flex-wrap items-center gap-1.5">
-                                    <Company name={i.company} call={callOf.get(i.company)} />
+                                    <Company name={i.company} />
                                     <span className={`px-1.5 rounded border text-[10px] font-semibold ${KIND_TONE[i.kind] || ''}`}>{i.kind}</span>
                                     <span className="text-[12px] font-medium text-gray-800">{i.title}</span>
                                     {i.url && <a href={i.url} target="_blank" rel="noopener noreferrer" className="text-[#4A7AAF]" title="Open the source"><ExternalLink className="w-3 h-3" /></a>}
                                 </div>
                                 {i.detail && <p className="text-[11px] text-gray-600 leading-snug mt-0.5 line-clamp-3">{i.detail}</p>}
-                                {i.reason && <ReasonList why={i.reason} />}
                                 {i.points && i.points.length > 0 && (
                                     <ul className="mt-1 flex flex-col gap-1 list-disc pl-4 marker:text-gray-300">
                                         {i.points.map((p, k) => <Takeaway key={k} text={p} />)}
@@ -115,7 +107,7 @@ export function PortfolioFeed({ holdings, filings, news, results, calls, callCha
                     <div className="mt-2 flex flex-col gap-2">
                         {watched.map(h => (
                             <div key={h.company}>
-                                <p className="text-[12px]"><Company name={h.company} call={h.call} />{h.watching[0] ? <span className="text-[10px] text-gray-400"> · for {h.watching[0].due}</span> : null}</p>
+                                <p className="text-[12px]"><Company name={h.company} />{h.watching[0] ? <span className="text-[10px] text-gray-400"> · for {h.watching[0].due}</span> : null}</p>
                                 <ul className="mt-0.5 flex flex-col gap-0.5 pl-1">
                                     {h.settled.map((x, k) => (
                                         <li key={`s${k}`} className="text-[11px] text-gray-600 leading-snug">
@@ -136,12 +128,11 @@ export function PortfolioFeed({ holdings, filings, news, results, calls, callCha
     );
 }
 
-function Company({ name, call }: { name: string; call?: string }) {
+function Company({ name }: { name: string }) {
     return (
         <>
             <a href={companyHref(name)} target="_blank" rel="noopener" title="Open this company on the dashboard (new tab)"
                 className="text-[12px] font-semibold text-gray-800 hover:text-[#4A7AAF] hover:underline">{name}</a>
-            {call && <span className={`ml-1 px-1.5 rounded text-[10px] font-semibold ${CALL_TONE[call] || ''}`}>{call}</span>}
         </>
     );
 }

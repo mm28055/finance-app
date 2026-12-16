@@ -52,7 +52,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Uniparts India',
-        inShort: ["**A global maker of tractor hitches and precision pins** for the world's biggest tractor and construction-machine makers, shipping from Indian plants to its own warehouses in the US, Europe and Mexico.", "**Good:** free cash has averaged about 12% of revenue for five years, it holds net cash, and revenue hit a record ₹379cr in Q2 FY27 (+37%), with FY27 guidance raised to 24%. **Watch:** the 22% margin is above the 20% the company calls normal, and one customer takes 26–31% of revenue.", "**Verdict: own.** The best cash generator in the group, at a price that does not assume the peak margin lasts."],
+        inShort: ["**A global maker of tractor hitches and precision pins** for the world's biggest tractor and construction-machine makers, shipping from Indian plants to its own warehouses in the US, Europe and Mexico.", "**Good:** free cash has averaged about 12% of revenue for five years, it holds net cash, and revenue hit a record ₹379cr in Q2 FY27 (+37%), with FY27 guidance raised to 24%. **Watch:** the 22% margin is above the 20% the company calls normal, and one customer takes 26–31% of revenue.", "**Verdict:** The best cash generator in the group, at a price that does not assume the peak margin lasts."],
         tagline: "Maker of three-point linkages and precision machined parts for global tractor and construction-machine makers, sold mostly through its own overseas warehouses.",
         revenue: '₹1,170cr (FY26, consolidated)',
         products: [
@@ -82,7 +82,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Auto.Axle',
-        inShort: ["**India's largest independent maker of rear drive axles for heavy trucks and buses**, jointly owned by Cummins's Meritor and Bharat Forge, with Ashok Leyland as its main customer.", "**Good:** about ₹385cr of net cash, a 22% return on capital, and a margin that held at 11.6% through a 22% fall in quarterly sales. **Bad:** FY26 sales were still below FY23, Ashok Leyland gives 50–60% of revenue, co-promoter Bharat Forge now owns a rival axle maker, and ₹97.5cr a year of fees to a joint venture of its owners is more than half its net profit.", "**Verdict: follow.** Cheap and cash-rich, but I want to see the margin hold through the second-half truck slowdown."],
+        inShort: ["**India's largest independent maker of rear drive axles for heavy trucks and buses**, jointly owned by Cummins's Meritor and Bharat Forge, with Ashok Leyland as its main customer.", "**Good:** about ₹385cr of net cash, a 22% return on capital, and a margin that held at 11.6% through a 22% fall in quarterly sales. **Bad:** FY26 sales were still below FY23, Ashok Leyland gives 50–60% of revenue, co-promoter Bharat Forge now owns a rival axle maker, and ₹97.5cr a year of fees to a joint venture of its owners is more than half its net profit.", "**Verdict:** Cheap and cash-rich, but I want to see the margin hold through the second-half truck slowdown."],
         tagline: "India's largest independent maker of heavy-truck rear axles and a leading truck brake maker, run as a joint venture of Meritor (Cummins) and Bharat Forge.",
         revenue: '₹2,178cr (FY26, standalone)',
         products: [
@@ -109,7 +109,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Carraro India',
-        inShort: ["**Axles and transmissions for tractors and construction machines**, from two plants near Pune; the Indian arm of Italy's Carraro group, which owns 68.77% and buys about a third of its output.", "**Good:** 60–65% of non-captive construction-machine transmissions, share gains in four-wheel-drive tractors and a 29% return on capital. **Bad:** the core margin fell to about 8% in Q1 FY27 and growth guidance was cut to ‘up to 10%’, fees to the parent group reached about 44% of FY26 profit, and ₹210cr of income tax is in dispute.", "**Verdict: follow.** A real 4WD growth story; I want a clean margin back above 10% first, with the tax dispute and parent fees contained."],
+        inShort: ["**Axles and transmissions for tractors and construction machines**, from two plants near Pune; the Indian arm of Italy's Carraro group, which owns 68.77% and buys about a third of its output.", "**Good:** 60–65% of non-captive construction-machine transmissions, share gains in four-wheel-drive tractors and a 29% return on capital. **Bad:** the core margin fell to about 8% in Q1 FY27 and growth guidance was cut to ‘up to 10%’, fees to the parent group reached about 44% of FY26 profit, and ₹210cr of income tax is in dispute.", "**Verdict:** A real 4WD growth story; I want a clean margin back above 10% first, with the tax dispute and parent fees contained."],
         tagline: "Maker of drivelines (axles and transmissions) and gears for Indian tractors and backhoe loaders, and for its Italian parent's export customers.",
         revenue: '₹2,255cr (FY26, consolidated)',
         products: [
@@ -140,7 +140,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'ZF Comm Vehic Contr',
-        inShort: ["**India's dominant maker of truck and bus air brakes** (formerly WABCO India), with about 80% of the market, plus stability control, compressors, gearbox-automation parts, and engineering services for its German parent ZF.", "**Good:** about ₹2,175cr of net cash, and nominations at most truck makers for the stability control that becomes compulsory on trucks over 6 tonnes from October 2027. **Bad:** the Q1 FY27 margin fell to 13% on aluminium, about a quarter of pre-tax profit is interest on cash, and ZF has cut its stake from 75% to 60%.", "**Verdict: wait.** The best business in the group, but the price needs far more growth than I expect; it would need to fall by about half to fit."],
+        inShort: ["**India's dominant maker of truck and bus air brakes** (formerly WABCO India), with about 80% of the market, plus stability control, compressors, gearbox-automation parts, and engineering services for its German parent ZF.", "**Good:** about ₹2,175cr of net cash, and nominations at most truck makers for the stability control that becomes compulsory on trucks over 6 tonnes from October 2027. **Bad:** the Q1 FY27 margin fell to 13% on aluminium, about a quarter of pre-tax profit is interest on cash, and ZF has cut its stake from 75% to 60%.", "**Verdict:** The best business in the group, but the price needs far more growth than I expect; it would need to fall by about half to fit."],
         tagline: "India's leading maker of air-braking and vehicle-control systems for trucks, buses, tractors and construction machines, and an export and engineering centre for the ZF group.",
         revenue: '₹4,119cr (FY26, consolidated)',
         products: [
@@ -170,7 +170,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Steel Strips Wheels',
-        inShort: ["**India's largest steel-wheel maker and one of two serious alloy-wheel makers**, supplying cars, trucks, tractors and scooters, and adding aluminium steering knuckles and an export alloy-wheel plant at Bhuj.", "**Good:** car makers granted its first price increases in two decades, lifting profit per wheel from ₹262 to ₹314 and Q1 FY27 profit by 43%. **Bad:** about ₹600cr of capex against ₹332cr of FY26 operating cash, ₹400–500cr of factoring outside reported debt, exports behind target, and management figures that conflict with its own presentation.", "**Verdict: wait.** Pricing power is new; I want exports and Bhuj to deliver, and the factoring disclosed plainly."],
+        inShort: ["**India's largest steel-wheel maker and one of two serious alloy-wheel makers**, supplying cars, trucks, tractors and scooters, and adding aluminium steering knuckles and an export alloy-wheel plant at Bhuj.", "**Good:** car makers granted its first price increases in two decades, lifting profit per wheel from ₹262 to ₹314 and Q1 FY27 profit by 43%. **Bad:** about ₹600cr of capex against ₹332cr of FY26 operating cash, ₹400–500cr of factoring outside reported debt, exports behind target, and management figures that conflict with its own presentation.", "**Verdict:** Pricing power is new; I want exports and Bhuj to deliver, and the factoring disclosed plainly."],
         tagline: "India's biggest wheel maker: steel wheels for every kind of vehicle, alloy wheels for cars, and a new aluminium steering-knuckle line.",
         revenue: '₹5,183cr (FY26, consolidated)',
         products: [
@@ -219,7 +219,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Wheels India',
-        inShort: ["**A TSF-group maker of steel wheels for trucks, tractors and cars**, construction-machine wheels, aluminium wheels, bus air suspension, hydraulic cylinders and wind-turbine machining; about a quarter of revenue is exported.", "**Good:** the margin rose from 5% to 8% in two years, return on capital reached 18.7%, and operating cash has exceeded operating profit. **Bad:** the Q1 FY27 margin stayed at 7.8% while capex guidance rose to ₹400–450cr, ₹469cr of bill discounting sits outside reported debt, and promoters bought new shares at ₹1,461 against ₹2,088 for institutions.", "**Verdict: wait.** A real turnaround that has stalled at 8%; I want the promised double-digit margin to show."],
+        inShort: ["**A TSF-group maker of steel wheels for trucks, tractors and cars**, construction-machine wheels, aluminium wheels, bus air suspension, hydraulic cylinders and wind-turbine machining; about a quarter of revenue is exported.", "**Good:** the margin rose from 5% to 8% in two years, return on capital reached 18.7%, and operating cash has exceeded operating profit. **Bad:** the Q1 FY27 margin stayed at 7.8% while capex guidance rose to ₹400–450cr, ₹469cr of bill discounting sits outside reported debt, and promoters bought new shares at ₹1,461 against ₹2,088 for institutions.", "**Verdict:** A real turnaround that has stalled at 8%; I want the promised double-digit margin to show."],
         tagline: "India's leading truck and tractor wheel maker and a global supplier of construction-machine wheels, widening into aluminium wheels, air suspension and wind machining.",
         revenue: '₹5,465cr (FY26, consolidated)',
         products: [
@@ -250,7 +250,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Kross',
-        inShort: ["**A Jamshedpur maker of forged and machined truck and tractor parts and complete trailer axles and suspensions**, now adding tipping jacks, an axle-beam extrusion line and a seamless-tube plant; listed in September 2024.", "**Good:** revenue rose 80% in Q2 FY27 (55% in H1) on trailer-axle volume up 50–55%, the margin recovered to 13.0%, and receivable days fell to about 90. **Bad:** borrowing more than doubled to about ₹117cr for the seamless-tube plant, free cash is still negative, management cannot say when the 14–15% margin returns, its auditor found statements to banks that did not match its books, and a ₹63.6cr preferential issue dilutes holders by about 4.4%.", "**Verdict: wait.** Fast growth that consumes cash; I want margins, cash flow and clean bank reconciliations first; a fitting price (since 9 Oct 2026) does not change that."],
+        inShort: ["**A Jamshedpur maker of forged and machined truck and tractor parts and complete trailer axles and suspensions**, now adding tipping jacks, an axle-beam extrusion line and a seamless-tube plant; listed in September 2024.", "**Good:** revenue rose 80% in Q2 FY27 (55% in H1) on trailer-axle volume up 50–55%, the margin recovered to 13.0%, and receivable days fell to about 90. **Bad:** borrowing more than doubled to about ₹117cr for the seamless-tube plant, free cash is still negative, management cannot say when the 14–15% margin returns, its auditor found statements to banks that did not match its books, and a ₹63.6cr preferential issue dilutes holders by about 4.4%.", "**Verdict:** Fast growth that consumes cash; I want margins, cash flow and clean bank reconciliations first; a fitting price (since 9 Oct 2026) does not change that."],
         tagline: "An integrated forger, caster and machinist of truck and tractor driveline parts that also sells complete trailer axles and suspensions.",
         revenue: '₹673cr (FY26, standalone)',
         products: [

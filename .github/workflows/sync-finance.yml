@@ -58,12 +58,12 @@ jobs:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           DIRECT_URL: ${{ secrets.DIRECT_URL }}
 
-      # Calls whose price has drifted far since the note (an own now stretched, a
-      # wait/pass now fitting) go to needs-attention.json for the next session.
-      - name: Check calls against today's prices
+      # Companies moved sector, missing from their sector's note, or with a results call or AGM
+      # newer than their note go to needs-attention.json for the next review.
+      - name: Check note coverage
         if: ${{ !cancelled() }}
         continue-on-error: true
-        run: npx tsx scripts/check-call-drift.ts
+        run: npx tsx scripts/check-note-coverage.ts
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           DIRECT_URL: ${{ secrets.DIRECT_URL }}

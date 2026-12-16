@@ -59,7 +59,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Hind Rectifiers',
-        inShort: ["**India's leading maker of traction transformers**, the heavy part that turns overhead-wire power into power a locomotive can use. It is now adding converters, motors, control systems and complete propulsion.", "**Good:** each new train type carries more of its equipment, and a new copper-wire plant makes a key part in-house. **Bad:** the French unit it bought is losing money, the order book fell from ₹1,000cr to ₹740cr in a year, Q1 Indian sales grew 10% against a 30% promise, borrowings have risen every year, and a promoter-group firm named Elventive Tech trades with it.", "**Verdict: follow.** A real franchise, but I want to see the French unit break even and orders grow first."],
+        inShort: ["**India's leading maker of traction transformers**, the heavy part that turns overhead-wire power into power a locomotive can use. It is now adding converters, motors, control systems and complete propulsion.", "**Good:** each new train type carries more of its equipment, and a new copper-wire plant makes a key part in-house. **Bad:** the French unit it bought is losing money, the order book fell from ₹1,000cr to ₹740cr in a year, Q1 Indian sales grew 10% against a 30% promise, borrowings have risen every year, and a promoter-group firm named Elventive Tech trades with it.", "**Verdict:** A real franchise, but I want to see the French unit break even and orders grow first."],
         tagline: "Railway traction transformers, converters, motors and control electronics, plus power supplies for heavy industry; renamed Hirect Limited.",
         revenue: '₹949cr (FY26, standalone)',
         products: [
@@ -87,7 +87,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Concord Control',
-        inShort: ["**A small railway-electronics company** making wireless control systems for long freight trains, Kavach anti-collision equipment (through an associate), axle counters and locomotive propulsion, plus flexible circuit boards.", "**Good:** fast growth, a 29% margin and an order book of about ₹697cr, 3.3 times FY26 revenue. **Bad:** operating cash flow was minus ₹55cr in FY26 as unpaid bills and stock piled up, and sales to related parties rose sixteenfold while ₹13.4cr is owed by director-linked companies.", "**Verdict: wait.** Its profit is not arriving as cash: operating cash was −₹55cr against ₹87cr of profit over FY22–FY26, and −₹55cr on ₹43cr of profit in FY26. It is in the right part of the chain; it returns to follow when operating cash turns positive and converts most of its profit."],
+        inShort: ["**A small railway-electronics company** making wireless control systems for long freight trains, Kavach anti-collision equipment (through an associate), axle counters and locomotive propulsion, plus flexible circuit boards.", "**Good:** fast growth, a 29% margin and an order book of about ₹697cr, 3.3 times FY26 revenue. **Bad:** operating cash flow was minus ₹55cr in FY26 as unpaid bills and stock piled up, and sales to related parties rose sixteenfold while ₹13.4cr is owed by director-linked companies.", "**Verdict:** Its profit is not arriving as cash: operating cash was −₹55cr against ₹87cr of profit over FY22–FY26, and −₹55cr on ₹43cr of profit in FY26. It is in the right part of the chain; I'd look again when operating cash turns positive and converts most of its profit."],
         tagline: "Railway control, safety and propulsion electronics for Indian Railways, with a flexible circuit-board maker; listed on the BSE SME platform.",
         revenue: '₹210cr (FY26, consolidated)',
         products: [
@@ -112,7 +112,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'MV Electrosystems',
-        inShort: ["**A newly listed maker of electric-locomotive propulsion systems**, one of only a few Indian designers, plus coach switchgear and cable-protection products.", "**Good:** an approved, Indian-designed propulsion system and about ₹1,100cr of orders in all (₹989cr of it for 564 propulsion sets), against FY26 sales of ₹49cr. **Bad:** it is losing money, made no deliveries in July or August, and its auditor warned about its long-term finances before the IPO rescued them.", "**Verdict: wait.** Wait for monthly delivery numbers to prove the factory can ramp up."],
+        inShort: ["**A newly listed maker of electric-locomotive propulsion systems**, one of only a few Indian designers, plus coach switchgear and cable-protection products.", "**Good:** an approved, Indian-designed propulsion system and about ₹1,100cr of orders in all (₹989cr of it for 564 propulsion sets), against FY26 sales of ₹49cr. **Bad:** it is losing money, made no deliveries in July or August, and its auditor warned about its long-term finances before the IPO rescued them.", "**Verdict:** Wait for monthly delivery numbers to prove the factory can ramp up."],
         tagline: "IGBT propulsion systems for 6,000 HP electric locomotives, plus coach switchgear, cable harnesses and cable protection.",
         revenue: '₹49cr (FY26, standalone)',
         products: [
@@ -136,7 +136,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Titagarh Railsystems',
-        inShort: ["**India's only maker of both freight wagons and passenger coaches**, including metro trains and Vande Bharat sleeper coaches, with propulsion, a shipyard and a wheel joint venture.", "**Good:** a ₹13,335cr order book, mostly passenger coaches, and a rising share of higher-value work. **Bad:** it is making fewer wagons while a big Railways tender is awaited, the coach ramp keeps slipping, cash generation has been weak, and its auditor found internal-control weaknesses after FY25 profit was restated over its Italian unit.", "**Verdict: wait.** I would buy when the wagon tender is awarded and the coach ramp-up shows in cash."],
+        inShort: ["**India's only maker of both freight wagons and passenger coaches**, including metro trains and Vande Bharat sleeper coaches, with propulsion, a shipyard and a wheel joint venture.", "**Good:** a ₹13,335cr order book, mostly passenger coaches, and a rising share of higher-value work. **Bad:** it is making fewer wagons while a big Railways tender is awaited, the coach ramp keeps slipping, cash generation has been weak, and its auditor found internal-control weaknesses after FY25 profit was restated over its Italian unit.", "**Verdict:** I would buy when the wagon tender is awarded and the coach ramp-up shows in cash."],
         tagline: "Freight wagons, metro and passenger coaches, propulsion and castings, with a shipyard and a forged-wheel joint venture.",
         revenue: '₹3,186cr (FY26, consolidated)',
         products: [
@@ -165,7 +165,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Cosmic CRF',
-        inShort: ["**A Kolkata maker of the steel parts inside wagons and coaches**: cold-rolled sections, doors and body panels sold to wagon builders and Railway depots, plus sheet piles, poles and crash barriers for infrastructure, and bogie springs.", "**Good:** tonnage rose 90% in FY26, revenue 78% to ₹717cr, and net debt is only ₹22cr. **Bad:** a 10–11% margin on steel, free cash flow of −₹109cr, an auditor's flag on related-party advances, and new shares for a promoter-linked firm.", "**Verdict: wait.** The price roughly fits my estimate, but the Amzen wagon-plant purchase will reshape the company within a year."],
+        inShort: ["**A Kolkata maker of the steel parts inside wagons and coaches**: cold-rolled sections, doors and body panels sold to wagon builders and Railway depots, plus sheet piles, poles and crash barriers for infrastructure, and bogie springs.", "**Good:** tonnage rose 90% in FY26, revenue 78% to ₹717cr, and net debt is only ₹22cr. **Bad:** a 10–11% margin on steel, free cash flow of −₹109cr, an auditor's flag on related-party advances, and new shares for a promoter-linked firm.", "**Verdict:** The price roughly fits my estimate, but the Amzen wagon-plant purchase will reshape the company within a year."],
         tagline: "Cold-rolled formed steel sections and fabricated wagon and coach parts, infrastructure steel products with in-house galvanizing, and railway springs; listed on the BSE SME platform.",
         revenue: '₹717cr (FY26, consolidated)',
         products: [
@@ -193,7 +193,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Texmaco Rail',
-        inShort: ["**One of India's biggest wagon makers**, with its own steel foundries, a rail-infrastructure arm and an electrical-projects business.", "**Good:** 96% of its wagon orders now come from private and export buyers, and the order book is ₹9,923cr. **Bad:** thin margins, Q1 sales down 17% with profit held up by a tax credit, and its auditor qualified the FY26 accounts because a ₹700cr provision was taken straight from reserves instead of through profit.", "**Verdict: pass.** Wagon-making margins are capped, and reported profit cannot be trusted until the provision's use is clear. The price fits since 9 Oct 2026; that does not change this."],
+        inShort: ["**One of India's biggest wagon makers**, with its own steel foundries, a rail-infrastructure arm and an electrical-projects business.", "**Good:** 96% of its wagon orders now come from private and export buyers, and the order book is ₹9,923cr. **Bad:** thin margins, Q1 sales down 17% with profit held up by a tax credit, and its auditor qualified the FY26 accounts because a ₹700cr provision was taken straight from reserves instead of through profit.", "**Verdict:** Wagon-making margins are capped, and reported profit cannot be trusted until the provision's use is clear. The price fits since 9 Oct 2026; that does not change this."],
         tagline: "Freight wagons and railway castings, plus rail-infrastructure and electrical transmission projects; part of the Adventz group.",
         revenue: '₹4,377cr (FY26, consolidated)',
         products: [
@@ -222,7 +222,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Jupiter Wagons',
-        inShort: ["**A wagon maker moving into brakes, wheels, containers and battery storage**, mainly selling wagons to private freight operators.", "**Good:** the Stone India brake unit started production in July 2026, and an Italian partner is putting ₹290cr into the wheel business. **Bad:** the margin fell from 13% to 10%, the order book has shrunk five quarters running to ₹4,550cr, debt doubled to ₹996cr, and heavy spending pushed free cash flow to minus ₹526cr in FY26 (Screener: ₹9cr of operating cash less ₹535cr of capex).", "**Verdict: pass.** Big spending on new businesses while the wagon business is shrinking."],
+        inShort: ["**A wagon maker moving into brakes, wheels, containers and battery storage**, mainly selling wagons to private freight operators.", "**Good:** the Stone India brake unit started production in July 2026, and an Italian partner is putting ₹290cr into the wheel business. **Bad:** the margin fell from 13% to 10%, the order book has shrunk five quarters running to ₹4,550cr, debt doubled to ₹996cr, and heavy spending pushed free cash flow to minus ₹526cr in FY26 (Screener: ₹9cr of operating cash less ₹535cr of capex).", "**Verdict:** Big spending on new businesses while the wagon business is shrinking."],
         tagline: "Freight wagons, brakes, wheels and axles, commercial-vehicle bodies and containers, and battery energy storage.",
         revenue: '₹2,916cr (FY26, consolidated)',
         products: [
@@ -250,7 +250,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Frontier Springs',
-        inShort: ["**A Kanpur maker of coil springs, air springs and forgings for Indian Railways'** wagons, coaches and locomotives, including Vande Bharat trains, with about 40% of the railways' coil-spring demand by its own figure.", "**Good:** revenue rose 2.4 times in two years, the margin went from 16% to 27% and return on capital to 51%, with little debt. **Bad:** revenue has been flat at ₹75–83cr a quarter for five quarters, Q1 FY27 profit fell 18%, the margin is guided down to 23–24%, several promises slipped, and it has a history of not co-operating with CRISIL.", "**Verdict: pass.** A high-return railway supplier whose growth has stalled, priced as if it will resume."],
+        inShort: ["**A Kanpur maker of coil springs, air springs and forgings for Indian Railways'** wagons, coaches and locomotives, including Vande Bharat trains, with about 40% of the railways' coil-spring demand by its own figure.", "**Good:** revenue rose 2.4 times in two years, the margin went from 16% to 27% and return on capital to 51%, with little debt. **Bad:** revenue has been flat at ₹75–83cr a quarter for five quarters, Q1 FY27 profit fell 18%, the margin is guided down to 23–24%, several promises slipped, and it has a history of not co-operating with CRISIL.", "**Verdict:** A high-return railway supplier whose growth has stalled, priced as if it will resume."],
         tagline: "A railway spring maker: coil springs, air springs and forged parts for Indian Railways, sold by tender.",
         revenue: '₹322cr (FY26, standalone)',
         products: [

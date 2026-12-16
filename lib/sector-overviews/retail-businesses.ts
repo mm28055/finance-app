@@ -63,7 +63,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'V2 Retail',
-        inShort: ["**A fast-growing value-fashion chain**, selling cheap clothes (₹308 a piece on average) to lower-middle-income families from 400+ large stores in smaller towns.", "**Good:** revenue up 63% in FY26 and 42% in H1 FY27, 106 stores opened in H1, and new stores make an operating profit from their first month. **Bad:** operating cash was −₹103cr in FY26; in Q2 FY27 same-store sales fell 14.9% (+0.5% after the festive shift into Q3), stock rose to ₹1,448cr and bank borrowing doubled to ₹528cr; the auditor flagged a ₹12.88cr advance outstanding since 2019.", "**Verdict: own.** The fastest grower here, at a price that fits my estimate."],
+        inShort: ["**A fast-growing value-fashion chain**, selling cheap clothes (₹308 a piece on average) to lower-middle-income families from 400+ large stores in smaller towns.", "**Good:** revenue up 63% in FY26 and 42% in H1 FY27, 106 stores opened in H1, and new stores make an operating profit from their first month. **Bad:** operating cash was −₹103cr in FY26; in Q2 FY27 same-store sales fell 14.9% (+0.5% after the festive shift into Q3), stock rose to ₹1,448cr and bank borrowing doubled to ₹528cr; the auditor flagged a ₹12.88cr advance outstanding since 2019.", "**Verdict:** The fastest grower here, at a price that fits my estimate."],
         tagline: "A value-fashion chain of large stand-alone stores in tier-2 and tier-3 towns, selling family clothing at low prices.",
         revenue: '₹3,067cr (FY26, consolidated)',
         products: [
@@ -89,7 +89,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Indiamart Intermesh',
-        inShort: ["**India's largest online marketplace for business buyers and suppliers**: about 2.18 lakh mostly small suppliers pay yearly subscriptions to be found by 41m buyers, who use it free.", "**Good:** customers pay in advance, a 30% margin, no debt and ₹3,553cr of cash and treasury. **Bad:** paying suppliers have not grown for over a year (1,852 lost in Q1 and 615 in Q2, when a recovery was expected), buyer enquiries keep falling, and AI answers on Google threaten its free traffic.", "**Verdict: follow.** A cash machine whose engine has stalled; the price needs slightly more growth than I expect."],
+        inShort: ["**India's largest online marketplace for business buyers and suppliers**: about 2.18 lakh mostly small suppliers pay yearly subscriptions to be found by 41m buyers, who use it free.", "**Good:** customers pay in advance, a 30% margin, no debt and ₹3,553cr of cash and treasury. **Bad:** paying suppliers have not grown for over a year (1,852 lost in Q1 and 615 in Q2, when a recovery was expected), buyer enquiries keep falling, and AI answers on Google threaten its free traffic.", "**Verdict:** A cash machine whose engine has stalled; the price needs slightly more growth than I expect."],
         tagline: "India's largest business-to-business listings marketplace, earning subscription fees from small suppliers, with Busy accounting software on the side.",
         revenue: '₹1,569cr (FY26, consolidated)',
         products: [
@@ -116,7 +116,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Aditya Birla Lifesty',
-        inShort: ["**India's biggest branded menswear company**, owning Louis Philippe, Van Heusen, Allen Solly and Peter England, with Reebok, Van Heusen Innerwear and American Eagle as younger businesses; it was demerged from ABFRL in 2025.", "**Good:** revenue up 10% or more for four quarters (Q2 FY27 +11% to ₹2,266cr, profit more than doubled to ₹53cr), same-store growth of 5–8% and a slowly rising margin. **Bad:** leases, depreciation and interest leave net profit near 2% of revenue, net debt before leases fell only ₹55cr in FY26, inventory days are 252, and it may owe ABFRL ₹272cr for an old GST demand.", "**Verdict: follow.** A healthy brand business that keeps little of its profit; the price needs slightly more growth than I expect."],
+        inShort: ["**India's biggest branded menswear company**, owning Louis Philippe, Van Heusen, Allen Solly and Peter England, with Reebok, Van Heusen Innerwear and American Eagle as younger businesses; it was demerged from ABFRL in 2025.", "**Good:** revenue up 10% or more for four quarters (Q2 FY27 +11% to ₹2,266cr, profit more than doubled to ₹53cr), same-store growth of 5–8% and a slowly rising margin. **Bad:** leases, depreciation and interest leave net profit near 2% of revenue, net debt before leases fell only ₹55cr in FY26, inventory days are 252, and it may owe ABFRL ₹272cr for an old GST demand.", "**Verdict:** A healthy brand business that keeps little of its profit; the price needs slightly more growth than I expect."],
         tagline: "India's largest branded menswear business, with four national brands sold through 3,362 stores, department stores, multi-brand shops and online.",
         revenue: '₹8,396cr (FY26, consolidated)',
         products: [
@@ -144,7 +144,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'V-Mart Retail',
-        inShort: ["**A value-fashion chain for small-town India**, with about 600 stores under the V-Mart name in the north and east and Unlimited in the south, plus the LimeRoad website.", "**Good:** best-ever profit (₹124cr) in FY26, same-store sales +9% in Q1 with footfall up 39%, and bank debt near nil. **Bad:** the margin after rent is 7.6%, net profit is only 3–4% of sales, and raw materials are up about 10% with only 3–5% of price room.", "**Verdict: follow.** Repaired and improving; the price needs slightly more growth than I expect."],
+        inShort: ["**A value-fashion chain for small-town India**, with about 600 stores under the V-Mart name in the north and east and Unlimited in the south, plus the LimeRoad website.", "**Good:** best-ever profit (₹124cr) in FY26, same-store sales +9% in Q1 with footfall up 39%, and bank debt near nil. **Bad:** the margin after rent is 7.6%, net profit is only 3–4% of sales, and raw materials are up about 10% with only 3–5% of price room.", "**Verdict:** Repaired and improving; the price needs slightly more growth than I expect."],
         tagline: "A value-fashion and general-goods chain for families in tier-2 to tier-4 towns, with a southern chain and a small online marketplace.",
         revenue: '₹3,789cr (FY26, standalone)',
         products: [
@@ -171,7 +171,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Aditya Vision',
-        inShort: ["**The leading electronics and appliance chain in Bihar**, with 210 stores in Bihar, Jharkhand, Uttar Pradesh and Chhattisgarh selling ACs, fridges, TVs and phones of the big brands.", "**Good:** revenue has grown about 31% a year since FY22, same-store sales rose 18% in each of the last two quarters, and it has never closed a store. **Bad:** stock ties up cash (inventory days up from 108 to 136, operating cash negative in FY24 and FY25), results depend on the summer, and promoters sold down from 53% to 47%.", "**Verdict: follow.** A fine local franchise, but stock has eaten the cash: operating cash was ₹78cr against ₹399cr of profit over FY22–FY26 (20%), though FY26 converted 64%; the price also needs slightly more growth than I expect."],
+        inShort: ["**The leading electronics and appliance chain in Bihar**, with 210 stores in Bihar, Jharkhand, Uttar Pradesh and Chhattisgarh selling ACs, fridges, TVs and phones of the big brands.", "**Good:** revenue has grown about 31% a year since FY22, same-store sales rose 18% in each of the last two quarters, and it has never closed a store. **Bad:** stock ties up cash (inventory days up from 108 to 136, operating cash negative in FY24 and FY25), results depend on the summer, and promoters sold down from 53% to 47%.", "**Verdict:** A fine local franchise, but stock has eaten the cash: operating cash was ₹78cr against ₹399cr of profit over FY22–FY26 (20%), though FY26 converted 64%; the price also needs slightly more growth than I expect."],
         tagline: "A regional chain of consumer-electronics and appliance stores in the Hindi heartland, led by Bihar.",
         revenue: '₹2,672cr (FY26, standalone)',
         products: [
@@ -197,7 +197,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Arvind Fashions',
-        inShort: ["**A house of licensed and owned clothing brands**: U.S. Polo Assn., Tommy Hilfiger and Calvin Klein (the last two through a 50:50 venture with PVH), Arrow and Flying Machine, sold through 1,030 brand stores, 9,000+ multi-brand shops and online.", "**Good:** same-store growth up to 11.6%, gross margin 56.7% with less discounting, and CARE turned its outlook positive. **Bad:** inventory days rose from 163 to 211 in two years, profit to Arvind's shareholders was only ₹10cr in Q1, and its biggest brands are licensed, not owned; no extension of the Tommy Hilfiger licence beyond December 2026 has been disclosed. Stock rose again in Q2 FY27, to about ₹1,828cr.", "**Verdict: follow.** Improving brands, swelling stock: the price now roughly matches the growth I expect, but I want stock falling before owning it."],
+        inShort: ["**A house of licensed and owned clothing brands**: U.S. Polo Assn., Tommy Hilfiger and Calvin Klein (the last two through a 50:50 venture with PVH), Arrow and Flying Machine, sold through 1,030 brand stores, 9,000+ multi-brand shops and online.", "**Good:** same-store growth up to 11.6%, gross margin 56.7% with less discounting, and CARE turned its outlook positive. **Bad:** inventory days rose from 163 to 211 in two years, profit to Arvind's shareholders was only ₹10cr in Q1, and its biggest brands are licensed, not owned; no extension of the Tommy Hilfiger licence beyond December 2026 has been disclosed. Stock rose again in Q2 FY27, to about ₹1,828cr.", "**Verdict:** Improving brands, swelling stock: the price now roughly matches the growth I expect, but I want stock falling before owning it."],
         tagline: "A branded-apparel company selling mostly licensed international brands through its own and franchised stores, multi-brand shops, department stores and online.",
         revenue: '₹5,266cr (FY26, consolidated)',
         products: [
@@ -224,7 +224,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Entero',
-        inShort: ["**One of India's three largest medicine wholesalers**, buying from about 3,000 drug and device makers and delivering to chemists and hospitals from 138 warehouses in 19 states.", "**Good:** it met every FY26 promise, grew 17.8% organically in Q1 against a market of about 14%, and reached its 5% margin target. **Bad:** growth was built on 51 acquisitions, ₹749cr of goodwill brings its return on all capital to about 10%, it owes ₹343cr to buy out partners (₹309cr within a year), and subsidiary audits flag stock statements that do not match the books.", "**Verdict: follow.** Delivering, but operating cash was −₹98cr against ₹253cr of profit over FY22–FY26, and FY26 was the first positive year (₹96cr, 66% of profit). The price now fits, but an own needs at least half of five years' profit to arrive as cash."],
+        inShort: ["**One of India's three largest medicine wholesalers**, buying from about 3,000 drug and device makers and delivering to chemists and hospitals from 138 warehouses in 19 states.", "**Good:** it met every FY26 promise, grew 17.8% organically in Q1 against a market of about 14%, and reached its 5% margin target. **Bad:** growth was built on 51 acquisitions, ₹749cr of goodwill brings its return on all capital to about 10%, it owes ₹343cr to buy out partners (₹309cr within a year), and subsidiary audits flag stock statements that do not match the books.", "**Verdict:** Delivering, but operating cash was −₹98cr against ₹253cr of profit over FY22–FY26, and FY26 was the first positive year (₹96cr, 66% of profit). The price now fits, but buying needs at least half of five years' profit to arrive as cash."],
         tagline: "A national wholesaler of medicines and medical devices to chemists and hospitals, built largely by buying regional distributors.",
         revenue: '₹6,591cr (FY26, consolidated)',
         products: [
@@ -248,7 +248,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Sai Silks (Kalamandir)',
-        inShort: ["**South India's largest saree retailer**, with 85 large stores in Andhra Pradesh, Telangana, Tamil Nadu and Karnataka under five names, led by Varamahalakshmi Silks for Kanchipuram wedding silks.", "**Good:** about ₹330cr of net cash, 95–96% of sales at full price and a steady 42% gross margin. **Bad:** same-store sales fell 7.5% in Q1, guidance was cut within two months, it holds ₹816cr of stock, and the auditor flagged unconfirmed customer and supplier balances.", "**Verdict: wait.** Cheap, but shrinking like-for-like."],
+        inShort: ["**South India's largest saree retailer**, with 85 large stores in Andhra Pradesh, Telangana, Tamil Nadu and Karnataka under five names, led by Varamahalakshmi Silks for Kanchipuram wedding silks.", "**Good:** about ₹330cr of net cash, 95–96% of sales at full price and a steady 42% gross margin. **Bad:** same-store sales fell 7.5% in Q1, guidance was cut within two months, it holds ₹816cr of stock, and the auditor flagged unconfirmed customer and supplier balances.", "**Verdict:** Cheap, but shrinking like-for-like."],
         tagline: "A South Indian chain of large saree and ethnic-wear stores, from premium wedding silks to value fashion.",
         revenue: '₹1,654cr (FY26, standalone)',
         products: [
@@ -276,7 +276,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Crizac',
-        inShort: ["**A student-recruitment platform, not a shop**: British universities pay it a commission for each overseas student it enrols, and it passes most of that to 17,400+ local agents in 85+ countries.", "**Good:** a 27% margin, ₹570cr of net cash, a promise to pay out at least 40% of profit, and its share of UK study visas rose from 3.5% to 6%. **Bad:** about 99% of revenue comes from UK universities, revenue fell 4% in Q1, FY27 is now guided flat, Britain is tightening student visas, and a ₹55cr fee paid in FY26 is unexplained.", "**Verdict: wait.** Highly profitable, in a shrinking market; the price now fits, but wait for H2 to show revenue recovering."],
+        inShort: ["**A student-recruitment platform, not a shop**: British universities pay it a commission for each overseas student it enrols, and it passes most of that to 17,400+ local agents in 85+ countries.", "**Good:** a 27% margin, ₹570cr of net cash, a promise to pay out at least 40% of profit, and its share of UK study visas rose from 3.5% to 6%. **Bad:** about 99% of revenue comes from UK universities, revenue fell 4% in Q1, FY27 is now guided flat, Britain is tightening student visas, and a ₹55cr fee paid in FY26 is unexplained.", "**Verdict:** Highly profitable, in a shrinking market; the price now fits, but wait for H2 to show revenue recovering."],
         tagline: "A business-to-business platform linking overseas students' local agents with British and other universities, paid by commission.",
         revenue: '₹1,042cr (FY26, consolidated)',
         products: [
@@ -303,7 +303,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Electronics Mart Ind',
-        inShort: ["**India's fourth-largest electronics and appliance chain** (company claim), with 227 large Bajaj Electronics stores, mainly in Hyderabad, Andhra Pradesh and Telangana, plus Delhi NCR.", "**Good:** a record Q1 (revenue +39%, profit ₹121cr, more than all of FY26), younger stores' margins up to 8.1%, and ₹560cr of stock loans repaid. **Bad:** it rode a hot summer after a cool one, FY26 profit had fallen 33%, and promoters personally guarantee its bank lines.", "**Verdict: wait.** A record summer, not a new normal; the price needs more growth than I expect."],
+        inShort: ["**India's fourth-largest electronics and appliance chain** (company claim), with 227 large Bajaj Electronics stores, mainly in Hyderabad, Andhra Pradesh and Telangana, plus Delhi NCR.", "**Good:** a record Q1 (revenue +39%, profit ₹121cr, more than all of FY26), younger stores' margins up to 8.1%, and ₹560cr of stock loans repaid. **Bad:** it rode a hot summer after a cool one, FY26 profit had fallen 33%, and promoters personally guarantee its bank lines.", "**Verdict:** A record summer, not a new normal; the price needs more growth than I expect."],
         tagline: "A regional chain of large consumer-electronics and appliance stores, the market leader in Hyderabad, now expanding into Delhi NCR and Kolkata.",
         revenue: '₹7,183cr (FY26, consolidated)',
         products: [
@@ -330,7 +330,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Medplus',
-        inShort: ["**India's second-largest pharmacy chain**, with 5,476 stores in 13 states selling medicines and everyday goods at a standard discount, a growing share under its own labels, plus diagnostics.", "**Good:** revenue up 22% in Q1, and mature stores earn 63% on capital. **Bad:** the margin after rent fell from 5.8% to 3.5% as own-label sales slipped and wages jumped, 60.7% of promoter shares are pledged, and a board decision was reversed within two days.", "**Verdict: wait.** A good store engine; wait for the margin to recover and the pledge to shrink."],
+        inShort: ["**India's second-largest pharmacy chain**, with 5,476 stores in 13 states selling medicines and everyday goods at a standard discount, a growing share under its own labels, plus diagnostics.", "**Good:** revenue up 22% in Q1, and mature stores earn 63% on capital. **Bad:** the margin after rent fell from 5.8% to 3.5% as own-label sales slipped and wages jumped, 60.7% of promoter shares are pledged, and a board decision was reversed within two days.", "**Verdict:** A good store engine; wait for the margin to recover and the pledge to shrink."],
         tagline: "India's second-largest pharmacy chain, strongest in the South and East, selling medicines at a discount and pushing its own labels.",
         revenue: '₹6,892cr (FY26, consolidated)',
         products: [
@@ -358,7 +358,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Vedant Fashions (Manyavar)',
-        inShort: ["**India's biggest wedding and celebration-wear brand**, selling Manyavar menswear, Mohey bridal wear and three smaller labels through about 500 stores that franchisees run.", "**Good:** a 44% operating margin, full-price selling, no bank debt and about ₹1,200cr of investments. **Bad:** revenue has been flat for three years, profit has fallen for two, since September 2025 its dearer clothes carry 18% GST, and ₹64.9cr of sales went to franchises run by promoter relatives.", "**Verdict: wait.** A superb model that has stopped growing; the price needs far more growth than I expect."],
+        inShort: ["**India's biggest wedding and celebration-wear brand**, selling Manyavar menswear, Mohey bridal wear and three smaller labels through about 500 stores that franchisees run.", "**Good:** a 44% operating margin, full-price selling, no bank debt and about ₹1,200cr of investments. **Bad:** revenue has been flat for three years, profit has fallen for two, since September 2025 its dearer clothes carry 18% GST, and ₹64.9cr of sales went to franchises run by promoter relatives.", "**Verdict:** A superb model that has stopped growing; the price needs far more growth than I expect."],
         tagline: "India's leading branded celebration-wear company, selling wedding and festive clothes through franchisee-run Manyavar and Mohey stores.",
         revenue: '₹1,435cr (FY26, standalone)',
         products: [
@@ -385,7 +385,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Brainbees Solutions',
-        inShort: ["**India's largest seller of baby and children's products** (FirstCry), through its app and 1,188 stores, with its own BabyHug and other labels, a Gulf business, the GlobalBees brand group and preschools.", "**Good:** India revenue growth rose from 7.5% to 17.7% in five quarters, and FY26 free cash was positive for the first time. **Bad:** a diaper price war with quick-commerce apps cut India operating profit 22% in Q1 against a promised double-digit rise, and it still reports losses of about ₹45cr a quarter.", "**Verdict: wait.** Growth is back but profit is not; there are no earnings to value yet."],
+        inShort: ["**India's largest seller of baby and children's products** (FirstCry), through its app and 1,188 stores, with its own BabyHug and other labels, a Gulf business, the GlobalBees brand group and preschools.", "**Good:** India revenue growth rose from 7.5% to 17.7% in five quarters, and FY26 free cash was positive for the first time. **Bad:** a diaper price war with quick-commerce apps cut India operating profit 22% in Q1 against a promised double-digit rise, and it still reports losses of about ₹45cr a quarter.", "**Verdict:** Growth is back but profit is not; there are no earnings to value yet."],
         tagline: "India's largest mother, baby and kids retailer, selling mostly online through FirstCry with a network of company and franchise stores.",
         revenue: '₹8,548cr (FY26, consolidated)',
         products: [
@@ -413,7 +413,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Shoppers Stop',
-        inShort: ["**India's main premium department-store chain**, run by the K Raheja group: 115 department stores, beauty shops, INTUNE value-fashion stores and a fast-growing business distributing prestige beauty brands.", "**Good:** like-for-like growth of 6% is the best in a decade, 85% of sales come from loyalty members, and beauty distribution grew 81% in FY26. Q2 FY27 brought a first small filed profit (₹3cr). **Bad:** it lost money on filed accounts in FY26 and Q1 (−₹14cr), Q2's reported like-for-like growth was only 2% (7% adjusting for Diwali's later date), equity is only ₹291cr against about ₹165cr of contingent liabilities, and INTUNE has not proved it can make money.", "**Verdict: wait.** A better business, still loss-making."],
+        inShort: ["**India's main premium department-store chain**, run by the K Raheja group: 115 department stores, beauty shops, INTUNE value-fashion stores and a fast-growing business distributing prestige beauty brands.", "**Good:** like-for-like growth of 6% is the best in a decade, 85% of sales come from loyalty members, and beauty distribution grew 81% in FY26. Q2 FY27 brought a first small filed profit (₹3cr). **Bad:** it lost money on filed accounts in FY26 and Q1 (−₹14cr), Q2's reported like-for-like growth was only 2% (7% adjusting for Diwali's later date), equity is only ₹291cr against about ₹165cr of contingent liabilities, and INTUNE has not proved it can make money.", "**Verdict:** A better business, still loss-making."],
         tagline: "A premium department-store chain with beauty stores, a value-fashion format and an exclusive distributor of international beauty brands.",
         revenue: '₹5,043cr (FY26, consolidated)',
         products: [
@@ -440,7 +440,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'SG Mart',
-        inShort: ["**A steel processing and distribution company** in the APL Apollo group: it buys steel from mills, cuts and shapes it in service centres, makes solar-panel mounting frames and steel profiles, and sells to about 2,500 mostly small businesses.", "**Good:** the margin rose from 1% to 4.5% as low-margin trading shrank, ₹687cr of net cash, and CRISIL upgraded it to AA-. **Bad:** solar runs at about 11,000 tonnes a quarter, well under May's promise, promised per-tonne margins were cut, and capex of about ₹1,500cr more is planned over 2–3 years; H1 FY27 operating cash covered ₹250cr of capex.", "**Verdict: wait.** Real progress, but the promises run ahead of delivery and the price needs more growth than I expect."],
+        inShort: ["**A steel processing and distribution company** in the APL Apollo group: it buys steel from mills, cuts and shapes it in service centres, makes solar-panel mounting frames and steel profiles, and sells to about 2,500 mostly small businesses.", "**Good:** the margin rose from 1% to 4.5% as low-margin trading shrank, ₹687cr of net cash, and CRISIL upgraded it to AA-. **Bad:** solar runs at about 11,000 tonnes a quarter, well under May's promise, promised per-tonne margins were cut, and capex of about ₹1,500cr more is planned over 2–3 years; H1 FY27 operating cash covered ₹250cr of capex.", "**Verdict:** Real progress, but the promises run ahead of delivery and the price needs more growth than I expect."],
         tagline: "A steel service-centre and processed-steel company linked to APL Apollo, moving from thin-margin trading to cutting, shaping and coating steel.",
         revenue: '₹6,315cr (FY26, consolidated)',
         products: [
@@ -467,7 +467,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Landmark Cars',
-        inShort: ["**A multi-brand car dealer**: 141 showrooms and workshops in 12 states selling and servicing Mercedes-Benz, Honda, Volkswagen, MG, BYD, Mahindra, Kia and other brands.", "**Good:** Q1 revenue up 22%, profit roughly doubled, costs falling as a share of sales, and about 95% of operating profit turned into cash. **Bad:** net profit is about 1% of revenue, return on capital is about 9%, net debt is ₹581cr, carmakers set its margins, and some insurance and advertising business goes through promoter-linked firms.", "**Verdict: wait.** Recovering from a low base, on thin margins; the price needs more growth than I expect."],
+        inShort: ["**A multi-brand car dealer**: 141 showrooms and workshops in 12 states selling and servicing Mercedes-Benz, Honda, Volkswagen, MG, BYD, Mahindra, Kia and other brands.", "**Good:** Q1 revenue up 22%, profit roughly doubled, costs falling as a share of sales, and about 95% of operating profit turned into cash. **Bad:** net profit is about 1% of revenue, return on capital is about 9%, net debt is ₹581cr, carmakers set its margins, and some insurance and advertising business goes through promoter-linked firms.", "**Verdict:** Recovering from a low base, on thin margins; the price needs more growth than I expect."],
         tagline: "A multi-brand car dealership group, from Mercedes-Benz to BYD, whose workshops earn most of its profit.",
         revenue: '₹4,896cr (FY26, consolidated)',
         products: [
@@ -494,7 +494,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Go Fashion (India) (GoColors)',
-        inShort: ["**India's largest women's bottom-wear brand**: GoColors leggings, trousers, palazzos and jeggings in 120+ colours, sold through 751 small brand stores and 2,568 counters in department stores.", "**Good:** 94% sold at full price, a 63% gross margin and no bank debt. **Bad:** revenue flat for two years, the margin after rent down from 16.8% to 11.5%, 66 stores closed in Q1, and fabric costs up 7–10% with no price rise planned.", "**Verdict: pass.** A strong brand stuck in the wrong store size."],
+        inShort: ["**India's largest women's bottom-wear brand**: GoColors leggings, trousers, palazzos and jeggings in 120+ colours, sold through 751 small brand stores and 2,568 counters in department stores.", "**Good:** 94% sold at full price, a 63% gross margin and no bank debt. **Bad:** revenue flat for two years, the margin after rent down from 16.8% to 11.5%, 66 stores closed in Q1, and fabric costs up 7–10% with no price rise planned.", "**Verdict:** A strong brand stuck in the wrong store size."],
         tagline: "A women's bottom-wear brand selling leggings, trousers and palazzos through small brand stores and department-store counters.",
         revenue: '₹838cr (FY26, standalone)',
         products: [
@@ -521,7 +521,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Aditya Birla Fashion & Retail',
-        inShort: ["**Pantaloons plus a collection of ethnic, luxury and online brands**: since the 2025 demerger of Louis Philippe and its sister brands, it runs Pantaloons, OWND value stores, TCNS, Tasva, Sabyasachi, luxury stores and the TMRW online brands.", "**Good:** the Pantaloons format earns about 18% at the operating level and had its best-ever autumn-winter sell-through. **Bad:** the group lost ₹830cr in FY26 and ₹249cr in Q1, needs ₹500–550cr a year until FY29–FY30, and may have to pay ₹1,525cr for the rest of Sabyasachi.", "**Verdict: pass.** A good core funding too many young businesses."],
+        inShort: ["**Pantaloons plus a collection of ethnic, luxury and online brands**: since the 2025 demerger of Louis Philippe and its sister brands, it runs Pantaloons, OWND value stores, TCNS, Tasva, Sabyasachi, luxury stores and the TMRW online brands.", "**Good:** the Pantaloons format earns about 18% at the operating level and had its best-ever autumn-winter sell-through. **Bad:** the group lost ₹830cr in FY26 and ₹249cr in Q1, needs ₹500–550cr a year until FY29–FY30, and may have to pay ₹1,525cr for the rest of Sabyasachi.", "**Verdict:** A good core funding too many young businesses."],
         tagline: "A fashion group built around the Pantaloons store chain, with ethnic, designer, luxury and online brands that mostly still lose money.",
         revenue: '₹8,176cr (FY26, consolidated)',
         products: [
@@ -548,7 +548,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Sastasundar Ventures',
-        inShort: ["**Now called Health X Platform**: an online medicine distributor supplying about 75,000 small pharmacies (RetailerShakti) and consumers (SastaSundar), about 70% of it in West Bengal, alongside a treasury of about ₹500cr.", "**Good:** Q1 FY27 revenue rose 58% and the gross margin improved to 7.8%. **Bad:** it lost ₹14.9cr at the operating level in Q1, has never sustained an operating profit, its managing director says it will not be EBITDA-positive for two to three years, and its small profits come from treasury income on hard-to-value assets.", "**Verdict: avoid.** Growth without profit; avoid until the core business earns money on its own."],
+        inShort: ["**Now called Health X Platform**: an online medicine distributor supplying about 75,000 small pharmacies (RetailerShakti) and consumers (SastaSundar), about 70% of it in West Bengal, alongside a treasury of about ₹500cr.", "**Good:** Q1 FY27 revenue rose 58% and the gross margin improved to 7.8%. **Bad:** it lost ₹14.9cr at the operating level in Q1, has never sustained an operating profit, its managing director says it will not be EBITDA-positive for two to three years, and its small profits come from treasury income on hard-to-value assets.", "**Verdict:** Growth without profit; avoid until the core business earns money on its own."],
         tagline: "An online wholesaler and retailer of medicines, selling cash-and-carry to small pharmacies through an app and to consumers through franchise shops.",
         revenue: '₹1,319cr (FY26, consolidated)',
         products: [
@@ -579,7 +579,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**A Mumbai-suburb supermarket chain plus a food-processing and export business**: 54 Patel's R Mart stores in Thane and Raigad districts, and plants in Kutch that clean and pack pulses, spices and peanuts, sold under its own brands and exported to 35+ countries.",
             "**Good:** revenue up 28% in FY26 and 70% in Q1, profit up 55% in FY26, debt down after the IPO, and the shares at about 19 times earnings. **Bad:** operating cash was −₹83cr in FY26 as stock days rose from 31 to 109 in four years, the margin fell to 5–6% in the last two quarters, stores are only about a third of revenue, and over FY22–FY26 it turned ₹251cr of operating profit into almost no operating cash.",
-            "**Verdict: wait.** Cheap for its growth, but the growth so far has gone into stock rather than cash; wait for H1 FY27 to show positive operating cash and the margin back near 7–8%."
+            "**Verdict:** Cheap for its growth, but the growth so far has gone into stock rather than cash; wait for H1 FY27 to show positive operating cash and the margin back near 7–8%."
         ],
         "tagline": "A family-run value supermarket chain in Mumbai's outer suburbs that also processes, brands and exports pulses and spices from Kutch, Gujarat.",
         "revenue": "₹1,048cr (FY26, standalone)",
@@ -694,7 +694,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**Runs Pernia's Pop-Up Shop**, India's large multi-designer luxury fashion platform (website plus big experience centres in Mumbai, Delhi, Hyderabad, London and, since March 2026, Madison Avenue in New York), selling bridal and occasion wear from about 1,100 Indian designers.",
             "**Good:** platform sales (GMV) rose from ₹23cr in FY19 to ₹722cr in FY26 and 45% in Q1 FY27, and the average order is now ₹86,000. **Bad:** it lost **₹285cr in FY26** on ₹558cr of sales, has never had a positive operating cash flow in four years, carried ₹784cr of borrowings and leases at March 2026 against negative net worth, and the founder's stake is only 24%.",
-            "**Verdict: avoid.** Store rents, interest and depreciation swallow far more than the business earns; avoid until it shows it can make money before the IPO cash runs out."
+            "**Verdict:** Store rents, interest and depreciation swallow far more than the business earns; avoid until it shows it can make money before the IPO cash runs out."
         ],
         "tagline": "A Mumbai-based luxury fashion retailer, founded in 2015 by Abhishek Agarwal, that owns Pernia's Pop-Up Shop and sells designer clothes and jewellery online and through large stores in India, London and New York.",
         "revenue": "₹558cr (FY26, consolidated)",
@@ -803,7 +803,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**Sells steel pipes, tubes, roofing and flat steel, plus tiles, sanitaryware and other building materials**, through about 96 stores and over 130 fulfilment centres, mostly in South India, to homeowners, contractors, dealers and builders.",
             "**Good:** revenue grew 30% to ₹6,826cr in FY26, return on capital is about 39%, and customers pay within about 50 days. **Bad:** it keeps only about **3.3 paise of every rupee** as operating profit, so a steel price fall can wipe out a quarter's gain; it turned only 40% of four years' operating profit into cash; and about ₹500cr of supplier credit (letters of credit) sits outside the reported ₹61cr of borrowings.",
-            "**Verdict: follow.** A well-run, cheap-looking distributor (about 20 times earnings), but Q1 grew volumes only 10%; I want H2 to show the promised 20% before buying. Its founder and Managing Director, Sukumar Srinivas, died on 30 October 2026; no successor has been named yet."
+            "**Verdict:** A well-run, cheap-looking distributor (about 20 times earnings), but Q1 grew volumes only 10%; I want H2 to show the promised 20% before buying. Its founder and Managing Director, Sukumar Srinivas, died on 30 October 2026; no successor has been named yet."
         ],
         "tagline": "A Bengaluru-based retailer and distributor of steel and building materials, split in 2025 from Shankara Building Products, which kept the pipe and roofing factories.",
         "revenue": "₹6,826cr (FY26, consolidated)",
@@ -899,7 +899,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**Designs, makes and installs shop fittings** (wall units, display stands, cash counters, trial rooms, lit and electrified fixtures) for clothing, electronics and department-store chains, from leased plants in Mumbai and Pune; listed on NSE's SME board since June 2025.",
             "**Good:** FY26 revenue grew 57% to ₹218cr (company figure) at a **36% operating margin**, it has about ₹130cr of cash and no debt, and the stock trades at about 17 times earnings. **Bad:** in FY24 **one customer bought 86% of everything it sold** (top five 94%), it turned only 45% of three years' operating profit into cash, and customers take about 76 days to pay.",
-            "**Verdict: wait.** Cheap and very profitable, but it is effectively a supplier to one retail chain; I want H1 FY27 to show 30% growth and a broader customer list first."
+            "**Verdict:** Cheap and very profitable, but it is effectively a supplier to one retail chain; I want H1 FY27 to show 30% growth and a broader customer list first."
         ],
         "tagline": "A Mumbai maker of retail shop fixtures under the INSYNC brand, run by the Merchant family since 1991, that fits out new and refurbished stores for large Indian retail chains.",
         "revenue": "₹218cr (FY26, consolidated)",

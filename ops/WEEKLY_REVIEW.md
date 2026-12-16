@@ -27,8 +27,8 @@ Order of work (at most 40 follow-ups per run; the rest wait for the next run —
 10 handled, run the section-3 checks, commit and push, so a run that stops early loses nothing; end the subject of the
 last commit of every push except the run's final one with ` [hold]`, so the site is rebuilt only once per run):
 1. Renames and sector moves (quick).
-2. New results calls — companies the notes rate own or follow first, then wait, then pass/avoid.
-3. Call drift, shareholding, demergers, new AGMs / special calls.
+2. New results calls — your holdings first, then the rest, oldest first.
+3. Shareholding, demergers, new AGMs / special calls.
 4. The filings pass (below).
 5. The news pass (below).
 6. The results pass (below).
@@ -36,10 +36,9 @@ last commit of every push except the run's final one with ` [hold]`, so the site
 For each entry, by its `subject`/`why`:
 
 - **Checkpoint met / partly / missed: <id>** (settled automatically from filed results): the expectation, its
-  actual figure and what the note said follows (`ifMet` / `ifMissed`) are in the entry. Weigh it in the company's call
-  and view (a missed key checkpoint can justify a downgrade; a met one an upgrade, if the price check allows), add one
-  dated sentence to the company's section, and write one line on the checkpoint's `outcome` in
-  `lib/checkpoints/checkpoints.json` (e.g. "Stays follow", "Moved to own").
+  actual figure and what the note said follows (`ifMet` / `ifMissed`) are in the entry. Weigh it in the company's
+  view and verdict, add one dated sentence to the company's section, and write one line on the checkpoint's `outcome`
+  in `lib/checkpoints/checkpoints.json` (e.g. "No change to the view", "The case to buy is stronger: debt halved").
 - **Renamed: <new name>**: in the company's sector note (both tabs), refer to it as "<new name> (formerly <old
   name>)" the first time and by the new name after that. Keep the stored name as the key everywhere it is used as a
   key (verdict `company`, profile `company`, valuation inputs, chart keys, live placeholders) — only prose changes.
@@ -48,17 +47,12 @@ For each entry, by its `subject`/`why`:
   figures from Screener. Update only what is new: guidance and whether the last guidance was met, margins, order book,
   capex, debt, management changes, surprises. The latest call wins; older statements only as dated history. Update
   the verdict view/watch, the Tab 2 card's facts, the section-6 growth and guidance rows for that company, its
-  `myGrowth` if the evidence clearly moves it, and its call if warranted (consistently everywhere). Bump nothing else.
+  `myGrowth` if the evidence clearly moves it, and the verdict line if warranted (consistently everywhere). Bump nothing else.
 - **New AGM / special call**: add any new guidance, targets or plans to the company's section (dated).
-- **Call drift** ("Call drift: own → Stretched", "wait → Fits", "follow → Fits" …): a focused review, not a rewrite.
-  Read the company's verdict, its Tab 2 card (`<note>-businesses.ts`, the `Verdict:` line) and what the note was
-  waiting for. Check the company's NSE filings of the last 6 weeks (see `lib/filings/filings.json` first) and any news
-  explaining the price move. Then keep or change the call consistently everywhere it appears (verdict view, Tab 2
-  `Verdict:` line, section 1 paragraph, closing line), adding one dated sentence why. A "follow" whose price now fits
-  with the thesis intact is a candidate for "own"; an "own" now stretched may drop to "follow".
+- **Call drift: …** (old entries only; the check was retired on 16 Dec 2026): mark handled with `"handled": "Calls removed"`, nothing else.
 - **Shareholding** (promoter holding fell 5+ points, or pledges jumped 20+ points): find out why from NSE filings
   (promoter sale, share issue/dilution, merger, pledge for a loan …). Work it into the company's risks or watch items
-  only if it matters (rewrite the item; never tack a sentence onto the end); change the call only if it clearly warrants it, and say why.
+  only if it matters (rewrite the item; never tack a sentence onto the end); change the verdict only if it clearly warrants it, and say why.
 - **Demerger** / new listing: update the company's section to describe the business as it now is; add a newly
   listed company only if the entry asks for it (it will already be on the dashboard in that sector).
 - **Moved sector** / **Not in the <sector> note**: follow `tools/notes/docs/ADD_COMPANY_BRIEF.md` (research, card data
@@ -122,7 +116,7 @@ the company and correct whatever the filing has made wrong or out of date (an or
 "expected by Q3" once it has happened, a watch item it settles, a pending checkpoint it settles). Then, only if it
 matters to the investment case, mention it once in the company's view/verdict and once in the card where it naturally
 belongs. Watch items are a forward-looking list: rewrite them (drop what is settled, add what is still to watch);
-never tack a news sentence onto the end of one, and never paste the same news into every section. Change the call
+never tack a news sentence onto the end of one, and never paste the same news into every section. Change the verdict
 only if clearly warranted. Ignore routine items (small promoter trades, routine appointments). No needs-attention
 entry is needed for these; list them in the log.
 
@@ -133,10 +127,10 @@ first whether it is VERY IMPORTANT: it changes the investment case, i.e. it perm
 company's sales, margin or right to operate (commission caps on a distributor's whole revenue, a ban, a duty that
 resets an industry's prices), or it settles something the note was waiting for. Most entries are not: an ordinary
 price move, a one-off order or dividend, a modest duty or scheme, a fund buying. For those change nothing in the
-note and do not touch the call; just count them in the log. Only for a very important one: confirm it against the
+note and do not touch the verdict; just count them in the log. Only for a very important one: confirm it against the
 official order, circular or notification before relying on it (news can be early or wrong; a draft is not a final
 rule), correct what it makes out of date, mention it once where it belongs, add or settle a checkpoint if it creates
-a testable expectation (e.g. "final commission caps notified by Q4 FY27"), and reconsider the call, changing it only
+a testable expectation (e.g. "final commission caps notified by Q4 FY27"), and reconsider the verdict, changing it only
 if clearly warranted. Such an event that hits several companies of one sector also belongs once in that note's
 sector sections. A price move whose reason is a company filing is already covered by the filings pass. Ignore
 entries with `"dot": false` (no clear reason found). List what you did in the log.
@@ -164,14 +158,15 @@ Then mark the entry done: add `"handled": "<YYYY-MM-DD>: <one line: what you fou
   position on the page, or confirm it in the call transcript, annual report or a rating report, before writing it.
   When in doubt, leave the figure out and say it was not confirmed. Market shares and customer shares go in the
   card's `shares` field (always visible), not only in prose.
-- Calls: own / follow / wait / pass / avoid. "own" only when the live price check is Fits. Rank own → follow → wait →
-  pass → avoid. Stance must match: COMPOUNDER only for own, AVOID only for avoid.
+- No own / follow / wait / pass / avoid calls (the owner removed them on 16 Dec 2026). Never write one, in a note, a
+  card's `**Verdict:**` line, a checkpoint or the log. The verdict line is a plain reason ("Not a buy until …",
+  "Worth owning in small size …"). Rank by how good the case is; `stance` says what kind of business it is.
 - Price check: growth needed = (P/E × 0.1726)^0.1 − 1 (P/E from companies.json); Fits if my growth − needed ≥ −2,
   Full if ≥ −6, else Stretched. Loss-makers get myGrowth null and no label.
 - Cash test (owner, 3 Oct 2026): judge cash on five years of operating cash against net profit (Screener, the years it
-  shows), not one year. "own" needs at least half of profit arriving as cash. A follow drops to wait when it turns under
-  25% over five years and still under 25% last year, or under 50% with last year near zero or negative — unless the
-  note states a specific reason the figure misleads. Property developers (land buying) and lenders are judged on their
+  shows), not one year. A buy needs at least half of profit arriving as cash. Under 25% over five years and still under
+  25% last year, or under 50% with last year near zero or negative, makes it not a buy — unless the note states a
+  specific reason the figure misleads. Property developers (land buying) and lenders are judged on their
   own measures. Tell capex-driven negative free cash (building plants) from working-capital drain (stock, receivables).
   Never rank a company first on price while its profit is not arriving as cash.
 - The latest earnings call wins over older statements; older ones only as dated history.
@@ -192,8 +187,8 @@ Then mark the entry done: add `"handled": "<YYYY-MM-DD>: <one line: what you fou
    you took before editing (section 1): those are not caused by this run and never block the push. Name them at the
    top of the log entry and still push to master. Only a problem your own edits added, and that you cannot fix, sends
    the run to a branch.
-3. Append a short entry to `ops/weekly-log.md`: the date, each entry handled (company — what changed), and any call
-   changed (old → new, one-line reason). Plain English; the owner reads this.
+3. Append a short entry to `ops/weekly-log.md`: the date, each entry handled (company — what changed), and any
+   verdict that changed (one-line reason). Plain English; the owner reads this.
 4. Commit per note ("<Sector>: <what changed>"), plus one commit for needs-attention.json and the log; end every
    commit message with the line `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
 5. Push to `master` (the site publishes itself, unless the newest commit's message contains `[hold]`: the run's final

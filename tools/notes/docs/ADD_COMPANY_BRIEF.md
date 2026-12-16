@@ -35,17 +35,17 @@ rating rationale, and material news. Numbers from Screener (raw page), never the
 ## 3. Tab 1 (`R/lib/sector-overviews/<note>.ts`)
 **Skip this step unless Manish asks for it (7 Nov 2026): new and moved companies get the Tab 2 card, card data,
 management, capacity, projects and checkpoints, but are not written into the note's main page.** Without Tab 1, put
-`myGrowth`, the call and the price-check reasoning in the Tab 2 card instead, and skip the Tab 1 checks in step 5.
+`myGrowth` and the price-check reasoning in the Tab 2 card instead, and skip the Tab 1 checks in step 5.
 Read the whole note first. Then integrate each company as if it had always been there:
 - `myGrowth` (my base-case earnings growth, a judgement from the research; null for loss-makers) and a `verdicts` entry
-  (what / view / watch; `rank` placed in order own → follow → wait → pass → avoid, renumbering others; `stance` consistent:
-  COMPOUNDER only for own, AVOID only for avoid; `segment` = one of the note's segment constants, or add one if needed).
-  House rule: "own" only when the live label is Fits. Label: needed = (P/E × 0.1726)^0.1 − 1 with the P/E from your
-  valuation input; Fits if myGrowth − needed ≥ −2, Full if ≥ −6, else Stretched.
+  (what / view / watch; `rank` placed by how good the case is, renumbering others; `stance` = what kind of business it is;
+  `segment` = one of the note's segment constants, or add one if needed). There are no own / follow / wait / pass /
+  avoid calls any more (removed 16 Dec 2026): never write one. Price check: needed = (P/E × 0.1726)^0.1 − 1 with the
+  P/E from your valuation input; Fits if myGrowth − needed ≥ −2, Full if ≥ −6, else Stretched.
 - Moat grid row; every section-2 metric series the note has (use the printed metric arrays; add cellNotes where a
   figure is distorted); section-6 growth-estimate table and "Guidance, capex and track record" table rows (Q4-call
   promises vs Q1 delivery); section 3–8 text where the company belongs (a paragraph in the right points, not a clause);
-  section 8 valuation points; section 1 recommendation paragraph; the closing line (bold call); sources (only URLs you
+  section 8 valuation points; section 1 paragraph; the closing line; sources (only URLs you
   actually opened). Update any typed counts ("twelve companies") consistently.
 - Price-dependent figures in prose use LIVE placeholders (see S/LIVE_TEXT_BRIEF.md): `{need:KEY|n}`, `{label:KEY|fits}`,
   `{pe:KEY|x}`, `{mcap:KEY|₹xcr}`, counts `{count:fits|three}` — KEY = the exact valuation-inputs key. Never hard-code
@@ -54,7 +54,7 @@ Read the whole note first. Then integrate each company as if it had always been 
 
 ## 4. Tab 2 (`R/lib/sector-overviews/<note>-businesses.ts`)
 Add one `BusinessProfile` per company following `S/CARD_SPEC.md` exactly (charts: `<ChartsVar>['<exact name>']`),
-in the note's rank order, with the verdict line matching your call (`**Verdict: <call>.**`). Without a Tab 1 entry,
+in the note's rank order, with the verdict line as `**Verdict:** <short reason>` (no own / follow / wait / pass / avoid label). Without a Tab 1 entry,
 set the card's `segment` to the note's group it belongs in (copy one of the `segment` values used in the note's
 `verdicts` exactly, or give a new short group name if none fits): the sector page's charts place the company by it,
 and its figures appear there from the next morning's chart run. If the intro's
@@ -65,5 +65,5 @@ and its figures appear there from the next morning's chart run. If the intro's
 unmatched / uncovered / not-in-closing, bold balanced — the new companies must no longer be "uncovered");
 `npx tsx check-live-tokens.tmp.ts "<Sector name>"` (0 problems). Delete your temp files.
 
-Report in under 200 words per company: code used, call | rank | stance | myGrowth | needed | label, the 2–3 key facts
-behind the call, stored-data errors found, and any existing statement in the note you had to change.
+Report in under 200 words per company: code used, rank | stance | myGrowth | needed | label, the 2–3 key facts
+behind the verdict, stored-data errors found, and any existing statement in the note you had to change.

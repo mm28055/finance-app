@@ -54,7 +54,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Kajaria Ceramics',
-        inShort: ["**India's largest tile maker**, with 82.7 million sq m of capacity in five states, plus Kerovit bathware and tile adhesives, sold through about 1,800 dealers.", "**Good:** cost cuts lifted the margin (company EBITDA) from 12.8% to 17.8% in FY26, its kilns burn cheaper fuel than Morbi's, and it held about ₹793cr of net cash in June 2026 even after a ₹297cr buyback. **Bad:** most of its growth (revenue +24% in Q2 FY27 on 10% more volume) is price after the Morbi gas shock, the new lines now cost about ₹520cr against ₹375cr planned, and a ₹20cr fraud hit its bathware subsidiary.", "**Verdict: follow.** The best-run business in the group, but the price needs more growth than I expect."],
+        inShort: ["**India's largest tile maker**, with 82.7 million sq m of capacity in five states, plus Kerovit bathware and tile adhesives, sold through about 1,800 dealers.", "**Good:** cost cuts lifted the margin (company EBITDA) from 12.8% to 17.8% in FY26, its kilns burn cheaper fuel than Morbi's, and it held about ₹793cr of net cash in June 2026 even after a ₹297cr buyback. **Bad:** most of its growth (revenue +24% in Q2 FY27 on 10% more volume) is price after the Morbi gas shock, the new lines now cost about ₹520cr against ₹375cr planned, and a ₹20cr fraud hit its bathware subsidiary.", "**Verdict:** The best-run business in the group, but the price needs more growth than I expect."],
         tagline: "India's biggest ceramic and vitrified tile maker, with its own plants in Rajasthan, Gujarat, Uttar Pradesh, Andhra Pradesh and Telangana, a bathware brand (Kerovit) and a tile-adhesive business.",
         revenue: '₹4,830cr (FY26, consolidated)',
         products: [
@@ -82,7 +82,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Stylam Industrie',
-        inShort: ["**An export-led maker of decorative and compact laminates**, the hard plastic-and-paper sheets that face furniture, worktops and walls, selling 74% abroad to 80+ countries.", "**Good:** 19–21% margins for five straight quarters, a 27% return on capital, and a plant that adds 61% to capacity, paid from its own cash. **Watch:** the plant started on 22 September 2026 after four missed dates, domestic sales have been flat for four years, and Japan's Aica Kogyo now owns 40%.", "**Verdict: follow.** An excellent franchise, but the price needs more growth than I expect."],
+        inShort: ["**An export-led maker of decorative and compact laminates**, the hard plastic-and-paper sheets that face furniture, worktops and walls, selling 74% abroad to 80+ countries.", "**Good:** 19–21% margins for five straight quarters, a 27% return on capital, and a plant that adds 61% to capacity, paid from its own cash. **Watch:** the plant started on 22 September 2026 after four missed dates, domestic sales have been flat for four years, and Japan's Aica Kogyo now owns 40%.", "**Verdict:** An excellent franchise, but the price needs more growth than I expect."],
         tagline: "A Panchkula (Haryana) maker of high-pressure laminates, compact laminates, exterior cladding and solid surfaces, mostly for export, now 40% owned by Japan's Aica Kogyo.",
         revenue: '₹1,129cr (FY26, consolidated)',
         products: [
@@ -109,7 +109,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Cera Sanitaryware',
-        inShort: ["**A Gujarat maker of sanitaryware and faucets**, with bought-in tiles and new Senator (luxury) and Polipluz (entry) brands, selling through 272 dealer-owned galleries.", "**Good:** ₹943cr of cash and investments, a light capital base, and Q1 FY27 volumes up 10% in sanitaryware and 18% in faucets. **Bad:** the Q1 margin fell to 10%, the FY27 margin guide was cut within a quarter, and FY26 profit fell 17%.", "**Verdict: follow.** A strong brand and balance sheet, but the price needs more growth than I expect."],
+        inShort: ["**A Gujarat maker of sanitaryware and faucets**, with bought-in tiles and new Senator (luxury) and Polipluz (entry) brands, selling through 272 dealer-owned galleries.", "**Good:** ₹943cr of cash and investments, a light capital base, and Q1 FY27 volumes up 10% in sanitaryware and 18% in faucets. **Bad:** the Q1 margin fell to 10%, the FY27 margin guide was cut within a quarter, and FY26 profit fell 17%.", "**Verdict:** A strong brand and balance sheet, but the price needs more growth than I expect."],
         tagline: "A bathroom-products company: WCs, basins and brass faucets made at Kadi in Gujarat or bought in, plus outsourced tiles and wellness products.",
         revenue: '₹2,050cr (FY26, standalone)',
         products: [
@@ -137,7 +137,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Somany Ceramics',
-        inShort: ["**India's second-largest branded tile maker**, with about 80 million sq m of tiles a year from its own plants, joint ventures and outsourcers, plus sanitaryware, faucets and tile adhesives.", "**Good:** the margin rose from 8.0% to 11.6% in a year as its own plants filled and joint-venture losses ended, and net debt is down to about ₹107cr. **Bad:** tile volume grew only 3% in Q1 FY27, two-thirds of what it sells is made by partners, and the ownership of its new ₹220cr plant is unclear.", "**Verdict: wait.** Better margins, but the same volume problem, and the price needs more growth than I expect."],
+        inShort: ["**India's second-largest branded tile maker**, with about 80 million sq m of tiles a year from its own plants, joint ventures and outsourcers, plus sanitaryware, faucets and tile adhesives.", "**Good:** the margin rose from 8.0% to 11.6% in a year as its own plants filled and joint-venture losses ended, and net debt is down to about ₹107cr. **Bad:** tile volume grew only 3% in Q1 FY27, two-thirds of what it sells is made by partners, and the ownership of its new ₹220cr plant is unclear.", "**Verdict:** Better margins, but the same volume problem, and the price needs more growth than I expect."],
         tagline: "A tile brand that makes about a third of its tiles itself and buys the rest from joint ventures and Morbi outsourcers, with a growing bathware and construction-chemicals range.",
         revenue: '₹2,790cr (FY26, consolidated)',
         products: [
@@ -165,7 +165,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Century Plyboards(I)',
-        inShort: ["**India's leading plywood brand** (Club Prime, Architect), also making MDF, particle board and laminates, with a Kolkata container-freight and port business.", "**Good:** plywood earned a 16.9% margin in Q1 FY27 with volume up 29%, and it aims to lift its market share from about 10% to 15%. **Bad:** MDF earned only 7.0% after a price rise was rolled back, debt is ₹1,644cr (about ₹600cr in foreign currency), and profit is still below FY23's.", "**Verdict: wait.** The best plywood franchise, but the price assumes an MDF recovery that has not yet come."],
+        inShort: ["**India's leading plywood brand** (Club Prime, Architect), also making MDF, particle board and laminates, with a Kolkata container-freight and port business.", "**Good:** plywood earned a 16.9% margin in Q1 FY27 with volume up 29%, and it aims to lift its market share from about 10% to 15%. **Bad:** MDF earned only 7.0% after a price rise was rolled back, debt is ₹1,644cr (about ₹600cr in foreign currency), and profit is still below FY23's.", "**Verdict:** The best plywood franchise, but the price assumes an MDF recovery that has not yet come."],
         tagline: "A wood-panel company: branded plywood and veneers, MDF, particle board and laminates for furniture and interiors, plus a small logistics arm in Kolkata.",
         revenue: '₹5,397cr (FY26, consolidated)',
         products: [
@@ -193,7 +193,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Greenply Industries',
-        inShort: ["**India's second-largest branded plywood maker** (Green Club, Ecotec), now building a large MDF business at Vadodara, with a furniture-hardware joint venture with Samet of Turkey.", "**Good:** MDF earned a 17.3% margin in Q1 FY27 and volumes are on track (plywood +14%, MDF +25%). **Bad:** plywood earned only 8.4%, the CEO left, the income-tax department searched its offices, and debt is heading to ₹710–730cr for a second MDF line.", "**Verdict: wait.** MDF is working; plywood and governance are not yet, and the price needs more growth than I expect."],
+        inShort: ["**India's second-largest branded plywood maker** (Green Club, Ecotec), now building a large MDF business at Vadodara, with a furniture-hardware joint venture with Samet of Turkey.", "**Good:** MDF earned a 17.3% margin in Q1 FY27 and volumes are on track (plywood +14%, MDF +25%). **Bad:** plywood earned only 8.4%, the CEO left, the income-tax department searched its offices, and debt is heading to ₹710–730cr for a second MDF line.", "**Verdict:** MDF is working; plywood and governance are not yet, and the price needs more growth than I expect."],
         tagline: "A plywood and MDF company: branded plywood from four plants plus bought-in ply, an MDF plant in Gujarat, and new doors, flooring and furniture-hardware lines.",
         revenue: '₹2,739cr (FY26, consolidated)',
         products: [
@@ -219,7 +219,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Orient Bell',
-        inShort: ["**A small, debt-free tile maker** with three plants outside Morbi and two Morbi associates (42.4 million sq m in all), selling through 381 boutiques and 3,000+ dealers.", "**Good:** Q1 FY27 volume rose 23%, its plants ran at 73% against 60% a year ago, and it holds ₹47.7cr of net cash. **Bad:** revenue was flat for four years before this, return on capital was only 6% in FY26, key managers were paid about ₹8.4cr against a ₹12cr profit, and the price rises behind Q1 may not last: management has made no cuts yet but says it will follow the market if gas falls.", "**Verdict: wait.** A real recovery, partly lifted by the Morbi shock, and the price needs more growth than I expect."],
+        inShort: ["**A small, debt-free tile maker** with three plants outside Morbi and two Morbi associates (42.4 million sq m in all), selling through 381 boutiques and 3,000+ dealers.", "**Good:** Q1 FY27 volume rose 23%, its plants ran at 73% against 60% a year ago, and it holds ₹47.7cr of net cash. **Bad:** revenue was flat for four years before this, return on capital was only 6% in FY26, key managers were paid about ₹8.4cr against a ₹12cr profit, and the price rises behind Q1 may not last: management has made no cuts yet but says it will follow the market if gas falls.", "**Verdict:** A real recovery, partly lifted by the Morbi shock, and the price needs more growth than I expect."],
         tagline: "A branded ceramic and vitrified tile maker with plants in Uttar Pradesh, Karnataka and Gujarat, plus two associate plants at Morbi.",
         revenue: '₹691cr (FY26, consolidated)',
         products: [
@@ -246,7 +246,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Greenlam Industries',
-        inShort: ["**India's largest laminate maker and exporter**, selling in 120+ countries, now also making plywood, veneers, floors, doors and chipboard in Andhra Pradesh.", "**Good:** the ₹875cr chipboard plant turned profitable a year early, free cash flow turned positive (₹204cr in FY26) and CARE raised its outlook to Stable. **Bad:** trailing profit is only ₹93cr on ₹3,169cr of revenue, net debt is ₹934cr, laminate volume fell 6% in Q1, and ₹63cr of new tax disputes in its subsidiaries are unexplained after an income-tax search.", "**Verdict: wait.** Past the worst, but the price assumes a full recovery."],
+        inShort: ["**India's largest laminate maker and exporter**, selling in 120+ countries, now also making plywood, veneers, floors, doors and chipboard in Andhra Pradesh.", "**Good:** the ₹875cr chipboard plant turned profitable a year early, free cash flow turned positive (₹204cr in FY26) and CARE raised its outlook to Stable. **Bad:** trailing profit is only ₹93cr on ₹3,169cr of revenue, net debt is ₹934cr, laminate volume fell 6% in Q1, and ₹63cr of new tax disputes in its subsidiaries are unexplained after an income-tax search.", "**Verdict:** Past the worst, but the price assumes a full recovery."],
         tagline: "A laminate company with a big export arm, that has spent heavily to add plywood, veneers, engineered floors, doors and chipboard (particle board).",
         revenue: '₹3,046cr (FY26, consolidated)',
         products: [
@@ -273,7 +273,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Rushil Decor',
-        inShort: ["**A Gujarat-based maker of MDF boards and VIR laminates**, with 3.3 lakh cubic metres of MDF in Karnataka and Andhra Pradesh and a new large-format ‘Jumbo’ laminate line.", "**Good:** laminate sales rose 65% in Q1 FY27, the Jumbo line earns about 20% at low use, and debt is falling ₹50cr+ a year with almost no capex. **Bad:** MDF use fell from 83% to 66% in one quarter as resin rose and Gulf exports stopped, and interest cover of about 2.3 times sits near its rating trigger.", "**Verdict: pass.** Sub-scale and indebted in an oversupplied MDF market."],
+        inShort: ["**A Gujarat-based maker of MDF boards and VIR laminates**, with 3.3 lakh cubic metres of MDF in Karnataka and Andhra Pradesh and a new large-format ‘Jumbo’ laminate line.", "**Good:** laminate sales rose 65% in Q1 FY27, the Jumbo line earns about 20% at low use, and debt is falling ₹50cr+ a year with almost no capex. **Bad:** MDF use fell from 83% to 66% in one quarter as resin rose and Gulf exports stopped, and interest cover of about 2.3 times sits near its rating trigger.", "**Verdict:** Sub-scale and indebted in an oversupplied MDF market."],
         tagline: "A mid-sized MDF and laminate maker, with MDF plants near timber in southern India and laminate plants in Gujarat, historically exporting a third of its output.",
         revenue: '₹862cr (FY26, consolidated)',
         products: [
@@ -300,7 +300,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Greenpanel Inds.',
-        inShort: ["**India's largest MDF maker**, with 8.9 lakh cubic metres of capacity in Uttarakhand and Andhra Pradesh, plus a small plywood arm.", "**Good:** the margin recovered from a loss in Q1 FY26 to 8–10%, and net debt is down to ₹141cr. **Bad:** its plants run at 51%, a 15% price rise was rolled back within three months, it lost the top domestic volume spot to Century, exports are nil, unhedged euro loans cost ₹49cr in FY26, and the family group faces an income-tax search.", "**Verdict: pass.** Big plants, half used, in a price war."],
+        inShort: ["**India's largest MDF maker**, with 8.9 lakh cubic metres of capacity in Uttarakhand and Andhra Pradesh, plus a small plywood arm.", "**Good:** the margin recovered from a loss in Q1 FY26 to 8–10%, and net debt is down to ₹141cr. **Bad:** its plants run at 51%, a 15% price rise was rolled back within three months, it lost the top domestic volume spot to Century, exports are nil, unhedged euro loans cost ₹49cr in FY26, and the family group faces an income-tax search.", "**Verdict:** Big plants, half used, in a price war."],
         tagline: "A wood-panel maker that is almost all MDF (91% of sales), sold through dealers across India and, until the West Asia war, exported to the Middle East.",
         revenue: '₹1,539cr (FY26, standalone)',
         products: [
@@ -326,7 +326,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Hindware Home Innov.',
-        inShort: ["**A Somany-group company with Hindware bathware** (sanitaryware, faucets, tiles), **Truflo plastic pipes** and kitchen appliances, being split into two listed companies.", "**Good:** bathware grew 14% in Q1 FY27 at about a 12% margin, and consumer appliances turned profitable at the operating level. **Bad:** pipes earn about 3%, net bank debt is about ₹669cr, CARE cut its rating to BBB+, a subsidiary carries a going-concern warning, and it loses money after tax.", "**Verdict: pass.** A decent bathware business inside an indebted group."],
+        inShort: ["**A Somany-group company with Hindware bathware** (sanitaryware, faucets, tiles), **Truflo plastic pipes** and kitchen appliances, being split into two listed companies.", "**Good:** bathware grew 14% in Q1 FY27 at about a 12% margin, and consumer appliances turned profitable at the operating level. **Bad:** pipes earn about 3%, net bank debt is about ₹669cr, CARE cut its rating to BBB+, a subsidiary carries a going-concern warning, and it loses money after tax.", "**Verdict:** A decent bathware business inside an indebted group."],
         tagline: "A bathroom, pipes and kitchen-appliance group: Hindware sanitaryware and faucets, Truflo PVC pipes, and chimneys, hobs and water heaters.",
         revenue: '₹2,510cr (FY26, consolidated)',
         products: [
@@ -356,7 +356,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**Designs and sells decorative wall panels and laminates** under the Euro Pratik and Gloirio brands, without owning a factory: 36–44 contract makers in India, South Korea, China and elsewhere produce its designs, and about 200 distributors sell them.",
             "**Good:** a fast-fashion design model (about 1,000 new designs a year) that earned a 34% operating margin in FY26 with almost no plant, and no net debt. **Bad:** the parent company's own sales fell 4% in FY26. Growth now comes from buying lower-margin dealers and retailers: the margin fell to 26% in Q1 FY27, stock takes 255 days to sell, and over three years only about ₹85cr of ₹294cr operating profit came back as cash.",
-            "**Verdict: wait.** A clever, asset-light brand, but growth is being bought and profit is not turning into cash; wait for a year of positive free cash with the margin holding."
+            "**Verdict:** A clever, asset-light brand, but growth is being bought and profit is not turning into cash; wait for a year of positive free cash with the margin holding."
         ],
         "tagline": "A Mumbai brand founded by the Singhvi brothers that designs decorative wall panels and laminates, has them made by contract manufacturers, and sells them through about 200 distributors.",
         "revenue": "₹334cr (FY26, consolidated)",
@@ -467,7 +467,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**A Morbi, Gujarat tile maker** selling mainly glazed vitrified tiles under the Varmora brand through about 286 franchise showrooms and 2,000 multi-brand dealers, plus exports to over 100 countries and some bathware.",
             "**Good:** Q2 FY27 was strong (revenue up 9%, operating margin 16%), and the IPO money should make it close to debt-free. **Watch:** returns are low (return on equity about 7–8%), power and gas eat about 22% of sales and the Middle East conflict shut plants in April 2026, profit growth is helped by a change in depreciation method, and Carlyle still owns a large stake it may sell.",
-            "**Verdict: pass.** A mid-sized, low-return Morbi tile maker whose earnings depend on gas prices, at about 34 times earnings, a richer price than Somany or Orient Bell for weaker returns."
+            "**Verdict:** A mid-sized, low-return Morbi tile maker whose earnings depend on gas prices, at about 34 times earnings, a richer price than Somany or Orient Bell for weaker returns."
         ],
         "tagline": "A Morbi-based maker of vitrified and ceramic tiles and bathware, founded in 2003 by the Varmora family and backed by Carlyle; listed in September 2026.",
         "revenue": "₹1,512cr (FY26, consolidated)",

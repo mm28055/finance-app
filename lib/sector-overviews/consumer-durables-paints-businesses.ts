@@ -56,7 +56,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Indigo Paints',
-        inShort: ["**A fast-growing house-paint challenger** with about 2.5% of the Indian market, selling emulsions, enamels, primers, putty and cement paint through about 19,400 dealers, plus niche paints it created itself.", "**Good:** Q1 FY27 revenue grew 19.7% with double-digit volume growth in every category, its gross margin has beaten the listed peers for 13 straight quarters, and the Jodhpur plant is done. **Watch:** management plans to give up to 2–2.5 points of gross margin on trade schemes to buy share, and a ₹19.26cr GST demand sits on its IPO expenses.", "**Verdict: follow.** The best economics in the group, but the price needs more growth than I expect."],
+        inShort: ["**A fast-growing house-paint challenger** with about 2.5% of the Indian market, selling emulsions, enamels, primers, putty and cement paint through about 19,400 dealers, plus niche paints it created itself.", "**Good:** Q1 FY27 revenue grew 19.7% with double-digit volume growth in every category, its gross margin has beaten the listed peers for 13 straight quarters, and the Jodhpur plant is done. **Watch:** management plans to give up to 2–2.5 points of gross margin on trade schemes to buy share, and a ₹19.26cr GST demand sits on its IPO expenses.", "**Verdict:** The best economics in the group, but the price needs more growth than I expect."],
         tagline: "A Pune-based house-paint maker growing from a small base, known for self-created niche products such as floor, tile and metallic paints, with a waterproofing subsidiary.",
         revenue: '₹1,405cr (FY26, consolidated)',
         products: [
@@ -88,7 +88,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Kansai Nerolac',
-        inShort: ["**India's leader in car and powder coatings and its third-largest house-paint maker**, 75% owned by Kansai Paint of Japan and selling under the Nerolac brand.", "**Good:** more than ₹2,500cr of cash and liquid investments, a AAA rating, and in Q1 FY27 its best quarter in two years (revenue +9.8%, margin 13.8%). **Bad:** house-paint volume grew in low single digits against the leader's 9%, and car-makers pay price rises one to two quarters late.", "**Verdict: follow.** A sound, cash-rich franchise, but the price needs more growth than I expect."],
+        inShort: ["**India's leader in car and powder coatings and its third-largest house-paint maker**, 75% owned by Kansai Paint of Japan and selling under the Nerolac brand.", "**Good:** more than ₹2,500cr of cash and liquid investments, a AAA rating, and in Q1 FY27 its best quarter in two years (revenue +9.8%, margin 13.8%). **Bad:** house-paint volume grew in low single digits against the leader's 9%, and car-makers pay price rises one to two quarters late.", "**Verdict:** A sound, cash-rich franchise, but the price needs more growth than I expect."],
         tagline: "A Japanese-owned paint maker selling Nerolac house paints and factory coatings to car, two-wheeler, tractor, appliance and infrastructure makers.",
         revenue: '₹8,052cr (FY26, consolidated)',
         products: [
@@ -119,7 +119,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Akzo Nobel',
-        inShort: ["**JSW Dulux, the former Akzo Nobel India** (the dashboard still lists it as Akzo Nobel): Dulux house paints, Sadolin wood care and industrial coatings, 61.2% owned by JSW Paints since December 2025.", "**Good:** volume grew 25% in Q1 FY27 as JSW widened distribution and cut Dulux's old price premium, and it has spare plants to grow into. **Bad:** the margin fell to 11.9% from about 16% two years ago, FY26 operating cash was only ₹93cr, and a whistle-blower complaint was under investigation at the year-end audit.", "**Verdict: wait.** Wait for the margin to return to the promised 13–15% and for the terms of any merger with JSW Paints."],
+        inShort: ["**JSW Dulux, the former Akzo Nobel India** (the dashboard still lists it as Akzo Nobel): Dulux house paints, Sadolin wood care and industrial coatings, 61.2% owned by JSW Paints since December 2025.", "**Good:** volume grew 25% in Q1 FY27 as JSW widened distribution and cut Dulux's old price premium, and it has spare plants to grow into. **Bad:** the margin fell to 11.9% from about 16% two years ago, FY26 operating cash was only ₹93cr, and a whistle-blower complaint was under investigation at the year-end audit.", "**Verdict:** Wait for the margin to return to the promised 13–15% and for the terms of any merger with JSW Paints."],
         tagline: "India's fourth-largest paint maker and owner of the Dulux brand in India, now run alongside its unlisted sister company JSW Paints.",
         revenue: '₹3,599cr (FY26, consolidated)',
         products: [
@@ -152,7 +152,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Sirca Paints',
-        inShort: ["**A premium wood-finish specialist**: polyurethane (PU) and acrylic coatings for furniture, doors and kitchens under a licence from Sirca of Italy, plus the cheaper Wembley and Welcome brands.", "**Good:** about 15% of the premium wood-finish segment, 18–21% margins and little plant needed. **Bad:** FY26's 32% growth was largely bought, working capital ties up about 193 days, and Q1 FY27 grew 13.8% against a promised 25–30% with no call held.", "**Verdict: pass.** Stay away until growth is back above 20% and debtors are falling."],
+        inShort: ["**A premium wood-finish specialist**: polyurethane (PU) and acrylic coatings for furniture, doors and kitchens under a licence from Sirca of Italy, plus the cheaper Wembley and Welcome brands.", "**Good:** about 15% of the premium wood-finish segment, 18–21% margins and little plant needed. **Bad:** FY26's 32% growth was largely bought, working capital ties up about 193 days, and Q1 FY27 grew 13.8% against a promised 25–30% with no call held.", "**Verdict:** Stay away until growth is back above 20% and debtors are falling."],
         tagline: "A wood-coatings maker selling Italian-licensed premium finishes on architect specification, mostly in North India, plus two mass-market brands it bought in FY25.",
         revenue: '₹492cr (FY26, consolidated)',
         products: [

@@ -58,7 +58,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Time Technoplast',
-        inShort: ["**A big maker of plastic industrial packaging** (drums, jerry cans and bulk containers) in India and 10 other countries, also making composite gas cylinders and plastic pipes.", "**Good:** steady 13–15% margins as costs are passed on monthly, record Q2 FY27 profit (+27%), composite products heading for ₹800–900cr this year, and a small net cash position at September. **Watch:** working capital is still high (free cash flow was negative in FY26), other firms audit about half the group, and composites are only a quarter of sales.", "**Verdict: own.** The price asks for less growth than I expect."],
+        inShort: ["**A big maker of plastic industrial packaging** (drums, jerry cans and bulk containers) in India and 10 other countries, also making composite gas cylinders and plastic pipes.", "**Good:** steady 13–15% margins as costs are passed on monthly, record Q2 FY27 profit (+27%), composite products heading for ₹800–900cr this year, and a small net cash position at September. **Watch:** working capital is still high (free cash flow was negative in FY26), other firms audit about half the group, and composites are only a quarter of sales.", "**Verdict:** The price asks for less growth than I expect."],
         tagline: "A maker of polymer industrial packaging and composite gas cylinders, with plants in India and 10 other countries.",
         revenue: '₹6,105cr (FY26, consolidated)',
         products: [
@@ -86,7 +86,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Garware Hi-Tech',
-        inShort: ["**Garware Hi-Tech Films makes specialty polyester films**: heat-blocking window films for cars and buildings, clear paint-protection film for cars, and industrial films. Most of it is exported.", "**Good:** record quarters in Q1 and Q2 FY27 (Q2 revenue +22%, operating profit +42%) from a richer product mix, a margin guide raised to 27% ±2, ₹933cr of cash and no debt. **Watch:** the US is about 45% of sales (its extra tariff has fallen from 50% to 10%) and its largest US paint-protection customer has talked of making its own film, promoter pay takes about 12% of profit, shipping delays from the Middle East war, and whether new lines sell at the same margins.", "**Verdict: follow.** A strong business, but the price needs a little more growth than I expect."],
+        inShort: ["**Garware Hi-Tech Films makes specialty polyester films**: heat-blocking window films for cars and buildings, clear paint-protection film for cars, and industrial films. Most of it is exported.", "**Good:** record quarters in Q1 and Q2 FY27 (Q2 revenue +22%, operating profit +42%) from a richer product mix, a margin guide raised to 27% ±2, ₹933cr of cash and no debt. **Watch:** the US is about 45% of sales (its extra tariff has fallen from 50% to 10%) and its largest US paint-protection customer has talked of making its own film, promoter pay takes about 12% of profit, shipping delays from the Middle East war, and whether new lines sell at the same margins.", "**Verdict:** A strong business, but the price needs a little more growth than I expect."],
         tagline: "India's leading maker of specialty polyester films, making its own polyester chips and turning them into window films, paint-protection film and industrial films.",
         revenue: '₹2,120cr (FY26, consolidated)',
         products: [
@@ -113,7 +113,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Shaily Engg. Plastic',
-        inShort: ["**A precision plastic-parts maker turning into a medical-device maker**: it now makes injector pens for diabetes and weight-loss drugs, alongside home-furnishing parts for Western retailers.", "**Good:** healthcare sales up 78% in Q2 FY27 to 55% of revenue, a record quarter (revenue +24%, margin about 30%), and the pen target of 36 million is set to be beaten. **Watch:** Dr Reddy's, the customer linked to its biggest pen order, paused semaglutide supply in July; a promoter-group member sold her whole 2.27% stake in June; the second new pen line was only starting qualification in late October; the home-products business is shrinking; and cheaper Chinese copies are coming.", "**Verdict: follow.** The growth is real, but the price already assumes a lot of it."],
+        inShort: ["**A precision plastic-parts maker turning into a medical-device maker**: it now makes injector pens for diabetes and weight-loss drugs, alongside home-furnishing parts for Western retailers.", "**Good:** healthcare sales up 78% in Q2 FY27 to 55% of revenue, a record quarter (revenue +24%, margin about 30%), and the pen target of 36 million is set to be beaten. **Watch:** Dr Reddy's, the customer linked to its biggest pen order, paused semaglutide supply in July; a promoter-group member sold her whole 2.27% stake in June; the second new pen line was only starting qualification in late October; the home-products business is shrinking; and cheaper Chinese copies are coming.", "**Verdict:** The growth is real, but the price already assumes a lot of it."],
         tagline: "A contract maker of precision injection-moulded plastic parts, now mainly drug-delivery pens for generic diabetes and weight-loss drugs.",
         revenue: '₹991cr (FY26, consolidated)',
         products: [
@@ -139,7 +139,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Finolex Inds',
-        inShort: ["**India's only large PVC-pipe maker that also makes its own PVC resin**, selling mostly farm-irrigation pipes through dealers.", "**Good:** its own resin plant cushions margins, and it holds ₹2,636cr of cash. **Bad:** volumes fell 27% in Q1 FY27, it is losing market share to rivals, still leans heavily on farm demand, and turned only 28% of FY26 operating profit into cash as it stockpiled raw material.", "**Verdict: wait.** Cheap on its cash, but it needs to show volumes and market share recovering."],
+        inShort: ["**India's only large PVC-pipe maker that also makes its own PVC resin**, selling mostly farm-irrigation pipes through dealers.", "**Good:** its own resin plant cushions margins, and it holds ₹2,636cr of cash. **Bad:** volumes fell 27% in Q1 FY27, it is losing market share to rivals, still leans heavily on farm demand, and turned only 28% of FY26 operating profit into cash as it stockpiled raw material.", "**Verdict:** Cheap on its cash, but it needs to show volumes and market share recovering."],
         tagline: "A PVC-pipe and fittings maker that produces its own PVC resin at Ratnagiri, Maharashtra, and sells mainly to farmers.",
         revenue: '₹4,113cr (FY26, consolidated)',
         products: [
@@ -165,7 +165,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Prince Pipes',
-        inShort: ["**One of India's top six plastic-pipe makers**, selling PVC, CPVC and other pipes for plumbing, drainage and farms through dealers.", "**Good:** the margin rose to 13% in Q1 FY27 on a better mix and new plants are built. **Bad:** volumes fell 7%, stock rose to 100 days, and the bathware business still loses money.", "**Verdict: wait.** Promising, and after a small fall the price is on the edge of fitting (the check reads {label:Prince Pipes|fits} on 28 September), but it needs to show steady volume growth first."],
+        inShort: ["**One of India's top six plastic-pipe makers**, selling PVC, CPVC and other pipes for plumbing, drainage and farms through dealers.", "**Good:** the margin rose to 13% in Q1 FY27 on a better mix and new plants are built. **Bad:** volumes fell 7%, stock rose to 100 days, and the bathware business still loses money.", "**Verdict:** Promising, and after a small fall the price is on the edge of fitting (the check reads {label:Prince Pipes|fits} on 28 September), but it needs to show steady volume growth first."],
         tagline: "A maker of plastic pipes and fittings for plumbing, drainage and agriculture, with a small bathware business.",
         revenue: '₹2,598cr (FY26, standalone)',
         products: [
@@ -192,7 +192,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Apollo Pipes',
-        inShort: ["**A mid-sized maker of plastic pipes, fittings and water tanks** from North India, expanding east, west and into window profiles.", "**Good:** new plants are built and debt is low. **Bad:** it made a loss over the last year, as stock losses on falling PVC prices and start-up costs wiped out profit, and Q1 FY27 revenue of ₹295cr fell about 26% short of the ₹400cr-plus it promised in May.", "**Verdict: avoid.** A missed promise, a new tiles venture and repeated warrants while the core business earns about 1%."],
+        inShort: ["**A mid-sized maker of plastic pipes, fittings and water tanks** from North India, expanding east, west and into window profiles.", "**Good:** new plants are built and debt is low. **Bad:** it made a loss over the last year, as stock losses on falling PVC prices and start-up costs wiped out profit, and Q1 FY27 revenue of ₹295cr fell about 26% short of the ₹400cr-plus it promised in May.", "**Verdict:** A missed promise, a new tiles venture and repeated warrants while the core business earns about 1%."],
         tagline: "A plastic-pipe maker (CPVC, UPVC and HDPE pipes, fittings and tanks), with Kisan Mouldings as a subsidiary in western India.",
         revenue: '₹887cr (FY26, standalone)',
         products: [

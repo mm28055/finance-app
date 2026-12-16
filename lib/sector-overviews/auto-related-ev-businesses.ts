@@ -84,7 +84,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Fiem Industries',
-        inShort: ["**A top-two maker of two-wheeler lamps**, mirrors and plastic parts, selling mostly to TVS and Honda from nine plants.", "**Good:** Q2 FY27 was its best quarter (revenue +31%, margin 14.1%), the margin has held at 13–15% for 12 quarters, return on capital is 29% and it has no rated debt. **Bad:** TVS and Honda are about 59% of sales, it is not on some Honda models moving to LED next year, the four-wheeler target was cut ten weeks after it was given, LED lamps have been stuck at 61–64% of lighting for eight quarters, and over five years it turned only about 53% of operating profit into operating cash, the lowest in the group.", "**Verdict: own.** The price asks only for the steady two-wheeler growth it already delivers; I want cash conversion to recover in FY27."],
+        inShort: ["**A top-two maker of two-wheeler lamps**, mirrors and plastic parts, selling mostly to TVS and Honda from nine plants.", "**Good:** Q2 FY27 was its best quarter (revenue +31%, margin 14.1%), the margin has held at 13–15% for 12 quarters, return on capital is 29% and it has no rated debt. **Bad:** TVS and Honda are about 59% of sales, it is not on some Honda models moving to LED next year, the four-wheeler target was cut ten weeks after it was given, LED lamps have been stuck at 61–64% of lighting for eight quarters, and over five years it turned only about 53% of operating profit into operating cash, the lowest in the group.", "**Verdict:** The price asks only for the steady two-wheeler growth it already delivers; I want cash conversion to recover in FY27."],
         tagline: "A two-wheeler lamp and mirror maker, supplying LED and conventional lamps, mirrors and plastic parts to Indian bike and scooter makers.",
         revenue: '₹2,816cr (FY26, consolidated)',
         products: [
@@ -112,7 +112,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Lumax Industries',
-        inShort: ["**India's leading car-lamp maker** and a large two-wheeler lamp supplier, 37.5% owned by Stanley Electric of Japan.", "**Good:** the order book is ₹2,580cr, about 80–88% LED, revenue grew 33% in both Q1 and Q2 FY27, and the FY27 revenue guide was raised to 25% plus. **Bad:** the margin fell to 9.2% in Q1 and 8.2% in Q2 against a promised 10%-plus, on dearer electronics recovered from carmakers only with a lag, FY27 capex has doubled after FY26's ran well over plan, free cash was negative in three of the last five years, and the royalty to Stanley was about a third of FY26 profit.", "**Verdict: follow.** The price fits my growth estimate if the margin gets back above 10% with debt flat; I want to see that first."],
+        inShort: ["**India's leading car-lamp maker** and a large two-wheeler lamp supplier, 37.5% owned by Stanley Electric of Japan.", "**Good:** the order book is ₹2,580cr, about 80–88% LED, revenue grew 33% in both Q1 and Q2 FY27, and the FY27 revenue guide was raised to 25% plus. **Bad:** the margin fell to 9.2% in Q1 and 8.2% in Q2 against a promised 10%-plus, on dearer electronics recovered from carmakers only with a lag, FY27 capex has doubled after FY26's ran well over plan, free cash was negative in three of the last five years, and the royalty to Stanley was about a third of FY26 profit.", "**Verdict:** The price fits my growth estimate if the margin gets back above 10% with debt flat; I want to see that first."],
         tagline: "A car and two-wheeler lamp maker working on Stanley Electric technology, which also sells the model-specific moulds for each new launch.",
         revenue: '₹4,184cr (FY26, consolidated)',
         products: [
@@ -140,7 +140,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Pricol',
-        inShort: ["**India's largest two-wheeler instrument-cluster maker**, also making pumps, brakes and switches and, since 2025, plastic parts bought from the TVS group.", "**Good:** two-wheeler sales grew 28% against the industry's 23%, and it delivered the ₹4,000cr of revenue it promised in 2022. **Bad:** the margin fell to 11.4% and management caps it at 12.5–13%; it is building five plants while splitting off the cluster business, free cash turned negative in FY26, and its auditor resigned in 2025.", "**Verdict: follow.** I want to see the Q2 margin recovery management promises from price indexation, and I would not own it until the auditor's exit is explained."],
+        inShort: ["**India's largest two-wheeler instrument-cluster maker**, also making pumps, brakes and switches and, since 2025, plastic parts bought from the TVS group.", "**Good:** two-wheeler sales grew 28% against the industry's 23%, and it delivered the ₹4,000cr of revenue it promised in 2022. **Bad:** the margin fell to 11.4% and management caps it at 12.5–13%; it is building five plants while splitting off the cluster business, free cash turned negative in FY26, and its auditor resigned in 2025.", "**Verdict:** I want to see the Q2 margin recovery management promises from price indexation, and I would not own it until the auditor's exit is explained."],
         tagline: "Instrument clusters, telematics, pumps and moulded plastics for two-wheeler, truck and tractor makers.",
         revenue: '₹4,041cr (FY26, consolidated)',
         products: [
@@ -166,7 +166,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Minda Corp',
-        inShort: ["**The Spark Minda group's flagship**, making wiring harnesses, locks and keys, instrument clusters and die-cast parts, with 49% of EV-electronics maker Flash Electronics.", "**Good:** ₹12,500cr of lifetime orders won in five quarters and about 24% organic growth in Q1 FY27. **Bad:** the company's own net debt is about ₹1,165–1,369cr, interest doubled in FY26, Q1 profit included a ₹106cr one-off gain, ₹500cr of new bonds are coming, and 27% of sales go to truck makers just as truck volumes are expected to fall.", "**Verdict: wait.** Good orders, but more debt than the dashboard shows and a price that needs more growth than I expect."],
+        inShort: ["**The Spark Minda group's flagship**, making wiring harnesses, locks and keys, instrument clusters and die-cast parts, with 49% of EV-electronics maker Flash Electronics.", "**Good:** ₹12,500cr of lifetime orders won in five quarters and about 24% organic growth in Q1 FY27. **Bad:** the company's own net debt is about ₹1,165–1,369cr, interest doubled in FY26, Q1 profit included a ₹106cr one-off gain, ₹500cr of new bonds are coming, and 27% of sales go to truck makers just as truck volumes are expected to fall.", "**Verdict:** Good orders, but more debt than the dashboard shows and a price that needs more growth than I expect."],
         tagline: "A multi-product parts maker for two-wheeler, truck and car makers: harnesses, clusters, vehicle locks and die-castings, plus EV electronics through Flash.",
         revenue: '₹6,185cr (FY26, consolidated)',
         products: [
@@ -195,7 +195,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Varroc Engineering',
-        inShort: ["**A two-wheeler parts maker** of body panels, lamps, engine parts, electronics and electric-drive parts, mostly for Bajaj, with loss-making units in Romania and Italy.", "**Good:** revenue up 30% in Q1 FY27, electric models now 16% of revenue, and ₹3,609cr a year of won business still to start. **Bad:** the margin fell to 8.5%, Bajaj is 44% of revenue, the Romanian and Italian units still lose money, the FY26 audit opinion is qualified (and the Q1 FY27 review again), and a US$66M arbitration claim has no provision.", "**Verdict: wait.** Profits and the audit need to catch up with the growth before the price makes sense."],
+        inShort: ["**A two-wheeler parts maker** of body panels, lamps, engine parts, electronics and electric-drive parts, mostly for Bajaj, with loss-making units in Romania and Italy.", "**Good:** revenue up 30% in Q1 FY27, electric models now 16% of revenue, and ₹3,609cr a year of won business still to start. **Bad:** the margin fell to 8.5%, Bajaj is 44% of revenue, the Romanian and Italian units still lose money, the FY26 audit opinion is qualified (and the Q1 FY27 review again), and a US$66M arbitration claim has no provision.", "**Verdict:** Profits and the audit need to catch up with the growth before the price makes sense."],
         tagline: "Plastic body parts, lamps, engine parts, EV motors and controllers and electronics, mainly for Indian two- and three-wheeler makers.",
         revenue: '₹8,890cr (FY26, consolidated)',
         products: [
@@ -224,7 +224,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Motherson Sumi Wirin',
-        inShort: ["**India's largest wiring-harness maker** (Motherson Sumi Wiring India), jointly controlled by the Motherson group and Japan's Sumitomo Wiring Systems.", "**Good:** revenue up 37% in Q1 FY27 against 17% for the car industry on the company's measure (SIAM car wholesales +25.9%), a 39% return on capital and a 62% payout. **Bad:** operating profit has been flat for three years, the margin was 7.6% in Q1 before recovering to 9.2% in Q2 FY27 (revenue +47%), copper and wage rises are recovered only with a lag, and about 70% of materials come from its promoter groups.", "**Verdict: wait.** Excellent returns, but profit per rupee of sales keeps shrinking and the price needs more growth than I expect."],
+        inShort: ["**India's largest wiring-harness maker** (Motherson Sumi Wiring India), jointly controlled by the Motherson group and Japan's Sumitomo Wiring Systems.", "**Good:** revenue up 37% in Q1 FY27 against 17% for the car industry on the company's measure (SIAM car wholesales +25.9%), a 39% return on capital and a 62% payout. **Bad:** operating profit has been flat for three years, the margin was 7.6% in Q1 before recovering to 9.2% in Q2 FY27 (revenue +47%), copper and wage rises are recovered only with a lag, and about 70% of materials come from its promoter groups.", "**Verdict:** Excellent returns, but profit per rupee of sales keeps shrinking and the price needs more growth than I expect."],
         tagline: "Wiring harnesses, the copper nervous system of a vehicle, for almost every Indian car, two-wheeler, truck and tractor maker.",
         revenue: '₹11,478cr (FY26, standalone; it has no subsidiaries)',
         products: [
@@ -250,7 +250,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Sona BLW Precision',
-        inShort: ["**Makes differential gears, EV traction and suspension motors, radars and railway equipment** for global and Indian vehicle makers, with a ₹24,000cr order book.", "**Good:** electric revenue more than doubled in Q1 FY27 and rose 129% in Q2, the order book is ₹25,100cr (about 5 times FY26 revenue), free cash was a record in Q2, and Denso will pay it royalties. **Bad:** the margin has slid from 28% in FY24 to 23% and did not recover in Q2 as promised, 49% of its two- and three-wheeler motor business is being sold to Denso, the cash cycle stretched to 121 days with the railway business, and a family dispute surrounds the trusts behind its promoter.", "**Verdict: wait.** Real technology and orders, but the price leaves no room for the falling margin or the profit shared with Denso."],
+        inShort: ["**Makes differential gears, EV traction and suspension motors, radars and railway equipment** for global and Indian vehicle makers, with a ₹24,000cr order book.", "**Good:** electric revenue more than doubled in Q1 FY27 and rose 129% in Q2, the order book is ₹25,100cr (about 5 times FY26 revenue), free cash was a record in Q2, and Denso will pay it royalties. **Bad:** the margin has slid from 28% in FY24 to 23% and did not recover in Q2 as promised, 49% of its two- and three-wheeler motor business is being sold to Denso, the cash cycle stretched to 121 days with the railway business, and a family dispute surrounds the trusts behind its promoter.", "**Verdict:** Real technology and orders, but the price leaves no room for the falling margin or the profit shared with Denso."],
         tagline: "A precision-forged gear and electric-motor maker for global car and EV makers, now also making radars and railway equipment.",
         revenue: '₹4,449cr (FY26, consolidated)',
         products: [
@@ -279,7 +279,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Sedemac Mechatronics',
-        inShort: ["**Designs and makes the electronic brains of two- and three-wheeler engines and motors**, led by patented sensorless starter-generator controllers; listed in March 2026.", "**Good:** revenue up 43% in Q1 FY27, a margin of about 20% and little debt; it supplied over 80% of India's FY26 growth in starter-generators. **Bad:** one customer is 77% of revenue, ₹40.9cr of development cost was capitalised, free cash has been negative over five years, GST officials searched it in September and pre-IPO investors are selling.", "**Verdict: wait.** The best technology here, but a one-customer business at a price that needs more growth than I expect."],
+        inShort: ["**Designs and makes the electronic brains of two- and three-wheeler engines and motors**, led by patented sensorless starter-generator controllers; listed in March 2026.", "**Good:** revenue up 43% in Q1 FY27, a margin of about 20% and little debt; it supplied over 80% of India's FY26 growth in starter-generators. **Bad:** one customer is 77% of revenue, ₹40.9cr of development cost was capitalised, free cash has been negative over five years, GST officials searched it in September and pre-IPO investors are selling.", "**Verdict:** The best technology here, but a one-customer business at a price that needs more growth than I expect."],
         tagline: "Electronic control units for two- and three-wheeler engines, electric motors and generator sets, designed in-house in Pune.",
         revenue: '₹1,058cr (FY26, standalone; it has no subsidiaries)',
         products: [
@@ -307,7 +307,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Dhoot Transmission',
-        inShort: ["**India's largest two- and three-wheeler wiring-harness maker**, also making EV battery packs, controllers, sensors and chargers; controlled by Bain Capital and founder Rahul Dhoot, listed in August 2026.", "**Good:** Q1 FY27 revenue up 50%, EV revenue up 79%, and the IPO turned debt into about ₹1,000cr of net cash. **Bad:** the margin has slipped every year to 15%, Bajaj and TVS are half of revenue, it has produced almost no free cash in five years, it pays Bain's advisers ₹12cr a year plus about ₹48cr on listing, and the shares above the promoter are pledged.", "**Verdict: pass.** A strong franchise, but the price runs well ahead of its falling margin and governance record."],
+        inShort: ["**India's largest two- and three-wheeler wiring-harness maker**, also making EV battery packs, controllers, sensors and chargers; controlled by Bain Capital and founder Rahul Dhoot, listed in August 2026.", "**Good:** Q1 FY27 revenue up 50%, EV revenue up 79%, and the IPO turned debt into about ₹1,000cr of net cash. **Bad:** the margin has slipped every year to 15%, Bajaj and TVS are half of revenue, it has produced almost no free cash in five years, it pays Bain's advisers ₹12cr a year plus about ₹48cr on listing, and the shares above the promoter are pledged.", "**Verdict:** A strong franchise, but the price runs well ahead of its falling margin and governance record."],
         tagline: "Wiring harnesses and EV electricals (battery packs, controllers, chargers, switches and sensors) for two- and three-wheeler makers.",
         revenue: '₹4,525cr (FY26, consolidated)',
         products: [
@@ -335,7 +335,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Divgi Torqtransfer',
-        inShort: ["**Designs and makes transfer cases**, the gearboxes that drive all four wheels of 4x4 SUVs and pickups, plus EV transmissions and precision parts exported to global suppliers.", "**Good:** debt-free with ₹293cr of net cash, a 62–64% gross margin on its own designs, and Q1 FY27 revenue nearly doubled. **Bad:** the jump rests on a one-off Indonesian pickup order, EV revenue fell 20% as a new transmission slipped, the EV plant runs at only 25–30%, and automatic transmissions moved a year later.", "**Verdict: pass.** FY27 is an exceptional year, and the price already assumes the slipping EV and automatic programmes arrive."],
+        inShort: ["**Designs and makes transfer cases**, the gearboxes that drive all four wheels of 4x4 SUVs and pickups, plus EV transmissions and precision parts exported to global suppliers.", "**Good:** debt-free with ₹293cr of net cash, a 62–64% gross margin on its own designs, and Q1 FY27 revenue nearly doubled. **Bad:** the jump rests on a one-off Indonesian pickup order, EV revenue fell 20% as a new transmission slipped, the EV plant runs at only 25–30%, and automatic transmissions moved a year later.", "**Verdict:** FY27 is an exceptional year, and the price already assumes the slipping EV and automatic programmes arrive."],
         tagline: "A drivetrain engineering company: 4x4 transfer cases, EV gearboxes, manual-gearbox parts and export components, on its own designs.",
         revenue: '₹353cr (FY26, standalone)',
         products: [

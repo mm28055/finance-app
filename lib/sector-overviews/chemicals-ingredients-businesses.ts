@@ -55,7 +55,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Galaxy Surfactants',
-        inShort: ["**India's largest maker of surfactants and specialty care ingredients**, the cleansing and foaming agents in shampoos, soaps and body washes, sold to global and regional FMCG firms in 95+ countries.", "**Good:** four decades with global brands, cost-plus pricing, net cash of ₹514cr and a record Q1 FY27. **Bad:** the record is a war windfall, filed profit fell from ₹301cr (FY24) to ₹267cr (FY26), and a ₹445.7cr Mexico guarantee sits off the balance sheet.", "**Verdict: follow.** A quality franchise, but on normal earnings the price asks for more than the ~10% growth I expect."],
+        inShort: ["**India's largest maker of surfactants and specialty care ingredients**, the cleansing and foaming agents in shampoos, soaps and body washes, sold to global and regional FMCG firms in 95+ countries.", "**Good:** four decades with global brands, cost-plus pricing, net cash of ₹514cr and a record Q1 FY27. **Bad:** the record is a war windfall, filed profit fell from ₹301cr (FY24) to ₹267cr (FY26), and a ₹445.7cr Mexico guarantee sits off the balance sheet.", "**Verdict:** A quality franchise, but on normal earnings the price asks for more than the ~10% growth I expect."],
         tagline: "A Navi Mumbai maker of oleochemical surfactants and specialty personal-care ingredients, with plants in India, Egypt and the US.",
         revenue: '₹5,245cr (FY26, consolidated)',
         products: [
@@ -83,7 +83,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Rossari Biotech',
-        inShort: ["**A formulator of surfactants, textile chemicals and animal-nutrition products**, with 4,250+ products sold to thousands of Indian and export customers.", "**Good:** record Q2 FY27 revenue of ₹698cr (+19%), margin back up to 12.5% from 11.6%, net debt down to ₹221cr on ₹131cr of H1 cash flow, exports 31% of the quarter's revenue, and no customer above 2% of sales. **Bad:** the core margin is still below last year's on freight, it missed its own guide twice before, borrowings doubled in FY26, free cash was negative three years running before this half, and the consumer arm only broke even.", "**Verdict: follow.** The price fits the ~11% growth I expect, but only if margins stop falling."],
+        inShort: ["**A formulator of surfactants, textile chemicals and animal-nutrition products**, with 4,250+ products sold to thousands of Indian and export customers.", "**Good:** record Q2 FY27 revenue of ₹698cr (+19%), margin back up to 12.5% from 11.6%, net debt down to ₹221cr on ₹131cr of H1 cash flow, exports 31% of the quarter's revenue, and no customer above 2% of sales. **Bad:** the core margin is still below last year's on freight, it missed its own guide twice before, borrowings doubled in FY26, free cash was negative three years running before this half, and the consumer arm only broke even.", "**Verdict:** The price fits the ~11% growth I expect, but only if margins stop falling."],
         tagline: "A Mumbai-based specialty-chemicals formulator and ethoxylate maker, which also owns Unitop and Tristar and a small consumer-products arm.",
         revenue: '₹2,396cr (FY26, consolidated)',
         products: [
@@ -111,7 +111,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Chembond Chemicals',
-        inShort: ["**An asset-light industrial water-treatment business**, running chemical programmes and on-site teams for fertiliser, refinery and chemical plants, with smaller construction-chemical, distribution and hygiene arms.", "**Good:** debt-free, a 24% return on capital, no customer above 5–6% of revenue, and Q1 FY27 revenue up 32%. **Bad:** FY26 operating cash was only ₹8cr against ₹35cr of profit, debtor days were 128, and ₹26cr of goods came from a supplier the promoter family influences.", "**Verdict: wait.** Operating cash was −₹46cr against ₹135cr of profit over FY22–FY26, and only ₹8cr against ₹35cr in FY26 (23%); the two years since the demerger turned ₹18cr of ₹66cr of profit into cash. The price fits the ~12% growth I expect, but it returns to follow only when a full year's operating cash covers most of its profit and receivables grow slower than sales."],
+        inShort: ["**An asset-light industrial water-treatment business**, running chemical programmes and on-site teams for fertiliser, refinery and chemical plants, with smaller construction-chemical, distribution and hygiene arms.", "**Good:** debt-free, a 24% return on capital, no customer above 5–6% of revenue, and Q1 FY27 revenue up 32%. **Bad:** FY26 operating cash was only ₹8cr against ₹35cr of profit, debtor days were 128, and ₹26cr of goods came from a supplier the promoter family influences.", "**Verdict:** Operating cash was −₹46cr against ₹135cr of profit over FY22–FY26, and only ₹8cr against ₹35cr in FY26 (23%); the two years since the demerger turned ₹18cr of ₹66cr of profit into cash. The price fits the ~12% growth I expect, but I'd look again only when a full year's operating cash covers most of its profit and receivables grow slower than sales."],
         tagline: "The water-treatment, construction-chemical and distribution business demerged from the old Chembond on 1 April 2024 and listed in 2025.",
         revenue: '₹326cr (FY26, consolidated)',
         products: [
@@ -133,12 +133,12 @@ const profiles: BusinessProfile[] = [
         competitors: [{ name: 'Ecolab (Nalco), Solenis, Veolia', note: 'Global water-treatment majors with bigger technology budgets; strongest at large multinational sites.' }, { name: 'Ion Exchange, Thermax', note: 'Indian water companies that also sell equipment and plants.' }, { name: 'Dorf Ketal (owns Vasu Chemicals)', note: 'Indian specialty rival in refinery and process chemicals.' }],
         position: "**A leading Indian supplier in fertiliser-plant water treatment** (about 60–65% share, management's claim) in a ₹1,500–1,600cr cooling-water niche growing 7–8% a year.",
         money: "Debt-free, with **₹66cr of net cash** (Screener); the company says about ₹65cr of cash and investments. No new plant is planned, and FY26 capex of about ₹21cr was mostly re-tagging assets after the demerger and an office renovation. No equity raised. Promoters hold **68.0%**, edging up from 67.65% in June 2025.",
-        watch: ["Operating cash above 70% of profit in FY27 (the test for moving back to follow).", "Margin back to 15% as April price rises flow through.", "Receivables growing slower than sales, and the related-party purchases."],
+        watch: ["Operating cash above 70% of profit in FY27 (the test for looking again).", "Margin back to 15% as April price rises flow through.", "Receivables growing slower than sales, and the related-party purchases."],
         charts: chemicalsCharts['Chembond Chemicals'],
     },
     {
         company: 'Privi Speciality Che',
-        inShort: ["**One of only four companies worldwide turning crude sulphate turpentine**, a paper-mill by-product, into pine-based aroma chemicals for Givaudan, IFF, Symrise and big FMCG firms; about two-thirds is exported.", "**Good:** margin up from 12% (FY23) to 25% (FY26), a 22% return on capital, ₹550cr of operating cash in FY26 and a 15–20% raw-material cost edge. **Bad:** promoters cut their stake from 74.05% to 60.60% in 2025, a promoter-owned firm is being merged in, and Phase 1 of the expansion slipped a quarter.", "**Verdict: wait.** The best business in the group, but the price assumes its plan arrives on time."],
+        inShort: ["**One of only four companies worldwide turning crude sulphate turpentine**, a paper-mill by-product, into pine-based aroma chemicals for Givaudan, IFF, Symrise and big FMCG firms; about two-thirds is exported.", "**Good:** margin up from 12% (FY23) to 25% (FY26), a 22% return on capital, ₹550cr of operating cash in FY26 and a 15–20% raw-material cost edge. **Bad:** promoters cut their stake from 74.05% to 60.60% in 2025, a promoter-owned firm is being merged in, and Phase 1 of the expansion slipped a quarter.", "**Verdict:** The best business in the group, but the price assumes its plan arrives on time."],
         tagline: "A Navi Mumbai maker of pine-based and other aroma chemicals, with a joint venture that makes molecules only for Givaudan.",
         revenue: '₹2,564cr (FY26, consolidated)',
         products: [
@@ -165,7 +165,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Ellen. Indl. Gas',
-        inShort: ["**Ellenbarrie Industrial Gases makes oxygen, nitrogen and argon** in eastern and southern India, supplied through plants at customers' sites, tankers and cylinders; listed in July 2025.", "**Good:** 15–20-year take-or-pay contracts, 31–38% margins, full legacy plants and ₹285cr of net cash. **Bad:** about two-fifths of pre-tax profit is treasury income that capex will use up, with write-downs on those investments in Q4 and Q1, its East India plant, promised in May for ‘next month’, started only on 25 September, and new merchant plants take 6–7 years to pay back.", "**Verdict: wait.** A sound gas business, but the price asks for far more growth than I expect."],
+        inShort: ["**Ellenbarrie Industrial Gases makes oxygen, nitrogen and argon** in eastern and southern India, supplied through plants at customers' sites, tankers and cylinders; listed in July 2025.", "**Good:** 15–20-year take-or-pay contracts, 31–38% margins, full legacy plants and ₹285cr of net cash. **Bad:** about two-fifths of pre-tax profit is treasury income that capex will use up, with write-downs on those investments in Q4 and Q1, its East India plant, promised in May for ‘next month’, started only on 25 September, and new merchant plants take 6–7 years to pay back.", "**Verdict:** A sound gas business, but the price asks for far more growth than I expect."],
         tagline: "A Kolkata-based industrial-gas company leading in West Bengal, Andhra Pradesh and Telangana, which designs and builds its own air-separation plants.",
         revenue: '₹342cr (FY26, standalone)',
         products: [
@@ -193,7 +193,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Steamhouse India',
-        inShort: ["**Steamhouse runs shared coal and waste-fired boilers inside Gujarat's industrial estates** and sells the steam by pipeline to about 200 chemical, pharma and textile factories, so they need no boiler of their own; listed in September 2026.", "**Good:** ₹1,011 of operating profit a tonne in Q1 FY27 (₹737 a year earlier), monthly coal-price pass-through, five years of operating cash equal to operating profit, and capacity doubling to 705 tonnes an hour by FY29. **Bad:** plants only 41% used, every boiler being built late or over budget, debt of ₹400cr in July before IPO repayment, and dealings with the promoter's Sanjoo companies equal to 74% of FY26 revenue, plus an aircraft chartered from the promoter's US company.", "**Verdict: pass.** A useful utility, but the price already assumes management's 30–35% growth path, and the group dealings must shrink first."],
+        inShort: ["**Steamhouse runs shared coal and waste-fired boilers inside Gujarat's industrial estates** and sells the steam by pipeline to about 200 chemical, pharma and textile factories, so they need no boiler of their own; listed in September 2026.", "**Good:** ₹1,011 of operating profit a tonne in Q1 FY27 (₹737 a year earlier), monthly coal-price pass-through, five years of operating cash equal to operating profit, and capacity doubling to 705 tonnes an hour by FY29. **Bad:** plants only 41% used, every boiler being built late or over budget, debt of ₹400cr in July before IPO repayment, and dealings with the promoter's Sanjoo companies equal to 74% of FY26 revenue, plus an aircraft chartered from the promoter's US company.", "**Verdict:** A useful utility, but the price already assumes management's 30–35% growth path, and the group dealings must shrink first."],
         tagline: "A Surat company that pioneered community boilers in Gujarat in 2014: seven boilers of 345 tonnes of steam an hour and 60km of pipelines at Vapi, Ankleshwar, Sarigam, Nandesari and Panoli.",
         revenue: '₹492cr (FY26, standalone)',
         products: [
@@ -221,7 +221,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'SH Kelkar & Co',
-        inShort: ["**Keva, India's largest home-grown fragrance and flavour house**, compounding the smells in soaps, detergents and personal care and the flavours in food, with plants and creative centres in India, Europe, the UK and the US.", "**Good:** 95% of clients accepted price rises in Q1 FY27, the margin recovered to 13%, and flavours earn about 24%. **Bad:** net debt rose to ₹852cr in June (company figure; ₹953cr on Screener at March, including leases), return on capital is 6%, Q1 profit included a ₹30cr insurance gain, about 50 lakh promoter shares are pledged, and the chairman died in September.", "**Verdict: wait.** A real franchise, but debt must fall before the price makes sense."],
+        inShort: ["**Keva, India's largest home-grown fragrance and flavour house**, compounding the smells in soaps, detergents and personal care and the flavours in food, with plants and creative centres in India, Europe, the UK and the US.", "**Good:** 95% of clients accepted price rises in Q1 FY27, the margin recovered to 13%, and flavours earn about 24%. **Bad:** net debt rose to ₹852cr in June (company figure; ₹953cr on Screener at March, including leases), return on capital is 6%, Q1 profit included a ₹30cr insurance gain, about 50 lakh promoter shares are pledged, and the chairman died in September.", "**Verdict:** A real franchise, but debt must fall before the price makes sense."],
         tagline: "A Mumbai fragrance and flavour company, the largest of Indian origin, selling under the SHK, Cobra, Keva and CFF names.",
         revenue: '₹2,368cr (FY26, consolidated)',
         products: [
@@ -248,7 +248,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Fineotex Chemical',
-        inShort: ["**A textile and cleaning-chemicals maker that has become mainly a US oilfield-chemicals business** after buying 53.33% of CrudeChem, a Texas group, in December 2025; oil and gas is now about 65% of revenue.", "**Good:** CrudeChem went from about $65M to a ~$100M run-rate in six months, Texas capacity doubled for about $7M, and it holds over ₹300cr of cash. **Bad:** group margin fell from the mid-20s to about 16%, textiles are flat, FY26 operating cash was −₹24cr, its auditor did not audit 12 subsidiaries that hold most of the US business, and up to ₹400cr of loans to the subsidiary were sought.", "**Verdict: wait.** Fast growth, but the price needs more than the ~18% a year I expect, and cash and governance are unproven."],
+        inShort: ["**A textile and cleaning-chemicals maker that has become mainly a US oilfield-chemicals business** after buying 53.33% of CrudeChem, a Texas group, in December 2025; oil and gas is now about 65% of revenue.", "**Good:** CrudeChem went from about $65M to a ~$100M run-rate in six months, Texas capacity doubled for about $7M, and it holds over ₹300cr of cash. **Bad:** group margin fell from the mid-20s to about 16%, textiles are flat, FY26 operating cash was −₹24cr, its auditor did not audit 12 subsidiaries that hold most of the US business, and up to ₹400cr of loans to the subsidiary were sought.", "**Verdict:** Fast growth, but the price needs more than the ~18% a year I expect, and cash and governance are unproven."],
         tagline: "A Mumbai specialty-chemicals formulator for textiles and hygiene that now owns a majority of CrudeChem Technologies, a Texas oilfield-chemicals group.",
         revenue: '₹772cr (FY26, consolidated)',
         products: [
@@ -275,7 +275,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'BASF India',
-        inShort: ["**The 73.33%-owned Indian arm of BASF**, selling polyurethanes, performance chemicals, personal-care ingredients and crop protection; about 58% of sales are imported from the group and resold.", "**Good:** debt-free, CRISIL AAA, ₹874cr of cash and a record Q1 FY27. **Bad:** the normal margin is 4–6%, EBITDA has been flat at about ₹650cr for five years, agro (about 39% of operating profit) is demerged from January 2027, and fees to the parent keep rising.", "**Verdict: pass.** Safe, but the windfall fades and the growth stays with the parent."],
+        inShort: ["**The 73.33%-owned Indian arm of BASF**, selling polyurethanes, performance chemicals, personal-care ingredients and crop protection; about 58% of sales are imported from the group and resold.", "**Good:** debt-free, CRISIL AAA, ₹874cr of cash and a record Q1 FY27. **Bad:** the normal margin is 4–6%, EBITDA has been flat at about ₹650cr for five years, agro (about 39% of operating profit) is demerged from January 2027, and fees to the parent keep rising.", "**Verdict:** Safe, but the windfall fades and the growth stays with the parent."],
         tagline: "BASF's listed Indian subsidiary: a manufacturer of polyurethane systems, dispersions and care chemicals, and a large distributor of the group's imported products.",
         revenue: '₹14,944cr (FY26, consolidated)',
         products: [
@@ -303,7 +303,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Premier Explosives',
-        inShort: ["**A maker of missile propellants, rocket motors, chaff and flares and explosives** for DRDO, the armed forces, ISRO and export buyers, plus bulk explosives for coal mines; being taken over by Apollo Micro Systems.", "**Good:** the only domestic supplier of chaff and flares to the Air Force, all the solid propellant for three missile programmes, and a ₹1,393cr order book. **Bad:** Q1 FY27 revenue fell 28% at a 5.7% margin, FY26 profit rested on one-off supplier discounts, four people died in a 2025 blast, and the auditor qualified its internal controls.", "**Verdict: pass.** Valuable licences, but the price rests on Apollo's ₹698 offer, not on earnings."],
+        inShort: ["**A maker of missile propellants, rocket motors, chaff and flares and explosives** for DRDO, the armed forces, ISRO and export buyers, plus bulk explosives for coal mines; being taken over by Apollo Micro Systems.", "**Good:** the only domestic supplier of chaff and flares to the Air Force, all the solid propellant for three missile programmes, and a ₹1,393cr order book. **Bad:** Q1 FY27 revenue fell 28% at a 5.7% margin, FY26 profit rested on one-off supplier discounts, four people died in a 2025 blast, and the auditor qualified its internal controls.", "**Verdict:** Valuable licences, but the price rests on Apollo's ₹698 offer, not on earnings."],
         tagline: "A Hyderabad energetic-materials company, India's first private maker of solid rocket propellant.",
         revenue: '₹388cr (FY26, consolidated)',
         products: [
@@ -330,7 +330,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Oriental Aromatics',
-        inShort: ["**India's first synthetic-camphor maker**, which also sells aroma chemicals to global fragrance houses and compounds fragrances and flavours; a new Mahad subsidiary makes one specialty ingredient.", "**Good:** volume up 22% in Q1 FY27, a 60-year camphor franchise and approvals with Givaudan, IFF and Symrise. **Bad:** profit fell from ₹53cr (FY22) to ₹3cr (FY26), borrowings rose to ₹403cr, the cash cycle is 247 days, ICRA's outlook is Negative, and promoter directors were paid ₹8.5cr, more than group profit.", "**Verdict: pass.** Growing volume but earning almost nothing, and the price is far ahead of any recovery I expect."],
+        inShort: ["**India's first synthetic-camphor maker**, which also sells aroma chemicals to global fragrance houses and compounds fragrances and flavours; a new Mahad subsidiary makes one specialty ingredient.", "**Good:** volume up 22% in Q1 FY27, a 60-year camphor franchise and approvals with Givaudan, IFF and Symrise. **Bad:** profit fell from ₹53cr (FY22) to ₹3cr (FY26), borrowings rose to ₹403cr, the cash cycle is 247 days, ICRA's outlook is Negative, and promoter directors were paid ₹8.5cr, more than group profit.", "**Verdict:** Growing volume but earning almost nothing, and the price is far ahead of any recovery I expect."],
         tagline: "A Mumbai camphor, aroma-chemical and fragrance company with plants at Bareilly, Vadodara, Ambernath and Mahad.",
         revenue: '₹1,031cr (FY26, consolidated)',
         products: [
@@ -357,7 +357,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Refex Industries',
-        inShort: ["**Once a refrigerant-gas refiller, now a fly-ash and coal logistics firm** for 42 coal power stations, with a new wind-turbine assembly business.", "**Good:** ash profit is growing fast in a market created by rules that require all ash to be used, and debt is low. **Bad:** unbilled ash revenue quadrupled to ₹696cr, the promoter pledge rose to 47% for 'personal use', an income-tax search is unresolved, and ₹509cr of guarantees back the wind arm.", "**Verdict: avoid.** Cheap, but I cannot trust the numbers until the cash arrives."],
+        inShort: ["**Once a refrigerant-gas refiller, now a fly-ash and coal logistics firm** for 42 coal power stations, with a new wind-turbine assembly business.", "**Good:** ash profit is growing fast in a market created by rules that require all ash to be used, and debt is low. **Bad:** unbilled ash revenue quadrupled to ₹696cr, the promoter pledge rose to 47% for 'personal use', an income-tax search is unresolved, and ₹509cr of guarantees back the wind arm.", "**Verdict:** Cheap, but I cannot trust the numbers until the cash arrives."],
         tagline: "A Chennai company that trucks fly ash and pond ash from thermal power stations to cement and brick makers, and assembles 5.3 MW wind turbines.",
         revenue: '₹2,277cr (FY26, consolidated)',
         products: [
@@ -388,7 +388,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**Creates and makes fragrances and flavours** in Noida, the scent in soaps, shampoos and detergents and the taste in food products, for Indian consumer-goods companies. Listed on NSE's SME board in 2025.",
             "**Good:** sales grew 41% to ₹152cr in FY26 at a 24% operating margin, there is no debt, and 84% of five years' operating profit turned into cash. **Watch:** the old plant is running at 124% of rated capacity, and a ₹184cr plant (more than its whole FY26 sales) began commercial production only on 30 November 2026, about four months later than guided, with about ₹60cr of new debt; management's own plan has sales doubling in three years while capacity quadruples, so returns on capital will fall for a while.",
-            "**Verdict: wait.** A good small business at a fair 33 times earnings, but I want to see the new plant running and holding the margin before buying."
+            "**Verdict:** A good small business at a fair 33 times earnings, but I want to see the new plant running and holding the margin before buying."
         ],
         "tagline": "A Delhi-NCR fragrance and flavour house founded by perfumer Manoj Arora in the early 1980s, supplying custom scents and tastes to consumer-goods makers.",
         "revenue": "₹152cr (FY26, standalone)",
@@ -460,7 +460,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**Makes mint and clove oils and the chemicals derived from them** (menthol-type products, eugenol) for flavour, fragrance, oral-care and pharma buyers, and is starting a ₹270cr plant at Dahej for newer aroma and specialty chemicals. Listed in 2025.",
             "**Good:** a long-established export business and a new plant whose cooling agents are already approved by the two largest buyers. **Bad:** consolidated sales fell 27% in FY26 and it lost money in three of the last four quarters (−₹7.9cr in Q1 FY27), stock takes about 309 days to sell, and five years of operating profit produced only 17% as cash, with free cash at −₹212cr.",
-            "**Verdict: pass.** Loss-making in three of the last four quarters, stock takes 309 days to sell and free cash over FY22–FY26 was −₹212cr; until it is back in profit with cash following, there is nothing to value."
+            "**Verdict:** Loss-making in three of the last four quarters, stock takes 309 days to sell and free cash over FY22–FY26 was −₹212cr; until it is back in profit with cash following, there is nothing to value."
         ],
         "tagline": "A Mumbai-based maker of essential oils and aroma chemicals, founded in 1997 by Vipul Parekh, moving from mint and clove derivatives into specialty aroma ingredients.",
         "revenue": "₹366cr (FY26, consolidated)",

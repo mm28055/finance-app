@@ -55,7 +55,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Mayur Uniquoters',
-        inShort: ["**India's largest organised maker of PVC synthetic leather**, the coated fabric used for car seats and trims, shoes and furniture, supplying Ford, Stellantis, BMW, Mercedes, Maruti and shoe makers such as Bata and Relaxo.", "**Good:** exports to car makers rose from ₹194cr to ₹290cr in FY26, the operating margin rose from 20% to 24% in two years, and it has ₹358cr of net cash. **Watch:** Q1 FY27 volume grew only about 3%; in Q2 the margin recovered to 28%, but US car exports fell as American car sales slowed (export car-maker sales ₹57cr against a usual ₹75–80cr), the new Jaipur line slipped to Q1 FY28, and a ₹102.7cr polyurethane plant is still losing money.", "**Verdict: own.** The price asks for no more growth than I expect, and the balance sheet is cash-rich."],
+        inShort: ["**India's largest organised maker of PVC synthetic leather**, the coated fabric used for car seats and trims, shoes and furniture, supplying Ford, Stellantis, BMW, Mercedes, Maruti and shoe makers such as Bata and Relaxo.", "**Good:** exports to car makers rose from ₹194cr to ₹290cr in FY26, the operating margin rose from 20% to 24% in two years, and it has ₹358cr of net cash. **Watch:** Q1 FY27 volume grew only about 3%; in Q2 the margin recovered to 28%, but US car exports fell as American car sales slowed (export car-maker sales ₹57cr against a usual ₹75–80cr), the new Jaipur line slipped to Q1 FY28, and a ₹102.7cr polyurethane plant is still losing money.", "**Verdict:** The price asks for no more growth than I expect, and the balance sheet is cash-rich."],
         tagline: "India's largest organised maker of PVC-coated synthetic leather, selling to car makers in India and abroad, to shoe makers and to furniture makers.",
         revenue: '₹967cr (FY26, consolidated)',
         products: [
@@ -82,7 +82,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Jyothy Labs',
-        inShort: ["**A home and personal care company** behind Ujala fabric whitener, Henko and Mr White detergents, Exo dishwash, Maxo mosquito repellents and Margo soap, sold through about 4 million shops.", "**Good:** debt-free with about ₹850cr of cash (company, August; ₹764cr on Screener), a 29% return on capital and strong cash generation. **Bad:** the Q1 FY27 operating margin halved to 8% as crude-linked chemicals and plastics soared, and it lost Pril and Fa, about 7–8% of sales, when Henkel's licences ended on 31 May, after telling investors on 4 May it would invest behind Pril. In Q2 the margin fell further, to 2.5%.", "**Verdict: follow.** Margins have recovered after past crude spikes, but the price already asks for more growth than I expect."],
+        inShort: ["**A home and personal care company** behind Ujala fabric whitener, Henko and Mr White detergents, Exo dishwash, Maxo mosquito repellents and Margo soap, sold through about 4 million shops.", "**Good:** debt-free with about ₹850cr of cash (company, August; ₹764cr on Screener), a 29% return on capital and strong cash generation. **Bad:** the Q1 FY27 operating margin halved to 8% as crude-linked chemicals and plastics soared, and it lost Pril and Fa, about 7–8% of sales, when Henkel's licences ended on 31 May, after telling investors on 4 May it would invest behind Pril. In Q2 the margin fell further, to 2.5%.", "**Verdict:** Margins have recovered after past crude spikes, but the price already asks for more growth than I expect."],
         tagline: "An Indian household-goods company, strongest in fabric whiteners, detergents and dishwash bars, with smaller personal-care and mosquito-repellent businesses.",
         revenue: '₹2,944cr (FY26, standalone)',
         products: [
@@ -110,7 +110,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Bajaj Consumer Care',
-        inShort: ["**The maker of Bajaj Almond Drops**, India's leading light hair oil, plus Bajaj coconut oil, Banjara's herbal hair and skin care, Amla and Nomarks, sold in small packs and sachets through about 45 lakh shops.", "**Good:** after four flat years, revenue grew 21% in FY26 and 28% in H1 FY27 (company), the operating margin rose from 13% to 25% and held there through a costlier Q2, and it has ₹390cr of net cash after a ₹187cr buyback. **Watch:** about 80% of sales come from one brand, the margin is at the top of management's own band, and ₹27cr went to promoter companies ‘against residential flats’ without explanation.", "**Verdict: follow.** A real turnaround at a price that now fits; I would own it once the promoter payments are explained."],
+        inShort: ["**The maker of Bajaj Almond Drops**, India's leading light hair oil, plus Bajaj coconut oil, Banjara's herbal hair and skin care, Amla and Nomarks, sold in small packs and sachets through about 45 lakh shops.", "**Good:** after four flat years, revenue grew 21% in FY26 and 28% in H1 FY27 (company), the operating margin rose from 13% to 25% and held there through a costlier Q2, and it has ₹390cr of net cash after a ₹187cr buyback. **Watch:** about 80% of sales come from one brand, the margin is at the top of management's own band, and ₹27cr went to promoter companies ‘against residential flats’ without explanation.", "**Verdict:** A real turnaround at a price that now fits; I would own it once the promoter payments are explained."],
         tagline: "A mass-market hair-oil company built on one dominant brand, Almond Drops, now adding coconut oil and herbal personal care.",
         revenue: '₹1,165cr (FY26, consolidated)',
         products: [
@@ -138,7 +138,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Honasa Consumer (Mamaearth)',
-        inShort: ["**A house of beauty and personal-care brands** (Mamaearth, The Derma Co, Aqualogica, Dr. Sheth's, BBlunt, Reginald, FIKN) that owns no factories and sells 68% of its goods online.", "**Good:** volume rose 30.5% in Q1 FY27, NielsenIQ shows it gaining share in face cleansers and shampoo, and the clean operating margin has climbed from about 3% in FY25 to about 12%. **Watch:** Q1's 15% margin included a one-time ESOP gain, a nutraceutical deal was cancelled two months after it was announced, and one system ran without an edit log.", "**Verdict: wait.** A real turnaround, but the price assumes its whole five-year plan."],
+        inShort: ["**A house of beauty and personal-care brands** (Mamaearth, The Derma Co, Aqualogica, Dr. Sheth's, BBlunt, Reginald, FIKN) that owns no factories and sells 68% of its goods online.", "**Good:** volume rose 30.5% in Q1 FY27, NielsenIQ shows it gaining share in face cleansers and shampoo, and the clean operating margin has climbed from about 3% in FY25 to about 12%. **Watch:** Q1's 15% margin included a one-time ESOP gain, a nutraceutical deal was cancelled two months after it was announced, and one system ran without an edit log.", "**Verdict:** A real turnaround, but the price assumes its whole five-year plan."],
         tagline: "A beauty and personal-care company that builds brands online, has its products made by contract manufacturers and sells through marketplaces, quick-commerce apps and shops.",
         revenue: '₹2,392cr (FY26, consolidated)',
         products: [
@@ -165,7 +165,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Metro Brands',
-        inShort: ["**India's most profitable footwear retailer**, running 1,041 of its own stores for its brands (Metro, Mochi, Walkway) and for Crocs, Clarks, FitFlop, Fila, Foot Locker and New Era.", "**Good:** a 30% operating margin for five straight years, revenue growth of about 15% a year and no bank debt. **Watch:** profit growth trails revenue (Q1 FY27 −3.6%, Q2 +12%) as wages, marketing and new formats cost more, only 21 stores were added net in H1, and stock reached 273 days.", "**Verdict: wait.** The best retailer here, but the price assumes more profit growth than it is delivering."],
+        inShort: ["**India's most profitable footwear retailer**, running 1,041 of its own stores for its brands (Metro, Mochi, Walkway) and for Crocs, Clarks, FitFlop, Fila, Foot Locker and New Era.", "**Good:** a 30% operating margin for five straight years, revenue growth of about 15% a year and no bank debt. **Watch:** profit growth trails revenue (Q1 FY27 −3.6%, Q2 +12%) as wages, marketing and new formats cost more, only 21 stores were added net in H1, and stock reached 273 days.", "**Verdict:** The best retailer here, but the price assumes more profit growth than it is delivering."],
         tagline: "A premium footwear retailer that runs its own stores for its own brands and for the Indian franchises of global brands.",
         revenue: '₹2,864cr (FY26, consolidated)',
         products: [
@@ -194,7 +194,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Campus Activewear',
-        inShort: ["**India's largest sports and athleisure shoe brand**, selling about 26 million pairs a year at about ₹680 a pair through 31,000 retailers, its own stores and online.", "**Good:** it grew 12% in FY26 against an industry at 7–8%, and kept an 8% price rise while Q1 FY27 volume rose 11.7%. **Watch:** free cash fell to ₹46cr, stock rose to ₹500cr, the CFO resigned in June and the auditor said its FY26 audit trail was not preserved.", "**Verdict: wait.** It is taking share, but the price needs more growth than I expect."],
+        inShort: ["**India's largest sports and athleisure shoe brand**, selling about 26 million pairs a year at about ₹680 a pair through 31,000 retailers, its own stores and online.", "**Good:** it grew 12% in FY26 against an industry at 7–8%, and kept an 8% price rise while Q1 FY27 volume rose 11.7%. **Watch:** free cash fell to ₹46cr, stock rose to ₹500cr, the CFO resigned in June and the auditor said its FY26 audit trail was not preserved.", "**Verdict:** It is taking share, but the price needs more growth than I expect."],
         tagline: "A mass-market sports-shoe brand that assembles all its shoes in its own plants and sells through dealers, marketplaces and its own stores.",
         revenue: '₹1,774cr (FY26, standalone)',
         products: [
@@ -222,7 +222,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Wakefit Innovations',
-        inShort: ["**A direct-to-consumer home brand**: mattresses (about two-thirds of sales), furniture and furnishings, made in its own plants and sold online and through 165 of its own stores; listed in December 2025.", "**Good:** revenue grew 17% in Q1 FY27, FY26 was its first profitable year, and new stores pay back in 10–11 months. **Bad:** its margin after rent was only 7.5% in FY26, trailing profit includes a ₹98cr one-time tax credit, 43% of Q1 pre-tax profit was interest on IPO cash, and it has had three CFOs since 2023.", "**Verdict: wait.** Improving fast, but on underlying profit the price needs more growth than I expect."],
+        inShort: ["**A direct-to-consumer home brand**: mattresses (about two-thirds of sales), furniture and furnishings, made in its own plants and sold online and through 165 of its own stores; listed in December 2025.", "**Good:** revenue grew 17% in Q1 FY27, FY26 was its first profitable year, and new stores pay back in 10–11 months. **Bad:** its margin after rent was only 7.5% in FY26, trailing profit includes a ₹98cr one-time tax credit, 43% of Q1 pre-tax profit was interest on IPO cash, and it has had three CFOs since 2023.", "**Verdict:** Improving fast, but on underlying profit the price needs more growth than I expect."],
         tagline: "An online-born mattress and furniture brand that makes its own foam, mattresses and furniture and now sells almost as much through stores and dealers as online.",
         revenue: '₹1,489cr (FY26, standalone)',
         products: [
@@ -250,7 +250,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Bata India',
-        inShort: ["**India's largest footwear retailer**: Bata, Hush Puppies, Power, North Star and Floatz sold through 2,000+ stores and 17,000 multi-brand outlets; 50.16% owned by the Swiss-based Bata group.", "**Good:** full-price sales rose from 73% to 88%, stock fell 37%, and it made ₹530cr of free cash in FY26 with no bank debt. **Bad:** revenue has been flat for four years, payments to Bata group companies rose to about ₹92cr, and a new chief executive arrives just as a new range reaches shops.", "**Verdict: wait.** A cleaner business that still does not grow; the price needs more growth than I expect."],
+        inShort: ["**India's largest footwear retailer**: Bata, Hush Puppies, Power, North Star and Floatz sold through 2,000+ stores and 17,000 multi-brand outlets; 50.16% owned by the Swiss-based Bata group.", "**Good:** full-price sales rose from 73% to 88%, stock fell 37%, and it made ₹530cr of free cash in FY26 with no bank debt. **Bad:** revenue has been flat for four years, payments to Bata group companies rose to about ₹92cr, and a new chief executive arrives just as a new range reaches shops.", "**Verdict:** A cleaner business that still does not grow; the price needs more growth than I expect."],
         tagline: "India's largest footwear retailer and best-known shoe brand, selling its own and licensed brands through company stores, franchisees, dealers and online.",
         revenue: '₹3,516cr (FY26, consolidated)',
         products: [
@@ -277,7 +277,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Sheela Foam',
-        inShort: ["**India's largest maker of foam and mattresses** (Sleepwell and Kurlon), with foam businesses in Australia and Spain and about 35% of the furniture-rental company Furlenco.", "**Good:** revenue grew 26% in Q1 FY27, operating profit rose 45% and borrowings are being repaid. **Bad:** Indian volume grew only 4–6%, return on capital is 6% on ₹1,612cr of goodwill and brands, and a depreciation change adds about ₹35–40cr a year to pre-tax profit.", "**Verdict: pass.** A sound company at the wrong price."],
+        inShort: ["**India's largest maker of foam and mattresses** (Sleepwell and Kurlon), with foam businesses in Australia and Spain and about 35% of the furniture-rental company Furlenco.", "**Good:** revenue grew 26% in Q1 FY27, operating profit rose 45% and borrowings are being repaid. **Bad:** Indian volume grew only 4–6%, return on capital is 6% on ₹1,612cr of goodwill and brands, and a depreciation change adds about ₹35–40cr a year to pre-tax profit.", "**Verdict:** A sound company at the wrong price."],
         tagline: "India's largest polyurethane-foam and mattress maker, selling Sleepwell and Kurlon mattresses and foam for furniture, cars and industry, with foam plants in Australia and Spain.",
         revenue: '₹3,821cr (FY26, consolidated)',
         products: [
@@ -304,7 +304,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Relaxo Footwears',
-        inShort: ["**India's largest non-leather footwear maker by volume**: Sparx, Flite and Relaxo slippers, sandals and sports shoes, made in its own plants and sold through 70,000+ retailers.", "**Good:** no term debt, about ₹436cr of investments and an AA rating. **Bad:** revenue has been flat since FY22, Q1 FY27 growth came entirely from 15–18% price rises while pairs sold fell 2%, capacity was cut to 9.1 lakh pairs a day, and it held no Q1 call.", "**Verdict: pass.** Cash-rich, but volume keeps falling and the price assumes a turnaround."],
+        inShort: ["**India's largest non-leather footwear maker by volume**: Sparx, Flite and Relaxo slippers, sandals and sports shoes, made in its own plants and sold through 70,000+ retailers.", "**Good:** no term debt, about ₹436cr of investments and an AA rating. **Bad:** revenue has been flat since FY22, Q1 FY27 growth came entirely from 15–18% price rises while pairs sold fell 2%, capacity was cut to 9.1 lakh pairs a day, and it held no Q1 call.", "**Verdict:** Cash-rich, but volume keeps falling and the price assumes a turnaround."],
         tagline: "A mass-market footwear maker selling cheap rubber, EVA and PU slippers, sandals and sports shoes under its own brands, mostly through small shops.",
         revenue: '₹2,702cr (FY26, standalone)',
         products: [

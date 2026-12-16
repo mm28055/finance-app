@@ -5,12 +5,8 @@ import type { CompanyEvent } from '@/lib/events/types';
 import type { QuarterResult } from '@/lib/results/types';
 import { ResultCard } from './ResultCard';
 
-type Row = CompanyEvent & { call?: string; inPortfolio?: boolean; /** The quarter's figures and view, once the results are out. */ result?: QuarterResult };
+type Row = CompanyEvent & { inPortfolio?: boolean; /** The quarter's figures and view, once the results are out. */ result?: QuarterResult };
 
-const CALL_TONE: Record<string, string> = {
-    own: 'bg-emerald-50 text-emerald-700', follow: 'bg-[#EAF2FB] text-[#4A7AAF]', wait: 'bg-gray-100 text-gray-600',
-    pass: 'bg-gray-100 text-gray-400', avoid: 'bg-rose-50 text-rose-500',
-};
 const KIND = {
     results: { label: 'Results', chip: 'bg-[#EAF2FA] text-[#35577A] border-[#C9DCEF]' },
     call: { label: 'Earnings call', chip: 'bg-[#E7F5EC] text-[#1F7A45] border-[#BFE3CC]' },
@@ -37,7 +33,7 @@ export function EventsCalendar({ events, today, initialQuery = '', onCompany }: 
     const shown = events.filter(e =>
         (when === 'upcoming' ? e.date >= today : e.date < today) &&
         (kind === 'any' || e.kind === kind) &&
-        (who === 'any' || (who === 'portfolio' ? e.inPortfolio : who === 'ownfollow' ? e.call === 'own' || e.call === 'follow' : e.call === who)) &&
+        (who === 'any' || !!e.inPortfolio) &&
         (sector === 'any' || e.sector === sector) &&
         (!q || e.company.toLowerCase().includes(q.toLowerCase())));
     const ordered = when === 'upcoming' ? shown : [...shown].reverse();
@@ -60,8 +56,6 @@ export function EventsCalendar({ events, today, initialQuery = '', onCompany }: 
                 <select className={select} value={who} onChange={e => setWho(e.target.value)}>
                     <option value="any">All companies</option>
                     <option value="portfolio">My portfolio</option>
-                    <option value="ownfollow">Own and follow</option>
-                    {['own', 'follow', 'wait', 'pass', 'avoid'].map(c => <option key={c} value={c}>{c[0].toUpperCase() + c.slice(1)}</option>)}
                 </select>
                 <select className={select} value={sector} onChange={e => setSector(e.target.value)}>
                     <option value="any">All sectors</option>
@@ -85,7 +79,6 @@ export function EventsCalendar({ events, today, initialQuery = '', onCompany }: 
                                 {onCompany
                                     ? <button onClick={() => onCompany(e.company)} title="Show this company on the dashboard" className="text-[13px] font-semibold text-gray-800 hover:text-[#4A7AAF] hover:underline">{e.company}</button>
                                     : <span className="text-[13px] font-semibold text-gray-800">{e.company}</span>}
-                                {e.call && <span className={`px-1.5 rounded text-[10px] font-semibold ${CALL_TONE[e.call] || ''}`}>{e.call}</span>}
                                 <span className={`px-1.5 rounded border text-[10px] font-semibold uppercase ${KIND[e.kind].chip}`}>{KIND[e.kind].label}</span>
                                 {e.time && <span className="text-[12px] text-gray-700">{e.time}</span>}
                                 {e.quarter && <span className="text-[11px] text-gray-400">{e.quarter}</span>}

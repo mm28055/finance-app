@@ -28,8 +28,8 @@ const GUIDE: { title: string; items: [string, string][] }[] = [
     {
         title: 'Sunday and Wednesday, 9am',
         items: [
-            ['Claude’s review', 'Goes through everything since the last review: calls, filings, news, results. Updates the notes, the calls (own, follow, wait, pass, avoid) and management; checks and corrects Gemini’s result views.'],
-            ['What we were watching', 'Claude settles the expectations that need judgement (a plant start, an order, a promise), weighs the settled ones in the call, and adds new ones from new calls.'],
+            ['Claude’s review', 'Goes through everything since the last review: calls, filings, news, results. Updates the notes, the expectations and management; checks and corrects Gemini’s result views.'],
+            ['What we were watching', 'Claude settles the expectations that need judgement (a plant start, an order, a promise), weighs the settled ones in the company’s view, and adds new ones from new calls.'],
         ],
     },
     {

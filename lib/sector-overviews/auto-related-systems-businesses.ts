@@ -58,7 +58,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Tenneco Clean Air',
-        inShort: ["**The Indian arm of the global Tenneco group**, making truck and car exhaust systems and Monroe shock absorbers, with 58% of truck exhausts and 55% of car shock absorbers.", "**Good:** a 61% return on capital, ₹519cr of net cash, a ₹12,400cr lifetime order book and a shock-absorber business growing 28%. **Bad:** the margin on value-added revenue fell from 19.6% to 17.9% in Q1 FY27, half of revenue comes from three customers, and the exhaust half has no place in a pure EV.", "**Verdict: follow.** The best business in the group, but the price asks a little more growth than I expect."],
+        inShort: ["**The Indian arm of the global Tenneco group**, making truck and car exhaust systems and Monroe shock absorbers, with 58% of truck exhausts and 55% of car shock absorbers.", "**Good:** a 61% return on capital, ₹519cr of net cash, a ₹12,400cr lifetime order book and a shock-absorber business growing 28%. **Bad:** the margin on value-added revenue fell from 19.6% to 17.9% in Q1 FY27, half of revenue comes from three customers, and the exhaust half has no place in a pure EV.", "**Verdict:** The best business in the group, but the price asks a little more growth than I expect."],
         tagline: "Exhausts, spark plugs, gaskets and bearings, plus Monroe shock absorbers, for India's truck, car and off-highway makers; listed November 2025.",
         revenue: '₹5,404cr (FY26, consolidated)',
         products: [
@@ -85,7 +85,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Sharda Motor',
-        inShort: ["**India's largest maker of car and light-truck exhaust systems**, with about 30% value share, plus a growing business in suspension control arms and links.", "**Good:** a 34% return on capital, about ₹1,000cr of cash and investments, negative working capital and a third of profit paid as dividends. **Bad:** gross profit grew only 8% in FY26 and Q1 FY27, the margin has fallen three years running, it does not supply Maruti, 87% of revenue is exhausts that pure EVs do not need, and 44% comes from trucks just as ICRA expects truck volumes to fall in H2 FY27.", "**Verdict: follow.** Cheap and cash-rich; I want gross profit growing faster as new orders start."],
+        inShort: ["**India's largest maker of car and light-truck exhaust systems**, with about 30% value share, plus a growing business in suspension control arms and links.", "**Good:** a 34% return on capital, about ₹1,000cr of cash and investments, negative working capital and a third of profit paid as dividends. **Bad:** gross profit grew only 8% in FY26 and Q1 FY27, the margin has fallen three years running, it does not supply Maruti, 87% of revenue is exhausts that pure EVs do not need, and 44% comes from trucks just as ICRA expects truck volumes to fall in H2 FY27.", "**Verdict:** Cheap and cash-rich; I want gross profit growing faster as new orders start."],
         tagline: "Exhaust systems for car and truck makers, plus control arms and links, from nine fully integrated Indian plants.",
         revenue: '₹3,397cr (FY26, consolidated)',
         products: [
@@ -112,7 +112,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'NDR Auto Components',
-        inShort: ["**Seat frames and seat trims for about a third of Maruti Suzuki's cars**, sold mostly through Bharat Seats, an associate controlled by the same family, and to Toyota Boshoku.", "**Good:** sales up from ₹114cr in FY21 to ₹823cr in FY26, the margin up from 9% to 11%, no bank debt, and ₹150cr of new plants expected to turn over about four times their cost. **Bad:** 59% of revenue goes to Bharat Seats, the auditor flags an income-tax search, FY26 free cash was −₹36cr and the first cash-flow statement had to be refiled, and a third of the FY30 goal needs an acquisition not yet found.", "**Verdict: follow.** The price fits my growth estimate, but it rests on Maruti and a family customer."],
+        inShort: ["**Seat frames and seat trims for about a third of Maruti Suzuki's cars**, sold mostly through Bharat Seats, an associate controlled by the same family, and to Toyota Boshoku.", "**Good:** sales up from ₹114cr in FY21 to ₹823cr in FY26, the margin up from 9% to 11%, no bank debt, and ₹150cr of new plants expected to turn over about four times their cost. **Bad:** 59% of revenue goes to Bharat Seats, the auditor flags an income-tax search, FY26 free cash was −₹36cr and the first cash-flow statement had to be refiled, and a third of the FY30 goal needs an acquisition not yet found.", "**Verdict:** The price fits my growth estimate, but it rests on Maruti and a family customer."],
         tagline: "A Maruti-focused maker of metal seat frames and seat trims, expanding into seat fabric, latches, sunshades and ambient lighting.",
         revenue: '₹823cr (FY26, consolidated)',
         products: [
@@ -139,7 +139,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'SJS Enterprises',
-        inShort: ["**The ‘look and feel’ parts of vehicles and appliances**: badges, dials, decals, chrome-plated plastics and in-mould decorated parts for Mahindra, Tata, TVS, Bajaj, Maruti and Whirlpool.", "**Good:** a record 31% margin in Q2 FY27 (company) and a raised 29–30% guide, ₹332cr of net cash, profit turned into cash, and a long run of growing faster than the industry. **Bad:** growth slowed to about 1.3 times the industry in Q2 and the FY27 guide was cut to 1.2–1.5 times, trailing profit includes a ₹24.2cr land gain, displays start only in FY28, a regulator is inquiring into an auditor's fraud report at its subsidiary Walter Pack India, and the founders, who own only 20.15%, sold about a point in the June quarter without explanation.", "**Verdict: follow.** A high-margin niche, priced a little ahead of my growth estimate. **5 Nov 2026:** slower growth but a higher margin guide; it stays follow."],
+        inShort: ["**The ‘look and feel’ parts of vehicles and appliances**: badges, dials, decals, chrome-plated plastics and in-mould decorated parts for Mahindra, Tata, TVS, Bajaj, Maruti and Whirlpool.", "**Good:** a record 31% margin in Q2 FY27 (company) and a raised 29–30% guide, ₹332cr of net cash, profit turned into cash, and a long run of growing faster than the industry. **Bad:** growth slowed to about 1.3 times the industry in Q2 and the FY27 guide was cut to 1.2–1.5 times, trailing profit includes a ₹24.2cr land gain, displays start only in FY28, a regulator is inquiring into an auditor's fraud report at its subsidiary Walter Pack India, and the founders, who own only 20.15%, sold about a point in the June quarter without explanation.", "**Verdict:** A high-margin niche, priced a little ahead of my growth estimate. **5 Nov 2026:** slower growth but a higher margin guide; no change to the view."],
         tagline: "India's leading maker of decorative badges, dials, chrome parts and decorated plastics for vehicle and appliance makers, moving into car displays.",
         revenue: '₹955cr (FY26, consolidated)',
         products: [
@@ -167,7 +167,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Lumax Auto Tech',
-        inShort: ["**A multi-product parts maker for Indian car and two-wheeler makers**: plastic interiors (IAC), gear shifters, two-wheeler frames, sensors and telematics through Japanese and Israeli partners, and CNG fuel systems (Greenfuel).", "**Good:** revenue up 34% in FY26 and 35% in Q2 FY27, FY27 growth guidance raised to 20–25%, the margin near 15% (company), an order book of ₹1,879cr and a 21% return on capital. **Bad:** much of the growth was bought, IAC sells over 90% to Mahindra, FY26 profit had a one-off low tax rate, gross debt is about ₹1,000cr (company, March), and a quarter of the 20% growth goal needs acquisitions.", "**Verdict: follow.** Delivering on growth and margin, but the price already assumes more of the same."],
+        inShort: ["**A multi-product parts maker for Indian car and two-wheeler makers**: plastic interiors (IAC), gear shifters, two-wheeler frames, sensors and telematics through Japanese and Israeli partners, and CNG fuel systems (Greenfuel).", "**Good:** revenue up 34% in FY26 and 35% in Q2 FY27, FY27 growth guidance raised to 20–25%, the margin near 15% (company), an order book of ₹1,879cr and a 21% return on capital. **Bad:** much of the growth was bought, IAC sells over 90% to Mahindra, FY26 profit had a one-off low tax rate, gross debt is about ₹1,000cr (company, March), and a quarter of the 20% growth goal needs acquisitions.", "**Verdict:** Delivering on growth and margin, but the price already assumes more of the same."],
         tagline: "A Lumax-group supplier of interiors, gear shifters, frames, electronics and CNG kits, built largely through acquisitions and joint ventures.",
         revenue: '₹4,870cr (FY26, consolidated)',
         products: [
@@ -196,7 +196,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Suprajit Engineering',
-        inShort: ["**The world's largest maker of two-wheeler control cables**, with cable plants in India, Mexico, the US, Hungary, Morocco and China, plus Phoenix lamps and a small sensors and digital-cluster business.", "**Good:** the SCS cable business bought in 2025 turned round, taking global cables from a 5.8% to a 12.6% margin in a year, and the group margin reached 12.0%. **Bad:** Indian profit was flat on 21% more revenue, operating cash covered only 43% of FY26 operating profit while borrowings rose ₹176cr, and a ₹137.4cr GST demand is unprovided.", "**Verdict: wait.** The turnaround worked; I want the cash and the tax case to follow."],
+        inShort: ["**The world's largest maker of two-wheeler control cables**, with cable plants in India, Mexico, the US, Hungary, Morocco and China, plus Phoenix lamps and a small sensors and digital-cluster business.", "**Good:** the SCS cable business bought in 2025 turned round, taking global cables from a 5.8% to a 12.6% margin in a year, and the group margin reached 12.0%. **Bad:** Indian profit was flat on 21% more revenue, operating cash covered only 43% of FY26 operating profit while borrowings rose ₹176cr, and a ₹137.4cr GST demand is unprovided.", "**Verdict:** The turnaround worked; I want the cash and the tax case to follow."],
         tagline: "A global maker of throttle, brake, clutch and seat cables for two-wheelers, cars and off-road vehicles, moving into brake systems, sensors and digital clusters.",
         revenue: '₹3,825cr (FY26, consolidated)',
         products: [
@@ -224,7 +224,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Sandhar Technologies',
-        inShort: ["**Locks, mirrors, aluminium die-castings, sheet-metal parts and excavator cabins**, mostly for two-wheeler makers; the sole supplier of locks and mirrors to Hero, TVS and Honda Cars.", "**Good:** revenue up 27% in Q1 FY27 and Indian two-wheeler sales growing almost three times the industry in FY26. **Bad:** trailing profit includes a ₹34cr land gain, the margin fell to 8.49%, leverage has been above India Ratings' trigger for five years, guarantees rose to ₹624cr, free cash has been negative two years running, and every new-plant turnaround has slipped.", "**Verdict: wait.** Cheap for real reasons; I want the new plants profitable and free cash positive first."],
+        inShort: ["**Locks, mirrors, aluminium die-castings, sheet-metal parts and excavator cabins**, mostly for two-wheeler makers; the sole supplier of locks and mirrors to Hero, TVS and Honda Cars.", "**Good:** revenue up 27% in Q1 FY27 and Indian two-wheeler sales growing almost three times the industry in FY26. **Bad:** trailing profit includes a ₹34cr land gain, the margin fell to 8.49%, leverage has been above India Ratings' trigger for five years, guarantees rose to ₹624cr, free cash has been negative two years running, and every new-plant turnaround has slipped.", "**Verdict:** Cheap for real reasons; I want the new plants profitable and free cash positive first."],
         tagline: "A two-wheeler-heavy maker of locks, mirrors, die-castings, sheet-metal parts and cabins, with 34 Indian plants, four abroad and six joint-venture plants.",
         revenue: '₹4,852cr (FY26, consolidated)',
         products: [
@@ -251,7 +251,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Rane (Madras)',
-        inShort: ["**Steering gears and linkages, brake linings, engine valves and aluminium die-castings** for car, truck and tractor makers, after merging two Rane group companies in 2025.", "**Good:** revenue up 18.8% in Q1 FY27, a record ₹2,040cr of lifetime orders (54% for export), and a ₹370cr purchase of a friction business earning 13–14%. **Bad:** the margin has sat at 8–9% for three years against an 11–12% promise, debt heads to ₹1,100cr, and the castings unit has no impairment headroom left.", "**Verdict: wait.** Good orders; I want the double-digit margin it keeps promising."],
+        inShort: ["**Steering gears and linkages, brake linings, engine valves and aluminium die-castings** for car, truck and tractor makers, after merging two Rane group companies in 2025.", "**Good:** revenue up 18.8% in Q1 FY27, a record ₹2,040cr of lifetime orders (54% for export), and a ₹370cr purchase of a friction business earning 13–14%. **Bad:** the margin has sat at 8–9% for three years against an 11–12% promise, debt heads to ₹1,100cr, and the castings unit has no impairment headroom left.", "**Verdict:** Good orders; I want the double-digit margin it keeps promising."],
         tagline: "The Rane group's main parts maker: steering, friction materials, engine valves and die-castings from 17 plants, one in Mexico.",
         revenue: '₹3,863cr (FY26, consolidated)',
         products: [
@@ -278,7 +278,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Remsons Industries',
-        inShort: ["**India's largest control-cable maker**, with gear shifters, pedal boxes and two-wheeler brake parts, plus small acquired lighting, sensor and rail businesses and plants in India and the UK.", "**Good:** it beat Chinese suppliers to a ₹300cr+ Stellantis contract, and FY26 operating cash was its best in years. **Bad:** the Q1 FY27 margin fell to 8.7%, profit fell 21%, Q1 revenue runs at about ₹480cr a year against ₹520–570cr guided, its Pardi plant was flooded from July to mid-September, the promoter stake fell 2.7 points without explanation, and it has held no call since February.", "**Verdict: wait.** Real export wins; I want delivery and margins to follow. The price fits since 9 Oct 2026, but Q2 has to show the margin recovering after the flood."],
+        inShort: ["**India's largest control-cable maker**, with gear shifters, pedal boxes and two-wheeler brake parts, plus small acquired lighting, sensor and rail businesses and plants in India and the UK.", "**Good:** it beat Chinese suppliers to a ₹300cr+ Stellantis contract, and FY26 operating cash was its best in years. **Bad:** the Q1 FY27 margin fell to 8.7%, profit fell 21%, Q1 revenue runs at about ₹480cr a year against ₹520–570cr guided, its Pardi plant was flooded from July to mid-September, the promoter stake fell 2.7 points without explanation, and it has held no call since February.", "**Verdict:** Real export wins; I want delivery and margins to follow. The price fits since 9 Oct 2026, but Q2 has to show the margin recovering after the flood."],
         tagline: "A small, family-run maker of control cables and pedal boxes for Indian and global vehicle makers, diversifying through small acquisitions.",
         revenue: '₹469cr (FY26, consolidated)',
         products: [
@@ -305,7 +305,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Gabriel India',
-        inShort: ["**The Anand group's flagship**: shock absorbers and struts for two-wheelers, cars, trucks and railways, plus sunroofs, fluids and minority stakes in Dana, Henkel, HL Mando and HL Klemove ventures.", "**Good:** about a third of India's two- and three-wheeler shock absorbers, a first order from Hero MotoCorp, and light working capital. **Bad:** the Q1 FY27 margin fell to 8.7%, car share fell in Q1, growth now comes mainly from stakes bought from the promoter for new shares, and debt rises to ₹1,000–1,200cr.", "**Verdict: pass.** A good core turned into a group holding company, at a price that assumes the plans all work."],
+        inShort: ["**The Anand group's flagship**: shock absorbers and struts for two-wheelers, cars, trucks and railways, plus sunroofs, fluids and minority stakes in Dana, Henkel, HL Mando and HL Klemove ventures.", "**Good:** about a third of India's two- and three-wheeler shock absorbers, a first order from Hero MotoCorp, and light working capital. **Bad:** the Q1 FY27 margin fell to 8.7%, car share fell in Q1, growth now comes mainly from stakes bought from the promoter for new shares, and debt rises to ₹1,000–1,200cr.", "**Verdict:** A good core turned into a group holding company, at a price that assumes the plans all work."],
         tagline: "India's main shock-absorber maker, now becoming the holding company for the Anand group's vehicle-parts ventures.",
         revenue: '₹4,667cr (FY26, consolidated)',
         products: [
@@ -332,7 +332,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Belrise Industries',
-        inShort: ["**Two-wheeler chassis, exhausts, fuel tanks and body parts** for Bajaj, Honda and Hero, growing into car, truck, aerospace and solar-tracker parts, with a steel-trading arm in the UAE.", "**Good:** manufacturing revenue grew 20% in Q1 FY27, debt fell after listing, and new orders from a Japanese two-wheeler maker and a US solar-tracker maker start in Q4 FY27. **Bad:** the margin slipped to 11.5%, car and truck sales grew 18% against the 40–45% it needed, it trades with about 50 promoter-linked companies and guarantees loans for two, and it sold shares at ₹220 seven months after a promoter company sold at ₹153.7.", "**Verdict: pass.** Growing, but the governance questions come before the price."],
+        inShort: ["**Two-wheeler chassis, exhausts, fuel tanks and body parts** for Bajaj, Honda and Hero, growing into car, truck, aerospace and solar-tracker parts, with a steel-trading arm in the UAE.", "**Good:** manufacturing revenue grew 20% in Q1 FY27, debt fell after listing, and new orders from a Japanese two-wheeler maker and a US solar-tracker maker start in Q4 FY27. **Bad:** the margin slipped to 11.5%, car and truck sales grew 18% against the 40–45% it needed, it trades with about 50 promoter-linked companies and guarantees loans for two, and it sold shares at ₹220 seven months after a promoter company sold at ₹153.7.", "**Verdict:** Growing, but the governance questions come before the price."],
         tagline: "A sheet-metal and polymer parts maker for two-wheeler makers, listed in May 2025, expanding into cars, trucks, aerospace and renewables.",
         revenue: '₹9,509cr (FY26, consolidated)',
         products: [
@@ -361,7 +361,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'JTEKT India',
-        inShort: ["**The Indian arm of Japan's JTEKT**: electric and manual steering systems and driveshaft joints, 60% sold to Maruti Suzuki, which is also a shareholder.", "**Good:** near-total steering share on most Maruti and Toyota models, Q1 FY27 sales up 27% on new Maruti models and Brazil exports, and an AA rating backed by the parent. **Bad:** the margin fell to 5.3%, profit fell 43%, free cash was −₹343cr in FY26 after heavy capex as bank debt more than doubled to ₹337cr, and the royalty to the parent equalled 62% of the previous year's profit.", "**Verdict: pass.** Volume without profit, and the parent takes a growing slice."],
+        inShort: ["**The Indian arm of Japan's JTEKT**: electric and manual steering systems and driveshaft joints, 60% sold to Maruti Suzuki, which is also a shareholder.", "**Good:** near-total steering share on most Maruti and Toyota models, Q1 FY27 sales up 27% on new Maruti models and Brazil exports, and an AA rating backed by the parent. **Bad:** the margin fell to 5.3%, profit fell 43%, free cash was −₹343cr in FY26 after heavy capex as bank debt more than doubled to ₹337cr, and the royalty to the parent equalled 62% of the previous year's profit.", "**Verdict:** Volume without profit, and the parent takes a growing slice."],
         tagline: "Maruti's and Toyota's main steering supplier in India, making electric and manual steering and driveshaft joints under its Japanese parent's technology.",
         revenue: '₹2,666cr (FY26, standalone)',
         products: [

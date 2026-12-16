@@ -50,7 +50,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Carysil',
-        inShort: ["**India's leading maker of composite quartz kitchen sinks**, most of them exported to IKEA, Lowe's, Home Depot and Howdens, plus steel sinks, kitchen hoods, taps and stone worktops in the UK and US.", "**Good:** a record 20% margin, steel-sink lines sold out and ‘the highest ever export order booking’, with cheap new quartz and steel lines due by March 2027. **Bad:** 319 days of stock keep free cash near zero, and net debt is ₹224cr on Screener (₹211cr by the company's count). Q2 FY27 quartz volume grew only 10%.", "**Verdict: follow.** The best-run business in the group and the price roughly matches the growth I expect, but its weak cash flow keeps me from owning it."],
+        inShort: ["**India's leading maker of composite quartz kitchen sinks**, most of them exported to IKEA, Lowe's, Home Depot and Howdens, plus steel sinks, kitchen hoods, taps and stone worktops in the UK and US.", "**Good:** a record 20% margin, steel-sink lines sold out and ‘the highest ever export order booking’, with cheap new quartz and steel lines due by March 2027. **Bad:** 319 days of stock keep free cash near zero, and net debt is ₹224cr on Screener (₹211cr by the company's count). Q2 FY27 quartz volume grew only 10%.", "**Verdict:** The best-run business in the group and the price roughly matches the growth I expect, but its weak cash flow keeps me from owning it."],
         tagline: "A Gujarat maker of quartz-composite and steel kitchen sinks for Western retailers' ranges, with kitchen appliances, taps and bath fittings in India and stone-worktop businesses in the UK and US.",
         revenue: '₹924cr (FY26, consolidated)',
         products: [
@@ -78,7 +78,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'TTK Prestige',
-        inShort: ["**India's leading pressure-cooker and cookware brand**, Prestige, which also sells gas stoves, induction cooktops, mixers and other kitchen appliances through shops, online, 709 own-brand stores and military canteens.", "**Good:** the strongest brand in the group, over ₹870cr of cash, and 34% growth in Q1 FY27 with price rises taken and no visible loss of volume. **Bad:** that growth came mostly from a one-off rush for induction cooktops, and about ₹80cr a year of consultant spending, a loss-making UK unit and a ₹14.2cr logo fee to a promoter firm keep the filed margin near 10%.", "**Verdict: follow.** A quality business with cash in the bank, but the price needs more growth than I expect."],
+        inShort: ["**India's leading pressure-cooker and cookware brand**, Prestige, which also sells gas stoves, induction cooktops, mixers and other kitchen appliances through shops, online, 709 own-brand stores and military canteens.", "**Good:** the strongest brand in the group, over ₹870cr of cash, and 34% growth in Q1 FY27 with price rises taken and no visible loss of volume. **Bad:** that growth came mostly from a one-off rush for induction cooktops, and about ₹80cr a year of consultant spending, a loss-making UK unit and a ₹14.2cr logo fee to a promoter firm keep the filed margin near 10%.", "**Verdict:** A quality business with cash in the bank, but the price needs more growth than I expect."],
         tagline: "India's biggest kitchenware brand (Prestige pressure cookers and cookware, made in its own plants), with a wide range of kitchen appliances made for it by contract factories, the value brand Judge, and small UK and modular-kitchen subsidiaries.",
         revenue: '₹2,974cr (FY26, consolidated)',
         products: [
@@ -105,7 +105,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Cello World',
-        inShort: ["**India's broadest houseware brand**: plastic, glass, opal and steel kitchen and storage ware, Unomax and Cello pens, and moulded furniture, made in 14–15 plants and sold through 1.8 lakh shops.", "**Good:** about ₹710cr of net cash, gross margins above 50%, and pens growing 52% in Q1 FY27. **Bad:** the margin has fallen from 25% to 19% as new glass and steel-bottle plants run below capacity, Q1 sales were flat, and guidance was withdrawn ten weeks after it was given.", "**Verdict: wait.** Wait for a festive quarter with volume growth and the new plants filling."],
+        inShort: ["**India's broadest houseware brand**: plastic, glass, opal and steel kitchen and storage ware, Unomax and Cello pens, and moulded furniture, made in 14–15 plants and sold through 1.8 lakh shops.", "**Good:** about ₹710cr of net cash, gross margins above 50%, and pens growing 52% in Q1 FY27. **Bad:** the margin has fallen from 25% to 19% as new glass and steel-bottle plants run below capacity, Q1 sales were flat, and guidance was withdrawn ten weeks after it was given.", "**Verdict:** Wait for a festive quarter with volume growth and the new plants filling."],
         tagline: "A consumer-products company selling houseware (Cello), pens (Unomax and Cello) and plastic furniture (from the merged Wim Plast), about three-quarters of it made in its own plants.",
         revenue: '₹2,324cr (FY26, consolidated)',
         products: [
@@ -133,7 +133,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'All Time Plastic',
-        inShort: ["**India's largest exporter of plastic houseware and furniture**, moulding kitchen, storage, bath and children's items in Daman and Gujarat for IKEA, Tesco, Asda and US retailers, plus its own All Time brand in India.", "**Good:** 27 years with IKEA, plastic costs passed on by formula, a clean audit and net cash after its August 2025 listing. **Bad:** IKEA takes 57% of sales, FY26 tonnage was flat, the enlarged plant is only 65% used, and the Q1 FY27 margin of 14.3% sits just above CRISIL's downgrade trigger.", "**Verdict: wait.** Wait for the plant to pass 75% use with a margin above 16%."],
+        inShort: ["**India's largest exporter of plastic houseware and furniture**, moulding kitchen, storage, bath and children's items in Daman and Gujarat for IKEA, Tesco, Asda and US retailers, plus its own All Time brand in India.", "**Good:** 27 years with IKEA, plastic costs passed on by formula, a clean audit and net cash after its August 2025 listing. **Bad:** IKEA takes 57% of sales, FY26 tonnage was flat, the enlarged plant is only 65% used, and the Q1 FY27 margin of 14.3% sits just above CRISIL's downgrade trigger.", "**Verdict:** Wait for the plant to pass 75% use with a margin above 16%."],
         tagline: "A contract maker of injection-moulded plastic houseware and furniture for global retailers (listed as All Time Plastic, trading as All Time Plastics), with a small but growing own brand in India.",
         revenue: '₹611cr (FY26, consolidated)',
         products: [
@@ -161,7 +161,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Borosil',
-        inShort: ["**India's only maker of borosilicate (heat-proof) kitchen glassware**, which also holds about a third of the opalware tableware market through Larah and sells Hydra steel bottles, small appliances and cookware.", "**Good:** its own bottle plant started on 30 June, solar power should save about ₹28cr in FY27, and the government's trade-remedies body has recommended a five-year anti-dumping duty on Chinese borosilicate glass. **Bad:** return on capital near 11% for four years, free cash negative for four years, 282 days of stock, and net debt doubled to ₹99cr in one quarter.", "**Verdict: pass.** A strong brand with a poor record on returns. The price needs about {need:Borosil|23}% a year against my ~15%, which is {label:Borosil|stretched}."],
+        inShort: ["**India's only maker of borosilicate (heat-proof) kitchen glassware**, which also holds about a third of the opalware tableware market through Larah and sells Hydra steel bottles, small appliances and cookware.", "**Good:** its own bottle plant started on 30 June, solar power should save about ₹28cr in FY27, and the government's trade-remedies body has recommended a five-year anti-dumping duty on Chinese borosilicate glass. **Bad:** return on capital near 11% for four years, free cash negative for four years, 282 days of stock, and net debt doubled to ₹99cr in one quarter.", "**Verdict:** A strong brand with a poor record on returns. The price needs about {need:Borosil|23}% a year against my ~15%, which is {label:Borosil|stretched}."],
         tagline: "Borosil Ltd, the consumer arm of the Borosil group: heat-proof glass kitchenware, Larah opal tableware, Hydra bottles and appliances. It is a separate listed company from Borosil Renewables (solar glass) and Borosil Scientific (laboratory glass).",
         revenue: '₹1,175cr (FY26, consolidated)',
         products: [
@@ -187,7 +187,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Stove Kraft',
-        inShort: ["**Maker of Pigeon, a value brand of pressure cookers, cookware, gas stoves and induction cooktops**, plus Gilma chimneys and licensed Black+Decker appliances, making 97–98% of what it sells in Bengaluru and Baddi.", "**Good:** its own circuit boards and coils let it double induction output in the gas shortage, so Q1 FY27 sales grew 41%, and its plants are built for nearly twice today's sales. **Bad:** over ₹500cr of plants and stores has earned only 8–9% on equity, FY26's cash surge was financed, and the accounts carry an auditor's emphasis paragraph, bank-statement gaps and a promoter pledge.", "**Verdict: pass.** The price assumes growth and margin targets its record does not support."],
+        inShort: ["**Maker of Pigeon, a value brand of pressure cookers, cookware, gas stoves and induction cooktops**, plus Gilma chimneys and licensed Black+Decker appliances, making 97–98% of what it sells in Bengaluru and Baddi.", "**Good:** its own circuit boards and coils let it double induction output in the gas shortage, so Q1 FY27 sales grew 41%, and its plants are built for nearly twice today's sales. **Bad:** over ₹500cr of plants and stores has earned only 8–9% on equity, FY26's cash surge was financed, and the accounts carry an auditor's emphasis paragraph, bank-statement gaps and a promoter pledge.", "**Verdict:** The price assumes growth and margin targets its record does not support."],
         tagline: "A Bengaluru maker of value-priced kitchen products under Pigeon, Gilma and a Black+Decker licence, sold online, through shops and 346 own stores, and made to order for Walmart and IKEA.",
         revenue: '₹1,605cr (FY26, standalone)',
         products: [

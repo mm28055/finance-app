@@ -55,7 +55,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Jash Engineering',
-        inShort: ["**Makes water-control gates, screens and valves** for sewage, water-supply, flood-defence and desalination projects, with plants in India and subsidiaries in the US (Rodney Hunt), UK and Austria.", "**Good:** about two-thirds of the Indian gate market, a ₹944cr order book at September 2026 and almost no net debt. **Watch:** US tariffs (FY26 revenue was flat and the US arm, Rodney Hunt, lost money), Gulf shipping problems, and an acquired unit (Jash Process) that lost ₹150–200cr of bids.", "**Verdict: follow.** A niche leader using a protected home market to build abroad, run by candid management; the price fitted briefly in October 2026 but no longer does after my growth estimate was cut to 18% on 24 Oct, and Q1's profit was essentially a US tariff refund, so I want Q2 to show the second-half ramp before owning it."],
+        inShort: ["**Makes water-control gates, screens and valves** for sewage, water-supply, flood-defence and desalination projects, with plants in India and subsidiaries in the US (Rodney Hunt), UK and Austria.", "**Good:** about two-thirds of the Indian gate market, a ₹944cr order book at September 2026 and almost no net debt. **Watch:** US tariffs (FY26 revenue was flat and the US arm, Rodney Hunt, lost money), Gulf shipping problems, and an acquired unit (Jash Process) that lost ₹150–200cr of bids.", "**Verdict:** A niche leader using a protected home market to build abroad, run by candid management; the price fitted briefly in October 2026 but no longer does after my growth estimate was cut to 18% on 24 Oct, and Q1's profit was essentially a US tariff refund, so I want Q2 to show the second-half ramp before owning it."],
         tagline: "A global niche maker of water-control gates, screens and related equipment for municipal and industrial water systems.",
         revenue: '₹736cr (FY26, consolidated)',
         products: [
@@ -86,7 +86,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'DEE Development',
-        inShort: ["**Makes high-pressure piping systems**: ready-to-install pipe spools, bends and fittings for power stations, refineries and gas-turbine plants, from plants in India and Thailand.", "**Good:** hard-won approvals with GE, Siemens and Nooter/Eriksen, a ₹2,531cr order book at 30 September 2026, and margins up from 9% to 17% as the new plant fills. **Bad:** ₹687cr of net debt at March on Screener (₹718cr at June on the company's count), working capital of 263 days, ₹447cr of free cash burned over two years, an auditor's qualified opinion for a second year, and heavy reliance on thermal power.", "**Verdict: follow.** The business is improving, but I want to see debt and working capital come down and the audit qualification cleared first."],
+        inShort: ["**Makes high-pressure piping systems**: ready-to-install pipe spools, bends and fittings for power stations, refineries and gas-turbine plants, from plants in India and Thailand.", "**Good:** hard-won approvals with GE, Siemens and Nooter/Eriksen, a ₹2,531cr order book at 30 September 2026, and margins up from 9% to 17% as the new plant fills. **Bad:** ₹687cr of net debt at March on Screener (₹718cr at June on the company's count), working capital of 263 days, ₹447cr of free cash burned over two years, an auditor's qualified opinion for a second year, and heavy reliance on thermal power.", "**Verdict:** The business is improving, but I want to see debt and working capital come down and the audit qualification cleared first."],
         tagline: "India's largest process-piping maker by installed capacity, supplying power, oil and gas, and process plants at home and abroad.",
         revenue: '₹1,142cr (FY26, consolidated)',
         products: [
@@ -116,7 +116,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Isgec Heavy Engg.',
-        inShort: ["**Makes process equipment, boiler parts, presses and castings, and builds boiler, sugar, distillery and pollution-control plants**, with a sugar mill in India and an ethanol plant in the Philippines.", "**Good:** manufacturing has held a 12–13% margin, exports doubled in FY26, standalone revenue grew 51% in Q1 FY27 and net debt fell sharply. **Bad:** the Philippine ethanol plant lost ₹295cr in FY26, its holding company carries a going-concern doubt, and the group tax rate is about 50%.", "**Verdict: follow.** A good engineering core behind a loss-making plant; not in the live valuation table yet."],
+        inShort: ["**Makes process equipment, boiler parts, presses and castings, and builds boiler, sugar, distillery and pollution-control plants**, with a sugar mill in India and an ethanol plant in the Philippines.", "**Good:** manufacturing has held a 12–13% margin, exports doubled in FY26, standalone revenue grew 51% in Q1 FY27 and net debt fell sharply. **Bad:** the Philippine ethanol plant lost ₹295cr in FY26, its holding company carries a going-concern doubt, and the group tax rate is about 50%.", "**Verdict:** A good engineering core behind a loss-making plant; not in the live valuation table yet."],
         tagline: "A diversified Indian engineering group: heavy process equipment, boiler tubes, presses and castings, plus turnkey boiler, sugar, distillery and pollution-control projects.",
         revenue: '₹6,789cr (FY26, consolidated)',
         products: [
@@ -145,7 +145,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Shree Refrigrations',
-        inShort: ["**Naval air-conditioning and refrigeration specialist**: the only Indian firm cleared by all three of the Navy's equipment directorates, with about 64% of the market for warship and submarine cooling.", "**Good:** a near-monopoly in a fleet growing from about 150 to 230 ships, and a ₹270cr order book (1.8 times sales). **Bad:** cash is tied up for about 370 days, three shipyards give about 69% of revenue, its naval contracts carry no escalation clause, and sales swing wildly between half-years.", "**Verdict: wait.** A fine niche, but I want working capital to keep falling and a steadier first half before paying up."],
+        inShort: ["**Naval air-conditioning and refrigeration specialist**: the only Indian firm cleared by all three of the Navy's equipment directorates, with about 64% of the market for warship and submarine cooling.", "**Good:** a near-monopoly in a fleet growing from about 150 to 230 ships, and a ₹270cr order book (1.8 times sales). **Bad:** cash is tied up for about 370 days, three shipyards give about 69% of revenue, its naval contracts carry no escalation clause, and sales swing wildly between half-years.", "**Verdict:** A fine niche, but I want working capital to keep falling and a steadier first half before paying up."],
         tagline: "Designs and builds air-conditioning plants, ventilation, NBC air filtration and control panels for Indian Navy warships and submarines, and is trying the same chillers in data centres.",
         revenue: '₹154cr (FY26, standalone)',
         products: [
@@ -178,7 +178,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'JNK',
-        inShort: ["**India's specialist in fired heaters, reformers and cracking furnaces**, the equipment that heats crude and gas inside refineries and petrochemical plants, with a Korean parent.", "**Good:** an order book of ₹1,801cr, about twice a year's sales, net cash and a real qualification barrier. **Bad:** export orders run through the parent, whose agreement has lapsed, and a large export win was cancelled because the licensor did not approve it in time; guidance has drifted lower, operating cash has been negative for three years, and a third of votes went against its related-party deals with the Chemdist venture.", "**Verdict: wait.** Wait for the parent agreement to be renewed and for the Dangote and export orders to arrive."],
+        inShort: ["**India's specialist in fired heaters, reformers and cracking furnaces**, the equipment that heats crude and gas inside refineries and petrochemical plants, with a Korean parent.", "**Good:** an order book of ₹1,801cr, about twice a year's sales, net cash and a real qualification barrier. **Bad:** export orders run through the parent, whose agreement has lapsed, and a large export win was cancelled because the licensor did not approve it in time; guidance has drifted lower, operating cash has been negative for three years, and a third of votes went against its related-party deals with the Chemdist venture.", "**Verdict:** Wait for the parent agreement to be renewed and for the Dangote and export orders to arrive."],
         tagline: "Process fired heaters, reformers, cracking furnaces, flares and incinerators for refineries, petrochemicals and fertiliser plants, now diversifying into other process equipment and green hydrogen.",
         revenue: '₹819cr (FY26, consolidated)',
         products: [
@@ -202,7 +202,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'WPIL',
-        inShort: ["**Kolkata pump maker turned global water company**: engineered pumps for irrigation, power, nuclear, naval and oil and gas use, plus water-supply projects, with about 77% of revenue now from subsidiaries abroad.", "**Good:** the international business nearly doubled and the order book is ₹5,270cr. **Bad:** ₹300-350cr is stuck in Indian state treasuries under the rural water scheme, operating cash flow has been negative for three years, only ₹10.6cr is provided against about ₹289cr of bills overdue more than a year, and minority partners take a big share of profit.", "**Verdict: wait.** Cheap for a reason; I want the Indian money collected first."],
+        inShort: ["**Kolkata pump maker turned global water company**: engineered pumps for irrigation, power, nuclear, naval and oil and gas use, plus water-supply projects, with about 77% of revenue now from subsidiaries abroad.", "**Good:** the international business nearly doubled and the order book is ₹5,270cr. **Bad:** ₹300-350cr is stuck in Indian state treasuries under the rural water scheme, operating cash flow has been negative for three years, only ₹10.6cr is provided against about ₹289cr of bills overdue more than a year, and minority partners take a big share of profit.", "**Verdict:** Cheap for a reason; I want the Indian money collected first."],
         tagline: "Engineered pumps and turnkey water projects in India, Europe, Africa and Asia, run through a web of part-owned subsidiaries.",
         revenue: '₹1,855cr (FY26, consolidated)',
         products: [
@@ -234,7 +234,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'John Cockerill',
-        inShort: ["**The Indian arm of Belgium's John Cockerill**, which builds steel processing lines (galvanising, cold rolling, electrical steel) and is being made the group's global metals hub.", "**Good:** a record group order book of about ₹4,600cr and a strong steel-plant spending cycle. **Bad:** the group made an operating loss in the latest quarter, the top five customers give about 80% of revenue, group equity is negative, service-tax demands of ₹236cr exceed its standalone net worth, and the most valuable new technology stays with the Belgian parent.", "**Verdict: avoid.** Minority shareholders bear the costs while the parent keeps the best technology."],
+        inShort: ["**The Indian arm of Belgium's John Cockerill**, which builds steel processing lines (galvanising, cold rolling, electrical steel) and is being made the group's global metals hub.", "**Good:** a record group order book of about ₹4,600cr and a strong steel-plant spending cycle. **Bad:** the group made an operating loss in the latest quarter, the top five customers give about 80% of revenue, group equity is negative, service-tax demands of ₹236cr exceed its standalone net worth, and the most valuable new technology stays with the Belgian parent.", "**Verdict:** Minority shareholders bear the costs while the parent keeps the best technology."],
         tagline: "Design, manufacture and installation of cold-rolling mills, galvanising, pickling and electrical-steel lines for steelmakers, plus spares, revamps and coating services.",
         revenue: '₹358cr (year to Dec 2025, standalone)',
         products: [
@@ -257,7 +257,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'ICE Make Refrig.',
-        inShort: ["**Ahmedabad maker of cold rooms, commercial freezers, insulated panels and transport refrigeration** for India's cold chain.", "**Good:** revenue grew 60% last quarter and new products (chest freezers, panels) are selling. **Bad:** it did not pass on cost rises, the margin fell to 1.7% with a loss, margin guidance was cut within 90 days, it changed its depreciation method in the same quarter, and ₹190cr of new shares diluted holders by about 13%.", "**Verdict: avoid.** Growth is being bought with margin, borrowed money and new shares."],
+        inShort: ["**Ahmedabad maker of cold rooms, commercial freezers, insulated panels and transport refrigeration** for India's cold chain.", "**Good:** revenue grew 60% last quarter and new products (chest freezers, panels) are selling. **Bad:** it did not pass on cost rises, the margin fell to 1.7% with a loss, margin guidance was cut within 90 days, it changed its depreciation method in the same quarter, and ₹190cr of new shares diluted holders by about 13%.", "**Verdict:** Growth is being bought with margin, borrowed money and new shares."],
         tagline: "Cold-chain equipment maker: modular cold rooms, chest freezers, insulated panels, reefer-truck units and ammonia refrigeration plants.",
         revenue: '₹668cr (FY26, consolidated)',
         products: [
@@ -288,7 +288,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'United Heat Transfer',
-        inShort: ["**Small Nashik maker of shell-and-tube and air-cooled heat exchangers**, charge-air coolers, pressure vessels and skids for engine and compressor makers and projects; listed on the SME platform.", "**Good:** ASME and European certifications, blue-chip customers and a Vertiv data-centre trial order. **Bad:** revenue has grown 1% a year for three years, profit has fallen two years running, Crisil rates it B with the company not cooperating, and new shares are going to investors at about half the market price.", "**Verdict: avoid.** A capable workshop priced as a data-centre story that is still a trial order."],
+        inShort: ["**Small Nashik maker of shell-and-tube and air-cooled heat exchangers**, charge-air coolers, pressure vessels and skids for engine and compressor makers and projects; listed on the SME platform.", "**Good:** ASME and European certifications, blue-chip customers and a Vertiv data-centre trial order. **Bad:** revenue has grown 1% a year for three years, profit has fallen two years running, Crisil rates it B with the company not cooperating, and new shares are going to investors at about half the market price.", "**Verdict:** A capable workshop priced as a data-centre story that is still a trial order."],
         tagline: "Certified heat exchangers, coolers, pressure vessels and process skids for engine, compressor and process-plant makers in India and abroad.",
         revenue: '₹73cr (FY26, standalone)',
         products: [

@@ -45,7 +45,7 @@ const profiles: BusinessProfile[] = [
         inShort: [
             "**One of India's biggest makers of denim and shirting fabric**, which sews more and more of it into garments for global brands and owns a fast-growing technical-fabrics business, now including Dalco-GFT in the US.",
             "**Good:** record sales (₹2,919cr in Q2 FY27, +23%), free cash every year for five years, credit rating raised to AA, and technical fabrics now 28% of sales. **Watch:** cotton and chemical costs are rising faster than it can raise prices, and debt went back up to about ₹2,060cr after buying Dalco-GFT.",
-            "**Verdict: follow.** A well-run business, but the price asks for a little more growth than I expect; I would buy about a tenth lower.",
+            "**Verdict:** A well-run business, but the price asks for a little more growth than I expect; I would buy about a tenth lower.",
         ],
         tagline: "An Ahmedabad textile group (Lalbhai family) making denim, shirting and knitted fabric, garments for global brands, and technical fabrics for defence, industry and composites.",
         revenue: '₹9,303cr (FY26, consolidated)',
@@ -96,7 +96,7 @@ const profiles: BusinessProfile[] = [
         inShort: [
             "**India's largest maker of cotton yarn** (about 1.25 million spindles), which also weaves and dyes fabric and sews a few shirts; about half of sales are exports.",
             "**Good:** H1 FY27 profit up about two-thirds as yarn prices rose, spinning always full, and no net debt. **Watch:** part of that profit came from cotton bought cheaply a year ago, which management says will not repeat; fabric is under-used after an expansion, and management itself guides to only 5–8% growth a year.",
-            "**Verdict: pass.** A steady, cash-rich mill, but its own plan is for slow growth, and its profits rise and fall with cotton. I would look again if it approves a large plant on its new Madhya Pradesh land.",
+            "**Verdict:** A steady, cash-rich mill, but its own plan is for slow growth, and its profits rise and fall with cotton. I would look again if it approves a large plant on its new Madhya Pradesh land.",
         ],
         tagline: "A Ludhiana textile group (Oswal family) spinning cotton and blended yarn, weaving and processing fabric, and making shirts, with mills in Punjab, Himachal Pradesh and Madhya Pradesh.",
         revenue: '₹9,869cr (FY26, consolidated)',
@@ -146,7 +146,7 @@ const profiles: BusinessProfile[] = [
         inShort: [
             "**A Kerala maker of babies' and children's knitted clothes** for US retailers such as Walmart, Carter's, Gerber and Amazon, building a ₹3,550cr yarn-to-garment complex in Telangana.",
             "**Good:** sales recovered to ₹203cr in Q2 FY27 at a 22% margin after the US tariff shock. **Bad:** a loss over the last year, net debt of about ₹1,050cr against ₹65cr of yearly operating profit, a qualified audit, approval to issue up to ₹3,000cr of shares, and no earnings calls.",
-            "**Verdict: avoid.** The new plant may fill, but the debt, the dilution ahead and the governance gaps carry too much risk.",
+            "**Verdict:** The new plant may fill, but the debt, the dilution ahead and the governance gaps carry too much risk.",
         ],
         tagline: "A promoter-run exporter of knitted infant and toddler wear, integrated from yarn to garment, with a large new plant at Warangal, Telangana.",
         revenue: '₹667cr (FY26, consolidated)',

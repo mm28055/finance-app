@@ -51,7 +51,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Ahluwalia Contr.',
-        inShort: ["**A pure building contractor** that builds housing towers, offices, hospitals, airports, stations and government buildings such as part of Central Vista in Delhi; about half its work is in the Delhi region.", "**Good:** about ₹920cr of cash and almost no debt, a clean audit, CARE AA− and a ₹20,664cr order book. **Bad:** the Q1 FY27 margin fell to 4.29% (company figure) after a 35–40% minimum-wage rise and a ₹29cr bill cut, management withdrew its double-digit margin promise and cut its revenue and order targets within 11 weeks, and clients are paying more slowly.", "**Verdict: follow.** The price fits my estimate, but I want two quarters of margins back above 8%, and collections to stop slipping, before buying."],
+        inShort: ["**A pure building contractor** that builds housing towers, offices, hospitals, airports, stations and government buildings such as part of Central Vista in Delhi; about half its work is in the Delhi region.", "**Good:** about ₹920cr of cash and almost no debt, a clean audit, CARE AA− and a ₹20,664cr order book. **Bad:** the Q1 FY27 margin fell to 4.29% (company figure) after a 35–40% minimum-wage rise and a ₹29cr bill cut, management withdrew its double-digit margin promise and cut its revenue and order targets within 11 weeks, and clients are paying more slowly.", "**Verdict:** The price fits my estimate, but I want two quarters of margins back above 8%, and collections to stop slipping, before buying."],
         tagline: "Delhi-based building contractor for housing towers, offices, hospitals, airports, stations and government buildings, for private developers and the government.",
         revenue: '₹4,565cr (FY26, consolidated)',
         products: [
@@ -79,7 +79,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Capacite Infraproj.',
-        inShort: ["**A Mumbai builder of high-rise and super-high-rise towers and mass housing**, using special aluminium and tunnel moulds (formwork) to build tall towers fast, for developers and public housing agencies.", "**Good:** a steady 15–17% margin, a ₹13,535cr order book and a rating upgrade to BBB+. **Bad:** the auditor has qualified its accounts since 2023, only 22% of operating profit has turned into cash over five years, Q1 revenue grew 7% against 20% guided, the promoter stake is 31.7% with a pledge, and the CEO resigned in August.", "**Verdict: wait.** Cheap for its margin, but it needs a clean audit and faster growth first."],
+        inShort: ["**A Mumbai builder of high-rise and super-high-rise towers and mass housing**, using special aluminium and tunnel moulds (formwork) to build tall towers fast, for developers and public housing agencies.", "**Good:** a steady 15–17% margin, a ₹13,535cr order book and a rating upgrade to BBB+. **Bad:** the auditor has qualified its accounts since 2023, only 22% of operating profit has turned into cash over five years, Q1 revenue grew 7% against 20% guided, the promoter stake is 31.7% with a pledge, and the CEO resigned in August.", "**Verdict:** Cheap for its margin, but it needs a clean audit and faster growth first."],
         tagline: "Mumbai-based building contractor specialising in high-rise and super-high-rise towers, mass housing and public buildings.",
         revenue: '₹2,623cr (FY26, consolidated)',
         products: [
@@ -107,7 +107,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Man Infra',
-        inShort: ["**Now mainly a Mumbai housing developer**: it redevelops old housing societies and builds and sells flats, through joint ventures and fee-based deals, using its own construction arm; it also has luxury projects in Florida.", "**Good:** ₹768cr of cash with little debt, a CARE A+ rating, main projects 60–90% sold, and Q1 attributable profit up 29%. **Bad:** reported revenue fell 43% in FY26, Q1 pre-sales were only ₹290cr against about ₹2,500cr a year targeted, its key launch slipped again and was then handed to Godrej for a revenue share, about ₹1,461cr is lent to its own project companies, and management deferred most data questions.", "**Verdict: wait.** A net-cash developer whose price now fits, but disclosure is thin and Q2 pre-sales must show what the pipeline earns without Marine Lines."],
+        inShort: ["**Now mainly a Mumbai housing developer**: it redevelops old housing societies and builds and sells flats, through joint ventures and fee-based deals, using its own construction arm; it also has luxury projects in Florida.", "**Good:** ₹768cr of cash with little debt, a CARE A+ rating, main projects 60–90% sold, and Q1 attributable profit up 29%. **Bad:** reported revenue fell 43% in FY26, Q1 pre-sales were only ₹290cr against about ₹2,500cr a year targeted, its key launch slipped again and was then handed to Godrej for a revenue share, about ₹1,461cr is lent to its own project companies, and management deferred most data questions.", "**Verdict:** A net-cash developer whose price now fits, but disclosure is thin and Q2 pre-sales must show what the pipeline earns without Marine Lines."],
         tagline: "Mumbai residential developer (redevelopment, joint ventures and development-management deals) with an in-house construction arm and a small outside order book.",
         revenue: '₹630cr (FY26, consolidated)',
         products: [
@@ -134,7 +134,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'PSP Projects',
-        inShort: ["**An Ahmedabad building contractor** for factories, offices, housing, temples and government buildings, now 34.41% owned by the Adani group, which supplies about 70% of its work.", "**Good:** the order book doubled to ₹13,245cr, Q1 revenue rose 65%, and interest-free Adani advances repaired its cash flow. **Bad:** the margin has fallen from 15% in FY22 to 6%, return on equity is about 5%, CARE cut its short-term rating in December, about ₹190cr of old dues are uncollected, and the terms of most of its work are set by its co-owner.", "**Verdict: pass.** Volume without margin, and the price needs more growth than I expect."],
+        inShort: ["**An Ahmedabad building contractor** for factories, offices, housing, temples and government buildings, now 34.41% owned by the Adani group, which supplies about 70% of its work.", "**Good:** the order book doubled to ₹13,245cr, Q1 revenue rose 65%, and interest-free Adani advances repaired its cash flow. **Bad:** the margin has fallen from 15% in FY22 to 6%, return on equity is about 5%, CARE cut its short-term rating in December, about ₹190cr of old dues are uncollected, and the terms of most of its work are set by its co-owner.", "**Verdict:** Volume without margin, and the price needs more growth than I expect."],
         tagline: "Gujarat-based building contractor for industrial, institutional, government, residential and religious buildings, with its own precast plant; co-promoted by the Adani group.",
         revenue: '₹3,149cr (FY26, consolidated)',
         products: [
@@ -166,7 +166,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**Designs, makes and fits glass-and-aluminium facades** (the outer skin of office towers) for top Indian developers, ships ready-to-fit facade panels to contractors in the US and Australia, and sells luxury windows, from one factory near Mumbai.",
             "**Good:** an operating margin of about 23%, no net debt, and about 81% of three years' profit turned into cash; the order book is about twice FY26 revenue. **Watch:** the top three clients were 57% of FY26 revenue; the business is small (₹457cr) and lumpy; no big order came in the three months to October; and the family sold its own window company to the firm for ₹155cr in shares just before the IPO.",
-            "**Verdict: wait.** A good, cash-generating niche business at about 25 times earnings, but too dependent on a few clients and too new as a listed company; I want the second-half export orders and new wins to show up first."
+            "**Verdict:** A good, cash-generating niche business at about 25 times earnings, but too dependent on a few clients and too new as a listed company; I want the second-half export orders and new wins to show up first."
         ],
         "tagline": "A Mumbai facade contractor and exporter founded in 2002 by Jawahar Hemrajani, with a luxury-windows arm; listed in September 2026.",
         "revenue": "₹457cr (FY26, consolidated)",

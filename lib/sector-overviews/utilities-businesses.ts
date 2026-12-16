@@ -58,7 +58,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Va Tech Wabag',
-        inShort: ["**A global water-treatment specialist** that designs, builds and runs drinking-water, sewage and seawater desalination plants in India, the Middle East, Africa and Europe.", "**Good:** an order book of about ₹20,200cr at September (about ₹17,900cr after Saudi Arabia cancelled the ₹2,332cr Yanbu tender on 14 Nov 2026), 21% revenue growth in Q1 FY27 and ₹903cr of net cash. **Watch:** much of the growth now comes from the Middle East, Screener's margin (which leaves out foreign-exchange gains) slipped to 9% in Q1, and receivables are growing faster than sales: only 44% of five years' operating profit arrived as cash.", "**Verdict: follow.** The best business in the sector and the closest to a buy, but the price asks for a little more than the ~15% a year I expect; buy on weakness."],
+        inShort: ["**A global water-treatment specialist** that designs, builds and runs drinking-water, sewage and seawater desalination plants in India, the Middle East, Africa and Europe.", "**Good:** an order book of about ₹20,200cr at September (about ₹17,900cr after Saudi Arabia cancelled the ₹2,332cr Yanbu tender on 14 Nov 2026), 21% revenue growth in Q1 FY27 and ₹903cr of net cash. **Watch:** much of the growth now comes from the Middle East, Screener's margin (which leaves out foreign-exchange gains) slipped to 9% in Q1, and receivables are growing faster than sales: only 44% of five years' operating profit arrived as cash.", "**Verdict:** The best business in the sector and the closest to a buy, but the price asks for a little more than the ~15% a year I expect; buy on weakness."],
         tagline: "A 100-year-old water-technology company that designs, builds and operates water, sewage, recycling and desalination plants for cities and industry.",
         revenue: '₹3,944cr (FY26, consolidated)',
         products: [
@@ -86,7 +86,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'ION Exchage',
-        inShort: ["**A 62-year-old Indian water-treatment company** that makes ion-exchange resins, membranes, water chemicals, standard treatment plants and Zero-B home purifiers, and also builds large treatment plants.", "**Good:** all five businesses grew double digits in Q1 FY27 and a big new resin plant at Roha is starting up. **Bad:** the operating margin fell to 4.5% as legacy loss-making contracts, Roha start-up costs and the West Asia conflict hit at once, and it has moved from net cash to net debt.", "**Verdict: wait.** The price assumes a recovery that has not started; I want to see the legacy projects finish and Roha fill up."],
+        inShort: ["**A 62-year-old Indian water-treatment company** that makes ion-exchange resins, membranes, water chemicals, standard treatment plants and Zero-B home purifiers, and also builds large treatment plants.", "**Good:** all five businesses grew double digits in Q1 FY27 and a big new resin plant at Roha is starting up. **Bad:** the operating margin fell to 4.5% as legacy loss-making contracts, Roha start-up costs and the West Asia conflict hit at once, and it has moved from net cash to net debt.", "**Verdict:** The price assumes a recovery that has not started; I want to see the legacy projects finish and Roha fill up."],
         tagline: "Water-treatment company spanning resins, membranes, water chemicals, standard plants, large treatment projects, plant servicing and home water purifiers.",
         revenue: '₹2,915cr (FY26, consolidated)',
         products: [
@@ -114,7 +114,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Enviro Infra Engine.',
-        inShort: ["**Enviro Infra Engineers builds and runs sewage and water-treatment plants for state governments** in 17 states, and has added solar, wind and battery-storage contracting.", "**Good:** a ₹6,721cr order book, 49% revenue growth in Q1 FY27 and a ₹2,000cr revenue target for FY27. **Bad:** it missed FY26 badly, trimmed its FY27 profit and margin guidance within a quarter, slow state payments have kept operating cash flow negative for three years, and it lost ₹11cr to a cyber fraud.", "**Verdict: wait.** The price asks for less than the ~15% a year I expect, but I want to see cash come in from state clients first."],
+        inShort: ["**Enviro Infra Engineers builds and runs sewage and water-treatment plants for state governments** in 17 states, and has added solar, wind and battery-storage contracting.", "**Good:** a ₹6,721cr order book, 49% revenue growth in Q1 FY27 and a ₹2,000cr revenue target for FY27. **Bad:** it missed FY26 badly, trimmed its FY27 profit and margin guidance within a quarter, slow state payments have kept operating cash flow negative for three years, and it lost ₹11cr to a cyber fraud.", "**Verdict:** The price asks for less than the ~15% a year I expect, but I want to see cash come in from state clients first."],
         tagline: "Builder and operator of sewage, effluent and water-supply plants for government clients, now also a solar, wind and battery-storage contractor.",
         revenue: '₹1,146cr (FY26, consolidated)',
         products: [
@@ -142,7 +142,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'EMS Limited',
-        inShort: ["**A Ghaziabad-based contractor that lays sewer lines and builds sewage and water plants** for state governments, mainly in Uttar Pradesh, Uttarakhand and West Bengal.", "**Good:** a ₹2,329cr order book, about three times FY26 revenue. **Bad:** revenue fell 25% in FY26 as rain, cautious officials in Uttarakhand and election rules in West Bengal stalled work; money is tied up with government clients, and the promoters have pledged shares.", "**Verdict: avoid.** Pledged shares, rising advances to group companies and a 333-day cash cycle are structural problems, not a bad patch."],
+        inShort: ["**A Ghaziabad-based contractor that lays sewer lines and builds sewage and water plants** for state governments, mainly in Uttar Pradesh, Uttarakhand and West Bengal.", "**Good:** a ₹2,329cr order book, about three times FY26 revenue. **Bad:** revenue fell 25% in FY26 as rain, cautious officials in Uttarakhand and election rules in West Bengal stalled work; money is tied up with government clients, and the promoters have pledged shares.", "**Verdict:** Pledged shares, rising advances to group companies and a 333-day cash cycle are structural problems, not a bad patch."],
         tagline: "EPC contractor building sewer networks, sewage treatment plants, water-supply schemes, power lines and roads for government bodies, and running them afterwards.",
         revenue: '₹731cr (FY26, consolidated)',
         products: [
@@ -169,7 +169,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Antony Waste Hand',
-        inShort: ["**Antony Waste Handling Cell is one of India's top five municipal waste firms**: it collects and transports city rubbish, sweeps roads and runs processing plants, including a waste-to-energy plant near Pune.", "**Good:** long city contracts with yearly price escalation, new wins in Mumbai and Greater Noida, and cheaper debt after a refinancing. **Bad:** the Q1 FY27 margin fell to 16.8% (14% filed) on labour and one-off costs, and in July a landslide from an old dump killed nine people at its Pune waste-to-energy plant, which is shut until October. It will borrow most of ₹650–700cr for plants that earn nothing before FY29, and a Supreme Court case could close its Kanjurmarg landfill.", "**Verdict: follow.** A sound business in a bad patch; I want to see margins recover before buying, even though the price fits since 9 Oct 2026."],
+        inShort: ["**Antony Waste Handling Cell is one of India's top five municipal waste firms**: it collects and transports city rubbish, sweeps roads and runs processing plants, including a waste-to-energy plant near Pune.", "**Good:** long city contracts with yearly price escalation, new wins in Mumbai and Greater Noida, and cheaper debt after a refinancing. **Bad:** the Q1 FY27 margin fell to 16.8% (14% filed) on labour and one-off costs, and in July a landslide from an old dump killed nine people at its Pune waste-to-energy plant, which is shut until October. It will borrow most of ₹650–700cr for plants that earn nothing before FY29, and a Supreme Court case could close its Kanjurmarg landfill.", "**Verdict:** A sound business in a bad patch; I want to see margins recover before buying, even though the price fits since 9 Oct 2026."],
         tagline: "Municipal solid-waste company: collection and transport, road sweeping, and processing plants (waste-to-energy, compost, refuse-derived fuel and construction-debris recycling).",
         revenue: '₹1,053cr (FY26, consolidated)',
         products: [
@@ -201,7 +201,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**A coal-fired power producer demerged from Vedanta in May 2026**, owning four plants (4,180 MW) in Punjab, Andhra Pradesh, Odisha and Chhattisgarh; India's fifth-largest private thermal producer by its own count.",
             "**Good:** the 1,980 MW Talwandi Sabo plant is contracted to Punjab until 2041 with fuel costs passed through, 74% of sales are under contracts, 85% of coal comes from Coal India linkages, and power demand is at a record. **Bad:** a loss of ₹1,686cr in FY26 after ₹2,295cr of one-offs (Talwandi Sabo's mega power benefits reversed and an arbitration settled) and another ₹423cr loss in Q1 FY27; **net debt of ₹7,621cr is about 5.4 times operating profit**; a 600 MW Sakti unit has been down since April; and the promoter's whole stake is pledged for the parent's debt.",
-            "**Verdict: avoid.** A leveraged, loss-making coal generator whose control is collateral for Vedanta Resources' borrowing, priced at about 14 times operating profit."
+            "**Verdict:** A leveraged, loss-making coal generator whose control is collateral for Vedanta Resources' borrowing, priced at about 14 times operating profit."
         ],
         "tagline": "A thermal power company that sells electricity from 4,180 MW of coal plants to state utilities under long contracts and on the power exchange, adding a 600 MW unit at Sakti and planning 7,200 MW more by FY33.",
         "revenue": "₹8,799cr (FY26, consolidated)",
@@ -320,7 +320,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**A renewable power producer** that builds and owns solar, wind and battery plants and sells their power to state and central utilities on 25-year contracts, specialising in 'firm' power (solar, wind and batteries combined to supply set hours). Listed in August 2026.",
             "**Good:** about 2,575 MW running with a run-rate operating profit of ₹1,620cr that management expects to reach ₹2,700–2,750cr by March 2027 and ₹4,500cr in FY28; 98% of capacity on long contracts; a 90% operating margin and buyers paying in 19 days. **Watch:** borrowings of ₹13,761cr at March 2026 against ₹40cr of FY26 profit, interest that takes two-thirds of operating profit, a 3% return on capital, two state utilities giving 86% of FY26 revenue, and growth that needs about ₹6,000cr more capex this year.",
-            "**Verdict: wait.** The contracts are good, but at well over 250 times earnings and 35 times operating profit the price already counts on 6 GW being built on time; I want to see the new firm-power plants earn before buying."
+            "**Verdict:** The contracts are good, but at well over 250 times earnings and 35 times operating profit the price already counts on 6 GW being built on time; I want to see the new firm-power plants earn before buying."
         ],
         "tagline": "An independent power producer backed by Singapore's AT Holdings and Vitol, building wind-solar hybrid and firm-and-dispatchable (FDRE) projects with batteries in Gujarat, Maharashtra, Rajasthan and Madhya Pradesh, with an 11.2 GW portfolio.",
         "revenue": "₹719cr (FY26, consolidated)",

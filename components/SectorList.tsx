@@ -14,7 +14,7 @@ import type { ThemesStore, ThemeCompany } from '@/lib/themes/types';
 
 // Investment themes (lib/themes): companies whose own calls show something concrete behind the theme.
 const THEMES = (themesStore as unknown as ThemesStore);
-import { livePriceCheck, CALLS, type Call, type NoteIndex } from '@/lib/sector-overviews/shared';
+import type { NoteIndex } from '@/lib/sector-overviews/shared';
 
 export const COLOR_THEMES = {
     blue: { name: 'Blue', bg: 'bg-[#D4E5F7]', text: 'text-[#4A7AAF]', dot: 'bg-[#4A7AAF]' },
@@ -25,14 +25,6 @@ export const COLOR_THEMES = {
 };
 
 export type ColorThemeKey = keyof typeof COLOR_THEMES;
-
-// Live price check colours, as in the notes' valuation table (no red: stretched is light purple).
-const CHECK_STYLE: Record<string, string> = {
-    Fits: 'bg-emerald-50 text-emerald-700 border-emerald-200',
-    Full: 'bg-amber-50 text-amber-700 border-amber-200',
-    Stretched: 'bg-[#F3EEFC] text-[#6B3FA0] border-[#DDCDF5]',
-    'n/a': 'bg-gray-50 text-gray-400 border-gray-200',
-};
 
 export interface EnrichedCompany {
     id: string;
@@ -223,21 +215,9 @@ export const SectorList = ({ sectors, noteIndex, toolbarExtras }: { sectors: Sec
     const [themeKey, setThemeKey] = useState('');
     const activeTheme = THEMES.themes.find(t => t.key === themeKey);
     const themeBy = useMemo(() => new Map<string, ThemeCompany>((activeTheme?.companies || []).map(c => [c.company, c])), [activeTheme]);
-    // The call each sector note gives a company (own / follow / wait / pass / avoid), from the
-    // small index the page sends; the notes themselves load when a sector or card is opened.
-    const callInfo = useMemo(() => new Map(Object.entries(noteIndex.calls)), [noteIndex]);
+    // Which sectors have a written note, from the small index the page sends; the notes
+    // themselves load when a sector or card is opened.
     const noteSectors = useMemo(() => new Set(noteIndex.sectors), [noteIndex]);
-    const calls = useMemo(() => new Map([...callInfo].map(([k, v]) => [k, v.call])), [callInfo]);
-    const [callFilter, setCallFilter] = useState<Call | ''>('');
-    const callCounts = useMemo(() => {
-        const seen = new Set<string>();
-        const n: Record<string, number> = {};
-        sectors.filter(s => !isPortfolioSector(s.sector)).forEach(s => s.companies.forEach(co => {
-            const c = calls.get(co.name.trim().toLowerCase());
-            if (c && !seen.has(co.id)) { seen.add(co.id); n[c] = (n[c] || 0) + 1; }
-        }));
-        return n;
-    }, [sectors, calls]);
     // Only one company row is open at a time. Keyed by sector too, because
     // ZPortfolio repeats companies that are also listed in their own sector.
     const [openRowKey, setOpenRowKey] = useState<string | null>(null);
@@ -317,18 +297,10 @@ export const SectorList = ({ sectors, noteIndex, toolbarExtras }: { sectors: Sec
             })).filter(sector => sector.companies.length > 0);
         }
 
-        // 7. The note's call
-        if (callFilter) {
-            result = result.map(sector => ({
-                ...sector,
-                companies: sector.companies.filter(co => calls.get(co.name.trim().toLowerCase()) === callFilter)
-            })).filter(sector => sector.companies.length > 0);
-        }
-
         // 7b. While searching or filtering, ZPortfolio would only repeat companies
         // already shown under their own sector, so it is left out.
         const filtering = !!searchQuery.trim() || convictionFilter !== 'ALL' || guidanceOnly || scoreBand !== null
-            || bigMoveOnly || holdingOnly || !!activeTag || !!activeTheme || !!callFilter;
+            || bigMoveOnly || holdingOnly || !!activeTag || !!activeTheme;
         if (filtering) result = result.filter(sector => !isPortfolioSector(sector.sector));
 
         // 8. Sort
@@ -348,7 +320,7 @@ export const SectorList = ({ sectors, noteIndex, toolbarExtras }: { sectors: Sec
             });
             return { ...sector, companies: sortedCompanies };
         });
-    }, [sectors, searchQuery, sortBy, convictionFilter, guidanceOnly, scoreBand, bigMoveOnly, holdingOnly, activeTag, companiesWith, callFilter, calls, activeTheme, themeBy]);
+    }, [sectors, searchQuery, sortBy, convictionFilter, guidanceOnly, scoreBand, bigMoveOnly, holdingOnly, activeTag, companiesWith, activeTheme, themeBy]);
 
     // Every company once (ZPortfolio repeats them), so a sector note can still find a
     // company that has been moved to another sector.
@@ -453,19 +425,6 @@ export const SectorList = ({ sectors, noteIndex, toolbarExtras }: { sectors: Sec
                             ? 'bg-purple-500 text-white border-purple-500'
                             : 'bg-white text-gray-400 border-gray-200 hover:border-gray-300 hover:text-gray-600'}`}
                     >± 20 Score Move</button>
-                    <select
-                        value={callFilter}
-                        onChange={e => setCallFilter(e.target.value as Call | '')}
-                        title="Only companies the sector notes give this call"
-                        className={`px-1.5 py-0.5 text-[10px] font-medium rounded border transition-all cursor-pointer focus:outline-none ${callFilter
-                            ? 'bg-[#4A7AAF] text-white border-[#4A7AAF]'
-                            : 'bg-white text-gray-400 border-gray-200 hover:border-gray-300 hover:text-gray-600'}`}
-                    >
-                        <option value="">Note's call</option>
-                        {CALLS.map(c => (
-                            <option key={c} value={c}>{c.charAt(0).toUpperCase() + c.slice(1)} ({callCounts[c] || 0})</option>
-                        ))}
-                    </select>
                     {allTags.length > 0 && (
                         <select
                             value={activeTag}
@@ -522,14 +481,10 @@ export const SectorList = ({ sectors, noteIndex, toolbarExtras }: { sectors: Sec
                     count={s.companies.length}
                     companies={s.companies}
                     allCompanies={allCompanies}
-                    defaultOpen={searchQuery.length > 0 || convictionFilter !== 'ALL' || guidanceOnly || scoreBand !== null || bigMoveOnly || holdingOnly || !!activeTag || !!callFilter || !!activeTheme}
+                    defaultOpen={searchQuery.length > 0 || convictionFilter !== 'ALL' || guidanceOnly || scoreBand !== null || bigMoveOnly || holdingOnly || !!activeTag || !!activeTheme}
                 >
                     {s.companies.map(co => {
                         const rowKey = `${s.sector}:${co.ticker}`;
-                        // With the call filter on, each row shows the note's call beside
-                        // today's live price check, so drift is visible at a glance.
-                        const ci = callFilter ? callInfo.get(co.name.trim().toLowerCase()) : undefined;
-                        const check = ci ? livePriceCheck(ci, { marketCap: co.marketCap, peRatio: co.peRatio }) : 'n/a';
                         // With a theme on, each row says why the company is in it.
                         const th = activeTheme ? themeBy.get(co.name) : undefined;
                         return (
@@ -540,15 +495,6 @@ export const SectorList = ({ sectors, noteIndex, toolbarExtras }: { sectors: Sec
                                             {th.level === 'now' ? 'Orders or revenue now' : 'Building'}
                                         </span>
                                         <span className="text-gray-600 leading-snug">{th.why} <span className="text-gray-400">({th.source})</span></span>
-                                    </div>
-                                )}
-                                {ci && (
-                                    <div className="flex items-center gap-1.5 px-3 pt-1.5 -mb-1 text-[10px] bg-white">
-                                        <span className="px-1.5 py-px rounded bg-[#D4E5F7] text-[#4A7AAF] font-semibold uppercase tracking-wide">{ci.call}</span>
-                                        <span className="text-gray-400">price today</span>
-                                        <span className={`px-1.5 py-px rounded border font-medium ${CHECK_STYLE[check]}`}>
-                                            {check === 'n/a' ? 'not measured' : check.toLowerCase()}
-                                        </span>
                                     </div>
                                 )}
                                 <CompanyRow

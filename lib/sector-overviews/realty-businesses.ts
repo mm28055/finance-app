@@ -66,7 +66,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Arvind SmartSpaces',
-        inShort: ["**The Lalbhai group's developer**: plotted land, villas and flats in Ahmedabad and Bengaluru, now adding Mumbai redevelopment; 9.8 mn sq ft delivered, with revenue booked on completion.", "**Good:** FY26 bookings rose 22% to a record ₹1,550cr as guided, Q1 FY27 bookings rose 147% without a launch, and India Ratings upgraded it to AA-. **Watch:** debt is rising on purpose towards ₹800–850cr of net debt, its Mumbai projects have no delivery record yet, and Q1's 49% margin came from one unusually profitable handover (the guide for new sales is 22–25%).", "**Verdict: follow.** Operating cash was −₹164cr against ₹326cr of profit over FY22–FY26 (−₹170cr in FY26), because land buying counts as operating spending; strong bookings and a fair price, but own it only once filed operating cash turns positive and net debt stays within India Ratings' band."],
+        inShort: ["**The Lalbhai group's developer**: plotted land, villas and flats in Ahmedabad and Bengaluru, now adding Mumbai redevelopment; 9.8 mn sq ft delivered, with revenue booked on completion.", "**Good:** FY26 bookings rose 22% to a record ₹1,550cr as guided, Q1 FY27 bookings rose 147% without a launch, and India Ratings upgraded it to AA-. **Watch:** debt is rising on purpose towards ₹800–850cr of net debt, its Mumbai projects have no delivery record yet, and Q1's 49% margin came from one unusually profitable handover (the guide for new sales is 22–25%).", "**Verdict:** Operating cash was −₹164cr against ₹326cr of profit over FY22–FY26 (−₹170cr in FY26), because land buying counts as operating spending; strong bookings and a fair price, but own it only once filed operating cash turns positive and net debt stays within India Ratings' band."],
         tagline: "A three-city developer of plotted land, villas and apartments for middle- and high-income buyers, backed by the Lalbhai (Arvind) group and HDFC Capital.",
         revenue: '₹564cr (FY26, consolidated)',
         products: [
@@ -93,7 +93,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Keystone Realtors',
-        inShort: ["**Rustomjee's flagship**: Mumbai-region homes built mostly through housing-society and cluster redevelopment, from Thane townships to super-luxury in Bandra; more than 29 mn sq ft completed.", "**Good:** it met or beat every FY26 target, ICRA upgraded it to AA-, and its margin is rising as low-price legacy projects roll off. **Bad:** Q1 FY27 pre-sales were only 12% of the ₹5,000cr target, the big cluster launches need government committees, and Crown's flat owners seek damages reported at ₹1,000cr.", "**Verdict: follow.** The cleanest record in Mumbai, but operating cash was −₹141cr against ₹610cr of profit over FY22–FY26 (−₹509cr in FY26, where land and approvals count as operating; its own figure was +₹715cr); follow it until the Crown suit is clearer and FY27 operating cash nears the guided ₹1,000cr."],
+        inShort: ["**Rustomjee's flagship**: Mumbai-region homes built mostly through housing-society and cluster redevelopment, from Thane townships to super-luxury in Bandra; more than 29 mn sq ft completed.", "**Good:** it met or beat every FY26 target, ICRA upgraded it to AA-, and its margin is rising as low-price legacy projects roll off. **Bad:** Q1 FY27 pre-sales were only 12% of the ₹5,000cr target, the big cluster launches need government committees, and Crown's flat owners seek damages reported at ₹1,000cr.", "**Verdict:** The cleanest record in Mumbai, but operating cash was −₹141cr against ₹610cr of profit over FY22–FY26 (−₹509cr in FY26, where land and approvals count as operating; its own figure was +₹715cr); follow it until the Crown suit is clearer and FY27 operating cash nears the guided ₹1,000cr."],
         tagline: "A Mumbai redevelopment specialist that rebuilds old society buildings and clusters into premium and luxury towers, investing about 10% of GDV before launch.",
         revenue: '₹2,635cr (FY26, consolidated)',
         products: [
@@ -120,7 +120,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Sunteck Realty',
-        inShort: ["**A Mumbai luxury developer**, from BKC and Nepean Sea Road to large townships at Naigaon and Vasai, with two rented office buildings and a half-share in a Downtown Dubai plot.", "**Good:** pre-sales grew 25% in FY26 and 19% in H1 FY27 (₹1,611cr), new sales carry 35–40% margins and India Ratings rates it AA. **Bad:** it collected under half of FY26 pre-sales and only ₹780cr in H1, borrowings rose to ₹940cr to buy land, Nepean Sea Road is now promised by March 2027 and Dubai has been taken out of the launch list.", "**Verdict: follow.** Steady growth, slow cash: ₹122cr of operating cash against ₹449cr of profit over FY22–FY26 (27%), and −₹432cr in FY26 as it bought land; follow it until collections catch up with sales."],
+        inShort: ["**A Mumbai luxury developer**, from BKC and Nepean Sea Road to large townships at Naigaon and Vasai, with two rented office buildings and a half-share in a Downtown Dubai plot.", "**Good:** pre-sales grew 25% in FY26 and 19% in H1 FY27 (₹1,611cr), new sales carry 35–40% margins and India Ratings rates it AA. **Bad:** it collected under half of FY26 pre-sales and only ₹780cr in H1, borrowings rose to ₹940cr to buy land, Nepean Sea Road is now promised by March 2027 and Dubai has been taken out of the launch list.", "**Verdict:** Steady growth, slow cash: ₹122cr of operating cash against ₹449cr of profit over FY22–FY26 (27%), and −₹432cr in FY26 as it bought land; follow it until collections catch up with sales."],
         tagline: "A Mumbai-region developer selling across three luxury bands, from ultra-luxury in BKC to low-cost townships at Naigaon, with a growing rental plan.",
         revenue: '₹1,124cr (FY26, consolidated)',
         products: [
@@ -148,7 +148,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Mahindra Life. Dev',
-        inShort: ["**Mahindra & Mahindra's developer** (52.41% owned): homes in Mumbai, Pune and Bengaluru plus industrial parks in Chennai and Jaipur, mostly through joint ventures with partners such as Mitsui Fudosan and Sumitomo.", "**Good:** net cash after a ₹1,500cr rights issue, an AA rating, a pipeline of about ₹50,000cr and H1 FY27 pre-sales up 66% to ₹1,988cr. **Watch:** most profit arrives through joint ventures, about ₹35,000cr of the pipeline is slow Mumbai work, and its CEO says ‘we have seen the best of the current cycle’.", "**Verdict: follow.** A strong parent and a big pipeline, but filed operating cash was −₹1,948cr against ₹722cr of profit over FY22–FY26 (−₹545cr in FY26), partly because joint-venture cash is not consolidated and land counts as operating (its own figure was +₹840cr in FY26); follow it through FY27's sales target."],
+        inShort: ["**Mahindra & Mahindra's developer** (52.41% owned): homes in Mumbai, Pune and Bengaluru plus industrial parks in Chennai and Jaipur, mostly through joint ventures with partners such as Mitsui Fudosan and Sumitomo.", "**Good:** net cash after a ₹1,500cr rights issue, an AA rating, a pipeline of about ₹50,000cr and H1 FY27 pre-sales up 66% to ₹1,988cr. **Watch:** most profit arrives through joint ventures, about ₹35,000cr of the pipeline is slow Mumbai work, and its CEO says ‘we have seen the best of the current cycle’.", "**Verdict:** A strong parent and a big pipeline, but filed operating cash was −₹1,948cr against ₹722cr of profit over FY22–FY26 (−₹545cr in FY26), partly because joint-venture cash is not consolidated and land counts as operating (its own figure was +₹840cr in FY26); follow it through FY27's sales target."],
         tagline: "The Mahindra group's property arm, building mid-premium homes in three cities and leasing industrial land in integrated business cities.",
         revenue: '₹1,178cr (FY26, consolidated)',
         products: [
@@ -175,7 +175,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Ashiana Housing',
-        inShort: ["**A 40-year-old developer of senior-living communities and family homes** in Jaipur, Bhiwadi, Gurugram, Pune, Chennai and Jamshedpur, funded mostly by buyers' advances.", "**Good:** about ₹785cr of net cash (company figure), senior-living bookings up 55% to ₹570cr, and ₹2,040cr of booked homes due for handover in FY27. **Bad:** Q1 FY27 bookings fell to ₹358cr from ₹431cr, and it warns pre-sales may dip for a year or two while it spends ₹800–1,000cr on land.", "**Verdict: follow.** Conservative and cash-rich; follow it as senior living grows."],
+        inShort: ["**A 40-year-old developer of senior-living communities and family homes** in Jaipur, Bhiwadi, Gurugram, Pune, Chennai and Jamshedpur, funded mostly by buyers' advances.", "**Good:** about ₹785cr of net cash (company figure), senior-living bookings up 55% to ₹570cr, and ₹2,040cr of booked homes due for handover in FY27. **Bad:** Q1 FY27 bookings fell to ₹358cr from ₹431cr, and it warns pre-sales may dip for a year or two while it spends ₹800–1,000cr on land.", "**Verdict:** Conservative and cash-rich; follow it as senior living grows."],
         tagline: "A conservative North and West India developer becoming a senior-living specialist, building large, amenity-heavy communities mostly on revenue-share land.",
         revenue: '₹1,143cr (FY26, consolidated)',
         products: [
@@ -201,7 +201,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Brigade Enterprises',
-        inShort: ["**A Bengaluru-led developer that also owns offices, Orion malls and nine hotels**; homes and other property for sale were 60% of Q1 FY27 revenue, rent 28% and hotels 12%.", "**Good:** rent-earning offices carry 86% of its debt, and the residential margin recovered from 12% to 21% as promised. **Bad:** pre-sales have fallen year on year for six quarters (Q2 FY27 −10%, though prices rose 29%), the FY27 launch plan was cut by about a fifth and H1 pre-sales were ₹2,888cr against a ₹9,000cr year, and the space Amazon vacated at WTC Bengaluru will take 3–4 quarters to re-let.", "**Verdict: follow.** A sound business in a slow patch; buy when launches start arriving on time and pre-sales grow again."],
+        inShort: ["**A Bengaluru-led developer that also owns offices, Orion malls and nine hotels**; homes and other property for sale were 60% of Q1 FY27 revenue, rent 28% and hotels 12%.", "**Good:** rent-earning offices carry 86% of its debt, and the residential margin recovered from 12% to 21% as promised. **Bad:** pre-sales have fallen year on year for six quarters (Q2 FY27 −10%, though prices rose 29%), the FY27 launch plan was cut by about a fifth and H1 pre-sales were ₹2,888cr against a ₹9,000cr year, and the space Amazon vacated at WTC Bengaluru will take 3–4 quarters to re-let.", "**Verdict:** A sound business in a slow patch; buy when launches start arriving on time and pre-sales grow again."],
         tagline: "A Bengaluru developer of homes and offices, with about 9.4 mn sq ft of rented offices and malls and nine hotels, selling homes in Bengaluru, Chennai and Hyderabad.",
         revenue: '₹5,697cr (FY26, consolidated)',
         products: [
@@ -229,7 +229,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Sobha',
-        inShort: ["**A Bengaluru-led developer that builds almost everything itself**, from concrete and glazing to interiors, now selling heavily in Gurugram and Greater Noida too.", "**Good:** record Q1 FY27 pre-sales of ₹3,656cr (up 76%), net cash and ₹20,553cr of sold homes still to book. **Bad:** the operating margin has been 3–8% for five quarters and the promised recovery keeps moving out; an Enforcement Directorate attachment of ₹201.6cr of land, tied to a land advance to promoter-linked Technobuild, is under appeal.", "**Verdict: follow.** Sales and balance sheet are strong; buy once the margin actually recovers."],
+        inShort: ["**A Bengaluru-led developer that builds almost everything itself**, from concrete and glazing to interiors, now selling heavily in Gurugram and Greater Noida too.", "**Good:** record Q1 FY27 pre-sales of ₹3,656cr (up 76%), net cash and ₹20,553cr of sold homes still to book. **Bad:** the operating margin has been 3–8% for five quarters and the promised recovery keeps moving out; an Enforcement Directorate attachment of ₹201.6cr of land, tied to a land advance to promoter-linked Technobuild, is under appeal.", "**Verdict:** Sales and balance sheet are strong; buy once the margin actually recovers."],
         tagline: "A backward-integrated home builder with its own plants and 10,300 technicians, selling premium and luxury homes in Bengaluru, NCR and Kerala, plus a construction business for outside clients.",
         revenue: '₹5,190cr (FY26, consolidated)',
         products: [
@@ -257,7 +257,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Raymond Realty',
-        inShort: ["**The Raymond group's developer**: a 100-acre Thane township on the group's old factory land plus eight joint developments in Bandra, BKC, Wadala, Sion, Mahim, Kandivali and Parel; listed in July 2025.", "**Good:** H1 FY27 bookings rose 111% to ₹1,602cr, collections rose 67% in Q2, joint developments bring most of the sales, and CARE rates it A+. **Bad:** operating cash was −₹910cr in FY26, it expects two more cash-negative years, interest cut Q1 profit to ₹13cr, and Thane, its cash engine, sells less each year.", "**Verdict: wait.** Growing fast on borrowed time; the cash burn has to end first."],
+        inShort: ["**The Raymond group's developer**: a 100-acre Thane township on the group's old factory land plus eight joint developments in Bandra, BKC, Wadala, Sion, Mahim, Kandivali and Parel; listed in July 2025.", "**Good:** H1 FY27 bookings rose 111% to ₹1,602cr, collections rose 67% in Q2, joint developments bring most of the sales, and CARE rates it A+. **Bad:** operating cash was −₹910cr in FY26, it expects two more cash-negative years, interest cut Q1 profit to ₹13cr, and Thane, its cash engine, sells less each year.", "**Verdict:** Growing fast on borrowed time; the cash burn has to end first."],
         tagline: "A Mumbai-region developer moving from one paid-for Thane township to capital-light joint developments in prime Mumbai.",
         revenue: '₹2,991cr (FY26, consolidated)',
         products: [
@@ -283,7 +283,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Puravankara',
-        inShort: ["**A 50-year-old Bengaluru developer** selling under three brands (Puravankara premium, Provident mid-market, Purva Land plots) in Bengaluru, Chennai, Kochi, Pune and Mumbai, and now Greater Noida.", "**Good:** record FY26 pre-sales of ₹7,407cr (+55%) and Q1 FY27 up 28%, with prices up 18–21%. **Bad:** net debt is 1.57 times equity at 11.12%, so interest roughly equals operating profit, and it keeps buying land while promising to cut debt; it has missed RERA deadlines on 2.1 mn sq ft, and its auditor flags legal cases including a Benami Act notice.", "**Verdict: wait.** Sales are strong; wait until debt actually falls."],
+        inShort: ["**A 50-year-old Bengaluru developer** selling under three brands (Puravankara premium, Provident mid-market, Purva Land plots) in Bengaluru, Chennai, Kochi, Pune and Mumbai, and now Greater Noida.", "**Good:** record FY26 pre-sales of ₹7,407cr (+55%) and Q1 FY27 up 28%, with prices up 18–21%. **Bad:** net debt is 1.57 times equity at 11.12%, so interest roughly equals operating profit, and it keeps buying land while promising to cut debt; it has missed RERA deadlines on 2.1 mn sq ft, and its auditor flags legal cases including a Benami Act notice.", "**Verdict:** Sales are strong; wait until debt actually falls."],
         tagline: "A multi-city home builder with its own construction arm and a growing Mumbai redevelopment book, carrying some of the highest-cost debt among listed developers.",
         revenue: '₹3,740cr (FY26, consolidated)',
         products: [
@@ -310,7 +310,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Sri Lotus',
-        inShort: ["**A Mumbai luxury developer that rebuilds old housing societies** in Juhu, Versova, Bandra and Prabhadevi, selling at about ₹86,000 per sq ft; listed in August 2025.", "**Good:** H1 FY27 pre-sales rose 176% to ₹879cr, the Q2 operating margin was 40%, it kept its ₹1,800–2,000cr FY27 guide and it holds net cash. **Bad:** it books profit as it builds but collected only ₹209cr in H1 (₹376cr against ₹769cr of FY26 revenue); launches keep slipping (Lotus Monarch by a year), and the promoter must sell more shares.", "**Verdict: wait.** High margins, but collections and launches need to catch up first."],
+        inShort: ["**A Mumbai luxury developer that rebuilds old housing societies** in Juhu, Versova, Bandra and Prabhadevi, selling at about ₹86,000 per sq ft; listed in August 2025.", "**Good:** H1 FY27 pre-sales rose 176% to ₹879cr, the Q2 operating margin was 40%, it kept its ₹1,800–2,000cr FY27 guide and it holds net cash. **Bad:** it books profit as it builds but collected only ₹209cr in H1 (₹376cr against ₹769cr of FY26 revenue); launches keep slipping (Lotus Monarch by a year), and the promoter must sell more shares.", "**Verdict:** High margins, but collections and launches need to catch up first."],
         tagline: "An asset-light Mumbai developer of sea-facing luxury homes and offices, built mostly by redeveloping old society buildings rather than buying land.",
         revenue: '₹769cr (FY26, consolidated)',
         products: [
@@ -333,7 +333,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Max Estates',
-        inShort: ["**The Max Group's developer in Noida, Gurugram and Delhi**: fully let Grade-A offices that bring in all of today's revenue, plus premium homes that will be booked from FY28; New York Life owns about 20.4%.", "**Good:** about ₹13,500cr of sold homes still to book, fully let offices and a first rating of ICRA A+. **Bad:** it missed FY26 pre-sales guidance and then dropped guidance, has delivered only about 2 mn sq ft of homes, pays sister company Antara about 9–9.5% of senior-living sales, and is buying 84.7 acres of Delhi land from its promoter group for new shares.", "**Verdict: wait.** Real value, but wait for handovers and cleaner related-party dealings."],
+        inShort: ["**The Max Group's developer in Noida, Gurugram and Delhi**: fully let Grade-A offices that bring in all of today's revenue, plus premium homes that will be booked from FY28; New York Life owns about 20.4%.", "**Good:** about ₹13,500cr of sold homes still to book, fully let offices and a first rating of ICRA A+. **Bad:** it missed FY26 pre-sales guidance and then dropped guidance, has delivered only about 2 mn sq ft of homes, pays sister company Antara about 9–9.5% of senior-living sales, and is buying 84.7 acres of Delhi land from its promoter group for new shares.", "**Verdict:** Real value, but wait for handovers and cleaner related-party dealings."],
         tagline: "A Delhi NCR developer of rented offices and premium ‘LiveWell’ housing communities, some with senior-living homes run by its sister company Antara.",
         revenue: '₹199cr (FY26, consolidated)',
         products: [
@@ -360,7 +360,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Ajmera Realty',
-        inShort: ["**A five-decade Mumbai developer** centred on the Wadala township (Manhattan and Greenfinity), with projects in Bhandup, Vikhroli, Bandra, Versova and Bengaluru and land at Kanjurmarg.", "**Good:** FY26 pre-sales rose 57% to ₹1,701cr, beating guidance, with debt at 0.53 times equity against 0.85 allowed. **Bad:** Q1 FY27 pre-sales were only ₹146cr, management did not repeat its ₹2,200cr target, 95% of FY27 launch value sits in H2 and its debt costs 11%.", "**Verdict: wait.** A strong year followed by an empty quarter; wait for the H2 launches and Kanjurmarg."],
+        inShort: ["**A five-decade Mumbai developer** centred on the Wadala township (Manhattan and Greenfinity), with projects in Bhandup, Vikhroli, Bandra, Versova and Bengaluru and land at Kanjurmarg.", "**Good:** FY26 pre-sales rose 57% to ₹1,701cr, beating guidance, with debt at 0.53 times equity against 0.85 allowed. **Bad:** Q1 FY27 pre-sales were only ₹146cr, management did not repeat its ₹2,200cr target, 95% of FY27 launch value sits in H2 and its debt costs 11%.", "**Verdict:** A strong year followed by an empty quarter; wait for the H2 launches and Kanjurmarg."],
         tagline: "A Mumbai developer whose value rests on a car-free township at Wadala, moving to asset-light redevelopment and joint development.",
         revenue: '₹1,090cr (FY26, consolidated)',
         products: [
@@ -384,7 +384,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Shriram Properties',
-        inShort: ["**A mid-market developer in Bengaluru, Chennai, Kolkata and Pune**, mostly through joint developments; its promoters own only 27.89%.", "**Good:** record Q1 FY27 sales of ₹484cr, net debt of 0.29 times equity, a positive CRISIL outlook and Kolkata land that could release ₹1,200–1,400cr of cash. **Bad:** it missed FY26 sales guidance, none of its nine remaining FY27 launches had approval at June, contested tax claims of about ₹628cr are roughly two-fifths of its net worth, and its auditor flags an Enforcement Directorate search.", "**Verdict: wait.** Cheap for reasons; wait for the approvals and the tax cases."],
+        inShort: ["**A mid-market developer in Bengaluru, Chennai, Kolkata and Pune**, mostly through joint developments; its promoters own only 27.89%.", "**Good:** record Q1 FY27 sales of ₹484cr, net debt of 0.29 times equity, a positive CRISIL outlook and Kolkata land that could release ₹1,200–1,400cr of cash. **Bad:** it missed FY26 sales guidance, none of its nine remaining FY27 launches had approval at June, contested tax claims of about ₹628cr are roughly two-fifths of its net worth, and its auditor flags an Enforcement Directorate search.", "**Verdict:** Cheap for reasons; wait for the approvals and the tax cases."],
         tagline: "An asset-light South India developer of mid-market and affordable homes, plots and villas, part of the Shriram group.",
         revenue: '₹1,267cr (FY26, consolidated)',
         products: [
@@ -410,7 +410,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Eldeco Housing & Ind',
-        inShort: ["**The Eldeco group's listed Lucknow developer**: plotted townships, villas, apartments and small commercial projects; FY26 revenue ₹165cr.", "**Good:** FY26 bookings more than doubled to ₹744cr on Solano Gardens, Q1 FY27 margins beat guidance on plots at about 60% gross, and a ₹52.3cr loan to a promoter company was repaid. **Bad:** it gives no bookings guidance, its four new parcels still await approvals, and its accounts say balances are ‘subject to reconciliation and confirmation’.", "**Verdict: wait.** High margins, vague plans; wait for the new parcels to launch."],
+        inShort: ["**The Eldeco group's listed Lucknow developer**: plotted townships, villas, apartments and small commercial projects; FY26 revenue ₹165cr.", "**Good:** FY26 bookings more than doubled to ₹744cr on Solano Gardens, Q1 FY27 margins beat guidance on plots at about 60% gross, and a ₹52.3cr loan to a promoter company was repaid. **Bad:** it gives no bookings guidance, its four new parcels still await approvals, and its accounts say balances are ‘subject to reconciliation and confirmation’.", "**Verdict:** High margins, vague plans; wait for the new parcels to launch."],
         tagline: "A small, high-margin Lucknow developer of plotted townships and group housing, buying land at government auctions.",
         revenue: '₹165cr (FY26, consolidated)',
         products: [
@@ -437,7 +437,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Signatureglobal Ind.',
-        inShort: ["**A Gurugram developer that grew on affordable housing** and is moving to mid-income and luxury towers, branded residences and a commercial joint venture with RMZ.", "**Good:** selling prices rose from ₹11,762 to ₹17,093 per sq ft in two years, and it has 93 licensed acres on the Southern Peripheral Road. **Bad:** pre-sales fell 19% in FY26 and 25% in Q1 FY27, collections came in a third below guidance, net debt nearly doubled to ₹390cr in a quarter, and FY26 profit was almost all a one-off ₹1,267cr gain.", "**Verdict: wait.** The move upmarket is working on price, but sales, cash and core profit are shrinking."],
+        inShort: ["**A Gurugram developer that grew on affordable housing** and is moving to mid-income and luxury towers, branded residences and a commercial joint venture with RMZ.", "**Good:** selling prices rose from ₹11,762 to ₹17,093 per sq ft in two years, and it has 93 licensed acres on the Southern Peripheral Road. **Bad:** pre-sales fell 19% in FY26 and 25% in Q1 FY27, collections came in a third below guidance, net debt nearly doubled to ₹390cr in a quarter, and FY26 profit was almost all a one-off ₹1,267cr gain.", "**Verdict:** The move upmarket is working on price, but sales, cash and core profit are shrinking."],
         tagline: "A Gurugram and Sohna home builder that outsources construction, moving from government-policy affordable housing to premium high-rise towers.",
         revenue: '₹2,596cr (FY26, consolidated)',
         products: [
@@ -464,7 +464,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Arkade',
-        inShort: ["**A Mumbai developer of mid-premium homes through society redevelopment**, now also building on two large bought sites at Thane and Filmistan in Goregaon; listed in September 2024.", "**Good:** net debt is only ₹5cr and it sells about 95% of its stock before completion. **Bad:** it wrote off ₹182cr on Filmistan tenancy rights (its auditor added an emphasis of matter), cut its FY27 growth and margin guides within a quarter, and moved the Filmistan launch to FY28.", "**Verdict: wait.** A small company stretching; wait for Thane to launch and guidance to hold."],
+        inShort: ["**A Mumbai developer of mid-premium homes through society redevelopment**, now also building on two large bought sites at Thane and Filmistan in Goregaon; listed in September 2024.", "**Good:** net debt is only ₹5cr and it sells about 95% of its stock before completion. **Bad:** it wrote off ₹182cr on Filmistan tenancy rights (its auditor added an emphasis of matter), cut its FY27 growth and margin guides within a quarter, and moved the Filmistan launch to FY28.", "**Verdict:** A small company stretching; wait for Thane to launch and guidance to hold."],
         tagline: "A Mumbai suburban developer that grew on low-capital society redevelopments and used its IPO money to buy two big greenfield sites.",
         revenue: '₹816cr (FY26, consolidated)',
         products: [
@@ -487,7 +487,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Suraj Estate',
-        inShort: ["**A South Central Mumbai developer that rebuilds old tenanted buildings** in Mahim, Dadar and Prabhadevi and now sells offices at Suraj One Business Bay; listed in December 2023.", "**Good:** a real niche (it claims 61% of its market), FY26 pre-sales guidance met at ₹615cr and 37–40% margins on legacy land. **Bad:** its auditor reports ₹16.5cr of income tax paid more than six months late, Q1 FY27 collections fell 25%, and net debt reached ₹614cr with no credit rating.", "**Verdict: pass.** A real niche with early liquidity warnings."],
+        inShort: ["**A South Central Mumbai developer that rebuilds old tenanted buildings** in Mahim, Dadar and Prabhadevi and now sells offices at Suraj One Business Bay; listed in December 2023.", "**Good:** a real niche (it claims 61% of its market), FY26 pre-sales guidance met at ₹615cr and 37–40% margins on legacy land. **Bad:** its auditor reports ₹16.5cr of income tax paid more than six months late, Q1 FY27 collections fell 25%, and net debt reached ₹614cr with no credit rating.", "**Verdict:** A real niche with early liquidity warnings."],
         tagline: "A Mumbai redevelopment specialist in cessed, tenant-occupied buildings, shifting towards commercial offices on bought land.",
         revenue: '₹556cr (FY26, consolidated)',
         products: [
@@ -513,7 +513,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Arihant Superstruct.',
-        inShort: ["**A Navi Mumbai developer of affordable, mid-income and villa projects** in Panvel, Kharghar, Shilphata and Chowk, plus Jodhpur, now adding hotels with ITC and Radisson.", "**Good:** early, cheap land in Navi Mumbai's growth corridor and 1,721 homes delivered in FY26. **Bad:** net debt is about 1.8 times equity, including about ₹400cr of promoter loans at 13–13.5%, FY26 interest exceeded pre-tax profit, and it cut FY27 growth guidance within a quarter while starting a ₹500cr hotel programme; it also changed auditors in September.", "**Verdict: pass.** Too much debt for the returns."],
+        inShort: ["**A Navi Mumbai developer of affordable, mid-income and villa projects** in Panvel, Kharghar, Shilphata and Chowk, plus Jodhpur, now adding hotels with ITC and Radisson.", "**Good:** early, cheap land in Navi Mumbai's growth corridor and 1,721 homes delivered in FY26. **Bad:** net debt is about 1.8 times equity, including about ₹400cr of promoter loans at 13–13.5%, FY26 interest exceeded pre-tax profit, and it cut FY27 growth guidance within a quarter while starting a ₹500cr hotel programme; it also changed auditors in September.", "**Verdict:** Too much debt for the returns."],
         tagline: "A Navi Mumbai home builder moving from affordable flats to premium villas and hotels, funded heavily by debt, including promoter loans.",
         revenue: '₹551cr (FY26, consolidated)',
         products: [
@@ -539,7 +539,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Ganesh Housing',
-        inShort: ["**An Ahmedabad land owner** with about 510 acres, fully paid, that earns mostly by selling land, plus one office campus (Million Minds) and one housing project.", "**Good:** cheap, paid-for land and FY27 guidance of ₹1,000–1,200cr of revenue. **Bad:** ₹385cr is lent to related parties and ₹519cr advanced for land ‘on behalf of the Group’, with the auditor flagging recovery risk, it sold a plot it had promised to develop to an unnamed buyer at an undisclosed price, and launch and leasing dates keep slipping.", "**Verdict: avoid.** Valuable land, but promoter dealings come before shareholders."],
+        inShort: ["**An Ahmedabad land owner** with about 510 acres, fully paid, that earns mostly by selling land, plus one office campus (Million Minds) and one housing project.", "**Good:** cheap, paid-for land and FY27 guidance of ₹1,000–1,200cr of revenue. **Bad:** ₹385cr is lent to related parties and ₹519cr advanced for land ‘on behalf of the Group’, with the auditor flagging recovery risk, it sold a plot it had promised to develop to an unnamed buyer at an undisclosed price, and launch and leasing dates keep slipping.", "**Verdict:** Valuable land, but promoter dealings come before shareholders."],
         tagline: "An Ahmedabad developer whose profits come mainly from selling land bought decades ago, now building its first large office campus.",
         revenue: '₹511cr (FY26, consolidated)',
         products: [
@@ -565,7 +565,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Marathon NextgenReal',
-        inShort: ["**The listed arm of Mumbai's Marathon group**: Monte South (Byculla), Nexzone (Panvel), the Neo projects (Bhandup) and Futurex offices, with a merger of promoter entities pending.", "**Good:** a ₹900cr QIP cleared its bank debt, and the merger would bring in about 418 acres. **Bad:** it has lent ₹822.9cr on demand to its promoter's holding company, shareholders were asked to allow up to ₹1,000cr, and other income was 57% of FY26 pre-tax profit.", "**Verdict: avoid.** The listed company is financing its promoter."],
+        inShort: ["**The listed arm of Mumbai's Marathon group**: Monte South (Byculla), Nexzone (Panvel), the Neo projects (Bhandup) and Futurex offices, with a merger of promoter entities pending.", "**Good:** a ₹900cr QIP cleared its bank debt, and the merger would bring in about 418 acres. **Bad:** it has lent ₹822.9cr on demand to its promoter's holding company, shareholders were asked to allow up to ₹1,000cr, and other income was 57% of FY26 pre-tax profit.", "**Verdict:** The listed company is financing its promoter."],
         tagline: "A Mumbai-region developer of luxury, mid-income and affordable homes and offices, much of whose balance sheet is lent to its promoter company.",
         revenue: '₹496cr (FY26, consolidated)',
         products: [
@@ -596,7 +596,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**India's largest owner of rented warehouses and factory sheds**, built by Blackstone since 2020: 46 parks and city centres in 10 markets, about 29.5 mn sq ft operating and as much again on land it already owns; listed in August 2026.",
             "**Good:** rent-like income with an 80–81% operating margin, 5% yearly rent increases, 7-year average leases, and contracted rent above ₹1,000cr a year; the IPO cut net debt to ₹2,765cr at September 2026. **Bad:** its first reported profit, ₹14cr in Q2 FY27, came only because ₹39cr of other income exceeded the ₹11cr pre-tax profit (FY26 loss ₹204cr; FY26 interest of ₹539cr exceeded operating profit of ₹531cr), top-10 tenants pay 43% of revenue, much of the network was bought from the promoter and others, and Blackstone, at 75.4%, will sell one day.",
-            "**Verdict: follow.** A real, growing rent business at a sensible price after a 24% fall from the IPO price, but wait to see reported profit and how Blackstone exits."
+            "**Verdict:** A real, growing rent business at a sensible price after a 24% fall from the IPO price, but wait to see reported profit and how Blackstone exits."
         ],
         "tagline": "A Blackstone-owned developer, owner and landlord of Grade A warehouses, factory buildings and in-city logistics centres across 10 Indian markets.",
         "revenue": "₹691cr (FY26, consolidated)",
@@ -700,7 +700,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**A Mumbai and Thane home builder** from the five-decade-old Kalpataru group, best known for the Kalpataru Parkcity township in Thane, luxury towers such as Vian at Lokhandwala, and housing-society redevelopments; listed in July 2025.",
             "**Good:** an old brand with about 18.4 mn sq ft delivered, about 15 mn sq ft due for completion over FY27–FY29, and refinancing has cut its borrowing cost to about 11%. **Bad:** **₹8,229cr of net debt (2.0 times equity)**, pre-sales were flat in H1 FY27 (₹2,587cr; Q2 ₹1,258cr, down 5%) against a ₹6,500cr target management kept on its Q2 call, net debt rose to ₹8,323cr at September, CRISIL cut its rating to BBB in September, and five years of filed operating cash plus about ₹3,000cr of new equity barely dented borrowings.",
-            "**Verdict: pass.** Too much costly debt for a business whose sales have stalled; the handover profits that could fix it are an FY28–FY29 story, and FY27 net debt is guided flat."
+            "**Verdict:** Too much costly debt for a business whose sales have stalled; the handover profits that could fix it are an FY28–FY29 story, and FY27 net debt is guided flat."
         ],
         "tagline": "A Mumbai-region developer of premium homes, townships and society redevelopments, carrying one of the heaviest debt loads among listed developers.",
         "revenue": "₹3,436cr (FY26, consolidated)",

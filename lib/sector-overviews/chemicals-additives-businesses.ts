@@ -56,7 +56,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'DDev Plastiks',
-        inShort: ["**India's leading maker of the plastic compounds that insulate and sheathe power cables**, with about a third of the market, six plants and exports to 55+ countries.", "**Good:** it earns 31% on capital because its plants are cheap, and it prices at cost plus a fixed spread per kilo. **Bad:** first-half FY27 volume grew only 1–2% against a 15% target, debtors rose to about ₹650cr by September as resin prices lifted every invoice, and only 47% of operating profit has turned into cash over five years.", "**Verdict: own.** The price asks for less growth than I expect, and the core business keeps compounding."],
+        inShort: ["**India's leading maker of the plastic compounds that insulate and sheathe power cables**, with about a third of the market, six plants and exports to 55+ countries.", "**Good:** it earns 31% on capital because its plants are cheap, and it prices at cost plus a fixed spread per kilo. **Bad:** first-half FY27 volume grew only 1–2% against a 15% target, debtors rose to about ₹650cr by September as resin prices lifted every invoice, and only 47% of operating profit has turned into cash over five years.", "**Verdict:** The price asks for less growth than I expect, and the core business keeps compounding."],
         tagline: "A cable-compound maker: it blends plastic resin with additives into the insulation and outer skin of power cables, and is starting a battery-storage assembly business.",
         revenue: '₹2,948cr (FY26, standalone)',
         products: [
@@ -85,7 +85,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Himadri Speciality',
-        inShort: ["**A coal-tar distiller that turns steel-plant waste into pitch for aluminium smelters and carbon black for tyres and plastics**, now adding battery materials and running the revived Birla Tyres.", "**Good:** owning its feedstock lifted the margin from 6% to 21% in four years and holds ₹1,025cr of net cash. **Bad:** only 54% of profit became cash over five years, other income and forex swings blur earnings, borrowings rose from ₹770cr in March to about ₹1,156cr in September 2026 as H1 operating cash turned negative (−₹154cr), and about ₹935cr is lent to the company that owns Birla Tyres.", "**Verdict: follow.** The best business here, but the price needs more growth than I expect."],
+        inShort: ["**A coal-tar distiller that turns steel-plant waste into pitch for aluminium smelters and carbon black for tyres and plastics**, now adding battery materials and running the revived Birla Tyres.", "**Good:** owning its feedstock lifted the margin from 6% to 21% in four years and holds ₹1,025cr of net cash. **Bad:** only 54% of profit became cash over five years, other income and forex swings blur earnings, borrowings rose from ₹770cr in March to about ₹1,156cr in September 2026 as H1 operating cash turned negative (−₹154cr), and about ₹935cr is lent to the company that owns Birla Tyres.", "**Verdict:** The best business here, but the price needs more growth than I expect."],
         tagline: "India's largest coal-tar distiller: pitch for aluminium and graphite electrodes, carbon black for tyres and specialty uses, and new battery-material lines.",
         revenue: '₹4,661cr (FY26, consolidated)',
         products: [
@@ -114,7 +114,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Sh. Pushkar Chem.',
-        inShort: ["**A sulphur-chain maker**: it burns sulphur into acid, turns the acid into dye intermediates and reactive dyes for cotton, and uses the spent acid to make fertiliser.", "**Good:** the integrated chain let it pass on a three- to four-fold sulphur rise, FY26 operating cash of ₹102cr beat operating profit, and Q2 FY27 revenue rose 58% and profit 96% on scarce Chinese dye intermediates and a strong Kharif season. **Bad:** free cash was negative in four of five years, Unit 6 has slipped again (trials from about December 2026, little or no sales this year), borrowings rose to ₹232cr by September, and promoters lend it money while it holds deposits.", "**Verdict: follow.** The price fits my growth estimate only if the new plants arrive close to plan."],
+        inShort: ["**A sulphur-chain maker**: it burns sulphur into acid, turns the acid into dye intermediates and reactive dyes for cotton, and uses the spent acid to make fertiliser.", "**Good:** the integrated chain let it pass on a three- to four-fold sulphur rise, FY26 operating cash of ₹102cr beat operating profit, and Q2 FY27 revenue rose 58% and profit 96% on scarce Chinese dye intermediates and a strong Kharif season. **Bad:** free cash was negative in four of five years, Unit 6 has slipped again (trials from about December 2026, little or no sales this year), borrowings rose to ₹232cr by September, and promoters lend it money while it holds deposits.", "**Verdict:** The price fits my growth estimate only if the new plants arrive close to plan."],
         tagline: "An integrated, zero-discharge sulphur-chain maker of acids, dye intermediates, reactive dyes and single super phosphate fertiliser, with nine plants in Maharashtra, Madhya Pradesh and Haryana.",
         revenue: '₹977cr (FY26, consolidated)',
         products: [
@@ -142,7 +142,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Sudarshan Chemicals',
-        inShort: ["**The world's second-largest pigment maker**, after buying Germany's insolvent Heubach group in March 2025: colours for paints, plastics and inks from 19 plants in 11 countries.", "**Good:** the Heubach turnaround is running well ahead of plan and net debt fell from ₹922cr to ₹531cr in nine months (company). **Bad:** other auditors cover 73% of revenue, it inherited a ₹264cr clean-up liability, and the promoters now hold only 8.2%.", "**Verdict: follow.** The recovery is real, but I want one more clean quarter before buying."],
+        inShort: ["**The world's second-largest pigment maker**, after buying Germany's insolvent Heubach group in March 2025: colours for paints, plastics and inks from 19 plants in 11 countries.", "**Good:** the Heubach turnaround is running well ahead of plan and net debt fell from ₹922cr to ₹531cr in nine months (company). **Bad:** other auditors cover 73% of revenue, it inherited a ₹264cr clean-up liability, and the promoters now hold only 8.2%.", "**Verdict:** The recovery is real, but I want one more clean quarter before buying."],
         tagline: "A global pigment maker: an Indian business (Sudarshan) earning about 15% margins, plus the much larger acquired Heubach group being nursed back to health, and a small equipment arm (RIECO).",
         revenue: '₹9,787cr (FY26, consolidated)',
         products: [
@@ -170,7 +170,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'JG Chemicals',
-        inShort: ["**India's largest zinc oxide maker**, recycling zinc scrap into the white powder that helps cure rubber in tyres, with about 31% of the Indian market.", "**Good:** debt-free with ₹168cr of net cash, and it supplies every Indian tyre major and nine of the world's top ten. **Bad:** the margin has stayed at 7–11% for five years, about half its sales go to a few large customers, and its new Dahej plant is late, with FY28 use cut to 50–60%.", "**Verdict: wait.** The price needs more growth than I expect until Dahej starts and margins hold."],
+        inShort: ["**India's largest zinc oxide maker**, recycling zinc scrap into the white powder that helps cure rubber in tyres, with about 31% of the Indian market.", "**Good:** debt-free with ₹168cr of net cash, and it supplies every Indian tyre major and nine of the world's top ten. **Bad:** the margin has stayed at 7–11% for five years, about half its sales go to a few large customers, and its new Dahej plant is late, with FY28 use cut to 50–60%.", "**Verdict:** The price needs more growth than I expect until Dahej starts and margins hold."],
         tagline: "A zinc recycler: it turns zinc dross, ash and scrap into 90+ grades of zinc oxide for tyres, pharma, ceramics and fertiliser.",
         revenue: '₹973cr (FY26, consolidated)',
         products: [
@@ -197,7 +197,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Nocil',
-        inShort: ["**India's largest rubber-chemicals maker**, selling the accelerators and antioxidants that cure tyre rubber and stop it cracking, with about 40% of the Indian market.", "**Good:** ₹442cr of net cash, the full product range and a new anti-dumping duty on Chinese sulphenamides. **Bad:** the margin fell from 18% to 8% in four years as Chinese imports took its pricing power, and a second duty was refused.", "**Verdict: wait.** The price assumes a full margin recovery that depends on trade policy."],
+        inShort: ["**India's largest rubber-chemicals maker**, selling the accelerators and antioxidants that cure tyre rubber and stop it cracking, with about 40% of the Indian market.", "**Good:** ₹442cr of net cash, the full product range and a new anti-dumping duty on Chinese sulphenamides. **Bad:** the margin fell from 18% to 8% in four years as Chinese imports took its pricing power, and a second duty was refused.", "**Verdict:** The price assumes a full margin recovery that depends on trade policy."],
         tagline: "A rubber-chemicals maker (Arvind Mafatlal group) with plants at Dahej and Navi Mumbai, selling to Indian and global tyre and rubber-goods makers.",
         revenue: '₹1,303cr (FY26, consolidated)',
         products: [
@@ -223,7 +223,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'PCBL Chemical',
-        inShort: ["**India's largest carbon black maker and exporter**: it partly burns heavy oil into the fine soot that strengthens tyres, and also owns Aquapharm, a water-treatment chemicals business.", "**Good:** scale (900,000 tonnes), plants near ports and tyre hubs, and the best five-year cash conversion in the group (88%). **Bad:** debt is about five times operating profit with CARE's outlook Negative, Q1 FY27 was flattered by about ₹70cr of stock gains, volume was flat, and dividends were 119% of FY26 profit despite the debt.", "**Verdict: wait.** The price assumes a full recovery in carbon black profits while debt stays high."],
+        inShort: ["**India's largest carbon black maker and exporter**: it partly burns heavy oil into the fine soot that strengthens tyres, and also owns Aquapharm, a water-treatment chemicals business.", "**Good:** scale (900,000 tonnes), plants near ports and tyre hubs, and the best five-year cash conversion in the group (88%). **Bad:** debt is about five times operating profit with CARE's outlook Negative, Q1 FY27 was flattered by about ₹70cr of stock gains, volume was flat, and dividends were 119% of FY26 profit despite the debt.", "**Verdict:** The price assumes a full recovery in carbon black profits while debt stays high."],
         tagline: "A carbon black maker (RP-Sanjiv Goenka group) with five Indian plants, a water-treatment and detergent chemicals arm (Aquapharm), a co-generation power business and a battery-anode venture.",
         revenue: '₹8,189cr (FY26, consolidated)',
         products: [
@@ -252,7 +252,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Kiri Industries',
-        inShort: ["**A reactive-dye and dye-intermediate maker in Gujarat** that received US$689m for its DyStar stake and is spending it on a ₹13,300cr copper smelter and fertiliser complex.", "**Good:** ₹4,354cr of net cash and dye-intermediate prices that doubled in 2026. **Bad:** the dye business made an operating loss from FY23 to FY26, the copper project has no loans closed, its FY28 copper guidance was withdrawn, and the auditor flagged the tax on the award.", "**Verdict: avoid.** The cash is going into a project I cannot underwrite, and earnings rest on treasury income."],
+        inShort: ["**A reactive-dye and dye-intermediate maker in Gujarat** that received US$689m for its DyStar stake and is spending it on a ₹13,300cr copper smelter and fertiliser complex.", "**Good:** ₹4,354cr of net cash and dye-intermediate prices that doubled in 2026. **Bad:** the dye business made an operating loss from FY23 to FY26, the copper project has no loans closed, its FY28 copper guidance was withdrawn, and the auditor flagged the tax on the award.", "**Verdict:** The cash is going into a project I cannot underwrite, and earnings rest on treasury income."],
         tagline: "An integrated maker of acids, dye intermediates (H-acid, vinyl sulphone) and reactive dyes for cotton, with a 40% Chinese-partnered dye joint venture and a copper-and-fertiliser project under construction.",
         revenue: '₹840cr (FY26, consolidated)',
         products: [
@@ -285,7 +285,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**Makes white wood glue under the Euro 7000 brand**, sold straight to about 13,000 hardware shops through its own 54 branches and pushed through a loyalty scheme for 2.1 lakh carpenters, from one plant near Ahmedabad.",
             "**Good:** no debt, about ₹166cr of cash, a 27% operating margin in FY26 and 36% return on capital, at about 15 times earnings. **Bad:** sales grew only about 6% a year over FY23–FY26 and profit fell in FY26, the margin crashed to 14% in Q1 FY27 when its raw material doubled, customers take about 185 days to pay, only about a quarter of five years' operating profit came in as cash, and a promised Big Four auditor was shelved.",
-            "**Verdict: follow.** A cheap, high-return brand, but it must show the margin back above 23% and customer dues falling toward 120 days before I would buy."
+            "**Verdict:** A cheap, high-return brand, but it must show the margin back above 23% and customer dues falling toward 120 days before I would buy."
         ],
         "tagline": "An Ahmedabad maker of PVA wood adhesive (white glue) for carpenters and furniture makers, sold under the Euro 7000 brand, the main challenger to Pidilite's Fevicol in western and southern India.",
         "revenue": "₹315cr (FY26, standalone)",
@@ -363,7 +363,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**Makes specialty chemicals from acetone and phosphorus** at Khopoli and Mahad in Maharashtra, used in paints, inks, lubricant additives, crop chemicals, medicines and personal care, for 1,600-plus customers in India and 60-plus countries. Listed in September 2026.",
             "**Good:** a widely spread customer base (the largest buys only about 4% of sales), 22% growth in FY26, a record Q2 FY27 (revenue ₹413cr, up 39%; margin 14% without any stock gain), FY27 guidance kept, and low debt. **Watch:** Q2's growth was mostly higher prices, with only single-digit volume growth at home; working capital rose to 76 days and operating cash was negative in H1; only 58% of five years' operating profit came in as cash; and the first Phase 1 products now start around June–July 2027, a few months later than first said.",
-            "**Verdict: follow.** A well-spread, well-run chemical maker, but the price already assumes this year's guidance is met. 2 Dec 2026: stays follow after the Q2 call. The margin held at 14% once Q1's windfall was gone, but growth was mostly price and H1 cash went into stock; I want H2 profit near the guide and operating cash back above half of profit."
+            "**Verdict:** A well-spread, well-run chemical maker, but the price already assumes this year's guidance is met. 2 Dec 2026, after the Q2 call. The margin held at 14% once Q1's windfall was gone, but growth was mostly price and H1 cash went into stock; I want H2 profit near the guide and operating cash back above half of profit."
         ],
         "tagline": "A Navi Mumbai specialty-chemicals maker founded by Nishith Shah in 1992, built on acetone and phosphorus chemistry and making more than 150 products.",
         "revenue": "₹1,233cr (FY26, standalone)",

@@ -5,12 +5,8 @@ import type { MaterialFiling } from '@/lib/filings/types';
 import { TONE_STYLE } from './SectorFilings';
 import { companyHref } from '@/lib/company-link';
 
-type Row = MaterialFiling & { call?: string; inPortfolio?: boolean; /** Publisher, for news rows. */ source?: string };
+type Row = MaterialFiling & { inPortfolio?: boolean; /** Publisher, for news rows. */ source?: string };
 
-const CALL_TONE: Record<string, string> = {
-    own: 'bg-emerald-50 text-emerald-700', follow: 'bg-[#EAF2FB] text-[#4A7AAF]', wait: 'bg-gray-100 text-gray-600',
-    pass: 'bg-gray-100 text-gray-400', avoid: 'bg-rose-50 text-rose-500',
-};
 
 // Filing categories grouped into the kinds an investor scans for.
 const TYPES: { key: string; label: string; test: RegExp }[] = [
@@ -34,14 +30,13 @@ const NEWS_TYPES: typeof TYPES = [
 const dayLabel = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short' });
 
 // Every company's filings on one page, newest first. By default only the ones that can move the
-// share price; filters for sector, tone, the note's call and a company search.
+// share price; filters for sector, tone and a company search.
 export function FilingsFeed({ filings, kind = 'filings', initialCompany = '' }: { filings: Row[]; /** 'news' = the Market and policy tab. */ kind?: 'filings' | 'news'; /** Start on one company, showing all its entries (as its row's marker counts them). */ initialCompany?: string }) {
     const news = kind === 'news';
     const types = news ? NEWS_TYPES : TYPES;
     // Both tabs open on everything ("All material" / "All"); the narrower choice sits second.
     const [all, setAll] = React.useState(true);
     const [tone, setTone] = React.useState<'any' | 'good' | 'watch'>('any');
-    const [call, setCall] = React.useState('any');
     const [sector, setSector] = React.useState('any');
     const [type, setType] = React.useState('any');
     const [q, setQ] = React.useState(initialCompany);
@@ -53,7 +48,6 @@ export function FilingsFeed({ filings, kind = 'filings', initialCompany = '' }: 
     const shown = filings.filter(f =>
         (all || f.impact === 'high') &&
         (tone === 'any' || f.tone === tone) &&
-        (call === 'any' || f.call === call) &&
         (type === 'any' || !!types.find(t => t.key === type)?.test.test(f.category)) &&
         (sector === 'any' || (sector === 'portfolio' ? f.inPortfolio : f.sector === sector)) &&
         (exact ? f.company === exact : !q || f.company.toLowerCase().includes(q.toLowerCase())));
@@ -86,10 +80,6 @@ export function FilingsFeed({ filings, kind = 'filings', initialCompany = '' }: 
                     <option value="any">{news ? 'Events and moves' : 'All types'}</option>
                     {types.map(t => <option key={t.key} value={t.key}>{t.label}</option>)}
                 </select>
-                <select className={select} value={call} onChange={e => setCall(e.target.value)}>
-                    <option value="any">Any call</option>
-                    {['own', 'follow', 'wait', 'pass', 'avoid'].map(c => <option key={c} value={c}>{c[0].toUpperCase() + c.slice(1)}</option>)}
-                </select>
                 <select className={select} value={sector} onChange={e => setSector(e.target.value)}>
                     <option value="any">All sectors</option>
                     <option value="portfolio">My portfolio</option>
@@ -119,7 +109,6 @@ export function FilingsFeed({ filings, kind = 'filings', initialCompany = '' }: 
                                             {/* Opens the company's row on the dashboard in a new tab. */}
                                             <a href={companyHref(f.company)} target="_blank" rel="noopener" onClick={e => e.stopPropagation()}
                                                 title="Open this company on the dashboard (new tab)" className="text-[13px] font-semibold text-gray-800 hover:text-[#4A7AAF] hover:underline">{f.company}</a>
-                                            {f.call && <span className={`px-1.5 rounded text-[10px] font-semibold ${CALL_TONE[f.call] || ''}`}>{f.call}</span>}
                                             <span className={`px-1.5 rounded border text-[10px] font-semibold uppercase ${t.chip}`}>{f.category}</span>
                                             <span className="text-[10px] text-gray-400">{f.sector}</span>
                                         </div>

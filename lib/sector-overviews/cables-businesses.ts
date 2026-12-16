@@ -68,7 +68,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'RR Kabel Ltd.',
-        inShort: ["**Branded house wire and power cables**, sold through more than 2 lakh retail touchpoints across India and exported to 66 countries (mainly Europe and the Middle East), plus a small fans, lights and switches business.", "**Good:** real volume growth of 17% in Q1 against an industry growing 10–12%, record H1 FY27 revenue (+53%) and a 9.6% wire-and-cable margin in H1. **Watch:** Q2 volume growth slowed to high single digits and the FY27 volume aim was cut to about 15%, the fans-and-lights arm lost ₹12cr again in Q2, debt is rising with ₹600–650cr of capex plus ₹200cr of Rajasthan land, UltraTech is spending ₹1,800cr to attack the same house-wire market; Q1 profit was lifted by forex gains and a one-off credit, FY26 free cash flow was close to zero, and ₹1,107cr of interest-bearing supplier credit sits in its payables.", "**Verdict: follow.** The best-run business in this list, but the price asks for about {need:RR Kabel Ltd.|23}% a year against the ~18% I expect; buy on a weak quarter."],
+        inShort: ["**Branded house wire and power cables**, sold through more than 2 lakh retail touchpoints across India and exported to 66 countries (mainly Europe and the Middle East), plus a small fans, lights and switches business.", "**Good:** real volume growth of 17% in Q1 against an industry growing 10–12%, record H1 FY27 revenue (+53%) and a 9.6% wire-and-cable margin in H1. **Watch:** Q2 volume growth slowed to high single digits and the FY27 volume aim was cut to about 15%, the fans-and-lights arm lost ₹12cr again in Q2, debt is rising with ₹600–650cr of capex plus ₹200cr of Rajasthan land, UltraTech is spending ₹1,800cr to attack the same house-wire market; Q1 profit was lifted by forex gains and a one-off credit, FY26 free cash flow was close to zero, and ₹1,107cr of interest-bearing supplier credit sits in its payables.", "**Verdict:** The best-run business in this list, but the price asks for about {need:RR Kabel Ltd.|23}% a year against the ~18% I expect; buy on a weak quarter."],
         tagline: "One of India's larger wire and cable makers, selling house wire under a consumer brand and growing fast in industrial power cables and exports.",
         revenue: '₹9,722cr (FY26, consolidated)',
         products: [
@@ -95,7 +95,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Finolex Cables',
-        inShort: ["**One of India's best-known wire brands**, mostly house wire, plus auto, farm and solar cables, optical fibre and a high-voltage cable joint venture with Sumitomo.", "**Good:** a strong brand, almost no debt and a real optical-fibre opportunity. **Bad:** house wire faces a well-funded new rival, building-wire volume barely grew, last quarter's fibre profits were a one-off windfall, operating cash fell to ₹49cr in FY26, and control of the company is being fought in court.", "**Verdict: wait.** I would rather see how its house-wire business copes with UltraTech's entry, and how the control dispute ends, before buying."],
+        inShort: ["**One of India's best-known wire brands**, mostly house wire, plus auto, farm and solar cables, optical fibre and a high-voltage cable joint venture with Sumitomo.", "**Good:** a strong brand, almost no debt and a real optical-fibre opportunity. **Bad:** house wire faces a well-funded new rival, building-wire volume barely grew, last quarter's fibre profits were a one-off windfall, operating cash fell to ₹49cr in FY26, and control of the company is being fought in court.", "**Verdict:** I would rather see how its house-wire business copes with UltraTech's entry, and how the control dispute ends, before buying."],
         tagline: "A 50-year-old wire and cable brand, mainly house wire, with an optical-fibre business, a copper rod plant and small fans and lights ranges.",
         revenue: '₹6,321cr (FY26, consolidated)',
         products: [
@@ -123,7 +123,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'KSH International',
-        inShort: ["**Makes winding wire**, the insulated copper coiled inside power transformers and motors, and is India's largest exporter of it.", "**Good:** customers design its wire into their transformers and rarely switch; more than 95% of business is repeat. **Bad:** it has not yet turned profit into cash, the top ten customers are 51% of sales, and its CEO resigned in March 2026.", "**Verdict: wait.** An excellent niche that beat every target in Q1, but the price needs about {need:KSH International|25}% a year against the ~22% I expect, and cash has to arrive first."],
+        inShort: ["**Makes winding wire**, the insulated copper coiled inside power transformers and motors, and is India's largest exporter of it.", "**Good:** customers design its wire into their transformers and rarely switch; more than 95% of business is repeat. **Bad:** it has not yet turned profit into cash, the top ten customers are 51% of sales, and its CEO resigned in March 2026.", "**Verdict:** An excellent niche that beat every target in Q1, but the price needs about {need:KSH International|25}% a year against the ~22% I expect, and cash has to arrive first."],
         tagline: "A 45-year-old maker of magnet winding wire, mainly continuously transposed conductor for large power transformers; recently listed.",
         revenue: '₹3,107cr (FY26, standalone)',
         products: [
@@ -150,7 +150,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Dynamic Cables',
-        inShort: ["**Jaipur-based maker of medium and high-voltage power cables** for private project contractors, solar developers, utilities and, newly, US buyers.", "**Good:** about 80% of contracts pass metal costs straight through, returns are high and debt is small. **Watch:** volume grew only about 6% in Q2 FY27, the margin slipped to 10%, and the late new plant has yet to produce.", "**Verdict: own.** A disciplined business worth owning at a price that asks for less than I expect; the next two quarters look slow, so any dip is a chance to add."],
+        inShort: ["**Jaipur-based maker of medium and high-voltage power cables** for private project contractors, solar developers, utilities and, newly, US buyers.", "**Good:** about 80% of contracts pass metal costs straight through, returns are high and debt is small. **Watch:** volume grew only about 6% in Q2 FY27, the margin slipped to 10%, and the late new plant has yet to produce.", "**Verdict:** A disciplined business worth owning at a price that asks for less than I expect; the next two quarters look slow, so any dip is a chance to add."],
         tagline: "A mid-sized business-to-business maker of power cables and conductors, run by the Mangal family since 1986.",
         revenue: '₹1,198cr (FY26, standalone)',
         products: [
@@ -177,7 +177,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Laser Power & Infra',
-        inShort: ["**Kolkata-based maker of power cables and conductors**, with a growing business building power-distribution projects for state utilities; listed in July 2026.", "**Good:** ₹490cr of IPO money repaid debt that was eating over half of operating profit, and high-voltage cables are a rising share. **Watch:** government projects tie up cash (customers take 216 days to pay), operating cash flow was −₹119cr last year, FY26 revenue fell about 10%, its order book differs by ₹800cr between its presentation and its rating report, and its company secretary resigned two months after listing.", "**Verdict: wait.** The debt fix is real but happens once; I want to see project cash come in first. The price check reads {label:Laser Power & Infra|fits} after a fall of about 7% by 28 September, but that is not what the call waits for."],
+        inShort: ["**Kolkata-based maker of power cables and conductors**, with a growing business building power-distribution projects for state utilities; listed in July 2026.", "**Good:** ₹490cr of IPO money repaid debt that was eating over half of operating profit, and high-voltage cables are a rising share. **Watch:** government projects tie up cash (customers take 216 days to pay), operating cash flow was −₹119cr last year, FY26 revenue fell about 10%, its order book differs by ₹800cr between its presentation and its rating report, and its company secretary resigned two months after listing.", "**Verdict:** The debt fix is real but happens once; I want to see project cash come in first. The price check reads {label:Laser Power & Infra|fits} after a fall of about 7% by 28 September, but that is not what the call waits for."],
         tagline: "An eastern-India maker of power cables and aluminium conductors that also builds electricity distribution projects for state utilities.",
         revenue: '₹2,326cr (FY26, consolidated)',
         products: [
@@ -203,7 +203,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Paramount Communications',
-        inShort: ["**Makes power, telecom and railway cables** for Indian industry and government, and is a large supplier to US distributors.", "**Good:** US tariffs that made its exports loss-making have been struck down, and its plants are full. **Bad:** returns are low, it has just issued ₹122cr of new shares, volume grew only 4% against a ‘minimum 10%’, operating cash was −₹38cr in FY26, and its next plant only arrives in FY28.", "**Verdict: pass.** The recovery is mechanical and one-off; I see no lasting edge yet."],
+        inShort: ["**Makes power, telecom and railway cables** for Indian industry and government, and is a large supplier to US distributors.", "**Good:** US tariffs that made its exports loss-making have been struck down, and its plants are full. **Bad:** returns are low, it has just issued ₹122cr of new shares, volume grew only 4% against a ‘minimum 10%’, operating cash was −₹38cr in FY26, and its next plant only arrives in FY28.", "**Verdict:** The recovery is mechanical and one-off; I see no lasting edge yet."],
         tagline: "A north Indian cable maker selling power cables to Indian industry and government and exporting heavily to the US.",
         revenue: '₹1,913cr (FY26, consolidated)',
         products: [
@@ -229,7 +229,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Advait Energy',
-        inShort: ["**Makes power-line equipment** such as optical ground wire, emergency restoration towers and stringing tools, and is using it to fund solar projects, batteries, electrolysers and fuel cells.", "**Good:** a real niche with approvals from more than ten utility boards and 16% margins in the core. **Bad:** FY26 operating cash flow was minus ₹10cr (consolidated) against ₹55cr of profit, it plans more capex than its net worth, and an ownership question went unanswered.", "**Verdict: avoid.** Until profit turns into cash and the disclosure improves."],
+        inShort: ["**Makes power-line equipment** such as optical ground wire, emergency restoration towers and stringing tools, and is using it to fund solar projects, batteries, electrolysers and fuel cells.", "**Good:** a real niche with approvals from more than ten utility boards and 16% margins in the core. **Bad:** FY26 operating cash flow was minus ₹10cr (consolidated) against ₹55cr of profit, it plans more capex than its net worth, and an ownership question went unanswered.", "**Verdict:** Until profit turns into cash and the disclosure improves."],
         tagline: "A Gujarat-based supplier of transmission-line hardware and services that is branching into six new clean-energy businesses.",
         revenue: '₹715cr (FY26, consolidated)',
         products: [
@@ -256,7 +256,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'JD Cables',
-        inShort: ["**Small Kolkata cable maker** selling aerial bunched cables, power cables and aluminium conductors to state electricity boards and contractors in eastern India, with one large highway contract.", "**Good:** a real niche built on state-board approvals, with 12–13% margins. **Bad:** operating cash flow was minus ₹74cr against ₹32cr of profit, and management gave muddled answers on the call.", "**Verdict: avoid.** Cheap on paper, but guidance was cut within a quarter and the business has not generated operating cash in three years."],
+        inShort: ["**Small Kolkata cable maker** selling aerial bunched cables, power cables and aluminium conductors to state electricity boards and contractors in eastern India, with one large highway contract.", "**Good:** a real niche built on state-board approvals, with 12–13% margins. **Bad:** operating cash flow was minus ₹74cr against ₹32cr of profit, and management gave muddled answers on the call.", "**Verdict:** Cheap on paper, but guidance was cut within a quarter and the business has not generated operating cash in three years."],
         tagline: "An SME-listed maker of distribution cables and conductors for state electricity boards, carrying one ₹407cr highway construction job.",
         revenue: '₹365cr (FY26, standalone)',
         products: [
@@ -282,7 +282,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Sterlite Technologies',
-        inShort: ["**India's largest optical fibre and cable maker**, and one of the few anywhere that makes every step itself, from the glass preform to fibre, cable and data-centre connectors; sold mainly to US and European telcos and hyperscale data centres.", "**Good:** data centres went from 1% of FY26 revenue to 33% in H1 FY27, the underlying margin reached 27% in Q2, it has two hyperscaler agreements of about $1.1–1.2bn each and a ₹35,274cr order book, and it turns most of its operating profit into cash. **Bad:** FY26 profit was only ₹56cr; the $1.11bn award is potential value, not firm orders; a $101m US court judgment is not provided for; promoter warrants at ₹110 were priced weeks before that award; and its margin has crashed in past fibre downturns.", "**Verdict: pass.** A better business than a year ago, but on reported profit the price needs far more growth than I expect, at what looks like the top of the fibre cycle."],
+        inShort: ["**India's largest optical fibre and cable maker**, and one of the few anywhere that makes every step itself, from the glass preform to fibre, cable and data-centre connectors; sold mainly to US and European telcos and hyperscale data centres.", "**Good:** data centres went from 1% of FY26 revenue to 33% in H1 FY27, the underlying margin reached 27% in Q2, it has two hyperscaler agreements of about $1.1–1.2bn each and a ₹35,274cr order book, and it turns most of its operating profit into cash. **Bad:** FY26 profit was only ₹56cr; the $1.11bn award is potential value, not firm orders; a $101m US court judgment is not provided for; promoter warrants at ₹110 were priced weeks before that award; and its margin has crashed in past fibre downturns.", "**Verdict:** A better business than a year ago, but on reported profit the price needs far more growth than I expect, at what looks like the top of the fibre cycle."],
         tagline: "The Vedanta group's optical fibre company, making preform, fibre, cable and data-centre connectivity in India, China, Italy and the US; its services arm was demerged in 2025.",
         revenue: '₹4,745cr (FY26, consolidated)',
         products: [
@@ -310,7 +310,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'HFCL',
-        inShort: ["**Makes optical fibre and fibre cable**, mostly for export to large US data-centre and telecom buyers, plus telecom equipment, a young defence business and government fibre-network contracts such as BharatNet.", "**Good:** fibre cable earned about 31% in Q2 FY27, sales grew 144%, and it has a five-year export deal worth up to about $1.1bn. **Bad:** five years of profit turned into little cash, about ₹2,545cr is tied up in loss-making government network work, promoters sold heavily before taking warrants at ₹74, and fibre prices look near a cyclical peak.", "**Verdict: avoid.** Today's profit is real but it is peak-cycle profit, and the cash and governance record do not earn the benefit of the doubt."],
+        inShort: ["**Makes optical fibre and fibre cable**, mostly for export to large US data-centre and telecom buyers, plus telecom equipment, a young defence business and government fibre-network contracts such as BharatNet.", "**Good:** fibre cable earned about 31% in Q2 FY27, sales grew 144%, and it has a five-year export deal worth up to about $1.1bn. **Bad:** five years of profit turned into little cash, about ₹2,545cr is tied up in loss-making government network work, promoters sold heavily before taking warrants at ₹74, and fibre prices look near a cyclical peak.", "**Verdict:** Today's profit is real but it is peak-cycle profit, and the cash and governance record do not earn the benefit of the doubt."],
         tagline: "An Indian maker of optical fibre, fibre cable and telecom equipment, founded in 1987 by Mahendra Nahata, that also builds and maintains government fibre networks and is building a defence business.",
         revenue: '₹4,949cr (FY26, consolidated)',
         products: [
@@ -342,7 +342,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**Makes copper and aluminium winding wires and strips** in Gujarat, the insulated conductors that go inside transformers, motors and generators, and is doubling capacity through a new subsidiary, ALCU Industries. Listed in December 2025.",
             "**Good:** steady growth (sales up 24% to ₹1,840cr in FY26, 33% in Q1 FY27), metal prices passed straight to customers, and debt mostly repaid from the IPO. **Watch:** it earns only about 4–5 paise per rupee of sales, and over five years ₹262cr of operating profit produced **no operating cash at all** (−₹2cr), while the shares trade at about 30 times earnings.",
-            "**Verdict: pass.** A respectable converter, but 30 times earnings is a high price for a 4.7% margin whose profit has not turned into cash."
+            "**Verdict:** A respectable converter, but 30 times earnings is a high price for a 4.7% margin whose profit has not turned into cash."
         ],
         "tagline": "A Gujarat maker of copper and aluminium winding wires, strips and paper-covered conductors for transformers, motors and solar, founded in 1981 by the Rathi family.",
         "revenue": "₹1,840cr (FY26, consolidated)",

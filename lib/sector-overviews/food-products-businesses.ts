@@ -63,7 +63,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'LT Foods',
-        inShort: ["**A global basmati-rice company**: Daawat is India's second-largest basmati brand, Royal takes more than 60% of US basmati imports and Golden Star leads US jasmine rice; North America is half of revenue.", "**Good:** basmati volume rose 11% in Q1 FY27 at a steady 13% segment margin despite 20–25% dearer paddy, FY26 free cash was ₹554cr and CRISIL upgraded it to AA. **Bad:** organic foods earn little (6% in H1 FY27), ready-to-heat meals lose money and the second US plant is late, the Q2 margin slipped to 11.0% on freight and advertising (company figure), and a ₹134cr insurance claim is still in court.", "**Verdict: own.** The best-placed rice company, at a price that fits my estimate."],
+        inShort: ["**A global basmati-rice company**: Daawat is India's second-largest basmati brand, Royal takes more than 60% of US basmati imports and Golden Star leads US jasmine rice; North America is half of revenue.", "**Good:** basmati volume rose 11% in Q1 FY27 at a steady 13% segment margin despite 20–25% dearer paddy, FY26 free cash was ₹554cr and CRISIL upgraded it to AA. **Bad:** organic foods earn little (6% in H1 FY27), ready-to-heat meals lose money and the second US plant is late, the Q2 margin slipped to 11.0% on freight and advertising (company figure), and a ₹134cr insurance claim is still in court.", "**Verdict:** The best-placed rice company, at a price that fits my estimate."],
         tagline: "A branded basmati and specialty-rice company that buys, ages, mills and packs rice in India and sells it in 85+ countries, with organic foods and ready meals on the side.",
         revenue: '₹10,946cr (FY26, consolidated)',
         products: [
@@ -90,7 +90,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'CCL Products',
-        inShort: ["**One of the world's largest makers of private-label instant coffee**, with about 77,000 t of capacity in India and Vietnam, selling to supermarkets and coffee brands in 110+ countries, plus its own Continental brand in India.", "**Good:** a cost-plus model that earns about ₹135–140 of operating profit a kilo whatever beans cost; volume rose about 20% in Q1 FY27 and 10–15% in Q2, and net debt fell to ₹742cr in September. **Watch:** FY26's ₹788cr of free cash will not repeat, and its freeze-dried plants could be nearly full within about 18 months.", "**Verdict: own.** Cost-plus coffee with its heavy spending behind it, at a price that fits."],
+        inShort: ["**One of the world's largest makers of private-label instant coffee**, with about 77,000 t of capacity in India and Vietnam, selling to supermarkets and coffee brands in 110+ countries, plus its own Continental brand in India.", "**Good:** a cost-plus model that earns about ₹135–140 of operating profit a kilo whatever beans cost; volume rose about 20% in Q1 FY27 and 10–15% in Q2, and net debt fell to ₹742cr in September. **Watch:** FY26's ₹788cr of free cash will not repeat, and its freeze-dried plants could be nearly full within about 18 months.", "**Verdict:** Cost-plus coffee with its heavy spending behind it, at a price that fits."],
         tagline: "A contract maker of spray-dried, agglomerated and freeze-dried instant coffee for global brands and retailers, with a growing branded coffee business in India.",
         revenue: '₹4,457cr (FY26, consolidated)',
         products: [
@@ -118,7 +118,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Godrej Agrovet',
-        inShort: ["**A Godrej group agri-business**: India's largest organised animal-feed maker and largest domestic crude-palm-oil producer, plus crop protection (with 67% of Astec LifeSciences), Godrej Jersey dairy and Yummiez frozen foods.", "**Good:** working capital cut from 84 days to 10 (partly through supplier financing), return on capital near 19%, and it pays out about half its profit. **Bad:** Q1 FY27 profit before tax fell 8% as the driest June in about a century hit crop protection and milk costs squeezed dairy, and ‘mid-teens’ profit growth became ‘double-digit’ within three months.", "**Verdict: follow.** A better-run portfolio having a bad-weather year; the price needs more growth than I expect."],
+        inShort: ["**A Godrej group agri-business**: India's largest organised animal-feed maker and largest domestic crude-palm-oil producer, plus crop protection (with 67% of Astec LifeSciences), Godrej Jersey dairy and Yummiez frozen foods.", "**Good:** working capital cut from 84 days to 10 (partly through supplier financing), return on capital near 19%, and it pays out about half its profit. **Bad:** Q1 FY27 profit before tax fell 8% as the driest June in about a century hit crop protection and milk costs squeezed dairy, and ‘mid-teens’ profit growth became ‘double-digit’ within three months.", "**Verdict:** A better-run portfolio having a bad-weather year; the price needs more growth than I expect."],
         tagline: "A diversified farm business selling cattle and fish feed, crude palm oil, crop chemicals, milk and frozen foods, mostly to Indian farmers and households.",
         revenue: '₹10,233cr (FY26, consolidated)',
         products: [
@@ -145,7 +145,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'ADF Foods',
-        inShort: ["**An exporter of Indian ready meals, frozen breads, pickles and pastes** under Ashoka (for the South Asian diaspora in 60+ countries) and Truly Indian (for mainstream US shoppers, in about 3,000 stores including Costco), with its own US warehouses.", "**Good:** revenue grew 26% in Q1 FY27, Ashoka more than 30%, and the new Surat plant can add nearly ₹300cr of sales at full use. **Bad:** the underlying Q1 margin was under 14% as freight took about 3 points, the ₹16cr-a-year PLI subsidy ends after FY27, and inventory days doubled to 205.", "**Verdict: follow.** A steady branded exporter; buy on a weak quarter once freight is passed on."],
+        inShort: ["**An exporter of Indian ready meals, frozen breads, pickles and pastes** under Ashoka (for the South Asian diaspora in 60+ countries) and Truly Indian (for mainstream US shoppers, in about 3,000 stores including Costco), with its own US warehouses.", "**Good:** revenue grew 26% in Q1 FY27, Ashoka more than 30%, and the new Surat plant can add nearly ₹300cr of sales at full use. **Bad:** the underlying Q1 margin was under 14% as freight took about 3 points, the ₹16cr-a-year PLI subsidy ends after FY27, and inventory days doubled to 205.", "**Verdict:** A steady branded exporter; buy on a weak quarter once freight is passed on."],
         tagline: "A maker and exporter of branded Indian packaged foods, chiefly for Indian families abroad and US supermarkets, with plants in Gujarat and Maharashtra.",
         revenue: '₹683cr (FY26, consolidated)',
         products: [
@@ -172,7 +172,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'KRBL',
-        inShort: ["**India's largest branded basmati company** (India Gate, 37–41% of packaged basmati in every channel), integrated from contract farming to milling, with exports to 90+ countries, mostly the Middle East.", "**Good:** a record ₹261cr profit in Q1 FY27 on cheap paddy and a 9% price rise, and ₹1,841cr of net cash and investments at June. **Bad:** its auditor qualified the FY26 accounts over the Enforcement Directorate's money-laundering case, management will not discuss it, and Q1 exports halved.", "**Verdict: wait.** The cheapest good brand here, but not while the audit is qualified."],
+        inShort: ["**India's largest branded basmati company** (India Gate, 37–41% of packaged basmati in every channel), integrated from contract farming to milling, with exports to 90+ countries, mostly the Middle East.", "**Good:** a record ₹261cr profit in Q1 FY27 on cheap paddy and a 9% price rise, and ₹1,841cr of net cash and investments at June. **Bad:** its auditor qualified the FY26 accounts over the Enforcement Directorate's money-laundering case, management will not discuss it, and Q1 exports halved.", "**Verdict:** The cheapest good brand here, but not while the audit is qualified."],
         tagline: "The India Gate basmati company: buys, ages, mills and packs basmati for Indian households and exports it, mainly to the Gulf.",
         revenue: '₹6,098cr (FY26, consolidated)',
         products: [
@@ -199,7 +199,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Manorama Industries',
-        inShort: ["**Makes cocoa-butter substitutes and specialty fats** from sal, mango and shea kernels collected in Indian forests and West Africa, for chocolate and cosmetics makers such as Ferrero, Mondelez, Hershey and L'Oréal; 60% of Q1 FY27 revenue was exports.", "**Good:** revenue grew 39.5% in Q1 FY27 at a 26% margin, and a ₹500cr share sale funds a plan to roughly double processing by FY29. **Bad:** it bought ₹191.8cr of raw material in FY26 from a Ghana company owned by its vice-chairperson, disclosed a ₹20.64cr customs payment late, and has turned only 35% of its profit into cash over two years.", "**Verdict: wait.** Excellent economics, but governance must improve and the price already assumes fast growth."],
+        inShort: ["**Makes cocoa-butter substitutes and specialty fats** from sal, mango and shea kernels collected in Indian forests and West Africa, for chocolate and cosmetics makers such as Ferrero, Mondelez, Hershey and L'Oréal; 60% of Q1 FY27 revenue was exports.", "**Good:** revenue grew 39.5% in Q1 FY27 at a 26% margin, and a ₹500cr share sale funds a plan to roughly double processing by FY29. **Bad:** it bought ₹191.8cr of raw material in FY26 from a Ghana company owned by its vice-chairperson, disclosed a ₹20.64cr customs payment late, and has turned only 35% of its profit into cash over two years.", "**Verdict:** Excellent economics, but governance must improve and the price already assumes fast growth."],
         tagline: "A Raipur maker of cocoa-butter equivalents and exotic butters from tree seeds, sold to global chocolate, confectionery and cosmetics companies.",
         revenue: '₹1,367cr (FY26, consolidated)',
         products: [
@@ -226,7 +226,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Avanti Feeds',
-        inShort: ["**India's largest shrimp-feed maker** (about 51–53% share, five plants in Andhra Pradesh and Gujarat) and a shrimp processor-exporter; Thailand's Thai Union owns 24.21% and provides technical support.", "**Good:** feed volume grew 17% in Q1 FY27 and it holds ₹1,687cr of net cash. **Bad:** the feed margin fell from 18.8% to 7.5% in a year as fish meal doubled, Andhra Pradesh now has a say in feed prices, and its chairman was paid ₹52.1cr in FY26.", "**Verdict: wait.** A dominant, cash-rich franchise at the bottom of its cost cycle; wait for fish meal to ease."],
+        inShort: ["**India's largest shrimp-feed maker** (about 51–53% share, five plants in Andhra Pradesh and Gujarat) and a shrimp processor-exporter; Thailand's Thai Union owns 24.21% and provides technical support.", "**Good:** feed volume grew 17% in Q1 FY27 and it holds ₹1,687cr of net cash. **Bad:** the feed margin fell from 18.8% to 7.5% in a year as fish meal doubled, Andhra Pradesh now has a say in feed prices, and its chairman was paid ₹52.1cr in FY26.", "**Verdict:** A dominant, cash-rich franchise at the bottom of its cost cycle; wait for fish meal to ease."],
         tagline: "India's biggest shrimp-feed maker, selling to Andhra Pradesh and Gujarat farmers, with a shrimp processing and export arm selling to the US, Europe and Asia.",
         revenue: '₹6,066cr (FY26, consolidated)',
         products: [
@@ -253,7 +253,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Ganesh Consumer Prod',
-        inShort: ["**A Kolkata packaged-staples brand** (atta, sooji, maida, besan, sattu and spices) with about 93% of branded sales in West Bengal; listed in September 2025. It sold its Hyderabad contract-milling unit on 1 October 2026.", "**Good:** a record 11.2% margin in Q1 FY27, a 1-point gain in value share, net cash and a payout of about half its profit. **Bad:** revenue fell 7% in Q1 after only 2.5% growth in FY26, and only ₹2.46cr of ₹45cr of IPO money for a Darjeeling plant has been spent.", "**Verdict: wait.** A well-run regional brand that stopped growing after its IPO; wait for volume to return."],
+        inShort: ["**A Kolkata packaged-staples brand** (atta, sooji, maida, besan, sattu and spices) with about 93% of branded sales in West Bengal; listed in September 2025. It sold its Hyderabad contract-milling unit on 1 October 2026.", "**Good:** a record 11.2% margin in Q1 FY27, a 1-point gain in value share, net cash and a payout of about half its profit. **Bad:** revenue fell 7% in Q1 after only 2.5% growth in FY26, and only ₹2.46cr of ₹45cr of IPO money for a Darjeeling plant has been spent.", "**Verdict:** A well-run regional brand that stopped growing after its IPO; wait for volume to return."],
         tagline: "West Bengal's leading packaged wheat-products brand, milling atta, sooji, maida and besan and selling them through local shops on cash terms.",
         revenue: '₹871cr (FY26, standalone)',
         products: [
@@ -281,7 +281,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Venkys India',
-        inShort: ["**The listed arm of the VH Group, India's largest integrated poultry group**: chicks, broilers, processed chicken and specific-pathogen-free eggs, plus soybean crushing and animal medicines, in north and west India.", "**Good:** animal medicines (₹99cr of segment profit) and oilseed (₹54cr) now out-earn poultry, and FY26 profit rose to ₹139cr. **Bad:** a third of sales go to related parties, receivables include dues from group firms, there was no Q1 call, and Q1 profit halved from Q4 as broiler prices fell.", "**Verdict: wait.** A better earnings mix, but poor disclosure; wait for lower group receivables and regular calls."],
+        inShort: ["**The listed arm of the VH Group, India's largest integrated poultry group**: chicks, broilers, processed chicken and specific-pathogen-free eggs, plus soybean crushing and animal medicines, in north and west India.", "**Good:** animal medicines (₹99cr of segment profit) and oilseed (₹54cr) now out-earn poultry, and FY26 profit rose to ₹139cr. **Bad:** a third of sales go to related parties, receivables include dues from group firms, there was no Q1 call, and Q1 profit halved from Q4 as broiler prices fell.", "**Verdict:** A better earnings mix, but poor disclosure; wait for lower group receivables and regular calls."],
         tagline: "A poultry, soybean-crushing and animal-health company from Pune, part of the Venky's group that breeds most of India's broiler and layer chicks.",
         revenue: '₹3,727cr (FY26, standalone)',
         products: [
@@ -308,7 +308,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Bikaji Foods',
-        inShort: ["**India's third-largest ethnic-snacks maker and the largest maker of Bikaneri bhujia**, also selling namkeen, packaged sweets, papad and western snacks; 72% of sales come from Rajasthan, Bihar and Assam.", "**Good:** a 24-day cash cycle, 20% return on capital, net cash, and focus states growing 18.9%. **Bad:** Q1 FY27 growth was 12.5% against a mid-to-high-teens promise, costs forced two price rises, and the ₹50cr PLI subsidy (about 1.5 points of margin) ends after FY27.", "**Verdict: wait.** A clean brand, but the price needs far more growth than it is showing."],
+        inShort: ["**India's third-largest ethnic-snacks maker and the largest maker of Bikaneri bhujia**, also selling namkeen, packaged sweets, papad and western snacks; 72% of sales come from Rajasthan, Bihar and Assam.", "**Good:** a 24-day cash cycle, 20% return on capital, net cash, and focus states growing 18.9%. **Bad:** Q1 FY27 growth was 12.5% against a mid-to-high-teens promise, costs forced two price rises, and the ₹50cr PLI subsidy (about 1.5 points of margin) ends after FY27.", "**Verdict:** A clean brand, but the price needs far more growth than it is showing."],
         tagline: "A Bikaner snack maker selling bhujia, namkeen, sweets and papad, strongest in Rajasthan, Bihar and Assam and expanding into North and South India.",
         revenue: '₹2,994cr (FY26, consolidated)',
         products: [
@@ -336,7 +336,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Vintage Coffee',
-        inShort: ["**A Hyderabad maker of spray-dried instant coffee** for about 20 brand owners, mainly in West Africa, Russia and South-East Asia, on cost-plus terms; building a ₹550cr freeze-dried coffee plant.", "**Good:** revenue grew 58% in Q1 FY27 at a 19.6% margin, capacity doubled to 11,000 t and is full, and it keeps about 98% of customers. **Bad:** free cash has been negative in four of five years, the new plant needs a ₹300cr foreign-currency loan, promoters own only 34.65% (they released their pledge in October 2026), and its top five or six customers are about half of revenue.", "**Verdict: wait.** Fast growth, funded by others; wait for a year of positive cash and the plant on time."],
+        inShort: ["**A Hyderabad maker of spray-dried instant coffee** for about 20 brand owners, mainly in West Africa, Russia and South-East Asia, on cost-plus terms; building a ₹550cr freeze-dried coffee plant.", "**Good:** revenue grew 58% in Q1 FY27 at a 19.6% margin, capacity doubled to 11,000 t and is full, and it keeps about 98% of customers. **Bad:** free cash has been negative in four of five years, the new plant needs a ₹300cr foreign-currency loan, promoters own only 34.65% (they released their pledge in October 2026), and its top five or six customers are about half of revenue.", "**Verdict:** Fast growth, funded by others; wait for a year of positive cash and the plant on time."],
         tagline: "A contract maker of instant coffee and chicory for brand owners abroad, earning a fixed profit per kilo and expanding into freeze-dried coffee.",
         revenue: '₹553cr (FY26, consolidated)',
         products: [
@@ -364,7 +364,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Hindustan Foods',
-        inShort: ["**India's largest FMCG contract manufacturer**: 42 plants in 12 states making detergents, foods, drinks, ice cream, medicines and footwear for large brand owners, mostly in dedicated plants on long take-or-pay contracts.", "**Good:** Q1 FY27 profit rose 33% to a record, newly signed projects more than doubled to ₹340cr, and it guides ₹200–220cr of profit in FY27. **Bad:** free cash has been negative every year for five years, debt has tripled since FY22, footwear lost about ₹6cr in Q1, and it leans on ‘adjusted’ returns that analysts could not reconcile.", "**Verdict: wait.** Profit is growing, but the balance sheet is paying for it; wait for cash to match profit."],
+        inShort: ["**India's largest FMCG contract manufacturer**: 42 plants in 12 states making detergents, foods, drinks, ice cream, medicines and footwear for large brand owners, mostly in dedicated plants on long take-or-pay contracts.", "**Good:** Q1 FY27 profit rose 33% to a record, newly signed projects more than doubled to ₹340cr, and it guides ₹200–220cr of profit in FY27. **Bad:** free cash has been negative every year for five years, debt has tripled since FY22, footwear lost about ₹6cr in Q1, and it leans on ‘adjusted’ returns that analysts could not reconcile.", "**Verdict:** Profit is growing, but the balance sheet is paying for it; wait for cash to match profit."],
         tagline: "A contract manufacturer that builds and runs factories for India's big consumer-goods brands, earning a negotiated return on the capital it invests.",
         revenue: '₹4,251cr (FY26, consolidated)',
         products: [
@@ -391,7 +391,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Freshara Agro',
-        inShort: ["**A Tamil Nadu gherkin processor and exporter** working with 4,000+ contract farmers, selling mostly to Russia and Spain; in 2026 it bought Spain's Sarasa pickle brand out of bankruptcy. SME-listed, it reports half-yearly.", "**Good:** revenue has quadrupled since FY24 at a steady 15% margin, and FY26 volume of 43,600 t beat its target. **Bad:** operating cash was −₹57cr in FY26 against ₹38cr of profit, the cash cycle is 328 days, borrowings of ₹180cr equal its net worth, and a third of sales go to Russia.", "**Verdict: wait.** Profits without cash so far; wait until profit turns into cash."],
+        inShort: ["**A Tamil Nadu gherkin processor and exporter** working with 4,000+ contract farmers, selling mostly to Russia and Spain; in 2026 it bought Spain's Sarasa pickle brand out of bankruptcy. SME-listed, it reports half-yearly.", "**Good:** revenue has quadrupled since FY24 at a steady 15% margin, and FY26 volume of 43,600 t beat its target. **Bad:** operating cash was −₹57cr in FY26 against ₹38cr of profit, the cash cycle is 328 days, borrowings of ₹180cr equal its net worth, and a third of sales go to Russia.", "**Verdict:** Profits without cash so far; wait until profit turns into cash."],
         tagline: "A contract-farming gherkin processor that brines, bottles and exports pickled cucumbers in bulk and in jars, now with a Spanish plant and brand.",
         revenue: '₹314cr (FY26, standalone)',
         products: [
@@ -417,7 +417,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Mrs Bectors Food',
-        inShort: ["**Makes Cremica biscuits and English Oven bread**, supplies buns to India's largest burger chains, and exports biscuits to 70+ countries; most domestic sales are in North India.", "**Good:** revenue grew 16% in Q1 FY27, its fastest in six quarters, with bakery up 17.5% and exports recovering. **Bad:** profit has been flat at ₹140–143cr for three years, the margin has sat at 12–13% for six quarters, and the 14% target has slipped to a Q4 exit rate.", "**Verdict: wait.** Sales are back but the margin is not; wait for the 14% to arrive."],
+        inShort: ["**Makes Cremica biscuits and English Oven bread**, supplies buns to India's largest burger chains, and exports biscuits to 70+ countries; most domestic sales are in North India.", "**Good:** revenue grew 16% in Q1 FY27, its fastest in six quarters, with bakery up 17.5% and exports recovering. **Bad:** profit has been flat at ₹140–143cr for three years, the margin has sat at 12–13% for six quarters, and the 14% target has slipped to a Q4 exit rate.", "**Verdict:** Sales are back but the margin is not; wait for the 14% to arrive."],
         tagline: "A Punjab biscuit and bakery company: Cremica biscuits, English Oven bread, burger buns for fast-food chains, and biscuit exports.",
         revenue: '₹2,044cr (FY26, consolidated)',
         products: [
@@ -443,7 +443,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Kaveri Seed Company',
-        inShort: ["**A Secunderabad hybrid-seed company** selling rice, maize, cotton, bajra and vegetable seed to Indian farmers, with almost all its profit earned in April–June, when farmers buy for the monsoon crop.", "**Good:** net cash, about 19% return on capital, and newer hybrids gaining share (37% of cotton sales, from 22%). **Bad:** profit has sat near ₹300cr for a decade, Q1 FY27 revenue fell 14% as maize seed sales collapsed, unsold stock turned FY26 operating cash negative and was still about ₹1,200cr in September (₹150cr more than a year earlier), and its 1–5% tax rate is disputed.", "**Verdict: wait.** High returns but no growth; wait for the tax ruling and for stock to turn into cash."],
+        inShort: ["**A Secunderabad hybrid-seed company** selling rice, maize, cotton, bajra and vegetable seed to Indian farmers, with almost all its profit earned in April–June, when farmers buy for the monsoon crop.", "**Good:** net cash, about 19% return on capital, and newer hybrids gaining share (37% of cotton sales, from 22%). **Bad:** profit has sat near ₹300cr for a decade, Q1 FY27 revenue fell 14% as maize seed sales collapsed, unsold stock turned FY26 operating cash negative and was still about ₹1,200cr in September (₹150cr more than a year earlier), and its 1–5% tax rate is disputed.", "**Verdict:** High returns but no growth; wait for the tax ruling and for stock to turn into cash."],
         tagline: "A hybrid-seed breeder and seller for Indian farmers, strongest in rice, maize and cotton, earning its year's profit in one season.",
         revenue: '₹1,395cr (FY26, consolidated)',
         products: [
@@ -470,7 +470,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Zydus Wellness',
-        inShort: ["**The Zydus group's consumer brands**: Sugar Free, Glucon-D, Complan, Nutralite, Everyuth, Nycil and RiteBite in India, plus Comfort Click, a UK online vitamins seller bought in 2025 that now brings in about a third of revenue.", "**Good:** near-monopoly shares in small niches (Sugar Free 96%, Glucon-D 59%) and a gross margin of 65.5%, the highest in the sector. **Bad:** the summer brands have failed two years running, filed profit fell 43% in FY26, and ₹3,203cr of euro debt sits against goodwill about equal to net worth.", "**Verdict: pass.** The price assumes the summer brands, Comfort Click and the debt all work out."],
+        inShort: ["**The Zydus group's consumer brands**: Sugar Free, Glucon-D, Complan, Nutralite, Everyuth, Nycil and RiteBite in India, plus Comfort Click, a UK online vitamins seller bought in 2025 that now brings in about a third of revenue.", "**Good:** near-monopoly shares in small niches (Sugar Free 96%, Glucon-D 59%) and a gross margin of 65.5%, the highest in the sector. **Bad:** the summer brands have failed two years running, filed profit fell 43% in FY26, and ₹3,203cr of euro debt sits against goodwill about equal to net worth.", "**Verdict:** The price assumes the summer brands, Comfort Click and the debt all work out."],
         tagline: "A branded health-food and personal-care company with dominant shares in sweeteners, glucose powder and facial scrubs, and a fast-growing UK online supplements business.",
         revenue: '₹3,961cr (FY26, consolidated)',
         products: [
@@ -497,7 +497,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Apex Frozen Foods',
-        inShort: ["**A Kakinada shrimp processor and exporter** with its own hatchery and two plants of about 34,000 t, selling frozen and ready-to-eat shrimp to retailers and food companies in the US, EU and UK.", "**Good:** its Q1 FY27 margin reached 12.7%, its best in years, and debt is gone. **Bad:** the gain came from a weaker rupee and firm shrimp prices, volume fell 13%, plants run at about a third of capacity, and it disowned its own 14,000 t plan within a quarter.", "**Verdict: pass.** Q1 looks like a cyclical high, not a new base."],
+        inShort: ["**A Kakinada shrimp processor and exporter** with its own hatchery and two plants of about 34,000 t, selling frozen and ready-to-eat shrimp to retailers and food companies in the US, EU and UK.", "**Good:** its Q1 FY27 margin reached 12.7%, its best in years, and debt is gone. **Bad:** the gain came from a weaker rupee and firm shrimp prices, volume fell 13%, plants run at about a third of capacity, and it disowned its own 14,000 t plan within a quarter.", "**Verdict:** Q1 looks like a cyclical high, not a new base."],
         tagline: "An Andhra Pradesh processor that buys farmed shrimp, freezes or cooks it, and exports it to the US, Europe and the UK, mostly under customers' labels.",
         revenue: '₹931cr (FY26, standalone)',
         products: [
@@ -523,7 +523,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Gopal Snacks',
-        inShort: ["**A Rajkot maker of Gujarati snacks** (gathiya, namkeen, fryums and wafers), selling mostly ₹5 packs, with about 70% of revenue in Gujarat; its main plant burned down in December 2024 and restarted in 2026.", "**Good:** revenue grew 31% in Q1 FY27 to a record, and plants can make three to four times today's volume with little new spending. **Bad:** the margin is 7.4% against 12–14% before the fire, FY26 profit leaned on insurance money, CRISIL turned its outlook negative, the MD has pledged 8.42% of the company, and about ₹69cr of GST dues are disputed.", "**Verdict: pass.** Sales have recovered; profits and governance have not."],
+        inShort: ["**A Rajkot maker of Gujarati snacks** (gathiya, namkeen, fryums and wafers), selling mostly ₹5 packs, with about 70% of revenue in Gujarat; its main plant burned down in December 2024 and restarted in 2026.", "**Good:** revenue grew 31% in Q1 FY27 to a record, and plants can make three to four times today's volume with little new spending. **Bad:** the margin is 7.4% against 12–14% before the fire, FY26 profit leaned on insurance money, CRISIL turned its outlook negative, the MD has pledged 8.42% of the company, and about ₹69cr of GST dues are disputed.", "**Verdict:** Sales have recovered; profits and governance have not."],
         tagline: "A Gujarat snack brand selling gathiya, namkeen, fryums and wafers in small packs through its own distributors across western and central India.",
         revenue: '₹1,508cr (FY26, standalone)',
         products: [
@@ -554,7 +554,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**A Haryana distiller and sugar maker that owns Indri**, one of the best-known Indian single malt whiskies, plus Whistler, Camikara rum and Cashmir vodka, alongside bulk alcohol, ethanol and a sugar unit it is spinning off.",
             "**Good:** branded spirits grew 47% in Q1 FY27 to ₹82cr, it holds 87,000 barrels of ageing malt, and management guides about 60% growth in FY27. **Bad:** only about a third of five years' operating profit came through as cash because the whisky must age for years, borrowings rose to ₹531cr, Q1 grew just 18%, the auditor resigned in April 2026, and a group sugar company owed it ₹43cr.",
-            "**Verdict: pass.** A real whisky brand, but the auditor resigned in April 2026 and a group sugar company owed it ₹43cr; at 39 times earnings, governance questions like these rule it out until they are settled."
+            "**Verdict:** A real whisky brand, but the auditor resigned in April 2026 and a group sugar company owed it ₹43cr; at 39 times earnings, governance questions like these rule it out until they are settled."
         ],
         "tagline": "An Indian distiller from Indri, Haryana, that is turning from sugar and bulk alcohol into a premium spirits brand owner built around the Indri single malt.",
         "revenue": "₹1,000cr (FY26, consolidated, as filed on Screener; the company reports total income of ₹1,143cr including other income)",
@@ -641,7 +641,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**A maize-starch maker in Kishanganj, Bihar**, that grinds maize into starch for paper mills and food companies and sells the by-products as animal feed; it has just doubled its plant and added liquid glucose and maltodextrin.",
             "**Good:** Q1 FY27 margin rose to 15% as it dropped low-margin maize trading, Bihar maize is cheap and good, and capacity doubled in May 2026. **Bad:** net debt is **₹735cr**, about five and a half times a year's operating profit; five years of operating profit produced only 23% as cash; and the margin swings with maize prices it cannot control.",
-            "**Verdict: wait.** Cheap at 14 times earnings, but I want to see the doubled plant run full and debt fall in H2 before trusting a commodity business this leveraged."
+            "**Verdict:** Cheap at 14 times earnings, but I want to see the doubled plant run full and debt fall in H2 before trusting a commodity business this leveraged."
         ],
         "tagline": "A Bihar maize wet-milling company that makes native starch, liquid glucose, maltodextrin and feed by-products, now the largest such plant in eastern India.",
         "revenue": "₹1,134cr (FY26, standalone)",
@@ -735,7 +735,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**A Tamil Nadu dairy company that sells only value-added products**: paneer (the largest private branded paneer maker in India), cheese, curd, ghee, yogurt and ice cream, made at one large plant in Erode and sold mostly in South India.",
             "**Good:** revenue grew 34% in FY26 and 44% in Q1 FY27, the margin is rising (15% in Q1), and the ban on fake 'analogue' paneer and zero GST on paneer help. **Bad:** the shares trade at **116 times earnings** after doubling from the ₹140 IPO price; free cash has been negative for four years; one plant and Tamil Nadu milk carry the whole business; contingent liabilities are ₹229cr.",
-            "**Verdict: pass.** A fine dairy brand, but the price assumes many years of near-perfect growth."
+            "**Verdict:** A fine dairy brand, but the price assumes many years of near-perfect growth."
         ],
         "tagline": "A value-added dairy company from Erode, Tamil Nadu, best known for packaged paneer, cheese and curd, with its own milk collection, trucks and shop coolers.",
         "revenue": "₹3,138cr (FY26, consolidated)",
@@ -870,7 +870,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**Sells packaged spices and ready-to-cook foods** under MTR (Karnataka), Eastern (Kerala) and Rasoi Magic. Spices are 65% of revenue and convenience foods 35%; 70% of sales come from South India and 21% from exports to the Indian diaspora.",
             "**Good:** leading brands in their home states, a steady 16–17% operating margin, profit that turns into cash (77% over five years) and about ₹500cr of net cash. **Bad:** sales grew only 5% a year over FY23–FY26, volume rose just 1.7% in Q1 FY27, Eastern is losing share in Kerala while being restructured, and spice prices are rising fast.",
-            "**Verdict: follow.** A good, cash-rich branded business at a fair price, but it needs to show that double-digit growth can last before it earns a place."
+            "**Verdict:** A good, cash-rich branded business at a fair price, but it needs to show that double-digit growth can last before it earns a place."
         ],
         "tagline": "The Indian arm of Norway's Orkla: a Bengaluru food company owning MTR (founded 1924) and Kerala's Eastern Condiments, listed in November 2025.",
         "revenue": "₹2,509cr (FY26, consolidated)",

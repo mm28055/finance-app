@@ -1,6 +1,5 @@
 // Every note's full text (~13 MB): server code only. Browser components import from './shared'.
 import { SectorOverview, ValuationBlock } from './types';
-import { companyCallInfo } from './calls';
 import { liveSeries, liveValuationBlock, chartRows, type LiveStore } from './live-metrics';
 import liveStore from './live-metrics.json';
 import type { BusinessFound, NoteIndex } from './shared';
@@ -56,7 +55,7 @@ import { textile } from './textile';
 
 export * from './types';
 export * from './live-valuation';
-export * from './calls';
+export * from './note-info';
 export type { BusinessFound, NoteIndex } from './shared';
 
 /**
@@ -102,28 +101,14 @@ export function getSectorCharts(sector: string): SectorOverview | undefined {
     return o && chartsView(o);
 }
 
-/** Every written note, for features that look across all sectors (e.g. the call filter). */
+/** Every written note, for features that look across all sectors. */
 export function allSectorOverviews(): SectorOverview[] {
     return OVERVIEWS;
 }
 
-/**
- * The small index the dashboard is sent instead of the notes: which sectors have one, and each
- * company's call with its valuation cut down to that company's own inputs.
- */
+/** The small index the dashboard is sent instead of the notes: which sectors have one. */
 export function noteIndex(): NoteIndex {
-    const calls: NoteIndex['calls'] = {};
-    for (const [name, info] of companyCallInfo(OVERVIEWS)) {
-        const v = liveValuationBlock(info.valuation, LIVE);
-        const valuation: ValuationBlock | undefined = v && {
-            writtenOn: v.writtenOn,
-            ...(v.lender ? { lender: true } : {}),
-            inputs: v.inputs[info.key] ? { [info.key]: v.inputs[info.key] } : {},
-            myGrowth: info.key in v.myGrowth ? { [info.key]: v.myGrowth[info.key] } : {},
-        };
-        calls[name] = { call: info.call, key: info.key, valuation };
-    }
-    return { sectors: OVERVIEWS.map(o => o.sector.toLowerCase()), calls };
+    return { sectors: OVERVIEWS.map(o => o.sector.toLowerCase()) };
 }
 
 /** A company's "what the company does" card, wherever it is written (bucket notes included). */

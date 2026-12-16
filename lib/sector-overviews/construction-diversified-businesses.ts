@@ -56,7 +56,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'J Kumar Infra',
-        inShort: ["**A Mumbai-based urban contractor** that builds elevated roads, flyovers, metro stations and a twin road tunnel, mainly for Mumbai's agencies, NHAI and Delhi Metro.", "**Good:** a 14–15% margin in every quarter (14.9% in Q2 FY27, when revenue grew 15%), net cash of ₹69cr, ₹1,128cr of operating cash in FY26 and a record ₹22,711cr order book after ₹5,540cr of wins in H1. **Bad:** FY26 revenue was flat against a 15% promise and H1 FY27 grew only 8%, sites have waited for approvals, the ₹7,500cr revenue target has moved to FY28, and its bank-guarantee lines are 65% used.", "**Verdict: own.** The cheapest well-run specialist in the group; judge it on second-half revenue above about ₹1,800cr a quarter."],
+        inShort: ["**A Mumbai-based urban contractor** that builds elevated roads, flyovers, metro stations and a twin road tunnel, mainly for Mumbai's agencies, NHAI and Delhi Metro.", "**Good:** a 14–15% margin in every quarter (14.9% in Q2 FY27, when revenue grew 15%), net cash of ₹69cr, ₹1,128cr of operating cash in FY26 and a record ₹22,711cr order book after ₹5,540cr of wins in H1. **Bad:** FY26 revenue was flat against a 15% promise and H1 FY27 grew only 8%, sites have waited for approvals, the ₹7,500cr revenue target has moved to FY28, and its bank-guarantee lines are 65% used.", "**Verdict:** The cheapest well-run specialist in the group; judge it on second-half revenue above about ₹1,800cr a quarter."],
         tagline: "Specialist urban infrastructure contractor: elevated corridors, flyovers, metros and road tunnels, mostly in Mumbai.",
         revenue: '₹5,694cr (FY26, standalone)',
         products: [
@@ -83,7 +83,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Power Mech Proj.',
-        inShort: ["**India's largest independent erector and maintainer of power plants**, based in Hyderabad, now also building whole plant sections, doing civil work and running coal mines.", "**Good:** revenue up from ₹2,710cr in FY22 to ₹6,062cr in FY26, return on capital 22%, Q2 FY27 revenue up 30% with the margin back to 11.6%, and an upkeep order book up 56% that earns more than construction. **Bad:** it missed its FY26 revenue and order targets, H1 FY27 orders were only 40% of the year's target, the Tasra washing plant slipped to about March 2027, net debt rose about ₹425cr in H1, and it has turned only 38% of operating profit into cash over five years.", "**Verdict: own.** The group's best growth, with cash lagging; size the holding with that in mind."],
+        inShort: ["**India's largest independent erector and maintainer of power plants**, based in Hyderabad, now also building whole plant sections, doing civil work and running coal mines.", "**Good:** revenue up from ₹2,710cr in FY22 to ₹6,062cr in FY26, return on capital 22%, Q2 FY27 revenue up 30% with the margin back to 11.6%, and an upkeep order book up 56% that earns more than construction. **Bad:** it missed its FY26 revenue and order targets, H1 FY27 orders were only 40% of the year's target, the Tasra washing plant slipped to about March 2027, net debt rose about ₹425cr in H1, and it has turned only 38% of operating profit into cash over five years.", "**Verdict:** The group's best growth, with cash lagging; size the holding with that in mind."],
         tagline: "Power-plant services company: erecting boilers and turbines, running and maintaining plants, building plant sections and civil works, and operating coal mines.",
         revenue: '₹6,062cr (FY26, consolidated)',
         products: [
@@ -111,7 +111,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'NCC',
-        inShort: ["**One of India's largest general contractors**, based in Hyderabad, building offices, hospitals, roads, water schemes, irrigation, power lines and smart-meter networks, and running a coal mine, mostly for state governments.", "**Good:** a ₹81,214cr order book (about four years of revenue), a 9% margin in every quarter and Q1 revenue up 12%, its best June quarter ever. **Bad:** FY26 operating cash was −₹459cr as Uttar Pradesh stopped paying for water schemes, unbilled work is ₹7,414cr (38% of revenue), consolidated debt has more than doubled, and the auditor made receivables a key audit matter.", "**Verdict: follow.** Steady margins, stretched cash; buy when the cash turns, not before."],
+        inShort: ["**One of India's largest general contractors**, based in Hyderabad, building offices, hospitals, roads, water schemes, irrigation, power lines and smart-meter networks, and running a coal mine, mostly for state governments.", "**Good:** a ₹81,214cr order book (about four years of revenue), a 9% margin in every quarter and Q1 revenue up 12%, its best June quarter ever. **Bad:** FY26 operating cash was −₹459cr as Uttar Pradesh stopped paying for water schemes, unbilled work is ₹7,414cr (38% of revenue), consolidated debt has more than doubled, and the auditor made receivables a key audit matter.", "**Verdict:** Steady margins, stretched cash; buy when the cash turns, not before."],
         tagline: "Diversified contractor with seven divisions, working mainly for state governments and their companies across buildings, roads, water, power and mining.",
         revenue: '₹20,823cr (FY26, consolidated)',
         products: [
@@ -139,7 +139,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'GPT Infraprojects',
-        inShort: ["**A Kolkata-based builder of railway and road bridges** that also makes concrete railway sleepers in India and Africa, and in January bought Alcon, a railway-signalling contractor.", "**Good:** profit up from ₹23cr in FY22 to ₹97cr in FY26, return on capital 21%, the margin up to 16% in Q1, and 36–47% of profit paid out as dividends. **Bad:** 50.8% of promoter shares are pledged, Q1 revenue fell 3.5% with only about ₹130cr of new orders, and the FY27 target needs about ₹1,400cr in nine months.", "**Verdict: follow.** A small compounder with a pledge; buy after a second half that delivers."],
+        inShort: ["**A Kolkata-based builder of railway and road bridges** that also makes concrete railway sleepers in India and Africa, and in January bought Alcon, a railway-signalling contractor.", "**Good:** profit up from ₹23cr in FY22 to ₹97cr in FY26, return on capital 21%, the margin up to 16% in Q1, and 36–47% of profit paid out as dividends. **Bad:** 50.8% of promoter shares are pledged, Q1 revenue fell 3.5% with only about ₹130cr of new orders, and the FY27 target needs about ₹1,400cr in nine months.", "**Verdict:** A small compounder with a pledge; buy after a second half that delivers."],
         tagline: "Railway and road bridge contractor with a concrete-sleeper business in India, South Africa, Namibia and Ghana, now adding railway signalling.",
         revenue: '₹1,290cr (FY26, consolidated)',
         products: [
@@ -166,7 +166,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Cemindia Projects',
-        inShort: ["**The former ITD Cementation, a heavy-civil contractor for ports, metro tunnels, airports, foundations and now data centres**, 67.46% owned by the Adani group since May 2025.", "**Good:** revenue up 2.6 times since FY22 to ₹10,061cr, return on capital 33%, a record ₹31,307cr order book and ratings raised to AA− in September. **Watch:** the Adani group is about 53% of the order book, 70% of the book is at an early stage, Q1 revenue rose only 6% against a 25% guide, FY26 profit included about ₹150cr of old claims, and a raise of up to ₹5,000cr was approved three months after ‘no plan’.", "**Verdict: follow.** A good business priced for more than it has yet shown; buy after the raise is priced and the Vadhvan and metro jobs start."],
+        inShort: ["**The former ITD Cementation, a heavy-civil contractor for ports, metro tunnels, airports, foundations and now data centres**, 67.46% owned by the Adani group since May 2025.", "**Good:** revenue up 2.6 times since FY22 to ₹10,061cr, return on capital 33%, a record ₹31,307cr order book and ratings raised to AA− in September. **Watch:** the Adani group is about 53% of the order book, 70% of the book is at an early stage, Q1 revenue rose only 6% against a 25% guide, FY26 profit included about ₹150cr of old claims, and a raise of up to ₹5,000cr was approved three months after ‘no plan’.", "**Verdict:** A good business priced for more than it has yet shown; buy after the raise is priced and the Vadhvan and metro jobs start."],
         tagline: "Marine, metro-tunnel, foundation, building and data-centre contractor with a 90-year history, now controlled by the Adani group, which is also its largest client.",
         revenue: '₹10,061cr (FY26, consolidated)',
         products: [
@@ -194,7 +194,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Patel Engineering',
-        inShort: ["**A Mumbai-based builder of Himalayan hydropower projects**: dams, tunnels and powerhouses, plus irrigation tunnels and some roads, mostly for central government power companies.", "**Good:** 87 dams and about 15,000 MW of hydro built, a ₹400cr rights issue that cut debt, an upgrade to an A rating in June, and a 12–15% margin. **Bad:** promoters own only 31.49% and have pledged 86.6% of it, the auditor doubts four subsidiaries can keep going, write-downs have recurred, gross debt has crept back up to about ₹1,293cr, and it lost the biggest hydro package on price.", "**Verdict: wait.** Cheap because of its owners, not its work; wait for the pledge to fall."],
+        inShort: ["**A Mumbai-based builder of Himalayan hydropower projects**: dams, tunnels and powerhouses, plus irrigation tunnels and some roads, mostly for central government power companies.", "**Good:** 87 dams and about 15,000 MW of hydro built, a ₹400cr rights issue that cut debt, an upgrade to an A rating in June, and a 12–15% margin. **Bad:** promoters own only 31.49% and have pledged 86.6% of it, the auditor doubts four subsidiaries can keep going, write-downs have recurred, gross debt has crept back up to about ₹1,293cr, and it lost the biggest hydro package on price.", "**Verdict:** Cheap because of its owners, not its work; wait for the pledge to fall."],
         tagline: "Hydropower, dam and tunnel specialist with a 350-project record, working mainly in Arunachal Pradesh, Jammu and Kashmir and Bhutan.",
         revenue: '₹5,103cr (FY26, consolidated)',
         products: [
@@ -222,7 +222,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Afcons Infra',
-        inShort: ["**The Shapoorji Pallonji group's heavy-engineering contractor**, building ports, tunnels, bridges, metros and dams in India and ten other countries; it built the Chenab rail bridge and the Atal Tunnel.", "**Good:** a record ₹43,290cr order book after ₹13,219cr of Q1 wins, including its largest ever contract (a railway in Croatia) and the Vadhvan breakwater. **Bad:** Q1 revenue fell 21%, Q4 FY26 was its first quarterly loss since 2010, operating cash has been negative two years, the auditor flagged uncertain claims, CRISIL's outlook is Negative, and all promoter shares are pledged.", "**Verdict: wait.** Great projects, poor cash; wait for the working capital to come down."],
+        inShort: ["**The Shapoorji Pallonji group's heavy-engineering contractor**, building ports, tunnels, bridges, metros and dams in India and ten other countries; it built the Chenab rail bridge and the Atal Tunnel.", "**Good:** a record ₹43,290cr order book after ₹13,219cr of Q1 wins, including its largest ever contract (a railway in Croatia) and the Vadhvan breakwater. **Bad:** Q1 revenue fell 21%, Q4 FY26 was its first quarterly loss since 2010, operating cash has been negative two years, the auditor flagged uncertain claims, CRISIL's outlook is Negative, and all promoter shares are pledged.", "**Verdict:** Great projects, poor cash; wait for the working capital to come down."],
         tagline: "Marine, tunnel, bridge, metro and hydro contractor of the Shapoorji Pallonji group, with about a quarter of its work overseas.",
         revenue: '₹11,948cr (FY26, consolidated)',
         products: [
@@ -250,7 +250,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'SPML Infra',
-        inShort: ["**A Kolkata-based builder of drinking-water, irrigation and sewerage schemes and power substations**, out of a long debt restructuring and now assembling battery-storage packs near Pune.", "**Good:** promoters put in about ₹400cr, borrowings fell from ₹1,771cr (FY23) to ₹358cr, ratings are back to BBB, Q1 revenue rose 82%, and a ₹1,128cr NTPC battery order anchors the new business. **Bad:** return on capital is 6%, operating cash was negative in FY25 and FY26, debtor days are 216, it pays almost no tax, and three joint operations went unaudited.", "**Verdict: pass.** A turnaround with weak cash; wait for positive operating cash and a paying battery customer."],
+        inShort: ["**A Kolkata-based builder of drinking-water, irrigation and sewerage schemes and power substations**, out of a long debt restructuring and now assembling battery-storage packs near Pune.", "**Good:** promoters put in about ₹400cr, borrowings fell from ₹1,771cr (FY23) to ₹358cr, ratings are back to BBB, Q1 revenue rose 82%, and a ₹1,128cr NTPC battery order anchors the new business. **Bad:** return on capital is 6%, operating cash was negative in FY25 and FY26, debtor days are 216, it pays almost no tax, and three joint operations went unaudited.", "**Verdict:** A turnaround with weak cash; wait for positive operating cash and a paying battery customer."],
         tagline: "Water and power contractor for state utilities, turning into a battery-storage pack maker and installer.",
         revenue: '₹868cr (FY26, consolidated)',
         products: [
@@ -280,7 +280,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**The JSW Group's cement company and, by its own account, India's largest maker of GGBS**, a cement substitute made from JSW Steel's blast-furnace slag, with plants in the south, west, east and, since early 2026, Rajasthan in the north.",
             "**Good:** the lowest clinker use in the industry (55%), cheap slag from its parent, volumes up 15% in Q1 FY27 and 26% in Q2, the North plant at break-even in Q2 at 75% use, and a clear path to 43.5 MTPA. **Bad:** net debt rose to ₹4,287cr at September, 3.2 times EBITDA and above the board's 3-times limit, with about ₹7,500cr of capex ahead; the Q2 margin fell to 15% as prices dipped early in the quarter; return on capital was only 5–11% in recent years, Q1 EBITDA fell 7.5% on fuel costs and a ₹40cr North loss, and it depends on group companies for slag.",
-            "**Verdict: wait.** A sound low-cost model, but about 16 times EBITDA is a full price for 11% returns on capital and a debt-funded build-out; wait for the North to turn profitable and costs to fall."
+            "**Verdict:** A sound low-cost model, but about 16 times EBITDA is a full price for 11% returns on capital and a debt-funded build-out; wait for the North to turn profitable and costs to fall."
         ],
         "tagline": "A JSW Group company making cement, GGBS (slag-based cement substitute), ready-mix concrete and construction chemicals, with an operation in Fujairah, UAE.",
         "revenue": "₹6,501cr (FY26, consolidated)",
@@ -375,7 +375,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**A Bengaluru railway systems contractor (e2E Rail)** that installs signalling, telecom and overhead electrification for Indian Railways, metros and private sidings, and is developing its own Kavach train-protection system through a subsidiary; listed on the NSE SME platform.",
             "**Good:** revenue up 51% to ₹380cr in FY26, an order book of about ₹860cr (2.3 times sales) and a first Kavach approval step in May 2026. **Bad:** operating cash has been negative in four of the last five years (−₹102cr in FY26 against ₹38cr of operating profit), customers took 220 days to pay, borrowings rose from ₹66cr to ₹164cr in a year, the margin is only about 10%, and promoters own just 32.5% of a thinly traded share at about 29 times earnings.",
-            "**Verdict: pass.** Fast growth, but it is funded with borrowed money and unpaid bills; the price leaves no room for that risk."
+            "**Verdict:** Fast growth, but it is funded with borrowed money and unpaid bills; the price leaves no room for that risk."
         ],
         "tagline": "A railway signalling, telecom and electrification contractor (e2E Rail) founded in 2010, moving into its own railway-safety products and maintenance contracts.",
         "revenue": "₹380cr (FY26, consolidated)",

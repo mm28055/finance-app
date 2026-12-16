@@ -10936,28 +10936,32 @@
     "sector": "Retail",
     "subject": "Call drift: follow → Fits",
     "why": "Call is follow; the price check has moved from full to fits since the note — a possible upgrade to own. Revisit the call.",
-    "addedOn": "2026-12-16"
+    "addedOn": "2026-12-16",
+    "handled": "Calls removed (16 Dec 2026)"
   },
   {
     "company": "Usha Martin",
     "sector": "Iron and Steel",
     "subject": "Call drift: follow → Fits",
     "why": "Call is follow; the price check has moved from full to fits since the note — a possible upgrade to own. Revisit the call.",
-    "addedOn": "2026-12-16"
+    "addedOn": "2026-12-16",
+    "handled": "Calls removed (16 Dec 2026)"
   },
   {
     "company": "TVS Supply Chain Sol",
     "sector": "Logistics",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
-    "addedOn": "2026-12-16"
+    "addedOn": "2026-12-16",
+    "handled": "Calls removed (16 Dec 2026)"
   },
   {
     "company": "Vimta Labs",
     "sector": "Healthcare",
     "subject": "Call drift: follow → Fits",
     "why": "Call is follow; the price check has moved from full to fits since the note — a possible upgrade to own. Revisit the call.",
-    "addedOn": "2026-12-16"
+    "addedOn": "2026-12-16",
+    "handled": "Calls removed (16 Dec 2026)"
   },
   {
     "company": "Chemplast Sanmar",

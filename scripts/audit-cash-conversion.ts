@@ -1,15 +1,15 @@
 /**
- * Read-only check of cash conversion for every company the notes rate own or follow: five years of
+ * Read-only check of cash conversion for every company with a note card: five years of
  * operating cash against five years of net profit (Screener, the company's default view), plus free
  * cash and capex, so a working-capital drain can be told from heavy plant spending. Lenders skipped.
  * Writes the list to --out (JSON) and prints the companies converting less than half their profit.
  *
- *   npx tsx scripts/audit-cash-conversion.ts --out=cash-audit.json [--calls=own,follow] [--pace=4000]
+ *   npx tsx scripts/audit-cash-conversion.ts --out=cash-audit.json [--pace=4000]
  */
 import fs from 'fs';
 import { prisma } from '../lib/prisma';
 import { allSectorOverviews } from '../lib/sector-overviews';
-import { companyCallInfo } from '../lib/sector-overviews/calls';
+import { companyNoteInfo } from '../lib/sector-overviews/note-info';
 import { screenerPageUrl, fetchScreenerPage, screenerTable, type ScreenerTable } from '../lib/screener-page';
 
 const arg = (n: string) => process.argv.find(a => a.startsWith(`--${n}=`))?.split('=').slice(1).join('=');
@@ -17,15 +17,14 @@ const sleep = (ms: number) => new Promise(r => setTimeout(r, ms));
 const num = (v: string | null | undefined) => { const t = v?.replace(/,/g, '').replace('%', '').trim(); if (!t) return null; const n = Number(t); return Number.isFinite(n) ? n : null; };
 
 async function main() {
-    const wanted = new Set((arg('calls') || 'own,follow').split(','));
     const pace = Number(arg('pace') || 4000);
-    const info = [...companyCallInfo(allSectorOverviews()).values()].filter(v => wanted.has(v.call));
-    console.log(`${info.length} companies rated ${[...wanted].join('/')}`);
+    const info = [...companyNoteInfo(allSectorOverviews()).values()];
+    console.log(`${info.length} companies with a note card`);
     const out: any[] = [];
     for (const v of info) {
         const co = await prisma.company.findFirst({ where: { name: v.key }, select: { id: true } });
         if (!co) continue;
-        let row: any = { company: v.key, sector: v.sector, call: v.call };
+        let row: any = { company: v.key, sector: v.sector };
         try {
             const page = await screenerPageUrl(co.id);
             let html = page ? await fetchScreenerPage(page.url, 0) : null;
@@ -45,7 +44,7 @@ async function main() {
         } catch (e: any) { row.status = 'unread'; }
         out.push(row);
         if (row.status === 'ok' && row.conversion !== null && row.conversion < 50)
-            console.log(`   ${String(row.conversion).padStart(4)}%  ${v.call.padEnd(6)} ${v.key} (${v.sector}) — op cash ₹${row.ocf5}cr vs profit ₹${row.profit5}cr; capex ₹${row.capex5}cr`);
+            console.log(`   ${String(row.conversion).padStart(4)}%  ${v.key} (${v.sector}) — op cash ₹${row.ocf5}cr vs profit ₹${row.profit5}cr; capex ₹${row.capex5}cr`);
         await sleep(pace);
     }
     fs.writeFileSync(arg('out') || 'cash-audit.json', JSON.stringify(out, null, 1));

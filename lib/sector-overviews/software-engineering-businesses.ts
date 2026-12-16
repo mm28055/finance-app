@@ -54,7 +54,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'KPIT Technologies',
-        inShort: ["**India's largest pure-play automotive software engineering company**, writing, testing and integrating the software inside cars, trucks and off-highway machines for global carmakers, mostly in Europe.", "**Good:** near-100% cash conversion and about ₹900cr of net cash even in a bad quarter. **Watch:** European clients cut work hard in FY27, the margin fell from 20.6% to 17.2% in one quarter and the FY27 margin guide was dropped; Q2 was flat as guided (+0.5% in constant currency, margin 17.8%), the top 25 clients are 87% of revenue, and goodwill is 39% of assets.", "**Verdict: follow.** A specialist in a bad year; the price now asks for a little more than a flat FY27 supports (moved from own, 6 Nov 2026)."],
+        inShort: ["**India's largest pure-play automotive software engineering company**, writing, testing and integrating the software inside cars, trucks and off-highway machines for global carmakers, mostly in Europe.", "**Good:** near-100% cash conversion and about ₹900cr of net cash even in a bad quarter. **Watch:** European clients cut work hard in FY27, the margin fell from 20.6% to 17.2% in one quarter and the FY27 margin guide was dropped; Q2 was flat as guided (+0.5% in constant currency, margin 17.8%), the top 25 clients are 87% of revenue, and goodwill is 39% of assets.", "**Verdict:** A specialist in a bad year; the price now asks for a little more than a flat FY27 supports."],
         tagline: "A pure-play automotive software engineer for car, truck and off-highway makers, selling some of its own in-car products alongside engineer-hour and fixed-price work.",
         revenue: '₹6,455cr (FY26, consolidated)',
         products: [
@@ -82,7 +82,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Onward Technologies',
-        inShort: ["**A small engineering-design firm** for 73 industrial, machinery and vehicle makers in the US and Europe, mostly billed by the hour.", "**Good:** Q2 FY27 revenue grew 22.4% (17.7% in constant currency) and the margin reached a record 15.6%, and management raised its FY27 guide to 15–18% growth and a 13.8–14.3% margin; it has net cash and pays a dividend. **Watch:** 84% of work is billed by the hour, the type of work AI shrinks first; receivables stretched to 80 days; promoters have sold down from 45% to 40%.", "**Verdict: own**, in small size. The margin rose as I wanted and the price fits the higher growth now guided."],
+        inShort: ["**A small engineering-design firm** for 73 industrial, machinery and vehicle makers in the US and Europe, mostly billed by the hour.", "**Good:** Q2 FY27 revenue grew 22.4% (17.7% in constant currency) and the margin reached a record 15.6%, and management raised its FY27 guide to 15–18% growth and a 13.8–14.3% margin; it has net cash and pays a dividend. **Watch:** 84% of work is billed by the hour, the type of work AI shrinks first; receivables stretched to 80 days; promoters have sold down from 45% to 40%.", "**Verdict:** Worth owning in small size. The margin rose as I wanted and the price fits the higher growth now guided."],
         tagline: "A small engineering-design firm for US and European makers of industrial machinery, heavy equipment and vehicle parts, billed mostly by the hour.",
         revenue: '₹544cr (FY26, consolidated)',
         products: [
@@ -108,7 +108,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Tata Technologies',
-        inShort: ["**An engineering firm that designs whole vehicles, aircraft parts and industrial machines** and resells design software, anchored by Tata Motors and Jaguar Land Rover.", "**Good:** revenue grew 22% in constant currency in Q2 FY27, and it won five large deals that quarter, including a $138m full-vehicle programme for a European luxury car maker, after a $100m Tenneco deal. **Watch:** the margin is stuck at 16% (16.1% in Q2), below the 18% it earned before FY26, and management now calls 18–20% a ‘North Star’ with no date. JLR is about a quarter of revenue, and ES-Tec was bought with a ₹569cr loan.", "**Verdict: wait.** A real recovery, but the margin has not followed, and the price already needs about {need:Tata Technologies|22}% a year of growth."],
+        inShort: ["**An engineering firm that designs whole vehicles, aircraft parts and industrial machines** and resells design software, anchored by Tata Motors and Jaguar Land Rover.", "**Good:** revenue grew 22% in constant currency in Q2 FY27, and it won five large deals that quarter, including a $138m full-vehicle programme for a European luxury car maker, after a $100m Tenneco deal. **Watch:** the margin is stuck at 16% (16.1% in Q2), below the 18% it earned before FY26, and management now calls 18–20% a ‘North Star’ with no date. JLR is about a quarter of revenue, and ES-Tec was bought with a ₹569cr loan.", "**Verdict:** A real recovery, but the margin has not followed, and the price already needs about {need:Tata Technologies|22}% a year of growth."],
         tagline: "An engineering firm that designs complete vehicles, aircraft parts and industrial machines, and resells product-lifecycle-management software, anchored by Tata Motors and Jaguar Land Rover.",
         revenue: '₹5,506cr (FY26, consolidated)',
         products: [
@@ -135,7 +135,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Cyient',
-        inShort: ["**An engineering firm for aircraft, rail, telecom and utility networks**, which also owns 52% of the listed electronics maker Cyient DLM and a growing, loss-making chip business.", "**Good:** it is buying growth (Kinetic Technologies and TAO Digital, about $300m together) and its aerospace and rail work is growing. **Watch:** core engineering revenue has been flat or down for five quarters and profit has fallen from ₹703cr to ₹463cr in two years. It lost energy work to a larger rival, its growth aim was cut, and the deals are mostly debt-funded.", "**Verdict: wait.** Buying growth while the core stands still; wait for two quarters of core growth before paying for the turnaround."],
+        inShort: ["**An engineering firm for aircraft, rail, telecom and utility networks**, which also owns 52% of the listed electronics maker Cyient DLM and a growing, loss-making chip business.", "**Good:** it is buying growth (Kinetic Technologies and TAO Digital, about $300m together) and its aerospace and rail work is growing. **Watch:** core engineering revenue has been flat or down for five quarters and profit has fallen from ₹703cr to ₹463cr in two years. It lost energy work to a larger rival, its growth aim was cut, and the deals are mostly debt-funded.", "**Verdict:** Buying growth while the core stands still; wait for two quarters of core growth before paying for the turnaround."],
         tagline: "An engineering-services firm for aircraft, rail, telecom and utility networks and mines, expanding into fabless chips and owning a majority stake in the listed electronics maker Cyient DLM.",
         revenue: '₹7,268cr (FY26, consolidated)',
         products: [
@@ -161,7 +161,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Ceinsys Tech',
-        inShort: ["**A Nagpur-based mapping, water-network and smart-meter company** working mostly for Indian state governments, with small car-design and US arms.", "**Good:** FY26 revenue grew 58% and the margin reached 24%. **Watch:** operating cash was only ₹3cr against ₹149cr of profit, and two customers gave 48% of FY26 revenue. Revenue has been flat for five quarters, promises on billing and orders slipped, and six senior people left in a year.", "**Verdict: pass.** Record profits on paper, almost no cash behind them; pass until the profit turns into cash and management settles."],
+        inShort: ["**A Nagpur-based mapping, water-network and smart-meter company** working mostly for Indian state governments, with small car-design and US arms.", "**Good:** FY26 revenue grew 58% and the margin reached 24%. **Watch:** operating cash was only ₹3cr against ₹149cr of profit, and two customers gave 48% of FY26 revenue. Revenue has been flat for five quarters, promises on billing and orders slipped, and six senior people left in a year.", "**Verdict:** Record profits on paper, almost no cash behind them; pass until the profit turns into cash and management settles."],
         tagline: "A geospatial-mapping and smart-water-metering company for Indian state governments, with smaller car-design and US geospatial arms.",
         revenue: '₹661cr (FY26, consolidated)',
         products: [

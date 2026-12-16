@@ -1,5 +1,6 @@
-// Changes in the notes' calls, recorded nightly by scripts/track-call-changes.ts.
-import type { Call } from '../sector-overviews/calls';
+// Changes in the notes' old own / follow / wait / pass / avoid calls, recorded nightly from 3 Oct to
+// 16 Dec 2026, when the calls were removed. Kept as a record only; nothing reads or writes it now.
+export type Call = 'own' | 'follow' | 'wait' | 'pass' | 'avoid';
 
 export interface CallChange {
     /** The night the change was seen, ISO date (India). */

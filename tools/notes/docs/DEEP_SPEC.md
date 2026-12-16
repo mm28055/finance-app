@@ -92,8 +92,8 @@ Depth standard (this is the point of the exercise):
   annual reports, rating rationales) actually read — every URL must have been opened.
 
 Hard rules:
-1. **Do not change** calls, ranks, stances, segments, `myGrowth` or valuation inputs yourself. If the research argues
-   for a different call or growth estimate, write it in your report with evidence; the editor decides.
+1. **Do not change** verdicts, ranks, stances, segments, `myGrowth` or valuation inputs yourself. If the research argues
+   for a different growth estimate or verdict, write it in your report with evidence; the editor decides.
    Valuation wording must stay consistent with the live labels (Fits / Full / Stretched) implied by `myGrowth`
    vs growth needed = (P/E × 0.1726)^0.1 − 1, using the P/E in `S/<prefix>_cardsum.txt`
    (Fits if my − needed ≥ −2; Full if ≥ −6; else Stretched).
@@ -109,5 +109,5 @@ Hard rules:
 Checks (repo root): `npx tsc --noEmit -p .` (silent); `npx tsx check-overview.tmp.ts <exportName> <file>.ts`
 (no unmatched/uncovered/not-in-closing; bold balanced); word count of sections via a temp tsx script (delete after).
 
-Report back (short): word count before → after; call/growth changes you recommend with evidence; existing statements
+Report back (short): word count before → after; growth or verdict changes you recommend with evidence; existing statements
 you found wrong and fixed; figures you could not verify; Tab-2 changes.

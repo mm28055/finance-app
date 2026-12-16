@@ -55,7 +55,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'LMW',
-        inShort: ["**India's leading maker of textile spinning machinery**, plus CNC machine tools, a foundry and a fast-growing aerospace parts unit.", "**Good:** ₹1,970cr of net cash, no debt, and spares that sell through any downturn. **Bad:** the textile cycle is near its low, so FY26 profits were thin (a 5% operating margin) and the recovery is slow; meanwhile cash is going into loss-making overseas units, group-company purchases and a plan to enter unrelated businesses.", "**Verdict: wait.** Profits are near the bottom of the cycle, but the price already assumes a faster recovery than the gradual one management expects."],
+        inShort: ["**India's leading maker of textile spinning machinery**, plus CNC machine tools, a foundry and a fast-growing aerospace parts unit.", "**Good:** ₹1,970cr of net cash, no debt, and spares that sell through any downturn. **Bad:** the textile cycle is near its low, so FY26 profits were thin (a 5% operating margin) and the recovery is slow; meanwhile cash is going into loss-making overseas units, group-company purchases and a plan to enter unrelated businesses.", "**Verdict:** Profits are near the bottom of the cycle, but the price already assumes a faster recovery than the gradual one management expects."],
         tagline: "Lakshmi Machine Works: complete textile spinning lines, CNC machine tools and castings, and aerospace components for export.",
         revenue: '₹3,207cr (FY26, consolidated)',
         products: [
@@ -83,7 +83,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Mamata Machinery',
-        inShort: ["**India's leading maker of machines that turn plastic film into bags and pouches**, and of packaging machines that fill and seal them, selling to 80+ countries.", "**Good:** real technology (patents, recyclable-film machines), high gross margins and no net debt. **Bad:** North American sales shrank on US tariffs, and customers are now delaying deliveries, so FY26 margin fell to 9%, Q1 FY27 was a loss and it has missed guidance twice in a row.", "**Verdict: wait.** Wait for US orders and deliveries to recover before paying for a turnaround."],
+        inShort: ["**India's leading maker of machines that turn plastic film into bags and pouches**, and of packaging machines that fill and seal them, selling to 80+ countries.", "**Good:** real technology (patents, recyclable-film machines), high gross margins and no net debt. **Bad:** North American sales shrank on US tariffs, and customers are now delaying deliveries, so FY26 margin fell to 9%, Q1 FY27 was a loss and it has missed guidance twice in a row.", "**Verdict:** Wait for US orders and deliveries to recover before paying for a turnaround."],
         tagline: "Bag and pouch-making machines, form-fill-seal packaging machines and blown-film lines for the flexible-packaging industry.",
         revenue: '₹233cr (FY26, consolidated)',
         products: [
@@ -111,7 +111,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Jyoti CNC Auto.',
-        inShort: ["**India's largest maker of CNC metal-cutting machines**, from entry-level lathes to 5-axis machines, with its own foundry in Rajkot and Huron, a French 5-axis maker.", "**Good:** fast growth, a ₹4,848cr order book and an operating margin of about 25% over the past year (21% for the group in Q1 FY27 after currency losses; 27% in India), helped by aerospace and defence (37% of sales). **Bad:** almost none of its profit turns into cash, borrowings have risen to ₹853cr, Huron is under a French judicial investigation that its auditor links to a going-concern doubt, and a promoter has 6.7% of the company pledged.", "**Verdict: wait.** The business is strong, but the cash drain and the Huron risk are not yet reflected in the price."],
+        inShort: ["**India's largest maker of CNC metal-cutting machines**, from entry-level lathes to 5-axis machines, with its own foundry in Rajkot and Huron, a French 5-axis maker.", "**Good:** fast growth, a ₹4,848cr order book and an operating margin of about 25% over the past year (21% for the group in Q1 FY27 after currency losses; 27% in India), helped by aerospace and defence (37% of sales). **Bad:** almost none of its profit turns into cash, borrowings have risen to ₹853cr, Huron is under a French judicial investigation that its auditor links to a going-concern doubt, and a promoter has 6.7% of the company pledged.", "**Verdict:** The business is strong, but the cash drain and the Huron risk are not yet reflected in the price."],
         tagline: "India's biggest CNC machine-tool maker, with an in-house foundry, 200+ machine models and a French subsidiary for high-end 5-axis machines.",
         revenue: '₹2,093cr (FY26, consolidated)',
         products: [
@@ -138,7 +138,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Macpower CNC',
-        inShort: ["**A Rajkot maker of entry and mid-range CNC machines** averaging about ₹20 lakh each, sold mostly to small engineering workshops and car-parts firms.", "**Good:** debt-free, sales up 56% in Q1 FY27 and 40% in Q2, an order book of ₹476cr (+36%), FY27 growth guidance raised to about 35%, margins up from 13% to about 17%, and it builds nothing without an advance. **Watch:** its plant is nearly full, 259 days of stock left only ₹3cr of free cash in FY26, and it competes in the most crowded, price-driven part of the market.", "**Verdict: follow.** A well-run small company, but only ₹36cr of operating cash came from ₹109cr of profit over FY22–FY26 (33%), though FY26 converted 41%; the price already assumes the new plant and higher margins arrive on time, and I would buy only once operating cash covers most of its profit."],
+        inShort: ["**A Rajkot maker of entry and mid-range CNC machines** averaging about ₹20 lakh each, sold mostly to small engineering workshops and car-parts firms.", "**Good:** debt-free, sales up 56% in Q1 FY27 and 40% in Q2, an order book of ₹476cr (+36%), FY27 growth guidance raised to about 35%, margins up from 13% to about 17%, and it builds nothing without an advance. **Watch:** its plant is nearly full, 259 days of stock left only ₹3cr of free cash in FY26, and it competes in the most crowded, price-driven part of the market.", "**Verdict:** A well-run small company, but only ₹36cr of operating cash came from ₹109cr of profit over FY22–FY26 (33%), though FY26 converted 41%; the price already assumes the new plant and higher margins arrive on time, and I would buy only once operating cash covers most of its profit."],
         tagline: "Entry and mid-range CNC turning and machining centres for small workshops, with a growing premium range and a push into defence.",
         revenue: '₹333cr (FY26, standalone)',
         products: [
@@ -166,7 +166,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**Makes the machines that turn plastic granules into woven sacks and fabric**: tape lines, circular looms, winders, coating and bag-making machines used for cement, fertiliser and food-grain bags, bulk bags, tarpaulins and geotextiles, sold to about 2,000 customers in India and roughly 100 developing countries.",
             "**Good:** a leading global maker with a record order book of about ₹2,000cr (September 2026) backed by about 20% advances, H1 FY27 revenue up 50% at a **19.7% operating margin**, and ₹123cr of net cash. **Watch:** the margin was about 8% as recently as FY24, management now expects order growth to slow next year as its customers' new capacity comes on, stock is held about 150 days, and only two years of figures are filed.",
-            "**Verdict: follow.** A strong niche leader, but today's profit comes near the top of a capital-spending cycle. **16 Dec 2026:** Q2 kept the order book rising and the margin just under 20%, but management itself guides growth down to 10–15% in FY28, so it stays follow."
+            "**Verdict:** A strong niche leader, but today's profit comes near the top of a capital-spending cycle. **16 Dec 2026:** Q2 kept the order book rising and the margin just under 20%, but management itself guides growth down to 10–15% in FY28, so not yet a buy."
         ],
         "tagline": "A Kanpur-based maker of machinery for woven plastic sacks and technical textiles, run by the Lohia family and listed in July 2026.",
         "revenue": "₹1,717cr (FY26, consolidated)",
@@ -261,7 +261,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**The Indian arm of Italy's Bonfiglioli**: makes gear motors and gearboxes for factories, travel and swing drives for excavators and construction machines, and yaw and pitch drives for wind turbines, from plants in Chennai and Pune; lists on 23 October 2026.",
             "**Good:** leading shares in India (about 68% of wind-turbine drives, 24% of off-highway drives, 25% of small gear motors, per its industry report), no debt and ₹163cr of cash, an 18% margin. **Watch:** it pays the parent a 4.4% royalty, about 15% of sales go to group companies, one customer is 11% of revenue, and only 57% of operating profit turned into cash over five years.",
-            "**Verdict: wait.** A good franchise, but the IPO is entirely the parent selling, the price is not in what I read, and I want to see its first listed results and how group dealings are handled."
+            "**Verdict:** A good franchise, but the IPO is entirely the parent selling, the price is not in what I read, and I want to see its first listed results and how group dealings are handled."
         ],
         "tagline": "A Chennai-based maker of industrial gear motors, construction-equipment drives and wind-turbine drives, owned by Italy's Bonfiglioli group.",
         "revenue": "₹2,014cr (CY2025, standalone; year ends December)",

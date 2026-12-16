@@ -177,11 +177,6 @@ export function PriceAssumes({ companyId }: { companyId: string }) {
 }
 
 type Better = 'high' | 'low';
-const CALL_STYLE: Record<string, string> = {
-    own: 'bg-emerald-50 text-emerald-700', follow: 'bg-[#D4E5F7] text-[#4A7AAF]', wait: 'bg-amber-50 text-amber-700',
-    pass: 'bg-gray-100 text-gray-500', avoid: 'bg-rose-50 text-rose-600',
-};
-
 export function PeerTable({ companyId }: { companyId: string }) {
     const data = usePeers(companyId);
     if (!data || data === 'error') return <Loading data={data} />;
@@ -253,14 +248,6 @@ export function PeerTable({ companyId }: { companyId: string }) {
                                 </React.Fragment>
                             );
                         })}
-                        <tr className="border-t border-gray-50">
-                            <td title="The sector note’s verdict" className="py-1 pr-1 text-gray-600 whitespace-nowrap sticky left-0 bg-white cursor-help">Call</td>
-                            {cos.map(c => (
-                                <td key={c.id} className={`py-1 px-0.5 text-right ${c.self ? 'bg-[#F0F7FF] rounded-b' : ''}`}>
-                                    {c.call ? <span className={`px-1 py-px rounded text-[9px] font-semibold capitalize ${CALL_STYLE[c.call]}`}>{c.call}</span> : <span className="text-gray-400">–</span>}
-                                </td>
-                            ))}
-                        </tr>
                     </tbody>
                 </table>
             </div>

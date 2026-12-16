@@ -1,5 +1,4 @@
 import { CHECKPOINTS } from "@/lib/checkpoints";
-import { allSectorOverviews, companyCallInfo } from "@/lib/sector-overviews";
 import { ScorecardBoard } from "@/components/ScorecardBoard";
 import { prisma } from "@/lib/prisma";
 import { shownFilter } from "@/lib/hidden";
@@ -10,13 +9,11 @@ export const dynamic = "force-dynamic";
 export const metadata = { title: "Scorecard · Manish Dashboard" };
 
 // Results-season scorecard: every expectation the notes set, grouped by the quarter that settles
-// it, with how many came true. Each carries the note's call and whether the company is in the
-// portfolio, for the filters.
+// it, with how many came true. Each carries whether the company is in the portfolio, for the filter.
 export default async function Scorecard() {
-    const calls = companyCallInfo(allSectorOverviews());
     const portfolio = new Set((await prisma.company.findMany({ where: { inPortfolio: true }, select: { name: true } })).map(c => c.name));
     const shown = await shownFilter();
-    const rows = CHECKPOINTS.filter(c => shown(c.company)).map(c => ({ ...c, call: calls.get(c.company.trim().toLowerCase())?.call, inPortfolio: portfolio.has(c.company) }));
+    const rows = CHECKPOINTS.filter(c => shown(c.company)).map(c => ({ ...c, inPortfolio: portfolio.has(c.company) }));
     return (
         <main className="min-h-screen bg-[#FAFBFC] p-6">
             <header className="flex justify-between items-center mb-6 pb-4 border-b border-gray-200">

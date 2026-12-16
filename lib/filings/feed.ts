@@ -1,15 +1,12 @@
 // The cross-company Filings list, as both the Filings page and the slide-in panel show it: every
 // material filing, and (in their own tab) the market and policy events and price moves, each with
-// the note's call and whether the company is in the portfolio. Server-only.
+// whether the company is in the portfolio. Server-only.
 import { getAllFilings } from './server';
 import { getAllNews } from '../news/server';
-import { allSectorOverviews, companyCallInfo } from '../sector-overviews';
 import { prisma } from '../prisma';
 import store from '../results/results.json';
 import type { ResultsStore } from '../results/types';
 import { generalDocLabel } from '../doc-label';
-import changesStore from '../calls-log/changes.json';
-import type { CallChangesStore } from '../calls-log/types';
 import readsStore from '../calls-read/reads.json';
 import type { CallReadsStore } from '../calls-read/types';
 import { getAllEvents } from '../events/server';
@@ -59,17 +56,16 @@ export async function filingsFeed(opts: { calls?: 'all' | 'portfolio'; shown?: (
     const shown = opts.shown ?? (() => true);
     const keep = <T extends { company: string }>(rows: T[]) => rows.filter(r => shown(r.company));
     const { to, filings } = getAllFilings();
-    const calls = companyCallInfo(allSectorOverviews());
     const portfolio = new Set((await prisma.company.findMany({ where: { inPortfolio: true }, select: { name: true } })).map(c => c.name));
-    const withCall = <T extends { company: string }>(f: T) => ({ ...f, call: calls.get(f.company.trim().toLowerCase())?.call, inPortfolio: portfolio.has(f.company) });
-    const news = getAllNews().map(n => withCall({
+    const withPortfolio = <T extends { company: string }>(f: T) => ({ ...f, inPortfolio: portfolio.has(f.company) });
+    const news = getAllNews().map(n => withPortfolio({
         company: n.company, sector: n.sector, date: n.date, tone: n.tone, headline: n.headline, summary: n.summary,
         category: n.kind === 'move' ? 'Price move' : n.kind === 'holder' ? 'Large holder' : 'Market and policy',
         url: n.url || '', source: n.source, impact: (n.dot ? 'high' : 'normal') as 'high' | 'normal',
     }));
-    // Results read the night they came out (lib/results), newest first. The note's call goes in `call`
-    // like every other row, so the result's own call note moves to `callNote`.
-    const results = (store as unknown as ResultsStore).results.map(({ call: callNote, ...r }) => ({ ...withCall(r), callNote }));
+    // Results read the night they came out (lib/results), newest first. The result's own call note
+    // is passed as `callNote`.
+    const results = (store as unknown as ResultsStore).results.map(({ call: callNote, ...r }) => ({ ...withPortfolio(r), callNote }));
 
     // Earnings calls, AGMs and special calls: the last two months for the Calls tab; six months for holdings
     // (the My portfolio tab's longer views).
@@ -90,7 +86,7 @@ export async function filingsFeed(opts: { calls?: 'all' | 'portfolio'; shown?: (
         const g = a.guidanceBasis && a.guidanceBasis !== 'NONE' && (a.guidanceGrowthMin !== null || a.guidanceGrowthMax !== null)
             ? { min: a.guidanceGrowthMin !== null ? Number(a.guidanceGrowthMin) : null, max: a.guidanceGrowthMax !== null ? Number(a.guidanceGrowthMax) : null, fy: a.guidanceFy || undefined }
             : null;
-        return [withCall({
+        return [withPortfolio({
             company: t.company.name, sector: t.company.sector, general: t.quarter.q === 'GEN',
             // "General 17 Sep 2026" reads as "Special call · 17 Sep 2026", as on the company card.
             quarter: t.quarter.q === 'GEN' ? generalDocLabel(t.quarter.name, a.summary) : t.quarter.name,
@@ -106,16 +102,6 @@ export async function filingsFeed(opts: { calls?: 'all' | 'portfolio'; shown?: (
         })];
     }).sort((x, y) => y.date.localeCompare(x.date) || x.company.localeCompare(y.company));
 
-    // Changes in the notes' calls (lib/calls-log), with today's price for "since the change".
-    const changesRaw = (changesStore as unknown as CallChangesStore).changes;
-    const prices = changesRaw.length ? new Map((await prisma.company.findMany({
-        where: { name: { in: [...new Set(changesRaw.map(c => c.company))] } }, select: { name: true, currentPrice: true },
-    })).map(c => [c.name, c.currentPrice ? Number(c.currentPrice) : null])) : new Map<string, number | null>();
-    // The reason is the note's verdict line as written that day; its live figures ("{need:GNG Electronics|26}")
-    // keep the value they had then, which is the one the change was made on.
-    const asWritten = (t?: string) => t?.replace(/\{\w+:[^|}]*\|([^}]*)\}/g, '$1');
-    const callChanges = changesRaw.map(c => ({ ...c, why: asWritten(c.why), priceNow: prices.get(c.company) ?? null, inPortfolio: portfolio.has(c.company) }));
-
     // The portfolio tab: per holding, its dates in the next 30 days and its expectations (the ones due
     // next, and any marked met or missed in the last 90 days). The other lists carry inPortfolio already.
     const today = new Date(Date.now() + 5.5 * 3600000).toISOString().slice(0, 10);
@@ -130,7 +116,7 @@ export async function filingsFeed(opts: { calls?: 'all' | 'portfolio'; shown?: (
             const pending = cps.filter(x => x.company === c.name && x.status === 'pending');
             const next = pending.length ? Math.min(...pending.map(x => quarterKey(x.due))) : null;
             return {
-                company: c.name, sector: c.sector, call: calls.get(c.name.trim().toLowerCase())?.call,
+                company: c.name, sector: c.sector,
                 upcoming: events.filter(e => e.company === c.name && e.date >= today && e.date <= in30).map(e => ({ kind: e.kind, date: e.date, time: e.time })),
                 watching: pending.filter(x => quarterKey(x.due) === next).slice(0, 6).map(x => ({ text: x.text, due: x.due })),
                 settled: cps.filter(x => x.company === c.name && x.status !== 'pending' && (x.resolvedOn || '') >= ago90)
@@ -138,5 +124,5 @@ export async function filingsFeed(opts: { calls?: 'all' | 'portfolio'; shown?: (
             };
         });
 
-    return { to, filings: keep(filings).map(withCall), news: keep(news), results: keep(results), calls: keep(callsList), callChanges: keep(callChanges), holdings };
+    return { to, filings: keep(filings).map(withPortfolio), news: keep(news), results: keep(results), calls: keep(callsList), holdings };
 }

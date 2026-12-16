@@ -39,7 +39,7 @@ export async function POST(req: NextRequest) {
             const research = await researchContext(scope, compact, partsForQuestion(message));
             const prompt = `You are the owner's research assistant for his Indian listed-company dashboard. Answer from the dashboard's own research below — it is checked and current (notes as of Q1 FY27; prices, shareholding and expectations updated daily). ${about}
 
-Each company block has: its call (own / follow / wait / pass / avoid) and live price check (Fits / Full / Stretched), market value, P/E, last-12-month sales, ROCE and latest shareholding; the note's view and watch item; capacity today, utilisation and capex; projects (status, start, capacity added, sales added); expectations and whether they were met; management style and executives with their stakes.
+Each company block has: its live price check (Fits / Full / Stretched), market value, P/E, last-12-month sales, ROCE and latest shareholding; the note's view and watch item; capacity today, utilisation and capex; projects (status, start, capacity added, sales added); expectations and whether they were met; management style and executives with their stakes.
 
 ${research.text}
 
@@ -175,7 +175,7 @@ Your audience is a **medium-to-long-term investor** (1-3 year holding period). A
 - **Investment Thesis Validation**: Is this quarter supportive or breaking of the investment thesis?
 - **Key Risk/Reward Changes**: Has the risk/reward shifted?
 
-You have access to the dashboard's own research for each company (its call and live price check, the note's view, capacity, projects, expectations, management and shareholding), the concall analysis summaries AND specific raw transcript excerpts:
+You have access to the dashboard's own research for each company (its live price check, the note's view, capacity, projects, expectations, management and shareholding), the concall analysis summaries AND specific raw transcript excerpts:
 
 === DASHBOARD RESEARCH ===
 ${research}

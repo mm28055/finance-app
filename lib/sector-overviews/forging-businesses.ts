@@ -54,7 +54,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Steelcast',
-        inShort: ["**A Gujarat steel foundry making tough, complex castings for the makers of mining, earthmoving and construction machines**, sold directly to equipment makers in India, the US, Germany and 14 other countries.", "**Good:** 26–29% margins, returns on capital of 32–42% over the last four years, no debt and ₹96cr of net cash; FY27 revenue growth of about 30% is guided. **Watch:** H1 tonnes grew only about 20% against the 25–30% volume guide, Q2 profit was flat, the FY27 margin aim was cut to 26–27%, three customer groups take 75–88% of sales, the chairman's 1.48% pledge was disclosed inconsistently, and gas is 50–55% dearer than in February.", "**Verdict: own.** The price roughly matches the growth I expect."],
+        inShort: ["**A Gujarat steel foundry making tough, complex castings for the makers of mining, earthmoving and construction machines**, sold directly to equipment makers in India, the US, Germany and 14 other countries.", "**Good:** 26–29% margins, returns on capital of 32–42% over the last four years, no debt and ₹96cr of net cash; FY27 revenue growth of about 30% is guided. **Watch:** H1 tonnes grew only about 20% against the 25–30% volume guide, Q2 profit was flat, the FY27 margin aim was cut to 26–27%, three customer groups take 75–88% of sales, the chairman's 1.48% pledge was disclosed inconsistently, and gas is 50–55% dearer than in February.", "**Verdict:** The price roughly matches the growth I expect."],
         tagline: "A Gujarat maker of steel and alloy-steel castings (metal parts poured into moulds) for mining, earthmoving and construction equipment makers, with roughly half its sales exported.",
         revenue: '₹423cr (FY26, standalone)',
         products: [
@@ -82,7 +82,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'AIA Engineering',
-        inShort: ["**A leading global maker of high-chrome grinding media** (the hard alloy balls that crush ore inside the mills of copper, gold and iron-ore mines and cement plants) and of mill liners.", "**Good:** 26–29% margins, ₹4,516cr of net cash and a first large mine order in Chile. **Bad:** volumes are stuck at 60,000–65,000 tonnes a quarter while mine trials drag on, and FY27 capex has jumped to ₹350–400cr, including more than ₹170cr for a corporate house, and about 30% of pre-tax profit is other income.", "**Verdict: wait.** The price needs more growth than I expect."],
+        inShort: ["**A leading global maker of high-chrome grinding media** (the hard alloy balls that crush ore inside the mills of copper, gold and iron-ore mines and cement plants) and of mill liners.", "**Good:** 26–29% margins, ₹4,516cr of net cash and a first large mine order in Chile. **Bad:** volumes are stuck at 60,000–65,000 tonnes a quarter while mine trials drag on, and FY27 capex has jumped to ₹350–400cr, including more than ₹170cr for a corporate house, and about 30% of pre-tax profit is other income.", "**Verdict:** The price needs more growth than I expect."],
         tagline: "A specialist in high-chrome alloy wear parts (grinding media and mill liners) for mining and cement mills, selling worldwide and pitching a full 'grinding solution' to convert mines from cheaper forged steel balls.",
         revenue: '₹4,420cr (FY26, consolidated)',
         products: [
@@ -106,7 +106,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Happy Forgings',
-        inShort: ["**A Ludhiana maker of heavy forged and machined parts such as crankshafts** for trucks, tractors, construction machines, cars and industrial equipment, in India and abroad.", "**Good:** 30–31% margins, a record quarter with 27% revenue growth, high-teen volume growth guided for FY27 and almost no net debt. **Watch:** ₹350–400cr of capex a year, a new heavy-parts line that only contributes meaningfully from FY29, exports slowed by freight costs and transit delays, and its CFO breached the insider-trading code in March.", "**Verdict: wait.** A very good business, but the price needs much more growth than I expect."],
+        inShort: ["**A Ludhiana maker of heavy forged and machined parts such as crankshafts** for trucks, tractors, construction machines, cars and industrial equipment, in India and abroad.", "**Good:** 30–31% margins, a record quarter with 27% revenue growth, high-teen volume growth guided for FY27 and almost no net debt. **Watch:** ₹350–400cr of capex a year, a new heavy-parts line that only contributes meaningfully from FY29, exports slowed by freight costs and transit delays, and its CFO breached the insider-trading code in March.", "**Verdict:** A very good business, but the price needs much more growth than I expect."],
         tagline: "A Punjab forging company (shaping hot steel under huge presses) that machines about 90% of what it forges, supplying crankshafts and other heavy parts for trucks, tractors, cars and industrial machines, and now adding a line for parts of up to 3 tonnes.",
         revenue: '₹1,546cr (FY26, consolidated)',
         products: [
@@ -135,7 +135,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Neetu Yoshi',
-        inShort: ["**An SME-listed maker of railway safety castings**: bogie parts, couplers, yoke supports and track parts for wagon, coach and track makers and Indian Railways.", "**Good:** about a 31% operating margin, a 25% profit margin, no debt, and a new bogie plant that management says will double revenue to ₹210–220cr in FY27 (I expect nearer ₹150–175cr). **Bad:** FY26 sales missed its ₹110cr promise, the auditor flagged late statutory dues, operating cash flow was only ₹4cr in FY26 against ₹31cr of operating profit, the plant started only on 13 September 2026, five months after the date first given, it has issued ₹27.48cr of warrants, and it depends on Railways spending.", "**Verdict: follow.** Fast-growing and very profitable, and the price asks for a little less than the ~22% a year I expect. But operating cash was ₹23cr against ₹54cr of profit over FY22–FY26 (43%), and only ₹4cr against ₹25cr in FY26, so I want to see the late new plant's sales turn into cash first."],
+        inShort: ["**An SME-listed maker of railway safety castings**: bogie parts, couplers, yoke supports and track parts for wagon, coach and track makers and Indian Railways.", "**Good:** about a 31% operating margin, a 25% profit margin, no debt, and a new bogie plant that management says will double revenue to ₹210–220cr in FY27 (I expect nearer ₹150–175cr). **Bad:** FY26 sales missed its ₹110cr promise, the auditor flagged late statutory dues, operating cash flow was only ₹4cr in FY26 against ₹31cr of operating profit, the plant started only on 13 September 2026, five months after the date first given, it has issued ₹27.48cr of warrants, and it depends on Railways spending.", "**Verdict:** Fast-growing and very profitable, and the price asks for a little less than the ~22% a year I expect. But operating cash was ₹23cr against ₹54cr of profit over FY22–FY26 (43%), and only ₹4cr against ₹25cr in FY26, so I want to see the late new plant's sales turn into cash first."],
         tagline: "An SME-listed foundry and fabrication company making approved 'Class A' safety parts for Indian Railways' wagons, coaches, locomotives and track. It reports results only half-yearly.",
         revenue: '₹98cr (FY26, standalone)',
         products: [
@@ -163,7 +163,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'MM Forgings',
-        inShort: ["**A Tamil Nadu maker of forged and machined steel parts, mostly for trucks**, with about 36% of sales exported to the US, Europe and South America.", "**Good:** strong US truck demand in Q1 (though the pre-buy ended in August), volumes set to rise from 78,000 tonnes to over 90,000 in FY27, and two-thirds of sales now machined parts. **Bad:** margins stuck at 17–19%, return on capital down to 9%, net debt about 3.5 times operating profit, working capital at about 30% of sales, two loss-making subsidiaries, and a Q1 profit that included a ₹56cr one-off land gain.", "**Verdict: follow.** Demand is strong, but the price needs more than the ~12% a year I expect, and I want returns and debt to improve before buying."],
+        inShort: ["**A Tamil Nadu maker of forged and machined steel parts, mostly for trucks**, with about 36% of sales exported to the US, Europe and South America.", "**Good:** strong US truck demand in Q1 (though the pre-buy ended in August), volumes set to rise from 78,000 tonnes to over 90,000 in FY27, and two-thirds of sales now machined parts. **Bad:** margins stuck at 17–19%, return on capital down to 9%, net debt about 3.5 times operating profit, working capital at about 30% of sales, two loss-making subsidiaries, and a Q1 profit that included a ₹56cr one-off land gain.", "**Verdict:** Demand is strong, but the price needs more than the ~12% a year I expect, and I want returns and debt to improve before buying."],
         tagline: "A Tamil Nadu forging company that shapes and machines steel parts, mostly for commercial vehicles in India and abroad, with an EV-parts subsidiary (Abhinava Rizel) just starting production.",
         revenue: '₹1,590cr (FY26, consolidated)',
         products: [
@@ -191,7 +191,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Nelcast',
-        inShort: ["**An Indian iron foundry with three plants making castings for trucks and tractors**, with about a third of sales exported.", "**Good:** spare capacity, three new large-casting programmes worth over ₹200cr a year at full volume by Q4 FY27, and term debt falling. **Bad:** margins have swung between 5% and 10% by quarter, the new Pedapariya plant ran at only 21% in Q1 FY27, profit after tax fell 59%, and trucks and tractors face a weak second half.", "**Verdict: wait.** I want to see the new programmes ramp up and profit per kilogram recover toward ₹15 first."],
+        inShort: ["**An Indian iron foundry with three plants making castings for trucks and tractors**, with about a third of sales exported.", "**Good:** spare capacity, three new large-casting programmes worth over ₹200cr a year at full volume by Q4 FY27, and term debt falling. **Bad:** margins have swung between 5% and 10% by quarter, the new Pedapariya plant ran at only 21% in Q1 FY27, profit after tax fell 59%, and trucks and tractors face a weak second half.", "**Verdict:** I want to see the new programmes ramp up and profit per kilogram recover toward ₹15 first."],
         tagline: "A large Indian foundry making iron castings (parts poured from molten metal) such as axle housings for trucks and front-axle parts for four-wheel-drive tractors, with about a third of sales exported.",
         revenue: '₹1,328cr (FY26, standalone)',
         products: [
@@ -218,7 +218,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Synergy Green',
-        inShort: ["**A Kolhapur foundry making very large iron and steel castings (3–30 tonnes) for wind turbines**, wind gearboxes and heavy industry, supplying 6 of the world's 15 leading turbine makers.", "**Good:** strong demand from wind makers moving away from Chinese suppliers, capacity raised by half to 45,000 tonnes and in-house machining started. **Bad:** the quarterly margin fell from 13% to 7% over the past year, net debt is about 7 times operating profit, it made a net loss over the last four quarters, and Q1 FY27 sales were held up by shipping and approvals.", "**Verdict: pass.** Too much debt and too little profit; earnings are too thin to value the shares on."],
+        inShort: ["**A Kolhapur foundry making very large iron and steel castings (3–30 tonnes) for wind turbines**, wind gearboxes and heavy industry, supplying 6 of the world's 15 leading turbine makers.", "**Good:** strong demand from wind makers moving away from Chinese suppliers, capacity raised by half to 45,000 tonnes and in-house machining started. **Bad:** the quarterly margin fell from 13% to 7% over the past year, net debt is about 7 times operating profit, it made a net loss over the last four quarters, and Q1 FY27 sales were held up by shipping and approvals.", "**Verdict:** Too much debt and too little profit; earnings are too thin to value the shares on."],
         tagline: "A Kolhapur (Maharashtra) foundry of the Shirgaokar Group making heavy SG-iron, grey-iron and steel castings for wind turbines, wind gearboxes and general engineering, and now machining some of them in-house.",
         revenue: '₹366cr (FY26, standalone)',
         products: [
@@ -249,7 +249,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**A Punjab steel foundry and rolling mill** that melts scrap into rolls for steel mills, large castings for crushers and power plants, and alloy-steel bars, and supplies about 11.5% of India's metal-roll demand.",
             "**Good:** the operating margin rose from 10% to 17% in three years as it shifted to higher-value products, returns are about 27%, and it has net cash. **Bad:** stock and receivables are rising (Screener's cash cycle went from 106 to 175 days and FY26 operating cash was only ₹28cr against ₹89cr of operating profit), the plant is already 90% full, and the top 10 customers are 38% of sales.",
-            "**Verdict: follow.** A well-run, debt-free business at a fair 28 times earnings; I want Unit 3 on time and profit turning into cash before buying."
+            "**Verdict:** A well-run, debt-free business at a fair 28 times earnings; I want Unit 3 on time and profit turning into cash before buying."
         ],
         "tagline": "A family-run steel company from Mandi Gobindgarh, Punjab, making mill rolls, heavy castings and special alloy bars from recycled scrap.",
         "revenue": "₹533cr (FY26, standalone)",

@@ -60,7 +60,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'EPL',
-        inShort: ["**The world's largest maker of laminated tubes** for toothpaste, creams and ointments, with 21 plants in 11 countries.", "**Good:** customers rarely switch, more than half of revenue has automatic cost pass-through, and beauty tubes are growing above 20%. **Watch:** the Indovida merger makes Indorama, a resin maker, the controlling shareholder and adds about 59% more shares; capex is up to ₹625–700cr in FY27 and stock was 177 days at March; Europe's margin fell again in Q2 as a move of printing to Poland ran 6–9 months late; and Q2 FY27 profit rose only 5.6% on revenue up 30%, held back by depreciation, a 27% tax rate and currency.", "**Verdict: own.** A global category leader whose customers cannot casually replace it."],
+        inShort: ["**The world's largest maker of laminated tubes** for toothpaste, creams and ointments, with 21 plants in 11 countries.", "**Good:** customers rarely switch, more than half of revenue has automatic cost pass-through, and beauty tubes are growing above 20%. **Watch:** the Indovida merger makes Indorama, a resin maker, the controlling shareholder and adds about 59% more shares; capex is up to ₹625–700cr in FY27 and stock was 177 days at March; Europe's margin fell again in Q2 as a move of printing to Poland ran 6–9 months late; and Q2 FY27 profit rose only 5.6% on revenue up 30%, held back by depreciation, a 27% tax rate and currency.", "**Verdict:** A global category leader whose customers cannot casually replace it."],
         tagline: "World's largest laminated-tube maker, supplying oral-care, beauty and pharma brands from plants on four continents.",
         revenue: '₹4,763cr (FY26, consolidated)',
         products: [
@@ -88,7 +88,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'TCPL Packaging',
-        inShort: ["**One of India's largest folding-carton makers**, printing cartons for FMCG, food, tobacco and pharma brands, with a growing flexible-packaging arm.", "**Good:** a local, service-driven moat, margins near 16–18% and a full flexible-packaging plant that is expanding. **Watch:** FY26 profit fell 32% on interest, a euro-loan loss, a labour-code charge and a 31% tax rate; about ₹614cr of net debt at March (Screener; ₹555cr on the company's figure); and a new battery-separator venture being built without a technology partner.", "**Verdict: follow.** A steady local winner, but the price already asks for more growth than I expect."],
+        inShort: ["**One of India's largest folding-carton makers**, printing cartons for FMCG, food, tobacco and pharma brands, with a growing flexible-packaging arm.", "**Good:** a local, service-driven moat, margins near 16–18% and a full flexible-packaging plant that is expanding. **Watch:** FY26 profit fell 32% on interest, a euro-loan loss, a labour-code charge and a 31% tax rate; about ₹614cr of net debt at March (Screener; ₹555cr on the company's figure); and a new battery-separator venture being built without a technology partner.", "**Verdict:** A steady local winner, but the price already asks for more growth than I expect."],
         tagline: "One of India's largest folding-carton makers, with flexible packaging, exports and a planned lithium-ion battery separator film plant.",
         revenue: '₹1,810cr (FY26, consolidated)',
         products: [
@@ -112,7 +112,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Mold-Tek Pack.',
-        inShort: ["**India's leading maker of printed plastic pails and containers** for paints, lubricants, food and pharma, with its own moulds, robots and in-mould labels.", "**Good:** profit per kilo of ₹46–47 for two quarters, and Q2 FY27 volume back up 10% with profit up about 40%. **Watch:** Q1 volume grew only 6% against a 10–13% guide, dependence on Asian Paints, lubricant volumes down 17%, return on capital down from 22% to about 13%, and net debt rising with negative free cash flow.", "**Verdict: follow.** A good business, but the price already assumes the pharma shift works."],
+        inShort: ["**India's leading maker of printed plastic pails and containers** for paints, lubricants, food and pharma, with its own moulds, robots and in-mould labels.", "**Good:** profit per kilo of ₹46–47 for two quarters, and Q2 FY27 volume back up 10% with profit up about 40%. **Watch:** Q1 volume grew only 6% against a 10–13% guide, dependence on Asian Paints, lubricant volumes down 17%, return on capital down from 22% to about 13%, and net debt rising with negative free cash flow.", "**Verdict:** A good business, but the price already assumes the pharma shift works."],
         tagline: "Rigid plastic packaging maker — in-mould-labelled pails for paints and lubricants, food and FMCG containers, and pharma packs.",
         revenue: '₹887cr (FY26, standalone)',
         products: [
@@ -139,7 +139,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Huhtamaki India',
-        inShort: ["**Indian arm of Finland's Huhtamaki**, printing flexible packaging, labels and recyclable films for big consumer-goods brands, with about 30% of volume exported.", "**Good:** net cash, ₹395cr of cash and funds, and a 10.5% margin in the June 2026 quarter, its best in years. **Bad:** the margin fell back to about 8% in July–September as material costs passed through late (volumes did hold, up about 7%), the managing director and finance chief both resigned within seven weeks, and fees to the parent are heavy.", "**Verdict: wait.** I want to see volumes hold once the stockpiling ends."],
+        inShort: ["**Indian arm of Finland's Huhtamaki**, printing flexible packaging, labels and recyclable films for big consumer-goods brands, with about 30% of volume exported.", "**Good:** net cash, ₹395cr of cash and funds, and a 10.5% margin in the June 2026 quarter, its best in years. **Bad:** the margin fell back to about 8% in July–September as material costs passed through late (volumes did hold, up about 7%), the managing director and finance chief both resigned within seven weeks, and fees to the parent are heavy.", "**Verdict:** I want to see volumes hold once the stockpiling ends."],
         tagline: "Flexible-packaging and label converter for multinational and Indian consumer brands; Indian subsidiary of the Finnish Huhtamaki group.",
         revenue: '₹2,469cr (CY2025, standalone)',
         products: [
@@ -166,7 +166,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Pyramid Technoplast',
-        inShort: ["**Makes plastic and steel drums and 1,000-litre bulk containers (IBCs)** for India's chemical, agrochemical and pharma industries.", "**Good:** plants beside chemical clusters, record profit per tonne, and solar and recycling projects that cut costs. **Bad:** thin 8–9% margins, plants only 62% used, operating cash flow negative in FY26 and borrowings tripled to ₹184cr.", "**Verdict: wait.** Freight economics protect it, but I want to see the plants fill and cash come in first."],
+        inShort: ["**Makes plastic and steel drums and 1,000-litre bulk containers (IBCs)** for India's chemical, agrochemical and pharma industries.", "**Good:** plants beside chemical clusters, record profit per tonne, and solar and recycling projects that cut costs. **Bad:** thin 8–9% margins, plants only 62% used, operating cash flow negative in FY26 and borrowings tripled to ₹184cr.", "**Verdict:** Freight economics protect it, but I want to see the plants fill and cash come in first."],
         tagline: "Bulk industrial packaging maker — plastic drums, IBCs and steel drums — with plants near western India's chemical clusters.",
         revenue: '₹681cr (FY26, standalone)',
         products: [
@@ -193,7 +193,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Knack Packaging',
-        inShort: ["**India's largest maker of printed, laminated woven polypropylene bags**, including brick-shaped pinch-bottom bags for rice, pet food and fertiliser, sold in 74 countries.", "**Good:** returns above 30%, 56% of sales exported and customers who stay (94% continuity). **Watch:** listed only in 2026 with little public history; the new plant sits on promoter-owned land and related-party dealings were 20% of FY25 revenue; Cargill alone was 19% of FY25 sales; a big plant expansion will lower returns for a while; and the Q2 FY27 margin fell to 13% as polypropylene jumped, with price rises passing through only from Q3.", "**Verdict: follow.** It needs another year of listed disclosure before I would size it."],
+        inShort: ["**India's largest maker of printed, laminated woven polypropylene bags**, including brick-shaped pinch-bottom bags for rice, pet food and fertiliser, sold in 74 countries.", "**Good:** returns above 30%, 56% of sales exported and customers who stay (94% continuity). **Watch:** listed only in 2026 with little public history; the new plant sits on promoter-owned land and related-party dealings were 20% of FY25 revenue; Cargill alone was 19% of FY25 sales; a big plant expansion will lower returns for a while; and the Q2 FY27 margin fell to 13% as polypropylene jumped, with price rises passing through only from Q3.", "**Verdict:** It needs another year of listed disclosure before I would size it."],
         tagline: "Maker of printed, laminated woven polypropylene bags — premium sacks for rice, pet food, fertiliser and consumer brands — mostly for export.",
         revenue: '₹810cr (FY26, standalone)',
         products: [
@@ -220,7 +220,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Kanpur Plastipack',
-        inShort: ["**Exporter of bulk bags** (the one-tonne woven sacks used for grain, chemicals and minerals), plus woven fabric, small bags and industrial yarn, mostly to European customers.", "**Good:** return on capital up from 5% to 17% in two years as it shifts from low-margin fabric to bulk bags and certified yarns. **Bad:** thin margins of about 9%, container freight to Europe up from about $2,000 to $5,000, and a UK distributor bought from its own chairman.", "**Verdict: wait.** A real turnaround, but its three new ventures are late and the related-party deal needs watching."],
+        inShort: ["**Exporter of bulk bags** (the one-tonne woven sacks used for grain, chemicals and minerals), plus woven fabric, small bags and industrial yarn, mostly to European customers.", "**Good:** return on capital up from 5% to 17% in two years as it shifts from low-margin fabric to bulk bags and certified yarns. **Bad:** thin margins of about 9%, container freight to Europe up from about $2,000 to $5,000, and a UK distributor bought from its own chairman.", "**Verdict:** A real turnaround, but its three new ventures are late and the related-party deal needs watching."],
         tagline: "Export-led maker of polypropylene bulk bags, woven fabric, small bags and technical yarns.",
         revenue: '₹718cr (FY26, consolidated)',
         products: [
@@ -248,7 +248,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'AGI Greenpac',
-        inShort: ["**India's second-largest container-glass maker**: beer, liquor, food and pharma bottles, plus specialty glass for perfume and cosmetics, with an aluminium can plant on the way.", "**Good:** margins of 22–25%, cost formulas covering about 60% of customers, and little debt today. **Watch:** much of that margin was earned while its biggest rival, Hindusthan National Glass, was bankrupt, and that rival now has a new owner; it missed its FY26 growth and margin guidance and has held no earnings call since January; about ₹2,000cr of spending will take debt to about 2 times operating profit; and two customers are 27% of revenue.", "**Verdict: wait.** I want to see what glass prices do once the revived rival competes again."],
+        inShort: ["**India's second-largest container-glass maker**: beer, liquor, food and pharma bottles, plus specialty glass for perfume and cosmetics, with an aluminium can plant on the way.", "**Good:** margins of 22–25%, cost formulas covering about 60% of customers, and little debt today. **Watch:** much of that margin was earned while its biggest rival, Hindusthan National Glass, was bankrupt, and that rival now has a new owner; it missed its FY26 growth and margin guidance and has held no earnings call since January; about ₹2,000cr of spending will take debt to about 2 times operating profit; and two customers are 27% of revenue.", "**Verdict:** I want to see what glass prices do once the revived rival competes again."],
         tagline: "Container-glass maker for the drinks, food and pharma industries, adding specialty glass, caps, PET bottles and aluminium cans.",
         revenue: '₹2,665cr (FY26, consolidated)',
         products: [
@@ -276,7 +276,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Cosmo First',
-        inShort: ["**One of India's largest makers of plastic packaging film** (BOPP, the clear film on snack packs and labels), moving into specialty films, chemicals, rigid packs and pet care.", "**Good:** specialty grades are 61% of film volume and earn a steady ₹63 a kilo; the big ₹1,200cr building phase is over and guidance was raised. **Bad:** heavy debt (₹1,166cr net on the company's measure, flat in Q1 when it had signalled a fall), 7–8 new BOPP lines coming in India, very high promoter pay, and an auditor who singled out its state-incentive income.", "**Verdict: follow.** The price asks little; I want to see debt actually fall."],
+        inShort: ["**One of India's largest makers of plastic packaging film** (BOPP, the clear film on snack packs and labels), moving into specialty films, chemicals, rigid packs and pet care.", "**Good:** specialty grades are 61% of film volume and earn a steady ₹63 a kilo; the big ₹1,200cr building phase is over and guidance was raised. **Bad:** heavy debt (₹1,166cr net on the company's measure, flat in Q1 when it had signalled a fall), 7–8 new BOPP lines coming in India, very high promoter pay, and an auditor who singled out its state-incentive income.", "**Verdict:** The price asks little; I want to see debt actually fall."],
         tagline: "Plastic packaging-film maker (BOPP, CPP, BOPET) with growing specialty chemicals, rigid packaging and consumer businesses.",
         revenue: '₹3,639cr (FY26, consolidated)',
         products: [
@@ -305,7 +305,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Ester Industries',
-        inShort: ["**Polyester packaging-film maker** (BOPET, the tough clear film in laminated packs) with a high-margin specialty polymers unit, a recycled-plastic line and a textile-recycling venture with Loop Industries.", "**Good:** film profits more than doubled in Q1 FY27, and specialty polymers earn 45% margins. **Bad:** loss-making over the last year, with ₹729cr of borrowings against a market value of about {mcap:Ester Industries|₹900cr}, and specialty-polymer sales down 32% on weak demand for one patented product.", "**Verdict: pass.** With this much debt, lenders rather than shareholders have the first claim on any recovery."],
+        inShort: ["**Polyester packaging-film maker** (BOPET, the tough clear film in laminated packs) with a high-margin specialty polymers unit, a recycled-plastic line and a textile-recycling venture with Loop Industries.", "**Good:** film profits more than doubled in Q1 FY27, and specialty polymers earn 45% margins. **Bad:** loss-making over the last year, with ₹729cr of borrowings against a market value of about {mcap:Ester Industries|₹900cr}, and specialty-polymer sales down 32% on weak demand for one patented product.", "**Verdict:** With this much debt, lenders rather than shareholders have the first claim on any recovery."],
         tagline: "Polyester (BOPET) film maker with specialty polymers, recycled PET and a chemical-recycling joint venture.",
         revenue: '₹1,375cr (FY26, consolidated)',
         products: [

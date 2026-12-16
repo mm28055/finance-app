@@ -50,7 +50,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Sagility',
-        inShort: ["**A US-healthcare-only outsourcer** processing claims, enrolment, member service and clinical reviews for American health insurers, from India and the Philippines.", "**Good:** it grew about 15% organically in FY26 and 11.9% in Q2 FY27, ahead of its industry, and its adjusted margin reached 26.3% in Q2 even with new wage rules; it now holds more cash than debt. **Watch:** its top three clients are 60% of revenue, its private-equity owner EQT has been selling down its stake, and part of the margin gain is the weak rupee.", "**Verdict: own.** Taking share at a fair price; add on any fall caused by EQT's share sales."],
+        inShort: ["**A US-healthcare-only outsourcer** processing claims, enrolment, member service and clinical reviews for American health insurers, from India and the Philippines.", "**Good:** it grew about 15% organically in FY26 and 11.9% in Q2 FY27, ahead of its industry, and its adjusted margin reached 26.3% in Q2 even with new wage rules; it now holds more cash than debt. **Watch:** its top three clients are 60% of revenue, its private-equity owner EQT has been selling down its stake, and part of the margin gain is the weak rupee.", "**Verdict:** Taking share at a fair price; add on any fall caused by EQT's share sales."],
         tagline: "A US-healthcare-only outsourcer, carved out of Hinduja Global Solutions, processing insurance claims, enrolment, member service and clinical reviews for American health insurers.",
         revenue: '₹7,193cr (FY26, consolidated)',
         products: [
@@ -76,7 +76,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Inventurus Knowledge Solutions',
-        inShort: ["**Takes over billing, coding, clinical paperwork and approvals for about 600 US hospital and doctor groups**, paid mostly as a share of what it collects for them.", "**Good:** the core business grew 12% in Q1 while staff grew only 4.8%, at about a 35% margin. **Watch:** it just bought TruBridge, a rural-hospital software firm nearly its own size, mostly with debt, and cut its revenue base by $40m within a month. On filed figures it turns only about 56% of operating profit into cash.", "**Verdict: follow.** The best business here, priced for its biggest bet; buy when TruBridge's margin starts to rise."],
+        inShort: ["**Takes over billing, coding, clinical paperwork and approvals for about 600 US hospital and doctor groups**, paid mostly as a share of what it collects for them.", "**Good:** the core business grew 12% in Q1 while staff grew only 4.8%, at about a 35% margin. **Watch:** it just bought TruBridge, a rural-hospital software firm nearly its own size, mostly with debt, and cut its revenue base by $40m within a month. On filed figures it turns only about 56% of operating profit into cash.", "**Verdict:** The best business here, priced for its biggest bet; buy when TruBridge's margin starts to rise."],
         tagline: "IKS Health takes over billing, coding, clinical documentation and prior approvals for US hospital and doctor groups, paid mostly as a share of what it collects for them, and has just bought a rural-hospital records and billing company of similar size.",
         revenue: '₹3,194cr (FY26, consolidated)',
         products: [
@@ -103,7 +103,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Datamatic Global Ser',
-        inShort: ["**A family-run mix of publishing services, finance and document processing, IT projects and call centres**, serving nine of the ten largest global publishers.", "**Good:** the margin reached a record 18.7% in FY26 and 21% in Q2 FY27 (revenue +12%) with headcount flat, and it has about ₹500cr of net cash. **Watch:** FY27 growth is guided at only 9–9.5%, call centres are merely 'stable', no AI product has named revenue yet, and a promised order-book figure was again not given.", "**Verdict: follow.** A steadier, richer business that grows slowly; follow it for a better price or proof its AI products earn real revenue."],
+        inShort: ["**A family-run mix of publishing services, finance and document processing, IT projects and call centres**, serving nine of the ten largest global publishers.", "**Good:** the margin reached a record 18.7% in FY26 and 21% in Q2 FY27 (revenue +12%) with headcount flat, and it has about ₹500cr of net cash. **Watch:** FY27 growth is guided at only 9–9.5%, call centres are merely 'stable', no AI product has named revenue yet, and a promised order-book figure was again not given.", "**Verdict:** A steadier, richer business that grows slowly; follow it for a better price or proof its AI products earn real revenue."],
         tagline: "A Kanodia-family-run mix of publishing-services technology, finance and document processing, IT projects and call centres, serving mostly US and European clients.",
         revenue: '₹1,987cr (FY26, consolidated)',
         products: [
@@ -129,7 +129,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Digitide Solutions',
-        inShort: ["**India's largest domestic outsourcer**, running call centres, loan collections, back offices and payroll for Indian banks and insurers, plus insurance software.", "**Bad:** the margin has slid from about 15% before its 2025 demerger to 9.9%, profit is close to nil, and the CEO who set the FY27 plan resigned twelve days after presenting it. Since then bookings fell from ₹620cr to ₹205cr, revenue guidance was withdrawn, and the revenue chief and CFO have moved on.", "**Verdict: pass.** Shrinking margins and a new team; pass until the promised margin recovery shows up."],
+        inShort: ["**India's largest domestic outsourcer**, running call centres, loan collections, back offices and payroll for Indian banks and insurers, plus insurance software.", "**Bad:** the margin has slid from about 15% before its 2025 demerger to 9.9%, profit is close to nil, and the CEO who set the FY27 plan resigned twelve days after presenting it. Since then bookings fell from ₹620cr to ₹205cr, revenue guidance was withdrawn, and the revenue chief and CFO have moved on.", "**Verdict:** Shrinking margins and a new team; pass until the promised margin recovery shows up."],
         tagline: "India's largest domestic outsourcer of call centres, loan collections, back-office work and payroll, plus insurance software, demerged from Quess Corp in 2025.",
         revenue: '₹3,080cr (FY26, consolidated)',
         products: [

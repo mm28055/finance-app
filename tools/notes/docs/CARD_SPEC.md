@@ -7,15 +7,14 @@ given (the company research file, the Screener page, or the card-data summary li
 figure is not disclosed, say so ("The company does not split revenue by …").
 
 **Never write valuation multiples** ("at 80x", "P/E of …") anywhere in the card; the page shows live
-multiples itself. You may say "the price needs more growth than I expect" etc. (the verdict call is
-given to you).
+multiples itself. You may say "the price needs more growth than I expect" etc.
 
 ## Fields, in this exact order (all required unless marked optional)
 
 ```ts
 {
     company: '<exact name given>',
-    inShort: ["**<what it does, bold lead>** …", "**Good:** … **Bad:** … (or **Watch:** …)", "**Verdict: <call>.** <one short reason>"],
+    inShort: ["**<what it does, bold lead>** …", "**Good:** … **Bad:** … (or **Watch:** …)", "**Verdict:** <one short reason>"],
     tagline: "<one line: what the business is>",
     revenue: '₹<latest filed FY sales>cr (FY26, consolidated|standalone)',
     products: [ { name: '<product/segment>', text: "<1–2 sentences>" }, … 3–5 items ],
@@ -69,7 +68,7 @@ given to you).
 - Each bullet/field should be informative: a few lines, not a one-liner (except `watch`).
 - Bold (`**…**`) only the key phrase; keep `**` balanced.
 - Use double quotes for strings containing apostrophes; escape nothing else. Output must be valid TypeScript.
-- The inShort verdict line must use the call given below verbatim ("Verdict: own." / "Verdict: follow." / "Verdict: wait." / "Verdict: pass." / "Verdict: avoid.").
+- The inShort verdict line starts `**Verdict:**` followed by the reason. Never use own / follow / wait / pass / avoid as a label (removed 16 Dec 2026).
 - Rule-of-thumb arithmetic: points = materials% ÷ 10, rounded; margin = the FY26 operating margin in the stats.
 - If materials are a small share (services, very high value-add), say the business is mostly insulated from materials and name what really drives its costs (staff, power).
 - For "What happened", the summary line gives `idx (start period, 100, end)` = India wholesale price index of the chosen input, and `m (start, end)` = operating margin at the same periods. Name the index in plain words (e.g. "India's circuit-board price index", "alloy and stainless steel bar prices").

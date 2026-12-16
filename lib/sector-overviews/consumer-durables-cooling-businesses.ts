@@ -55,7 +55,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Crompt.Greaves Cons.',
-        inShort: ["**India's largest maker of ceiling fans and home water pumps**, also selling water heaters, air coolers, lighting and (through 75%-owned Butterfly) kitchen appliances, and now adding rooftop solar and house wires.", "**Good:** it leads its main categories, led the Q1 FY27 price rises, turns about 90% of its operating profit into cash and has no debt. **Bad:** it wrote off ₹716cr on Butterfly, lost about ₹200cr of summer sales to stock-outs, and its margin (9.0% in Q2 FY27) is still short of its 11–12% aim.", "**Verdict: follow.** The best-run franchise in the group; the price now about fits, but I want two quarters of 11%+ margin first."],
+        inShort: ["**India's largest maker of ceiling fans and home water pumps**, also selling water heaters, air coolers, lighting and (through 75%-owned Butterfly) kitchen appliances, and now adding rooftop solar and house wires.", "**Good:** it leads its main categories, led the Q1 FY27 price rises, turns about 90% of its operating profit into cash and has no debt. **Bad:** it wrote off ₹716cr on Butterfly, lost about ₹200cr of summer sales to stock-outs, and its margin (9.0% in Q2 FY27) is still short of its 11–12% aim.", "**Verdict:** The best-run franchise in the group; the price now about fits, but I want two quarters of 11%+ margin first."],
         tagline: "India's No.1 ceiling-fan and residential-pump brand: a capital-light designer, maker and marketer of home electricals, with no promoter and no debt.",
         revenue: '₹8,096cr (FY26, consolidated)',
         products: [
@@ -83,7 +83,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'V-Guard Industri',
-        inShort: ["**India's leading voltage-stabiliser maker**, also selling inverters and batteries, wires, pumps, switchgear, fans, water heaters and Sunflame kitchen appliances, with about 65% of sales made in its own plants.", "**Good:** 40–45% of organised stabilisers, a 19–20% margin in electronics, ₹670cr of net cash in June and an ICRA upgrade to AA+. **Watch:** Q1 FY27's 10.5% margin came with once-in-a-decade price rises, and wires face a price war.", "**Verdict: follow.** Clean and disciplined, but the price needs more growth than its own 15% plan."],
+        inShort: ["**India's leading voltage-stabiliser maker**, also selling inverters and batteries, wires, pumps, switchgear, fans, water heaters and Sunflame kitchen appliances, with about 65% of sales made in its own plants.", "**Good:** 40–45% of organised stabilisers, a 19–20% margin in electronics, ₹670cr of net cash in June and an ICRA upgrade to AA+. **Watch:** Q1 FY27's 10.5% margin came with once-in-a-decade price rises, and wires face a price war.", "**Verdict:** Clean and disciplined, but the price needs more growth than its own 15% plan."],
         tagline: "A Kochi-based maker of home electricals, from stabilisers and inverters to wires, pumps, fans and kitchen appliances, that has spread from Kerala across India.",
         revenue: '₹5,966cr (FY26, consolidated)',
         products: [
@@ -112,7 +112,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Eureka Forbes',
-        inShort: ["**Owner of Aquaguard, India's leading water-purifier brand**, plus Forbes vacuum and robotic cleaners and air purifiers, with a large after-sales service business; controlled by Advent International since 2022.", "**Good:** revenue grew 15.3% in Q1 FY27 with share gains, the margin has roughly doubled in three years and it holds net cash. **Bad:** service revenue grew only about 4% in FY26, Advent's holding company has pledged 51% of the company's shares (topped up in September). A ₹273.4cr GST notice for FY23 that arrived on 28 September was cut to ₹4.5cr on 1 October.", "**Verdict: wait.** A strong brand, but the price asks a little more growth than I expect."],
+        inShort: ["**Owner of Aquaguard, India's leading water-purifier brand**, plus Forbes vacuum and robotic cleaners and air purifiers, with a large after-sales service business; controlled by Advent International since 2022.", "**Good:** revenue grew 15.3% in Q1 FY27 with share gains, the margin has roughly doubled in three years and it holds net cash. **Bad:** service revenue grew only about 4% in FY26, Advent's holding company has pledged 51% of the company's shares (topped up in September). A ₹273.4cr GST notice for FY23 that arrived on 28 September was cut to ₹4.5cr on 1 October.", "**Verdict:** A strong brand, but the price asks a little more growth than I expect."],
         tagline: "India's best-known water-purifier and vacuum-cleaner brand, earning about a quarter of its revenue from servicing the machines it has sold.",
         revenue: '₹2,709cr (FY26, consolidated)',
         products: [
@@ -139,7 +139,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'IFB Industries',
-        inShort: ["**A Kolkata maker of front-load washing machines, dryers, dishwashers, microwaves and ACs**, with an engineering arm that makes precision-pressed parts for carmakers.", "**Good:** return on capital rose from 6% to 20% in three years, appliances grew 18% in Q1 FY27 and cost savings are ahead of plan. **Bad:** appliances earn only about 4%, management admits it could not pass on costs, and it bought ₹235.7cr of goods from an associate it will not discuss.", "**Verdict: wait.** Improving, but thin margins and related-party dealings, and the price asks a little more than I expect."],
+        inShort: ["**A Kolkata maker of front-load washing machines, dryers, dishwashers, microwaves and ACs**, with an engineering arm that makes precision-pressed parts for carmakers.", "**Good:** return on capital rose from 6% to 20% in three years, appliances grew 18% in Q1 FY27 and cost savings are ahead of plan. **Bad:** appliances earn only about 4%, management admits it could not pass on costs, and it bought ₹235.7cr of goods from an associate it will not discuss.", "**Verdict:** Improving, but thin margins and related-party dealings, and the price asks a little more than I expect."],
         tagline: "India's No.2 front-load washing-machine brand, with its own service network and a profitable fine-blanked auto-parts business.",
         revenue: '₹5,619cr (FY26, consolidated)',
         products: [
@@ -167,7 +167,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Orient Electric',
-        inShort: ["**A CK Birla group maker of fans, coolers, water heaters and small appliances**, plus LED lighting, switchgear and new house wires, from plants in Faridabad, Kolkata, Noida and Hyderabad.", "**Good:** revenue grew 25% in Q2 FY27 (24.3% in H1), fan share is rising, wires more than doubled, and lighting has beaten the market for 10–12 quarters. **Bad:** gross margin fell for a fourth quarter to 29.0%, the operating margin was 6.5%, working capital rose to 34 days, its double-digit margin goal keeps slipping (now ‘four to six quarters’), and it faces GST anti-evasion demands of ₹29.25cr plus an equal penalty.", "**Verdict: wait.** Good growth, but the price asks more margin than it has shown."],
+        inShort: ["**A CK Birla group maker of fans, coolers, water heaters and small appliances**, plus LED lighting, switchgear and new house wires, from plants in Faridabad, Kolkata, Noida and Hyderabad.", "**Good:** revenue grew 25% in Q2 FY27 (24.3% in H1), fan share is rising, wires more than doubled, and lighting has beaten the market for 10–12 quarters. **Bad:** gross margin fell for a fourth quarter to 29.0%, the operating margin was 6.5%, working capital rose to 34 days, its double-digit margin goal keeps slipping (now ‘four to six quarters’), and it faces GST anti-evasion demands of ₹29.25cr plus an equal penalty.", "**Verdict:** Good growth, but the price asks more margin than it has shown."],
         tagline: "A mid-sized fan and lighting brand with design awards and export reach, still trying to lift its margin to double digits.",
         revenue: '₹3,326cr (FY26, standalone)',
         products: [
@@ -194,7 +194,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Eveready Industries India',
-        inShort: ["**India's largest dry-cell battery maker** (Eveready, PowerCell), with flashlights and LED lighting, controlled by the Burman family and now running India's only alkaline-battery plant, at Jammu.", "**Good:** it holds over half the battery market, took alkaline share from about 3% to 18% in 30 months and earned 15.1% in Q1 FY27. **Bad:** trailing profit is roughly double its underlying profit because of a land gain and a tax credit, and a ₹171.6cr competition penalty is unresolved.", "**Verdict: wait.** A dominant franchise, but its reported profit flatters it and the price asks more than I expect."],
+        inShort: ["**India's largest dry-cell battery maker** (Eveready, PowerCell), with flashlights and LED lighting, controlled by the Burman family and now running India's only alkaline-battery plant, at Jammu.", "**Good:** it holds over half the battery market, took alkaline share from about 3% to 18% in 30 months and earned 15.1% in Q1 FY27. **Bad:** trailing profit is roughly double its underlying profit because of a land gain and a tax credit, and a ₹171.6cr competition penalty is unresolved.", "**Verdict:** A dominant franchise, but its reported profit flatters it and the price asks more than I expect."],
         tagline: "The torch-battery company: India's No.1 in zinc batteries, fast gaining in alkaline, with a flashlight and lighting business alongside.",
         revenue: '₹1,455cr (FY26, consolidated)',
         products: [
@@ -221,7 +221,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Symphony',
-        inShort: ["**The world's largest air-cooler maker**, designing and branding household, commercial and large-space coolers while outside vendors make them, with subsidiaries in Mexico, the US, China and Australia and new fans and water heaters.", "**Good:** gross margin near 50% even in a bad summer, the core Indian business earns 164% on its capital, and trade stock was clear by June 2026. **Bad:** FY26 revenue fell 28% in a wet summer, the Australian arm cost ₹348cr, the group CEO left and full cost pass-through was walked back.", "**Verdict: wait.** A high-return brand; wait for a normal summer before judging the price."],
+        inShort: ["**The world's largest air-cooler maker**, designing and branding household, commercial and large-space coolers while outside vendors make them, with subsidiaries in Mexico, the US, China and Australia and new fans and water heaters.", "**Good:** gross margin near 50% even in a bad summer, the core Indian business earns 164% on its capital, and trade stock was clear by June 2026. **Bad:** FY26 revenue fell 28% in a wet summer, the Australian arm cost ₹348cr, the group CEO left and full cost pass-through was walked back.", "**Verdict:** A high-return brand; wait for a normal summer before judging the price."],
         tagline: "An asset-light air-cooler brand: it designs, markets and distributes coolers made by outside vendors, in India and through subsidiaries abroad.",
         revenue: '₹1,130cr (FY26, consolidated)',
         products: [
@@ -248,7 +248,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Voltas',
-        inShort: ["**Tata group's cooling company and India's No.1 room-AC brand**, also selling commercial ACs and refrigeration, building mechanical and electrical projects in India and the Middle East, and selling fridges and washers through its Voltbek venture.", "**Good:** room-AC volume grew 45% in Q1 FY27, its share rose to 17.3% (a 4-point lead) and its cooling margin rose while rivals' fell. **Bad:** the whole company earned only 4.9% in its best quarter, operating cash has been weak for two years, and Voltbek loses about ₹130cr a year.", "**Verdict: wait.** The strongest AC franchise, but the price assumes a full margin recovery."],
+        inShort: ["**Tata group's cooling company and India's No.1 room-AC brand**, also selling commercial ACs and refrigeration, building mechanical and electrical projects in India and the Middle East, and selling fridges and washers through its Voltbek venture.", "**Good:** room-AC volume grew 45% in Q1 FY27, its share rose to 17.3% (a 4-point lead) and its cooling margin rose while rivals' fell. **Bad:** the whole company earned only 4.9% in its best quarter, operating cash has been weak for two years, and Voltbek loses about ₹130cr a year.", "**Verdict:** The strongest AC franchise, but the price assumes a full margin recovery."],
         tagline: "India's largest room-AC seller, with two big AC plants, a projects business and a 49% stake in the Voltbek appliance venture with Arçelik.",
         revenue: '₹14,244cr (FY26, consolidated)',
         products: [
@@ -275,7 +275,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Blue Star',
-        inShort: ["**A maker of room ACs, commercial ACs and refrigeration that also does air-conditioning and electrical contracting** for buildings and data centres, where it holds about 30% of data-centre contracting.", "**Good:** it leads ducted ACs (53%) and scroll chillers (48%), data-centre orders are booming and the order book reached ₹7,764cr. **Bad:** its room-AC margin fell to 2.9% in Q1 FY27 after it passed on only 5% of a 13% cost rise, and it cut margin guidance in both main segments.", "**Verdict: wait.** Two businesses going opposite ways, and the price assumes the AC margin recovers."],
+        inShort: ["**A maker of room ACs, commercial ACs and refrigeration that also does air-conditioning and electrical contracting** for buildings and data centres, where it holds about 30% of data-centre contracting.", "**Good:** it leads ducted ACs (53%) and scroll chillers (48%), data-centre orders are booming and the order book reached ₹7,764cr. **Bad:** its room-AC margin fell to 2.9% in Q1 FY27 after it passed on only 5% of a 13% cost rise, and it cut margin guidance in both main segments.", "**Verdict:** Two businesses going opposite ways, and the price assumes the AC margin recovers."],
         tagline: "A cooling-and-projects company: room and commercial ACs, commercial refrigeration, and air-conditioning and electrical contracting for buildings, factories and data centres.",
         revenue: '₹12,402cr (FY26, consolidated)',
         products: [
@@ -302,7 +302,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Whirlpool India',
-        inShort: ["**A maker of refrigerators and washing machines**, with contract-made ACs and Elica kitchen chimneys and hobs, 39.76% owned by Whirlpool Corporation, which now wants to sell control.", "**Good:** No.2 in refrigerators and washers through multi-brand shops, record revenue in Q1 FY27, and about ₹2,550cr of cash. **Bad:** it cannot lead price rises, so its margin has fallen to about 5% from 11–12% before FY21, and management warns of a difficult Q2.", "**Verdict: wait.** Wait for the control sale and a margin back above 6%."],
+        inShort: ["**A maker of refrigerators and washing machines**, with contract-made ACs and Elica kitchen chimneys and hobs, 39.76% owned by Whirlpool Corporation, which now wants to sell control.", "**Good:** No.2 in refrigerators and washers through multi-brand shops, record revenue in Q1 FY27, and about ₹2,550cr of cash. **Bad:** it cannot lead price rises, so its margin has fallen to about 5% from 11–12% before FY21, and management warns of a difficult Q2.", "**Verdict:** Wait for the control sale and a margin back above 6%."],
         tagline: "The Indian arm of the US appliance maker: refrigerators, washing machines and ACs sold mainly through multi-brand dealers, with a large cash pile.",
         revenue: '₹8,034cr (FY26, consolidated)',
         products: [
@@ -326,7 +326,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Bajaj Electricals',
-        inShort: ["**A Bajaj-group maker and marketer of fans, coolers, mixer-grinders, water heaters and kitchen appliances** under the Bajaj, Morphy Richards and Nirlep brands, plus consumer and professional lighting.", "**Good:** its consumer arm is back in profit, gross margin rose 1.3 points in Q1 FY27, and it now owns the Morphy Richards brand in India. **Bad:** revenue has not grown in ten years, fans keep losing share, and ₹1,508cr of factoring and vendor finance sits beside ₹884cr of cash.", "**Verdict: pass.** A thin turnaround that needs growth, not just margin, to work."],
+        inShort: ["**A Bajaj-group maker and marketer of fans, coolers, mixer-grinders, water heaters and kitchen appliances** under the Bajaj, Morphy Richards and Nirlep brands, plus consumer and professional lighting.", "**Good:** its consumer arm is back in profit, gross margin rose 1.3 points in Q1 FY27, and it now owns the Morphy Richards brand in India. **Bad:** revenue has not grown in ten years, fans keep losing share, and ₹1,508cr of factoring and vendor finance sits beside ₹884cr of cash.", "**Verdict:** A thin turnaround that needs growth, not just margin, to work."],
         tagline: "One of India's oldest appliance brands: No.1 in mixer-grinders and No.2 in water heaters, with a lighting business, working through a turnaround.",
         revenue: '₹4,461cr (FY26, consolidated)',
         products: [
@@ -354,7 +354,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Epack Durable',
-        inShort: ["**A contract designer and maker of room ACs, small and large appliances and components** for brands such as Voltas, Blue Star, Havells, Godrej, Whirlpool and Haier, with a plant dedicated to Hisense.", "**Good:** revenue grew 34% in Q1 FY27, room-AC revenue 44%, and its top two customers fell to 38% of sales. **Bad:** its auditor qualified the FY26 accounts and found a control weakness, CRISIL cut it to BB, and net debt is ₹691cr (company, March; ₹711cr on Screener) on a 6% margin.", "**Verdict: avoid.** Governance warnings and debt-funded growth. It lost money over the last four quarters, so it has no meaningful P/E; its whole business is valued at about {ev:Epack Durable|23} times operating profit."],
+        inShort: ["**A contract designer and maker of room ACs, small and large appliances and components** for brands such as Voltas, Blue Star, Havells, Godrej, Whirlpool and Haier, with a plant dedicated to Hisense.", "**Good:** revenue grew 34% in Q1 FY27, room-AC revenue 44%, and its top two customers fell to 38% of sales. **Bad:** its auditor qualified the FY26 accounts and found a control weakness, CRISIL cut it to BB, and net debt is ₹691cr (company, March; ₹711cr on Screener) on a 6% margin.", "**Verdict:** Governance warnings and debt-funded growth. It lost money over the last four quarters, so it has no meaningful P/E; its whole business is valued at about {ev:Epack Durable|23} times operating profit."],
         tagline: "An Indian contract manufacturer that designs and builds ACs and appliances sold under other companies' brands, making many of its own components.",
         revenue: '₹1,894cr (FY26, consolidated)',
         products: [

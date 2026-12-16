@@ -58,7 +58,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Aegis Logistics',
-        inShort: ["**A leading owner of port terminals for LPG (cooking and industrial gas) and liquid chemicals**, which also imports LPG and sells it to factories and businesses across India.", "**Good:** long take-or-pay terminal contracts, profit more than tripled in Q1 FY27 and a large cash pile funding a big expansion. **Watch:** its LPG selling margin jumped from about ₹4,000 to over ₹7,000 a tonne during the Middle East supply crunch, and management says it will stay there; terminal volumes fell 3% in Q1 against a 25% ‘worst case’; outsiders own 55% of Aegis Vopak, where most new tanks sit; on 28 September the board approved raising up to ₹6,000cr in shares, convertibles or debt, and on 16 November 2026 it raised ₹3,500cr from institutions at ₹1,210 a share (about 8% more shares); and on 13 October it agreed to buy 89.8% of Tristar, a Dubai-based liquid-logistics group in 30+ countries (shipping, road tankers, fuel storage, distribution and aviation fuelling; 2025 revenue about US$1.4bn, EBITDA US$257mn, net profit US$82mn) for US$809mn, to complete in Q4 FY27.", "**Verdict: follow.** A strong business, but today's profit leans on a selling margin that has yet to prove it can last once supply returns to normal, and more of the growth lands where Aegis shareholders own less than half."],
+        inShort: ["**A leading owner of port terminals for LPG (cooking and industrial gas) and liquid chemicals**, which also imports LPG and sells it to factories and businesses across India.", "**Good:** long take-or-pay terminal contracts, profit more than tripled in Q1 FY27 and a large cash pile funding a big expansion. **Watch:** its LPG selling margin jumped from about ₹4,000 to over ₹7,000 a tonne during the Middle East supply crunch, and management says it will stay there; terminal volumes fell 3% in Q1 against a 25% ‘worst case’; outsiders own 55% of Aegis Vopak, where most new tanks sit; on 28 September the board approved raising up to ₹6,000cr in shares, convertibles or debt, and on 16 November 2026 it raised ₹3,500cr from institutions at ₹1,210 a share (about 8% more shares); and on 13 October it agreed to buy 89.8% of Tristar, a Dubai-based liquid-logistics group in 30+ countries (shipping, road tankers, fuel storage, distribution and aviation fuelling; 2025 revenue about US$1.4bn, EBITDA US$257mn, net profit US$82mn) for US$809mn, to complete in Q4 FY27.", "**Verdict:** A strong business, but today's profit leans on a selling margin that has yet to prove it can last once supply returns to normal, and more of the growth lands where Aegis shareholders own less than half."],
         tagline: "Port terminals that store and move LPG, ammonia and liquid chemicals, plus a business that buys LPG abroad and distributes it in India.",
         revenue: '₹8,333cr (FY26, consolidated)',
         products: [
@@ -86,7 +86,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Delhivery',
-        inShort: ["**India's largest third-party logistics company**, delivering parcels for online sellers, moving part-truckload freight for businesses and running warehouses.", "**Good:** record volumes, market-share gains after buying Ecom Express, ₹4,677cr of cash and working capital of only nine days. **Bad:** margins are thin; its own adjusted EBITDA halved from ₹151cr in Q4 to ₹76cr in Q1 FY27 as wage and fuel costs rose, its express margin fell below the 16–18% band it called ‘firmly’ reached a quarter earlier, FY26 profit after tax was less than half its treasury income, and its co-founder and operating chief left in September.", "**Verdict: wait.** Profit is still too small to value it on; I want to see margins reach management's targets first."],
+        inShort: ["**India's largest third-party logistics company**, delivering parcels for online sellers, moving part-truckload freight for businesses and running warehouses.", "**Good:** record volumes, market-share gains after buying Ecom Express, ₹4,677cr of cash and working capital of only nine days. **Bad:** margins are thin; its own adjusted EBITDA halved from ₹151cr in Q4 to ₹76cr in Q1 FY27 as wage and fuel costs rose, its express margin fell below the 16–18% band it called ‘firmly’ reached a quarter earlier, FY26 profit after tax was less than half its treasury income, and its co-founder and operating chief left in September.", "**Verdict:** Profit is still too small to value it on; I want to see margins reach management's targets first."],
         tagline: "A nationwide logistics network: express parcels for e-commerce, part-truckload freight, warehousing and cross-border shipping.",
         revenue: '₹10,508cr (FY26, consolidated)',
         products: [
@@ -113,7 +113,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Shadowfax Tech.',
-        inShort: ["**A fast-growing delivery company for online shopping, quick commerce and food apps**, using gig riders and its own sorting network across more than 16,000 pin codes.", "**Good:** revenue up 65% in Q1 FY27 and 57% in Q2 (orders +70%), a first 5% margin after rent, and ₹1,537cr of cash and investments. **Watch:** margins are thin, two customers gave about 64% of FY26 revenue and both run their own delivery arms, Flipkart sold down its stake in July, the auditor flagged that revenue is worked out manually, and it listed only in January 2026, so the record is short.", "**Verdict: follow.** Growth and execution look strong, but two customers give about two-thirds of revenue and the price leaves no room for either to take deliveries in-house; I want a longer record and a broader customer list."],
+        inShort: ["**A fast-growing delivery company for online shopping, quick commerce and food apps**, using gig riders and its own sorting network across more than 16,000 pin codes.", "**Good:** revenue up 65% in Q1 FY27 and 57% in Q2 (orders +70%), a first 5% margin after rent, and ₹1,537cr of cash and investments. **Watch:** margins are thin, two customers gave about 64% of FY26 revenue and both run their own delivery arms, Flipkart sold down its stake in July, the auditor flagged that revenue is worked out manually, and it listed only in January 2026, so the record is short.", "**Verdict:** Growth and execution look strong, but two customers give about two-thirds of revenue and the price leaves no room for either to take deliveries in-house; I want a longer record and a broader customer list."],
         tagline: "Asset-light last-mile delivery for e-commerce parcels, quick commerce and food delivery, plus heavy-goods and high-value shipments.",
         revenue: '₹4,202cr (FY26, consolidated)',
         products: [
@@ -140,7 +140,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'TVS Supply Chain Sol',
-        inShort: ["**A contract-logistics company**: it runs warehouses, parts supply to factory assembly lines and spare-parts networks for manufacturers, and forwards freight by sea and air, in 26 countries.", "**Good:** record new business wins, revenue up 29% in Q1 FY27, a pipeline of over ₹7,500cr and a rating outlook raised to positive. **Bad:** thin margins, profit before tax of only about 1% of sales, FY26 profit that leaned on a one-off ₹177cr gain, and an adverse audit remark on a loan to its Thai subsidiary.", "**Verdict: wait.** Management's 4% pre-tax margin target has slipped to FY28 and its supply-chain margin target slipped too; I want to see them delivered."],
+        inShort: ["**A contract-logistics company**: it runs warehouses, parts supply to factory assembly lines and spare-parts networks for manufacturers, and forwards freight by sea and air, in 26 countries.", "**Good:** record new business wins, revenue up 29% in Q1 FY27, a pipeline of over ₹7,500cr and a rating outlook raised to positive. **Bad:** thin margins, profit before tax of only about 1% of sales, FY26 profit that leaned on a one-off ₹177cr gain, and an adverse audit remark on a loan to its Thai subsidiary.", "**Verdict:** Management's 4% pre-tax margin target has slipped to FY28 and its supply-chain margin target slipped too; I want to see them delivered."],
         tagline: "Supply-chain services for manufacturers (factory parts supply, warehousing, spare parts) plus global freight forwarding.",
         revenue: '₹11,003cr (FY26, consolidated)',
         products: [
@@ -172,7 +172,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**The world's largest LCL consolidator**: through ECU Worldwide it fills shared containers with small shipments from freight forwarders on about 2,400 direct sea routes, plus full-container and air freight, mostly outside India.",
             "**Good:** about 14.5% of the global LCL market by its own count, an asset-light model, and operating profit back above zero (₹28cr in Q1 FY27 against a ₹32cr loss a year earlier). **Bad:** a **₹290cr net loss in FY26**, an operating margin of 0.1%, LCL volumes about 10% below two years ago, ₹942cr of net debt including leases, and no profit guidance.",
-            "**Verdict: wait.** A real market leader, but it lost money last year and management itself needs 12–15% more volume before returns look normal; I want two clean quarters of profit and falling debt first."
+            "**Verdict:** A real market leader, but it lost money last year and management itself needs 12–15% more volume before returns look normal; I want two clean quarters of profit and falling debt first."
         ],
         "tagline": "A global less-than-container-load (LCL) sea freight consolidator, demerged from Allcargo Logistics and listed in July 2026, that also does full-container and air forwarding.",
         "revenue": "₹12,758cr (FY26, consolidated)",
@@ -272,7 +272,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**A Chennai freight forwarder** that books sea and air cargo, mostly imports from Asia into India, for Indian companies, especially renewable-energy equipment makers, and is now buying its own trucks and containers.",
             "**Good:** Q1 FY27 revenue rose 39.5%, it has about ₹47cr of net cash after the IPO, and the shares trade at about 13 times earnings. **Bad:** FY26 revenue fell 23% and profit 32%, **operating cash was −₹69cr in FY26** as customers took 87 days to pay (41 in FY25), container volume fell 17% year on year, the top five customers are 29% of revenue, and the MD and CFO gave conflicting figures on the same call.",
-            "**Verdict: pass.** A small forwarder with no clear edge, shrinking volumes and profit that is not turning into cash; the low P/E does not make up for that."
+            "**Verdict:** A small forwarder with no clear edge, shrinking volumes and profit that is not turning into cash; the low P/E does not make up for that."
         ],
         "tagline": "A Chennai-based freight forwarder, founded in 2004 and listed in October 2025, handling sea imports from Asia plus exports, air freight and trucking.",
         "revenue": "₹723cr (FY26, standalone)",
@@ -391,7 +391,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**A Hyderabad freight forwarder** that books sea and air cargo for Indian exporters and importers, runs a leased fleet of about 1,700 ISO tank containers for liquid chemicals, and moves containers by road and rail.",
             "**Good:** revenue nearly doubled to ₹386cr in FY26 and Q1 FY27 alone brought ₹211cr, backed by real volume growth, at a P/E near 16. **Bad:** operating cash was negative in three of four years (−₹53cr in FY26), customers take about 134 days to pay, debt tripled and is guided to nearly double again, and the promoters' new overseas entities and a warrant issue came soon after a 'debt only' promise.",
-            "**Verdict: pass.** Growth is real and the price low, but operating cash was −₹53cr in FY26, customers take 134 days to pay, warrants followed the CFO's 'debt only' promise, and it bought into a Thai company run by its promoters without calling it a related-party deal."
+            "**Verdict:** Growth is real and the price low, but operating cash was −₹53cr in FY26, customers take 134 days to pay, warrants followed the CFO's 'debt only' promise, and it bought into a Thai company run by its promoters without calling it a related-party deal."
         ],
         "tagline": "A Hyderabad-based multimodal freight forwarder, founded as a partnership in 2010 and listed on NSE's SME platform in June 2025, that books ocean and air cargo and runs a leased fleet of ISO tank containers.",
         "revenue": "₹386cr (FY26, standalone)",
@@ -507,7 +507,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**India's largest air freight forwarder**: it books cargo space on about 56 airlines for exporters and importers, and also handles ocean freight, express parcels and trucking, through about 9,500 customers.",
             "**Good:** air export volume grew 23% in Q1 FY27 against 3.8% for India, its share rose to 6.2%, and IPO money cut debt. **Bad:** it keeps only about 4–5 rupees of every 100 as operating profit, revenue swings with fuel surcharges, five years turned only 45% of operating profit into cash, and the company and a listed subsidiary are accused in an open criminal case alleging bribery and over-invoicing.",
-            "**Verdict: avoid.** An open police case alleges bribes and over-invoicing of at least ₹44cr, and its customs status was suspended this year; with a 4% margin at about 28 times earnings, nothing here is worth that governance risk."
+            "**Verdict:** An open police case alleges bribes and over-invoicing of at least ₹44cr, and its customs status was suspended this year; with a 4% margin at about 28 times earnings, nothing here is worth that governance risk."
         ],
         "tagline": "A Delhi-based freight forwarder founded in 1984 that is India's largest by air export volume, with ocean, express, trucking and pharma cold-chain arms; listed on NSE and BSE in September 2026.",
         "revenue": "₹2,813cr (FY26, consolidated)",
@@ -622,7 +622,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**India's dominant pallet-pooling company**: it rents out about 9 million wooden pallets plus plastic crates, containers and electric forklifts to about 1,000 manufacturers, warehouses and retailers, collecting, repairing and re-sending them across 10,500 sites.",
             "**Good:** about 90% of India's pooled pallets, no customer lost since starting, built-in yearly price rises of 5–6%, a 49–50% operating margin, revenue up 18% in Q2 FY27 (22.5% on the company's count), and India Ratings raised it to A+ in October. **Bad:** depreciation and interest take most of that, so return on capital is about 8%; net debt was ₹1,144cr; a promoter-family company formed in 2025 sold it ₹94.5cr of assets in FY26; and the shares trade near 98 times earnings.",
-            "**Verdict: wait.** A real moat, but the price needs far more growth than an 8% return on capital supports, and I want the related-party purchases to shrink before buying."
+            "**Verdict:** A real moat, but the price needs far more growth than an 8% return on capital supports, and I want the related-party purchases to shrink before buying."
         ],
         "tagline": "A Mumbai-based pallet, crate and forklift pooling company founded in 2013 by ex-CHEP executive Sunu Mathew, backed by KKR, which bought CHEP's Indian business in 2025 and listed in August 2026.",
         "revenue": "₹730cr (FY26, consolidated)",

@@ -54,7 +54,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Dr Lal PathLabs',
-        inShort: ["**India's largest listed pathology chain**, with 312 labs and 7,727 patient centres, mostly in North India; about three-quarters of its revenue comes from patients who walk in or book a home visit.", "**Good:** Q2 FY27 revenue grew 19.6%, its fastest in five years, at a 32% margin (company), with no list-price rise in four years; the FY27 guide went up to ‘high teens’, and net cash reached ₹1,746cr in September. **Watch:** 2–3 points of that growth come from a one-off government rate revision that fades after Q3, and management will reinvest margin rather than let it run far above last year's.", "**Verdict: follow.** The best business in the sector, but the price assumes more growth than I expect. **4 Nov 2026:** a beat and a raised guide; still follow, not own, at this price."],
+        inShort: ["**India's largest listed pathology chain**, with 312 labs and 7,727 patient centres, mostly in North India; about three-quarters of its revenue comes from patients who walk in or book a home visit.", "**Good:** Q2 FY27 revenue grew 19.6%, its fastest in five years, at a 32% margin (company), with no list-price rise in four years; the FY27 guide went up to ‘high teens’, and net cash reached ₹1,746cr in September. **Watch:** 2–3 points of that growth come from a one-off government rate revision that fades after Q3, and management will reinvest margin rather than let it run far above last year's.", "**Verdict:** The best business in the sector, but the price assumes more growth than I expect. **4 Nov 2026:** a beat and a raised guide; still follow, not own, at this price."],
         tagline: "India's largest listed pathology chain, testing about 30 million patients a year through its own labs, collection centres and home visits, strongest in Delhi and North India.",
         revenue: '₹2,763cr (FY26, consolidated)',
         products: [
@@ -82,7 +82,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Metropolis Health.',
-        inShort: ["**A specialty-led pathology chain** with 209 labs and 5,003 service centres, strongest in western and southern India, plus labs in Kenya and four other African markets.", "**Good:** Q1 FY27 revenue rose 17%, patients 10% and the margin 2.1 points without a price rise for 18 months, and CRISIL moved its outlook to positive. **Bad:** goodwill and brands from acquisitions are 51% of its assets, and the margin gains rest partly on acquisitions bought at high prices.", "**Verdict: follow.** Improving fast, but the price needs more growth than I expect."],
+        inShort: ["**A specialty-led pathology chain** with 209 labs and 5,003 service centres, strongest in western and southern India, plus labs in Kenya and four other African markets.", "**Good:** Q1 FY27 revenue rose 17%, patients 10% and the margin 2.1 points without a price rise for 18 months, and CRISIL moved its outlook to positive. **Bad:** goodwill and brands from acquisitions are 51% of its assets, and the margin gains rest partly on acquisitions bought at high prices.", "**Verdict:** Improving fast, but the price needs more growth than I expect."],
         tagline: "A pathology chain known for specialty tests ordered by specialist doctors, serving patients directly and through hospitals and other labs.",
         revenue: '₹1,646cr (FY26, consolidated)',
         products: [
@@ -110,7 +110,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Thyrocare Technologies',
-        inShort: ["**A low-cost pathology ‘factory’** that tests samples sent by about 11,730 franchised collection centres and by health apps, insurers and companies; 51% owned by Docon, part of PharmEasy's parent API Holdings.", "**Good:** revenue grew 24% in Q1 FY27 and 25% in Q2 at a 32–33% margin, with record franchisee additions (12,911 centres), return on capital is about 35%, it has no bank debt, and since 17 August 2026 none of the owner's shares are pledged. **Bad:** the owner sold 10% in October 2025 and 9.9% in August 2026 and takes dividends above 100% of profit; the radiology sale is partly paid in unlisted shares, and its ₹45cr write-down cut Q2's filed profit to ₹15cr.", "**Verdict: wait.** Excellent operations and the pledge is gone, but wait until the price fits."],
+        inShort: ["**A low-cost pathology ‘factory’** that tests samples sent by about 11,730 franchised collection centres and by health apps, insurers and companies; 51% owned by Docon, part of PharmEasy's parent API Holdings.", "**Good:** revenue grew 24% in Q1 FY27 and 25% in Q2 at a 32–33% margin, with record franchisee additions (12,911 centres), return on capital is about 35%, it has no bank debt, and since 17 August 2026 none of the owner's shares are pledged. **Bad:** the owner sold 10% in October 2025 and 9.9% in August 2026 and takes dividends above 100% of profit; the radiology sale is partly paid in unlisted shares, and its ₹45cr write-down cut Q2's filed profit to ₹15cr.", "**Verdict:** Excellent operations and the pledge is gone, but wait until the price fits."],
         tagline: "A bulk testing lab that runs millions of cheap blood tests a year for small collection centres, labs and online health companies across India.",
         revenue: '₹829cr (FY26, consolidated)',
         products: [
@@ -137,7 +137,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Vijaya Diagnostic Centre',
-        inShort: ["**An integrated pathology and radiology chain** of 166 company-run centres, two-thirds of its revenue from Hyderabad and 92% from walk-in patients, now expanding in Bengaluru, Pune and Guwahati.", "**Good:** Q1 FY27 revenue grew 23% at a 43% margin, the highest in the sector, and new hubs break even in two to four quarters. **Bad:** four CFOs in about 16 months, a CRISIL rating cut to B for not sharing information, rent paid to the promoter family, and a margin of about 35% once rent is counted.", "**Verdict: wait.** A fine business, but the price needs more growth than I expect and the finance team keeps changing."],
+        inShort: ["**An integrated pathology and radiology chain** of 166 company-run centres, two-thirds of its revenue from Hyderabad and 92% from walk-in patients, now expanding in Bengaluru, Pune and Guwahati.", "**Good:** Q1 FY27 revenue grew 23% at a 43% margin, the highest in the sector, and new hubs break even in two to four quarters. **Bad:** four CFOs in about 16 months, a CRISIL rating cut to B for not sharing information, rent paid to the promoter family, and a margin of about 35% once rent is counted.", "**Verdict:** A fine business, but the price needs more growth than I expect and the finance team keeps changing."],
         tagline: "A Hyderabad-based chain that does blood tests and scans (MRI, CT, PET-CT) under one roof, owning and running every centre itself.",
         revenue: '₹814cr (FY26, consolidated)',
         products: [
@@ -165,7 +165,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Suraksha Diagnostic',
-        inShort: ["**An integrated diagnostic and polyclinic chain in eastern India**: blood tests, scans and doctor consultations in 72 centres, with 95.5% of revenue from West Bengal; now entering Jharkhand, Tripura and Bihar.", "**Good:** Q1 FY27 revenue rose 21% and the margin reached 36% by the company's count (34% on Screener), as centres under two years old turned profitable and mature ones earn 40.9%. **Bad:** test growth halved to 10–11%, the margin is 28% on the old accounting basis, and borrowings rose about 46% in FY26 with directors' personal guarantees.", "**Verdict: wait.** Young centres will lift profit for a while, but wait for growth outside West Bengal."],
+        inShort: ["**An integrated diagnostic and polyclinic chain in eastern India**: blood tests, scans and doctor consultations in 72 centres, with 95.5% of revenue from West Bengal; now entering Jharkhand, Tripura and Bihar.", "**Good:** Q1 FY27 revenue rose 21% and the margin reached 36% by the company's count (34% on Screener), as centres under two years old turned profitable and mature ones earn 40.9%. **Bad:** test growth halved to 10–11%, the margin is 28% on the old accounting basis, and borrowings rose about 46% in FY26 with directors' personal guarantees.", "**Verdict:** Young centres will lift profit for a while, but wait for growth outside West Bengal."],
         tagline: "An eastern Indian chain of diagnostic centres that offer blood tests, radiology scans and doctor consultations under one roof, mostly to patients who walk in.",
         revenue: '₹310cr (FY26, consolidated)',
         products: [
@@ -193,7 +193,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Krsnaa Diagnostics',
-        inShort: ["**Runs scan centres and labs inside government hospitals** under long state contracts, at prices 70–95% below private labs, plus a young retail arm; about 85% of revenue comes from these public-private partnerships.", "**Good:** like-for-like growth of 12–13% at a 25–29% margin, and India's largest diagnostics PPP (Rajasthan) went live in Q1 FY27. **Bad:** it has missed its growth guidance for years, Q1 profit fell 19% as interest and depreciation rose, debt is above ICRA's downgrade trigger, overdue receivables are rising, and its auditor flagged ₹62.7cr of tax demands.", "**Verdict: wait.** Cheap for reasons; it must collect its dues and meet a guide first. The price check reads {label:Krsnaa Diagnostics|fits} after a small fall by 28 September, but that is not what the call waits for."],
+        inShort: ["**Runs scan centres and labs inside government hospitals** under long state contracts, at prices 70–95% below private labs, plus a young retail arm; about 85% of revenue comes from these public-private partnerships.", "**Good:** like-for-like growth of 12–13% at a 25–29% margin, and India's largest diagnostics PPP (Rajasthan) went live in Q1 FY27. **Bad:** it has missed its growth guidance for years, Q1 profit fell 19% as interest and depreciation rose, debt is above ICRA's downgrade trigger, overdue receivables are rising, and its auditor flagged ₹62.7cr of tax demands.", "**Verdict:** Cheap for reasons; it must collect its dues and meet a guide first. The price check reads {label:Krsnaa Diagnostics|fits} after a small fall by 28 September, but that is not what the call waits for."],
         tagline: "A diagnostics company that equips and staffs radiology and pathology units in government hospitals across 18 states and is paid at tender rates.",
         revenue: '₹773cr (FY26, consolidated)',
         products: [

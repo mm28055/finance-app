@@ -73,7 +73,7 @@ const profiles: BusinessProfile[] = [
     // ── Engineered machines ──────────────────────────────────────────────────
     {
         company: 'Elecon Engg.Co',
-        inShort: ["**India's biggest industrial gearbox maker**, selling to steel, cement, power and sugar plants in India and abroad.", "**Good:** high returns, strong cash generation and ₹683cr of net cash on Screener (about ₹700cr by the company's count). **Watch:** the margin slipped from 24% to 21% in FY26 and recovered to 23.1% in Q2 FY27 on price rises and exports, but domestic demand is flat.", "**Verdict: follow, close to buyable.** The price needs a little more than the 15% a year I expect, but trailing profit is cut by a one-off write-off; on underlying profit it fits."],
+        inShort: ["**India's biggest industrial gearbox maker**, selling to steel, cement, power and sugar plants in India and abroad.", "**Good:** high returns, strong cash generation and ₹683cr of net cash on Screener (about ₹700cr by the company's count). **Watch:** the margin slipped from 24% to 21% in FY26 and recovered to 23.1% in Q2 FY27 on price rises and exports, but domestic demand is flat.", "**Verdict:** Close to buyable. The price needs a little more than the 15% a year I expect, but trailing profit is cut by a one-off write-off; on underlying profit it fits."],
         tagline: "India's leading industrial gearbox maker, with a material-handling equipment business and assembly and sales companies abroad.",
         revenue: '₹2,366cr (FY26, consolidated)',
         products: [
@@ -104,7 +104,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'TD Power Systems',
-        inShort: ["**Makes generators and motors** for global engine and turbine makers; most orders are exports, driven by US data centres.", "**Good:** revenue up 72% with steady margins, and contracts pass on metal costs. **Bad:** ten customers are 84% of revenue, little of its profit has turned into cash, and it is raising equity.", "**Verdict: follow.** A great business whose price needs about {need:TD Power Systems|31}% growth a year, well above the 22% its own expansion plan supports."],
+        inShort: ["**Makes generators and motors** for global engine and turbine makers; most orders are exports, driven by US data centres.", "**Good:** revenue up 72% with steady margins, and contracts pass on metal costs. **Bad:** ten customers are 84% of revenue, little of its profit has turned into cash, and it is raising equity.", "**Verdict:** A great business whose price needs about {need:TD Power Systems|31}% growth a year, well above the 22% its own expansion plan supports."],
         tagline: "Bangalore-based maker of generators and motors, sold mostly to global engine and turbine makers; one of the few independent suppliers in its size range.",
         revenue: '₹1,856cr (FY26, consolidated)',
         products: [
@@ -134,7 +134,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Triveni Turbine',
-        inShort: ["**One of the world's leading makers of industrial steam turbines** up to 100 MW, plus a growing spares and service business.", "**Good:** high returns, net cash, and customers pay in advance. **Bad:** it prices orders a year ahead, so cost rises hit margins (down to 12% in Q1).", "**Verdict: wait.** The price needs far more growth than the 14% a year I expect, now that management has lowered its margin target."],
+        inShort: ["**One of the world's leading makers of industrial steam turbines** up to 100 MW, plus a growing spares and service business.", "**Good:** high returns, net cash, and customers pay in advance. **Bad:** it prices orders a year ahead, so cost rises hit margins (down to 12% in Q1).", "**Verdict:** The price needs far more growth than the 14% a year I expect, now that management has lowered its margin target."],
         tagline: "One of the world's leading makers of industrial steam turbines up to 100 MW, with 6,000+ installed in 80+ countries.",
         revenue: '₹2,181cr (FY26, consolidated)',
         products: [
@@ -165,7 +165,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'GE Power',
-        inShort: ["**GE Vernova's Indian arm**, now mainly servicing steam turbines and boilers at Indian power plants.", "**Good:** turnaround complete, net cash, very little spending needed. **Bad:** revenue has halved since FY22 and the parent controls strategy.", "**Verdict: pass.** FY26 profit was flattered by about ₹156cr of one-offs, and about half its cash is lent to its parent's group."],
+        inShort: ["**GE Vernova's Indian arm**, now mainly servicing steam turbines and boilers at Indian power plants.", "**Good:** turnaround complete, net cash, very little spending needed. **Bad:** revenue has halved since FY22 and the parent controls strategy.", "**Verdict:** FY26 profit was flattered by about ₹156cr of one-offs, and about half its cash is lent to its parent's group."],
         tagline: "GE Power India: the Indian arm of GE Vernova's steam power business, now mainly servicing steam turbines and boilers at power plants.",
         revenue: '₹1,269cr (FY26, consolidated)',
         products: [
@@ -195,7 +195,7 @@ const profiles: BusinessProfile[] = [
     // ── Grid products ────────────────────────────────────────────────────────
     {
         company: 'Apar Inds.',
-        inShort: ["**One of the world's largest makers of power-line conductors**, plus transformer oils and specialty cables.", "**Good:** global scale and new US utility and data-centre approvals; metal costs are passed through. **Bad:** thin margins (8%), weak cash conversion, and Q1 was flattered by a one-off oil gain while conductor volume fell 6.7%.", "**Verdict: wait.** An excellent franchise, but the price needs well above the 18% a year I expect."],
+        inShort: ["**One of the world's largest makers of power-line conductors**, plus transformer oils and specialty cables.", "**Good:** global scale and new US utility and data-centre approvals; metal costs are passed through. **Bad:** thin margins (8%), weak cash conversion, and Q1 was flattered by a one-off oil gain while conductor volume fell 6.7%.", "**Verdict:** An excellent franchise, but the price needs well above the 18% a year I expect."],
         tagline: "One of the world's largest makers of power-line conductors, also a major maker of transformer oils and specialty cables.",
         revenue: '₹22,902cr (FY26, consolidated)',
         products: [
@@ -225,7 +225,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Genus Power',
-        inShort: ["**One of India's largest smart-meter makers**, which also installs and runs meters for utilities under 8–9 year contracts.", "**Good:** fast growth and a big order book. **Bad:** fixed prices with no cost pass-through, and it borrows to fund the meters (₹1,580cr net debt).", "**Verdict: wait.** Cheap on profit, but cash only starts coming in from FY28, the order book is shrinking and a money-laundering case is before a court."],
+        inShort: ["**One of India's largest smart-meter makers**, which also installs and runs meters for utilities under 8–9 year contracts.", "**Good:** fast growth and a big order book. **Bad:** fixed prices with no cost pass-through, and it borrows to fund the meters (₹1,580cr net debt).", "**Verdict:** Cheap on profit, but cash only starts coming in from FY28, the order book is shrinking and a money-laundering case is before a court."],
         tagline: "One of India's largest smart-meter makers, and a meter service provider that installs, owns and runs meters for utilities under long concessions.",
         revenue: '₹4,751cr (FY26, consolidated)',
         products: [
@@ -255,7 +255,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Salzer Electronics',
-        inShort: ["**Makes industrial switches, wires and cables**, much of it for other brands.", "**Good:** steady revenue growth. **Bad:** low returns, copper price rises hit margins with a lag, and net debt is about 4 years of operating profit.", "**Verdict: pass.** The price fits my estimate, but margin guidance has been cut twice and it is more indebted than its P/E suggests."],
+        inShort: ["**Makes industrial switches, wires and cables**, much of it for other brands.", "**Good:** steady revenue growth. **Bad:** low returns, copper price rises hit margins with a lag, and net debt is about 4 years of operating profit.", "**Verdict:** The price fits my estimate, but margin guidance has been cut twice and it is more indebted than its P/E suggests."],
         tagline: "Coimbatore-based maker of industrial switchgear, wires and cables, and building electrical products, with a large white-label business.",
         revenue: '₹1,758cr (FY26, consolidated)',
         products: [
@@ -284,7 +284,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'RMC Switchgears',
-        inShort: ["**Small Jaipur maker of meter boxes and feeder pillars**, which also builds solar and power projects for state utilities.", "**Bad:** revenue fell 56% in Q1, unpaid bills are rising, most contracts are fixed-price government tenders, CARE rates it ‘D’, and a promoter traded in breach of insider-trading rules.", "**Verdict: avoid.** It looks cheap, but for good reasons."],
+        inShort: ["**Small Jaipur maker of meter boxes and feeder pillars**, which also builds solar and power projects for state utilities.", "**Bad:** revenue fell 56% in Q1, unpaid bills are rising, most contracts are fixed-price government tenders, CARE rates it ‘D’, and a promoter traded in breach of insider-trading rules.", "**Verdict:** It looks cheap, but for good reasons."],
         tagline: "Jaipur-based maker of meter enclosures and feeder pillars, which also builds distribution and solar projects for state utilities.",
         revenue: '₹402cr (FY26, consolidated)',
         products: [
@@ -315,7 +315,7 @@ const profiles: BusinessProfile[] = [
     // ── Wind and structures ──────────────────────────────────────────────────
     {
         company: 'Inox Wind',
-        inShort: ["**Wind-turbine maker** from the Inox GFL group, with a 4.4 GW order book.", "**Good:** big order book and margins around 20%. **Bad:** it has used far more cash than it earned, missed guidance three quarters running, relies on group orders, keeps issuing shares, and its auditor flags ₹55.8cr of invoked guarantees on group wind projects.", "**Verdict: avoid.** The price needs about {need:Inox Wind|21}% growth a year; after repeated misses and dilution I expect about 14%."],
+        inShort: ["**Wind-turbine maker** from the Inox GFL group, with a 4.4 GW order book.", "**Good:** big order book and margins around 20%. **Bad:** it has used far more cash than it earned, missed guidance three quarters running, relies on group orders, keeps issuing shares, and its auditor flags ₹55.8cr of invoked guarantees on group wind projects.", "**Verdict:** The price needs about {need:Inox Wind|21}% growth a year; after repeated misses and dilution I expect about 14%."],
         tagline: "Wind-turbine maker from the Inox GFL group, with a 4.4 GW order book; group companies service the turbines and are major buyers.",
         revenue: '₹4,397cr (FY26, consolidated)',
         products: [
@@ -345,7 +345,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'KP Green Engg.',
-        inShort: ["**Makes galvanised steel towers and structures** for power lines, telecom and solar farms; part of the KP group.", "**Good:** fast growth, margins near 20%, and steel price rises are passed on. **Bad:** free cash is negative, debt is rising, and it pays a royalty to its promoter.", "**Verdict: pass.** Cheap on profit, but about half its revenue comes from its own group and money has gone to its promoter."],
+        inShort: ["**Makes galvanised steel towers and structures** for power lines, telecom and solar farms; part of the KP group.", "**Good:** fast growth, margins near 20%, and steel price rises are passed on. **Bad:** free cash is negative, debt is rising, and it pays a royalty to its promoter.", "**Verdict:** Cheap on profit, but about half its revenue comes from its own group and money has gone to its promoter."],
         tagline: "Surat-based maker of galvanised steel structures (towers, solar mounting structures, poles, crash barriers), part of the KP group; listed on the BSE SME platform.",
         revenue: '₹1,246cr (FY26, standalone)',
         products: [
@@ -377,7 +377,7 @@ const profiles: BusinessProfile[] = [
     // ── Power electronics and EV charging ────────────────────────────────────
     {
         company: 'Exicom Tele-Sys.',
-        inShort: ["**Makes power systems for telecom towers and EV chargers**, and owns Tritium, a loss-making fast-charger maker.", "**Good:** leading share of home EV chargers. **Bad:** the group fell back to a loss in Q1 after Q4's break-even, is burning cash, is rated BBB with a negative outlook, and part of the promoter's stake is pledged.", "**Verdict: pass** until the group breaks even."],
+        inShort: ["**Makes power systems for telecom towers and EV chargers**, and owns Tritium, a loss-making fast-charger maker.", "**Good:** leading share of home EV chargers. **Bad:** the group fell back to a loss in Q1 after Q4's break-even, is burning cash, is rated BBB with a negative outlook, and part of the promoter's stake is pledged.", "**Verdict:** Not a buy until the group breaks even."],
         tagline: "Maker of power systems and batteries for telecom sites and of EV chargers, which bought Tritium, a DC fast-charger maker, out of administration.",
         revenue: '₹1,152cr (FY26, consolidated)',
         products: [
@@ -407,7 +407,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Servotech Renew',
-        inShort: ["**Makes EV chargers, solar inverters and battery packs**, and runs a small charging network.", "**Bad:** commodity products, little disclosure, negative cash flow, borrowings nearly tripled after a no-new-debt promise was reversed, and money going into a sports business.", "**Verdict: avoid.** The price is high for what it is."],
+        inShort: ["**Makes EV chargers, solar inverters and battery packs**, and runs a small charging network.", "**Bad:** commodity products, little disclosure, negative cash flow, borrowings nearly tripled after a no-new-debt promise was reversed, and money going into a sports business.", "**Verdict:** The price is high for what it is."],
         tagline: "Delhi-based maker of EV chargers, solar inverters and battery packs, which also runs an EV charging network and a sports subsidiary.",
         revenue: '₹672cr (FY26, consolidated)',
         products: [
@@ -432,7 +432,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'RIR Power Electr',
-        inShort: ["**Tiny maker of high-power silicon chips** (thyristors), building a ₹618cr silicon-carbide chip plant.", "**Bad:** the new plant costs almost seven times current sales, has slipped repeatedly and has no proven customers yet; its know-how was bought from a company in which a director is interested.", "**Verdict: avoid.** The price rests on a plant not yet running."],
+        inShort: ["**Tiny maker of high-power silicon chips** (thyristors), building a ₹618cr silicon-carbide chip plant.", "**Bad:** the new plant costs almost seven times current sales, has slipped repeatedly and has no proven customers yet; its know-how was bought from a company in which a director is interested.", "**Verdict:** The price rests on a plant not yet running."],
         tagline: "A small maker of high-power silicon semiconductors (thyristors, diodes) in Gujarat, building a silicon-carbide chip plant in Odisha.",
         revenue: '₹91cr (FY26, consolidated)',
         products: [
@@ -462,7 +462,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**A Vadodara maker of medium-voltage switchgear**: ring main units (RMUs, the boxes that switch underground distribution cables), compact substations and panels, mostly built under Schneider Electric technology licences. It also does substation installation and service, and now EPC work.",
             "**Good:** a service team trusted up to 765kV, a ₹272cr order book (1.4 times FY26 sales), first exports (US, Zambia) and a data-centre order from Reliance. **Bad:** an operating margin of only about 10%, no operating cash in FY25–FY26, RMU sales down a third in FY26, four equity raises in 14 months, and the MD's own US company as a customer.",
-            "**Verdict: pass.** A capable service-led switchgear firm, but at about 50 times earnings with no operating cash yet, the price assumes the new plants and margins work out."
+            "**Verdict:** A capable service-led switchgear firm, but at about 50 times earnings with no operating cash yet, the price assumes the new plants and margins work out."
         ],
         "tagline": "A Gujarat switchgear and substation-services company founded by ex-Siemens engineer Jignesh Patel in 2005, listed on NSE's SME platform in August 2025.",
         "revenue": "₹198cr (FY26, standalone)",
@@ -571,7 +571,7 @@ const profiles: BusinessProfile[] = [
     {
         company: 'Vivid Electromech',
         segment: "Conductors, cables, meters and switchgear — grid spending",
-        inShort: ["**A Navi Mumbai maker of low- and medium-voltage electrical panels** and power distribution units (PDUs) for data centres, metros, factories and solar plants. About half its sales are to data centres such as STT, CtrlS and AdaniConneX.", "**Good:** sales tripled in three years to ₹200cr, the operating margin rose from 3% to 23%, it holds a ₹307cr order book, and a new plant at Ambernath triples capacity from December 2026. **Bad:** profit barely turns into cash (customers took 213 days to pay in FY26, and H1 FY27 operating cash was −₹55cr), the plant is four months late, one customer is about a third of sales, and it trades with the promoters' own firms.", "**Verdict: wait.** I expect about 22% a year of earnings growth, more than the {need:Vivid Electromech|17}% the price needs, but I want to see cash collected before trusting it."],
+        inShort: ["**A Navi Mumbai maker of low- and medium-voltage electrical panels** and power distribution units (PDUs) for data centres, metros, factories and solar plants. About half its sales are to data centres such as STT, CtrlS and AdaniConneX.", "**Good:** sales tripled in three years to ₹200cr, the operating margin rose from 3% to 23%, it holds a ₹307cr order book, and a new plant at Ambernath triples capacity from December 2026. **Bad:** profit barely turns into cash (customers took 213 days to pay in FY26, and H1 FY27 operating cash was −₹55cr), the plant is four months late, one customer is about a third of sales, and it trades with the promoters' own firms.", "**Verdict:** I expect about 22% a year of earnings growth, more than the {need:Vivid Electromech|17}% the price needs, but I want to see cash collected before trusting it."],
         tagline: "A family-run electrical panel maker and system integrator founded in 1990 and run by Sameer Attavar; ABB's licensee for ArTu K switchboards; listed on NSE's SME platform in April 2026 at ₹555 a share.",
         revenue: '₹200cr (FY26, standalone)',
         products: [
@@ -607,7 +607,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**Fabricates steel towers for wind turbines** (up to 140 metres) at Koppal, Karnataka and, since March 2026, Kutch, Gujarat, mostly as job work on steel supplied by turbine makers such as Sany and Envision.",
             "**Good:** sales grew 82% in FY26 at a 43% operating margin, the order book was ₹360cr at March plus a ₹134cr order in September, and IPO money cuts debt. **Bad:** the top customer was 29% and the top ten 97% of FY26 sales, the plants were 48% used, stock sits for 409 days, free cash was −₹75cr, and the promoters are new to the industry and deal heavily with their own construction firm.",
-            "**Verdict: pass.** Profitable in a wind-installation boom, but too concentrated, too new and too entangled with the family's other firm to trust through a downturn."
+            "**Verdict:** Profitable in a wind-installation boom, but too concentrated, too new and too entangled with the family's other firm to trust through a downturn."
         ],
         "tagline": "A Vapi-based maker of tubular steel towers for onshore wind turbines, set up in 2021 by the Vashi family and listed on NSE's SME platform in August 2026 at ₹270 a share.",
         "revenue": "₹143cr (FY26, standalone)",
@@ -685,7 +685,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**Makes and sells power-backup equipment** (UPS systems, inverters, lithium battery packs, voltage stabilisers), resells batteries and IT hardware, and is moving into battery-energy-storage (BESS) projects and a 1.2 GWh BESS assembly plant.",
             "**Good:** a ₹1,090cr order book, 467 dealers and a long record with government, bank and railway buyers. **Bad:** **operating cash has been negative in each of the last four years** (−₹74cr in total), customers took 241 days to pay in FY26 (much of it one police-IT project), half of FY26 sales were resold third-party goods or IT hardware, and the BESS plant is late.",
-            "**Verdict: pass.** It looks cheap at 20 times earnings, but profit has not turned into cash for four years and the BESS plans need more money."
+            "**Verdict:** It looks cheap at 20 times earnings, but profit has not turned into cash for four years and the BESS plans need more money."
         ],
         "tagline": "A Navi Mumbai power-electronics company founded in 2008 that makes UPS and inverter systems, resells batteries and IT equipment, and is building a battery-storage business; listed in June 2025.",
         "revenue": "₹386cr (FY26, consolidated)",

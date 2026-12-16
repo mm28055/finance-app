@@ -4,10 +4,6 @@ import { Search } from 'lucide-react';
 import type { ShiftRow } from '@/lib/business-shift/feed';
 import { MixBars, SHIFT_LABEL, BusinessShiftCard } from './BusinessShiftCard';
 
-const CALL_TONE: Record<string, string> = {
-    own: 'bg-emerald-50 text-emerald-700', follow: 'bg-[#EAF2FB] text-[#4A7AAF]', wait: 'bg-gray-100 text-gray-600',
-    pass: 'bg-gray-100 text-gray-400', avoid: 'bg-rose-50 text-rose-500',
-};
 const RANK = { transformational: 0, meaningful: 1, modest: 2 } as const;
 const chip = (active: boolean) => `px-2.5 py-1 rounded-lg border text-[11px] ${active ? 'bg-gray-800 text-white border-gray-800' : 'bg-white text-gray-600 border-gray-200 hover:border-[#A5C4E2]'}`;
 
@@ -41,7 +37,6 @@ export function ShiftsList({ shifts, onCompany }: { shifts: ShiftRow[]; onCompan
                             <button onClick={() => setOpen(isOpen ? null : s.company)} className="w-full text-left px-3 py-3 hover:bg-[#FAFBFC]">
                                 <div className="flex flex-wrap items-center gap-2">
                                     <span className="text-[13px] font-semibold text-gray-800">{s.company}</span>
-                                    {s.call && <span className={`px-1.5 rounded text-[10px] font-semibold ${CALL_TONE[s.call] || ''}`}>{s.call}</span>}
                                     <span className={`px-1.5 rounded border text-[10px] font-semibold ${SHIFT_LABEL[s.shift].cls}`}>{SHIFT_LABEL[s.shift].text}</span>
                                     <span className="text-[10px] text-gray-400">{s.sector}</span>
                                     {s.chip && <span className="ml-auto text-[11px] text-[#6B3FA0] font-medium">{s.chip.segment}: {s.chip.from}% → {s.chip.to}%</span>}

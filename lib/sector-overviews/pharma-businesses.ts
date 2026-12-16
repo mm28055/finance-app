@@ -59,7 +59,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Emcure Pharma',
-        inShort: ["**An Indian branded medicine maker that is also the chosen Indian partner of global drug companies**, with a larger export business in Europe, Canada and HIV medicines for poorer countries.", "**Good:** returns of 19–24% for five years, revenue up 13–23% a quarter, and partners such as Novo Nordisk, Sanofi, Roche and MSD. **Bad:** partnered products and export tenders pull gross margin down, India grew only 6–7% in Q1 without in-licensed brands (10% in Q2), and about 10 points of Q2's international growth was currency.", "**Verdict: follow.** The partner moat is the hardest to copy, but currency and low-margin tenders flatter growth, and the price needs more than the roughly 16% a year I expect."],
+        inShort: ["**An Indian branded medicine maker that is also the chosen Indian partner of global drug companies**, with a larger export business in Europe, Canada and HIV medicines for poorer countries.", "**Good:** returns of 19–24% for five years, revenue up 13–23% a quarter, and partners such as Novo Nordisk, Sanofi, Roche and MSD. **Bad:** partnered products and export tenders pull gross margin down, India grew only 6–7% in Q1 without in-licensed brands (10% in Q2), and about 10 points of Q2's international growth was currency.", "**Verdict:** The partner moat is the hardest to copy, but currency and low-margin tenders flatter growth, and the price needs more than the roughly 16% a year I expect."],
         tagline: "Indian branded medicines in women's health, heart, brain and anaemia, plus the Indian sales partner for several global innovators, and a fast-growing export business.",
         revenue: '₹9,204cr (FY26, consolidated)',
         products: [
@@ -87,7 +87,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Corona Remedies',
-        inShort: ["**A pure Indian branded medicine company** in women's health, heart and diabetes, pain and urology, with 97% of sales in India.", "**Good:** 92% of its products are outside price control, returns of 25–33%, 78–101% of profit turned into cash every year, and Q2 FY27 revenue +22% (chronic +29%) at a steady 21.7% margin. **Watch:** Q2 profit grew only 15% on depreciation from the new plant and bought brands, Wokadine only held its sales, the price needs much faster growth than the 15–17% it guides to, and imported ingredients are getting dearer.", "**Verdict: follow.** An excellent business, but the price already assumes more than management promises."],
+        inShort: ["**A pure Indian branded medicine company** in women's health, heart and diabetes, pain and urology, with 97% of sales in India.", "**Good:** 92% of its products are outside price control, returns of 25–33%, 78–101% of profit turned into cash every year, and Q2 FY27 revenue +22% (chronic +29%) at a steady 21.7% margin. **Watch:** Q2 profit grew only 15% on depreciation from the new plant and bought brands, Wokadine only held its sales, the price needs much faster growth than the 15–17% it guides to, and imported ingredients are getting dearer.", "**Verdict:** An excellent business, but the price already assumes more than management promises."],
         tagline: "Indian branded formulator focused on specialist doctors in women's health, cardio-diabetes, pain and urology.",
         revenue: '₹1,403cr (FY26, standalone)',
         products: [
@@ -115,7 +115,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'RPG Life Sciences',
-        inShort: ["**A small RPG Group branded medicine company** built on long-established brands such as Naprosyn and Azoran, with an export arm and a fast-expanding active-ingredient (API) business.", "**Good:** returns of 31–35% for four years, net cash and growth of 1.3–1.8 times the market. **Bad:** it has just started buying API businesses, and cash turned from profit has fallen three years running (73% → 48% → 38%).", "**Verdict: wait.** Strong brands, but the business has changed: the new API platform, 40% owned by a private-equity partner, has to prove itself at this price."],
+        inShort: ["**A small RPG Group branded medicine company** built on long-established brands such as Naprosyn and Azoran, with an export arm and a fast-expanding active-ingredient (API) business.", "**Good:** returns of 31–35% for four years, net cash and growth of 1.3–1.8 times the market. **Bad:** it has just started buying API businesses, and cash turned from profit has fallen three years running (73% → 48% → 38%).", "**Verdict:** Strong brands, but the business has changed: the new API platform, 40% owned by a private-equity partner, has to prove itself at this price."],
         tagline: "Indian branded formulator of 'textbook' medicines for pain, immune and kidney disease, with exports and a growing API arm.",
         revenue: '₹708cr (FY26, standalone)',
         products: [
@@ -141,7 +141,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Jagsonpal Pharma',
-        inShort: ["**A small Indian branded medicine company** in women's health, orthopaedics and skin, controlled since 2022 by the private-equity fund Infinity Holdings, which has just bought a hospital-supply business and a wellness range.", "**Good:** no debt, about ₹170cr of cash, 99% of profit turned into cash over five years, and a buyback and large dividend. **Bad:** reported organic growth of 9.3% in H1 FY27 trails the 15–19% its brands sell at in chemists, the filed Q2 margin fell to about 18%, and the new hospital business earns thin margins.", "**Verdict: wait.** Reported growth needs to catch up before the price makes sense."],
+        inShort: ["**A small Indian branded medicine company** in women's health, orthopaedics and skin, controlled since 2022 by the private-equity fund Infinity Holdings, which has just bought a hospital-supply business and a wellness range.", "**Good:** no debt, about ₹170cr of cash, 99% of profit turned into cash over five years, and a buyback and large dividend. **Bad:** reported organic growth of 9.3% in H1 FY27 trails the 15–19% its brands sell at in chemists, the filed Q2 margin fell to about 18%, and the new hospital business earns thin margins.", "**Verdict:** Reported growth needs to catch up before the price makes sense."],
         tagline: "Indian branded medicines for gynaecology, orthopaedics and dermatology, plus a new hospital-supply arm (Aequitas).",
         revenue: '₹287cr (FY26, standalone)',
         products: [
@@ -168,7 +168,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Eris Lifesciences',
-        inShort: ["**An Indian chronic-disease medicine company** in diabetes, heart and skin that bought its way into insulin (Biocon's Indian business) and now sells generic semaglutide.", "**Good:** operating margins of 34–36% for years and fast-rising insulin share. **Bad:** acquisitions cut its return on capital from 60% to 14%, net debt is about ₹2,300cr with ₹1,250cr of bonds due by June 2027, its Swiss plants failed an EU inspection, its COO resigned in September, trailing profit includes a ₹150cr tax credit, and gross margin is falling until its own insulin plant takes over.", "**Verdict: wait.** The Bhopal plant needs to lift margins first."],
+        inShort: ["**An Indian chronic-disease medicine company** in diabetes, heart and skin that bought its way into insulin (Biocon's Indian business) and now sells generic semaglutide.", "**Good:** operating margins of 34–36% for years and fast-rising insulin share. **Bad:** acquisitions cut its return on capital from 60% to 14%, net debt is about ₹2,300cr with ₹1,250cr of bonds due by June 2027, its Swiss plants failed an EU inspection, its COO resigned in September, trailing profit includes a ₹150cr tax credit, and gross margin is falling until its own insulin plant takes over.", "**Verdict:** The Bhopal plant needs to lift margins first."],
         tagline: "Indian branded formulator in diabetes, insulin and heart medicines, with a small injectables export business.",
         revenue: '₹3,129cr (FY26, consolidated)',
         products: [
@@ -193,7 +193,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Sanofi India',
-        inShort: ["**The listed Indian arm of the French drug group**, now mainly a seller of three insulin brands (Lantus, Toujeo, Soliqua), with older brands handed to partners to sell.", "**Good:** market-leading insulins growing 17% in H1 2026, no debt and a high dividend. **Bad:** total sales fell from ₹3,071cr in 2019 to ₹1,837cr in CY2025, and the parent launches new products through a separate unlisted Indian company.", "**Verdict: pass.** A dividend stream on a shrinking business, with nothing new coming from the parent."],
+        inShort: ["**The listed Indian arm of the French drug group**, now mainly a seller of three insulin brands (Lantus, Toujeo, Soliqua), with older brands handed to partners to sell.", "**Good:** market-leading insulins growing 17% in H1 2026, no debt and a high dividend. **Bad:** total sales fell from ₹3,071cr in 2019 to ₹1,837cr in CY2025, and the parent launches new products through a separate unlisted Indian company.", "**Verdict:** A dividend stream on a shrinking business, with nothing new coming from the parent."],
         tagline: "Indian arm of Sanofi, selling Lantus, Toujeo and Soliqua insulins, older brands through partners, and exports from Goa.",
         revenue: '₹1,837cr (CY2025, standalone)',
         products: [
@@ -220,7 +220,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Indoco Remedies',
-        inShort: ["**A mid-sized Indian branded medicine maker** with leading dental brands and big acute brands such as Cyclopam, plus contract manufacturing for European generic companies and a small US business.", "**Good:** a strong dental and gut-medicine franchise in India and more than ₹250cr of European orders in hand. **Bad:** return on capital has been about zero for two years, debt is about ₹930cr, its main US plant in Goa was re-inspected by the US FDA with seven observations and awaits a verdict (earliest early December 2026), Indian sales fell about 6% in Q2 FY27, and its auditor flagged a going-concern doubt at its US subsidiary.", "**Verdict: pass.** Profit is negative, so it cannot be valued on earnings, and the case rests on one US inspection."],
+        inShort: ["**A mid-sized Indian branded medicine maker** with leading dental brands and big acute brands such as Cyclopam, plus contract manufacturing for European generic companies and a small US business.", "**Good:** a strong dental and gut-medicine franchise in India and more than ₹250cr of European orders in hand. **Bad:** return on capital has been about zero for two years, debt is about ₹930cr, its main US plant in Goa was re-inspected by the US FDA with seven observations and awaits a verdict (earliest early December 2026), Indian sales fell about 6% in Q2 FY27, and its auditor flagged a going-concern doubt at its US subsidiary.", "**Verdict:** Profit is negative, so it cannot be valued on earnings, and the case rests on one US inspection."],
         tagline: "Indian branded formulator known for dental and gut medicines, with European contract manufacturing and a US business held back by an uncleared plant.",
         revenue: '₹1,845cr (FY26, consolidated)',
         products: [
@@ -249,7 +249,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Zydus Lifesciences',
-        inShort: ["**India's fourth-largest drug company**, selling chronic-disease brands to Indian doctors, generics and a growing specialty business in the US, and consumer brands such as Glucon-D and Sugar Free.", "**Good:** India has beaten the market for three years, return on capital has been 21–24% for three years, and it hit its 24% margin guide almost exactly. **Watch:** only 25% of FY26 operating profit turned into cash, Q2 operating profit fell 6% and net profit 25% despite 29% revenue growth, a US warning letter hit its Baddi plant in June, and four acquisitions are being digested at once.", "**Verdict: follow.** A widening franchise, but FY27 profit is falling (Q2 net profit down 25%) and the price needs about {need:Zydus Lifesciences|15}% a year against the roughly 12% I expect."],
+        inShort: ["**India's fourth-largest drug company**, selling chronic-disease brands to Indian doctors, generics and a growing specialty business in the US, and consumer brands such as Glucon-D and Sugar Free.", "**Good:** India has beaten the market for three years, return on capital has been 21–24% for three years, and it hit its 24% margin guide almost exactly. **Watch:** only 25% of FY26 operating profit turned into cash, Q2 operating profit fell 6% and net profit 25% despite 29% revenue growth, a US warning letter hit its Baddi plant in June, and four acquisitions are being digested at once.", "**Verdict:** A widening franchise, but FY27 profit is falling (Q2 net profit down 25%) and the price needs about {need:Zydus Lifesciences|15}% a year against the roughly 12% I expect."],
         tagline: "Diversified Indian drug maker moving from US generics toward branded and specialty medicines, with its own new molecules and a consumer-wellness arm.",
         revenue: '₹27,148cr (FY26, consolidated)',
         products: [
@@ -277,7 +277,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Ajanta Pharma',
-        inShort: ["**A specialist branded-medicine maker** in heart, eye, skin and pain medicines, selling to specialist doctors in India, Asia and Africa, with a US generics business that is having a boom.", "**Good:** return on capital of 35%, net cash and a ₹400cr interim dividend. **Watch:** US sales grew 57% but are guided to slow sharply, Asian shipments are disrupted, FY26 turned only 35% of operating profit into cash, its auditor flagged an open income-tax search, and about 22.5% of promoter shares are pledged.", "**Verdict: wait.** An excellent business priced as if its best year were normal."],
+        inShort: ["**A specialist branded-medicine maker** in heart, eye, skin and pain medicines, selling to specialist doctors in India, Asia and Africa, with a US generics business that is having a boom.", "**Good:** return on capital of 35%, net cash and a ₹400cr interim dividend. **Watch:** US sales grew 57% but are guided to slow sharply, Asian shipments are disrupted, FY26 turned only 35% of operating profit into cash, its auditor flagged an open income-tax search, and about 22.5% of promoter shares are pledged.", "**Verdict:** An excellent business priced as if its best year were normal."],
         tagline: "Branded specialty medicines for India, Asia and Africa, plus a US generics arm.",
         revenue: '₹5,453cr (FY26, consolidated)',
         products: [
@@ -306,7 +306,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Ipca Laboratories',
-        inShort: ["**An integrated Indian drug maker** that makes its own active ingredients and turns them into pain, heart and diabetes brands for Indian doctors, with exports and a US arm through Unichem.", "**Good:** margin up from 18% to 24% in a year and revenue guidance raised to 14–16% growth. **Watch:** this is historically a 13–14% return-on-capital business having its best year (17%), freight costs have tripled on some routes, and it wrote off ₹118.9cr of associate Krebs with ₹54cr of loans still unpaid.", "**Verdict: wait.** Improving and well run, but the price assumes its best year is the new normal."],
+        inShort: ["**An integrated Indian drug maker** that makes its own active ingredients and turns them into pain, heart and diabetes brands for Indian doctors, with exports and a US arm through Unichem.", "**Good:** margin up from 18% to 24% in a year and revenue guidance raised to 14–16% growth. **Watch:** this is historically a 13–14% return-on-capital business having its best year (17%), freight costs have tripled on some routes, and it wrote off ₹118.9cr of associate Krebs with ₹54cr of loans still unpaid.", "**Verdict:** Improving and well run, but the price assumes its best year is the new normal."],
         tagline: "Vertically integrated Indian drug maker: its own active ingredients, Indian branded medicines, exports and the US generics arm Unichem.",
         revenue: '₹9,599cr (FY26, consolidated)',
         products: [
@@ -334,7 +334,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Alembic Pharma',
-        inShort: ["**An Indian drug maker with a large US generics business** and a smaller India branded book, which has built new cancer-drug and injectable plants and launched its first US branded product.", "**Good:** the heavy plant-building phase is over and cash conversion recovered to 70% in FY26. **Bad:** return on capital has been stuck at about 13% for three years, the cash cycle has stretched to 381 days (its auditor made inventory a key audit matter), India grew only 4% in Q4 FY26, and Q1's US growth leans on a bosutinib exclusivity that ends around November.", "**Verdict: wait.** It looks cheap for reasons that have lasted three years; wait for the new plants to fill."],
+        inShort: ["**An Indian drug maker with a large US generics business** and a smaller India branded book, which has built new cancer-drug and injectable plants and launched its first US branded product.", "**Good:** the heavy plant-building phase is over and cash conversion recovered to 70% in FY26. **Bad:** return on capital has been stuck at about 13% for three years, the cash cycle has stretched to 381 days (its auditor made inventory a key audit matter), India grew only 4% in Q4 FY26, and Q1's US growth leans on a bosutinib exclusivity that ends around November.", "**Verdict:** It looks cheap for reasons that have lasted three years; wait for the new plants to fill."],
         tagline: "Indian generics maker selling mainly to US buyers, with India branded medicines, other overseas markets and new cancer-drug and injectable plants.",
         revenue: '₹7,345cr (FY26, consolidated)',
         products: [
@@ -362,7 +362,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Marksans Pharma',
-        inShort: ["**Makes over-the-counter medicines** such as painkillers, cough and cold remedies and soft gels in India, and sells them through its own companies in the US, UK, Europe and Australia, mostly as retailers' own-label brands.", "**Good:** 35.6% growth in Q1 FY27 and 30.5% in Q2 (record ₹940cr), margins of 25% and 22.8%, 75% of H1 operating profit turned into cash, and ₹1,095cr of net cash. **Watch:** the margin was helped by cheap stock and is guided back to 21–22% for the year, two customers buy 23% of what it sells, other auditors cover about 95% of its revenue, and idle cash holds returns down.", "**Verdict: own.** A repeatable model delivering above its guidance, at a price that asks for about the growth I expect."],
+        inShort: ["**Makes over-the-counter medicines** such as painkillers, cough and cold remedies and soft gels in India, and sells them through its own companies in the US, UK, Europe and Australia, mostly as retailers' own-label brands.", "**Good:** 35.6% growth in Q1 FY27 and 30.5% in Q2 (record ₹940cr), margins of 25% and 22.8%, 75% of H1 operating profit turned into cash, and ₹1,095cr of net cash. **Watch:** the margin was helped by cheap stock and is guided back to 21–22% for the year, two customers buy 23% of what it sells, other auditors cover about 95% of its revenue, and idle cash holds returns down.", "**Verdict:** A repeatable model delivering above its guidance, at a price that asks for about the growth I expect."],
         tagline: "Indian maker of over-the-counter and generic medicines that owns the distribution companies selling them to Western retailers.",
         revenue: '₹2,951cr (FY26, consolidated)',
         products: [
@@ -389,7 +389,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Caplin Point Labs',
-        inShort: ["**Sells low-cost generic medicines across Central and South America through its own distribution network**, and is building a sterile-injectables business for US hospitals.", "**Good:** operating margins of 32–35% in every quarter for three years (35% again in Q2 FY27, with revenue +18%), about ₹1,500cr of cash and no bank loans. **Watch:** return on capital has fallen every year from 68% to 24% as cash piles up and money goes into US plants, management gives no formal company guidance, and other auditors, mostly overseas, audit subsidiaries carrying over 90% of its revenue.", "**Verdict: own.** The steadiest margins in the sector, and since 9 Oct 2026 a price that fits (about {need:Caplin Point Labs|15}% needed against my ~16%), with about 80% of five years' profit arriving as cash; returns are falling and receivables rising, and on 17 Nov 2026 the US FDA graded its US injectables plant ‘OAI’, which puts new US approvals on hold until it is cleared; a warning letter would make it follow."],
+        inShort: ["**Sells low-cost generic medicines across Central and South America through its own distribution network**, and is building a sterile-injectables business for US hospitals.", "**Good:** operating margins of 32–35% in every quarter for three years (35% again in Q2 FY27, with revenue +18%), about ₹1,500cr of cash and no bank loans. **Watch:** return on capital has fallen every year from 68% to 24% as cash piles up and money goes into US plants, management gives no formal company guidance, and other auditors, mostly overseas, audit subsidiaries carrying over 90% of its revenue.", "**Verdict:** The steadiest margins in the sector, and since 9 Oct 2026 a price that fits (about {need:Caplin Point Labs|15}% needed against my ~16%), with about 80% of five years' profit arriving as cash; returns are falling and receivables rising, and on 17 Nov 2026 the US FDA graded its US injectables plant ‘OAI’, which puts new US approvals on hold until it is cleared; a warning letter would make it follow."],
         tagline: "A Latin American generic-medicine distributor and maker, with a fast-growing US sterile-injectables arm (Caplin Steriles).",
         revenue: '₹2,187cr (FY26, consolidated)',
         products: [
@@ -413,7 +413,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Granules India',
-        inShort: ["**Makes high-volume medicines such as paracetamol and metformin all the way from chemical to finished tablet**, and is now the fourth-largest US supplier of controlled drugs such as ADHD medicines.", "**Good:** returns of 15–19% for a decade, 22% growth and a margin that rose from 20% to 23%; strong Q1 cash cut net debt to about ₹101cr. **Bad:** an FDA Warning Letter at its main Gagillapur plant is holding back nine approved US launches, the peptide arm lost ₹12.4cr in Q1, and promoter warrants added about 10% to the share count.", "**Verdict: wait.** The business is sound, but the upside waits on one FDA re-inspection that nobody can schedule."],
+        inShort: ["**Makes high-volume medicines such as paracetamol and metformin all the way from chemical to finished tablet**, and is now the fourth-largest US supplier of controlled drugs such as ADHD medicines.", "**Good:** returns of 15–19% for a decade, 22% growth and a margin that rose from 20% to 23%; strong Q1 cash cut net debt to about ₹101cr. **Bad:** an FDA Warning Letter at its main Gagillapur plant is holding back nine approved US launches, the peptide arm lost ₹12.4cr in Q1, and promoter warrants added about 10% to the share count.", "**Verdict:** The business is sound, but the upside waits on one FDA re-inspection that nobody can schedule."],
         tagline: "A vertically integrated maker of high-volume generic drugs, from starting chemicals to tablets, selling mainly in the US and Europe.",
         revenue: '₹5,366cr (FY26, consolidated)',
         products: [
@@ -442,7 +442,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Rubicon Research',
-        inShort: ["**Develops hard-to-copy US generic medicines**, such as slow-release tablets and nasal sprays, and sells them almost entirely in the US.", "**Good:** 88% of its approvals are launched, revenue grew 52% in Q1 FY27 and margin guidance was raised to 23%. **Watch:** it is 99% American with five customers buying about 72% of its output, it has turned only 31% of five years' profit into cash, its private-equity promoter sold 8.4% in August, and it leans on outside contract makers until its own plants open in 2027.", "**Verdict: follow.** The best research engine on the list; since mid-October 2026 the price just fits the ~30% a year I expect, so I want Q2's growth and cash flow to confirm it before owning."],
+        inShort: ["**Develops hard-to-copy US generic medicines**, such as slow-release tablets and nasal sprays, and sells them almost entirely in the US.", "**Good:** 88% of its approvals are launched, revenue grew 52% in Q1 FY27 and margin guidance was raised to 23%. **Watch:** it is 99% American with five customers buying about 72% of its output, it has turned only 31% of five years' profit into cash, its private-equity promoter sold 8.4% in August, and it leans on outside contract makers until its own plants open in 2027.", "**Verdict:** The best research engine on the list; since mid-October 2026 the price just fits the ~30% a year I expect, so I want Q2's growth and cash flow to confirm it before owning."],
         tagline: "A research-led maker of specialty and complex generic medicines for the US, now adding plants in India and New Jersey and a small Indian brand business.",
         revenue: '₹1,754cr (FY26, consolidated)',
         products: [
@@ -469,7 +469,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Natco Pharma',
-        inShort: ["**Makes its money by challenging drug patents in the US** and selling the first generic while competition is limited, plus cancer brands in India, fast-growing businesses in Brazil and Canada, and 49% of South Africa's Adcock Ingram.", "**Good:** about ₹1,400cr of net cash after the July Adcock payment (company count; ₹3,964cr at March on Screener) and a Brazil business up 180%. **Bad:** the Revlimid window has closed, Q1 FY27 revenue fell 45%, and it is raising ₹1,279cr in a rights issue for acquisitions it will not name.", "**Verdict: wait.** Profits come in windows; wait for the next one and for how the new money is spent."],
+        inShort: ["**Makes its money by challenging drug patents in the US** and selling the first generic while competition is limited, plus cancer brands in India, fast-growing businesses in Brazil and Canada, and 49% of South Africa's Adcock Ingram.", "**Good:** about ₹1,400cr of net cash after the July Adcock payment (company count; ₹3,964cr at March on Screener) and a Brazil business up 180%. **Bad:** the Revlimid window has closed, Q1 FY27 revenue fell 45%, and it is raising ₹1,279cr in a rights issue for acquisitions it will not name.", "**Verdict:** Profits come in windows; wait for the next one and for how the new money is spent."],
         tagline: "A patent-challenge specialist in cancer and complex generics, diversifying into Brazil, Canada, India and South Africa.",
         revenue: '₹4,078cr (FY26, consolidated)',
         products: [
@@ -497,7 +497,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Strides Pharma',
-        inShort: ["**Makes niche generic medicines (soft gels, liquids, slow-release tablets, controlled drugs)** for the US, Europe, Australia and Africa, including from its own US plant.", "**Good:** return on capital recovered to about 18% after a decade that included losses, the margin has held near 18–20%, and sales outside the US grew 17% in Q1. **Bad:** US sales were flat at about $68m a quarter until Q2 FY27 ($73m) and the $375m US target slipped past FY28, the US drug agency refused a larger controlled-drug quota, net debt is still about ₹1,500cr, and promoters have pledged 27.3% of their 27.9% holding.", "**Verdict: wait.** Wait for the DEA quota decision and for debt to come down."],
+        inShort: ["**Makes niche generic medicines (soft gels, liquids, slow-release tablets, controlled drugs)** for the US, Europe, Australia and Africa, including from its own US plant.", "**Good:** return on capital recovered to about 18% after a decade that included losses, the margin has held near 18–20%, and sales outside the US grew 17% in Q1. **Bad:** US sales were flat at about $68m a quarter until Q2 FY27 ($73m) and the $375m US target slipped past FY28, the US drug agency refused a larger controlled-drug quota, net debt is still about ₹1,500cr, and promoters have pledged 27.3% of their 27.9% holding.", "**Verdict:** Wait for the DEA quota decision and for debt to come down."],
         tagline: "A maker of niche generic formats for regulated markets, with a US plant, an African brands business and institutional supply for aid-funded programmes.",
         revenue: '₹4,859cr (FY26, consolidated)',
         products: [
@@ -524,7 +524,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Sai Parenterals',
-        inShort: ["**A small Indian injectables and tablet maker that bought Noumed**, the Australian company behind the own-label medicines that big pharmacy chains sell under their store names.", "**Good:** a 7.5-year exclusive AUD 202m (about ₹1,300cr) supply contract with EBOS and its own Australian plant due in 2027. **Bad:** return on capital is 5%, the margin is below its 17% guide, free cash flow was −₹184cr in FY26, and ₹102cr of IPO money is being moved into stakes in two private companies.", "**Verdict: pass.** The Australian moat is real, but the returns, the margin and the use of IPO money all need to improve first."],
+        inShort: ["**A small Indian injectables and tablet maker that bought Noumed**, the Australian company behind the own-label medicines that big pharmacy chains sell under their store names.", "**Good:** a 7.5-year exclusive AUD 202m (about ₹1,300cr) supply contract with EBOS and its own Australian plant due in 2027. **Bad:** return on capital is 5%, the margin is below its 17% guide, free cash flow was −₹184cr in FY26, and ₹102cr of IPO money is being moved into stakes in two private companies.", "**Verdict:** The Australian moat is real, but the returns, the margin and the use of IPO money all need to improve first."],
         tagline: "An Indian formulations maker that, through Noumed, supplies own-label medicines to Australian and New Zealand pharmacy chains.",
         revenue: '₹381cr (FY26, consolidated)',
         products: [
@@ -548,7 +548,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Wockhardt',
-        inShort: ["**An Indian drug maker that has invented a new antibiotic, Zaynich**, for hospital infections that resist existing drugs; it is now approved in the US and India. Underneath sits a UK and Irish generics business and a fast-growing insulin copy (biosimilar) business in emerging markets.", "**Good:** real science, margins up from about 5% to 19% in three years, and biosimilars growing 27%. **Bad:** the investment case rests on one drug in a market where hospitals ration new antibiotics, Screener shows ₹1,983cr of net debt, ₹1,707cr of research is capitalised on the balance sheet, about 23% of promoter shares are pledged, and up to ₹3,000cr of new equity is approved.", "**Verdict: wait.** The price already assumes Zaynich succeeds; I want to see first-year US prescriptions."],
+        inShort: ["**An Indian drug maker that has invented a new antibiotic, Zaynich**, for hospital infections that resist existing drugs; it is now approved in the US and India. Underneath sits a UK and Irish generics business and a fast-growing insulin copy (biosimilar) business in emerging markets.", "**Good:** real science, margins up from about 5% to 19% in three years, and biosimilars growing 27%. **Bad:** the investment case rests on one drug in a market where hospitals ration new antibiotics, Screener shows ₹1,983cr of net debt, ₹1,707cr of research is capitalised on the balance sheet, about 23% of promoter shares are pledged, and up to ₹3,000cr of new equity is approved.", "**Verdict:** The price already assumes Zaynich succeeds; I want to see first-year US prescriptions."],
         tagline: "A research-led drug maker with a new US-approved antibiotic (Zaynich), a diabetes biosimilar business and established generics in the UK, Ireland and India.",
         revenue: '₹3,373cr (FY26, consolidated)',
         products: [
@@ -580,7 +580,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Sakar Healthcare',
-        inShort: ["**Makes cancer drugs for other drug companies** at an EU-approved plant at Bavla in Gujarat, using 21 cancer-drug ingredients it makes itself, plus an older non-cancer business at Changodar.", "**Good:** the plant is built (management says it can support ₹800–1,000cr of sales with no more capex, against ₹272cr today) and the margin is 29%. **Bad:** growth depends on partners winning tenders and on slow foreign approvals, so sales arrive in lumps.", "**Verdict: wait.** The capacity is real and Q2 FY27 revenue jumped to ₹87cr after three flat quarters at ₹70–73cr; I want one more such quarter and cancer-drug exports ramping up before moving it back to follow."],
+        inShort: ["**Makes cancer drugs for other drug companies** at an EU-approved plant at Bavla in Gujarat, using 21 cancer-drug ingredients it makes itself, plus an older non-cancer business at Changodar.", "**Good:** the plant is built (management says it can support ₹800–1,000cr of sales with no more capex, against ₹272cr today) and the margin is 29%. **Bad:** growth depends on partners winning tenders and on slow foreign approvals, so sales arrive in lumps.", "**Verdict:** The capacity is real and Q2 FY27 revenue jumped to ₹87cr after three flat quarters at ₹70–73cr; I want one more such quarter and cancer-drug exports ramping up before looking again."],
         tagline: "A contract maker of cancer (cytotoxic) medicines and their active ingredients for Indian and global drug companies, with a legacy non-cancer generics business.",
         revenue: '₹251cr (FY26, consolidated)',
         products: [
@@ -611,7 +611,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Gufic Biosciences',
-        inShort: ["**Makes freeze-dried (lyophilised) injections**, plus botulinum toxin, fertility drugs and contract manufacturing for more than 20 Indian companies, including semaglutide for Hetero.", "**Good:** hard-to-make products and a new Indore plant filling up (18% to about 35% used), with the margin back to 18%. **Bad:** European approval for Indore has been pending since a December 2025 audit, profit is slow to turn into cash (₹45cr of operating cash in FY26), and debt is about ₹400cr.", "**Verdict: wait.** Real barriers, but the price is well ahead of delivery; wait for the EU approval."],
+        inShort: ["**Makes freeze-dried (lyophilised) injections**, plus botulinum toxin, fertility drugs and contract manufacturing for more than 20 Indian companies, including semaglutide for Hetero.", "**Good:** hard-to-make products and a new Indore plant filling up (18% to about 35% used), with the margin back to 18%. **Bad:** European approval for Indore has been pending since a December 2025 audit, profit is slow to turn into cash (₹45cr of operating cash in FY26), and debt is about ₹400cr.", "**Verdict:** Real barriers, but the price is well ahead of delivery; wait for the EU approval."],
         tagline: "A specialist maker of freeze-dried and complex injectables, with its own hospital, fertility and aesthetics brands and a growing contract-manufacturing business.",
         revenue: '₹940cr (FY26, standalone)',
         products: [
@@ -639,7 +639,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Beta Drugs',
-        inShort: ["**An Indian cancer-drug maker** moving from making medicines for others to selling its own brands and exporting, which in April 2026 bought a controlling stake in an IVF (fertility) drug company, Nivian.", "**Good:** own brands grow 20% at a 35–36% margin, and existing plants can support ₹700–800cr of sales. **Bad:** the standalone cancer business's margin fell from 18% to 9% over the year, export tenders slipped, and the 23–24% margin guide counts interest income (19.7% without it).", "**Verdict: pass.** FY26 guidance was missed, Q1 exports fell 47%, the EU audit keeps slipping, and its rating agency is waiting for information."],
+        inShort: ["**An Indian cancer-drug maker** moving from making medicines for others to selling its own brands and exporting, which in April 2026 bought a controlling stake in an IVF (fertility) drug company, Nivian.", "**Good:** own brands grow 20% at a 35–36% margin, and existing plants can support ₹700–800cr of sales. **Bad:** the standalone cancer business's margin fell from 18% to 9% over the year, export tenders slipped, and the 23–24% margin guide counts interest income (19.7% without it).", "**Verdict:** FY26 guidance was missed, Q1 exports fell 47%, the EU audit keeps slipping, and its rating agency is waiting for information."],
         tagline: "A cancer-drug maker with its own brands, contract manufacturing, ingredients, exports to about 30 countries, and new skincare and fertility businesses.",
         revenue: '₹385cr (FY26, consolidated)',
         products: [
@@ -670,7 +670,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Fredun Pharma',
-        inShort: ["**A contract tablet maker that has built consumer brands on top**: pet care (food, treats, diagnostics and an online store), low-cost generic medicines for small-town pharmacies, and skincare, nutrition and mobility aids.", "**Good:** fast growth (Q1 FY27 sales up 90%) with margins edging up to about 14%. **Bad:** 2,100 products from 43 outsourced sites, cash flow below zero over five years, a headline clinic business dropped without explanation, and it sells to promoter-group companies while its MD is also its CFO.", "**Verdict: pass.** Too spread out, and profit is not turning into cash."],
+        inShort: ["**A contract tablet maker that has built consumer brands on top**: pet care (food, treats, diagnostics and an online store), low-cost generic medicines for small-town pharmacies, and skincare, nutrition and mobility aids.", "**Good:** fast growth (Q1 FY27 sales up 90%) with margins edging up to about 14%. **Bad:** 2,100 products from 43 outsourced sites, cash flow below zero over five years, a headline clinic business dropped without explanation, and it sells to promoter-group companies while its MD is also its CFO.", "**Verdict:** Too spread out, and profit is not turning into cash."],
         tagline: "A Mumbai-based contract manufacturer and exporter of generic medicines that is building pet-care, pharmacy-generics and other consumer health brands.",
         revenue: '₹635cr (FY26, standalone)',
         products: [
@@ -698,7 +698,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Orchid Pharma',
-        inShort: ["**Makes cephalosporin antibiotic ingredients** (a big family of antibiotics) for other drug makers, including sterile ones at one of only three plants in the world approved by the US FDA for them. It also owns a new antibiotic combination, Exblifep, and merged with its promoter's Dhanuka Laboratories.", "**Good:** a scarce plant approval and a ₹750cr project to make its own 7-ACA, the key intermediate for these antibiotics. **Bad:** the margin collapsed to 4% in FY26 as prices fell, management has stopped giving guidance, the 7-ACA plant is about two years late, CARE cut its rating to BBB+, it buys ₹245cr of goods from a related party, and its consolidated accounts are qualified every year.", "**Verdict: avoid.** Profit is too small to value it on; everything rests on a plant that is not yet running."],
+        inShort: ["**Makes cephalosporin antibiotic ingredients** (a big family of antibiotics) for other drug makers, including sterile ones at one of only three plants in the world approved by the US FDA for them. It also owns a new antibiotic combination, Exblifep, and merged with its promoter's Dhanuka Laboratories.", "**Good:** a scarce plant approval and a ₹750cr project to make its own 7-ACA, the key intermediate for these antibiotics. **Bad:** the margin collapsed to 4% in FY26 as prices fell, management has stopped giving guidance, the 7-ACA plant is about two years late, CARE cut its rating to BBB+, it buys ₹245cr of goods from a related party, and its consolidated accounts are qualified every year.", "**Verdict:** Profit is too small to value it on; everything rests on a plant that is not yet running."],
         tagline: "A cephalosporin antibiotic ingredient maker building its own raw-material plant and selling a new patented antibiotic combination through partners.",
         revenue: '₹1,233cr (FY26, consolidated, restated after the Dhanuka merger)',
         products: [
@@ -733,7 +733,7 @@ const profiles: BusinessProfile[] = [
         "inShort": [
             "**An Amritsar maker of generic injectables, tablets and cancer drugs** that sells mainly through distributors and partners into Latin America, the Middle East, Africa and Asia, about half of it exported directly, and is now building biosimilar and hormone plants.",
             "**Good:** sales up 36% to ₹503cr in FY26 and 46% in Q1 FY27, a 24–25% margin, EU and PIC/S-approved lines, and dozens of new country registrations a year. **Bad:** customers took **203 days** to pay in FY26, so only ₹17cr of the ₹118cr operating profit became cash; five family members are executive directors, a small local firm audits it while KPMG keeps being promised, it dealt with a firm co-owned by the promoter and a key distributor's associate, and it stopped cooperating with rating agencies for years until May 2026.",
-            "**Verdict: pass.** The growth is real, but customers take 203 days to pay, FY26 operating cash was only ₹17cr, ICRA rated it 'not cooperating' until May 2026 and the promised KPMG audit has not happened, at about 43 times earnings."
+            "**Verdict:** The growth is real, but customers take 203 days to pay, FY26 operating cash was only ₹17cr, ICRA rated it 'not cooperating' until May 2026 and the promised KPMG audit has not happened, at about 43 times earnings."
         ],
         "tagline": "A family-run Indian generic-medicine maker, founded in 1983, with injectable, oncology, cephalosporin and oral-solid plants in Amritsar and Himachal Pradesh, selling mostly in emerging markets.",
         "revenue": "₹503cr (FY26, consolidated)",

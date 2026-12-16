@@ -3,6 +3,7 @@
  *  - every verdict names a company in that sector, and every company in the sector has a verdict;
  *  - every company is named in the closing;
  *  - bold markers are balanced;
+ *  - no company card's verdict line carries an own / follow / wait / pass / avoid label (removed 16 Dec 2026);
  *  - every live figure placeholder ({pe:Company|x} etc.) names a company in that note's
  *    valuation inputs, with a known field.
  * Company list: the database when DATABASE_URL is set, else lib/corporate-actions/companies.json
@@ -65,6 +66,10 @@ async function companiesBySector(): Promise<Map<string, string[]>> {
             const missing = vn.filter(n => !keys(n).some(k => closing.includes(k)));
             if (unmatched.length) out.push(`  ${note.title}: verdict for a company not in this sector: ${unmatched.join(', ')}`);
             if (missing.length) out.push(`  ${note.title}: not named in the closing: ${missing.join(', ')}`);
+            for (const p of note.businesses?.profiles || []) {
+                const v = (p.inShort || []).find(x => /Verdict:/i.test(x));
+                if (v && /Verdict:\s*(own|follow|wait|pass|avoid)\b[^*]{0,40}\*\*/i.test(v)) out.push(`  ${note.title}: ${p.company}: verdict line carries an own / follow / wait / pass / avoid label`);
+            }
             const inputs = (note.valuation?.inputs || {}) as Record<string, unknown>;
             for (const s of strings(note)) {
                 if ((s.match(/\*\*/g) || []).length % 2) out.push(`  ${note.title}: unbalanced bold: ${s.slice(0, 70)}`);

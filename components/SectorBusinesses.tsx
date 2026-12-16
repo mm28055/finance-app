@@ -112,14 +112,6 @@ function Label({ children }: { children: React.ReactNode }) {
 
 // ── The card's short version: description, good/bad/watch and the verdict ────
 
-const CALL_STYLE: Record<string, { chip: string; box: string }> = {
-    own: { chip: 'bg-emerald-600 text-white', box: 'bg-emerald-50 border-emerald-200' },
-    follow: { chip: 'bg-[#4A7AAF] text-white', box: 'bg-[#F3F7FC] border-[#DCE8F6]' },
-    wait: { chip: 'bg-amber-500 text-white', box: 'bg-amber-50 border-amber-200' },
-    pass: { chip: 'bg-gray-400 text-white', box: 'bg-gray-50 border-gray-200' },
-    avoid: { chip: 'bg-rose-500 text-white', box: 'bg-rose-50 border-rose-200' },
-};
-
 const SIDE_STYLE: Record<string, { head: string }> = {
     Good: { head: 'text-emerald-700' },
     Bad: { head: 'text-rose-600' },
@@ -129,7 +121,6 @@ const SIDE_STYLE: Record<string, { head: string }> = {
 interface ShortVersion {
     description?: string;
     sides: { label: string; points: string[] }[];
-    call?: string;
     reason?: string;
 }
 
@@ -167,9 +158,9 @@ function parseInShort(items: string[]): ShortVersion | null {
     const sidesAt = items.findIndex(x => /\*\*(Good|Bad|Watch):\*\*/.test(x));
     if (verdictAt < 0 || sidesAt < 0) return null;
 
-    const v = items[verdictAt].match(/^\s*\*\*Verdict:\s*(own|follow|wait|pass|avoid)\b([^*]*)\*\*\s*([\s\S]*)$/i);
+    const v = items[verdictAt].match(/^\s*\*\*Verdict:([^*]*)\*\*\s*([\s\S]*)$/i);
     if (!v) return null;
-    let reason = `${v[2].replace(/^[\s.,;:]+/, '')} ${v[3].replace(/^[\s.,;:]+/, '')}`.trim();
+    let reason = `${v[1].replace(/^[\s.,;:]+/, '')} ${v[2].replace(/^[\s.,;:]+/, '')}`.trim();
     reason = reason.charAt(0).toUpperCase() + reason.slice(1);
 
     const sides: ShortVersion['sides'] = [];
@@ -182,15 +173,14 @@ function parseInShort(items: string[]): ShortVersion | null {
         if (points.length) sides.push({ label: parts[i], points });
     }
     const description = items.find((_, i) => i !== verdictAt && i !== sidesAt);
-    return { description, sides, call: v[1].toLowerCase(), reason };
+    return { description, sides, reason };
 }
 
 function ShortVersionBlock({ sv }: { sv: ShortVersion }) {
-    const style = CALL_STYLE[sv.call ?? ''] ?? CALL_STYLE.pass;
     return (
         <div className="mt-2.5 space-y-2">
-            <div className={`rounded-md border px-3 py-2 flex flex-wrap sm:flex-nowrap items-start gap-2.5 ${style.box}`}>
-                <span className={`text-[11px] font-bold uppercase tracking-wide rounded px-2 py-0.5 flex-shrink-0 ${style.chip}`}>{sv.call}</span>
+            <div className="rounded-md border px-3 py-2 flex flex-wrap sm:flex-nowrap items-start gap-2.5 bg-[#F3F7FC] border-[#DCE8F6]">
+                <span className="text-[11px] font-bold uppercase tracking-wide rounded px-2 py-0.5 flex-shrink-0 bg-[#4A7AAF] text-white">Verdict</span>
                 <p className="text-[12.5px] text-gray-700 leading-relaxed"><RichText text={sv.reason ?? ''} /></p>
             </div>
             {sv.sides.length > 0 && (

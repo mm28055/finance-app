@@ -4,7 +4,7 @@ import { Search } from 'lucide-react';
 import { dueRank, formatTarget, type Checkpoint } from '@/lib/checkpoints/types';
 import { STATUS_STYLE } from './checkpoint-status';
 
-export type ScoreRow = Checkpoint & { call?: string; inPortfolio?: boolean };
+export type ScoreRow = Checkpoint & { inPortfolio?: boolean };
 
 // Hit rate counts "partly" as half. Corrections (already settled before we started watching) are
 // not predictions and are left out.
@@ -17,10 +17,6 @@ function hitRate(all: ScoreRow[]) {
     return { met, partly, missed, judged, rate: judged ? Math.round(((met + partly / 2) / judged) * 100) : null };
 }
 
-const CALL_TONE: Record<string, string> = {
-    own: 'bg-emerald-50 text-emerald-700', follow: 'bg-[#EAF2FB] text-[#4A7AAF]', wait: 'bg-gray-100 text-gray-600',
-    pass: 'bg-gray-100 text-gray-400', avoid: 'bg-rose-50 text-rose-500',
-};
 const quarterOf = (c: Checkpoint) => c.due.replace(/^H1 /, 'Q2 ').replace(/^H2 /, 'Q4 ');
 
 function Row({ c }: { c: ScoreRow }) {
@@ -33,7 +29,6 @@ function Row({ c }: { c: ScoreRow }) {
             <div className="flex-1 min-w-0">
                 <p className="text-gray-700">
                     <span className="font-semibold text-gray-800">{c.company}</span>
-                    {c.call && <span className={`ml-1.5 px-1.5 rounded text-[10px] font-semibold ${CALL_TONE[c.call] || ''}`}>{c.call}</span>}
                     {' '}· {c.text}
                 </p>
                 <p className="text-[10px] text-gray-400 mt-0.5">
@@ -51,7 +46,7 @@ function Row({ c }: { c: ScoreRow }) {
     );
 }
 
-// The scorecard with filters: whose expectations (portfolio, own and follow, a single call), which
+// The scorecard with filters: whose expectations (all, or the portfolio's), which
 // sector, which state, and a company search. The hit rate and each quarter's tally follow the filter.
 export function ScorecardBoard({ rows }: { rows: ScoreRow[] }) {
     const [who, setWho] = React.useState('any');
@@ -62,7 +57,7 @@ export function ScorecardBoard({ rows }: { rows: ScoreRow[] }) {
 
     const sectors = React.useMemo(() => [...new Set(rows.map(r => r.sector))].sort(), [rows]);
     const shown = rows.filter(c =>
-        (who === 'any' || (who === 'portfolio' ? c.inPortfolio : who === 'ownfollow' ? c.call === 'own' || c.call === 'follow' : c.call === who)) &&
+        (who === 'any' || !!c.inPortfolio) &&
         (sector === 'any' || c.sector === sector) &&
         (state === 'any' || (state === 'pending' ? c.status === 'pending' : c.status !== 'pending')) &&
         (kind === 'any' || (kind === 'project' ? !!c.project : !c.project)) &&
@@ -85,8 +80,6 @@ export function ScorecardBoard({ rows }: { rows: ScoreRow[] }) {
                 <select className={select} value={who} onChange={e => setWho(e.target.value)}>
                     <option value="any">All companies</option>
                     <option value="portfolio">My portfolio</option>
-                    <option value="ownfollow">Own and follow</option>
-                    {['own', 'follow', 'wait', 'pass', 'avoid'].map(c => <option key={c} value={c}>{c[0].toUpperCase() + c.slice(1)}</option>)}
                 </select>
                 <select className={select} value={sector} onChange={e => setSector(e.target.value)}>
                     <option value="any">All sectors</option>
