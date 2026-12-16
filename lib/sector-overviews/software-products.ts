@@ -778,7 +778,7 @@ export const softwareProducts: SectorOverview = {
         {
             company: 'Network People Services', rank: 13, stance: 'SCALEUP', segment: BANK,
             what: "NPST, a Mumbai-based supplier of UPI switches, mobile-banking apps and fraud-detection software to Indian banks, now expanding in the Middle East; Tata Mutual Fund put in ₹300cr in 2025.",
-            view: "**Promises running well ahead of cash.** It targets 60–70% growth for three years and has ₹300cr of new capital. But Q1 revenue was ₹56cr against a need of about ₹85–90cr a quarter, the margin target fell from about 37% to 30%, receivables tripled, operating cash was −₹45cr in FY26, and the growth and margin guidance changed within a quarter. The price needs about {need:Network People Services|31}% a year against my ~20%.",
+            view: "**Promises running well ahead of cash.** It targets 60–70% growth for three years and has ₹300cr of new capital. But Q1 revenue was ₹56cr against a need of about ₹85–90cr a quarter, the margin target fell from about 37% to 30%, receivables tripled, operating cash was −₹45cr in FY26, and the growth and margin guidance changed within a quarter. The price needs about {need:Network People Services|31}% a year against my ~20%. On 9 Dec 2026 it won a ₹109cr, five-year order (extendable by five more) from Sahakar Sarathi to build and run a central payment switch for cooperative banks, about 46% of a year's sales but spread over five years; it helps the growth story, not yet the cash.",
             watch: 'Two quarters of ₹75cr+ revenue with positive operating cash; debtor days falling from 195; how the ₹300cr is used.',
         },
         {

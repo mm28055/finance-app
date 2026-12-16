@@ -747,8 +747,8 @@ export const softwareServices: SectorOverview = {
         {
             company: 'Happiest Minds', rank: 8, stance: 'SCALEUP', segment: SERV,
             what: "A Bengaluru digital-engineering firm (IPO 2020) serving banks, healthcare and education clients, now merging into ITC Infotech at 25 ITC Infotech shares for every 81 Happiest Minds shares.",
-            view: "**A merger arbitrage, not a business call.** The swap is worth about ₹405 a share on the valuers' figures, about ₹6,170cr for the company against a market value of {mcap:Happiest Minds|₹4,700cr}, but public holders get unlisted paper until about FY28, the founder takes cash at ₹390–400, and there is no open offer. As a standalone business it was drifting: 6.7% constant-currency growth against a 12.5% guide and licence deals slipping. The price needs about {need:Happiest Minds|13}% a year against my ~11%.",
-            watch: 'Competition-regulator and shareholder approvals; ITC Infotech disclosing its client and group-company revenue; the listing timetable.',
+            view: "**A merger arbitrage, not a business call.** The swap is worth about ₹405 a share on the valuers' figures, about ₹6,170cr for the company against a market value of {mcap:Happiest Minds|₹4,700cr}, but public holders get unlisted paper until about FY28, the founder takes cash at ₹390–400, and there is no open offer. As a standalone business it was drifting: 6.7% constant-currency growth against a 12.5% guide and licence deals slipping. The price needs about {need:Happiest Minds|13}% a year against my ~11%. On 14 Dec 2026 the founder's trust sold the first 11% to ITC Infotech under the August share-purchase agreement, so ITC Infotech is now an 11% holder and the deal is under way.",
+            watch: 'The rest of the founder’s sale to ITC Infotech and the merger’s shareholder and tribunal approvals; ITC Infotech disclosing its client and group-company revenue; the listing timetable.',
         },
         {
             company: 'Latent View Analytic', rank: 9, stance: 'PRICED', segment: DATA,
