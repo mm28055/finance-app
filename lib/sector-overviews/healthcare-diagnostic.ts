@@ -219,7 +219,7 @@ export const healthcareDiagnostic: SectorOverview = {
             { key: 'cash', label: 'Cash and governance', description: 'Whether profit turns into cash, and how owners and managers behave.' },
         ],
         rows: [
-            { company: 'Dr Lal PathLabs', trend: 'widening', trendNote: 'Q1 revenue +19% at a 31% margin, patients +8.2%; CARE upgrade to AA+; 2–3 points of growth from the CGHS revision.',
+            { company: 'Dr Lal PathLabs', trend: 'widening', trendNote: 'Q2 revenue +19.6% (fastest in five years) at a 32% margin, patients +9%; FY27 guide raised to high teens; 2–3 points of growth from the CGHS revision, for one more quarter.',
                 grades: { scale: { grade: 'A', note: 'Largest listed pathology chain' }, sticky: { grade: 'B', note: '75% walk-in and home patients' }, price: { grade: 'B', note: 'Revenue per patient +10%, no list rise' }, capital: { grade: 'A', note: 'Suppliers place most machines' }, cash: { grade: 'A', note: 'Net cash about ₹1,700cr (company, June)' } } },
             { company: 'Metropolis Health.', trend: 'widening', trendNote: 'Beat revenue, margin and volume guides in Q1 without a price rise; CRISIL outlook positive; Core Diagnostics still weak.',
                 grades: { scale: { grade: 'A', note: '209 labs, 5,003 centres' }, sticky: { grade: 'B', note: '2,200+ specialty tests for specialists' }, price: { grade: 'B', note: 'Revenue per test +5%, no hike' }, capital: { grade: 'A', note: 'Capex about ₹65cr a year' }, cash: { grade: 'B', note: 'Goodwill and brands 51% of assets' } } },
@@ -454,7 +454,7 @@ export const healthcareDiagnostic: SectorOverview = {
                     badgeColumn: 3,
                     columns: ['Company', 'Guidance now', 'Capex', 'Track record'],
                     rows: [
-                        ['Dr Lal PathLabs', 'Revenue +13–15% (leaning mid-teens); margin 27–28%', '₹140–150cr (from ₹100–120cr)', '**Beat**: +19% and 31%; price rise deferred'],
+                        ['Dr Lal PathLabs', 'Revenue ‘high teens’ (raised on 4 Nov 2026 from 13–15%); margin slightly above FY26', '₹140–150cr (from ₹100–120cr)', '**Beat**: H1 +19.4% at 31.6%; guide raised; price rise still deferred'],
                         ['Vijaya Diagnostic Centre', 'Revenue ‘high double digit’; margin above 40%', '₹190–195cr (from ₹140–150cr)', '**Beat**: +23% and 42.7%; 1–1.5% price rise dropped'],
                         ['Metropolis Health.', 'Revenue +14–15%; margin +100–150bp', 'About ₹65cr', '**Beat**: +17% and +210bp; guide held. **Q2 FY27:** H1 +16.2% and Q2 margin +180bp, both above guide; similar pace expected in H2'],
                         ['Thyrocare Technologies', 'Revenue mid- to high-teens; margin flat', 'About ₹40cr', '**Beat** (Q2 call): revenue +25%; record franchisee additions; ₹45cr one-off Nueclear write-down'],
@@ -532,8 +532,8 @@ export const healthcareDiagnostic: SectorOverview = {
         {
             company: 'Dr Lal PathLabs', rank: 1, stance: 'PRICED', segment: PATH,
             what: "India's largest listed pathology chain, with 312 labs and 7,727 patient centres; about 75% of revenue comes from walk-in and home-collection patients, mostly in North India.",
-            view: "**The best business here, at a price that knows it.** Q1 revenue rose 19% at a 31% margin with no list-price rise for three years, net cash is about ₹1,700cr by its own June count (₹1,134cr on Screener at March) and CARE upgraded it to AA+. But 2–3 points of growth come from the one-off CGHS rate revision, management will reinvest margin above 27–28%, and cash is going into small overseas ventures (Ghana, Uzbekistan, Dubai). The price needs about {need:Dr Lal PathLabs|26}% a year against my ~16%.",
-            watch: 'Growth after the CGHS boost fades in Q3–Q4 FY27; the deferred price rise after H1; the size and price of any acquisition.',
+            view: "**The best business here, at a price that knows it.** Q1 revenue rose 19% at a 31% margin with no list-price rise for three years, net cash is about ₹1,700cr by its own June count (₹1,134cr on Screener at March) and CARE upgraded it to AA+. But 2–3 points of growth come from the one-off CGHS rate revision, management will reinvest margin above 27–28%, and cash is going into small overseas ventures (Ghana, Uzbekistan, Dubai). The price needs about {need:Dr Lal PathLabs|26}% a year against my ~16%. On the Q2 call (4 Nov 2026) revenue rose 19.6% to ₹874cr at a 32.1% margin (company), patients rose 9% and net cash reached ₹1,746cr; management raised the FY27 revenue guide to ‘high teens’ (from 13–15%) and expects a margin slightly above last year's. It spent ₹168cr for 70% of S N GeneLab, a Surat genomics lab with about ₹60cr of revenue and ₹15cr of operating profit, and bought out Centrapath. The CGHS boost lasts about one more quarter, and there is still no list-price rise. It stays follow: the business is beating its plan, but the price already assumes more.",
+            watch: 'Growth after the CGHS boost fades in Q4 FY27; whether it takes the long-deferred list-price rise; S N GeneLab earning its price; the size and price of the next acquisition, including one in the South.',
         },
         {
             company: 'Metropolis Health.', rank: 2, stance: 'PRICED', segment: PATH,
