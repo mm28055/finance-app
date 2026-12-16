@@ -33,21 +33,30 @@ last commit of every push except the run's final one with ` [hold]`, so the site
 5. The news pass (below).
 6. The results pass (below).
 
+**Only edit what the site shows (owner, 16 Dec 2026).** The sector page shows only the charts and the company cards
+(since 12 Nov 2026), so leave each note's main-page text alone: the standfirst, the numbered sections, the `verdicts`
+view/watch, the closing and the sources. Make every change in the company's Tab 2 card (`<note>-businesses.ts`: its
+facts, Good/Bad and `**Verdict:**` line), and in the shared records (checkpoints, projects, capacity, management).
+Data still counts: change `myGrowth` or a valuation input in the note file when the evidence moves it, since the card's
+price check reads it. Wherever a step below says "the company's section", "view", "note" or "sector sections", read
+"the company's card".
+
 For each entry, by its `subject`/`why`:
 
 - **Checkpoint met / partly / missed: <id>** (settled automatically from filed results): the expectation, its
   actual figure and what the note said follows (`ifMet` / `ifMissed`) are in the entry. Weigh it in the company's
-  view and verdict, add one dated sentence to the company's section, and write one line on the checkpoint's `outcome`
+  verdict, add one dated sentence to the company's card if it matters, and write one line on the checkpoint's `outcome`
   in `lib/checkpoints/checkpoints.json` (e.g. "No change to the view", "The case to buy is stronger: debt halved").
-- **Renamed: <new name>**: in the company's sector note (both tabs), refer to it as "<new name> (formerly <old
+- **Renamed: <new name>**: in the company's card, refer to it as "<new name> (formerly <old
   name>)" the first time and by the new name after that. Keep the stored name as the key everywhere it is used as a
   key (verdict `company`, profile `company`, valuation inputs, chart keys, live placeholders) — only prose changes.
 - **New results call: <quarter>**: an incremental update of that one company, not a rewrite. Read the new call's
   transcript (NSE/BSE filing, or the company's Screener "Concalls" list), its results filing and presentation; take
   figures from Screener. Update only what is new: guidance and whether the last guidance was met, margins, order book,
   capex, debt, management changes, surprises. The latest call wins; older statements only as dated history. Update
-  the verdict view/watch, the Tab 2 card's facts, the section-6 growth and guidance rows for that company, its
-  `myGrowth` if the evidence clearly moves it, and the verdict line if warranted (consistently everywhere). Bump nothing else.
+  the Tab 2 card's facts and Good/Bad, its `myGrowth` if the evidence clearly moves it, and the verdict line if
+  warranted. Bump nothing else. When a company's newer results call is in, an open item for its older quarter is
+  superseded: mark it handled ("Superseded by the <quarter> call") and do only the newer one.
 - **New AGM / special call**: add any new guidance, targets or plans to the company's section (dated).
 - **Call drift: …** (old entries only; the check was retired on 16 Dec 2026): mark handled with `"handled": "Calls removed"`, nothing else.
 - **Shareholding** (promoter holding fell 5+ points, or pledges jumped 20+ points): find out why from NSE filings
@@ -114,8 +123,7 @@ large order against sales, a fund-raise or dilution, a CEO/CFO/MD exit, a rating
 promoter selling or pledging, a regulatory or legal outcome — first search the note and its `-businesses.ts` card for
 the company and correct whatever the filing has made wrong or out of date (an order total, "plans to list" once listed,
 "expected by Q3" once it has happened, a watch item it settles, a pending checkpoint it settles). Then, only if it
-matters to the investment case, mention it once in the company's view/verdict and once in the card where it naturally
-belongs. Watch items are a forward-looking list: rewrite them (drop what is settled, add what is still to watch);
+matters to the investment case, mention it once in the card where it naturally belongs. Watch items are a forward-looking list: rewrite them (drop what is settled, add what is still to watch);
 never tack a news sentence onto the end of one, and never paste the same news into every section. Change the verdict
 only if clearly warranted. Ignore routine items (small promoter trades, routine appointments). No needs-attention
 entry is needed for these; list them in the log.
@@ -131,8 +139,7 @@ note and do not touch the verdict; just count them in the log. Only for a very i
 official order, circular or notification before relying on it (news can be early or wrong; a draft is not a final
 rule), correct what it makes out of date, mention it once where it belongs, add or settle a checkpoint if it creates
 a testable expectation (e.g. "final commission caps notified by Q4 FY27"), and reconsider the verdict, changing it only
-if clearly warranted. Such an event that hits several companies of one sector also belongs once in that note's
-sector sections. A price move whose reason is a company filing is already covered by the filings pass. Ignore
+if clearly warranted. A price move whose reason is a company filing is already covered by the filings pass. Ignore
 entries with `"dot": false` (no clear reason found). List what you did in the log.
 
 **Results pass.** `lib/results/results.json` (the evening job writes it) holds each quarter's figures read the night

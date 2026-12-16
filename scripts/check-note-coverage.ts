@@ -96,6 +96,12 @@ async function main() {
         if (list.some(e => e.company === c.company && e.subject === c.subject)) continue;
         list.push({ company: c.company, sector: c.sector, subject: c.subject, why: c.why, addedOn: today });
         added++;
+        // A newer results call replaces an older one still waiting: only the latest is worked in.
+        const q = c.subject.match(/^New results call: (Q[1-4] FY\d{2})$/)?.[1];
+        if (q) for (const e of list) {
+            const old = e.subject.match(/^New results call: (Q[1-4] FY\d{2})$/)?.[1];
+            if (e.company === c.company && !e.handled && old && qRank(old) < qRank(q)) e.handled = `Superseded by the ${q} call`;
+        }
     }
     if (added) fs.writeFileSync(FILE, JSON.stringify(list, null, 2) + '\n');
     console.log(`${added} new entries written to needs-attention.json`);
