@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-15T12:02:33.806Z",
+  "updated": "2026-12-16T07:23:48.556Z",
   "movesDate": "2026-12-15",
   "items": [
+    {
+      "id": "2026-12-16|Bajaj Healthcare|holder",
+      "company": "Bajaj Healthcare",
+      "sector": "Pharma API",
+      "date": "2026-12-16",
+      "kind": "holder",
+      "tone": "good",
+      "headline": "Vijay Kedia acquires a 3% stake in Bajaj Healthcare as shares jump 11%",
+      "summary": "Ace investor Vijay Kedia picked up a 3% stake in Bajaj Healthcare. Following the acquisition, the company's stock surged 11%. Reported by the press; the exchange disclosure was not yet on record.",
+      "reason": "news",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOG80UTVsaUc2SVNXX0lxNTV0VkhnZ0EtbTV1dnpNSE91VFkwVGtTYjAwRTYxWFRFMVozYzlxN0hjVXVNS1BSN1ZGcXhHNGJ5VUpOamphTWd3VnhkbTctS180Tk1hRkxhM19oWlBET3UteFJEZlNSN3BiRUpDYTctUVBSWVFieFBzclcwdk5INnBIYUw5dG1kb1BuWThOYnhhLWFyWDBvRWJMMTVkd1RaYzhlZzNiRFBtNlJxeHN3R1h6czY3MEE0ZUxZSGFBbW5nMDBRQTh4dFZjSVlRdlZCX3lJZDg1SlVRbU9MVTZQMNIB6AFBVV95cUxOZ0pjb0c4akpLMzBzVG9BVXAwM2VVcXBpMlF4aVlhbUVhZjlIdVAxVXNySVZtalAxaUtTdEN1UlpPLTMzOElrb2pZaFgtcGpSSVlSUDVEcnROWVVDM0pOMGxmUVhJZnBvUTNPUnUtY2JhVEw0cDhFYWpCemNjeDlLS2ZrcjhiZHRycEI1Q3NxbTlCQkNmbV9hWU5FTl9ySEIwU3dlN3EtYVVZNXZmcmNrZXNJeWpGOUV0OTlUMjQ2SGladTRZNzlSOF9PekdYTzVUb0JHR2ZuQVBCUm13eWtCMm5MN3VoMXBo?oc=5",
+      "source": "The Economic Times",
+      "dot": true
+    },
+    {
+      "id": "2026-12-16|Sterlite Technologies|policy|chinese-copper-cable-duty",
+      "company": "Sterlite Technologies",
+      "sector": "Cables",
+      "date": "2026-12-16",
+      "kind": "policy",
+      "tone": "good",
+      "headline": "Finance Ministry imposed a five-year anti-dumping duty of $86 per kilometre on Chinese structured copper data cables.",
+      "summary": "Copper telecom and data cables account for roughly 18% of its sales. The duty protects its domestic structured cabling products against underpriced Chinese imports.",
+      "reason": "policy",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQOW00a2haQm1MUGRGWUdhaXR2MURaaHFxZ3VjQ3FkM2Fla0pBQWZDdFlERFJQdVB1X21HWS1GYjlraTBkRjUwTEg5UHpueXo5aXpNb281MENDNGFnakZNa1RqX2pFTUtNQjZXUXYyM25yRGtVQVl4NFgyY3NmcDV1Mm9JdFdIRnFqODRvY2JFazdPRVZ6LXlMZGIzQXl2eGxFYWdGXzZJUUtxRkdRTURyM1p5dnppYWdVUXV2RXNSd0tLLXIwOGVoVEU4eDlyS1R4MFoxanFIaTNkajFyaDRVUldpNG96enNMZWYzU2ZnMDBmUFlrcmJkRGNWaFItVkp0N1HSAfsBQVVfeXFMTk1NMzhGY1MwNUVWVnoyV21pbWdrRV9wWXZsZlRGcEFrM1pWYVNCUjk5U1NROE9rWWxVNC1sMExIc2dBaWRUQ1VHMUJvTWt3ekIyc1gwdmdKM3RDX19Cclp2ZkxvZzBmbUVNOWxCNXBJWmV2WWJDWXNWQktmYW5pRVdCQVFpUUhxdUlwbS16R0JDeV92VlQwVXpOTEt6N1ZoVlg2VXFSdG1zRUJkTUNPT3dJeFkyQWNMa280NHl0RHQ0ck5yXzNtOS0yTWsySDlTRUhlQWtSNUZibTlheXoxQVNqRXVXLWE2eUtReElyeGRDTlZQdURoblpsVTg?oc=5",
+      "source": "The Economic Times",
+      "dot": true
+    },
     {
       "id": "2026-12-15|Apex Frozen Foods|move",
       "company": "Apex Frozen Foods",
