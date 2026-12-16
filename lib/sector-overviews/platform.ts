@@ -679,7 +679,7 @@ export const platformCos: SectorOverview = {
         {
             company: 'Matrimony.com', rank: 3, stance: 'HARVEST', segment: LISTINGS,
             what: "Runs BharatMatrimony and 15-plus community matchmaking sites, low-priced Jodii (being renamed after a court order) and Love.com, plus small wedding-services ventures.",
-            view: "**Cash machine, slow grower.** Q1 profit rose 127.5% as promised and it is paid up front, with ₹342cr of cash, a buyback and a 30% payout. But billing grew only 7.8%, paid subscriptions have fallen three years, the Jodii brand was lost in court and a second CFO left, after a qualified governance certificate. The price needs about {need:Matrimony.com|16}% a year against my ~10%.",
+            view: "**Cash machine, slow grower.** Q1 profit rose 127.5% as promised and it is paid up front, with ₹342cr of cash, a buyback and a 30% payout. But billing grew only 7.8%, paid subscriptions have fallen three years, the Jodii brand was lost in court and a second CFO left, after a qualified governance certificate. The price needs about {need:Matrimony.com|16}% a year against my ~10%. **16 Dec 2026:** Q2 delivered both promises, revenue +17.4% and profit +162.5% (checkpoints met), but one strong quarter does not change a ~10% grower; it stays follow.",
             watch: 'Double-digit billing growth in Q2 as guided; sign-ups after the Jodii rebrand; a permanent CFO.',
         },
         {

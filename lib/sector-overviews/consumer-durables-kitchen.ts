@@ -567,7 +567,7 @@ export const consumerDurablesKitchen: SectorOverview = {
         {
             company: 'TTK Prestige', rank: 2, stance: 'PRICED', segment: COOK,
             what: "TTK Prestige: India's leading pressure-cooker and cookware brand (cookers and cookware 48% of FY26 sales), plus gas stoves, induction cooktops and small appliances (47%) bought from contract makers; the value brand Judge; 709 own-brand stores.",
-            view: "**The strongest brand and balance sheet, with a windfall quarter to digest.** Sales grew 34% in Q1 FY27, only about 3 points from price, on the gas-shortage induction rush; the margin after strategy spending was 11.5% (standalone, company). It has over ₹870cr of cash, but pays a ₹14.2cr logo fee to a promoter firm and props up a loss-making UK unit. The price needs about {need:TTK Prestige|20}% a year against my ~14%.",
+            view: "**The strongest brand and balance sheet, with a windfall quarter to digest.** Sales grew 34% in Q1 FY27, only about 3 points from price, on the gas-shortage induction rush; the margin after strategy spending was 11.5% (standalone, company). It has over ₹870cr of cash, but pays a ₹14.2cr logo fee to a promoter firm and props up a loss-making UK unit. The price needs about {need:TTK Prestige|20}% a year against my ~14%. **16 Dec 2026:** Q2 revenue still grew 21% after the price rises (checkpoint met), but the price still needs more than I expect, so it stays follow.",
             watch: 'Festive-quarter growth staying in double digits after the price rises; the margin after strategy costs moving towards 13%; any new UK write-down.',
         },
         {

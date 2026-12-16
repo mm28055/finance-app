@@ -677,7 +677,7 @@ export const pharmaApi: SectorOverview = {
         {
             company: 'Aarti Drugs', rank: 3, stance: 'CYCLICAL', segment: VOLUME,
             what: "High-volume APIs (antibiotics, antiprotozoals, metformin, anti-inflammatories, antifungals), specialty chemicals and a formulations arm, now making its own methylamines for metformin.",
-            view: "**The cheapest here and the most complete integration among the volume makers.** Its methylamine plant reached 65% use and gross margin rose to 39.3%, but Q1 growth was price (+16–17%), not volume (+3.5%), FY26 profit carried a 7.6% tax rate and about ₹159cr of tax is in dispute. The price needs about {need:Aarti Drugs|13–14}% a year against my ~12%.",
+            view: "**The cheapest here and the most complete integration among the volume makers.** Its methylamine plant reached 65% use and gross margin rose to 39.3%, but Q1 growth was price (+16–17%), not volume (+3.5%), FY26 profit carried a 7.6% tax rate and about ₹159cr of tax is in dispute. The price needs about {need:Aarti Drugs|13–14}% a year against my ~12%. **16 Dec 2026:** the Q2 operating margin was 16.3%, above the 14% management called ‘quite doable’ (checkpoint met); it stays follow until volume, not price, drives growth.",
             watch: 'Volume growth back above 10% as prices ease; methylamines supplying 80–90% of its needs by December; the tax appeals and the salicylic-acid plant.',
         },
         {
