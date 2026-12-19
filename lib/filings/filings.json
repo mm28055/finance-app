@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T19:24:54.098Z",
+ "updated": "2026-12-19T18:51:16.526Z",
  "from": "2026-09-01",
- "to": "2026-12-18",
+ "to": "2026-12-19",
  "companiesBySector": {
   "Solar PV Cells EPC": 12,
   "Auto Related": 48,
@@ -54,6 +54,114 @@
   "Tyres": 3
  },
  "filings": [
+  {
+   "company": "Alembic Pharma",
+   "sector": "Pharma",
+   "date": "2026-12-19",
+   "category": "Regulatory approval",
+   "tone": "good",
+   "headline": "USFDA final nod for generic Trintellix (US$1,395m market), may get 180-day exclusivity",
+   "summary": "Alembic has received USFDA final approval for its generic Vortioxetine Hydrobromide Tablets (5, 10, 15 and 20mg), equivalent to Takeda's Trintellix, which IQVIA puts at a US$1,395 million market for the 12 months to September 2026. Alembic was one of the first filers with a paragraph IV certification, so it may be eligible for 180 days of shared generic exclusivity. A first-to-file launch in a market of this size could add meaningfully to yearly sales of about ₹8,477cr. The approval takes Alembic's tally to 249 ANDA approvals (232 final, 17 tentative).",
+   "url": "https://nsearchives.nseindia.in/corporate/APLLTD_19122026194604_APL_SE_Intimation_USFDA_Vortioxetine_Hydrobromide_Tablets-19-12-2026.pdf",
+   "impact": "high",
+   "impactWhy": "USFDA final approval with potential 180-day exclusivity for a $1.4B market drug."
+  },
+  {
+   "company": "Akums Drugs",
+   "sector": "Pharma CDMO",
+   "date": "2026-12-19",
+   "category": "Operations",
+   "tone": "good",
+   "headline": "New Baddi OSD plant starts with 100 cr units/yr, rising to 700 cr by Q2 FY28",
+   "summary": "Wholly-owned subsidiary Pure & Cure Healthcare began commercial production of oral solid dosages at a new unit in Baddi, HP, on December 19, 2026. Its initial capacity is 100 crore units a year, to be raised to 700 crore units by the end of Q2 FY2027-28. The start adds to the CDMO's manufacturing capacity alongside Pure & Cure's six existing sites. The filing does not give the investment or the revenue potential.",
+   "url": "https://nsearchives.nseindia.in/corporate/NSEAKUMS10_19122026181404_AKUMSSEINTIMATION.pdf",
+   "impact": "normal",
+   "impactWhy": "Commercial production start is an incremental addition to existing manufacturing sites."
+  },
+  {
+   "company": "Vedanta Power",
+   "sector": "Utilities",
+   "date": "2026-12-19",
+   "category": "Governance",
+   "tone": "watch",
+   "headline": "Postal ballot seeks approval for material related-party deals with Vedanta group entities",
+   "summary": "Vedanta Power is asking shareholders to approve material related-party transactions with certain 'Identified Related Parties' as an ordinary resolution under Regulation 23(4). E-voting runs from December 20, 2026 to January 18, 2027. The deal limits are set out in the explanatory statement, which is cut off here, so their size against yearly sales of about ₹10,303cr cannot be judged; large group dealings are a governance point to watch.",
+   "url": "https://nsearchives.nseindia.in/corporate/VedantaPower_19122026180356_VPLPostalBallotNotice19122026finalsigned.pdf",
+   "impact": "normal",
+   "impactWhy": "Routine postal ballot shareholder approval for material related-party transactions."
+  },
+  {
+   "company": "Railtel Corporation of India",
+   "sector": "Software",
+   "date": "2026-12-19",
+   "category": "Order win",
+   "tone": "good",
+   "headline": "RailTel wins ₹316cr DC/DR order from Department of Posts",
+   "summary": "RailTel received a Letter of Acceptance from the Financial Services Division, Department of Posts, for an estimated ₹316.12cr including tax. The work covers lift-and-shift of the existing data centre and disaster recovery setup, new IT infrastructure and DC-DR services, to be executed by 31-Mar-2032. The order is about 6.8% of yearly sales of ₹4,621cr, though revenue will be spread over roughly five years.",
+   "url": "https://nsearchives.nseindia.in/corporate/RAILTEL_19122026173042_Railtel_Order_Book_Company_Rep_191226.pdf",
+   "impact": "normal",
+   "impactWhy": "Order value is under 10% of annual sales and spread across years."
+  },
+  {
+   "company": "Zen Technologies",
+   "sector": "Aerospace defence",
+   "date": "2026-12-19",
+   "category": "Acquisition",
+   "tone": "info",
+   "headline": "Zen to invest about ₹70cr to take control of five defence-tech startups",
+   "summary": "The board approved controlling stakes in five companies for about ₹70.3cr in cash, about 8.3% of yearly sales and 0.4% of market value. The largest is up to ₹55.7cr for about 53% of Dashagriv, a high-altitude platform (HAPS) maker with FY26 turnover of ₹5.38 lakhs and negative net worth, paid in three tranches tied to milestones. The others are ₹13.77cr for 51% of Traana, stake increases taking associates Bhairav to 51% (₹0.50cr) and Aituring to 52.92% (₹0.33cr), and 99.9% of Zen AI at face value; all five become subsidiaries and none are related-party deals.",
+   "url": "https://nsearchives.nseindia.in/corporate/ZENTEC_19122026131552_Draft_Outcome_of_Board_Meeting_19-12-2026_F.pdf",
+   "impact": "normal",
+   "impactWhy": "Total acquisition spend of ₹70cr is small relative to market cap."
+  },
+  {
+   "company": "Websol Energy System Ltd",
+   "sector": "Solar PV Cells EPC",
+   "date": "2026-12-19",
+   "category": "Credit rating",
+   "tone": "good",
+   "headline": "Bank loan rating upgraded to IND A-/Stable/IND A2+ from Crisil BBB+ on ₹400cr limits",
+   "summary": "India Ratings rated Websol's ₹400cr bank facilities IND A-/Stable/IND A2+, against the previous Crisil BBB+/Stable, a one-notch upgrade. The agency cites nil debt at end-1HFY27, EBITDA margins of 34.6% in 1HFY27 (40.8% in FY26) and interest cover of 31.9x. It also flags ₹1,800cr of planned capex (750MW TOPCon conversion and a 2.0GW greenfield plant), of which ₹1,190–1,290cr is to be debt-funded with financial closure still pending, and it expects margins to compress as new industry capacity comes on.",
+   "url": "https://nsearchives.nseindia.in/corporate/WEBELSOLAR_19122026114904_Reg_30_Credit_Rating.pdf",
+   "impact": "high",
+   "impactWhy": "Credit rating upgraded to IND A- from BBB+ on ₹400cr limits."
+  },
+  {
+   "company": "Interarch Building",
+   "sector": "Construction",
+   "date": "2026-12-19",
+   "category": "Legal",
+   "tone": "watch",
+   "headline": "Income-tax show cause notice proposes ₹24.2cr addition to undisclosed income",
+   "summary": "Following the Income Tax Department's search under Section 132, the company received a show cause notice proposing a ₹24.20cr addition to undisclosed income for the block period April 2019 to October 2025. The Department alleges project-site expenditure was kept off the books, and estimated it at 34.6% of ₹69.93cr in SAP records based on three job cards. The addition is about 1.2% of yearly sales and is not a final demand; the company says it will contest it and expects no added tax liability, but the search-linked allegation of unrecorded spending is a governance concern.",
+   "url": "https://nsearchives.nseindia.in/corporate/INTERARCH1983_19122026110544_IncomeTaxSCN19122026.pdf",
+   "impact": "normal",
+   "impactWhy": "Show cause notice proposing ₹24.2cr addition is financially immaterial."
+  },
+  {
+   "company": "HFCL",
+   "sector": "Cables",
+   "date": "2026-12-19",
+   "category": "Credit rating",
+   "tone": "good",
+   "headline": "CARE puts HFCL's A/A1 ratings on watch positive on ₹4,076cr bank lines after demerger",
+   "summary": "CARE Ratings has placed HFCL's ratings on Rating Watch with Positive Implications. This covers CARE A on ₹1,525.95cr of long-term bank facilities, previously with a Positive outlook, and CARE A1 on ₹2,550cr of short-term facilities. The grades are unchanged. CARE says the proposed demerger of the EPC business into HFCL Connectivity Systems should give a more focused business and a stronger financial profile, which signals a possible upgrade once the demerger is done.",
+   "url": "https://nsearchives.nseindia.in/corporate/AHMED_19122026093654_HFCL_STX_Intimation_Credit_Rating__19122026.pdf",
+   "impact": "normal",
+   "impactWhy": "Rating put on watch positive, not an actual upgrade."
+  },
+  {
+   "company": "Gland Pharma",
+   "sector": "Pharma CDMO",
+   "date": "2026-12-19",
+   "category": "Regulatory",
+   "tone": "good",
+   "headline": "USFDA closes Dundigal plant inspection with EIR, classified VAI",
+   "summary": "Gland Pharma received an Establishment Inspection Report from the USFDA for its Dundigal formulation facility in Hyderabad. The report closes the unannounced cGMP inspection held October 12–23, 2026 and classifies the plant 'Voluntary Action Indicated' (VAI). A VAI closure means the USFDA plans no enforcement action, which lowers regulatory risk to US supplies from this key facility.",
+   "url": "https://nsearchives.nseindia.in/corporate/GLAND_19122026075017_USFDA_Dundigal_EIR_19122026.pdf",
+   "impact": "normal",
+   "impactWhy": "Routine EIR receipt with VAI classification without any prior warning letter."
+  },
   {
    "company": "Ashoka Buildcon",
    "sector": "Construction",
