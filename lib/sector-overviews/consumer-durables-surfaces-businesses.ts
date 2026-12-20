@@ -321,7 +321,7 @@ const profiles: BusinessProfile[] = [
         competitors: [{ name: 'Century Plyboards', note: 'Overtook Greenpanel as the largest domestic MDF seller by volume for two quarters, backed by a strong plywood brand.' }, { name: 'Action Tesa', note: 'Large unlisted MDF and particle-board maker adding a southern line.' }, { name: 'Greenply Industries', note: 'Efficient Vadodara MDF plant at 17% margins, building a second line.' }, { name: 'Rushil Decor and imports', note: 'Smaller rival; BIS rules since February 2025 keep most imports out.' }],
         position: "**India's largest MDF maker by capacity**, but no longer the largest seller in India by volume.",
         money: "Screener shows **net debt of ₹173cr**; the company reports ₹141cr in June 2026 (gross debt ₹317cr against about ₹176cr of cash), down from ₹233cr a year earlier. About ₹316cr of loans are in euros and unhedged, which cost ₹49cr in FY26 as the rupee fell. Capex is only maintenance. CARE rates it A+/Stable (outlook raised from Negative in August 2026). The income-tax department searched its offices, plants and the promoter's home in February–March 2026, and it paid ₹4.8cr of wrongly claimed GST credit after a July 2025 search. It paid a dividend despite the FY26 loss. Promoters hold **53.3%**, little changed from 53.1% in September 2023.",
-        watch: ["Plant use above 65% with margins above 12%.", "MDF exports restarting.", "The outcome of the income-tax search."],
+        watch: ["Plant use above 65% with margins back above 12% (6.7% in Q2 FY27).", "MDF exports restarting.", "The outcome of the income-tax search."],
         charts: consumerDurablesCharts['Greenpanel Inds.'],
     },
     {

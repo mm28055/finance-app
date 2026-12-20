@@ -299,7 +299,7 @@ const profiles: BusinessProfile[] = [
         competitors: [{ name: 'Wakefit', note: 'Online-born rival with about 10% of the organised market, its own stores and aggressive prices.' }, { name: 'Other branded and online mattress brands', note: 'Compete for the same shoppers moving from unbranded to branded mattresses, often online.' }, { name: 'Unorganised foam and mattress makers', note: 'About 85% of the market; many could not get chemicals in the 2026 shortage.' }],
         position: "**India's largest mattress and foam maker**, with close to 20% of the organised mattress market (management) and about 40% of Australian flexible foam.",
         money: "Screener shows **₹284cr of net debt**; India Ratings puts gross debt at ₹714cr against ₹170cr of cash, net debt at 1.9 times operating profit and ₹437cr due in FY27 (IND AA). Borrowings fell from ₹1,462cr to ₹908cr in FY26 (Screener, including leases) as investments were sold to repay debt, and management expects Indian debt (about ₹300cr) cleared within a year. FY26 free cash flow was ₹368cr, and capex is funded internally. It paid its first dividend (₹1) for FY26. Promoters hold **65.4%**, little changed.",
-        watch: ['Indian mattress volume back near 10% in the festive quarters.', 'Margin inside the 11–12% band.', 'The Furlenco IPO decision.'],
+        watch: ['Indian mattress volume back near 10% in the festive quarters.', 'Margin back inside the guided 11–12% band (7.9% in Q2 FY27, 10.6% in Q1).', 'The Furlenco IPO decision.'],
         charts: consumerDurablesCharts['Sheela Foam'],
     },
     {
