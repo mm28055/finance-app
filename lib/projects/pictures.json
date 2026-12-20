@@ -26831,13 +26831,13 @@
   {
    "company": "Oriana Power",
    "fingerprint": "877e02a9db49e417",
-   "checkedOn": "2026-10-23",
+   "checkedOn": "2026-12-20",
    "money": {
     "heading": "Projects (built in its own project companies and sold on to recycle capital)",
     "items": [
      {
       "name": "Solar plants built to sell to Actis",
-      "sub": "1 GWp deal; about 400 MWp a year of sales after FY27; recycles capital and cuts ₹1,385cr of off-balance-sheet guarantees",
+      "sub": "1 GWp deal; about 400 MWp a year of sales after FY27; recycles capital and meant to cut off-balance-sheet guarantees (₹1,385cr; about ₹1,640cr at Sep 2026)",
       "right": "value not given",
       "status": "started",
       "projectId": "oriana-power-actis"
@@ -26867,11 +26867,11 @@
     },
     {
      "when": "H1 FY27",
-     "tone": "next",
+     "tone": "done",
      "milestones": [
       "oriana-power-actis-m1"
      ],
-     "sub": "No sale reported in the exchange filings seen, though H1 has ended"
+     "sub": "Two project companies of 110 MWp sold to Actis at a ₹501cr enterprise value; the rest of the 238 MWp still to come (H1 call, 1 Dec 2026)"
     },
     {
      "when": "H2 FY27",
@@ -26896,7 +26896,7 @@
    "notes": [
     "EPC and develop-to-sell: 835+ MWp delivered, 700+ MWp of solar under construction and 1,000+ MWh of batteries being built; about 4,800 acres of land"
    ],
-   "source": "Analyst and investor meet on Q4 FY26 results (10 Jun 2026, NSE transcript) and sector note"
+   "source": "Analyst and investor meet on Q4 FY26 results (10 Jun 2026, NSE transcript) and sector note; H1 FY27 investor call (1 Dec 2026)"
   },
   {
    "company": "Orient Bell",
