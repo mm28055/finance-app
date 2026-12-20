@@ -173,7 +173,7 @@ const profiles: BusinessProfile[] = [
         ],
         position: "**Market leader in Indian naval cooling, with about 64% share** and a retrofit win rate close to 100%; eight projects are under way.",
         money: "Net cash of about ₹21cr on Screener (₹58cr cash against ₹37cr debt), helped by a ₹95cr IPO on the SME platform in FY26 that also paid off costly loans. No major capex is planned for two years. CARE upgraded it to BBB-/Stable in September 2026. Cash is tied up for about 370 days (down from 570), with receivables around 250 days. Promoters hold **44.6%**. At a market value of about {mcap:Shree Refrigrations|₹1,446cr} and a P/E of about {pe:Shree Refrigrations|67}, the price needs about {need:Shree Refrigrations|28}% a year against my ~20%, which is **{Label:Shree Refrigrations|Stretched}**.",
-        watch: ["Working capital falling further below 370 days.", "A steadier first half in FY27.", "Spares and service rising back toward 15% of sales."],
+        watch: ["Working capital falling further below 370 days.", "The margin back inside the guided 20–24%: H1 FY27 revenue rose 86%, but the margin was only 14%.", "Spares and service rising back toward 15% of sales."],
         charts: industrialsHeavyCharts['Shree Refrigrations'],
     },
     {
