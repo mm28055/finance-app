@@ -79,7 +79,7 @@ const profiles: BusinessProfile[] = [
         ],
         position: "**India's largest helmet maker, with about 25% of the market** (CARE), selling about 8 million helmets and boxes a year; with Steelbird and Vega it dominates the organised market.",
         money: "Net cash of about **₹77cr** (Screener); borrowings are only ₹8cr, and CARE withdrew its rating in April at the company's request after bank lines were closed. The ₹160cr plant is paid for from its own cash (₹48cr of capex in FY26, ₹7.5cr in Q1 FY27, ₹31cr planned for FY28). The November 2025 listing was entirely a sale by existing shareholders, so the company raised no money. Operating cash was ₹86cr in FY26 and free cash ₹40cr, but stock days rose from 62 to 107 in two years. No pledges disclosed. Promoters hold **61.75%**, unchanged since listing.",
-        watch: ["Q2 FY27 margin of 14–15%, and 18–20% by Q4.", "Facility V, Decathlon and Italy all starting in October.", "Stock days coming back below 100."],
+        watch: ["The margin reaching the guided 18–20% by Q4 FY27; Q2 managed only 12.6% against the 14–15% guided.", "Facility V, Decathlon and Italy all starting in October.", "Stock days coming back below 100."],
         charts: autoRelatedCharts['Studds Accessories'],
     },
     {
