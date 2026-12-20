@@ -657,8 +657,8 @@ const profiles: BusinessProfile[] = [
         "moat": "Location and approvals. Towers are huge and costly to move, so plants near wind sites in Karnataka and Kutch save freight, and each turbine maker must approve the plant. There is little else. Customers own the design and often the steel, and they can split orders among fabricators.",
         "salesDrivers": [
             "**Wind installations in India**, especially in Karnataka, Gujarat and Andhra Pradesh, and turbine makers' outsourcing of towers.",
-            "**Order book**: ₹360cr at March 2026 plus ₹134cr won in September 2026, against FY26 revenue of ₹143cr.",
-            "**Capacity**: 612 towers a year after Kutch, against 210 made in FY26 (48% use).",
+            "**Order book**: ₹395cr confirmed for 320 towers at 13 October 2026, plus ₹44cr of letters of intent for 44 towers, to be made by Q1 FY28. H1 FY27 revenue was ₹154cr, more than all of FY26, as output rose to 107 towers and integrated-supply orders reached about 64% of revenue; the operating margin fell to 23.4% but EBITDA per tower doubled to ₹32.8 lakh. Management guides FY27 revenue of ₹450–500cr and profit of ₹55–60cr, with 300+ towers this year and about 500 next (H1 call, 9 Nov 2026).",
+            "**Capacity**: 612 towers a year (420 at Koppal, now fully booked, and 190 at Kutch), against 210 made in FY26 (48% use). Kutch was still in trial runs in November, waiting for certification and approval by turbine makers (Envision, Senvion, Suzlon, Inox, Sany) expected around December 2026.",
             "**Scope**: more integrated-supply orders raise revenue per tower five- or six-fold but cut the margin. Management asks to be judged on EBITDA per tower.",
             "**Seasonality**: about 70% of sales come in the second half."
         ],
