@@ -23001,6 +23001,19 @@
    "text": "Q2 total income of about ₹24cr",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
+   "status": "met",
+   "actual": "₹26.6cr total income in Q2 FY27 (company, 30 Nov 2026 meet)",
+   "resolvedOn": "2026-12-20",
+   "resolvedBy": "review",
+   "outcome": "No change to the view: growth is on track, but the governance findings still decide the case."
+  },
+  {
+   "id": "tac-security-tac-infosec-q3fy27-1",
+   "company": "TAC Security (Tac Infosec)",
+   "sector": "Software",
+   "text": "Q3 total income of about ₹29cr (management: about 10% above Q2's ₹26.6cr)",
+   "due": "Q3 FY27",
+   "createdOn": "2026-12-20",
    "status": "pending"
   },
   {
@@ -25464,6 +25477,16 @@
    "text": "₹700cr programme complete, 18–24 months from Aug 2026",
    "due": "Q2 FY29",
    "createdOn": "2026-09-29",
+   "status": "pending",
+   "project": "pricol-five-plants"
+  },
+  {
+   "id": "pricol-five-plants-m2",
+   "company": "Pricol",
+   "sector": "Auto Related",
+   "text": "Hosur, the largest new plant, in production (19 Nov 2026 call: Q1 FY28, optimised by Q2 FY28)",
+   "due": "Q1 FY28",
+   "createdOn": "2026-12-20",
    "status": "pending",
    "project": "pricol-five-plants"
   },
