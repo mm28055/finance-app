@@ -17575,19 +17575,20 @@
     },
     {
      "name": "Sukaran Singh Saluja",
-     "role": "Chief Executive Officer – India and Nepal",
+     "role": "Chief Executive Officer – India and Nepal (resigned; leaves 28 Feb 2027)",
      "since": "Senior management (serving through FY26)",
      "family": false,
      "bio": "Named as senior management, heading the India and Nepal business. The annual report does not give his earlier background."
     }
    ],
-   "changes": "Rohit Singh became Group CEO in May 2025. Company Secretary Gulshan Goyal was replaced by Kishore Kathri in Jul 2025. CFO Prashant Goenka also became Chief Risk Officer in Apr 2026. No KMP changes announced since the annual report.",
+   "changes": "Sukaran Singh Saluja, CEO – India and Nepal, resigned on 16 Dec 2026 and leaves on 28 Feb 2027; the company says a successor has been identified. Dr Suresh Sankar was named Chief Medical Officer.",
    "sources": [
     "https://nsearchives.nseindia.com/annual_reports/AR_29830_NEPHROPLUS_2025_2026_A_11141433_16072026181803.pdf",
     "https://nsearchives.nseindia.com/corporate/NEPHROCARE1_03042026120459_Disclosure_under_Reg_30_Appt_of_CRO_Prashant_Goenka_signed.pdf",
-    "https://www.nephroplus.com/team"
+    "https://www.nephroplus.com/team",
+    "https://nsearchives.nseindia.in/corporate/NEPHROCARE1_16122026205433_Reg30_ChangesinSMP_signed.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-20"
   },
   {
    "company": "Syngene International",
@@ -18060,7 +18061,7 @@
     },
     {
      "name": "Viren Prasad Shetty",
-     "role": "Executive Vice-Chairman",
+     "role": "Non-Executive Director (Executive Vice-Chairman until 18 Dec 2026)",
      "since": "With the company since 2004; Executive Vice-Chairman since April 2022",
      "family": true,
      "relation": "Son of the Chairman; brother of Dr Anesh Shetty and Dr Varun Shetty",
@@ -18082,15 +18083,16 @@
      "bio": "A chartered accountant with close to 20 years at the Unilever and Wipro groups before joining Narayana. Her roles there covered business partnering, audit and risk, ethics, controllership, planning and analysis, shared services and supply-chain finance. She joined Narayana as Group CFO in December 2021 and was named Most Innovative CFO at the Business Leadership Awards 2022."
     }
    ],
-   "changes": "No KMP changes since the FY26 annual report. In FY26 the Group Chief Marketing Officer (Ashish Bajaj) and the CIO left; Jagadeesh R joined as Group Chief Digital Officer & CIO in October 2025. R. Venkatesh is Group COO.",
+   "changes": "Viren Shetty resigned as Whole-time Director and Executive Vice-Chairman on 18 Dec 2026 'to pursue emerging opportunities outside the company'; he stays on the board as a non-executive director from 19 Dec, subject to shareholder approval. He holds about 5.0%.",
    "sources": [
     "https://nsearchives.nseindia.com/annual_reports/AR_29975_NH_2025_2026_A_9187134_24072026000959.pdf",
     "https://nsearchives.nseindia.com/corporate/xbrl/SHP_1692005_14072026010312_WEB.xml",
     "https://nsearchives.nseindia.com/corporate/Narayana_22052026221700_NHLSEOutcomeBM22052026.pdf",
     "https://theorg.com/org/narayana-hrudayalaya-ltd/org-chart/sandhya-j",
-    "https://www.healthcareexecutive.in/blog/narayana-health-h"
+    "https://www.healthcareexecutive.in/blog/narayana-health-h",
+    "https://nsearchives.nseindia.in/corporate/Narayana_18122026195438_SE_Disclosure_under_Regualtion_30-_Dec_18_2026__1_.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-20"
   },
   {
    "company": "Global Health (Medanta)",
@@ -18460,7 +18462,7 @@
     },
     {
      "name": "Amit Saraf",
-     "role": "President (business development; interim CFO duties)",
+     "role": "President (business development)",
      "since": "1 October 1998",
      "family": false,
      "relation": "Not related to the directors, per the IPO prospectus",
@@ -18477,14 +18479,21 @@
     },
     {
      "name": "Sandeep Joshi",
-     "role": "VP – Finance & Accounts, Company Secretary & Compliance Officer (interim CFO duties)",
+     "role": "VP – Finance & Accounts, Company Secretary & Compliance Officer",
      "since": "Company Secretary; a key managerial person listed in the FY26 annual report",
      "family": false,
      "stake": "Not disclosed",
      "bio": "Company secretary and head of finance and accounts. After the CFO resigned, the company said he and President Amit Saraf would jointly oversee the CFO's responsibilities until a new CFO is appointed. The annual report gives no further background on him."
+    },
+    {
+     "name": "Navin Agarwal",
+     "role": "Chief Financial Officer",
+     "since": "18 Dec 2026",
+     "family": false,
+     "bio": "Over 29 years' experience at Welspun, Mahindra & Mahindra and the Aditya Birla Group (appointment filing)."
     }
    ],
-   "changes": "CFO Tarun Jaitly resigned on 29 June 2026 (effective 15 July 2026) for an outside opportunity; no new CFO had been named by 29 Sep 2026. Arun Saraf was reappointed Chairman & MD at the 27 Aug 2026 AGM for March 2027 to February 2030.",
+   "changes": "Navin Agarwal appointed CFO on 18 Dec 2026, ending the interim arrangement. CFO Tarun Jaitly resigned on 29 June 2026 (effective 15 July 2026) for an outside opportunity; no new CFO had been named by 29 Sep 2026. Arun Saraf was reappointed Chairman & MD at the 27 Aug 2026 AGM for March 2027 to February 2030.",
    "sources": [
     "https://nsearchives.nseindia.com/annual_reports/AR_30149_JUNIPER_2025_2026_A_16669012_03082026171259.pdf",
     "https://nsearchives.nseindia.com/corporate/9930371292_29062026160258_ResignationCL-signed.pdf",
@@ -18492,9 +18501,10 @@
     "https://w3assets.angelone.in/wp-content/uploads/pdfs/Juniper-Hotels.pdf",
     "https://juniperhotels.com/leadership-varun-saraf/",
     "https://juniperhotels.com/leadership-amit-saraf/",
-    "https://nsearchives.nseindia.com/corporate/9930371292_28082026180907_JHLVotingResultsAndScrutinizersReportsigned.pdf"
+    "https://nsearchives.nseindia.com/corporate/9930371292_28082026180907_JHLVotingResultsAndScrutinizersReportsigned.pdf",
+    "https://nsearchives.nseindia.in/corporate/9930371292_18122026110427_Outcome.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-20"
   },
   {
    "company": "Chalet Hotels",
@@ -19113,11 +19123,11 @@
      "bio": "Akshay Pitti joined the company's leadership in October 2004 as a whole-time director and trained across its functions before taking charge. The company credits him with moving it from loose laminations to high-value stator and rotor assemblies and in-house machining, closing old units, building the large Aurangabad plant and making the Bagadia Chaitra and Dakshin Foundry acquisitions. He is Managing Director & CEO and chairs both subsidiaries. The company website and filings do not give his education."
     },
     {
-     "name": "M Pavan Kumar",
+     "name": "Anish T Mathew",
      "role": "Chief Financial Officer",
-     "since": "2022 (joined 2017)",
+     "since": "17 Dec 2026",
      "family": false,
-     "bio": "Pavan Kumar is a Fellow Chartered Accountant with about 19 years of work in banking, finance, accounts and tax. He has worked across power, steel, leather and textile companies. He joined Pitti in 2017 as General Manager – Finance and became Chief Financial Officer in November 2022. He runs finance strategy and treasury."
+     "bio": "A chartered accountant with over 24 years' experience at NACL Industries, Allcargo Gati, International Paper APPM, PepsiCo and Usha Martin (company press release)."
     },
     {
      "name": "Sandip Agarwala",
@@ -19143,14 +19153,15 @@
      "bio": "Chaitra Sundaresh is a commerce graduate with more than 20 years in electrical laminations. He co-owned and ran Bagadia Chaitra Industries, a lamination and die-cast rotor maker in Tumakuru, Karnataka, which Pitti bought in May 2024 (now Pitti Industries). He stays Managing Director of that unit and joined Pitti's senior team as Deputy COO."
     }
    ],
-   "changes": "No executive changes since the annual report. Independent director N Vinod Kumar resigned on 26 Aug 2026 for health reasons. Varun Agarwal, COO of machined components, left in April 2025.",
+   "changes": "CFO M Pavan Kumar stepped down to pursue other opportunities; Anish T Mathew appointed CFO from 17 Dec 2026.",
    "sources": [
     "https://nsearchives.nseindia.com/annual_reports/AR_30540_PITTIENG_2025_2026_A_8847221_24082026133945.pdf",
     "https://nsearchives.nseindia.com/content/equities/PD_PITTIENG_150724.pdf",
     "https://www.pitti.in/ (board and senior management pages)",
-    "https://nsearchives.nseindia.com/corporate/PITTIENG_26082026180524_resignation.pdf"
+    "https://nsearchives.nseindia.com/corporate/PITTIENG_26082026180524_resignation.pdf",
+    "https://nsearchives.nseindia.in/corporate/PITTIENG_16122026134854_PRESSRELEASE.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-20"
   },
   {
    "company": "Gala Precision Engi.",
@@ -22449,7 +22460,7 @@
     },
     {
      "name": "Arun Kumar Mallik",
-     "role": "Chief Financial Officer",
+     "role": "Chief Financial Officer (retiring on 29 Dec 2026)",
      "since": "30 June 2025",
      "family": false,
      "stake": "nil (August 2026 prospectus)",
@@ -22464,12 +22475,13 @@
      "bio": "A commerce (Honours) graduate from the University of Calcutta with 28 years of experience in operations management, earlier at Fakirchand Hetampuria & Co. and Pilot Industries. He joined in April 2022 and runs the manufacturing plant end to end, including process improvement, safety and environment, supply chain and inventory. He was the best-paid of the named managers in FY26 at ₹1.07cr."
     }
    ],
-   "changes": "Listed on 12 August 2026. The CFO (June 2025), company secretary Manish Kumar Rai (December 2025) and Head of Sales Shyam Dhar Singh (July 2025) all joined in the run-up to the IPO. No management changes filed since listing.",
+   "changes": "CFO Arun Kumar Mallik retires on superannuation at the close of 29 Dec 2026; no successor named yet (filing of 17 Dec 2026).",
    "sources": [
     "https://nsearchives.nseindia.com/corporate/FP_INE0XNF01022_10AUG2026.pdf",
-    "https://www.sebi.gov.in/filings/public-issues/jul-2026/ardee-industries-limited-rhp_103086.html"
+    "https://www.sebi.gov.in/filings/public-issues/jul-2026/ardee-industries-limited-rhp_103086.html",
+    "https://nsearchives.nseindia.in/corporate/ARDEE321_17122026145825_seletter17122026cfo.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-20"
   },
   {
    "company": "Ashapura Minechem",
@@ -32678,7 +32690,7 @@
     },
     {
      "name": "Rohan Verma",
-     "role": "Joint Managing Director",
+     "role": "Joint Managing Director; CEO from 18 Jan 2027",
      "since": "Board since July 2007; CEO until March 2025; Joint MD since 1 July 2026",
      "family": true,
      "relation": "Son of Rakesh Kumar Verma and Rashmi Verma; brother of director Rakhi Prasad",
@@ -32707,16 +32719,17 @@
      "bio": "Named in the FY26 annual report as senior management, running the enterprise business. The annual report does not give his background, so none is shown here."
     }
    ],
-   "changes": "Rohan Verma stepped down as CEO on 31 Mar 2025 and was appointed Joint MD from 1 Jul 2026 (shareholder approval sought). After year-end, Shishir Kumar Verma was made COO and CHRO of subsidiaries Gtropy and Mappls DT, and Rishin Kalra CTO of Gtropy.",
+   "changes": "Joint MD Rohan Verma (40, son of the co-founders) is to become CEO from 18 Jan 2027, with his Joint MD terms unchanged (board, 16 Dec 2026). Rohan Verma stepped down as CEO on 31 Mar 2025 and was appointed Joint MD from 1 Jul 2026 (shareholder approval sought). After year-end, Shishir Kumar Verma was made COO and CHRO of subsidiaries Gtropy and Mappls DT, and Rishin Kalra CTO of Gtropy.",
    "sources": [
     "https://nsearchives.nseindia.com/annual_reports/AR_29889_MAPMYINDIA_2025_2026_A_5383439_18072026163651.pdf",
     "https://about.mappls.com/about/board-of-directors/Mr-Rakesh-Verma-Profile.pdf",
     "https://about.mappls.com/about/board-of-directors/Rashmi-Verma-Profile.pdf",
     "https://inc42.com/buzz/mapmyindia-appoints-ex-ceo-rohan-verma-as-joint-md/",
     "https://inc42.com/buzz/mapmyindia-ceo-rohan-verma-to-step-down-to-float-new-b2c-venture/",
-    "https://www.marketscreener.com/insider/ANUJ-KUMAR-JAIN-A3BL6D/"
+    "https://www.marketscreener.com/insider/ANUJ-KUMAR-JAIN-A3BL6D/",
+    "https://nsearchives.nseindia.in/corporate/MAPMYINDIA_16122026165918_BM_Outcome_12_December_2026.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-20"
   },
   {
    "company": "Network People Services",
@@ -34094,30 +34107,31 @@
      "bio": "An engineering graduate from North Maharashtra University, Jalgaon, with over two decades running energy and industrial businesses. He earlier founded Fluidcon Engineers and Pink City Pipe Fittings, and has been an angel investor for about five years. He leads the company's restructuring, quality systems, technology upgrades and capacity expansion. He is vice president of JITO's Jaipur chapter. He is 49."
     },
     {
-     "name": "Ravi Dusad",
-     "role": "Senior leadership role (CFO until 14 Dec 2026; role not specified)",
-     "since": "CEO Sep 2024–Mar 2025; CFO since 22 March 2025",
-     "family": false,
-     "bio": "A chartered accountant with nearly two decades in manufacturing and services, with senior roles at Gravita India, TAB India Granites and ICICI Lombard General Insurance. He joined as CEO in September 2024, stepped down from that post in March 2025 and became CFO the next day. He is also CFO of the subsidiary Insolation Green Energy and runs financial planning and governance."
-    },
-    {
      "name": "Abhishek Kaushal",
      "role": "Chief Business Officer",
      "since": "Named in FY26 annual report leadership team",
      "family": false,
      "bio": "Holds an MBA in oil and gas and has over 15 years in the energy sector across government, private and Chinese and Indian manufacturing firms. Most recently he was Director - South Asia at Chinese solar maker Anhui Huasun Energy. He leads business development, sales and market entry."
+    },
+    {
+     "name": "Pranshu Gupta",
+     "role": "Chief Financial Officer (also of subsidiary Insolation Green Energy)",
+     "since": "18 Dec 2026",
+     "family": false,
+     "bio": "A chartered accountant whose experience, as described in the appointment filing, is mainly in audits and GST compliance."
     }
    ],
-   "changes": "CFO Ravi Dusad gave up the CFO post on 14 Dec 2026 in what the company calls an internal restructuring and moves to an unspecified senior role; no new CFO has been named. Independent director Pallavi Mishra resigned on 30 Jun 2026; Usha Sharma joined as an independent director on 28 Sep 2026. No KMP changes since the annual report.",
+   "changes": "CFO Ravi Dusad stepped down as CFO on 14 Dec 2026 and then resigned; Pranshu Gupta, a chartered accountant, was appointed CFO on 18 Dec 2026. Independent director Pallavi Mishra resigned on 30 Jun 2026; Usha Sharma joined as an independent director on 28 Sep 2026.",
    "sources": [
     "https://nsearchives.nseindia.com/annual_reports/AR_31392_INA_2025_2026_A_13954050_04092026165629.pdf",
     "https://nsearchives.nseindia.com/corporate/INA_12082026165548_BSE_NSE_Outcome_12_08_2026.pdf",
     "https://insolationenergy.in/management/ravi-dusad",
     "https://insolationenergy.in/management/abhishek-kaushal",
     "https://www.business-standard.com/markets/capital-market-news/insolation-energy-gains-on-appointing-ravi-dusad-as-cfo-125032400260_1.html",
-    "https://nsearchives.nseindia.in/corporate/INA_14122026162718_BSE_NSE_CFO_Resignation_14_12_2026.pdf"
+    "https://nsearchives.nseindia.in/corporate/INA_14122026162718_BSE_NSE_CFO_Resignation_14_12_2026.pdf",
+    "https://nsearchives.nseindia.in/corporate/INA_18122026171213_BSE_NSE_Board_Meeting_CFO_18_12_2026_S.pdf"
    ],
-   "updatedOn": "2026-12-16"
+   "updatedOn": "2026-12-20"
   },
   {
    "company": "Saatvik Green",
