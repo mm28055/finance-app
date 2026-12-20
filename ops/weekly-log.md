@@ -1230,3 +1230,74 @@ No note changed on news alone.
 **HEG Ltd** now trades (about ₹11,000cr) but is still not on the dashboard list. All are left open.
 
 **Needs a session:** I added Vardhman Textiles to the Textile item. The Q2 call backlog item stands.
+
+## 20 December 2026 (Sunday)
+
+**Checks:** the notes check lists the same 35 problems it showed before I edited anything (companies in a sector with no verdict, such as Anawil Wire, ABS Marine Services, Simca Advertising and the three Textile companies, and Remsons listed under the wrong group). They were already on master and are not from this run. The type check and picture check are clean. The two old branches (weekly-review/2026-09-30 and 2026-10-18) still show as unmerged only because master's history was rebuilt; their work is already in master. Pushed to master in three batches.
+
+**Follow-ups handled: 40 (the limit). Still open: 158:** 131 checkpoint outcomes, 21 plant and capex records, and 6 waiting entries. Verdict lines: none changed.
+
+**Special calls (all 19):**
+- **Nine were really the Q2 results calls**, already left to the Q3 update on 16 Dec, so I closed them without changes: Manipal Payment, Finolex Cables, Electronics Mart, Elgi, Premier Explosives, EIH, KSB, DEE Development and Galaxy Surfactants.
+- **Pricol** (19 Nov): the Mohan family will sell its 38.51% of the cluster business, Pricol Autotech, to Warburg Pincus for ₹1,663cr (about ₹354 a share) once it is demerged and listed. Warburg must make an open offer, and Vikram Mohan leaves Autotech when the deal completes. The family keeps Pricol Limited (pumps and plastics). New plants: Mysuru and Narsapura are running, Sanand and Aurangabad opened in December, Hosur follows in Q1 FY28 and Bhiwadi by September 2027. I updated the card, the plants project and its picture, and added a Hosur milestone.
+- **TAC Security** (30 Nov meet): Q2 income was ₹26.6cr against the ₹24cr guided (checkpoint met). H2 needs ₹53.4cr to reach ₹100cr for FY27, and I added a Q3 checkpoint. A share swap took its CyberScope stake from 60% to 72.62%, through a Cayman company. Vijay Kedia has cut his holding to about 5.5%. Governance still decides the case.
+- **Indegene** (investor day): it gives no formal guidance, but said to think of growth as roughly mid-teens a year in dollars. The margin band is 18–20%, cash is above $150m, and it would pay up to 11–12 times operating profit for acquisitions.
+- **Chemplast Sanmar** (reorganisation call): on FY26 figures the new shape would have made ₹326cr of operating profit instead of ₹198cr, a 17.2% margin. Cabot Sanmar is doubling its fumed-silica capacity. The deal itself was already on the card.
+- **Samhi** (Capital Markets Day slides; no transcript yet): about 1,700 more rooms by FY32. It targets revenue of ₹2,100–2,200cr in FY30 and ₹2,900–3,000cr in FY32, operating profit of ₹850–900cr and ₹1,200–1,250cr, and net debt of about 2.5 times operating profit.
+- **Hindustan Foods** (Capital Market Day slides): Vision 2031 is ₹450–500cr of profit by FY31 (₹149cr in FY26), on about ₹5,000cr of plant, with no new equity.
+- **Oriana Power** (H1 call): only 110 of the 238 MWp Actis sale closed (₹501cr enterprise value). Guarantees for project companies rose to about ₹1,640cr. It still guides 40–50% growth for FY27 and FY28, although H1 revenue rose 28%. Checkpoints: the Actis sale partly met, falling guarantees missed. The picture is updated.
+- **Anawil Wire** (H1 call): H1 revenue of ₹154cr was more than all of FY26, and the order book is ₹395cr. It guides ₹450–500cr of revenue and ₹55–60cr of profit for FY27 (new checkpoint). The Kutch plant still awaits approvals.
+- **HEG Graphite:** everything in the call was already on the card from 16 Dec. **Indigo Paints:** I could not find a transcript, and the buyback announced that day is already on the card.
+
+**Checkpoint outcomes written (21, the oldest):**
+- **Weaker cases; watch items rewritten with the figure:**
+  - **GSFC:** margin 3.0%, against the 7% CARE trigger.
+  - **Sheela Foam:** margin 7.9%, against the guided 11–12%.
+  - **Greenpanel:** margin 6.7%, against the 12% needed.
+  - **Shree Refrigerations:** H1 margin 14%, against the guided 20–24%, though revenue rose 86%.
+  - **Ircon:** order book down to ₹21,296cr.
+- **Studds:** margin 12.6%, against the 14–15% guided (recovery slower).
+- **No change:**
+  - Dhanuka (growth back at 10%), JG Chemicals, Clean Science, SH Kelkar, Oriental Aromatics, Updater, V-Guard, Eveready, Borosil (margin beat).
+  - Synergy Green (both), Vijaya Diagnostic, Shree Refrigerations (growth), Borosil Renewables (both; its Q3 margin item stands).
+
+**Filings pass, 16–19 December** (cards corrected):
+- **Alembic:** final US approval for generic Trintellix, a $1.4bn market, possibly with 180 days of shared exclusivity (new watch item).
+- **Cohance:** the FDA classified the Jaggaiahpet API plant ‘Official Action Indicated’. US sales from that plant are under 2% of revenue, but a warning letter could follow.
+- **Sanofi India:** the parent is selling Clexane worldwide (5.8% of FY25 revenue), so the Indian business loses it after 2027.
+- **Belrise:** its largest purchase yet, Spain's AE Group (aerostructures), price not given.
+- **Ajax:** 85% of Veerya Attachments for ₹913cr in cash, about 12.7 times its profit.
+- **Ashoka Buildcon:** the sale of 3 of its 11 road projects was dropped, so their debt stays on the books (watch item rewritten).
+- **Orchid:** a ₹375cr preferential issue to funds, about 5.5% dilution.
+- **Capacite:** a ₹981cr CPWD order, about 35% of a year's revenue.
+- **Black Box:** another $140m from the same US hyperscaler.
+- **Juniper Hotels:** a QIP of up to ₹250cr, and a new CFO.
+- **Insolation:** ₹116cr of warrants (about 6% dilution), and a new CFO.
+- **Management records updated:**
+  - **New CFOs:** Insolation, Juniper Hotels and Pitti.
+  - **Ardee:** the CFO retires on 29 Dec, with no successor named.
+  - **Narayana:** Viren Shetty left his executive role and stays as a non-executive director.
+  - **MapmyIndia:** Rohan Verma becomes CEO from 18 Jan.
+  - **Nephrocare:** the India CEO resigned.
+- **Logged only:**
+  - **Orders:** Voltamp ₹341cr, Atlanta Electricals ₹305cr, KEC ₹2,135cr, RailTel ₹316cr, Aartech.
+  - **Ratings:** Websol (up to A-), Gala Precision (A-), and outlooks raised for Ramkrishna Forgings, Prince Pipes and HFCL.
+  - **US FDA:** Zydus Moraiya and Gland Dundigal inspections closed clean (VAI).
+  - **Acquisitions:** APAR's €60m for half of Lamifil.
+  - **Small items:** Zen's startup stakes, MTAR's small promoter sale, Interarch's ₹24cr tax notice, Brigade's GST demand cut.
+  - **Plants (project records not updated; left for the backlog session):** Akums Baddi, Unimech's ₹320cr plant, Shaily Abu Dhabi, OBSC Supa, DEE Kutch MoU, Behari Lal, Manaksia, Sudeep.
+
+**News pass, 16–19 December:** 13 entries had a clear reason, and none was very important:
+- **Solar cells (Emmvee, Fujiyama, Websol):** MNRE's refusal to extend the 31 December exemption from the domestic-cell rule only confirms the date already set in its July 2026 memo.
+- **India–EU trade pact:** Apex Frozen and Freshara.
+- **Holders:** Kedia buying Bajaj Healthcare, Sequoia and Peak XV selling Honasa.
+- **Sansera:** a ₹1,660cr promoter sale reported in the press, with no exchange filing yet.
+- **Sterlite:** a duty on Chinese copper data cable.
+- **BLS:** a fund-raise meeting.
+- **Already covered by filings:** Black Box and Unimech.
+
+**Results pass:** no unreviewed entries.
+
+**Waiting entries:** no news on any of the six (Ganesh Benzoplast's sale, the UPI merchant fee, the NPPA cancer-drug caps for Beta Drugs and HCG, the APL Apollo stake for SG Finserve, the construction-equipment scheme for ACE).
+
+**Needs a session:** the Q2-call backlog item no longer applied (you closed those calls on 16 Dec). I replaced it with the real backlog: 131 checkpoint outcomes and 21 plant records.
