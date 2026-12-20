@@ -158,7 +158,7 @@ const profiles: BusinessProfile[] = [
         competitors: [{ name: 'RVNL', note: "The other railway construction PSU, whose chairman now also runs Ircon; the two bid for the same railway work." }, { name: 'Afcons, L&T and Tata Projects', note: "Private contractors bidding for the same rail, tunnel and metro work; Ircon lost an arbitration to Afcons in June (₹147.1cr awarded against a ₹359.7cr claim)." }, { name: 'Road builders', note: "The listed road group competes for its highway work, where bids are commonly more than 20% below the government's estimate." }],
         position: "**One of India's two railway construction PSUs**, ranked 239th among international contractors by ENR (2025); its order book is shrinking while RVNL and private rivals take open bids.",
         money: "Screener shows net cash of **₹515cr**, but that is after ₹5,726cr of borrowings in its road companies (up from ₹1,399cr in FY22); the company says its own cash is about ₹950cr of about ₹4,200cr reported. It took a ₹103cr working-capital loan because clients paid late. Free cash flow was −₹1,148cr in FY26. Own capex is ₹50–60cr a year, plus ₹400–600cr into road and rail companies in FY27. Promoters (the government) hold **65.17%**, down from 73.18% in September 2023 after offers for sale.",
-        watch: ["A permanent chairman and any decision on RVNL.", "The order book back above ₹30,000cr.", "The coal-railway ventures breaking even and road-company interest costs."],
+        watch: ["A permanent chairman and any decision on RVNL.", "The order book back above ₹30,000cr; it kept falling, to ₹21,296cr at Q2 FY27 from ₹23,366cr.", "The coal-railway ventures breaking even and road-company interest costs."],
         charts: constructionCharts['Ircon Intl.'],
     },
 ];
