@@ -28543,8 +28543,8 @@
   },
   {
    "company": "Pricol",
-   "fingerprint": "456f836f0103a8c9",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "979e3a02c1e2ad78",
+   "checkedOn": "2026-12-20",
    "adds": [
     {
      "heading": "What the plastics build-out adds (maturing over 9–12 months from Aug 2026)",
@@ -28571,10 +28571,10 @@
     "items": [
      {
       "name": "Five new plants (₹700cr programme)",
-      "sub": "Hosur, Mysuru, Aurangabad (greenfield), Sanand (for Honda) and Bhiwadi (construction just started); about ₹400cr plastics, ₹150–180cr clusters, about ₹120cr pumps",
+      "sub": "Mysuru and Narsapura running, Sanand and Aurangabad opening Dec 2026, Hosur from Q1 FY28, Bhiwadi by Sep 2027; about ₹400cr plastics, ₹150–180cr clusters, about ₹120cr pumps; some new debt",
       "total": 700,
       "right": "₹700cr over 18–24 months",
-      "status": "building",
+      "status": "started",
       "projectId": "pricol-five-plants"
      },
      {
@@ -28607,9 +28607,28 @@
      "sub": "Plants on schedule apart from 1–2 month delays (steel supply, rains)"
     },
     {
+     "when": "Q3 FY27",
+     "tone": "done",
+     "text": "Narsapura (Sep) and Mysuru plastics (late Oct, doubling P3L capacity) plants commissioned; Sanand opens 2 Dec and Aurangabad 4 Dec 2026",
+     "sub": "19 Nov 2026 call"
+    },
+    {
      "when": "Spring 2027",
      "tone": "next",
      "text": "BOE backlight-module production starts (May call: in about 10–12 months)"
+    },
+    {
+     "when": "Q1 FY28",
+     "tone": "next",
+     "milestones": [
+      "pricol-five-plants-m2"
+     ]
+    },
+    {
+     "when": "Sep 2027",
+     "tone": "later",
+     "text": "Bhiwadi greenfield plant in production, subject to NCR pollution curbs",
+     "sub": "Hosur optimised by Q2 FY28"
     },
     {
      "when": "Q2 FY28",
