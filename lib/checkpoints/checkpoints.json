@@ -844,7 +844,8 @@
    "status": "missed",
    "actual": "3.0%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is weaker: the margin halved to 3.0%, well below the 7% CARE watches, so a rating cut is a real risk."
   },
   {
    "id": "gsfc-q2fy27-3",
@@ -1043,7 +1044,8 @@
    "status": "met",
    "actual": "10.0%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: sales grew 10% after Q1's fall, but one quarter does not reverse the cut guidance."
   },
   {
    "id": "dhanuka-agritech-q2fy27-2",
@@ -1291,7 +1293,8 @@
    "status": "missed",
    "actual": "12.6%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: the recovery is slower than guided (12.6% against 14–15%)."
   },
   {
    "id": "studds-accessories-q4fy27-1",
@@ -3942,7 +3945,8 @@
    "status": "met",
    "actual": "10.5%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view."
   },
   {
    "id": "jg-chemicals-q2fy27-2",
@@ -4562,7 +4566,8 @@
    "status": "partly",
    "actual": "₹92cr",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: operating profit slipped to ₹92cr, so the wait for growth goes on."
   },
   {
    "id": "clean-science-q2fy27-2",
@@ -5344,7 +5349,8 @@
    "status": "partly",
    "actual": "12.4%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 12.4%, just short of 13%."
   },
   {
    "id": "sh-kelkar-and-co-q3fy27-1",
@@ -5471,7 +5477,8 @@
    "status": "missed",
    "actual": "7.9%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: the margin fell further, to 7.9%, so the two-quarter recovery has not started."
   },
   {
    "id": "oriental-aromatics-q2fy27-2",
@@ -5893,7 +5900,8 @@
    "status": "met",
    "actual": "11.4%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: growth landed inside the 9–12% indicated."
   },
   {
    "id": "updater-services-q3fy27-1",
@@ -7305,7 +7313,8 @@
    "status": "missed",
    "actual": "₹21,296cr",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is weaker: the order book kept shrinking, to ₹21,296cr."
   },
   {
    "id": "ircon-intl-q2fy27-2",
@@ -7753,7 +7762,8 @@
    "status": "partly",
    "actual": "9.1%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 9.1%, a little below 10% as price rises faded."
   },
   {
    "id": "v-guard-industri-q3fy27-1",
@@ -7935,7 +7945,8 @@
    "status": "missed",
    "actual": "11.7%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: zinc costs pulled the margin to 11.7%."
   },
   {
    "id": "eveready-industries-india-q2fy27-3",
@@ -8336,7 +8347,8 @@
    "status": "met",
    "actual": "18.6%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: the margin beat the guide at 18.6%."
   },
   {
    "id": "borosil-q3fy27-1",
@@ -8722,7 +8734,8 @@
    "status": "missed",
    "actual": "7.9%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is weaker: the margin fell to 7.9%, far below the guided 11–12%."
   },
   {
    "id": "sheela-foam-q3fy27-1",
@@ -9324,7 +9337,8 @@
    "status": "missed",
    "actual": "6.7%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is weaker: the margin was 6.7%, about half the 12% needed."
   },
   {
    "id": "greenpanel-inds-q2fy27-3",
@@ -12078,7 +12092,8 @@
    "status": "partly",
    "actual": "₹116cr",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: sales recovered to ₹116cr, close to ₹120cr."
   },
   {
    "id": "synergy-green-q2fy27-2",
@@ -12094,7 +12109,8 @@
    "status": "missed",
    "actual": "9.8%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: the margin recovered to 9.8% but not to 13%."
   },
   {
    "id": "synergy-green-q4fy27-1",
@@ -12808,7 +12824,8 @@
    "status": "met",
    "actual": "44.3%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: the margin held at 44% while new hubs opened."
   },
   {
    "id": "vijaya-diagnostic-centre-q2fy27-2",
@@ -14251,7 +14268,8 @@
    "status": "met",
    "actual": "86.0%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: revenue grew 86%, far above the 40% guided, but see the margin."
   },
   {
    "id": "shree-refrigrations-h1fy27-2",
@@ -14266,7 +14284,8 @@
    "status": "missed",
    "actual": "14.0%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is weaker: the H1 margin was 14% against the guided 20–24%, so the growth came at much lower profit."
   },
   {
    "id": "shree-refrigrations-h2fy27-1",
@@ -14885,7 +14904,8 @@
    "status": "partly",
    "actual": "₹397cr",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: ₹397cr, just under the ₹400–410cr guided."
   },
   {
    "id": "borosil-renewables-q2fy27-2",
@@ -14900,7 +14920,8 @@
    "status": "missed",
    "actual": "26.4%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view yet: 26.4% against 30–33%; the existing watch item tests the Q3 margin with the fuel surcharge restored."
   },
   {
    "id": "borosil-renewables-q4fy27-1",
@@ -23646,7 +23667,11 @@
    "due": "H1 FY27",
    "ifMissed": "No change to the view at best; guarantees stay the key risk",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "partly",
+   "actual": "110 MWp of the 238 MWp sold to Actis (enterprise value ₹501cr); the rest still to come",
+   "resolvedOn": "2026-12-20",
+   "resolvedBy": "review",
+   "outcome": "No change to the view: half the sale closed, so the wait for cash goes on."
   },
   {
    "id": "oriana-power-h1fy27-2",
@@ -23655,7 +23680,11 @@
    "text": "Off-balance-sheet guarantees for project companies (₹1,385cr) start falling",
    "due": "H1 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "missed",
+   "actual": "Guarantees for project companies rose to about ₹1,640cr at September 2026 (₹1,385cr before)",
+   "resolvedOn": "2026-12-20",
+   "resolvedBy": "review",
+   "outcome": "The case is weaker: the off-balance-sheet guarantees grew instead of falling."
   },
   {
    "id": "oriana-power-h2fy27-1",
@@ -34189,8 +34218,12 @@
    "text": "238 MWp sold to Actis with cash received",
    "due": "H1 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
-   "project": "oriana-power-actis"
+   "status": "partly",
+   "project": "oriana-power-actis",
+   "actual": "110 MWp sold in H1 FY27 at ₹501cr enterprise value; cash receipt not stated",
+   "resolvedOn": "2026-12-20",
+   "resolvedBy": "review",
+   "outcome": "Half done; the remaining 128 MWp is still to be sold."
   },
   {
    "id": "oriana-power-actis-m2",
@@ -39268,6 +39301,15 @@
    "ifMet": "Moving to fuller-scope orders adds profit, not just revenue",
    "ifMissed": "Bigger orders are diluting both margin and profit per tower",
    "createdOn": "2026-10-21",
+   "status": "pending"
+  },
+  {
+   "id": "anawil-h2fy27-1",
+   "company": "Anawil Wire",
+   "sector": "Electrical Equipment",
+   "text": "FY27 revenue of at least ₹450cr and profit of ₹55–60cr, as guided on 9 Nov 2026 (H1: ₹154cr revenue, ₹14.4cr profit)",
+   "due": "H2 FY27",
+   "createdOn": "2026-12-20",
    "status": "pending"
   },
   {

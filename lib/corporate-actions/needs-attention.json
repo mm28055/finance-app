@@ -6490,21 +6490,24 @@
     "sector": "Agrochemical & Fertilizers",
     "subject": "Checkpoint missed: gsfc-q2fy27-2",
     "why": "Group margin back above CARE's 7% trigger (6.5% in Q1) — actual 3.0% (missed).  Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-20: Outcome written (3.0%): The case is weaker: the margin halved to 3.0%, well below the 7% CARE watches, so a rating cut is a real risk. Card: watch item rewritten with the Q2 figure."
   },
   {
     "company": "Dhanuka Agritech",
     "sector": "Agrochemical & Fertilizers",
     "subject": "Checkpoint met: dhanuka-agritech-q2fy27-1",
     "why": "Sales growth returning in Q2 after the 12.6% Q1 fall (guide cut to low single digits) — actual 10.0% (met).  Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-20: Outcome written (10.0%): No change to the view: sales grew 10% after Q1's fall, but one quarter does not reverse the cut guidance. No card change."
   },
   {
     "company": "Studds Accessories",
     "sector": "Auto Related",
     "subject": "Checkpoint missed: studds-accessories-q2fy27-1",
     "why": "Operating margin back to 14–15% in Q2 FY27, as management guided — actual 12.6% (missed). Below 13% means the recovery is slower than guided; stay follow Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-20: Outcome written (12.6%): No change to the view: the recovery is slower than guided (12.6% against 14–15%). Card: watch item rewritten."
   },
   {
     "company": "Rolex Rings",
@@ -6519,7 +6522,8 @@
     "sector": "Chemicals",
     "subject": "Checkpoint met: jg-chemicals-q2fy27-1",
     "why": "Filed operating margin above 10% — actual 10.5% (met).  Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-20: Outcome written (10.5%): No change to the view. No card change."
   },
   {
     "company": "Epigral",
@@ -6534,7 +6538,8 @@
     "sector": "Chemicals",
     "subject": "Checkpoint partly: clean-science-q2fy27-1",
     "why": "Operating profit clearly above ₹100cr a quarter (Q1 was flat at ₹96cr) — actual ₹92cr (partly).  Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-20: Outcome written (₹92cr): No change to the view: operating profit slipped to ₹92cr, so the wait for growth goes on. No card change."
   },
   {
     "company": "Navin Fluorine Intl",
@@ -6549,49 +6554,56 @@
     "sector": "Chemicals",
     "subject": "Checkpoint partly: sh-kelkar-and-co-q2fy27-1",
     "why": "Operating margin above 13% without one-offs — actual 12.4% (partly). Stay wait Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-20: Outcome written (12.4%): No change to the view: 12.4%, just short of 13%. No card change."
   },
   {
     "company": "Oriental Aromatics",
     "sector": "Chemicals",
     "subject": "Checkpoint missed: oriental-aromatics-q2fy27-1",
     "why": "Operating margin above 9% (first of the two quarters needed) — actual 7.9% (missed).  Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-20: Outcome written (7.9%): No change to the view: the margin fell further, to 7.9%, so the two-quarter recovery has not started. No card change."
   },
   {
     "company": "Updater Services",
     "sector": "Commercial Services",
     "subject": "Checkpoint met: updater-services-q2fy27-1",
     "why": "Revenue growth of 9–12% as indicated — actual 11.4% (met).  Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-20: Outcome written (11.4%): No change to the view: growth landed inside the 9–12% indicated. No card change."
   },
   {
     "company": "Ircon Intl.",
     "sector": "Construction",
     "subject": "Checkpoint missed: ircon-intl-q2fy27-1",
     "why": "Order book back above ₹30,000cr (₹23,366cr now) — actual ₹21,296cr (missed).  Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-20: Outcome written (₹21,296cr): The case is weaker: the order book kept shrinking, to ₹21,296cr. Card: watch item rewritten."
   },
   {
     "company": "V-Guard Industri",
     "sector": "Consumer Durables",
     "subject": "Checkpoint partly: v-guard-industri-q2fy27-1",
     "why": "Operating margin holding near 10% in Q2 FY27 as the price rises fade — actual 9.1% (partly).  Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-20: Outcome written (9.1%): No change to the view: 9.1%, a little below 10% as price rises faded. No card change."
   },
   {
     "company": "Eveready Industries India",
     "sector": "Consumer Durables",
     "subject": "Checkpoint missed: eveready-industries-india-q2fy27-2",
     "why": "Operating margin holding above 13% as zinc costs move — actual 11.7% (missed).  Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-20: Outcome written (11.7%): No change to the view: zinc costs pulled the margin to 11.7%. No card change."
   },
   {
     "company": "Borosil",
     "sector": "Consumer Durables",
     "subject": "Checkpoint met: borosil-q2fy27-2",
     "why": "Operating margin of 17–18% in Q2 FY27 as price rises and the bottle plant land — actual 18.6% (met).  Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-20: Outcome written (18.6%): No change to the view: the margin beat the guide at 18.6%. No card change."
   },
   {
     "company": "Mayur Uniquoters",
@@ -6606,7 +6618,8 @@
     "sector": "Consumer Durables",
     "subject": "Checkpoint missed: sheela-foam-q2fy27-1",
     "why": "Operating margin inside the 11–12% band, as guided (10.6% in Q1) — actual 7.9% (missed).  Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-20: Outcome written (7.9%): The case is weaker: the margin fell to 7.9%, far below the guided 11–12%. Card: watch item rewritten."
   },
   {
     "company": "Indigo Paints",
@@ -6621,7 +6634,8 @@
     "sector": "Consumer Durables",
     "subject": "Checkpoint missed: greenpanel-inds-q2fy27-2",
     "why": "Operating margin above 12% — actual 6.7% (missed).  Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-20: Outcome written (6.7%): The case is weaker: the margin was 6.7%, about half the 12% needed. Card: watch item rewritten."
   },
   {
     "company": "Syrma SGS Tech.",
@@ -6636,49 +6650,56 @@
     "sector": "Forging",
     "subject": "Checkpoint partly: synergy-green-q2fy27-1",
     "why": "Q2 sales above ₹120cr (Q1: ₹75cr) — actual ₹116cr (partly). Stays pass Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-20: Outcome written (₹116cr): No change to the view: sales recovered to ₹116cr, close to ₹120cr. No card change."
   },
   {
     "company": "Synergy Green",
     "sector": "Forging",
     "subject": "Checkpoint missed: synergy-green-q2fy27-2",
     "why": "Operating margin back above 13% in Q2 (Q1: about 6%) — actual 9.8% (missed). Stays pass Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-20: Outcome written (9.8%): No change to the view: the margin recovered to 9.8% but not to 13%. No card change."
   },
   {
     "company": "Vijaya Diagnostic Centre",
     "sector": "Healthcare Diagnostic",
     "subject": "Checkpoint met: vijaya-diagnostic-centre-q2fy27-1",
     "why": "Operating margin above 40% as the nine new hubs open — actual 44.3% (met).  Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-20: Outcome written (44.3%): No change to the view: the margin held at 44% while new hubs opened. No card change."
   },
   {
     "company": "Shree Refrigrations",
     "sector": "Industrials",
     "subject": "Checkpoint met: shree-refrigrations-h1fy27-1",
     "why": "H1 FY27 revenue growth near the guided 40% (a steadier first half) — actual 86.0% (met).  Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-20: Outcome written (86.0%): No change to the view: revenue grew 86%, far above the 40% guided, but see the margin. No card change."
   },
   {
     "company": "Shree Refrigrations",
     "sector": "Industrials",
     "subject": "Checkpoint missed: shree-refrigrations-h1fy27-2",
     "why": "H1 FY27 operating margin within the guided 20–24% — actual 14.0% (missed).  Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-20: Outcome written (14.0%): The case is weaker: the H1 margin was 14% against the guided 20–24%, so the growth came at much lower profit. Card: watch item rewritten."
   },
   {
     "company": "Borosil Renewables",
     "sector": "Industrials",
     "subject": "Checkpoint partly: borosil-renewables-q2fy27-1",
     "why": "Quarterly revenue of ₹400–410cr (guidance) — actual ₹397cr (partly).  Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-20: Outcome written (₹397cr): No change to the view: ₹397cr, just under the ₹400–410cr guided. No card change."
   },
   {
     "company": "Borosil Renewables",
     "sector": "Industrials",
     "subject": "Checkpoint missed: borosil-renewables-q2fy27-2",
     "why": "Operating margin of 30–33% (guidance) — actual 26.4% (missed).  Weigh it in the call and write the outcome on the checkpoint.",
-    "addedOn": "2026-11-09"
+    "addedOn": "2026-11-09",
+    "handled": "2026-12-20: Outcome written (26.4%): No change to the view yet: 26.4% against 30–33%; the existing watch item tests the Q3 margin with the fuel surcharge restored. No card change."
   },
   {
     "company": "Shyam Metalics",
@@ -9200,7 +9221,8 @@
     "sector": "Electrical Equipment",
     "subject": "New Special call 09 Nov 2026",
     "why": "Special call 09 Nov 2026 (held after the note was written). Add any new guidance, targets or plans to this company's section.",
-    "addedOn": "2026-11-17"
+    "addedOn": "2026-11-17",
+    "handled": "2026-12-20: Read the 9 Nov H1 FY27 results call: H1 revenue ₹154cr (more than FY26), EBITDA per tower ₹32.8 lakh, order book ₹395cr + ₹44cr LOIs, FY27 guide ₹450–500cr revenue and ₹55–60cr profit; Kutch still awaiting approvals. Card drivers updated; new FY27 guidance checkpoint; the Kutch checkpoint stays pending (approvals due December)."
   },
   {
     "company": "Network People Services",
@@ -11285,7 +11307,8 @@
     "sector": "Solar PV Cells EPC",
     "subject": "New Special call 01 Dec 2026",
     "why": "Special call 01 Dec 2026 (held after the note was written). Add any new guidance, targets or plans to this company's section.",
-    "addedOn": "2026-12-08"
+    "addedOn": "2026-12-08",
+    "handled": "2026-12-20: Read the 1 Dec H1 FY27 investor call: only 110 of the 238 MWp Actis sale closed (₹501cr EV, ₹39cr pre-tax gain); guarantees rose to ~₹1,640cr; 40–50% growth guide held for FY27–FY28 despite H1 +28% revenue, +12% profit. Card drivers rewritten; H1 checkpoints judged (Actis sale partly, guarantees missed, Actis milestone partly); picture updated. Verdict line unchanged."
   },
   {
     "company": "TAC Security (Tac Infosec)",
@@ -11340,7 +11363,8 @@
     "sector": "Consumer Durables",
     "subject": "New Special call 04 Dec 2026",
     "why": "Special call 04 Dec 2026 (held after the note was written). Add any new guidance, targets or plans to this company's section.",
-    "addedOn": "2026-12-09"
+    "addedOn": "2026-12-09",
+    "handled": "2026-12-20: No transcript of the 4 Dec call is on Screener, and NSE/BSE could not be reached from here. That day the board approved the ₹200cr buyback at ₹1,400 a share, which is already on the card (filings pass). Nothing more to add."
   },
   {
     "company": "Subros",
