@@ -42,6 +42,8 @@ export const aerospaceDefence: SectorOverview = {
             'AXISCADES Technologies': 20,
             'Rossell Techsys': 25,
             'Aartech Solonics': 10,
+            'Centum Electronics': 24,
+            'Vinyas Innovativ': 24,
         },
     },
     standfirst:
@@ -56,8 +58,8 @@ export const aerospaceDefence: SectorOverview = {
             unit: '%',
             periods: Q,
             scale: 'sequential',
-            source: 'Filed quarterly results (Screener), operating profit ÷ sales. Consolidated, except Data Patterns and Digilogic (standalone).',
-            note: 'Operating margin excludes other income. Digilogic (SME) reports half-yearly: its H1 and H2 FY26 figures sit in the Q2 and Q4 columns. Defence quarters are lumpy: one delayed inspection can halve a quarter.',
+            source: 'Filed quarterly results (Screener), operating profit ÷ sales. Consolidated, except Data Patterns, Digilogic and Vinyas (standalone).',
+            note: 'Operating margin excludes other income. Digilogic and Vinyas (SME) report half-yearly: their H1 and H2 FY26 figures sit in the Q2 and Q4 columns. Defence quarters are lumpy: one delayed inspection can halve a quarter.',
             values: {
                 'Aequs': [11, 10, 9, 1, 4],
                 'Unimech Aerospace': [32, 31, 6, 43, 36],
@@ -77,12 +79,15 @@ export const aerospaceDefence: SectorOverview = {
                 'Aartech Solonics': [-2, 20, 32, 8, 12],
                 'Mishra Dhatu Nigam (MIDHANI)': [20, 16, 20, 21, 15],
                 'Krishna Defence & Allied Industries': [19, 19, 22, 25, 26],
+                'Centum Electronics': [14, 12, 11, 13, 11],
+                'Vinyas Innovativ': [null, 10, null, 13, null],
             },
             cellNotes: {
                 'Aequs': 'The aerospace segment earned about 23%; the group margin is dragged down by losses in its consumer contract-manufacturing arm.',
                 'Data Patterns (India)': 'Q1 FY27: a customer inspection team did not arrive, so finished products could not be billed; management guides 35–40% for the year.',
                 'ideaForge Technology': 'Revenue swings from near zero to ₹141cr a quarter, so the margin swings with it.',
                 'Unimech Aerospace': 'Q3 FY26: US tariffs collapsed a quarter of tooling orders.',
+                'Centum Electronics': 'Consolidated quarters up to Q1 FY27 include its loss-making French subsidiary, exited in June 2026 (Q2 FY26 was 12% on the India business alone).',
             },
         },
         {
@@ -112,6 +117,8 @@ export const aerospaceDefence: SectorOverview = {
                 'Aartech Solonics': [-34, 24, -25, 65, 68],
                 'Mishra Dhatu Nigam (MIDHANI)': [4, -20, 16, 35, 41],
                 'Krishna Defence & Allied Industries': [null, null, 23, 41, -15],
+                'Centum Electronics': [39, 23, 27, 26, 11],
+                'Vinyas Innovativ': [null, 41, null, 22, null],
             },
             cellNotes: {
                 'Apollo Micro Systems': 'Includes an acquired explosives business; standalone growth was about 17% in Q1.',
@@ -147,6 +154,8 @@ export const aerospaceDefence: SectorOverview = {
                 'Aartech Solonics': [8, 7, 5, 6, 18],
                 'Mishra Dhatu Nigam (MIDHANI)': [19, 15, 9, 11, 11],
                 'Krishna Defence & Allied Industries': [null, null, 17, 24, 31],
+                'Centum Electronics': [8, 11, 16, 17, 19],
+                'Vinyas Innovativ': [11, 18, 19, 16, 19],
             },
             cellNotes: {
                 'Raymond': 'FY24–FY26 distorted by the demergers of its lifestyle and real-estate businesses.',
@@ -180,6 +189,8 @@ export const aerospaceDefence: SectorOverview = {
                 'Aartech Solonics': [185, 207, 144, 196, 214],
                 'Mishra Dhatu Nigam (MIDHANI)': [null, 132, 110, 139, null],
                 'Krishna Defence & Allied Industries': [null, 219, 214, 276, 80],
+                'Centum Electronics': [320, 244, 252, 272, 227],
+                'Vinyas Innovativ': [217, 173, 193, 216, 232],
             },
         },
         {
@@ -209,6 +220,8 @@ export const aerospaceDefence: SectorOverview = {
                 'Aartech Solonics': [66, null, null, -94, -12, -33],
                 'Mishra Dhatu Nigam (MIDHANI)': [20, -14, 111, 99, 65, 52],
                 'Krishna Defence & Allied Industries': [null, -78, -19, -35, 162, 60],
+                'Centum Electronics': [158, 39, 106, -20, 23, 45],
+                'Vinyas Innovativ': [100, 57, -88, 22, -52, -17],
             },
             cellNotes: {
                 'Raymond': 'FY24 and the five-year figure are distorted by the demergers.',
@@ -244,6 +257,8 @@ export const aerospaceDefence: SectorOverview = {
                 'Aartech Solonics': [8.9, -24.6, 2.6, -5.5, -3.0, -4.2],
                 'Mishra Dhatu Nigam (MIDHANI)': [-8.6, -12.4, 12.8, 13.9, 8.8, 4.1],
                 'Krishna Defence & Allied Industries': [null, -15.6, -4.7, -12.6, 26.9, 4.5],
+                'Centum Electronics': [16.8, 2.2, 9.7, -4.7, -1.2, 2.6],
+                'Vinyas Innovativ': [5.3, 4.9, -18.9, 1.7, -12.2, -5.6],
             },
             cellNotes: {
                 'Azad Engineering': 'FY26: capex was almost the whole year’s sales as it built dedicated customer plants ahead of revenue.',
@@ -279,6 +294,8 @@ export const aerospaceDefence: SectorOverview = {
                 'Aartech Solonics': [-0.2, 1.0, 3.8, 2.0, 0.4],
                 'Mishra Dhatu Nigam (MIDHANI)': [0.8, 1.8, 2.1, 1.4, 0.9],
                 'Krishna Defence & Allied Industries': [null, 1.2, -2.2, -0.4, -0.5],
+                'Centum Electronics': [1.7, 1.6, 1.0, -0.1, 0.0],
+                'Vinyas Innovativ': [7.4, 3.9, 2.5, 2.2, 1.9],
             },
             cellNotes: {
                 'Raymond': 'Borrowings minus cash only. Its ₹1,695cr of investments are not counted: about ₹1,057cr of that is shares in group and promoter companies, and only about ₹600cr is spare money (FY26 annual report). FY24 is distorted by the demergers.',
@@ -313,6 +330,8 @@ export const aerospaceDefence: SectorOverview = {
                 'Aartech Solonics': [1.3, 2.4, 2.0, 1.3, 1.2, 1.6],
                 'Mishra Dhatu Nigam (MIDHANI)': [14.7, 8.4, 7.4, 6.3, 4.1, 7.8],
                 'Krishna Defence & Allied Industries': [null, 4.7, 1.9, 6.8, 8.2, 6.3],
+                'Centum Electronics': [2.7, 2.0, 3.6, 2.0, 4.1, 3.0],
+                'Vinyas Innovativ': [0.5, 0.2, 9.8, 0.6, 6.0, 3.9],
             },
             cellNotes: {
                 'ideaForge Technology': 'Includes capitalised research spending on new drones.',
@@ -346,6 +365,8 @@ export const aerospaceDefence: SectorOverview = {
                 'Aartech Solonics': [3.2, 4.4, 6.5, 7.2, 9.1],
                 'Mishra Dhatu Nigam (MIDHANI)': [0.9, 0.9, 1.0, 1.0, 1.1],
                 'Krishna Defence & Allied Industries': [null, 5.3, 7.1, 8.3, 7.2],
+                'Centum Electronics': [3.1, 4.6, 5.6, 6.8, 7.0],
+                'Vinyas Innovativ': [13.9, 18.1, 7.5, 9.9, 7.9],
             },
         },
         {
@@ -376,6 +397,8 @@ export const aerospaceDefence: SectorOverview = {
                 'Aartech Solonics': [null],
                 'Mishra Dhatu Nigam (MIDHANI)': [1.8],
                 'Krishna Defence & Allied Industries': [0.4],
+                'Centum Electronics': [1.8],
+                'Vinyas Innovativ': [2.5],
             },
             cellNotes: {
                 'Azad Engineering': 'About ₹6,500cr across multi-year dedicated-plant contracts, delivered over many years.',
@@ -760,6 +783,10 @@ export const aerospaceDefence: SectorOverview = {
                     label: 'Not measurable on earnings',
                     text: "**Aequs** loses money and trades at about 12 times trailing sales, so the price assumes its 'Vision 2031' of four to six times today's revenue at 18–22% margins largely works. **ideaForge**'s trailing profit is about ₹4cr, so its P/E means nothing; judge it on whether the Army's orders arrive and on cash after capitalised development.",
                 },
+                {
+                    label: 'Centum and Vinyas, moved here from EMS',
+                    text: "**Centum Electronics** and **Vinyas Innovativ** joined this note from EMS & Electronics on 21 December 2026: defence, space and aerospace are about 54% of Centum's sales (FY26) and 70–75% of Vinyas's, with 85–90% of Vinyas's order book. Both sit with the Indian defence electronics makers. **Centum** needs about {need:Centum Electronics|31}% a year against my ~24%, so it is Stretched; its trailing profit mixes a one-time ₹94cr gain with losses from the exited French arm, but its underlying standalone profit before one-offs is of a similar size, so the live figure is a fair guide. **Vinyas** needs about {need:Vinyas Innovativ|27–28}% against my ~24%, a Full price for a business with open questions over up to ₹550cr of approved dealings with its Israeli joint venture and US associate.",
+                },
             ],
             embed: 'valuation',
         },
@@ -873,6 +900,18 @@ export const aerospaceDefence: SectorOverview = {
             what: "Bhopal micro-cap: BTS 2000 bus-transfer systems for power plants and refineries, control and relay panels, trading, and early defence power modules and ultracapacitors.",
             view: "**Too small, and its profit leans on treasury gains.** The bus-transfer product is a genuine niche with 35–40% gross margins and export wins against ABB, but defence is about ₹1.6cr a quarter, operating cash was negative in FY25 and FY26, R&D is capitalised, and ₹1.64cr of Q1's ₹2.19cr pre-tax profit was other income, largely gains on listed shares.",
             watch: 'A disclosed order book above ₹25cr; a first sizeable defence order; operating cash turning positive.',
+        },
+        {
+            company: 'Centum Electronics', rank: 19, stance: 'PRICED', segment: ELEC,
+            what: "Bengaluru maker of defence, space and radar systems to its own designs (28% of sales), plus contract manufacturing for global industrial and semiconductor-equipment customers (72%); India-only since leaving France in June 2026.",
+            view: "**Real design skill, but Q1 undercut the story.** The order book is ₹1,797cr (+31%), own-design order inflow rose 150% in Q1 and semiconductor-equipment sales passed ₹100cr in FY26. But Q1 revenue grew only 11% at an 11.3% margin, guidance slipped to about 25% growth and ‘above 13%’ margin, stock is 254 days, and the chairman sold 4.53% in 2025. The price needs about {need:Centum Electronics|31}% against my ~24%, so I move it from follow to wait. **9 Dec 2026:** the price briefly fitted in November and CRISIL raised its rating two notches to A-/Stable on 7 December, but the price reads {label:Centum Electronics|full} again and the Q2 results call is still to be read here, so it stays wait.",
+            watch: 'Own-design revenue jumping in H2 (helicopter radar, satellites); semiconductor sales toward $25–30m; lease terms for the new plant on promoter-group land.',
+        },
+        {
+            company: 'Vinyas Innovativ', rank: 20, stance: 'SCALEUP', segment: ELEC,
+            what: "Mysuru contract manufacturer of circuit boards, cables and systems for defence, aerospace, industrial and medical customers, about half exported; listed on the NSE SME platform and reporting half-yearly.",
+            view: "**A defence order book at a full price, with related-party questions.** FY26 revenue grew 30% to ₹514cr at a 12% margin, the order book is ₹1,309cr (2.5 times sales), and CRISIL upgraded it to A- in August. But operating cash was −₹32cr, the promoter owns 29%, and shareholders approved up to ₹550cr of dealings with two part-owned associates. The price needs about {need:Vinyas Innovativ|27–28}% a year against my ~24%. **4 Oct 2026:** the price check now reads {label:Vinyas Innovativ|fits} after the share fell, but it stays wait: no profit has yet arrived as operating cash over five years, and the H1 FY27 results (October–November) must show cash before it can move up. **9 Dec 2026:** the H1 FY27 margin of 11.7% met the raised 11–12% guide, but that was never the question; it stays wait until the H1 cash flow shows profit arriving as cash. Singularity Equity Fund rose above 5% in November by converting warrants, part of the ₹150cr issue already counted here.",
+            watch: 'H1 FY27 results in October: March receivables collected and operating cash positive; revenue flowing through Nexus and the US associate; the remaining ₹89cr of warrant money.',
         },
     ],
 

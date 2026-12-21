@@ -87,8 +87,6 @@ CONFIG = {
     'ems-electronics': {
         'Avalon Tech': ('AVALON', None, PCB, False),
         'Cyient DLM': ('CYIENTDLM', None, PCB, False),
-        'Centum Electronics': ('CENTUM_s', None, PCB, False),
-        'Vinyas Innovativ': ('VINYAS_s', None, PCB, False),
         'Aimtron': ('AIMTRON_s', None, PCB, False),
         'Syrma SGS Tech.': ('SYRMA', None, PCB, False),
         'Kaynes Technology': ('KAYNES', None, PCB, False),
@@ -134,6 +132,8 @@ CONFIG = {
         'ideaForge Technology': ('IDEAFORGE', None, PCB, True),
         'Krishna Defence & Allied Industries': ('KRISHNADEF', None, HR, False),
         'Digilogic Systems': ('544684_s', None, PCB, False),
+        'Centum Electronics': ('CENTUM_s', None, PCB, False),
+        'Vinyas Innovativ': ('VINYAS_s', None, PCB, False),
         'Aartech Solonics': ('AARTECH', None, PCB, False),
     },
     'bearings': {

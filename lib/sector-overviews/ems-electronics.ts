@@ -26,8 +26,6 @@ export const emsElectronics: SectorOverview = {
         myGrowth: {
             'Avalon Tech': 27,
             'Cyient DLM': 25,
-            'Centum Electronics': 24,
-            'Vinyas Innovativ': 24,
             'Aimtron': 28,
             'Syrma SGS Tech.': 24,
             'Kaynes Technology': 20,
@@ -51,13 +49,11 @@ export const emsElectronics: SectorOverview = {
             unit: '%',
             periods: Q,
             scale: 'sequential',
-            source: 'Filed quarterly results, operating profit ÷ sales. Consolidated, except Centum, Vinyas and Maxvolt (standalone).',
-            note: 'Aimtron, Vinyas, Sahasra and Maxvolt (SME platforms) report half-yearly: H1 and H2 FY26 sit in the Q2 and Q4 columns.',
+            source: 'Filed quarterly results, operating profit ÷ sales. Consolidated, except Maxvolt (standalone).',
+            note: 'Aimtron, Sahasra and Maxvolt (SME platforms) report half-yearly: H1 and H2 FY26 sit in the Q2 and Q4 columns.',
             values: {
                 'Avalon Tech': [9, 10, 11, 12, 12],
                 'Cyient DLM': [9, 10, 9, 12, 10],
-                'Centum Electronics': [14, 12, 11, 13, 11],
-                'Vinyas Innovativ': [null, 10, null, 13, null],
                 'Aimtron': [null, 24, null, 20, null],
                 'Syrma SGS Tech.': [9, 10, 13, 12, 10],
                 'Kaynes Technology': [17, 16, 15, 16, 16],
@@ -71,7 +67,6 @@ export const emsElectronics: SectorOverview = {
             cellNotes: {
                 'Maxvolt Energy Indus': 'Half-yearly, standalone. H2 FY26 fell to 10.3% as imported cells got dearer, the rupee weakened and more sales went to vehicle makers at lower margins.',
                 'Syrma SGS Tech.': 'Q1 FY27: more consumer work in the mix, and passing on higher component costs lowers the percentage margin even when rupee profit holds.',
-                'Centum Electronics': 'Standalone (continuing business). Its French subsidiary was exited in June 2026.',
                 'PG Electroplast': 'Paid a fixed fee per unit, so rising copper and aluminium prices shrink the percentage margin even when profit per unit is stable.',
                 'Aimtron': 'Half-yearly, consolidated. FY26 includes two months of the US business it bought (AIC), which earns about 11%.',
             },
@@ -87,8 +82,6 @@ export const emsElectronics: SectorOverview = {
             values: {
                 'Avalon Tech': [62, 39, 49, 40, 50],
                 'Cyient DLM': [8, -20, -32, -14, 35],
-                'Centum Electronics': [39, 23, 27, 26, 11],
-                'Vinyas Innovativ': [null, 41, null, 22, null],
                 'Aimtron': [null, 112, null, 75, null],
                 'Syrma SGS Tech.': [-19, 38, 45, 59, 68],
                 'Kaynes Technology': [34, 58, 22, 26, 41],
@@ -113,13 +106,11 @@ export const emsElectronics: SectorOverview = {
             unit: '%',
             periods: FY,
             scale: 'sequential',
-            source: 'Filed annual ratios: return on capital employed. Consolidated, except Centum, Aimtron, Vinyas, Virtuoso, Sahasra and Maxvolt (standalone, for five comparable years).',
+            source: 'Filed annual ratios: return on capital employed. Consolidated, except Aimtron, Virtuoso, Sahasra and Maxvolt (standalone, for five comparable years).',
             note: 'Returns fell at IKIO, Kaynes and PG Electroplast after they raised equity and built plants that are not yet full.',
             values: {
                 'Avalon Tech': [24, 17, 6, 13, 19],
                 'Cyient DLM': [null, null, 14, 11, 10],
-                'Centum Electronics': [8, 11, 16, 17, 19],
-                'Vinyas Innovativ': [11, 18, 19, 16, 19],
                 'Aimtron': [-6, 45, 34, 29, 29],
                 'Syrma SGS Tech.': [16, 15, 10, 12, 17],
                 'Kaynes Technology': [25, 22, 15, 14, 13],
@@ -146,8 +137,6 @@ export const emsElectronics: SectorOverview = {
             values: {
                 'Avalon Tech': [152, 187, 223, 182, 160],
                 'Cyient DLM': [null, 150, 131, 189, 270],
-                'Centum Electronics': [320, 244, 252, 272, 227],
-                'Vinyas Innovativ': [217, 173, 193, 216, 232],
                 'Aimtron': [194, 296, 257, 161, 241],
                 'Syrma SGS Tech.': [99, 95, 76, 52, 48],
                 'Kaynes Technology': [148, 162, 123, 102, 193],
@@ -174,8 +163,6 @@ export const emsElectronics: SectorOverview = {
             values: {
                 'Avalon Tech': [16, -12, 27, 22, 33, 18],
                 'Cyient DLM': [null, 61, -64, -45, 43, -5],
-                'Centum Electronics': [158, 39, 106, -20, 23, 45],
-                'Vinyas Innovativ': [100, 57, -88, 22, -52, -17],
                 'Aimtron': [null, -36, 29, -56, -4, -10],
                 'Syrma SGS Tech.': [-10, -36, -54, 54, 53, 20],
                 'Kaynes Technology': [22, -25, 34, -20, -104, -41],
@@ -201,13 +188,11 @@ export const emsElectronics: SectorOverview = {
             periods: [...FY, '5 yrs'],
             scale: 'diverging',
             legend: ['Burning cash', 'Generating cash'],
-            source: 'Filed cash-flow statements (Screener): operating cash minus spending on fixed assets, as a share of sales. The last column uses all filed years. Consolidated, except Centum, Vinyas, Aimtron, Sahasra, Virtuoso and Maxvolt (standalone).',
+            source: 'Filed cash-flow statements (Screener): operating cash minus spending on fixed assets, as a share of sales. The last column uses all filed years. Consolidated, except Aimtron, Sahasra, Virtuoso and Maxvolt (standalone).',
             note: 'Shows who funds growth from its own cash and who needs borrowing or new shares. Acquisitions are not included, which flatters Amber, Kaynes and Aimtron.',
             values: {
                 'Avalon Tech': [-0.2, -4.2, -2.2, -1.9, 0.2, -1.5],
                 'Cyient DLM': [null, 5.5, -8.8, -7.4, 0.7, -3.4],
-                'Centum Electronics': [16.8, 2.2, 9.7, -4.7, -1.2, 2.6],
-                'Vinyas Innovativ': [5.3, 4.9, -18.9, 1.7, -12.2, -5.6],
                 'Aimtron': [-53.8, -11.7, 3.3, -19.6, -2.5, -9.4],
                 'Syrma SGS Tech.': [-8.1, -9.2, -14.2, -1.8, 2.0, -4.7],
                 'Kaynes Technology': [-3.0, -8.9, -16.3, -37.9, -50.7, -32.9],
@@ -239,8 +224,6 @@ export const emsElectronics: SectorOverview = {
             values: {
                 'Avalon Tech': [3.1, -0.7, 1.6, 0.7, 0.8],
                 'Cyient DLM': [null, 2.1, -3.1, 0.1, 0.4],
-                'Centum Electronics': [1.7, 1.6, 1.0, -0.1, 0.0],
-                'Vinyas Innovativ': [7.4, 3.9, 2.5, 2.2, 1.9],
                 'Aimtron': [null, 0.7, 0.5, -0.9, -0.2],
                 'Syrma SGS Tech.': [1.4, 1.7, 2.7, 1.1, 0.2],
                 'Kaynes Technology': [1.8, -1.9, -4.7, -0.4, 0.2],
@@ -270,8 +253,6 @@ export const emsElectronics: SectorOverview = {
             values: {
                 'Avalon Tech': [2.1, 2.9, 4.2, 4.2, 3.4, 3.4],
                 'Cyient DLM': [null, 1.0, 2.9, 3.3, 3.6, 2.9],
-                'Centum Electronics': [2.7, 2.0, 3.6, 2.0, 4.1, 3.0],
-                'Vinyas Innovativ': [0.5, 0.2, 9.8, 0.6, 6.0, 3.9],
                 'Aimtron': [84.6, 2.2, 4.3, 8.2, 1.7, 7.3],
                 'Syrma SGS Tech.': [7.1, 5.8, 10.7, 6.5, 4.0, 6.5],
                 'Kaynes Technology': [5.9, 5.2, 21.2, 34.9, 34.2, 26.8],
@@ -294,12 +275,10 @@ export const emsElectronics: SectorOverview = {
             periods: FY,
             scale: 'sequential',
             source: 'Filed accounts (Screener): sales ÷ net fixed assets at year end.',
-            note: 'Higher means more sales from each rupee of plant and machinery. Assembly (Avalon, Centum, Vinyas) needs little plant; circuit-board, chip and compressor plants need a lot.',
+            note: 'Higher means more sales from each rupee of plant and machinery. Assembly (Avalon, Cyient DLM) needs little plant; circuit-board, chip and compressor plants need a lot.',
             values: {
                 'Avalon Tech': [7.4, 7.4, 5.9, 5.9, 8.3],
                 'Cyient DLM': [null, 5.2, 6.2, 4.4, 3.6],
-                'Centum Electronics': [3.1, 4.6, 5.6, 6.8, 7.0],
-                'Vinyas Innovativ': [13.9, 18.1, 7.5, 9.9, 7.9],
                 'Aimtron': [1.0, 3.7, 4.0, 5.1, 8.9],
                 'Syrma SGS Tech.': [3.4, 3.8, 2.9, 3.3, 3.3],
                 'Kaynes Technology': [6.2, 8.5, 5.7, 3.2, 2.3],
@@ -328,8 +307,6 @@ export const emsElectronics: SectorOverview = {
             values: {
                 'Avalon Tech': [1.3],
                 'Cyient DLM': [1.9],
-                'Centum Electronics': [1.8],
-                'Vinyas Innovativ': [2.5],
                 'Aimtron': [2.3],
                 'Syrma SGS Tech.': [1.2],
                 'Kaynes Technology': [2.3],
@@ -693,7 +670,7 @@ export const emsElectronics: SectorOverview = {
                 },
                 {
                     label: 'Which profit the price is measured against',
-                    text: "The live P/E uses reported trailing profit, which misleads in five cases. **Amber**'s reported profit is well below its own ‘adjusted’ profit (₹226cr against ₹338cr in FY26), but exceptional items recur, so I do not accept the adjusted figure either; my ~22% already assumes some recovery. **Centum**'s trailing profit mixes the one-time ₹94cr gain with losses from the exited French arm; its underlying standalone profit before one-offs is of a similar size, so the live figure is a fair guide. **Cyient DLM**'s includes the ₹19.6cr earn-out reversal, so on normalised profit it is dearer than it looks. **Sahasra**'s leans on other income, which will shrink as its IPO money is spent. **Maxvolt**'s consolidated profit is ₹3.6cr higher than its standalone profit only because of a one-off tax credit, so I measure it on the standalone figure (₹24.4cr), which also includes an H2 profit that fell 11% from H1.",
+                    text: "The live P/E uses reported trailing profit, which misleads in four cases. **Amber**'s reported profit is well below its own ‘adjusted’ profit (₹226cr against ₹338cr in FY26), but exceptional items recur, so I do not accept the adjusted figure either; my ~22% already assumes some recovery. **Cyient DLM**'s includes the ₹19.6cr earn-out reversal, so on normalised profit it is dearer than it looks. **Sahasra**'s leans on other income, which will shrink as its IPO money is spent. **Maxvolt**'s consolidated profit is ₹3.6cr higher than its standalone profit only because of a one-off tax credit, so I measure it on the standalone figure (₹24.4cr), which also includes an H2 profit that fell 11% from H1.",
                 },
                 {
                     label: 'Fits',
@@ -701,11 +678,11 @@ export const emsElectronics: SectorOverview = {
                 },
                 {
                     label: 'Full',
-                    text: "**Syrma** needs about {need:Syrma SGS Tech.|31}% a year against my ~24%; **Avalon** about {need:Avalon Tech|36}% against my ~27% (both cut on 24 Oct); **Aimtron** about {need:Aimtron|33}% against ~28%; and **Vinyas** about {need:Vinyas Innovativ|27–28}% against ~24%. Syrma and Avalon are full prices for good businesses: a fall of roughly a third in either would bring them within my estimate. Vinyas and Aimtron are full prices for businesses with open governance questions, which is why they rank lower despite similar gaps.",
+                    text: "**Syrma** needs about {need:Syrma SGS Tech.|31}% a year against my ~24%; **Avalon** about {need:Avalon Tech|36}% against my ~27% (both cut on 24 Oct); and **Aimtron** about {need:Aimtron|33}% against ~28%. Syrma and Avalon are full prices for good businesses: a fall of roughly a third in either would bring them within my estimate. Aimtron is a full price for a business with open governance questions, which is why it ranks lower despite a similar gap.",
                 },
                 {
                     label: 'Stretched',
-                    text: "**Centum** (needs about {need:Centum Electronics|31}% against my ~24%), **Cyient DLM** (about {need:Cyient DLM|31}% against ~25%) and **Kaynes** (about {need:Kaynes Technology|28}% against ~20%) are good businesses priced ahead of what they are delivering. **PG Electroplast** (about {need:PG Electroplast|29}% against ~22%), **Virtuoso** (about {need:Virtuoso Optoelectro|33}% against ~25%) and **Amber** (about {need:Amber Enterprises|35–36}% against ~22%) are thin-margin appliance assembly priced like high-return businesses. **Sahasra** has run up since this was written and now needs close to {need:Sahasra Electronic|29}% a year against my ~20%; it is an avoid whatever the price. **The gap is widest where the accounts are weakest (Amber).**",
+                    text: "**Cyient DLM** (needs about {need:Cyient DLM|31}% against my ~25%) and **Kaynes** (about {need:Kaynes Technology|28}% against ~20%) are good businesses priced ahead of what they are delivering. **PG Electroplast** (about {need:PG Electroplast|29}% against ~22%), **Virtuoso** (about {need:Virtuoso Optoelectro|33}% against ~25%) and **Amber** (about {need:Amber Enterprises|35–36}% against ~22%) are thin-margin appliance assembly priced like high-return businesses. **Sahasra** has run up since this was written and now needs close to {need:Sahasra Electronic|29}% a year against my ~20%; it is an avoid whatever the price. **The gap is widest where the accounts are weakest (Amber).**",
                 },
             ],
             embed: 'valuation',
@@ -730,18 +707,6 @@ export const emsElectronics: SectorOverview = {
             what: "Noida designer and maker of LED lighting (home, retail, refrigeration and car lamps), hearables and wearables, and Honeywell alarm products, for brands in India and abroad.",
             view: "**A price that fits, on a business that has lost its old margins.** Revenue grew 41% in Q1 and the home-lighting work for one big customer is now 27% of sales. But the operating margin has halved since FY23, guidance was trimmed to 18–20% growth at 13–14%, the cash cycle is 253 days, operating cash was only ₹88cr against ₹236cr of profit over FY22–FY26 (37%), and free cash has been negative three years running. The price needs about {need:IKIO Technologies|20}% a year, close to my ~18%.",
             watch: 'Margin holding at 13–14% as chip costs bite; Block II filling and asset turns rising from about 2 times; Signify volumes after its Dixon venture.',
-        },
-        {
-            company: 'Centum Electronics', rank: 4, stance: 'PRICED', segment: HIGHMIX,
-            what: "Bengaluru maker of defence, space and radar systems to its own designs (28% of sales), plus contract manufacturing for global industrial and semiconductor-equipment customers (72%); India-only since leaving France in June 2026.",
-            view: "**Real design skill, but Q1 undercut the story.** The order book is ₹1,797cr (+31%), own-design order inflow rose 150% in Q1 and semiconductor-equipment sales passed ₹100cr in FY26. But Q1 revenue grew only 11% at an 11.3% margin, guidance slipped to about 25% growth and ‘above 13%’ margin, stock is 254 days, and the chairman sold 4.53% in 2025. The price needs about {need:Centum Electronics|31}% against my ~24%, so I move it from follow to wait. **9 Dec 2026:** the price briefly fitted in November and CRISIL raised its rating two notches to A-/Stable on 7 December, but the price reads {label:Centum Electronics|full} again and the Q2 results call is still to be read here, so it stays wait.",
-            watch: 'Own-design revenue jumping in H2 (helicopter radar, satellites); semiconductor sales toward $25–30m; lease terms for the new plant on promoter-group land.',
-        },
-        {
-            company: 'Vinyas Innovativ', rank: 5, stance: 'SCALEUP', segment: HIGHMIX,
-            what: "Mysuru contract manufacturer of circuit boards, cables and systems for defence, aerospace, industrial and medical customers, about half exported; listed on the NSE SME platform and reporting half-yearly.",
-            view: "**A defence order book at a full price, with related-party questions.** FY26 revenue grew 30% to ₹514cr at a 12% margin, the order book is ₹1,309cr (2.5 times sales), and CRISIL upgraded it to A- in August. But operating cash was −₹32cr, the promoter owns 29%, and shareholders approved up to ₹550cr of dealings with two part-owned associates. The price needs about {need:Vinyas Innovativ|27–28}% a year against my ~24%. **4 Oct 2026:** the price check now reads {label:Vinyas Innovativ|fits} after the share fell, but it stays wait: no profit has yet arrived as operating cash over five years, and the H1 FY27 results (October–November) must show cash before it can move up. **9 Dec 2026:** the H1 FY27 margin of 11.7% met the raised 11–12% guide, but that was never the question; it stays wait until the H1 cash flow shows profit arriving as cash. Singularity Equity Fund rose above 5% in November by converting warrants, part of the ₹150cr issue already counted here.",
-            watch: 'H1 FY27 results in October: March receivables collected and operating cash positive; revenue flowing through Nexus and the US associate; the remaining ₹89cr of warrant money.',
         },
         {
             company: 'Cyient DLM', rank: 6, stance: 'TURNAROUND', segment: HIGHMIX,
