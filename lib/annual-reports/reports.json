@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:37:43.778Z",
+ "updated": "2026-12-21T13:00:05.810Z",
  "reports": [
   {
    "company": "Aartech Solonics",
@@ -6595,6 +6595,25 @@
     "The company continues to support weaker subsidiaries, carrying ₹289.9 crore in investments alongside loans and outstanding guarantees."
    ],
    "researchedOn": "2026-09-27"
+  },
+  {
+   "company": "Sunflag Iron & Steel",
+   "sector": "Iron and Steel",
+   "year": "FY26",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1e359055-7133-4531-afaa-26925e9541de.pdf",
+   "auditor": "The auditor gave an unmodified opinion on the FY26 standalone accounts. There were no qualifications or emphasis of matter paragraphs. Revenue recognition was noted as the key audit matter.",
+   "relatedParties": "Key management pay for FY26 included ₹6.12 crore for MD Pranav Bhardwaj, ₹1.96 crore for Technical Director R.V. Dalvi, and ₹1.07 crore for CFO S. Mahadevan. The company provided ₹8.22 crore for directors' commissions, up from ₹4.16 crore in FY25. It made sales of ₹32.7 crore to the joint venture Ramesh Sunwire. It paid ₹0.57 crore in rent to promoter company Haryana Televisions and a ₹2.36 crore royalty to Daido Steel. A ₹7.37 crore loan to subsidiary Khappa Coal is fully provided for.",
+   "contingent": "The company reported tax disputes of ₹17.2 crore and other legal cases of ₹0.16 crore. Civil matters totaling ₹15 crore, which include an ₹11 crore arbitral award under challenge, are not counted as contingent liabilities. Capital commitments stood at ₹120.5 crore.",
+   "outlook": "Management is expanding into aerospace, defence, nuclear, thermal power boilers, and super alloys, securing vendor approvals from entities like ISRO units, HAL, BrahMos, DRDO, and NPCIL. The super-alloy plant can now manufacture plates and rings. The company notes that electric vehicles are a long-term threat to demand for auto steel grades. It is evaluating coal and iron-ore mines to secure raw materials.",
+   "other": "Production in FY26 included 4,67,540 tonnes of rolled products. Exports grew to ₹114 crore out of ₹3,939 crore in total sales, up from ₹48 crore in FY25. Daido Steel of Japan holds about a 10% stake. 74 lakh shares of Lloyds Metals & Energy are pledged to Indian Bank for loans. The hydro project Sunflag Power has been stuck in court since 2023, and three coal-block companies have been idle since 2014.",
+   "flags": [
+    "Directors' commissions nearly doubled to ₹8.22 crore in FY26 from ₹4.16 crore in FY25.",
+    "A ₹7.37 crore loan to the subsidiary Khappa Coal is fully provided for.",
+    "74 lakh shares of Lloyds Metals & Energy are pledged to Indian Bank for loans.",
+    "The Sunflag Power hydro project has been stuck in court since 2023.",
+    "Three coal-block companies have remained idle since 2014."
+   ],
+   "researchedOn": "2026-12-21"
   },
   {
    "company": "Sunteck Realty",

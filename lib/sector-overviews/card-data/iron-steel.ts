@@ -2,6 +2,136 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const ironSteelCharts: Record<string, ProfileCharts> = {
+    "Sunflag Iron & Steel": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 63
+                },
+                {
+                    "label": "Staff",
+                    "share": 4
+                },
+                {
+                    "label": "Other costs",
+                    "share": 21
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 12
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Iron ore price",
+            "periods": [
+                "Q2 FY24",
+                "Q3 FY24",
+                "Q4 FY24",
+                "Q1 FY25",
+                "Q2 FY25",
+                "Q3 FY25",
+                "Q4 FY25",
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q3 FY26",
+                "Q4 FY26",
+                "Q1 FY27",
+                "Q2 FY27"
+            ],
+            "margin": [
+                11.5,
+                11.4,
+                10.8,
+                8.9,
+                11.3,
+                12.3,
+                11.3,
+                11.7,
+                10.4,
+                14.0,
+                12.4,
+                11.0,
+                10.6
+            ],
+            "index": [
+                100,
+                109,
+                123,
+                130,
+                123,
+                131,
+                128,
+                133,
+                128,
+                121,
+                123,
+                136,
+                null
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                398.0,
+                446.0,
+                375.0,
+                389.0,
+                477.0
+            ],
+            "ocf": [
+                43.0,
+                278.0,
+                244.0,
+                192.0,
+                390.0
+            ],
+            "fcf": [
+                -296.0,
+                110.0,
+                118.0,
+                104.0,
+                262.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "29.9x",
+                "note": "Screener. Misleading here: the 6 crore Lloyds Metals shares it owns (about ₹9,200cr at ₹1,530) are worth more than the whole company (₹6,743cr) but earn it only a small dividend."
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "14.2x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year. Counts the Lloyds Metals stake as part of the price, so it overstates what the steel business costs; take the stake out and the steel business comes free."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹294cr",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "55%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "12%"
+            }
+        ],
+        "statsAsOf": "21 Dec 2026"
+    },
     "Aeroflex Industries": {
         "costSplit": {
             "year": "FY26",
@@ -2962,6 +3092,12 @@ export const ironSteelCharts: Record<string, ProfileCharts> = {
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const ironSteelValuationInputs: Record<string, ValuationInput> = {
+    "Sunflag Iron & Steel": {
+        "netDebt": 294,
+        "ttmEbitda": 494.0,
+        "mcapAtWriting": 6743.0,
+        "peAtWriting": 29.9
+    },
     "Aeroflex Industries": {
         "netDebt": -61,
         "ttmEbitda": 118.0,

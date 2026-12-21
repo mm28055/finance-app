@@ -40210,6 +40210,44 @@
      "bio": "Presented the restated Q2 FY27 results and the ₹868cr treasury on the December 2026 call."
     }
    ]
+  },
+  {
+   "company": "Sunflag Iron & Steel",
+   "sector": "Iron and Steel",
+   "style": "Promoter-run",
+   "styleNote": "Flagship of the Nagpur-based Sunflag group of the Bhardwaj family, which holds 51.2%. Ravi Bhushan Bhardwaj (82), who ran it from 1998 to 2015, is non-executive Chairman; his son Pranav is Managing Director, re-appointed for five years from January 2026, and his other son Suhrit is a non-executive director. Japan's Daido Steel owns about 10% and supplies technology. The company holds no results calls.",
+   "people": [
+    {
+     "name": "Ravi Bhushan Bhardwaj",
+     "role": "Non-executive Chairman",
+     "since": "On the board since 1998; Chairman since December 2016",
+     "family": true,
+     "relation": "Promoter; co-founder of the Sunflag group with his late brother P.B. Bhardwaj",
+     "bio": "Vice Chairman and MD from 1998 to 2015. Aged 82, a Kenyan national; commission of ₹1.1cr in FY26."
+    },
+    {
+     "name": "Pranav Bhardwaj",
+     "role": "Managing Director",
+     "since": "MD; re-appointed for five years from 17 January 2026",
+     "family": true,
+     "relation": "Son of Ravi Bhushan Bhardwaj",
+     "bio": "Second generation; runs the business. Paid ₹6.1cr in FY26 (+16%)."
+    },
+    {
+     "name": "Ramchandra Vasant Dalvi",
+     "role": "Director (Technical)",
+     "since": "Joined 2015; on the board since August 2017",
+     "family": false,
+     "bio": "IIT Bombay metallurgist; earlier at Mukand (1972–2001) and Facor Steels, where he was Director (Technical). Runs the Warthi plant. Re-appointed to August 2029."
+    },
+    {
+     "name": "S. Mahadevan Iyer",
+     "role": "Chief Financial Officer",
+     "since": "CFO",
+     "family": false,
+     "bio": "Paid ₹1.07cr in FY26."
+    }
+   ]
   }
  ]
 }

@@ -49325,6 +49325,52 @@
     }
    ],
    "source": "Post-demerger business-update call (4 Dec 2026, BSE transcript)"
+  },
+  {
+   "company": "Sunflag Iron & Steel",
+   "fingerprint": "e61ac6af7acd1b11",
+   "checkedOn": "2026-12-21",
+   "lines": {
+    "heading": "How full the plant is (FY26)",
+    "items": [
+     {
+      "name": "Rolled bars and rods, Bhandara",
+      "size": "about 5 lakh t a year",
+      "usedPct": 94,
+      "usedLabel": "about 94% used",
+      "tight": true,
+      "tightLabel": "close to full",
+      "note": "4,67,540 t in FY26, up 4%; no new rolling capacity announced"
+     },
+     {
+      "name": "Steel melting",
+      "size": "about 5 lakh t a year",
+      "usedPct": 99,
+      "usedLabel": "about full",
+      "tight": true,
+      "tightLabel": "about as full as it gets",
+      "note": "4,97,506 t melted in FY26"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "FY22",
+     "tone": "done",
+     "text": "Super-alloy plant (vacuum melting and remelting) commissioned; approvals from ISRO centres, HAL, DRDO and NPCIL since"
+    },
+    {
+     "when": "Dec 2024",
+     "tone": "done",
+     "text": "71 MW solar plant (31% joint venture with ReNew) starts supplying power"
+    },
+    {
+     "when": "FY27–FY28",
+     "tone": "maybe",
+     "text": "Coal and iron-ore blocks at clearance stages; none has a stated start date"
+    }
+   ],
+   "source": "FY26 annual report and CARE rating report (Feb 2026)"
   }
  ]
 }

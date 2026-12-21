@@ -43661,6 +43661,24 @@
    "text": "The 15,000-tonne expansion to 115,000 tonnes starts production by about April 2028",
    "due": "Q1 FY29",
    "project": "heg-graphite-electrode-115k"
+  },
+  {
+   "company": "Sunflag Iron & Steel",
+   "sector": "Iron and Steel",
+   "createdOn": "2026-12-21",
+   "status": "pending",
+   "id": "sunflag-iron-steel-q3fy27-1",
+   "text": "Revenue growth of 10% or more on the year with the operating margin back at 11.5% or higher (H1 FY27: about 11%)",
+   "due": "Q3 FY27"
+  },
+  {
+   "company": "Sunflag Iron & Steel",
+   "sector": "Iron and Steel",
+   "createdOn": "2026-12-21",
+   "status": "pending",
+   "id": "sunflag-iron-steel-q4fy27-1",
+   "text": "Any step to unlock the Lloyds Metals stake (sale, distribution, buyback) or a higher dividend; FY26 dividend was ₹1 a share",
+   "due": "Q4 FY27"
   }
  ]
 }
