@@ -2,7 +2,6 @@ import { SectorList, SectorData } from "@/components/SectorList";
 import { getDashboardDataLight, getTranscriptStats } from "@/lib/data-service";
 import { TranscriptStats } from "@/components/TranscriptStats";
 import { SessionTodos } from "@/components/SessionTodos";
-import { HelpButton } from "@/components/HelpButton";
 import { sessionTodos } from "@/lib/session-todos";
 import { noteIndex } from "@/lib/sector-overviews";
 import { ScrollText } from "lucide-react";
@@ -31,7 +30,7 @@ export default async function Home() {
 
   return (
     <main className="min-h-screen bg-[#FAFBFC] p-6 pt-0 max-md:p-3">
-      {/* Sector List. The title now sits at the top of the sidebar; the help, session list,
+      {/* Sector List. The title now sits at the top of the sidebar; the session list,
           Filings and transcript cards sit on the search row. */}
       <div className="max-w-6xl">
         <SectorList
@@ -39,7 +38,6 @@ export default async function Home() {
           noteIndex={noteIndex()}
           toolbarExtras={
             <>
-              <HelpButton />
               <SessionTodos todos={todos} />
               {/* Page links as small square cards, as tall as the transcript cards beside them; one row on a phone too */}
               <div className="flex items-stretch gap-3 max-md:gap-1.5">
