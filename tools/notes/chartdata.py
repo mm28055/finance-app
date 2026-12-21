@@ -84,6 +84,7 @@ CONFIG = {
         'Schneider Ele. Infra': ('SCHNEIDER_s', None, COPPER, False),
     },
     'ems-electronics': {
+        'Epack Durable': ('EPACK', None, COPPER, True),
         'Avalon Tech': ('AVALON', None, PCB, False),
         'Aimtron': ('AIMTRON_s', None, PCB, False),
         'Syrma SGS Tech.': ('SYRMA', None, PCB, False),
@@ -468,6 +469,8 @@ CONFIG = {
         'Krsnaa Diagnostics': ('KRSNAA', None, None, False),
     },
     'retail': {
+        'Bata India': ('BATAINDIA', None, None, True),
+        'Metro Brands': ('METROBRAND', None, None, True),
         'Zota Health Care': ('ZOTA', None, None, True),
         'Vedant Fashions (Manyavar)': ('MANYAVAR_s', None, None, True),
         'Indiamart Intermesh': ('INDIAMART', None, None, True),
@@ -665,7 +668,6 @@ CONFIG = {
     'consumer-durables': {
         'Voltas': ('VOLTAS', None, COPPER, True),
         'Blue Star': ('BLUESTARCO', None, COPPER, True),
-        'Metro Brands': ('METROBRAND', None, None, True),
         'Kajaria Ceramics': ('KAJARIACER', None, None, True),
         'Century Plyboards(I)': ('CENTURYPLY', None, None, True),
         'Honasa Consumer (Mamaearth)': ('HONASA', None, None, True),
@@ -674,7 +676,6 @@ CONFIG = {
         'Crompt.Greaves Cons.': ('CROMPTON', None, COPPER, True),
         'V-Guard Industri': ('VGUARD', None, COPPER, True),
         'Whirlpool India': ('WHIRLPOOL', None, COPPER, True),
-        'Bata India': ('BATAINDIA', None, None, True),
         'Cello World': ('CELLO', None, PP, True),
         'Relaxo Footwears': ('RELAXO_s', None, None, True),
         'Eureka Forbes': ('EUREKAFORB', None, None, True),
@@ -693,11 +694,9 @@ CONFIG = {
         'Bajaj Electricals': ('BAJAJELEC', None, COPPER, True),
         'Greenply Industries': ('GREENPLY', None, None, True),
         'Orient Electric': ('ORIENTELEC_s', None, COPPER, True),
-        'Mayur Uniquoters': ('MAYURUNIQ', None, None, True),
         'Carysil': ('CARYSIL', None, None, True),
         'Stove Kraft': ('STOVEKRAFT_s', None, ALU, True),
         'Somany Ceramics': ('SOMANYCERA', None, None, True),
-        'Epack Durable': ('EPACK', None, COPPER, True),
         'Eveready Industries India': ('EVEREADY', None, None, True),
         'Sirca Paints': ('SIRCA', None, None, True),
         'Greenpanel Inds.': ('GREENPANEL_s', None, None, True),
@@ -707,6 +706,7 @@ CONFIG = {
         'Rushil Decor': ('RUSHIL', None, None, True),
     },
     'auto-related': {
+        'Mayur Uniquoters': ('MAYURUNIQ', None, None, True),
         'Shriram Pistons': ('SHRIPISTON', None, ALU, True),
         'Sona BLW Precision': ('SONACOMS', None, None, True),
         'Exide Industries': ('EXIDEIND', None, LEAD, True),

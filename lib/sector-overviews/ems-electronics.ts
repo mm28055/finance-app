@@ -34,10 +34,11 @@ export const emsElectronics: SectorOverview = {
             'Virtuoso Optoelectro': 25,
             'IKIO Technologies': 18,
             'Maxvolt Energy Indus': 20,
+            'Epack Durable': null,
         },
     },
     standfirst:
-        "Thirteen Indian electronics makers: twelve contract manufacturers that build electronics and appliances designed or branded by someone else, and one own-brand assembler of lithium battery packs. Demand is strong: KPMG expects India's EMS market to grow from US$40–45bn in FY25 to about US$150bn by FY30. But this is a thin-margin business that needs a lot of working capital and factory spending, and over five years twelve of the thirteen spent more cash than they generated. The difference between them is who they build for: aircraft, defence and industrial customers pay for reliability and stay for years, while air-conditioner brands shop on price every season. The annual reports matter here too: Amber's FY26 accounts carry a qualified audit opinion and Kaynes is changing auditor after disclosure lapses. At today's prices I would own none of them outright. Every chart uses filed results and five years of history.",
+        "Thirteen Indian electronics makers: twelve contract manufacturers that build electronics and appliances designed or branded by someone else, and one own-brand assembler of lithium battery packs. Demand is strong: KPMG expects India's EMS market to grow from US$40–45bn in FY25 to about US$150bn by FY30. But this is a thin-margin business that needs a lot of working capital and factory spending, and over five years twelve of the thirteen spent more cash than they generated. The difference between them is who they build for: aircraft, defence and industrial customers pay for reliability and stay for years, while air-conditioner brands shop on price every season. The annual reports matter here too: Amber's FY26 accounts carry a qualified audit opinion and Kaynes is changing auditor after disclosure lapses. At today's prices I would own none of them outright. Epack Durable, which designs and builds ACs and appliances for other brands, joined from Consumer Durables on 21 December 2026. Every chart uses filed results and five years of history.",
     lastUpdated: '2026-09-28',
     asOfQuarter: 'Q1 FY27',
 
@@ -61,8 +62,10 @@ export const emsElectronics: SectorOverview = {
                 'Virtuoso Optoelectro': [10, 10, 12, 9, 9],
                 'IKIO Technologies': [9, 11, 15, 16, 13],
                 'Maxvolt Energy Indus': [null, 14, null, 10, null],
+                'Epack Durable': [8, 0, 7, 4, 6],
             },
             cellNotes: {
+                "Epack Durable": "Q1 FY26 included ₹13.3cr of production-linked incentive (PLI); Q4 FY26 absorbed a ₹32.4cr reversal of PLI booked earlier in the year, partly offset by a ₹21.8cr state incentive. Q2 is the off-season loss quarter.",
                 'Maxvolt Energy Indus': 'Half-yearly, standalone. H2 FY26 fell to 10.3% as imported cells got dearer, the rupee weakened and more sales went to vehicle makers at lower margins.',
                 'Syrma SGS Tech.': 'Q1 FY27: more consumer work in the mix, and passing on higher component costs lowers the percentage margin even when rupee profit holds.',
                 'PG Electroplast': 'Paid a fixed fee per unit, so rising copper and aluminium prices shrink the percentage margin even when profit per unit is stable.',
@@ -88,8 +91,10 @@ export const emsElectronics: SectorOverview = {
                 'Virtuoso Optoelectro': [null, null, null, 32, 85],
                 'IKIO Technologies': [-6, 31, 20, 47, 41],
                 'Maxvolt Energy Indus': [null, 223, null, 148, null],
+                'Epack Durable': [-14, -44, 14, -8, 34],
             },
             cellNotes: {
+                "Epack Durable": "Contract manufacturer: Q1 FY27’s room-AC revenue rose 44% (about 30% volume, 14% price). Q2 FY26’s −44% was the wet summer’s off-season.",
                 'Kaynes Technology': 'Q1 FY27: core EMS grew about 48%; smart-meter sales fell 12% because the company slowed supplies until state utilities pay.',
                 'PG Electroplast': 'Air-conditioner sales swing with the summer: a weak season in 2025, a strong one in 2026.',
                 'Maxvolt Energy Indus': 'Half-years against the same half a year earlier, from a small base (₹40cr in H1 FY25).',
@@ -115,6 +120,7 @@ export const emsElectronics: SectorOverview = {
                 'Virtuoso Optoelectro': [19, 18, 13, 12, 10],
                 'IKIO Technologies': [41, 31, 22, 8, 9],
                 'Maxvolt Energy Indus': [null, 19, 66, 32, 27],
+                'Epack Durable': [13, 11, 8, 10, 5],
             },
             cellNotes: {
                 'Maxvolt Energy Indus': 'FY24: a very small capital base (₹12cr of equity) before its February 2025 listing.',
@@ -140,8 +146,10 @@ export const emsElectronics: SectorOverview = {
                 'Virtuoso Optoelectro': [86, 96, 70, 65, 70],
                 'IKIO Technologies': [226, 227, 241, 225, 253],
                 'Maxvolt Energy Indus': [147, -56, 80, 154, 124],
+                'Epack Durable': [115, 87, 43, 59, 96],
             },
             cellNotes: {
+                "Epack Durable": "Stock reached ₹837cr at March 2026 after compressors were bought ahead of a certification deadline.",
                 'Maxvolt Energy Indus': 'FY23: suppliers were paid in 209 days on ₹14cr of sales. FY26: stock tripled to ₹62cr as it moved to holding 4–5 months of imported cells.',
                 'Kaynes Technology': 'Understates the problem: most of the ₹1,311cr owed for smart meters sits in long-term receivables outside this ratio.',
             },
@@ -165,8 +173,10 @@ export const emsElectronics: SectorOverview = {
                 'Virtuoso Optoelectro': [110, -29, 27, 165, 4, 50],
                 'IKIO Technologies': [-19, 73, -5, 58, 21, 23],
                 'Maxvolt Energy Indus': [null, -57, -111, -311, -72, -145],
+                'Epack Durable': [-42, 19, 223, 20, -131, 25],
             },
             cellNotes: {
+                "Epack Durable": "FY26 operating cash was −₹140cr as stock ballooned.",
                 'Amber Enterprises': 'High because brands pay quickly and suppliers give credit; the cash then goes into factories and acquisitions (free cash −₹826cr over five years).',
                 'Kaynes Technology': 'FY26: −₹600cr of operating cash on ₹578cr of operating profit, mostly unpaid smart-meter bills.',
                 'Sahasra Electronic': 'Three years (FY24–FY26).',
@@ -193,8 +203,10 @@ export const emsElectronics: SectorOverview = {
                 'Virtuoso Optoelectro': [-3.5, -19.0, -8.9, 1.4, -16.8, -9.5],
                 'IKIO Technologies': [-7.2, 10.3, -20.3, -12.6, -11.1, -9.2],
                 'Maxvolt Energy Indus': [-42.5, -0.1, -18.2, -45.3, -15.3, -22.3],
+                'Epack Durable': [-22.3, -13.8, 7.0, -3.8, -24.1, -10.8],
             },
             cellNotes: {
+                "Epack Durable": "FY26 free cash was −₹455cr: ₹297cr of plant spending, much of it for a factory dedicated to Hisense, on top of negative operating cash.",
                 'Kaynes Technology': 'FY25–FY26: about ₹800cr a year on chip-packaging and circuit-board plants, plus unpaid smart-meter bills.',
                 'Sahasra Electronic': 'Three filed years (FY24–FY26).',
                 'Aimtron': 'FY22: a small base (₹26cr of sales) and a new plant.',
@@ -222,8 +234,10 @@ export const emsElectronics: SectorOverview = {
                 'Virtuoso Optoelectro': [3.4, 2.6, 2.6, 3.2, 4.1],
                 'IKIO Technologies': [1.5, 1.5, -1.3, -0.9, 0.2],
                 'Maxvolt Energy Indus': [null, 3.0, 0.9, 0.6, 1.6],
+                'Epack Durable': [5.1, 4.4, 2.3, 2.3, 6.6],
             },
             cellNotes: {
+                "Epack Durable": "Net debt ₹691cr at March 2026, up from ₹356cr, plus ₹176.7cr of guarantees largely for its Hisense-dedicated subsidiary.",
                 'Syrma SGS Tech.': 'Company figure for June 2026: net cash of ₹122cr, counting ₹800cr+ of treasury, cash and investments.',
                 'Amber Enterprises': 'Screener borrowings include leases and subsidiaries’ debt; the company’s own net-debt figure is lower (₹1,225cr).',
                 'Kaynes Technology': 'FY24: cash from its share sale (QIP), since spent on new plants.',
@@ -250,8 +264,10 @@ export const emsElectronics: SectorOverview = {
                 'Virtuoso Optoelectro': [14.5, 16.0, 11.5, 11.6, 17.1, 14.2],
                 'IKIO Technologies': [2.7, 5.6, 19.2, 19.8, 13.8, 13.2],
                 'Maxvolt Energy Indus': [9.2, 0.1, 1.5, 3.3, 5.5, 4.5],
+                'Epack Durable': [19.2, 15.1, 11.1, 5.3, 16.7, 12.5],
             },
             cellNotes: {
+                "Epack Durable": "A ₹470cr programme (₹297cr spent in FY26), described by ICRA as debt-funded; remaining FY27 spending was cut to ₹60–70cr.",
                 'Maxvolt Energy Indus': 'Low so far because pack assembly needs little plant; about ₹850cr of plants announced since May 2026 will change that.',
             },
         },
@@ -735,6 +751,12 @@ export const emsElectronics: SectorOverview = {
             what: "Small Noida and Bhiwadi maker of circuit boards, memory cards, drives and motherboards, with a memory-chip packaging (OSAT) unit; listed on the NSE SME platform and reporting half-yearly.",
             view: "**Too much still to prove, and its own records admit problems.** FY26 revenue grew 45% to ₹139cr and beat guidance, but chip packaging made ₹15.7cr against ₹50cr promised, ₹10cr of the ₹13cr pre-tax profit was other income, operating cash was negative, and the annual report says stock did not tally at year-end. The FY27 target leans on merging in three promoter-owned companies. The price needs close to {need:Sahasra Electronic|29}% a year against my ~20%; governance, not price, drives the call.",
             watch: 'Merger ratios and approvals; chip-packaging revenue near ₹20–25cr in H1; clean stock accounting.',
+        },
+        {
+            company: 'Epack Durable', rank: 14, stance: 'AVOID', segment: DURABLES,
+            what: "A contract designer and maker of room ACs, small and large appliances and components for brands such as Voltas, Blue Star, Havells, Godrej, Whirlpool and Haier, with a plant dedicated to Hisense.",
+            view: "**Growing fast on borrowed money with governance warnings.** Revenue rose 34% in Q1 and the top two customers fell to 38% of sales. But margin was 6.2% against a 7% promise now moved to FY28, net debt is ₹691cr (company, March), the auditor qualified FY26 over a ₹19.61cr receivable and found a control weakness, CRISIL rates it BB after it stopped cooperating, and the CFO left. It lost money over the last four quarters, so it has no meaningful P/E; its whole business is valued at about {ev:Epack Durable|23} times operating profit. 30 Oct 2026: a second CFO in six months resigned (effective 31 October), and it is selling its half of the loss-making motor venture to Ram Ratna Wires; stays avoid.",
+            watch: 'Resolution or provision of the disputed receivable; Q2 losses shrinking; the government’s decision on ₹56.5cr of FY26 PLI.',
         },
     ],
 

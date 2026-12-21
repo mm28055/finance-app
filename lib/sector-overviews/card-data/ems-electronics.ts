@@ -1466,7 +1466,164 @@ export const emsElectronicsCharts: Record<string, ProfileCharts> = {
             "inventory5y": -62,
             "payables5y": 3
         }
-    }
+    },
+    "Epack Durable": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 85
+                },
+                {
+                    "label": "Power and factory costs",
+                    "share": 4
+                },
+                {
+                    "label": "Staff",
+                    "share": 4
+                },
+                {
+                    "label": "Other costs",
+                    "share": 2
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 5
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Copper price",
+            "periods": [
+                "Q1 FY24",
+                "Q2 FY24",
+                "Q3 FY24",
+                "Q4 FY24",
+                "Q1 FY25",
+                "Q2 FY25",
+                "Q3 FY25",
+                "Q4 FY25",
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q3 FY26",
+                "Q4 FY26",
+                "Q1 FY27"
+            ],
+            "margin": [
+                6.6,
+                3.9,
+                8.2,
+                10.5,
+                6.7,
+                2.4,
+                6.1,
+                11.0,
+                8.2,
+                -0.5,
+                6.8,
+                4.1,
+                6.0
+            ],
+            "index": [
+                100,
+                98,
+                96,
+                98,
+                109,
+                108,
+                107,
+                110,
+                114,
+                117,
+                124,
+                140,
+                149
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                69.0,
+                102.0,
+                115.0,
+                155.0,
+                107.0
+            ],
+            "ocf": [
+                -29.0,
+                19.0,
+                257.0,
+                31.0,
+                -140.0
+            ],
+            "fcf": [
+                -206.0,
+                -213.0,
+                100.0,
+                -83.0,
+                -456.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "Loss-making"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "23.3x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹711cr",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "25%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "6%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                141,
+                68
+            ],
+            "inventoryDays": [
+                127,
+                190
+            ],
+            "payableDays": [
+                153,
+                162
+            ],
+            "cycleDays": [
+                115,
+                96
+            ],
+            "absorbed5y": -402,
+            "receivables5y": -103,
+            "inventory5y": -680,
+            "payables5y": 543
+        }
+    },
 };
 
 export const emsElectronicsValuationInputs: Record<string, ValuationInput> = {
@@ -1529,5 +1686,12 @@ export const emsElectronicsValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 35.0,
         "mcapAtWriting": 475.0,
         "peAtWriting": 19.5
-    }
+    },
+    "Epack Durable": {
+        "netDebt": 711,
+        "ttmEbitda": 105.0,
+        "mcapAtWriting": 1736.0,
+        "peAtWriting": null,
+        "lossMaking": true
+    },
 };

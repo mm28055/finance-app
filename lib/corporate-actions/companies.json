@@ -1974,7 +1974,7 @@
   },
   {
    "name": "Bata India",
-   "sector": "Consumer Durables",
+   "sector": "Retail",
    "ticker": "BATAINDIA",
    "isin": "INE176A01028",
    "price": 600.4,
@@ -2055,7 +2055,7 @@
   },
   {
    "name": "Epack Durable",
-   "sector": "Consumer Durables",
+   "sector": "EMS & Electronics",
    "ticker": "EPACK",
    "isin": "INE0G5901015",
    "price": 142.52,
@@ -2181,7 +2181,7 @@
   },
   {
    "name": "Mayur Uniquoters",
-   "sector": "Consumer Durables",
+   "sector": "Auto Related",
    "ticker": "Mayur Uniquoters",
    "isin": "INE040D01038",
    "price": 672.65,
@@ -2190,7 +2190,7 @@
   },
   {
    "name": "Metro Brands",
-   "sector": "Consumer Durables",
+   "sector": "Retail",
    "ticker": "Metro Brands",
    "isin": "INE317I01021",
    "price": 826.75,

@@ -35,11 +35,10 @@ export const consumerDurablesCooling: SectorOverview = {
             'Blue Star': 15,
             'Whirlpool India': 13,
             'Bajaj Electricals': null,
-            'Epack Durable': null,
         },
     },
     standfirst:
-        "Twelve companies that keep Indian homes cool, lit and powered: room air-conditioners, air coolers, refrigerators and washing machines, fans, pumps, water heaters, lights, wires and small kitchen appliances, water purifiers and torch batteries. This is one of five groups on the Consumer Durables page; the others cover kitchen and houseware, paints and coatings, tiles, bath and wood panels, and lifestyle brands (footwear, personal care and sleep). Six sell room ACs, coolers and large appliances: **Voltas**, **Blue Star**, **Whirlpool**, **IFB Industries**, **Symphony** and **Epack Durable**, the contract maker that builds ACs for other brands. Four sell fans, lighting and small appliances: **Crompton**, **V-Guard**, **Orient Electric** and **Bajaj Electricals**. Two sell consumables with a repeat purchase built in: **Eureka Forbes** (Aquaguard water purifiers and their service contracts) and **Eveready** (dry-cell batteries). This edition was built from both official earnings calls for every company, the Q1 FY27 presentations, the FY26 annual reports, rating reports from ICRA, CRISIL and CARE, and sector work from ICRA, the government’s PLI data and the RBI. The headline: this group lives by the weather. A wet summer in 2025 cut industry room-AC volumes by 10–15% and FY26 profits fell by half or more at Voltas and Symphony; a hot summer in 2026 then lifted Voltas’s AC volumes 45% in Q1 FY27. But much of this year’s revenue growth is price, not volume: copper is near a record, the West Asia war pushed up plastics, freight and the rupee, and new energy labels added 7–8% to AC costs, so companies raised prices 10–16% in a few months. Underneath, room-AC capacity is heading to almost double demand, and Blue Star’s own MD expects industry margins to settle at 7–7.5%. The annual reports turned up a qualified audit opinion and a control weakness at Epack, ₹1,508cr of factoring and vendor finance at Bajaj Electricals, a promoter pledge over 51% of Eureka Forbes, a ₹171.6cr competition penalty hanging over Eveready, large related-party purchases at IFB, and a proposed sale of control at Whirlpool. Every chart uses filed results.",
+        "Eleven companies that keep Indian homes cool, lit and powered: room air-conditioners, air coolers, refrigerators and washing machines, fans, pumps, water heaters, lights, wires and small kitchen appliances, water purifiers and torch batteries. This is one of five groups on the Consumer Durables page; the others cover kitchen and houseware, paints and coatings, tiles, bath and wood panels, and lifestyle brands (footwear, personal care and sleep). Five sell room ACs, coolers and large appliances: **Voltas**, **Blue Star**, **Whirlpool**, **IFB Industries** and **Symphony**. **Epack Durable**, which builds ACs for other brands, moved to EMS & Electronics on 21 December 2026, beside Amber and PG Electroplast. Four sell fans, lighting and small appliances: **Crompton**, **V-Guard**, **Orient Electric** and **Bajaj Electricals**. Two sell consumables with a repeat purchase built in: **Eureka Forbes** (Aquaguard water purifiers and their service contracts) and **Eveready** (dry-cell batteries). This edition was built from both official earnings calls for every company, the Q1 FY27 presentations, the FY26 annual reports, rating reports from ICRA, CRISIL and CARE, and sector work from ICRA, the government’s PLI data and the RBI. The headline: this group lives by the weather. A wet summer in 2025 cut industry room-AC volumes by 10–15% and FY26 profits fell by half or more at Voltas and Symphony; a hot summer in 2026 then lifted Voltas’s AC volumes 45% in Q1 FY27. But much of this year’s revenue growth is price, not volume: copper is near a record, the West Asia war pushed up plastics, freight and the rupee, and new energy labels added 7–8% to AC costs, so companies raised prices 10–16% in a few months. Underneath, room-AC capacity is heading to almost double demand, and Blue Star’s own MD expects industry margins to settle at 7–7.5%. The annual reports turned up a qualified audit opinion and a control weakness at Epack, ₹1,508cr of factoring and vendor finance at Bajaj Electricals, a promoter pledge over 51% of Eureka Forbes, a ₹171.6cr competition penalty hanging over Eveready, large related-party purchases at IFB, and a proposed sale of control at Whirlpool. Every chart uses filed results.",
     lastUpdated: '2026-09-28',
     asOfQuarter: 'Q1 FY27',
 
@@ -63,7 +62,6 @@ export const consumerDurablesCooling: SectorOverview = {
                 'Symphony': [10, 15, 10, 15, 12],
                 'Bajaj Electricals': [3, 5, 1, 3, 7],
                 'Orient Electric': [6, 5, 8, 8, 7],
-                'Epack Durable': [8, 0, 7, 4, 6],
                 'Eveready Industries India': [14, 13, 9, 9, 15],
             },
             cellNotes: {
@@ -75,7 +73,6 @@ export const consumerDurablesCooling: SectorOverview = {
                 "Symphony": "Gross margin stayed at 46–50% throughout; the swings are summer volume. The company’s adjusted Q1 FY27 figure, after a ₹5cr one-off cost, is about 14%.",
                 "Bajaj Electricals": "Q3 FY26 (0.8%) absorbed stock clean-ups. The company’s Q1 FY27 segment profit of 6.6% includes ₹26cr of other income; without it, about 4.2%.",
                 "Orient Electric": "Standalone (no subsidiaries). Q1 FY27 fell from Q4’s 8% as gross margin slipped to 29.8%, the third fall in a row.",
-                "Epack Durable": "Q1 FY26 included ₹13.3cr of production-linked incentive (PLI); Q4 FY26 absorbed a ₹32.4cr reversal of PLI booked earlier in the year, partly offset by a ₹21.8cr state incentive. Q2 is the off-season loss quarter.",
                 "Eveready Industries India": "Q1 FY27’s 15.1% followed several price rises to cover zinc and a weak rupee. In May management guided about 11.5% for the year; in August it said only that it aims to sustain what Q1 delivered, without a number.",
             },
         },
@@ -98,7 +95,6 @@ export const consumerDurablesCooling: SectorOverview = {
                 'Symphony': [-36, -44, -4, -31, 51],
                 'Bajaj Electricals': [-8, -1, -19, -2, 2],
                 'Orient Electric': [2, 7, 11, 10, 24],
-                'Epack Durable': [-14, -44, 14, -8, 34],
                 'Eveready Industries India': [7, 7, 10, 9, 9],
             },
             cellNotes: {
@@ -108,7 +104,6 @@ export const consumerDurablesCooling: SectorOverview = {
                 "Symphony": "Q1 FY27’s 51% is wrong: Screener’s Q1 FY26 figure (₹251cr) does not agree with the company’s ₹350cr. On the company’s figures revenue grew 8%, and 15% in India on volume.",
                 "Bajaj Electricals": "Q1 FY27: general trade fell about 2% while e-commerce, modern trade and exports grew about 11%.",
                 "Orient Electric": "Standalone. Q1 FY27 (+23.5%) rode a hot summer and six fan price rises.",
-                "Epack Durable": "Contract manufacturer: Q1 FY27’s room-AC revenue rose 44% (about 30% volume, 14% price). Q2 FY26’s −44% was the wet summer’s off-season.",
                 "Eveready Industries India": "Seventh quarter of growth in a row; alkaline batteries +56% but only 12% of battery revenue.",
             },
         },
@@ -132,7 +127,6 @@ export const consumerDurablesCooling: SectorOverview = {
                 'Symphony': [17, 15, 19, 37, 21],
                 'Bajaj Electricals': [12, 18, 13, 12, 3],
                 'Orient Electric': [34, 19, 14, 18, 20],
-                'Epack Durable': [13, 11, 8, 10, 5],
                 'Eveready Industries India': [14, 13, 16, 17, 17],
             },
             cellNotes: {
@@ -165,7 +159,6 @@ export const consumerDurablesCooling: SectorOverview = {
                 'Symphony': [88, 81, 112, 81, 162],
                 'Bajaj Electricals': [60, -6, -30, -35, -79],
                 'Orient Electric': [33, 18, 22, 31, 40],
-                'Epack Durable': [115, 87, 43, 59, 96],
                 'Eveready Industries India': [51, 69, 72, 68, 69],
             },
             cellNotes: {
@@ -174,7 +167,6 @@ export const consumerDurablesCooling: SectorOverview = {
                 "Crompt.Greaves Cons.": "A deliberately lean stock policy; it cost about ₹200cr of sales in Q1 FY27 when parts ran short.",
                 "Eureka Forbes": "FY22 is the year of the Advent acquisition and demerger, not a normal year.",
                 "Symphony": "Stock was left over after the wet 2025 summer; management says trade and company stock were normal again by June 2026.",
-                "Epack Durable": "Stock reached ₹837cr at March 2026 after compressors were bought ahead of a certification deadline.",
             },
         },
         {
@@ -197,14 +189,12 @@ export const consumerDurablesCooling: SectorOverview = {
                 'Symphony': [35, 89, 95, 83, -64, 57],
                 'Bajaj Electricals': [366, 120, 136, 113, 449, 202],
                 'Orient Electric': [5, 126, 81, 43, 48, 54],
-                'Epack Durable': [-42, 19, 223, 20, -131, 25],
                 'Eveready Industries India': [113, 34, 109, 85, 51, 78],
             },
             cellNotes: {
                 "Bajaj Electricals": "FY26’s ₹619cr of operating cash on ₹138cr of operating profit came from cutting stock and receivables, partly by factoring; about ₹400cr arrived in Q4 alone.",
                 "Voltas": "Operating cash was −₹225cr in FY25 and ₹71cr in FY26 as stock rose to 113 days before the season.",
                 "Symphony": "FY26 operating cash was −₹81cr: coolers left unsold after the wet summer.",
-                "Epack Durable": "FY26 operating cash was −₹140cr as stock ballooned.",
                 "Orient Electric": "Standalone. Low in FY25–FY26 as stock was built for the season; working capital fell back to 25 days by June 2026.",
                 "V-Guard Industri": "Q1 FY27 operating cash of ₹474cr was flattered by suppliers waiting longer (91 days, from 71); management expects that to reverse.",
             },
@@ -229,11 +219,9 @@ export const consumerDurablesCooling: SectorOverview = {
                 'Symphony': [4.6, 9.6, 13.3, 15.0, -8.8, 7.4],
                 'Bajaj Electricals': [17.4, 7.5, 4.8, 6.1, 11.9, 9.5],
                 'Orient Electric': [-1.3, 3.0, -2.0, 1.1, 2.3, 0.7],
-                'Epack Durable': [-22.3, -13.8, 7.0, -3.8, -24.1, -10.8],
                 'Eveready Industries India': [10.1, 1.0, 9.1, 2.5, -0.8, 4.2],
             },
             cellNotes: {
-                "Epack Durable": "FY26 free cash was −₹455cr: ₹297cr of plant spending, much of it for a factory dedicated to Hisense, on top of negative operating cash.",
                 "Whirlpool India": "FY26 fell to ₹37cr as capex rose to about ₹260cr, mostly a new ₹245cr large-refrigerator line at Pune.",
                 "Eveready Industries India": "FY26 includes most of the ~₹200cr alkaline-battery plant at Jammu, which started production on 29 May 2026.",
                 "Symphony": "Excludes about ₹225cr sent to the Australian subsidiary to clear its loans, which Symphony had guaranteed.",
@@ -260,12 +248,10 @@ export const consumerDurablesCooling: SectorOverview = {
                 'Symphony': [-1.9, -2.5, -1.4, -1.1, -1.2],
                 'Bajaj Electricals': [-0.2, -0.8, -0.4, -0.4, -3.6],
                 'Orient Electric': [-0.4, -0.4, 0.1, 0.1, 0.0],
-                'Epack Durable': [5.1, 4.4, 2.3, 2.3, 6.6],
                 'Eveready Industries India': [2.9, 3.5, 2.1, 1.9, 1.2],
             },
             cellNotes: {
                 "Bajaj Electricals": "FY26 looks like large net cash because operating profit collapsed to ₹138cr; add the ₹1,508cr of trade credits (factoring plus supplier and vendor finance) and the cushion largely disappears.",
-                "Epack Durable": "Net debt ₹691cr at March 2026, up from ₹356cr, plus ₹176.7cr of guarantees largely for its Hisense-dedicated subsidiary.",
                 "Blue Star": "Swings with the season: company net cash was ₹175.5cr at March 2026 and ₹900cr at June 2026.",
                 "Eureka Forbes": "FY22 includes acquisition debt that was repaid; the company is now net cash (₹425cr at June 2026).",
                 "Eveready Industries India": "Falling as the Noida land sale cash arrives; management aims to be free of debt on a like-for-like basis in 4–5 quarters.",
@@ -291,11 +277,9 @@ export const consumerDurablesCooling: SectorOverview = {
                 'Symphony': [0.9, 0.9, 0.7, 1.5, 1.7, 1.1],
                 'Bajaj Electricals': [1.6, 1.7, 2.8, 1.1, 2.0, 1.8],
                 'Orient Electric': [1.8, 4.5, 6.2, 1.8, 1.0, 3.0],
-                'Epack Durable': [19.2, 15.1, 11.1, 5.3, 16.7, 12.5],
                 'Eveready Industries India': [1.0, 1.8, 2.6, 7.1, 6.5, 3.9],
             },
             cellNotes: {
-                "Epack Durable": "A ₹470cr programme (₹297cr spent in FY26), described by ICRA as debt-funded; remaining FY27 spending was cut to ₹60–70cr.",
                 "Orient Electric": "Standalone. FY23–FY24 is the Hyderabad greenfield fan plant, paid from the company’s own cash.",
                 "Voltas": "Low as a share of revenue, but fixed assets doubled from ₹548cr to ₹1,080cr in FY24–FY26 as the Chennai AC plant came on stream.",
                 "Bajaj Electricals": "Excludes the ₹141.4cr purchase of the Morphy Richards brand in March 2026, paid in instalments to FY28.",
@@ -334,8 +318,6 @@ export const consumerDurablesCooling: SectorOverview = {
                 grades: { brand: { grade: 'B', note: 'No.2 in fridges and washers' }, reach: { grade: 'B', note: 'Strong in multi-brand outlets' }, cost: { grade: 'B', note: '70–75% utilisation; ACs outsourced' }, pricing: { grade: 'D', note: 'Cannot lead price rises' }, balance: { grade: 'B', note: '₹2,550cr cash; control sale' } } },
             { company: 'Bajaj Electricals', trend: 'stable', trendNote: 'Consumer products back to a 3.9% profit in Q1 FY27, but fans still losing share and lighting margin fell.',
                 grades: { brand: { grade: 'B', note: 'No.1 mixers; owns Morphy Richards' }, reach: { grade: 'B', note: '~2 lakh outlets; trade shrinking' }, cost: { grade: 'C', note: '‘Not competitive in fans’' }, pricing: { grade: 'B', note: 'Gross margin +130 bps' }, balance: { grade: 'C', note: '₹1,508cr factoring and vendor finance' } } },
-            { company: 'Epack Durable', trend: 'stable', trendNote: 'Revenue +34% and top-two customers down to 38%, but margin 6.2% and a qualified audit opinion.',
-                grades: { brand: { grade: 'D', note: 'Contract maker; no brand' }, reach: { grade: 'C', note: '72+ customers; Hisense tie-up' }, cost: { grade: 'B', note: 'Heat exchangers, PCBs in-house' }, pricing: { grade: 'D', note: 'Gave half its PLI to brands' }, balance: { grade: 'D', note: 'Qualified audit; CRISIL BB' } } },
         ],
     },
 
@@ -736,12 +718,6 @@ export const consumerDurablesCooling: SectorOverview = {
             what: "Fans, coolers, mixer-grinders, water heaters and kitchen appliances under Bajaj, Morphy Richards (now owned outright) and Nirlep, plus consumer and professional lighting, switchgear and wires.",
             view: "**A thin turnaround with hidden leverage.** Consumer products returned to a 3.9% profit and gross margin rose 130 bps, and management now targets 8–10% growth and a 6–7% consumer margin. But Q1 revenue grew 2.3%, profit leaned on ₹26cr of other income, lighting margin fell, fans keep losing share, and ₹1,508cr of factoring and vendor finance sits beside ₹884cr of cash. It lost money over four quarters, so there is no meaningful P/E. 8 Nov 2026: Q2 FY27 revenue grew only 1.4% (Screener; ₹1,123cr), short of the 8% I wanted, at a 6% margin; it stays pass.",
             watch: 'Revenue growth reaching 8% in Q3 after Q2’s 1.4%; trade credits falling; fan share stabilising with new BLDC models.',
-        },
-        {
-            company: 'Epack Durable', rank: 12, stance: 'AVOID', segment: COOL,
-            what: "A contract designer and maker of room ACs, small and large appliances and components for brands such as Voltas, Blue Star, Havells, Godrej, Whirlpool and Haier, with a plant dedicated to Hisense.",
-            view: "**Growing fast on borrowed money with governance warnings.** Revenue rose 34% in Q1 and the top two customers fell to 38% of sales. But margin was 6.2% against a 7% promise now moved to FY28, net debt is ₹691cr (company, March), the auditor qualified FY26 over a ₹19.61cr receivable and found a control weakness, CRISIL rates it BB after it stopped cooperating, and the CFO left. It lost money over the last four quarters, so it has no meaningful P/E; its whole business is valued at about {ev:Epack Durable|23} times operating profit. 30 Oct 2026: a second CFO in six months resigned (effective 31 October), and it is selling its half of the loss-making motor venture to Ram Ratna Wires; stays avoid.",
-            watch: 'Resolution or provision of the disputed receivable; Q2 losses shrinking; the government’s decision on ₹56.5cr of FY26 PLI.',
         },
     ],
 

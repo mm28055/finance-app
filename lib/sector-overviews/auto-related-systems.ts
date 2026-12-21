@@ -35,10 +35,11 @@ export const autoRelatedSystems: SectorOverview = {
             'Gabriel India': 18,
             'Belrise Industries': 16,
             'JTEKT India': 13,
+            'Mayur Uniquoters': 10,
         },
     },
     standfirst:
-        "Twelve companies that sell whole systems and assemblies to the makers of two-wheelers and cars, and earn their money from share of business, content per vehicle and new models rather than from converting metal by the tonne. This is one of five groups on the Auto Related page; the others cover EV, electronics and electrical content, batteries and brand-led replacement, forgings, castings and precision metal parts, and truck, tractor and off-highway systems. Five make ride, exhaust and steering systems: **Tenneco Clean Air** (exhausts and Monroe shock absorbers), **Sharda Motor** (car and light-truck exhausts), **Gabriel India** (shock absorbers, now the Anand group's holding vehicle), **JTEKT India** (Maruti's steering supplier) and **Rane (Madras)** (steering gears and brake linings). Five make cables, seats, frames and metal assemblies: **Suprajit** (the world's largest two-wheeler control-cable maker), **Remsons** (control cables), **NDR Auto Components** (seat frames and trims), **Sandhar** (locks, mirrors and die-castings) and **Belrise** (two-wheeler chassis, exhausts and fuel tanks). Two sell interiors and looks: **Lumax Auto Tech** (plastics, gear shifters and electronics) and **SJS Enterprises** (badges, dials and chrome parts). This edition was built from both earnings calls for every company that holds them (JTEKT holds calls half-yearly; Sandhar filed no Q1 FY27 call and Remsons none since February), the Q1 FY27 presentations, the FY26 annual reports, rating reports from CRISIL, ICRA and India Ratings, and sector work from ACMA, CRISIL, ICRA, CareEdge, SIAM, FADA and Elara Capital. The headline: Q1 FY27 volumes were a record after the September 2025 GST cut, yet operating margins fell at eight of the twelve, because steel, aluminium, plastics and a 35% jump in Haryana's minimum wage reached costs before prices. The annual reports turned up more than the calls did: a regulator's inquiry into an auditor's fraud report at **SJS**'s subsidiary, an income-tax search flagged by **NDR**'s auditor, a ₹137.4cr GST demand against **Suprajit**, guarantees for promoter companies at **Belrise**, a royalty to **JTEKT**'s Japanese parent worth 62% of the previous year's profit, and **Gabriel** buying promoter-owned businesses for new shares. Every chart uses filed results.",
+        "Thirteen companies that sell whole systems and assemblies to the makers of two-wheelers and cars, and earn their money from share of business, content per vehicle and new models rather than from converting metal by the tonne. This is one of five groups on the Auto Related page; the others cover EV, electronics and electrical content, batteries and brand-led replacement, forgings, castings and precision metal parts, and truck, tractor and off-highway systems. Five make ride, exhaust and steering systems: **Tenneco Clean Air** (exhausts and Monroe shock absorbers), **Sharda Motor** (car and light-truck exhausts), **Gabriel India** (shock absorbers, now the Anand group's holding vehicle), **JTEKT India** (Maruti's steering supplier) and **Rane (Madras)** (steering gears and brake linings). Five make cables, seats, frames and metal assemblies: **Suprajit** (the world's largest two-wheeler control-cable maker), **Remsons** (control cables), **NDR Auto Components** (seat frames and trims), **Sandhar** (locks, mirrors and die-castings) and **Belrise** (two-wheeler chassis, exhausts and fuel tanks). Three sell interiors and looks: **Lumax Auto Tech** (plastics, gear shifters and electronics), **SJS Enterprises** (badges, dials and chrome parts) and **Mayur Uniquoters** (synthetic leather for car seats, sold to Indian and foreign car makers; moved here from Consumer Durables on 21 December 2026). This edition was built from both earnings calls for every company that holds them (JTEKT holds calls half-yearly; Sandhar filed no Q1 FY27 call and Remsons none since February), the Q1 FY27 presentations, the FY26 annual reports, rating reports from CRISIL, ICRA and India Ratings, and sector work from ACMA, CRISIL, ICRA, CareEdge, SIAM, FADA and Elara Capital. The headline: Q1 FY27 volumes were a record after the September 2025 GST cut, yet operating margins fell at eight of the twelve, because steel, aluminium, plastics and a 35% jump in Haryana's minimum wage reached costs before prices. The annual reports turned up more than the calls did: a regulator's inquiry into an auditor's fraud report at **SJS**'s subsidiary, an income-tax search flagged by **NDR**'s auditor, a ₹137.4cr GST demand against **Suprajit**, guarantees for promoter companies at **Belrise**, a royalty to **JTEKT**'s Japanese parent worth 62% of the previous year's profit, and **Gabriel** buying promoter-owned businesses for new shares. Every chart uses filed results.",
     lastUpdated: '2026-09-28',
     asOfQuarter: 'Q1 FY27',
     metrics: [
@@ -63,8 +64,10 @@ export const autoRelatedSystems: SectorOverview = {
                 'JTEKT India': [5, 7, 8, 9, 5],
                 'NDR Auto Components': [11, 11, 11, 11, 11],
                 'Remsons Industries': [11, 12, 12, 8, 9],
+                'Mayur Uniquoters': [20, 21, 24, 32, 22],
             },
             cellNotes: {
+                "Mayur Uniquoters": "Management first called Q4 FY26’s 31% operational, then ‘abnormally high because of foreign exchange’. Its own ‘25%+’ margin includes other income (₹23cr in Q1 FY27).",
                 "Gabriel India": "Q1 FY26 and Q4 FY26 are restated for Project Rise (the Anand group businesses merged in May 2026); Q2 and Q3 are on the old basis. Q1 FY27 standalone margin was 8.4% (company) against about 9.8% a year earlier, on commodity costs passed on late.",
                 "Belrise Industries": "Includes a low-margin steel-trading arm in the UAE (18.7% of FY26 revenue). The manufacturing business alone earned 12.7% in Q1 FY27 against 13.8% a year earlier (company).",
                 "Tenneco Clean Air": "On value-added revenue (revenue minus catalysts the car maker chooses and pays for) the company quotes 17.9% in Q1 FY27 against 19.6% a year earlier and 18.8% for FY26.",
@@ -100,8 +103,10 @@ export const autoRelatedSystems: SectorOverview = {
                 'JTEKT India': [2, 6, 15, 20, 27],
                 'NDR Auto Components': [8, 15, 19, 19, 19],
                 'Remsons Industries': [30, 27, 20, 23, 20],
+                'Mayur Uniquoters': [1, 15, 14, 9, 25],
             },
             cellNotes: {
+                "Mayur Uniquoters": "Volume rose only about 3% in Q1 FY27 (exports +9%, domestic +1%); the rest was price, mix and a weaker rupee.",
                 "Gabriel India": "Q1 FY26 and Q4 FY26 compare restated figures (after Project Rise) with the old base, which inflates them. The company puts Q1 FY27 growth at 15.5% like for like.",
                 "Belrise Industries": "Manufacturing revenue rose 20% in Q1 FY27; the steel-trading arm fell 19% on Middle East disruption.",
                 "Tenneco Clean Air": "Listed November 2025; no year-earlier quarter on Screener for Q1 FY26. Value-added revenue grew 18.4% in Q1 FY27 against 20% for reported revenue.",
@@ -135,6 +140,7 @@ export const autoRelatedSystems: SectorOverview = {
                 'JTEKT India': [8, 16, 17, 11, 10],
                 'NDR Auto Components': [10, 17, 19, 23, 22],
                 'Remsons Industries': [12, 15, 15, 14, 15],
+                'Mayur Uniquoters': [18, 17, 19, 22, 24],
             },
             cellNotes: {
                 "Tenneco Clean Air": "A ₹1,036.6cr pre-listing dividend in FY26 shrank equity and lifts the ratio; the company quotes 94% on its own definition.",
@@ -169,8 +175,10 @@ export const autoRelatedSystems: SectorOverview = {
                 'JTEKT India': [36, 40, 40, 34, 37],
                 'NDR Auto Components': [8, -14, -4, -11, -1],
                 'Remsons Industries': [62, 52, 68, 112, 77],
+                'Mayur Uniquoters': [224, 187, 188, 177, 197],
             },
             cellNotes: {
+                "Mayur Uniquoters": "The US subsidiary keeps eight weeks of stock plus goods in transit for car makers, longer since the war lengthened shipping.",
                 "Tenneco Clean Air": "The company quotes −23 days for FY26; payable days of 111 do most of the work.",
                 "Suprajit Engineering": "Inventory days rose from 108 (FY24) to 134 (FY26) while debt rose ₹176cr.",
                 "Remsons Industries": "Inventory days are 114; working-capital bank lines were about 89% used over the year to May 2026 (ICRA).",
@@ -200,8 +208,10 @@ export const autoRelatedSystems: SectorOverview = {
                 'JTEKT India': [86, 50, 80, 105, 50, 73],
                 'NDR Auto Components': [7, 145, 48, 115, 41, 74],
                 'Remsons Industries': [70, 108, 48, 59, 120, 85],
+                'Mayur Uniquoters': [10, 87, 71, 82, 57, 63],
             },
             cellNotes: {
+                "Mayur Uniquoters": "FY26 fell to 57% as the US warehouse held more stock during longer shipping times.",
                 "Tenneco Clean Air": "FY26’s 154% includes a working-capital release and settlements with group companies before listing; the company itself quotes 58% of EBITDA after capex. Not a repeatable level.",
                 "Sharda Motor": "FY23 operating cash was negative (−₹200cr on Screener); the other four years ran at 68–102%.",
                 "NDR Auto Components": "FY26 fell to ₹37cr; management blamed ₹12cr for a Delhi office, ₹6cr of support to subsidiaries and faster payment of small suppliers. The first consolidated cash flow filed showed negative operating cash and was refiled on 13 May 2026.",
@@ -232,6 +242,7 @@ export const autoRelatedSystems: SectorOverview = {
                 'JTEKT India': [-1.5, -0.5, -1.0, -3.5, -12.9, -4.4],
                 'NDR Auto Components': [-12.0, 0.5, -1.2, 5.0, -4.4, -1.2],
                 'Remsons Industries': [1.5, 4.5, 1.1, -1.9, 6.0, 2.5],
+                'Mayur Uniquoters': [-5.3, 11.6, 11.5, 15.7, 11.3, 9.7],
             },
             cellNotes: {
                 "Tenneco Clean Air": "FY26 free cash of ₹1,345cr was flattered by one-off working-capital and group settlements before listing; ₹1,036.6cr was paid out as dividends that year.",
@@ -264,8 +275,10 @@ export const autoRelatedSystems: SectorOverview = {
                 'JTEKT India': [0.0, 0.1, 0.2, 0.8, 1.3],
                 'NDR Auto Components': [-5.4, -2.1, -1.0, -1.3, -0.5],
                 'Remsons Industries': [3.7, 2.6, 0.6, 1.9, 1.5],
+                'Mayur Uniquoters': [-1.2, -1.3, -1.5, -1.5, -1.5],
             },
             cellNotes: {
+                "Mayur Uniquoters": "Borrowings ₹8cr against about ₹285cr of investments.",
                 "Gabriel India": "Before Project Jupiter. Debt rises to ₹1,000–1,200cr (CRISIL) to pay ₹350cr in cash for Mando and about ₹850cr for Klemove.",
                 "Belrise Industries": "FY26 fell after ₹2,150cr of IPO money repaid debt; the July 2026 QIP (₹1,700cr) makes it net cash for now.",
                 "Sharda Motor": "About ₹1,000cr of cash, mutual funds and investments at March 2026 against ₹49cr of borrowings, mostly leases.",
@@ -298,8 +311,10 @@ export const autoRelatedSystems: SectorOverview = {
                 'JTEKT India': [7.5, 4.5, 8.7, 11.6, 16.7, 10.3],
                 'NDR Auto Components': [12.4, 11.7, 5.6, 6.7, 8.9, 8.3],
                 'Remsons Industries': [3.3, 4.4, 3.7, 7.7, 6.8, 5.5],
+                'Mayur Uniquoters': [7.3, 4.0, 2.6, 2.2, 2.5, 3.5],
             },
             cellNotes: {
+                "Mayur Uniquoters": "FY27: about ₹50cr for a new coating line inside the Jaipur plant, due February–March 2027.",
                 "Sharda Motor": "Screener’s cash-flow line shows almost nothing for FY24–FY26, yet gross tangible assets rose from ₹361cr (FY22) to ₹579cr (FY26) and the company guides ₹90–110cr for FY27.",
                 "Tenneco Clean Air": "FY26 capex was about ₹115cr; FY27 is guided at ₹350–450cr, ‘indicative’, from internal cash.",
                 "JTEKT India": "Standalone. About ₹800cr spent over FY24–FY26, part funded by a ₹249.9cr rights issue; ICRA expects ₹250–300cr a year in FY27–FY28.",
@@ -738,6 +753,12 @@ export const autoRelatedSystems: SectorOverview = {
             what: "The Indian arm of Japan's JTEKT: electric and manual steering systems and driveshaft joints, 60% sold to Maruti Suzuki, with Toyota, Mahindra, Tata and Honda.",
             view: "**Volume without profit, and the parent takes a growing slice.** Q1 sales rose 27% on new Maruti models and Brazil exports. But the margin fell to 5.3%, profit fell 43%, free cash was −₹343cr in FY26 after about ₹800cr of capex, and the royalty equalled 62% of the previous year's profit. The price needs about {need:JTEKT India|22}% a year against my ~13%.",
             watch: 'Two quarters at 8%+ margin; capex actually falling; the royalty growing no faster than sales.',
+        },
+        {
+            company: 'Mayur Uniquoters', rank: 13, stance: 'COMPOUNDER', segment: DECO,
+            what: "India's largest organised maker of PVC synthetic leather for car seats and trims, shoes and furnishing, supplying Ford, Stellantis, BMW, Mercedes, Maruti and footwear brands; exports are about 42% of sales.",
+            view: "**Cheap, cash-rich and tied into global car makers.** Auto exports rose from ₹194cr to ₹290cr in FY26, operating margins rose from 20% to 24% over three years, return on capital is 24%, and a ₹50cr line due in early 2027 can add ₹120–150cr of sales. But Q1 FY27 volume grew only 3% and the margin fell to 22%; Q2 recovered to 28% (helped by a provision reversal) on revenue +18%, while US car exports fell, the new line slipped to Q1 FY28, and a ₹102.7cr polyurethane plant is still losing money (11 Nov 2026: stays own). The price needs about {need:Mayur Uniquoters|10}% a year against my ~10%.",
+            watch: 'US car exports back to ₹75–80cr a quarter; the Jaipur line starting in Q1 FY28; operating margin at 22% or better without other income; any write-down of the polyurethane plant.',
         },
     ],
 

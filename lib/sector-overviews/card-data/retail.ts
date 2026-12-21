@@ -2464,6 +2464,222 @@ export const retailCharts: Record<string, ProfileCharts> = {
             "payables5y": 136
         }
     },
+    "Metro Brands": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 40
+                },
+                {
+                    "label": "Power and factory costs",
+                    "share": 7
+                },
+                {
+                    "label": "Staff",
+                    "share": 10
+                },
+                {
+                    "label": "Other costs",
+                    "share": 13
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 30
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                412.0,
+                680.0,
+                704.0,
+                759.0,
+                873.0
+            ],
+            "ocf": [
+                220.0,
+                381.0,
+                590.0,
+                698.0,
+                474.0
+            ],
+            "fcf": [
+                172.0,
+                281.0,
+                474.0,
+                611.0,
+                335.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "59.2x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "28.0x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹855cr",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "69%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "30%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                13,
+                13
+            ],
+            "inventoryDays": [
+                284,
+                273
+            ],
+            "payableDays": [
+                141,
+                89
+            ],
+            "cycleDays": [
+                155,
+                197
+            ],
+            "absorbed5y": -578,
+            "receivables5y": 31,
+            "inventory5y": -518,
+            "payables5y": 44
+        }
+    },
+    "Bata India": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 45
+                },
+                {
+                    "label": "Power and factory costs",
+                    "share": 3
+                },
+                {
+                    "label": "Staff",
+                    "share": 13
+                },
+                {
+                    "label": "Other costs",
+                    "share": 19
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 21
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                427.0,
+                804.0,
+                797.0,
+                751.0,
+                726.0
+            ],
+            "ocf": [
+                212.0,
+                629.0,
+                453.0,
+                738.0,
+                595.0
+            ],
+            "fcf": [
+                163.0,
+                534.0,
+                352.0,
+                665.0,
+                529.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "46.6x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "12.6x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹855cr",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "75%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "21%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                11,
+                19
+            ],
+            "inventoryDays": [
+                292,
+                164
+            ],
+            "payableDays": [
+                153,
+                77
+            ],
+            "cycleDays": [
+                150,
+                107
+            ],
+            "absorbed5y": -377,
+            "receivables5y": -105,
+            "inventory5y": -100,
+            "payables5y": -107
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
@@ -2614,5 +2830,17 @@ export const retailValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 3.0,
         "mcapAtWriting": 4816.0,
         "peAtWriting": null
+    },
+    "Metro Brands": {
+        "netDebt": 855,
+        "ttmEbitda": 888.0,
+        "mcapAtWriting": 24044.0,
+        "peAtWriting": 59.2
+    },
+    "Bata India": {
+        "netDebt": 855,
+        "ttmEbitda": 712.0,
+        "mcapAtWriting": 8095.0,
+        "peAtWriting": 46.6
     },
 };

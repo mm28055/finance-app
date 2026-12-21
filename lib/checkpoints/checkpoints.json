@@ -8124,7 +8124,7 @@
   {
    "id": "epack-durable-q2fy27-1",
    "company": "Epack Durable",
-   "sector": "Consumer Durables",
+   "sector": "EMS & Electronics",
    "text": "The disputed ₹19.61cr receivable resolved without a write-off",
    "due": "Q2 FY27",
    "ifMissed": "View turns worse (write-off)",
@@ -8134,7 +8134,7 @@
   {
    "id": "epack-durable-q2fy27-2",
    "company": "Epack Durable",
-   "sector": "Consumer Durables",
+   "sector": "EMS & Electronics",
    "text": "Q2 losses shrinking",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -8143,7 +8143,7 @@
   {
    "id": "epack-durable-q2fy27-3",
    "company": "Epack Durable",
-   "sector": "Consumer Durables",
+   "sector": "EMS & Electronics",
    "text": "Government approves the ₹56.5cr of FY26 PLI money",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -8408,7 +8408,7 @@
   {
    "id": "mayur-uniquoters-q2fy27-1",
    "company": "Mayur Uniquoters",
-   "sector": "Consumer Durables",
+   "sector": "Auto Related",
    "text": "Operating margin at 22% or better without currency gains",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -8424,7 +8424,7 @@
   {
    "id": "mayur-uniquoters-q2fy27-2",
    "company": "Mayur Uniquoters",
-   "sector": "Consumer Durables",
+   "sector": "Auto Related",
    "text": "No write-down of the ₹102.7cr polyurethane plant",
    "due": "Q2 FY27",
    "ifMissed": "View turns worse",
@@ -8438,7 +8438,7 @@
   {
    "id": "mayur-uniquoters-q4fy27-1",
    "company": "Mayur Uniquoters",
-   "sector": "Consumer Durables",
+   "sector": "Auto Related",
    "text": "The ~₹50cr Jaipur coating line starting by March 2027",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -8453,7 +8453,7 @@
   {
    "id": "mayur-uniquoters-q4fy27-2",
    "company": "Mayur Uniquoters",
-   "sector": "Consumer Durables",
+   "sector": "Auto Related",
    "text": "FY27 revenue growth of 10–15%, as guided",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -8580,7 +8580,7 @@
   {
    "id": "metro-brands-q2fy27-1",
    "company": "Metro Brands",
-   "sector": "Consumer Durables",
+   "sector": "Retail",
    "text": "Profit margin inside the 13–15% guide",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -8593,7 +8593,7 @@
   {
    "id": "metro-brands-q4fy27-1",
    "company": "Metro Brands",
-   "sector": "Consumer Durables",
+   "sector": "Retail",
    "text": "Store openings back near 100 a year (only 9 in Q1)",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -8608,7 +8608,7 @@
   {
    "id": "metro-brands-q4fy27-2",
    "company": "Metro Brands",
-   "sector": "Consumer Durables",
+   "sector": "Retail",
    "text": "FY27 revenue growth of about 15%, as guided",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -8620,7 +8620,7 @@
   {
    "id": "metro-brands-q4fy27-3",
    "company": "Metro Brands",
-   "sector": "Consumer Durables",
+   "sector": "Retail",
    "text": "FY27 operating margin of about 30%, as guided",
    "metric": "fyEbitdaMargin",
    "op": ">=",
@@ -8705,7 +8705,7 @@
   {
    "id": "bata-india-q4fy27-1",
    "company": "Bata India",
-   "sector": "Consumer Durables",
+   "sector": "Retail",
    "text": "Volume growth above 5% once the new range is in shops (January–March 2027)",
    "due": "Q4 FY27",
    "ifMet": "Wait can end",
@@ -8715,7 +8715,7 @@
   {
    "id": "bata-india-q4fy27-2",
    "company": "Bata India",
-   "sector": "Consumer Durables",
+   "sector": "Retail",
    "text": "Fees to Bata group companies growing slower than sales",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -28547,7 +28547,7 @@
   {
    "id": "epack-durable-hisense-washers-m1",
    "company": "Epack Durable",
-   "sector": "Consumer Durables",
+   "sector": "EMS & Electronics",
    "text": "Mass production of Hisense front-load washers (around October 2026)",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -28731,7 +28731,7 @@
   {
    "id": "mayur-uniquoters-coating-line-m1",
    "company": "Mayur Uniquoters",
-   "sector": "Consumer Durables",
+   "sector": "Auto Related",
    "text": "New coating line starts production (February–March 2027)",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -39913,7 +39913,7 @@
   {
    "id": "metro-brands-q4fy27-4",
    "company": "Metro Brands",
-   "sector": "Consumer Durables",
+   "sector": "Retail",
    "text": "Stock back to normal levels by March 2027, as promised in the Q2 call",
    "due": "Q4 FY27",
    "createdOn": "2026-10-28",
@@ -42727,7 +42727,7 @@
   {
    "id": "mayur-uniquoters-coating-line-m2",
    "company": "Mayur Uniquoters",
-   "sector": "Consumer Durables",
+   "sector": "Auto Related",
    "text": "New Jaipur coating line in production (new date after the Q2 FY27 call)",
    "due": "Q1 FY28",
    "project": "mayur-uniquoters-coating-line",

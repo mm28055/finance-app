@@ -7,7 +7,7 @@ const Q = ['Q1 FY26', 'Q2 FY26', 'Q3 FY26', 'Q4 FY26', 'Q1 FY27'];
 const FY = ['FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 
 // Segment labels. The metric grid, the moat table and the company cards are grouped by these.
-const FASHION = 'Fashion brands and department stores';
+const FASHION = 'Fashion, footwear and department stores';
 const VALUE = 'Value retail and kids';
 const DURABLE = 'Electronics and cars';
 const HEALTH = 'Pharmacy and pharma distribution';
@@ -45,10 +45,12 @@ export const retail: SectorOverview = {
             'Aditya Birla Fashion & Retail': null,
             'Sastasundar Ventures': null,
             'Zota Health Care': null,
+            'Metro Brands': 15,
+            'Bata India': 12,
         },
     },
     standfirst:
-        "Twenty companies that sell to shoppers, or to the shops. Seven sell fashion under their own or licensed brands: Manyavar wedding wear (Vedant Fashions), Louis Philippe and Van Heusen (Aditya Birla Lifestyle Brands), Pantaloons and ethnic labels (Aditya Birla Fashion & Retail), U.S. Polo Assn. and Tommy Hilfiger (Arvind Fashions), GoColors leggings (Go Fashion), South Indian silk sarees (Sai Silks) and Shoppers Stop's department stores. Three sell cheap clothes and baby goods: V2 Retail, V-Mart and FirstCry (Brainbees). Three sell big-ticket goods: Electronics Mart and Aditya Vision (appliances and phones) and Landmark Cars (a Mercedes, Honda and BYD dealer). Four sell medicines: MedPlus (pharmacies), Zota Health Care (the Davaindia generic pharmacy chain, which moved here from Pharma Others on 21 December 2026), Entero (a wholesaler to chemists) and Sastasundar, now called Health X Platform (an online distributor to small chemists and consumers, which moved here from the Healthcare note on 1 October 2026). Three are not shops at all but sell to businesses: IndiaMART (an online directory of suppliers), SG Mart (steel processing and distribution) and Crizac (it recruits students for British universities). This edition was built from both earnings calls for every company (Aditya Vision has filed no official Q1 transcript), the FY26 annual reports, rating reports, and industry work from CRISIL, CareEdge, Redseer, KPMG, the Retailers Association of India, ICRA, IDC, FADA and the UK Home Office. The headline: value fashion is winning, with new stores rather than busier old ones doing the work, while wedding wear, premium brands and department stores grow slowly. The annual reports turned up promoters with 60.7% of their shares pledged, a ₹1,525cr buy-out obligation, a ₹272cr inherited tax demand, an auditor's warning on an unconfirmed advance, and a lot of headline profit that is not the filed profit. Every chart uses filed results.",
+        "Twenty-two companies that sell to shoppers, or to the shops. Seven sell fashion under their own or licensed brands: Manyavar wedding wear (Vedant Fashions), Louis Philippe and Van Heusen (Aditya Birla Lifestyle Brands), Pantaloons and ethnic labels (Aditya Birla Fashion & Retail), U.S. Polo Assn. and Tommy Hilfiger (Arvind Fashions), GoColors leggings (Go Fashion), South Indian silk sarees (Sai Silks) and Shoppers Stop's department stores. Two run shoe-store chains: Metro Brands (premium shoe stores and the Crocs, Clarks and Fila franchises) and Bata India, both moved here from Consumer Durables on 21 December 2026. Three sell cheap clothes and baby goods: V2 Retail, V-Mart and FirstCry (Brainbees). Three sell big-ticket goods: Electronics Mart and Aditya Vision (appliances and phones) and Landmark Cars (a Mercedes, Honda and BYD dealer). Four sell medicines: MedPlus (pharmacies), Zota Health Care (the Davaindia generic pharmacy chain, which moved here from Pharma Others on 21 December 2026), Entero (a wholesaler to chemists) and Sastasundar, now called Health X Platform (an online distributor to small chemists and consumers, which moved here from the Healthcare note on 1 October 2026). Three are not shops at all but sell to businesses: IndiaMART (an online directory of suppliers), SG Mart (steel processing and distribution) and Crizac (it recruits students for British universities). This edition was built from both earnings calls for every company (Aditya Vision has filed no official Q1 transcript), the FY26 annual reports, rating reports, and industry work from CRISIL, CareEdge, Redseer, KPMG, the Retailers Association of India, ICRA, IDC, FADA and the UK Home Office. The headline: value fashion is winning, with new stores rather than busier old ones doing the work, while wedding wear, premium brands and department stores grow slowly. The annual reports turned up promoters with 60.7% of their shares pledged, a ₹1,525cr buy-out obligation, a ₹272cr inherited tax demand, an auditor's warning on an unconfirmed advance, and a lot of headline profit that is not the filed profit. Every chart uses filed results.",
     lastUpdated: '2026-10-01',
     asOfQuarter: 'Q1 FY27',
 
@@ -82,8 +84,12 @@ export const retail: SectorOverview = {
                 'Sai Silks (Kalamandir)': [15, 16, 17, 15, 14],
                 'Sastasundar Ventures': [2, -8, -3, -7, -2],
                 'Zota Health Care': [4, 5, 0, 6, -7],
+                'Metro Brands': [31, 26, 33, 31, 30],
+                'Bata India': [21, 18, 22, 18, 21],
             },
             cellNotes: {
+                "Bata India": "Q1 FY27 gross margin rose 1.3 points; reported profit still carries VRS, a currency loss on the dollar Hush Puppies licence and one-time ERP costs.",
+                "Metro Brands": "Includes the lease rule, which adds back store rent; before it, FY26 EBITDA was about 21% (company). The second quarter is seasonally the weakest.",
                 'Vedant Fashions (Manyavar)': "Franchisees run the stores and take their margin before Vedant books revenue, so the margin is high. The company's own Q1 FY27 EBITDA margin is 44.6%.",
                 'Indiamart Intermesh': "Screener's operating profit; the company's own EBITDA margin was 35% in Q1 FY27. Large treasury income (₹107cr in Q1) sits below this line.",
                 'Brainbees Solutions': "Reported margin after ₹224cr a year of employee stock-option cost. The company headlines an 'adjusted' EBITDA (4.2% in Q1 FY27) that leaves this cost out.",
@@ -131,8 +137,12 @@ export const retail: SectorOverview = {
                 'Sai Silks (Kalamandir)': [42, 28, -8, 5, -1],
                 'Sastasundar Ventures': [10, 10, 23, 31, 50],
                 'Zota Health Care': [86, 93, 99, 68, 67],
+                'Metro Brands': [9, 11, 15, 20, 15],
+                'Bata India': [0, -4, 3, 5, 4],
             },
             cellNotes: {
+                "Bata India": "Q1 FY27 volume +2.3%; the rest was price and mix. Revenue has been flat for four years (₹3,452cr in FY23, ₹3,516cr in FY26).",
+                "Metro Brands": "Only 9 net stores were added in Q1 FY27 against 124 in FY26; e-commerce grew 9%.",
                 'Entero': "Includes acquisitions. Organic growth in Q1 FY27 was 17.8%.",
                 'V2 Retail': "Mostly new stores: same-store growth was about 7.5% in Q1 FY27 against 58% overall.",
                 'Electronics Mart Ind': "Q1 FY27 compares with a cool, rainy summer in 2025; same-store growth was 34.2%. Q1 FY26 fell for the same reason.",
@@ -178,8 +188,11 @@ export const retail: SectorOverview = {
                 'Sai Silks (Kalamandir)': [19, 24, 16, 12, 14],
                 'Sastasundar Ventures': [-7, -11, -3, -1, 0],
                 'Zota Health Care': [15, -2, -7, -17, -8],
+                'Metro Brands': [20, 24, 20, 19, 20],
+                'Bata India': [8, 20, 19, 15, 13],
             },
             cellNotes: {
+                "Bata India": "FY25 included a ₹134cr land-sale gain; FY26 carried ₹71.4cr of one-offs (VRS, gratuity and a currency loss).",
                 'Aditya Birla Lifesty': "Listed in June 2025 after the demerger from ABFRL; only FY26 is on Screener.",
                 'Aditya Birla Fashion & Retail': "The Madura brands were demerged into ABLBL in May 2025, so earlier years are not comparable with today's business.",
                 'Vedant Fashions (Manyavar)': "Includes about ₹1,200cr of investments. The company puts its pre-tax return excluding cash at 63% in FY26, down from 95% in FY22.",
@@ -222,8 +235,12 @@ export const retail: SectorOverview = {
                 'Sai Silks (Kalamandir)': [172, 205, 298, 323, 249],
                 'Sastasundar Ventures': [55, 59, 31, 22, 20],
                 'Zota Health Care': [145, 140, 131, 217, 198],
+                'Metro Brands': [155, 168, 186, 160, 197],
+                'Bata India': [150, 128, 162, 124, 107],
             },
             cellNotes: {
+                "Bata India": "Inventory days fell to 164 from 227 in FY24 (stock down 37% against Q1 FY24); debtor days rose to 19 from 8 as franchise and distribution sales grew.",
+                "Metro Brands": "Inventory days 273 in FY26 (228 in FY25): management bought about six months of stock ahead of crude-linked cost rises.",
                 'Go Fashion (India) (GoColors)': "Screener counts inventory at cost; the company's own figure was 100 days of inventory and 139 days of working capital in June 2026.",
                 'Sai Silks (Kalamandir)': "Inventory of ₹816cr at March 2026, about half a year's revenue; its valuation is the auditor's key audit matter.",
                 'Vedant Fashions (Manyavar)': "Debtor days of 166: in effect the company finances franchisee stock.",
@@ -263,8 +280,11 @@ export const retail: SectorOverview = {
                 'Sai Silks (Kalamandir)': [33, 19, -10, 49, 121, 47],
                 'Sastasundar Ventures': [-19, null, null, null, null, -41],
                 'Zota Health Care': [87, -29, -75, null, null, null],
+                'Metro Brands': [53, 56, 84, 92, 54, 69],
+                'Bata India': [50, 78, 57, 98, 82, 75],
             },
             cellNotes: {
+                "Metro Brands": "FY26 fell to 54% as stock was built up ahead of cost rises.",
                 'Zota Health Care': 'Operating cash has been negative for four years as it opened stores; FY25 operating profit was negative and FY26’s tiny.',
                 'Brainbees Solutions': "Operating profit was tiny or negative in early years, so the ratio swings; FY26 operating cash was ₹365cr.",
                 'SG Mart': "FY25 operating cash was negative as revenue more than doubled to ₹5,856cr; FY26 was ₹258cr.",
@@ -306,8 +326,12 @@ export const retail: SectorOverview = {
                 'Sai Silks (Kalamandir)': [1.9, -1.4, -4.5, 3.7, 16.4, 3.8],
                 'Sastasundar Ventures': [-11.8, -12.4, 1.5, -2.3, -6.7, -6.5],
                 'Zota Health Care': [7.6, -10.1, -12.8, -32.9, -38.7, -25.9],
+                'Metro Brands': [12.8, 13.2, 20.1, 24.4, 11.7, 16.7],
+                'Bata India': [6.8, 15.5, 10.1, 19.1, 15.0, 13.7],
             },
             cellNotes: {
+                "Bata India": "FY26 free cash ₹530cr; rent on company-run stores is paid through financing cash flow.",
+                "Metro Brands": "FY26 halved as stock was built up and capex rose to ₹139cr.",
                 'Medplus': "Excludes lease rent: Q1 FY27 free cash after capex and ₹75cr of lease payments was only ₹16cr.",
                 'V-Mart Retail': "Excludes lease rent; the company's own free cash after rent was ₹33cr in FY26.",
                 'SG Mart': "FY22–FY23 are on a tiny base, when the company was still Kintech Renewables. Q1 FY27 free cash was −₹66cr.",
@@ -347,8 +371,12 @@ export const retail: SectorOverview = {
                 'Sai Silks (Kalamandir)': [2.2, 2.2, 0.3, 0.5, 0.0],
                 'Sastasundar Ventures': [-0.8, null, null, null, null],
                 'Zota Health Care': [-1.3, 5.1, 11.1, null, -4.7],
+                'Metro Brands': [-0.3, 0.4, 0.3, 0.8, 1.0],
+                'Bata India': [0.3, 0.9, 1.2, 1.1, 1.2],
             },
             cellNotes: {
+                "Bata India": "No bank debt; ‘borrowings’ are store leases and the dollar Hush Puppies licence liability. Cash and bank balances ₹708cr at March 2026.",
+                "Metro Brands": "Borrowings are almost entirely store leases; ₹673cr of investments plus other treasury. CARE AA.",
                 'Medplus': "No bank debt: this is ₹1,424cr of lease liabilities, against ₹622cr of cash in June 2026.",
                 'Go Fashion (India) (GoColors)': "No bank debt: ₹532cr of leases against ₹202cr of cash and investments.",
                 'V-Mart Retail': "Mostly ₹858cr of leases; bank borrowing was near nil in June 2026.",
@@ -394,8 +422,11 @@ export const retail: SectorOverview = {
                 'Sai Silks (Kalamandir)': [2.2, 4.4, 3.0, 3.6, 3.1, 3.3],
                 'Sastasundar Ventures': [0.3, 1.8, 1.0, 0.9, 1.1, 0.9],
                 'Zota Health Care': [2.3, 8.6, 9.4, 15.8, 23.4, 15.9],
+                'Metro Brands': [3.6, 4.7, 4.9, 3.5, 4.9, 4.4],
+                'Bata India': [2.1, 2.8, 2.9, 2.1, 1.9, 2.4],
             },
             cellNotes: {
+                "Metro Brands": "Store fit-outs, IT and a new distribution centre; ₹139cr in FY26.",
                 'V2 Retail': "Screener shows almost no fixed-asset purchases in FY25–FY26 although V2 opened 136 net stores in FY26 at about ₹1.2cr each; its FY26 investing outflow was ₹219cr.",
                 'SG Mart': "FY26 cash-flow capex was ₹234cr; management counts about ₹525cr including work in progress and advances.",
                 'Crizac': "FY24 spending of about ₹120cr roughly equals its fixed assets today, which are mostly property and IT.",
@@ -920,6 +951,18 @@ export const retail: SectorOverview = {
             what: "Runs Davaindia, India's largest private chain of generic pharmacies selling its own low-priced medicines (2,825 stores, 1,855 company-run).",
             view: "**Pass: a store model that may work, run with weak governance.** Revenue +68% and older stores earn well, but the net loss has widened to ₹104cr over four quarters, Q1's ₹44cr was the worst yet, and marketing broke its own promise within a quarter. Promoter directors are paid a share of turnover, not profit, their pay more than doubled in a loss-making year, and IiAS opposed four resolutions. No earnings to value. 8 Nov 2026: Q2 FY27 operating profit turned positive at about ₹3cr (1.5% margin) on revenue up 55%, as promised, but the quarter still lost about ₹27cr before tax; one thin quarter does not fix the governance, so it stays pass.",
             watch: 'The AGM vote on pay and related-party resolutions; operating profit staying positive after Q2’s ₹3cr; cash breakeven by Q4 FY27–Q1 FY28 without a new share issue.',
+        },
+        {
+            company: 'Metro Brands', rank: 21, stance: 'PRICED', segment: FASHION,
+            what: "India's most profitable footwear retailer: 1,041 company-run stores for its own brands (Metro, Mochi, Walkway) and for Crocs, Clarks, FitFlop, Fila, Foot Locker and New Era.",
+            view: "**The best retailer here, at a price that assumes more.** It has earned a 30% operating margin for five years and grows revenue about 15% a year with no bank debt. But Q1 FY27 profit fell 3.6% as marketing, staff and new-store costs rose, only 9 stores were added, BIS licences are slowing its sports formats, and stock reached 273 days. **28 Oct 2026:** Q2 revenue rose 12.2% (part of the festive season moved into October), the operating margin improved to 27.1% and profit rose 12%, but the profit margin stayed at 10.6%, below the 13–15% guide, as wages, marketing and new formats ate a better gross margin. Only 21 stores were added net in H1; management has tightened its rules on rent and no longer promises 100 a year, Clarks stores start in H2 and Fila's expansion waits for FY28. The price needs about {need:Metro Brands|25}% a year against my ~15%.",
+            watch: 'Net store additions in H2 (21 in H1); profit margin inside the 13–15% guide; stock back to normal by March 2027, as promised; Clarks stores in H2 FY27.',
+        },
+        {
+            company: 'Bata India', rank: 22, stance: 'TURNAROUND', segment: FASHION,
+            what: "India's largest footwear retailer: Bata, Hush Puppies, Power, North Star and Floatz sold through 2,000+ stores and 17,000 multi-brand outlets; 50.16% owned by the Swiss-based Bata group.",
+            view: "**A cleaner business that still does not grow.** Full-price sales rose from 73% to 88%, stock fell 37%, and it generated ₹530cr of free cash in FY26 with no bank debt. But revenue has been flat for four years, payments to Bata group companies rose to about ₹92cr, and a new chief executive arrives just as the new range lands. The price needs about {need:Bata India|23}% a year against my ~12%, less on EV/EBITDA.",
+            watch: 'Volume growth above 5% once the new range is in shops (January–March 2027); group fees growing slower than sales; the new chief executive’s first plan.',
         },
     ],
 

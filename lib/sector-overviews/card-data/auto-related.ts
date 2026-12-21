@@ -6269,7 +6269,115 @@ export const autoRelatedCharts: Record<string, ProfileCharts> = {
             "inventory5y": -17,
             "payables5y": 19
         }
-    }
+    },
+    "Mayur Uniquoters": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 55
+                },
+                {
+                    "label": "Power and factory costs",
+                    "share": 8
+                },
+                {
+                    "label": "Staff",
+                    "share": 6
+                },
+                {
+                    "label": "Other costs",
+                    "share": 7
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 24
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                126.0,
+                139.0,
+                159.0,
+                191.0,
+                235.0
+            ],
+            "ocf": [
+                13.0,
+                121.0,
+                113.0,
+                157.0,
+                133.0
+            ],
+            "fcf": [
+                -35.0,
+                90.0,
+                92.0,
+                138.0,
+                109.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "15.3x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "11.2x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹358cr net cash",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "63%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "24%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                68,
+                79
+            ],
+            "inventoryDays": [
+                207,
+                170
+            ],
+            "payableDays": [
+                51,
+                52
+            ],
+            "cycleDays": [
+                224,
+                197
+            ],
+            "absorbed5y": -156,
+            "receivables5y": -93,
+            "inventory5y": -87,
+            "payables5y": 41
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
@@ -6567,5 +6675,11 @@ export const autoRelatedValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 49.0,
         "mcapAtWriting": 407.0,
         "peAtWriting": 22.9
-    }
+    },
+    "Mayur Uniquoters": {
+        "netDebt": -358,
+        "ttmEbitda": 251.0,
+        "mcapAtWriting": 3170.0,
+        "peAtWriting": 15.3
+    },
 };

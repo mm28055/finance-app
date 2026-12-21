@@ -4962,7 +4962,7 @@
   {
    "id": "epack-durable-hisense-ac",
    "company": "Epack Durable",
-   "sector": "Consumer Durables",
+   "sector": "EMS & Electronics",
    "name": "Hisense-dedicated AC plant at Sri City",
    "what": "A wholly-owned subsidiary plant building ACs only for Hisense, paid for entirely by Epack; running since late March 2026",
    "expectedStart": "Q4 FY26",
@@ -4974,7 +4974,7 @@
   {
    "id": "epack-durable-hisense-washers",
    "company": "Epack Durable",
-   "sector": "Consumer Durables",
+   "sector": "EMS & Electronics",
    "name": "Front-load washer lines for Hisense",
    "what": "Washing-machine capacity for Hisense front-loaders, the last part of the ₹450–470cr programme (₹60–70cr still to spend in FY27)",
    "cost": "part of about ₹450cr programme",
@@ -4986,7 +4986,7 @@
   {
    "id": "epack-durable-andhra",
    "company": "Epack Durable",
-   "sector": "Consumer Durables",
+   "sector": "EMS & Electronics",
    "name": "Andhra Pradesh expansion (phase 1)",
    "what": "A larger longer-term investment plan in Andhra Pradesh; the current proposal is phase 1 only",
    "cost": "about ₹1,085cr",
@@ -5201,7 +5201,7 @@
   {
    "id": "mayur-uniquoters-coating-line",
    "company": "Mayur Uniquoters",
-   "sector": "Consumer Durables",
+   "sector": "Auto Related",
    "name": "New coating line at Jaipur",
    "what": "One more coating line, already ordered, installed inside the existing Jaipur plant instead of a new South India site",
    "cost": "about ₹50cr",
@@ -5221,7 +5221,7 @@
   {
    "id": "mayur-uniquoters-overseas-plant",
    "company": "Mayur Uniquoters",
-   "sector": "Consumer Durables",
+   "sector": "Auto Related",
    "name": "Overseas plant (North America or elsewhere)",
    "what": "A plant outside India for car-maker customers; location not chosen because of US tariffs and the West Asia war",
    "cost": "about ₹250–300cr",
