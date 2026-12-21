@@ -715,6 +715,33 @@ const profiles: BusinessProfile[] = [
         ],
         charts: logisticsCharts["Leap India"],
     },
+    {
+        company: 'Refex Industries',
+        inShort: ["**Once a refrigerant-gas refiller, now a fly-ash and coal logistics firm** for 42 coal power stations, with a new wind-turbine assembly business.", "**Good:** ash profit is growing fast in a market created by rules that require all ash to be used, and debt is low. **Bad:** unbilled ash revenue quadrupled to ₹696cr, the promoter pledge rose to 47% for 'personal use', an income-tax search is unresolved, and ₹509cr of guarantees back the wind arm.", "**Verdict:** Cheap, but I cannot trust the numbers until the cash arrives."],
+        tagline: "A Chennai company that trucks fly ash and pond ash from thermal power stations to cement and brick makers, and assembles 5.3 MW wind turbines.",
+        revenue: '₹2,277cr (FY26, consolidated)',
+        products: [
+            { name: 'Ash and coal handling', text: "Collecting fly ash and pond ash from power-plant silos and ponds and trucking it to cement plants, brick makers, roads and mines, carrying coal on the return trip; paid ₹450–1,200 a tonne by distance, at 65,000–70,000 tonnes a day." },
+            { name: 'Wind turbines (Venwind Refex, about 77% owned)', text: "Assembling 5.3 MW turbines under licensed German (Vensys) technology at a leased 1 GW plant at Silvassa; supply only, with blades still imported. ₹295cr of Q1 FY27 revenue at about break-even." },
+            { name: 'Exited and demerging businesses', text: "Refrigerant gas (closed January 2026) and power trading (exited August 2025); the green-mobility EV fleet is being demerged, now expected in Q3 FY27." },
+        ],
+        revenueText: "Ash and coal handling was **about 89% of FY26 segment revenue** (₹2,012.7cr) and wind 11% (₹237.5cr); wind's share is rising fast (₹295cr in Q1 FY27 alone). **NTPC gave 28% of revenue** and IL&FS Tamil Nadu Power 12%. All revenue is domestic.",
+        mixes: [
+            { caption: 'Revenue by segment, FY26 (annual report)', parts: [{ label: 'Ash and coal handling', share: 89 }, { label: 'Wind turbines', share: 11 }], note: 'Service and solar revenue (about ₹11cr) is left out.' },
+            { caption: 'Revenue by customer, FY26 (annual report)', parts: [{ label: 'NTPC', share: 28 }, { label: 'IL&FS Tamil Nadu Power', share: 12 }, { label: 'Others', share: 60 }] },
+        ],
+        customers: ["**NTPC** (28% of revenue) and **state power generators** in Madhya Pradesh, Tamil Nadu and Andhra Pradesh, plus DVC and Adani Power; all pay slowly.", "**IL&FS Tamil Nadu Power** (12%), part of the troubled IL&FS group.", "**Wind-farm developers** such as Torrent and Jindal Steel & Power (a 148 MW order)."],
+        difficulty: { level: 'Low', text: "Ash logistics needs trucks, bank guarantees, a multi-state network and tracking software, but management admits 'a lot of the players can have execution capability'. Wind turbines are harder, but Refex relies on licensed technology." },
+        moat: "It is the largest organised ash handler (management says the next is a quarter its size) in a market set by environment rules. The weakness is weak pricing power: state utilities pay slowly and only 40–60% of diesel increases are recovered.",
+        salesDrivers: ["**Ash-use rules**: the environment ministry requires 100% of ash to be used, with ₹1,000 a tonne penalties, and old ash ponds cleared over ten years; management puts the market at about ₹75,000cr.", "**Ash volume**, guided toward about 90,000 tonnes a day by Q4 FY27, with ₹1,635cr of ash orders.", "**Wind deliveries**: ₹1,860cr of wind orders, of which about ₹1,300cr is due in FY27, mostly in the second half.", "**Rail-cum-road ash movement**, using a railway freight discount to reach the Northeast.", "**Future growth and capex**: ash is asset-light (leased trucks, no capacity limit); wind needs more money to localise 85% of parts within 12 months, funded by bank loans, with a hoped-for 18–20% margin in about two years."],
+        inputs: "**Truck hire, diesel and drivers** for ash, and **bought-in turbine components and imported blades** for wind; Screener counts these as materials and direct costs, 81% of sales in FY26. Staff are only 2%, because transport is largely contracted out.",
+        costEffect: "**Partly passed on.** Ash contracts have escalation clauses, but only 40–60% of diesel price increases can be recovered, and diesel was short at several sites in Q1 FY27; wind is fixed-price supply. **Rule of thumb:** a 10% rise in material and direct costs not passed on would cut the margin by about 8 points (16% to 8%). **What happened:** there is no single price index for its costs. The margin went from 11% (FY24) to 9% (FY25), when low-margin coal trading was large, to 16% (FY26) as trading was cut and ash grew; quarterly it ran 16–17% through most of FY26, then fell to 12% in Q1 FY27 because ₹295cr of wind sales earned about nothing (ash alone earned 17%).",
+        competitors: [{ name: 'Small unlisted ash handlers', note: 'Each serves 1–5 plants; management says the next largest is about a quarter of its size.' }, { name: 'Suzlon, Inox Wind, Envision, Siemens Gamesa', note: 'Established wind-turbine makers with their own technology and margins of 18–20% (an analyst’s figure).' }],
+        position: "**India's largest organised fly-ash handler** (management's claim), with about 3% of a ₹75,000cr market; a new entrant in wind turbines. Acuité A.",
+        money: "**Net cash of ₹168cr** (Screener); borrowings ₹225cr, and management calls debt 'effectively net-zero', but bank working-capital lines were about 86% used and it has guaranteed ₹509cr for subsidiaries (₹46cr a year earlier). Ash receivables and unbilled work total ₹1,413cr. ₹45cr of unused share-issue money sits as an 11% deposit with an outside finance company. Capex is light. Promoters hold **56.57%**, up from 53.33% in September 2023, but **47.28% of their shares are pledged**, up from 41% at the Q4 call.",
+        watch: ["Unbilled ash revenue turning into cash.", "The promoter pledge actually falling.", "The income-tax search order and wind margins."],
+        charts: logisticsCharts['Refex Industries'],
+    },
 ];
 
 export const logisticsBusinesses = { intro, profiles };

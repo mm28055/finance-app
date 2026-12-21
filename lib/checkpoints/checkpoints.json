@@ -3738,7 +3738,7 @@
   {
    "id": "ddev-plastiks-q3fy27-1",
    "company": "DDev Plastiks",
-   "sector": "Chemicals",
+   "sector": "Plastics",
    "text": "Second-half volume approaching 60,000 tonnes a quarter",
    "due": "Q3 FY27",
    "ifMet": "Add to the holding",
@@ -3748,7 +3748,7 @@
   {
    "id": "ddev-plastiks-q4fy27-1",
    "company": "DDev Plastiks",
-   "sector": "Chemicals",
+   "sector": "Plastics",
    "text": "FY27 volume up 15% to 2,31,000 tonnes",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -3757,7 +3757,7 @@
   {
    "id": "ddev-plastiks-q4fy27-2",
    "company": "DDev Plastiks",
-   "sector": "Chemicals",
+   "sector": "Plastics",
    "text": "FY27 revenue up about 13%",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -3775,7 +3775,7 @@
   {
    "id": "ddev-plastiks-q2fy27-1",
    "company": "DDev Plastiks",
-   "sector": "Chemicals",
+   "sector": "Plastics",
    "text": "Cash cycle back towards 60 days",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -5418,7 +5418,7 @@
   {
    "id": "premier-explosives-q3fy27-1",
    "company": "Premier Explosives",
-   "sector": "Chemicals",
+   "sector": "Defence",
    "text": "Apollo Micro Systems' ₹698 open offer closing in Q3 FY27",
    "due": "Q3 FY27",
    "ifMissed": "View worsens (the price rests on the offer)",
@@ -5428,7 +5428,7 @@
   {
    "id": "premier-explosives-q2fy27-1",
    "company": "Premier Explosives",
-   "sector": "Chemicals",
+   "sector": "Defence",
    "text": "Quarterly revenue above ₹150cr",
    "metric": "revenue",
    "op": ">=",
@@ -5443,7 +5443,7 @@
   {
    "id": "premier-explosives-q2fy27-2",
    "company": "Premier Explosives",
-   "sector": "Chemicals",
+   "sector": "Defence",
    "text": "Operating margin of 15% or more",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -5458,7 +5458,7 @@
   {
    "id": "premier-explosives-q4fy27-1",
    "company": "Premier Explosives",
-   "sector": "Chemicals",
+   "sector": "Defence",
    "text": "FY27 revenue of around ₹600cr at a 15–20% margin",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -5513,7 +5513,7 @@
   {
    "id": "refex-industries-q2fy27-1",
    "company": "Refex Industries",
-   "sector": "Chemicals",
+   "sector": "Logistics",
    "text": "Unbilled ash revenue (₹696cr) turning into cash",
    "due": "Q2 FY27",
    "ifMet": "Would lift the caution (with the pledge falling)",
@@ -5524,7 +5524,7 @@
   {
    "id": "refex-industries-q2fy27-2",
    "company": "Refex Industries",
-   "sector": "Chemicals",
+   "sector": "Logistics",
    "text": "Promoter pledge actually falling from 47%",
    "due": "Q2 FY27",
    "ifMet": "Would lift the caution (with unbilled revenue turning to cash)",
@@ -5535,7 +5535,7 @@
   {
    "id": "refex-industries-q4fy27-1",
    "company": "Refex Industries",
-   "sector": "Chemicals",
+   "sector": "Logistics",
    "text": "Wind revenue of about ₹1,700cr at a 5–6% net margin, mostly in H2 FY27",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -26694,7 +26694,7 @@
   {
    "id": "ddev-plastiks-bhiwadi-m1",
    "company": "DDev Plastiks",
-   "sector": "Chemicals",
+   "sector": "Plastics",
    "text": "Bhiwadi averages about 50% use for FY27",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -26710,7 +26710,7 @@
   {
    "id": "ddev-plastiks-bess-m1",
    "company": "DDev Plastiks",
-   "sector": "Chemicals",
+   "sector": "Plastics",
    "text": "First battery-storage assembly line running",
    "due": "Q4 FY28",
    "createdOn": "2026-09-29",
@@ -27874,7 +27874,7 @@
   {
    "id": "premier-explosives-kattupalli-m1",
    "company": "Premier Explosives",
-   "sector": "Chemicals",
+   "sector": "Defence",
    "text": "RDX/HMX plant starts production",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -27884,7 +27884,7 @@
   {
    "id": "refex-industries-wind-m1",
    "company": "Refex Industries",
-   "sector": "Chemicals",
+   "sector": "Logistics",
    "text": "About 85% of turbine components made locally",
    "due": "Q2 FY28",
    "createdOn": "2026-09-29",
@@ -35938,7 +35938,7 @@
   {
    "id": "steamhouse-india-q4fy27-1",
    "company": "Steamhouse India",
-   "sector": "Chemicals",
+   "sector": "Utilities",
    "text": "At least ₹1,000 of operating profit per tonne of steam in Q3 and Q4 FY27 (Q1 was ₹1,011; FY26 ₹783), as guided",
    "due": "Q4 FY27",
    "ifMet": "The Q1 margin was not a one-off; supports the growth estimate",
@@ -35949,7 +35949,7 @@
   {
    "id": "steamhouse-india-q4fy27-2",
    "company": "Steamhouse India",
-   "sector": "Chemicals",
+   "sector": "Utilities",
    "text": "FY27 operating profit of at least ₹108cr, the first year of the guided 30–35% a year (from ₹83.5cr in FY26)",
    "due": "Q4 FY27",
    "ifMet": "On management's path; the price question remains",
@@ -35960,7 +35960,7 @@
   {
    "id": "steamhouse-india-q4fy27-3",
    "company": "Steamhouse India",
-   "sector": "Chemicals",
+   "sector": "Utilities",
    "text": "Gross debt down to about ₹220cr after ₹180cr of IPO money repays loans, with FY27 finance cost below FY26's ₹21.7cr and debt under 2.5 times operating profit (ICRA's trigger)",
    "due": "Q4 FY27",
    "ifMet": "Balance sheet repaired; the conditional re-pledge falls away",
@@ -35971,7 +35971,7 @@
   {
    "id": "steamhouse-india-q4fy27-4",
    "company": "Steamhouse India",
-   "sector": "Chemicals",
+   "sector": "Utilities",
    "text": "Steam bought from the promoter's Sanjoo Dyeing and other group dealings falling well below FY26's ₹362.5cr (74% of revenue)",
    "due": "Q4 FY27",
    "ifMet": "Needed before any move towards follow",
@@ -35982,7 +35982,7 @@
   {
    "id": "steamhouse-india-fy27-four-boilers-m1",
    "company": "Steamhouse India",
-   "sector": "Chemicals",
+   "sector": "Utilities",
    "text": "Jhagadia, Nandesari-2, Vapi-3 and Pirana running in FY27, taking capacity to 465 tonnes an hour",
    "due": "Q4 FY27",
    "createdOn": "2026-10-18",
@@ -35992,7 +35992,7 @@
   {
    "id": "steamhouse-india-tarapur-m1",
    "company": "Steamhouse India",
-   "sector": "Chemicals",
+   "sector": "Utilities",
    "text": "Tarapur 60 tonnes-an-hour boiler running by the end of FY28",
    "due": "Q4 FY28",
    "createdOn": "2026-10-18",
@@ -36002,7 +36002,7 @@
   {
    "id": "steamhouse-india-ipo-boilers-m1",
    "company": "Steamhouse India",
-   "sector": "Chemicals",
+   "sector": "Utilities",
    "text": "Ankleshwar-3, Panoli-2 and Dahej GIDC-2 running in Q1 FY29, taking capacity to 705 tonnes an hour",
    "due": "Q1 FY29",
    "createdOn": "2026-10-18",
@@ -36012,7 +36012,7 @@
   {
    "id": "steamhouse-india-una-bulk-drug-park-m1",
    "company": "Steamhouse India",
-   "sector": "Chemicals",
+   "sector": "Utilities",
    "text": "The ₹311cr Una agreement signed",
    "due": "Q3 FY27",
    "createdOn": "2026-10-18",

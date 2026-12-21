@@ -1002,7 +1002,7 @@
   },
   {
    "name": "DDev Plastiks",
-   "sector": "Chemicals",
+   "sector": "Plastics",
    "ticker": "DDEVPLSTIK",
    "isin": "INE0HR601026",
    "price": 216.18,
@@ -1227,7 +1227,7 @@
   },
   {
    "name": "Premier Explosives",
-   "sector": "Chemicals",
+   "sector": "Defence",
    "ticker": "Premier Explosives",
    "isin": "INE863B01029",
    "price": 532.85,
@@ -1245,7 +1245,7 @@
   },
   {
    "name": "Refex Industries",
-   "sector": "Chemicals",
+   "sector": "Logistics",
    "ticker": "Refex Industries",
    "isin": "INE056I01025",
    "price": 199.63,
@@ -1299,7 +1299,7 @@
   },
   {
    "name": "Steamhouse India",
-   "sector": "Chemicals",
+   "sector": "Utilities",
    "ticker": "STEAMHOUSE",
    "isin": "INE0FRO01022",
    "price": 153.43,

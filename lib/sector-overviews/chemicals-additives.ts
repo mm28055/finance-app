@@ -9,7 +9,7 @@ const FY = ['FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 // Segment labels. The metric grid, the moat table and the company cards are grouped by these.
 const CARBON = 'Carbon black, pitch and battery materials';
 const COLOUR = 'Dyes, dye intermediates and pigments';
-const RUBBER = 'Rubber chemicals, zinc oxide and cable compounds';
+const RUBBER = 'Rubber chemicals and zinc oxide';
 
 export const chemicalsAdditives: SectorOverview = {
     sector: 'Chemicals',
@@ -23,7 +23,6 @@ export const chemicalsAdditives: SectorOverview = {
         inputs: chemicalsValuationInputs,
         // My base-case earnings growth, % a year over three to five years (section 6).
         myGrowth: {
-            'DDev Plastiks': 11,
             'Himadri Speciality': 15,
             'Sh. Pushkar Chem.': 15,
             'Sudarshan Chemicals': 35,
@@ -34,7 +33,7 @@ export const chemicalsAdditives: SectorOverview = {
         },
     },
     standfirst:
-        "Eight companies that sell industrial materials by the tonne into tyres, paints, plastics, textiles and cables. This is one of five groups on the Chemicals page; the others cover the fluorine and refrigerant chain, custom synthesis and specialty intermediates, commodity and petrochemical spread businesses, and formulations, ingredients and gases. Two here make **carbon**: **PCBL**, India's largest carbon black maker, and **Himadri**, which distils coal tar into pitch for aluminium smelters and feeds its own carbon black and new battery-material lines. Three make **colour**: **Sudarshan**, now the world's second-largest pigment maker after buying the insolvent Heubach group, and two dye and dye-intermediate makers, **Kiri** and **Shree Pushkar**. Three supply **rubber and polymer additives**: **Nocil** (rubber chemicals, about 40% of the Indian market), **JG Chemicals** (India's largest zinc oxide maker) and **DDev Plastiks** (compounds that insulate power cables). This edition was built from the last two earnings calls for every company, the Q1 FY27 presentations, the FY26 annual reports, rating reports from CARE, CRISIL and ICRA, and sector work from Crisil, ICRA, CareEdge and Fitch. The headline: Q1 FY27 looked strong almost everywhere, but mostly on prices lifted by the West Asia war, not on volume, and Crisil expects sector margins to fall back by 150–200 basis points this year. The annual reports turned up a dye maker (Kiri) committing the US$689m it received for its DyStar stake to a ₹13,300cr copper and fertiliser complex that still lacks its loans, under two auditor's emphasis paragraphs, about ₹935cr of Himadri's investments lent to the company that owns Birla Tyres, promoters lending money to a cash-rich Shree Pushkar, and 73% of Sudarshan's revenue audited by firms other than its group auditor.",
+        "Seven companies that sell industrial materials by the tonne into tyres, paints, plastics, textiles and cables. This is one of five groups on the Chemicals page; the others cover the fluorine and refrigerant chain, custom synthesis and specialty intermediates, commodity and petrochemical spread businesses, and formulations, ingredients and gases. Two here make **carbon**: **PCBL**, India's largest carbon black maker, and **Himadri**, which distils coal tar into pitch for aluminium smelters and feeds its own carbon black and new battery-material lines. Three make **colour**: **Sudarshan**, now the world's second-largest pigment maker after buying the insolvent Heubach group, and two dye and dye-intermediate makers, **Kiri** and **Shree Pushkar**. Two supply **rubber additives**: **Nocil** (rubber chemicals, about 40% of the Indian market) and **JG Chemicals** (India's largest zinc oxide maker). **DDev Plastiks** (cable compounds) moved to Plastics on 21 December 2026. This edition was built from the last two earnings calls for every company, the Q1 FY27 presentations, the FY26 annual reports, rating reports from CARE, CRISIL and ICRA, and sector work from Crisil, ICRA, CareEdge and Fitch. The headline: Q1 FY27 looked strong almost everywhere, but mostly on prices lifted by the West Asia war, not on volume, and Crisil expects sector margins to fall back by 150–200 basis points this year. The annual reports turned up a dye maker (Kiri) committing the US$689m it received for its DyStar stake to a ₹13,300cr copper and fertiliser complex that still lacks its loans, under two auditor's emphasis paragraphs, about ₹935cr of Himadri's investments lent to the company that owns Birla Tyres, promoters lending money to a cash-rich Shree Pushkar, and 73% of Sudarshan's revenue audited by firms other than its group auditor.",
     lastUpdated: '2026-09-27',
     asOfQuarter: 'Q1 FY27',
 
@@ -52,7 +51,6 @@ export const chemicalsAdditives: SectorOverview = {
                 'PCBL Chemical': [15, 12, 12, 12, 16],
                 'Kiri Industries': [-8, -7, -28, -57, 5],
                 'Nocil': [9, 7, 9, 6, 11],
-                'DDev Plastiks': [9, 9, 10, 10, 9],
                 'JG Chemicals': [9, 8, 9, 7, 11],
                 'Sh. Pushkar Chem.': [11, 10, 9, 10, 11],
                 'Sudarshan Chemicals': [8, 6, 2, 8, 10],
@@ -62,7 +60,6 @@ export const chemicalsAdditives: SectorOverview = {
                 'PCBL Chemical': 'Q1 FY27 includes about ₹70cr of gains on cheap stock, of which ₹40–50cr may reverse in Q2 (company). Carbon black earned ₹22,900 a tonne in Q1 against ₹14,900 for FY26.',
                 'Kiri Industries': 'Q4 FY26 includes about ₹114cr of year-end losses on treasury investments booked inside operating costs; management’s ‘adjusted’ figures leave them out. Q1 FY27’s 5% came as dye-intermediate prices doubled when China cut output.',
                 'Nocil': 'Q1 FY27 helped by quarterly contract prices resetting to higher raw-material costs, a lag management expects to moderate; it guides about 10% for FY27.',
-                'DDev Plastiks': 'Standalone. Q1 FY27 EBITDA was ₹19.6 a kilo including a ₹2.5–3 export war-risk premium that management says will not last; normal is ₹15–17.',
                 'JG Chemicals': 'The company’s ‘EBITDA’ includes other income (11.5% in Q1 FY27). Q1 was helped by rising zinc prices and stock gains that management did not quantify.',
                 'Sudarshan Chemicals': 'Q3–Q4 FY26 are distorted by acquisition accounting: Q3 was a ₹116cr loss quarter, and Q4 included a ₹37cr one-off credit and ₹82cr of released stock overheads. The company’s ‘business EBITDA’ margin was 9.4% in Q1 FY27.',
             },
@@ -80,7 +77,6 @@ export const chemicalsAdditives: SectorOverview = {
                 'PCBL Chemical': [-1, 0, -8, -1, 17],
                 'Kiri Industries': [10, 23, -3, 22, 54],
                 'Nocil': [-10, -12, -1, -3, 20],
-                'DDev Plastiks': [23, 17, 11, 4, 29],
                 'JG Chemicals': [7, 4, 19, 28, 45],
                 'Sh. Pushkar Chem.': [31, 45, 15, 0, 10],
                 'Sudarshan Chemicals': [295, 243, 216, 107, 5],
@@ -89,7 +85,6 @@ export const chemicalsAdditives: SectorOverview = {
                 'Sudarshan Chemicals': 'Heubach was bought on 3 Mar 2025, so the FY26 quarters compare against a base without it. Q1 FY27’s +5% is the first like-for-like figure; the legacy pigment business grew 26%.',
                 'Himadri Speciality': 'Q1 FY27 includes ₹127cr from Birla Tyres, against ₹187cr for the whole of FY26, so part of the growth is the tyre business ramping up.',
                 'PCBL Chemical': 'Carbon black volume was 153,513t against 154,093t a year earlier; the rise is price and cost pass-through.',
-                'DDev Plastiks': 'Standalone. Volume +1% (52,163t); the rest is higher resin prices passed on. The full-year target is +15% volume.',
                 'Kiri Industries': 'Price-led: H-acid sold at ₹800–900 a kilo against ₹350–400 earlier, while the plants ran at about 60%.',
                 'Sh. Pushkar Chem.': 'Fertiliser volume −12.8% and chemical volume −38.6% in Q1 FY27; revenue rose on prices.',
                 'JG Chemicals': 'Volume up in the mid-teens (company; tonnes not disclosed); the rest is the zinc price, which selling prices follow with a month’s lag.',
@@ -109,7 +104,6 @@ export const chemicalsAdditives: SectorOverview = {
                 'PCBL Chemical': [18, 17, 14, 12, 8],
                 'Kiri Industries': [16, 5, 6, 10, 3],
                 'Nocil': [18, 13, 10, 6, 4],
-                'DDev Plastiks': [45, 32, 42, 34, 31],
                 'JG Chemicals': [28, 30, 14, 20, 18],
                 'Sh. Pushkar Chem.': [16, 12, 9, 12, 13],
                 'Sudarshan Chemicals': [13, 6, 11, 6, 5],
@@ -119,7 +113,6 @@ export const chemicalsAdditives: SectorOverview = {
                 'Sudarshan Chemicals': 'FY25–FY26 capital includes the ₹1,277cr Heubach purchase and a ₹1,196cr bargain-purchase gain booked straight to equity. The company’s own annualised Q1 FY27 return was 22.7%, on its own definition.',
                 'Himadri Speciality': 'The company quotes 32% on its own definition.',
                 'JG Chemicals': 'FY24 dip: the margin fell to 7% and the March 2024 IPO money enlarged the capital base.',
-                'DDev Plastiks': 'Standalone.',
             },
         },
         {
@@ -137,7 +130,6 @@ export const chemicalsAdditives: SectorOverview = {
                 'PCBL Chemical': [55, 38, 32, 57, 35],
                 'Kiri Industries': [41, -27, -16, 11, -64],
                 'Nocil': [154, 143, 133, 156, 84],
-                'DDev Plastiks': [43, 41, 64, 72, 85],
                 'JG Chemicals': [118, 109, 96, 112, 101],
                 'Sh. Pushkar Chem.': [66, 57, 71, 81, 53],
                 'Sudarshan Chemicals': [96, 73, 65, 362, 129],
@@ -145,7 +137,6 @@ export const chemicalsAdditives: SectorOverview = {
             cellNotes: {
                 'Kiri Industries': 'Negative because payable days were 205 in FY26; management says it pays suppliers late because its textile customers pay it late.',
                 'Sudarshan Chemicals': 'FY25’s 362 days is distorted: Heubach’s stock joined the balance sheet on 3 Mar 2025 against only a month of its sales.',
-                'DDev Plastiks': 'Standalone. Management targets 55–60 days; working-capital borrowing pushed Q1 FY27 interest up to ₹11cr.',
                 'JG Chemicals': 'Payable days of about 5: dross must be paid for almost at once, which secures supply but ties up cash.',
             },
         },
@@ -163,7 +154,6 @@ export const chemicalsAdditives: SectorOverview = {
                 'PCBL Chemical': [44, 69, 107, 57, 151, 88],
                 'Kiri Industries': [76, null, null, null, null, null],
                 'Nocil': [-10, 111, 103, 19, 250, 75],
-                'DDev Plastiks': [25, 91, 45, 51, 30, 47],
                 'JG Chemicals': [12, 41, 165, -13, 54, 42],
                 'Sh. Pushkar Chem.': [52, 72, 26, 45, 102, 63],
                 'Sudarshan Chemicals': [64, 135, 61, 19, 57, 60],
@@ -173,7 +163,6 @@ export const chemicalsAdditives: SectorOverview = {
                 'Nocil': 'FY26’s 250% came from cutting stock from 129 to 75 days; the five-year figure is the better guide.',
                 'PCBL Chemical': 'FY26’s 151% reflects working capital released while profit fell.',
                 'Sudarshan Chemicals': 'FY26 includes a large stock release in the acquired business (a €29m cut in Q4 alone).',
-                'DDev Plastiks': 'Standalone. FY26 operating cash was ₹85cr against ₹137cr in FY25, as stock rose to ₹392cr.',
             },
         },
         {
@@ -190,7 +179,6 @@ export const chemicalsAdditives: SectorOverview = {
                 'PCBL Chemical': [-0.4, -6.8, 8.9, -0.2, 10.4, 3.0],
                 'Kiri Industries': [3.6, 7.1, -7.4, -101.2, 508.1, 71.8],
                 'Nocil': [-4.2, 15.6, 11.5, -7.0, 5.9, 4.5],
-                'DDev Plastiks': [0.3, 4.6, 3.8, 3.0, -0.4, 2.2],
                 'JG Chemicals': [-0.3, 2.7, 10.1, -1.9, 0.5, 1.9],
                 'Sh. Pushkar Chem.': [-2.7, 3.5, -4.3, -1.1, -1.4, -1.2],
                 'Sudarshan Chemicals': [-6.0, 4.1, 4.5, -1.0, 0.6, 0.5],
@@ -216,7 +204,6 @@ export const chemicalsAdditives: SectorOverview = {
                 'PCBL Chemical': [0.1, 1.0, 4.0, 3.5, 4.1],
                 'Kiri Industries': [-14.1, null, null, null, null],
                 'Nocil': [-0.2, -1.0, -2.5, -2.8, -4.4],
-                'DDev Plastiks': [1.2, 0.3, -0.0, -0.2, -0.0],
                 'JG Chemicals': [1.4, 0.8, -3.8, -1.8, -2.0],
                 'Sh. Pushkar Chem.': [0.1, -0.4, -0.2, -0.2, -0.1],
                 'Sudarshan Chemicals': [2.8, 3.7, 1.3, 0.8, 1.4],
@@ -243,7 +230,6 @@ export const chemicalsAdditives: SectorOverview = {
                 'PCBL Chemical': [6.9, 15.5, 8.3, 9.2, 8.9, 9.7],
                 'Kiri Industries': [2.5, 2.3, 0.9, 55.0, 34.2, 15.3],
                 'Nocil': [2.3, 1.9, 2.4, 8.8, 13.4, 5.4],
-                'DDev Plastiks': [0.9, 1.2, 0.9, 2.2, 3.3, 1.8],
                 'JG Chemicals': [1.5, 1.3, 1.4, 0.6, 4.0, 1.9],
                 'Sh. Pushkar Chem.': [9.9, 3.8, 6.5, 5.8, 11.9, 7.8],
                 'Sudarshan Chemicals': [14.1, 8.3, 3.1, 3.2, 2.9, 4.8],
@@ -267,8 +253,6 @@ export const chemicalsAdditives: SectorOverview = {
             { key: 'cash', label: 'Cash and governance', description: 'Whether profit turns into cash, and a clean record with auditors, related parties and shareholders.' },
         ],
         rows: [
-            { company: 'DDev Plastiks', trend: 'stable', trendNote: 'The Bhiwadi plant opened on time without new customer approvals and Q1 EBITDA passed ₹100cr (company), but first-half volume rose only 1–2% (1,02,000t), Q2 margin fell to 8–9% and the battery-storage venture slipped again, to about Q1 FY28.',
-                grades: { scale: { grade: 'A', note: 'About a third of cable compounds' }, pricing: { grade: 'B', note: 'Cost-plus; fixed spread per kilo' }, sticky: { grade: 'B', note: 'Cable approvals; top six ~22%' }, delivery: { grade: 'B', note: 'Record Q1; volume +1% vs 15%' }, cash: { grade: 'C', note: 'Cash 47% of profit; small group deals' } } },
             { company: 'Himadri Speciality', trend: 'widening', trendNote: 'Specialty carbon black is filling (80% use, 90%+ expected), revenue rose 28% in Q1 and the FY28 profit goal of ₹1,100cr was reaffirmed; carbon nanotube and super-speciality black lines were added.',
                 grades: { scale: { grade: 'A', note: '600,000t coal tar; 65%+ of pitch' }, pricing: { grade: 'B', note: 'Margin 6% → 21% on flat sales' }, sticky: { grade: 'B', note: 'No customer above 10%; 61 countries' }, delivery: { grade: 'B', note: 'Growth delivered; forex loss again' }, cash: { grade: 'C', note: 'Cash 54%; ₹935cr in Birla-linked NCDs' } } },
             { company: 'Sh. Pushkar Chem.', trend: 'widening', trendNote: 'Q2 FY27 revenue +58% and profit +96% on dye-intermediate prices and the Kharif season; FY28 talk raised to about ₹2,000cr, but Unit 6 has slipped again to trials in December.',
@@ -595,49 +579,43 @@ export const chemicalsAdditives: SectorOverview = {
 
     verdicts: [
         {
-            company: 'DDev Plastiks', rank: 1, stance: 'COMPOUNDER', segment: RUBBER,
-            what: "India's leading maker of polymer compounds for wire and cable insulation (XLPE, halogen-free flame-retardant and PVC), with about a third of the market, six plants and exports to 55+ countries; it is starting a battery-storage assembly business.",
-            view: "**A high-return leader at a price that asks for little.** It earned 31% on capital in FY26 on sales of about ten times its fixed assets, prices at a fixed spread per kilo, and its new Bhiwadi plant should add about ₹500cr of sales for about ₹80cr. But first-half volume rose only 1–2% against a 15% target (Q2 revenue +44% was resin prices passed on), the ₹19.6 a kilo Q1 profit included a temporary export premium and Q2 fell to about ₹17, debtors rose to about ₹650cr by September, only 47% of operating profit has become cash over five years, and the battery-storage venture slipped with a lower margin guide. The price needs about {need:DDev Plastiks|8}% a year against my ~11%.",
-            watch: 'Second-half volume near 60,000t a quarter (about 1,29,000t needed for the 2,31,000t year); debtors and stock coming down from about ₹650cr and ₹400cr; Bhiwadi at about 50% by March 2027; battery storage kept small until it earns more than its guided 6–8%.',
-        },
-        {
-            company: 'Himadri Speciality', rank: 2, stance: 'PRICED', segment: CARBON,
+            company: 'Himadri Speciality', rank: 1, stance: 'PRICED', segment: CARBON,
             what: "A coal-tar distiller with over 65% of India's pitch market, 250,000t of carbon black capacity (130,000t specialty) and new battery-material lines (LFP cathode, anode, carbon nanotubes); it also runs the revived Birla Tyres business.",
             view: "**The best business here, at a full price.** Its filed margin rose from 6% to 21% in four years on flat revenue, Q1 revenue grew 28% and profit 27%, and it reaffirmed ₹1,100cr of profit after tax for FY28. But other income was about 17% of FY26 pre-tax profit, forex losses recurred, free cash turned negative as capex rose to about ₹1,000cr a year, and about ₹935cr sits in debentures funding Birla Tyres. The price needs about {need:Himadri Speciality|22}% a year against my ~15%. 24 Oct 2026: growth estimate cut from 17% to 15%, because the battery-material plant is unproven and other income and rising interest soften profit; the price no longer quite fits. 23 Oct 2026: stays follow; on 21 September it agreed to take Dalmia Bharat Refractories' tyre business (Birla Tyres, ₹149cr of FY26 turnover) into Himadri by a demerger, paying in new shares, which ties it still closer to a business it already funds with about ₹935cr, and free cash is negative while capex runs at about ₹1,000cr a year. 30 Oct 2026, after the Q2 call (22 Oct). Revenue rose 58% and profit 31%, and the ₹1,100cr FY28 profit goal was reaffirmed; the margin was 18.6%, below the 20% I watched, though operating profit per tonne rose to about ₹21,000 from ₹17,900 a year ago. The worry is cash: H1 operating cash was −₹154cr as receivables jumped and payables fell, and borrowings rose to about ₹1,156cr from ₹767cr in March.",
             watch: 'Operating cash turning positive in H2 after −₹154cr in H1; a signed LFP customer contract (only NDAs so far) as the 2,000t line starts in Q3; no further lending to Dalmia Bharat Refractories; anthraquinone and carbazole (all 5,300t) in Q4 FY27.',
         },
         {
-            company: 'Sh. Pushkar Chem.', rank: 3, stance: 'SCALEUP', segment: COLOUR,
+            company: 'Sh. Pushkar Chem.', rank: 2, stance: 'SCALEUP', segment: COLOUR,
             what: "An integrated sulphur-chain maker of acids, dye intermediates (India's only K-acid maker), reactive dyes and single super phosphate fertiliser, with nine plants in Maharashtra, Madhya Pradesh and Haryana.",
             view: "**Priced for its plan, with a patchy record of delivering plans.** It passed a three- to four-fold sulphur rise on to customers, grew FY26 profit to ₹70cr with ₹102cr of operating cash, and targets FY28 revenue of ₹1,700–1,750cr as new units start. But free cash was negative in four of five years, the expansion doubled in cost and slipped about six months, Q1 was lifted by dye-intermediate prices, and promoters lent it ₹21cr while it held ₹125cr of deposits. The price needs about {need:Sh. Pushkar Chem.|12}% a year against my ~15%. Q2 FY27 (call of 3 Nov 2026) was its best quarter: revenue ₹403.5cr (+58%), margin 12.2% and profit +96%, helped by Chinese shortages of dye intermediates that the chairman calls temporary. He now talks of about ₹2,000cr of revenue in FY28, but Unit 6 trials slipped again to about December, borrowings rose to ₹232cr, and a new ₹70cr plant will be part-funded by warrants to him.",
             watch: 'Unit 6 trials by December and commercial output early in FY28; margins once Chinese dye-intermediate supply returns; receivables and borrowings (₹232cr in September); promoter loans repaid.',
         },
         {
-            company: 'Sudarshan Chemicals', rank: 4, stance: 'TURNAROUND', segment: COLOUR,
+            company: 'Sudarshan Chemicals', rank: 3, stance: 'TURNAROUND', segment: COLOUR,
             what: "The world's second-largest pigment maker after buying the insolvent Heubach group in March 2025: 19 plants in 11 countries, about 1,600 products for coatings, plastics and inks, plus a small equipment arm (RIECO).",
             view: "**A turnaround ahead of plan, priced for it.** The acquired business earned ₹128cr of business EBITDA in Q1, far ahead of its €35m full-year guide, net debt fell from ₹922cr to ₹531cr and the €76.5m VP4 sale should make it net cash. But other auditors cover 73% of revenue, it carries a ₹264cr decommissioning liability, a restructuring charge is coming, and the promoters hold only 8.2%. The price needs about {need:Sudarshan Chemicals|32}% a year against my ~35%, so the price check reads {label:Sudarshan Chemicals|fits}, on a trailing profit depressed by the turnaround.",
             watch: 'Q2 business EBITDA margin at 9% or better and guidance raised; the Works Council restructuring cost; the VP4 sale closing.',
         },
         {
-            company: 'JG Chemicals', rank: 5, stance: 'SCALEUP', segment: RUBBER,
+            company: 'JG Chemicals', rank: 4, stance: 'SCALEUP', segment: RUBBER,
             what: "India's largest zinc oxide maker (about 31% share), recycling zinc scrap into 90+ grades for tyre makers (85% of sales), pharma, ceramics and fertiliser, from plants in West Bengal and Andhra Pradesh.",
             view: "**Clean and debt-free, but a thin spread.** It has about ₹150cr of net cash, supplies every Indian tyre major and nine of the top ten globally, and its ₹100cr Dahej plant could add about ₹900cr of sales. But its margin has stayed at 7–11% for five years, customers above 10% of sales take 51% of revenue, Q1 was helped by rising zinc, and Dahej slipped with FY28 use cut to 50–60%. The price needs about {need:JG Chemicals|19}% a year against my ~15%. **13 Dec 2026:** the price now reads {label:JG Chemicals|fits}; no filing yet confirms that Dahej was commissioned in November, so it stays wait until it is and margins hold.",
             watch: 'Dahej commissioned in November; filed margin above 10% once zinc stops rising; first ceramics orders from Morbi.',
         },
         {
-            company: 'Nocil', rank: 6, stance: 'TURNAROUND', segment: RUBBER,
+            company: 'Nocil', rank: 5, stance: 'TURNAROUND', segment: RUBBER,
             what: "India's largest rubber-chemicals maker (about 40% share), selling accelerators and antioxidants to domestic and global tyre makers from plants at Dahej and Navi Mumbai.",
             view: "**A debt-free leader waiting on trade policy.** It holds ₹442cr of net cash, won a sulphenamide duty in June, lifted its Q1 margin to 11% and guides FY27 revenue of ₹1,400–1,600cr at about 10%. But its margin fell from 18% to 8% in four years as imports took its pricing power, the TDQ duty was refused, Q1 benefited from a raw-material price lag, and one promoter's shares are partly pledged. The price needs about {need:Nocil|23}% a year against my ~15%. 8 Nov 2026: the price fell 28% and now fits, but Q2's margin fell back to 8% from 11% and the Pilflex 13 duty is still undecided; it stays wait.",
             watch: 'The Pilflex 13 duty decision; TDQ plant sales from Q4 FY27; whether exporters absorb the sulphenamide duty.',
         },
         {
-            company: 'PCBL Chemical', rank: 7, stance: 'CYCLICAL', segment: CARBON,
+            company: 'PCBL Chemical', rank: 6, stance: 'CYCLICAL', segment: CARBON,
             what: "India's largest carbon black maker (900,000t) and exporter, selling mostly to tyre makers, plus Aquapharm's water-treatment and detergent chemicals and a nano-silicon battery-anode venture.",
             view: "**A leader at the bottom of its cycle, with too much debt.** Q1 profit rose 65% and carbon black earned ₹22,900 a tonne, and five-year cash conversion of 88% is the best in the group. But Q1 included about ₹70cr of stock gains, volume was flat, debt is about five times EBITDA with CARE's outlook Negative, dividends exceeded FY26 profit and the Aquapharm target was shelved. The price needs about {need:PCBL Chemical|24}% a year against my ~17%.",
             watch: 'Carbon black profit above ₹16,000 a tonne after stock effects; debt below four times EBITDA; Aquapharm back above ₹60cr a quarter.',
         },
         {
-            company: 'Kiri Industries', rank: 8, stance: 'AVOID', segment: COLOUR,
+            company: 'Kiri Industries', rank: 7, stance: 'AVOID', segment: COLOUR,
             what: "A reactive-dye and dye-intermediate maker in Gujarat with a 40% Chinese-partnered dye joint venture, now building a ₹13,300cr copper smelter and fertiliser complex with the proceeds of its DyStar stake.",
             view: "**Cash worth more than the company, committed to a project I cannot underwrite.** Net cash of ₹4,354cr exceeds its market value and dye prices have doubled. But the dye business lost money at the operating level from FY23 to FY26, related parties took 35% of sales, the auditor flagged the tax treatment of the award and write-offs, the copper project has no financial closure, and FY28 copper guidance was withdrawn a quarter after it was given. Its reported profit rests on treasury income while the dye business loses money; I expect earnings to fall about 15% a year.",
             watch: 'Financial closure and a binding concentrate contract; any tax demand on the DyStar award; the tube plant starting by June 2027; the promoters’ ₹288.9cr warrant issue (60.8 lakh warrants at ₹475, about 12% below the market price when proposed, an 8.5% dilution) and whether they convert.',

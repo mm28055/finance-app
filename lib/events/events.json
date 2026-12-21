@@ -2731,7 +2731,7 @@
   },
   {
    "company": "DDev Plastiks",
-   "sector": "Chemicals",
+   "sector": "Plastics",
    "kind": "results",
    "date": "2026-11-12",
    "quarter": "Q2 FY27",
@@ -2934,7 +2934,7 @@
   },
   {
    "company": "Premier Explosives",
-   "sector": "Chemicals",
+   "sector": "Defence",
    "kind": "results",
    "date": "2026-11-12",
    "quarter": "Q2 FY27",
@@ -3227,7 +3227,7 @@
   },
   {
    "company": "DDev Plastiks",
-   "sector": "Chemicals",
+   "sector": "Plastics",
    "kind": "call",
    "date": "2026-11-13",
    "time": "10:30 am",
@@ -3601,7 +3601,7 @@
   },
   {
    "company": "Premier Explosives",
-   "sector": "Chemicals",
+   "sector": "Defence",
    "kind": "call",
    "date": "2026-11-13",
    "time": "12:30 pm",

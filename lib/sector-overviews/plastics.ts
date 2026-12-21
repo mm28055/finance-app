@@ -28,10 +28,11 @@ export const plastics: SectorOverview = {
             'Finolex Inds': 6,
             'Prince Pipes': 15,
             'Apollo Pipes': null,
+            'DDev Plastiks': 11,
         },
     },
     standfirst:
-        "Six companies that turn plastic resin into something worth more, in two very different businesses. Three make products to a customer's specification: industrial containers and composite gas cylinders (Time Technoplast), car and building films (Garware) and injector pens for generic weight-loss drugs (Shaily). Three make plastic pipes for farms and homes (Finolex, Prince, Apollo), a business ruled by the price of PVC resin and, this year, by trade policy that swung from zero import duty in April to a minimum import price in July. The specified-product makers earn more and grow faster. Every chart uses filed results and five years of history; the text draws on each company's last two calls, its annual report and rating report, and industry work from CRISIL, ICRA and Motilal Oswal.",
+        "Six companies that turn plastic resin into something worth more, in two very different businesses. Three make products to a customer's specification: industrial containers and composite gas cylinders (Time Technoplast), car and building films (Garware) and injector pens for generic weight-loss drugs (Shaily). Three make plastic pipes for farms and homes (Finolex, Prince, Apollo), a business ruled by the price of PVC resin and, this year, by trade policy that swung from zero import duty in April to a minimum import price in July. The specified-product makers earn more and grow faster. DDev Plastiks, which blends resin into insulation compounds for cable makers, joined from Chemicals on 21 December 2026. Every chart uses filed results and five years of history; the text draws on each company's last two calls, its annual report and rating report, and industry work from CRISIL, ICRA and Motilal Oswal.",
     lastUpdated: '2026-09-23',
     asOfQuarter: 'Q1 FY27',
 
@@ -51,8 +52,10 @@ export const plastics: SectorOverview = {
                 'Finolex Inds': [9, 15, 14, 25, 12],
                 'Prince Pipes': [7, 9, 5, 13, 13],
                 'Apollo Pipes': [8, 9, 7, 7, 3],
+                'DDev Plastiks': [9, 9, 10, 10, 9],
             },
             cellNotes: {
+                'DDev Plastiks': 'Standalone. Q1 FY27 EBITDA was ₹19.6 a kilo including a ₹2.5–3 export war-risk premium that management says will not last; normal is ₹15–17.',
                 'Apollo Pipes': 'Standalone figures; the consolidated business, which includes Kisan Mouldings, earned about 1% in Q1 FY27.',
                 'Garware Hi-Tech': 'Q1 FY27: 27% on filed figures. The company’s own 30.3% includes ₹20cr of other income; management says the margin came from mix, with no one-offs.',
                 'Finolex Inds': 'Q4 FY26 included ₹35–40cr of stock gains; management put the margin at about 22% without them.',
@@ -73,8 +76,10 @@ export const plastics: SectorOverview = {
                 'Finolex Inds': [-9, 4, -10, 12, -15],
                 'Prince Pipes': [-4, -4, -1, 18, 5],
                 'Apollo Pipes': [-8, -3, -20, 16, 11],
+                'DDev Plastiks': [23, 17, 11, 4, 29],
             },
             cellNotes: {
+                'DDev Plastiks': 'Standalone. Volume +1% (52,163t); the rest is higher resin prices passed on. The full-year target is +15% volume.',
                 'Shaily Engg. Plastic': 'Q1 FY27: healthcare revenue rose from ₹77cr to ₹142cr while its consumer business shrank.',
             },
         },
@@ -94,8 +99,10 @@ export const plastics: SectorOverview = {
                 'Finolex Inds': [27, 7, 11, 9, 12],
                 'Prince Pipes': [28, 12, 15, 4, 6],
                 'Apollo Pipes': [17, 9, 12, 7, 2],
+                'DDev Plastiks': [45, 32, 42, 34, 31],
             },
             cellNotes: {
+                'DDev Plastiks': 'Standalone.',
                 'Finolex Inds': 'Held down by about ₹5,000cr of investments on its books.',
             },
         },
@@ -115,6 +122,10 @@ export const plastics: SectorOverview = {
                 'Finolex Inds': [98, 71, 98, 80, 134],
                 'Prince Pipes': [102, 74, 121, 129, 71],
                 'Apollo Pipes': [82, 57, 42, 36, 54],
+                'DDev Plastiks': [43, 41, 64, 72, 85],
+            },
+            cellNotes: {
+                'DDev Plastiks': 'Standalone. Management targets 55–60 days; working-capital borrowing pushed Q1 FY27 interest up to ₹11cr.',
             },
         },
         {
@@ -132,6 +143,10 @@ export const plastics: SectorOverview = {
                 'Finolex Inds': [61, 105, 60, 80, 28, 61],
                 'Prince Pipes': [-5, 144, 11, 73, 227, 74],
                 'Apollo Pipes': [38, 100, 128, 80, 55, 81],
+                'DDev Plastiks': [25, 91, 45, 51, 30, 47],
+            },
+            cellNotes: {
+                'DDev Plastiks': 'Standalone. FY26 operating cash was ₹85cr against ₹137cr in FY25, as stock rose to ₹392cr.',
             },
         },
         {
@@ -150,6 +165,7 @@ export const plastics: SectorOverview = {
                 'Finolex Inds': [11.6, 3.2, 6.2, 6.4, 3.1, 6.2],
                 'Prince Pipes': [-7.1, 9.8, -6.3, -5.5, 12.0, 0.7],
                 'Apollo Pipes': [-0.8, -0.4, 2.8, -3.1, -5.6, -1.4],
+                'DDev Plastiks': [0.3, 4.6, 3.8, 3.0, -0.4, 2.2],
             },
         },
         {
@@ -169,6 +185,7 @@ export const plastics: SectorOverview = {
                 'Finolex Inds': [-2.5, -11.8, -7.2, -10.1, -6.7],
                 'Prince Pipes': [0.2, -0.6, 0.0, 1.0, -0.6],
                 'Apollo Pipes': [-0.0, 0.1, 0.4, -0.8, 0.1],
+                'DDev Plastiks': [1.2, 0.3, -0.0, -0.2, -0.0],
             },
         },
         {
@@ -187,6 +204,7 @@ export const plastics: SectorOverview = {
                 'Finolex Inds': [1.8, 3.8, 2.0, 2.8, 1.6, 2.4],
                 'Prince Pipes': [6.4, 3.5, 7.6, 10.2, 8.3, 7.1],
                 'Apollo Pipes': [5.4, 8.0, 9.8, 10.7, 9.9, 8.9],
+                'DDev Plastiks': [0.9, 1.2, 0.9, 2.2, 3.3, 1.8],
             },
         },
         {
@@ -567,6 +585,12 @@ export const plastics: SectorOverview = {
             what: "Makes PVC, CPVC and HDPE pipes, fittings, water tanks and window profiles, mainly in North India, owns 61.94% of Kisan Mouldings, and now plans to enter tiles.",
             view: "**Promises ahead of delivery.** It promised more than ₹400cr of Q1 revenue in May and reported ₹295cr at a 1% margin, then approved ₹300cr for tiles and up to ₹189cr of new warrants. Group backing lifted its CRISIL rating to AA- and a promoter-group company has bought shares, but net cash has turned to ₹59cr of net debt at June (company). Avoid: no growth estimate until it earns again.",
             watch: 'Double-digit revenue growth in Q2, as promised; margin back toward 7–8%; Kisan and the tiles plan.',
+        },
+        {
+            company: 'DDev Plastiks', rank: 7, stance: 'COMPOUNDER', segment: ENGINEERED,
+            what: "India's leading maker of polymer compounds for wire and cable insulation (XLPE, halogen-free flame-retardant and PVC), with about a third of the market, six plants and exports to 55+ countries; it is starting a battery-storage assembly business.",
+            view: "**A high-return leader at a price that asks for little.** It earned 31% on capital in FY26 on sales of about ten times its fixed assets, prices at a fixed spread per kilo, and its new Bhiwadi plant should add about ₹500cr of sales for about ₹80cr. But first-half volume rose only 1–2% against a 15% target (Q2 revenue +44% was resin prices passed on), the ₹19.6 a kilo Q1 profit included a temporary export premium and Q2 fell to about ₹17, debtors rose to about ₹650cr by September, only 47% of operating profit has become cash over five years, and the battery-storage venture slipped with a lower margin guide. The price needs about {need:DDev Plastiks|8}% a year against my ~11%.",
+            watch: 'Second-half volume near 60,000t a quarter (about 1,29,000t needed for the 2,31,000t year); debtors and stock coming down from about ₹650cr and ₹400cr; Bhiwadi at about 50% by March 2027; battery storage kept small until it earns more than its guided 6–8%.',
         },
     ],
 

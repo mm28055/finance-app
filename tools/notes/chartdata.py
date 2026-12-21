@@ -122,6 +122,7 @@ CONFIG = {
         'Cyient DLM': ('CYIENTDLM', None, PCB, False),
     },
     'defence': {
+        'Premier Explosives': ('PREMEXPLN', None, None, True),
         'Data Patterns (India)': ('DATAPATTNS_s', None, PCB, True),
         'Astra Microwave Products': ('ASTRAMICRO', None, PCB, False),
         'Zen Technologies': ('ZENTEC', None, PCB, True),
@@ -258,6 +259,7 @@ CONFIG = {
         'GRP': ('GRPLTD', None, RECLAIM, False),
     },
     'logistics': {
+        'Refex Industries': ('REFEX', None, None, True),
         'Aegis Logistics': ('AEGISLOG', None, HSD, False),
         'Delhivery': ('DELHIVERY', None, HSD, True),
         'Shadowfax Tech.': ('SHADOWFAX', None, HSD, True),
@@ -301,6 +303,7 @@ CONFIG = {
         'Antony Waste Hand': ('AWHCL', None, HSD, False),
     },
     'plastics': {
+        'DDev Plastiks': ('DDEVPLSTIK_s', None, None, True),
         'Garware Hi-Tech': ('GRWRHITECH', None, PETFILM, True),
         'Shaily Engg. Plastic': ('SHAILY', None, PP, False),
         'Finolex Inds': ('FINPIPE', None, PVCPIPE, True),
@@ -640,14 +643,11 @@ CONFIG = {
         'Vishnu Chemicals': ('VISHNU', None, None, True),
         'Epigral': ('EPIGRAL', None, None, True),
         'Tatva Chintan': ('TATVA', None, None, True),
-        'Refex Industries': ('REFEX', None, None, True),
         'GHCL': ('GHCL', None, None, True),
         'Styrenix Performance': ('STYRENIX', None, None, True),
-        'Premier Explosives': ('PREMEXPLN', None, None, True),
         'Kiri Industries': ('KIRIINDUS', None, None, True),
         'Nocil': ('NOCIL', None, ('Aniline incl. PNA, ONA, OCPNA', 'Aniline'), True),
         'Chemplast Sanmar': ('CHEMPLASTS', None, None, True),
-        'DDev Plastiks': ('DDEVPLSTIK_s', None, None, True),
         'Stallion India Fluor': ('STALLION_s', None, None, True),
         'Rossari Biotech': ('ROSSARI', None, None, True),
         'JG Chemicals': ('JGCHEM', None, None, True),

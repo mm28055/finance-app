@@ -943,7 +943,115 @@ export const plasticsCharts: Record<string, ProfileCharts> = {
             "inventory5y": -94,
             "payables5y": 107
         }
-    }
+    },
+    "DDev Plastiks": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Raw materials",
+                    "share": 82
+                },
+                {
+                    "label": "Power, fuel and plant costs",
+                    "share": 2
+                },
+                {
+                    "label": "Staff",
+                    "share": 2
+                },
+                {
+                    "label": "Other costs",
+                    "share": 4
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 10
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                106.0,
+                160.0,
+                258.0,
+                270.0,
+                287.0
+            ],
+            "ocf": [
+                26.0,
+                145.0,
+                116.0,
+                137.0,
+                85.0
+            ],
+            "fcf": [
+                7.0,
+                116.0,
+                93.0,
+                79.0,
+                -11.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "12.4x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "8.7x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹7cr net cash",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "47%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "10%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                57,
+                69
+            ],
+            "inventoryDays": [
+                52,
+                59
+            ],
+            "payableDays": [
+                66,
+                43
+            ],
+            "cycleDays": [
+                43,
+                85
+            ],
+            "absorbed5y": -472,
+            "receivables5y": -320,
+            "inventory5y": -165,
+            "payables5y": -36
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
@@ -983,5 +1091,11 @@ export const plasticsValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 58.0,
         "mcapAtWriting": 2311.0,
         "peAtWriting": null
-    }
+    },
+    "DDev Plastiks": {
+        "netDebt": -7,
+        "ttmEbitda": 305.0,
+        "mcapAtWriting": 2651.0,
+        "peAtWriting": 12.4
+    },
 };

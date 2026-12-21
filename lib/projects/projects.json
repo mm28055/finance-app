@@ -2417,7 +2417,7 @@
   {
    "id": "ddev-plastiks-bhiwadi",
    "company": "DDev Plastiks",
-   "sector": "Chemicals",
+   "sector": "Plastics",
    "name": "Bhiwadi XLPE plant",
    "what": "New 48,000-tonne cable-compound (XLPE) plant in Rajasthan; took total capacity to about 3.16 lakh tonnes",
    "cost": "about ₹80cr",
@@ -2431,7 +2431,7 @@
   {
    "id": "ddev-plastiks-fy27-capex",
    "company": "DDev Plastiks",
-   "sector": "Chemicals",
+   "sector": "Plastics",
    "name": "FY27 capacity programme",
    "what": "A medium-voltage compound plant in the East, HFFR (flame-retardant) capacity doubled from 10,000 to 20,000 tonnes, and a new Vapi site",
    "cost": "about ₹175cr in FY27 including battery-storage spending (₹79cr spent in H1), own cash; ₹50–70cr in FY28",
@@ -2443,7 +2443,7 @@
   {
    "id": "ddev-plastiks-bess",
    "company": "DDev Plastiks",
-   "sector": "Chemicals",
+   "sector": "Plastics",
    "name": "Battery-storage assembly",
    "what": "Assembly of 1 GWh a year of battery-storage containers from imported cells, moved from Gujarat to West Bengal; 5 GWh long-term plan",
    "cost": "₹150–200cr including working capital",
@@ -4004,7 +4004,7 @@
   {
    "id": "premier-explosives-kattupalli",
    "company": "Premier Explosives",
-   "sector": "Chemicals",
+   "sector": "Defence",
    "name": "Kattupalli RDX/HMX expansion",
    "what": "RDX and HMX explosives plant expansion plus a 2.5-tonne planetary mixing plant; equipment almost fully installed",
    "cost": "about ₹45cr (with ₹15cr at Peddakandukur, about ₹60cr over FY26–FY27)",
@@ -4016,7 +4016,7 @@
   {
    "id": "premier-explosives-andhra-defence",
    "company": "Premier Explosives",
-   "sector": "Chemicals",
+   "sector": "Defence",
    "name": "Andhra Pradesh defence facility",
    "what": "Dedicated defence manufacturing site on a 400-acre land parcel; first of three phases (later phases in Odisha over 4–5 years)",
    "status": "planned",
@@ -4039,7 +4039,7 @@
   {
    "id": "refex-industries-wind",
    "company": "Refex Industries",
-   "sector": "Chemicals",
+   "sector": "Logistics",
    "name": "Wind-turbine assembly and localisation",
    "what": "Venwind assembles 5.3 MW turbines at a leased 1 GW Silvassa plant; localising 85% of parts and building toward about 2 GW",
    "cost": "Silvassa capex only ₹3–4cr (leased); localisation on bank loans; ₹509cr of guarantees",
@@ -14106,7 +14106,7 @@
   {
    "id": "steamhouse-india-fy27-four-boilers",
    "company": "Steamhouse India",
-   "sector": "Chemicals",
+   "sector": "Utilities",
    "name": "Four boilers for FY27 (Jhagadia, Nandesari-2, Vapi-3, Pirana)",
    "what": "Jhagadia 30 tonnes an hour on coal (second-hand equipment), Nandesari-2 30 on refuse-derived fuel and farm waste, Vapi-3 30 on farm waste, refuse fuel or light oil, and Pirana (Ahmedabad) 30 on municipal-waste fuel for the city corporation, half-funded by its grant; 105 tonnes an hour of 'green' capacity once done",
    "cost": "₹164cr budgeted; ₹143cr spent by 31 July 2026 with about ₹60cr still needed (Jhagadia ₹30.8cr against ₹15cr, Nandesari-2 ₹46.3cr against ₹39.4cr, Vapi-3 ₹54.9cr against ₹40cr, Pirana ₹11.5cr of ₹69.5cr)",
@@ -14120,7 +14120,7 @@
   {
    "id": "steamhouse-india-tarapur",
    "company": "Steamhouse India",
-   "sector": "Chemicals",
+   "sector": "Utilities",
    "name": "Tarapur boiler (first outside Gujarat)",
    "what": "A 60 tonnes-an-hour coal boiler and pipelines in the Tarapur industrial estate, Maharashtra",
    "cost": "₹45cr, 75% debt; ₹13.8cr spent by July 2026",
@@ -14134,7 +14134,7 @@
   {
    "id": "steamhouse-india-ipo-boilers",
    "company": "Steamhouse India",
-   "sector": "Chemicals",
+   "sector": "Utilities",
    "name": "Three IPO-funded boilers (Ankleshwar-3, Panoli-2, Dahej GIDC-2)",
    "what": "Three 60 tonnes-an-hour coal boilers, each with about 3km of pipeline, in estates where it already sells steam",
    "cost": "₹114.1cr from IPO money (₹37.98cr, ₹37.98cr and ₹38.17cr): ₹48.2cr in FY27, ₹64.9cr in FY28, ₹1.05cr in FY29",
@@ -14148,7 +14148,7 @@
   {
    "id": "steamhouse-india-una-bulk-drug-park",
    "company": "Steamhouse India",
-   "sector": "Chemicals",
+   "sector": "Utilities",
    "name": "Una bulk-drug park steam and power plant (build and operate)",
    "what": "Build a 300 tonnes-an-hour steam plant with 30 MW of co-generation for the Himachal Pradesh bulk-drug park over about 24 months, then run it for 25 years; the park company pays for the plant and takes a 9% revenue share",
    "cost": "₹311cr contract including GST, funded by the park company; no capex by Steamhouse",

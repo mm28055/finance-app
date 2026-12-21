@@ -10,7 +10,7 @@ const FY = ['FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 const AERO = 'Global aircraft supply chain — qualified parts';
 const ENERGY = 'Energy turbines and fuel cells — aerospace-grade parts sold into power';
 const ELEC = 'Indian defence electronics and systems';
-const MAT = 'Strategic materials and naval components';
+const MAT = 'Strategic materials, propellants and naval components';
 const DEF_EMS = 'Defence electronics built to order (contract makers)';
 
 export const defence: SectorOverview = {
@@ -38,10 +38,11 @@ export const defence: SectorOverview = {
             'Aartech Solonics': 10,
             'Centum Electronics': 24,
             'Vinyas Innovativ': 24,
+            'Premier Explosives': 20,
         },
     },
     standfirst:
-        "Fourteen Indian defence companies, almost none of which sell a finished missile, radar or ship. They design and build electronics, simulators, drones and subsystems, or make strategic metals and naval steels, mostly for the armed forces, DRDO, ISRO and state-owned companies such as HAL and BEL. Split from the old Aerospace & Defence note on 21 December 2026; the aircraft and turbine parts makers are now in Aerospace.",
+        "Fourteen Indian defence companies, almost none of which sell a finished missile, radar or ship. They design and build electronics, simulators, drones and subsystems, or make strategic metals and naval steels, mostly for the armed forces, DRDO, ISRO and state-owned companies such as HAL and BEL. Split from the old Aerospace & Defence note on 21 December 2026; the aircraft and turbine parts makers are now in Aerospace. Premier Explosives (missile and rocket propellants) joined from Chemicals the same day.",
     lastUpdated: '2026-09-28',
     asOfQuarter: 'Q1 FY27',
 
@@ -68,8 +69,10 @@ export const defence: SectorOverview = {
                 'Krishna Defence & Allied Industries': [19, 19, 22, 25, 26],
                 'Centum Electronics': [14, 12, 11, 13, 11],
                 'Vinyas Innovativ': [null, 10, null, 13, null],
+                'Premier Explosives': [15, 9, 14, 0, 6],
             },
             cellNotes: {
+                "Premier Explosives": "Q4 FY26 was a small operating loss (−₹0.4cr). Reported profit leaned on ₹42.1cr of FY26 other income, mostly a one-off settlement with a supplier.",
                 'Data Patterns (India)': 'Q1 FY27: a customer inspection team did not arrive, so finished products could not be billed; management guides 35–40% for the year.',
                 'ideaForge Technology': 'Revenue swings from near zero to ₹141cr a quarter, so the margin swings with it.',
                 'Centum Electronics': 'Consolidated quarters up to Q1 FY27 include its loss-making French subsidiary, exited in June 2026 (Q2 FY26 was 12% on the India business alone).',
@@ -97,8 +100,10 @@ export const defence: SectorOverview = {
                 'Krishna Defence & Allied Industries': [null, null, 23, 41, -15],
                 'Centum Electronics': [39, 23, 27, 26, 11],
                 'Vinyas Innovativ': [null, 41, null, 22, null],
+                'Premier Explosives': [72, -20, -51, 20, -28],
             },
             cellNotes: {
+                "Premier Explosives": "Defence deliveries are lumpy; Q1 FY27 defence revenue fell 35.5% as a flares order and a raw-material approval slipped.",
                 'Apollo Micro Systems': 'Includes an acquired explosives business; standalone growth was about 17% in Q1.',
                 'AXISCADES Technologies': 'Distorted by the sale of its engineering-services business, now shown as discontinued.',
             },
@@ -126,8 +131,10 @@ export const defence: SectorOverview = {
                 'Krishna Defence & Allied Industries': [null, null, 17, 24, 31],
                 'Centum Electronics': [8, 11, 16, 17, 19],
                 'Vinyas Innovativ': [11, 18, 19, 16, 19],
+                'Premier Explosives': [5, 7, 18, 17, 23],
             },
             cellNotes: {
+                "Premier Explosives": "FY26 is lifted by ₹42.1cr of mostly one-off other income; company EBITDA fell from ₹58.0cr to ₹38.8cr.",
             },
         },
         {
@@ -153,6 +160,10 @@ export const defence: SectorOverview = {
                 'Krishna Defence & Allied Industries': [null, 219, 214, 276, 80],
                 'Centum Electronics': [320, 244, 252, 272, 227],
                 'Vinyas Innovativ': [217, 173, 193, 216, 232],
+                'Premier Explosives': [193, 365, 336, 90, 150],
+            },
+            cellNotes: {
+                "Premier Explosives": "FY26: inventory 168 days, debtors 50 and payables 68.",
             },
         },
         {
@@ -177,8 +188,10 @@ export const defence: SectorOverview = {
                 'Krishna Defence & Allied Industries': [null, -78, -19, -35, 162, 60],
                 'Centum Electronics': [158, 39, 106, -20, 23, 45],
                 'Vinyas Innovativ': [100, 57, -88, 22, -52, -17],
+                'Premier Explosives': [-10, 81, 136, 203, -2, 106],
             },
             cellNotes: {
+                "Premier Explosives": "FY25’s 203% came from customer advances; FY26 swung to −₹1cr.",
             },
         },
         {
@@ -204,8 +217,10 @@ export const defence: SectorOverview = {
                 'Krishna Defence & Allied Industries': [null, -15.6, -4.7, -12.6, 26.9, 4.5],
                 'Centum Electronics': [16.8, 2.2, 9.7, -4.7, -1.2, 2.6],
                 'Vinyas Innovativ': [5.3, 4.9, -18.9, 1.7, -12.2, -5.6],
+                'Premier Explosives': [-8.3, 3.3, 20.4, 25.1, -7.4, 8.2],
             },
             cellNotes: {
+                "Premier Explosives": "FY24–FY25 were helped by customer advances on defence orders.",
             },
         },
         {
@@ -232,6 +247,7 @@ export const defence: SectorOverview = {
                 'Krishna Defence & Allied Industries': [null, 1.2, -2.2, -0.4, -0.5],
                 'Centum Electronics': [1.7, 1.6, 1.0, -0.1, 0.0],
                 'Vinyas Innovativ': [7.4, 3.9, 2.5, 2.2, 1.9],
+                'Premier Explosives': [3.5, 2.9, 0.6, -1.0, -0.7],
             },
             cellNotes: {
                 'AXISCADES Technologies': 'FY26: continuing operations earn little, so modest debt looks large; sale proceeds from its engineering business had not all arrived.',
@@ -260,6 +276,7 @@ export const defence: SectorOverview = {
                 'Krishna Defence & Allied Industries': [null, 4.7, 1.9, 6.8, 8.2, 6.3],
                 'Centum Electronics': [2.7, 2.0, 3.6, 2.0, 4.1, 3.0],
                 'Vinyas Innovativ': [0.5, 0.2, 9.8, 0.6, 6.0, 3.9],
+                'Premier Explosives': [7.3, 7.1, 8.6, 3.2, 7.2, 6.3],
             },
             cellNotes: {
                 'ideaForge Technology': 'Includes capitalised research spending on new drones.',
@@ -783,6 +800,12 @@ export const defence: SectorOverview = {
             what: "Mysuru contract manufacturer of circuit boards, cables and systems for defence, aerospace, industrial and medical customers, about half exported; listed on the NSE SME platform and reporting half-yearly.",
             view: "**A defence order book at a full price, with related-party questions.** FY26 revenue grew 30% to ₹514cr at a 12% margin, the order book is ₹1,309cr (2.5 times sales), and CRISIL upgraded it to A- in August. But operating cash was −₹32cr, the promoter owns 29%, and shareholders approved up to ₹550cr of dealings with two part-owned associates. The price needs about {need:Vinyas Innovativ|27–28}% a year against my ~24%. **4 Oct 2026:** the price check now reads {label:Vinyas Innovativ|fits} after the share fell, but it stays wait: no profit has yet arrived as operating cash over five years, and the H1 FY27 results (October–November) must show cash before it can move up. **9 Dec 2026:** the H1 FY27 margin of 11.7% met the raised 11–12% guide, but that was never the question; it stays wait until the H1 cash flow shows profit arriving as cash. Singularity Equity Fund rose above 5% in November by converting warrants, part of the ₹150cr issue already counted here.",
             watch: 'H1 FY27 results in October: March receivables collected and operating cash positive; revenue flowing through Nexus and the US associate; the remaining ₹89cr of warrant money.',
+        },
+        {
+            company: 'Premier Explosives', rank: 14, stance: 'TURNAROUND', segment: MAT,
+            what: "Missile propellants, rocket motors, chaff and flares, high explosives and mining explosives for DRDO, the armed forces, ISRO and export buyers; being taken over by Apollo Micro Systems.",
+            view: "**Valuable licences, broken execution, a takeover price.** It is the sole domestic supplier of chaff and flares and holds a ₹1,393cr order book, but Q1 revenue fell 28% at a 5.7% margin, FY26 profit rested on one-off supplier discounts, four people died in a 2025 blast and the auditor qualified its internal controls. The price needs about {need:Premier Explosives|34}% a year against my ~20%, and is held near Apollo's ₹698 offer.",
+            watch: 'Apollo’s open offer closing in Q3 FY27; quarterly revenue above ₹150cr at 15%+ margin; delivery of the ₹311cr export defence order won on 21 Nov 2026 (about 74% of a year’s sales, due within 12 months) and the export licences it needs.',
         },
     ],
 

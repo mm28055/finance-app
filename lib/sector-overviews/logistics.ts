@@ -27,10 +27,11 @@ export const logistics: SectorOverview = {
             'Delhivery': null,
             'Shadowfax Tech.': 30,
             'TVS Supply Chain Sol': 25,
+            'Refex Industries': 12,
         },
     },
     standfirst:
-        "Four companies under one label that do three very different jobs. Aegis owns port terminals that store LPG, chemicals and now ammonia, and sells LPG inland; this year's record profit rests partly on a war-time jump in its LPG margin. Delhivery and Shadowfax deliver parcels for online shops and quick-commerce apps: volumes are booming, but fuel and wage rises squeezed margins in Q1 FY27, and Shadowfax gets about two-thirds of its revenue from two customers. TVS Supply Chain runs warehouses and factory supply lines for large companies and forwards freight by sea and air, winning record orders but keeping only about 1% of revenue as pre-tax profit. None is a buy today; two are worth following. Written from the last two earnings calls, the latest presentations, the FY26 annual reports and rating reports, and sector work by NCAER, Redseer, ICRA and Colliers.",
+        "Four companies under one label that do three very different jobs. Aegis owns port terminals that store LPG, chemicals and now ammonia, and sells LPG inland; this year's record profit rests partly on a war-time jump in its LPG margin. Delhivery and Shadowfax deliver parcels for online shops and quick-commerce apps: volumes are booming, but fuel and wage rises squeezed margins in Q1 FY27, and Shadowfax gets about two-thirds of its revenue from two customers. TVS Supply Chain runs warehouses and factory supply lines for large companies and forwards freight by sea and air, winning record orders but keeping only about 1% of revenue as pre-tax profit. None is a buy today; two are worth following. Refex Industries, which trucks fly ash and coal for power stations, joined from Chemicals on 21 December 2026. Written from the last two earnings calls, the latest presentations, the FY26 annual reports and rating reports, and sector work by NCAER, Redseer, ICRA and Colliers.",
     lastUpdated: '2026-09-23',
     asOfQuarter: 'Q1 FY27',
 
@@ -48,8 +49,10 @@ export const logistics: SectorOverview = {
                 'Delhivery': [6, 3, 7, 8, 5],
                 'Shadowfax Tech.': [3, 4, 6, 7, 7],
                 'TVS Supply Chain Sol': [7, 7, 8, 7, 7],
+                'Refex Industries': [11, 17, 16, 17, 12],
             },
             cellNotes: {
+                "Refex Industries": "Q1 FY27 fell because ₹295cr of wind-turbine sales earned about nothing; the standalone ash business earned 17.0% (company).",
                 'Aegis Logistics': 'Q1 FY27: LPG distribution volumes nearly doubled and the margin per tonne stayed near ₹7,000 (company), partly helped by this year’s disrupted energy markets.',
                 'Delhivery': 'Q1 FY27: ₹30–35cr of one-off costs from a month’s lag in passing on diesel, state minimum-wage rises and extra staff for elections and weather (company).',
             },
@@ -67,8 +70,10 @@ export const logistics: SectorOverview = {
                 'Delhivery': [6, 17, 18, 30, 28],
                 'Shadowfax Tech.': [null, null, 65, 74, 65],
                 'TVS Supply Chain Sol': [2, 6, 11, 21, 29],
+                'Refex Industries': [-40, -3, -16, 57, 160],
             },
             cellNotes: {
+                "Refex Industries": "Early quarters fell as coal trading was cut; Q4 FY26 and Q1 FY27 include wind-turbine deliveries (₹295cr in Q1).",
                 'Shadowfax Tech.': 'Listed recently; year-earlier quarters are not filed for Q1–Q2 FY26.',
             },
         },
@@ -86,6 +91,10 @@ export const logistics: SectorOverview = {
                 'Delhivery': [-17, -11, -2, 2, 1],
                 'Shadowfax Tech.': [null, null, 1, 4, 10],
                 'TVS Supply Chain Sol': [6, 6, 5, 5, 10],
+                'Refex Industries': [null, null, 26, 23, 23],
+            },
+            cellNotes: {
+                "Refex Industries": "Flattered by thin fixed assets (₹212cr); the real capital is ₹1,413cr of receivables and unbilled work in the ash business.",
             },
         },
         {
@@ -102,6 +111,10 @@ export const logistics: SectorOverview = {
                 'Delhivery': [53, 77, 64, 58, 48],
                 'Shadowfax Tech.': [null, 40, 36, 48, 45],
                 'TVS Supply Chain Sol': [-314, -243, -162, -161, -170],
+                'Refex Industries': [null, 8, 63, 79, 65],
+            },
+            cellNotes: {
+                "Refex Industries": "Understates the strain: ₹696cr of unbilled ash revenue (₹151cr a year earlier) sits outside debtor days, and Acuité puts gross current assets at 374 days.",
             },
         },
         {
@@ -117,8 +130,10 @@ export const logistics: SectorOverview = {
                 'Delhivery': [null, null, 372, 151, 142, null],
                 'Shadowfax Tech.': [null, null, null, 79, 158, null],
                 'TVS Supply Chain Sol': [97, 109, 18, 100, 96, 84],
+                'Refex Industries': [null, 16, 2, -120, 30, -12],
             },
             cellNotes: {
+                "Refex Industries": "FY25 was −₹248cr as unbilled ash revenue and receivables grew; FY26 was ₹107cr against ₹362cr of operating profit.",
                 'Delhivery': 'Operating losses in FY22–FY23 make the five-year figure meaningless. Its operating cash has exceeded operating profit since FY24.',
                 'Aegis Logistics': 'FY26: ₹2,028cr of operating cash on ₹1,452cr of operating profit.',
             },
@@ -137,6 +152,7 @@ export const logistics: SectorOverview = {
                 'Delhivery': [-11.4, -8.7, -1.1, 0.9, 4.7, -2.2],
                 'Shadowfax Tech.': [null, -8.5, 4.2, -1.4, 3.9, 0.9],
                 'TVS Supply Chain Sol': [5.2, 5.9, 0.0, 5.0, 4.3, 4.1],
+                'Refex Industries': [18.5, -2.7, -3.1, -18.3, 2.1, -4.1],
             },
         },
         {
@@ -154,6 +170,10 @@ export const logistics: SectorOverview = {
                 'Delhivery': [null, null, -15.8, -6.6, -2.7],
                 'Shadowfax Tech.': [null, null, -6.6, -2.0, -3.6],
                 'TVS Supply Chain Sol': [3.1, 3.2, 2.3, 2.2, 2.6],
+                'Refex Industries': [-0.2, 0.4, 0.6, -0.5, -0.5],
+            },
+            cellNotes: {
+                "Refex Industries": "Leaves out ₹509cr of guarantees for subsidiaries (mostly wind) and bank lines about 86% used.",
             },
         },
         {
@@ -170,6 +190,7 @@ export const logistics: SectorOverview = {
                 'Delhivery': [7.9, 8.3, 6.9, 5.4, 4.0, 6.3],
                 'Shadowfax Tech.': [null, 3.3, 2.8, 3.5, 4.4, 3.7],
                 'TVS Supply Chain Sol': [1.3, 1.5, 1.3, 1.8, 2.5, 1.7],
+                'Refex Industries': [0.9, 4.4, 3.3, 7.3, 2.6, 4.3],
             },
         },
         {
@@ -538,6 +559,12 @@ export const logistics: SectorOverview = {
             what: "Runs warehouses, factory supply lines and spare-parts networks for large manufacturers (72% of Q1 revenue), plus sea and air freight forwarding (28%), in 26 countries; part of the TVS Mobility group.",
             view: "**Winning orders, keeping little of them.** Revenue rose 29% in Q1 on a record ₹543cr of new business, the pipeline is above ₹7,500cr and India Ratings raised its outlook to positive. But pre-tax profit is about 1% of revenue, FY26 profit leaned on a ₹177cr one-off gain, leases take most of operating profit, and both its supply-chain and 4% pre-tax margin targets have slipped. The price needs about {need:TVS Supply Chain Sol|30}% a year against my ~25%.",
             watch: 'Supply-chain margin at 9% in Q2 and 9.5–10% by Q4; forwarding margin holding near 4% as freight rates ease; churn staying well below new wins.',
+        },
+        {
+            company: 'Refex Industries', rank: 5, stance: 'AVOID', segment: CONTRACT,
+            what: "Once a refrigerant-gas refiller, now a fly-ash and coal logistics firm for 42 power stations (NTPC 28% of revenue) with a new wind-turbine assembly business.",
+            view: "**Cheap for reasons that are not about the business.** Ash profit is growing fast and the price needs only about {need:Refex Industries|9}% a year against my ~12%. But unbilled revenue rose from ₹151cr to ₹696cr, ash receivables and unbilled work are 58% of the segment's assets, the promoter pledge rose to 47% for ‘personal use’, an income-tax search is unresolved and ₹509cr of guarantees back the wind arm. In Q2 FY27 standalone revenue was ₹560cr at a 16% margin, but wind revenue fell to ₹201cr from ₹297cr, the wind order book is about ₹1,100cr and management now expects only a 2.5–3% net margin there this year (29 Oct 2026 call); the call said nothing on unbilled revenue or the pledge.",
+            watch: 'Unbilled revenue turning into cash; the pledge actually falling; the income-tax search order.',
         },
     ],
 

@@ -2472,114 +2472,6 @@ export const chemicalsCharts: Record<string, ProfileCharts> = {
             "payables5y": -17
         }
     },
-    "Steamhouse India": {
-        "costSplit": {
-            "year": "FY26",
-            "parts": [
-                {
-                    "label": "Fuel for its own boilers",
-                    "share": 33
-                },
-                {
-                    "label": "Bought-in steam and traded coal",
-                    "share": 39
-                },
-                {
-                    "label": "Staff",
-                    "share": 3
-                },
-                {
-                    "label": "Other costs",
-                    "share": 8
-                },
-                {
-                    "label": "Operating profit",
-                    "share": 17
-                }
-            ],
-            "note": "Company expense split (prospectus); Screener shows fuel, bought-in steam and coal together as materials (70%). Coal trading stopped in April 2026."
-        },
-        "profitVsCash": {
-            "years": [
-                "FY22",
-                "FY23",
-                "FY24",
-                "FY25",
-                "FY26"
-            ],
-            "ebitda": [
-                24.0,
-                58.0,
-                68.0,
-                69.0,
-                83.0
-            ],
-            "ocf": [
-                27.0,
-                46.0,
-                21.0,
-                107.0,
-                100.0
-            ],
-            "fcf": [
-                5.0,
-                -36.0,
-                -79.0,
-                -33.0,
-                -39.0
-            ]
-        },
-        "stats": [
-            {
-                "label": "P/E",
-                "value": "77.3x"
-            },
-            {
-                "label": "EV/EBITDA",
-                "value": "41.5x",
-                "note": "Market value plus net debt, ÷ operating profit over the last year."
-            },
-            {
-                "label": "Net debt",
-                "value": "₹325cr",
-                "note": "Borrowings including leases, minus cash, March 2026, before the September IPO; ₹180cr of IPO money is to repay debt."
-            },
-            {
-                "label": "Cash conversion, 5 yrs",
-                "value": "100%",
-                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
-            },
-            {
-                "label": "Operating margin FY26",
-                "value": "17%"
-            }
-        ],
-        "statsAsOf": "18 Oct 2026",
-        "workingCapital": {
-            "fromYear": "FY22",
-            "toYear": "FY26",
-            "debtorDays": [
-                35,
-                29
-            ],
-            "inventoryDays": [
-                7,
-                44
-            ],
-            "payableDays": [
-                74,
-                99
-            ],
-            "cycleDays": [
-                -32,
-                -26
-            ],
-            "absorbed5y": null,
-            "receivables5y": null,
-            "inventory5y": null,
-            "payables5y": null
-        }
-    },
     "Laxmi Organic": {
         "costSplit": {
             "year": "FY26",
@@ -3120,110 +3012,6 @@ export const chemicalsCharts: Record<string, ProfileCharts> = {
             "payables5y": 3
         }
     },
-    "Refex Industries": {
-        "costSplit": {
-            "year": "FY26",
-            "parts": [
-                {
-                    "label": "Raw materials",
-                    "share": 81
-                },
-                {
-                    "label": "Staff",
-                    "share": 2
-                },
-                {
-                    "label": "Other costs",
-                    "share": 1
-                },
-                {
-                    "label": "Operating profit",
-                    "share": 16
-                }
-            ],
-            "note": "Filed expense split (Screener). Materials include changes in stock."
-        },
-        "profitVsCash": {
-            "years": [
-                "FY21",
-                "FY23",
-                "FY24",
-                "FY25",
-                "FY26"
-            ],
-            "ebitda": [
-                68.0,
-                175.0,
-                146.0,
-                206.0,
-                362.0
-            ],
-            "ocf": [
-                123.0,
-                28.0,
-                3.0,
-                -248.0,
-                107.0
-            ],
-            "fcf": [
-                117.0,
-                -44.0,
-                -43.0,
-                -413.0,
-                47.0
-            ]
-        },
-        "stats": [
-            {
-                "label": "P/E",
-                "value": "13.8x"
-            },
-            {
-                "label": "EV/EBITDA",
-                "value": "8.8x",
-                "note": "Market value plus net debt, ÷ operating profit over the last year."
-            },
-            {
-                "label": "Net debt",
-                "value": "₹168cr net cash",
-                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
-            },
-            {
-                "label": "Cash conversion, 5 yrs",
-                "value": "1%",
-                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
-            },
-            {
-                "label": "Operating margin FY26",
-                "value": "16%"
-            }
-        ],
-        "statsAsOf": "23 Sep 2026",
-        "workingCapital": {
-            "fromYear": "FY21",
-            "toYear": "FY26",
-            "debtorDays": [
-                54,
-                142
-            ],
-            "inventoryDays": [
-                4,
-                15
-            ],
-            "payableDays": [
-                70,
-                92
-            ],
-            "cycleDays": [
-                -12,
-                65
-            ],
-            "absorbed5y": -885,
-            "receivables5y": -807,
-            "inventory5y": -71,
-            "payables5y": 460
-        }
-    },
     "GHCL": {
         "costSplit": {
             "year": "FY26",
@@ -3434,114 +3222,6 @@ export const chemicalsCharts: Record<string, ProfileCharts> = {
             "receivables5y": -74,
             "inventory5y": -276,
             "payables5y": 34
-        }
-    },
-    "Premier Explosives": {
-        "costSplit": {
-            "year": "FY26",
-            "parts": [
-                {
-                    "label": "Raw materials",
-                    "share": 58
-                },
-                {
-                    "label": "Power, fuel and plant costs",
-                    "share": 5
-                },
-                {
-                    "label": "Staff",
-                    "share": 18
-                },
-                {
-                    "label": "Other costs",
-                    "share": 9
-                },
-                {
-                    "label": "Operating profit",
-                    "share": 10
-                }
-            ],
-            "note": "Filed expense split (Screener). Materials include changes in stock."
-        },
-        "profitVsCash": {
-            "years": [
-                "FY22",
-                "FY23",
-                "FY24",
-                "FY25",
-                "FY26"
-            ],
-            "ebitda": [
-                21.0,
-                26.0,
-                58.0,
-                58.0,
-                40.0
-            ],
-            "ocf": [
-                -2.0,
-                21.0,
-                79.0,
-                118.0,
-                -1.0
-            ],
-            "fcf": [
-                -16.43,
-                6.699999999999999,
-                55.61,
-                104.58,
-                -28.83
-            ]
-        },
-        "stats": [
-            {
-                "label": "P/E",
-                "value": "106.0x"
-            },
-            {
-                "label": "EV/EBITDA",
-                "value": "151.2x",
-                "note": "Market value plus net debt, ÷ operating profit over the last year."
-            },
-            {
-                "label": "Net debt",
-                "value": "₹28cr net cash",
-                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
-            },
-            {
-                "label": "Cash conversion, 5 yrs",
-                "value": "106%",
-                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
-            },
-            {
-                "label": "Operating margin FY26",
-                "value": "10%"
-            }
-        ],
-        "statsAsOf": "23 Sep 2026",
-        "workingCapital": {
-            "fromYear": "FY22",
-            "toYear": "FY26",
-            "debtorDays": [
-                131,
-                50
-            ],
-            "inventoryDays": [
-                142,
-                168
-            ],
-            "payableDays": [
-                79,
-                68
-            ],
-            "cycleDays": [
-                193,
-                150
-            ],
-            "absorbed5y": -11,
-            "receivables5y": -51,
-            "inventory5y": -67,
-            "payables5y": 105
         }
     },
     "Kiri Industries": {
@@ -3915,114 +3595,6 @@ export const chemicalsCharts: Record<string, ProfileCharts> = {
             "receivables5y": -90,
             "inventory5y": -313,
             "payables5y": 28
-        }
-    },
-    "DDev Plastiks": {
-        "costSplit": {
-            "year": "FY26",
-            "parts": [
-                {
-                    "label": "Raw materials",
-                    "share": 82
-                },
-                {
-                    "label": "Power, fuel and plant costs",
-                    "share": 2
-                },
-                {
-                    "label": "Staff",
-                    "share": 2
-                },
-                {
-                    "label": "Other costs",
-                    "share": 4
-                },
-                {
-                    "label": "Operating profit",
-                    "share": 10
-                }
-            ],
-            "note": "Filed expense split (Screener). Materials include changes in stock."
-        },
-        "profitVsCash": {
-            "years": [
-                "FY22",
-                "FY23",
-                "FY24",
-                "FY25",
-                "FY26"
-            ],
-            "ebitda": [
-                106.0,
-                160.0,
-                258.0,
-                270.0,
-                287.0
-            ],
-            "ocf": [
-                26.0,
-                145.0,
-                116.0,
-                137.0,
-                85.0
-            ],
-            "fcf": [
-                7.0,
-                116.0,
-                93.0,
-                79.0,
-                -11.0
-            ]
-        },
-        "stats": [
-            {
-                "label": "P/E",
-                "value": "12.4x"
-            },
-            {
-                "label": "EV/EBITDA",
-                "value": "8.7x",
-                "note": "Market value plus net debt, ÷ operating profit over the last year."
-            },
-            {
-                "label": "Net debt",
-                "value": "₹7cr net cash",
-                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
-            },
-            {
-                "label": "Cash conversion, 5 yrs",
-                "value": "47%",
-                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
-            },
-            {
-                "label": "Operating margin FY26",
-                "value": "10%"
-            }
-        ],
-        "statsAsOf": "23 Sep 2026",
-        "workingCapital": {
-            "fromYear": "FY22",
-            "toYear": "FY26",
-            "debtorDays": [
-                57,
-                69
-            ],
-            "inventoryDays": [
-                52,
-                59
-            ],
-            "payableDays": [
-                66,
-                43
-            ],
-            "cycleDays": [
-                43,
-                85
-            ],
-            "absorbed5y": -472,
-            "receivables5y": -320,
-            "inventory5y": -165,
-            "payables5y": -36
         }
     },
     "Stallion India Fluor": {
@@ -6285,12 +5857,6 @@ export const chemicalsValuationInputs: Record<string, ValuationInput> = {
         "mcapAtWriting": 5193.0,
         "peAtWriting": 43.0
     },
-    "Steamhouse India": {
-        "netDebt": 325,
-        "ttmEbitda": 95.0,
-        "mcapAtWriting": 3616.0,
-        "peAtWriting": 77.3
-    },
     "Laxmi Organic": {
         "netDebt": 445,
         "ttmEbitda": 255.0,
@@ -6321,12 +5887,6 @@ export const chemicalsValuationInputs: Record<string, ValuationInput> = {
         "mcapAtWriting": 4195.0,
         "peAtWriting": 80.1
     },
-    "Refex Industries": {
-        "netDebt": -168,
-        "ttmEbitda": 427.0,
-        "mcapAtWriting": 3922.0,
-        "peAtWriting": 13.8
-    },
     "GHCL": {
         "netDebt": -1049,
         "ttmEbitda": 689.0,
@@ -6338,12 +5898,6 @@ export const chemicalsValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 463.0,
         "mcapAtWriting": 3636.0,
         "peAtWriting": 13.3
-    },
-    "Premier Explosives": {
-        "netDebt": -28,
-        "ttmEbitda": 24.0,
-        "mcapAtWriting": 3658.0,
-        "peAtWriting": 106.0
     },
     "Kiri Industries": {
         "netDebt": -4354,
@@ -6363,12 +5917,6 @@ export const chemicalsValuationInputs: Record<string, ValuationInput> = {
         "mcapAtWriting": 3122.0,
         "peAtWriting": null,
         "lossMaking": true
-    },
-    "DDev Plastiks": {
-        "netDebt": -7,
-        "ttmEbitda": 305.0,
-        "mcapAtWriting": 2651.0,
-        "peAtWriting": 12.4
     },
     "Stallion India Fluor": {
         "netDebt": -400,

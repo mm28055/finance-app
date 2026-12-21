@@ -2066,6 +2066,114 @@ export const defenceCharts: Record<string, ProfileCharts> = {
             "payables5y": 30
         }
     },
+    "Premier Explosives": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Raw materials",
+                    "share": 58
+                },
+                {
+                    "label": "Power, fuel and plant costs",
+                    "share": 5
+                },
+                {
+                    "label": "Staff",
+                    "share": 18
+                },
+                {
+                    "label": "Other costs",
+                    "share": 9
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 10
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                21.0,
+                26.0,
+                58.0,
+                58.0,
+                40.0
+            ],
+            "ocf": [
+                -2.0,
+                21.0,
+                79.0,
+                118.0,
+                -1.0
+            ],
+            "fcf": [
+                -16.43,
+                6.699999999999999,
+                55.61,
+                104.58,
+                -28.83
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "106.0x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "151.2x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹28cr net cash",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "106%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "10%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                131,
+                50
+            ],
+            "inventoryDays": [
+                142,
+                168
+            ],
+            "payableDays": [
+                79,
+                68
+            ],
+            "cycleDays": [
+                193,
+                150
+            ],
+            "absorbed5y": -11,
+            "receivables5y": -51,
+            "inventory5y": -67,
+            "payables5y": 105
+        }
+    },
 };
 
 export const defenceValuationInputs: Record<string, ValuationInput> = {
@@ -2152,5 +2260,11 @@ export const defenceValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 124.0,
         "mcapAtWriting": 8667.0,
         "peAtWriting": 104.0
+    },
+    "Premier Explosives": {
+        "netDebt": -28,
+        "ttmEbitda": 24.0,
+        "mcapAtWriting": 3658.0,
+        "peAtWriting": 106.0
     },
 };

@@ -1078,7 +1078,111 @@ export const logisticsCharts: Record<string, ProfileCharts> = {
             ],
             "note": "Screener; FY22 not shown. Free cash is before lease payments (₹93cr of principal in FY26)."
         }
-    }
+    },
+    "Refex Industries": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Raw materials",
+                    "share": 81
+                },
+                {
+                    "label": "Staff",
+                    "share": 2
+                },
+                {
+                    "label": "Other costs",
+                    "share": 1
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 16
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY21",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                68.0,
+                175.0,
+                146.0,
+                206.0,
+                362.0
+            ],
+            "ocf": [
+                123.0,
+                28.0,
+                3.0,
+                -248.0,
+                107.0
+            ],
+            "fcf": [
+                117.0,
+                -44.0,
+                -43.0,
+                -413.0,
+                47.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "13.8x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "8.8x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹168cr net cash",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "1%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "16%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY21",
+            "toYear": "FY26",
+            "debtorDays": [
+                54,
+                142
+            ],
+            "inventoryDays": [
+                4,
+                15
+            ],
+            "payableDays": [
+                70,
+                92
+            ],
+            "cycleDays": [
+                -12,
+                65
+            ],
+            "absorbed5y": -885,
+            "receivables5y": -807,
+            "inventory5y": -71,
+            "payables5y": 460
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
@@ -1137,5 +1241,11 @@ export const logisticsValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 380,
         "mcapAtWriting": 5734,
         "peAtWriting": 98.3
-    }
+    },
+    "Refex Industries": {
+        "netDebt": -168,
+        "ttmEbitda": 427.0,
+        "mcapAtWriting": 3922.0,
+        "peAtWriting": 13.8
+    },
 };

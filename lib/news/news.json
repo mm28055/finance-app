@@ -4134,7 +4134,7 @@
     {
       "id": "2026-11-25|Steamhouse India|move",
       "company": "Steamhouse India",
-      "sector": "Chemicals",
+      "sector": "Utilities",
       "date": "2026-11-25",
       "kind": "move",
       "pct": 7.3,
@@ -6256,7 +6256,7 @@
     {
       "id": "2026-11-12|Premier Explosives|move",
       "company": "Premier Explosives",
-      "sector": "Chemicals",
+      "sector": "Defence",
       "date": "2026-11-12",
       "kind": "move",
       "pct": 8,
@@ -9666,7 +9666,7 @@
     {
       "id": "2026-10-30|Steamhouse India|move",
       "company": "Steamhouse India",
-      "sector": "Chemicals",
+      "sector": "Utilities",
       "date": "2026-10-30",
       "kind": "move",
       "pct": -9.7,
@@ -10802,7 +10802,7 @@
     {
       "id": "2026-10-27|Premier Explosives|move",
       "company": "Premier Explosives",
-      "sector": "Chemicals",
+      "sector": "Defence",
       "date": "2026-10-27",
       "kind": "move",
       "pct": -7,
@@ -11154,7 +11154,7 @@
     {
       "id": "2026-10-26|Premier Explosives|move",
       "company": "Premier Explosives",
-      "sector": "Chemicals",
+      "sector": "Defence",
       "date": "2026-10-26",
       "kind": "move",
       "pct": -8,
