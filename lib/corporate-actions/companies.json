@@ -3252,7 +3252,7 @@
   },
   {
    "name": "Syngene International",
-   "sector": "Healthcare",
+   "sector": "Pharma CDMO",
    "ticker": "SYNGENE",
    "isin": "INE398R01022",
    "price": 443.6,
@@ -4764,7 +4764,7 @@
   },
   {
    "name": "Orchid Pharma",
-   "sector": "Pharma",
+   "sector": "Pharma API",
    "ticker": "Orchid Pharma",
    "isin": "INE191A01027",
    "price": 1137,
@@ -4989,7 +4989,7 @@
   },
   {
    "name": "Aether Industries",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "ticker": "Aether Industries",
    "isin": "INE0BWX01014",
    "price": 2015.6,
@@ -5052,7 +5052,7 @@
   },
   {
    "name": "Jubilant Ingrevia",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "ticker": "Jubilant Ingrevia",
    "isin": "INE0BY001018",
    "price": 576.7,
@@ -5106,7 +5106,7 @@
   },
   {
    "name": "Senores Pharmaceutic",
-   "sector": "Pharma CDMO",
+   "sector": "Pharma",
    "ticker": "Senores Pharmaceutic",
    "isin": "INE0RB801010",
    "price": 1175.9,
@@ -5196,7 +5196,7 @@
   },
   {
    "name": "Q-Line Biotech",
-   "sector": "Pharma Others",
+   "sector": "Healthcare",
    "ticker": "QLINE",
    "isin": "INE1G2W01011",
    "price": 346.2,
@@ -5232,7 +5232,7 @@
   },
   {
    "name": "Zota Health Care",
-   "sector": "Pharma Others",
+   "sector": "Retail",
    "ticker": "ZOTA",
    "isin": "INE358U01012",
    "price": 1325.9,

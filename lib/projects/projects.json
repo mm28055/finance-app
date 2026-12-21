@@ -7415,7 +7415,7 @@
   {
    "id": "syngene-international-bayview",
    "company": "Syngene International",
-   "sector": "Healthcare",
+   "sector": "Pharma CDMO",
    "name": "Bayview US biologics plant",
    "what": "Biologics plant in Baltimore bought from Emergent, with 2,000- and 4,000-litre single-use lines, taking bioreactor capacity to 50,000 litres",
    "cost": "most of Q1 FY27's ₹70cr of capex",
@@ -11255,7 +11255,7 @@
   {
    "id": "jubilant-ingrevia-gajraula-mpp",
    "company": "Jubilant Ingrevia",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "name": "Gajraula multipurpose plant",
    "what": "New multipurpose plant for contract (CDMO) and fine-chemicals molecules",
    "cost": "most of ₹400–500cr of FY27 capex, from own cash",
@@ -11268,7 +11268,7 @@
   {
    "id": "jubilant-ingrevia-niacinamide",
    "company": "Jubilant Ingrevia",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "name": "Human-grade niacinamide plant",
    "what": "New 5,000-tonne plant for cosmetic-grade niacinamide and niacin, now at about 50% of its run rate",
    "adds": "above 70% of peak volumes soon",
@@ -11280,7 +11280,7 @@
   {
    "id": "jubilant-ingrevia-bharuch-cdmo",
    "company": "Jubilant Ingrevia",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "name": "Bharuch agro-CDMO plant",
    "what": "Plant built in 14 months for a $300m agrochemical contract, capitalised in March 2026; the customer has paused volumes but the contract makes Jubilant whole for shortfalls",
    "status": "ramping",
@@ -11290,7 +11290,7 @@
   {
    "id": "aether-industries-panoli",
    "company": "Aether Industries",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "name": "Site 5 (Magnum), Panoli",
    "what": "Mega-site with 16 production blocks built in phases; Phase 1 is running and started selling in Q2 FY27; a 45-tonne-a-month line due from end-September",
    "cost": "₹2,200–2,300cr phase-wise by 2030; FY27 capex ₹300–350cr",
@@ -11303,7 +11303,7 @@
   {
    "id": "aether-industries-rd-site",
    "company": "Aether Industries",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "name": "New R&D site",
    "what": "New R&D building with about 15 new labs (5 engineering labs) and 140–160 fume hoods in all, about twice today's research strength, for contract research work",
    "expectedStart": "Q2 FY28",
@@ -11315,7 +11315,7 @@
   {
    "id": "aether-industries-site3pp",
    "company": "Aether Industries",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "name": "Site 3++ (Milliken block)",
    "what": "Dedicated contract block commissioned in February 2026, ramping faster than planned",
    "status": "ramping",
@@ -11411,7 +11411,7 @@
   {
    "id": "senores-pharmaceutic-apnar",
    "company": "Senores Pharmaceutic",
-   "sector": "Pharma CDMO",
+   "sector": "Pharma",
    "name": "Apnar (Aptyp) Vadodara plant",
    "what": "US FDA-approved plant bought (75%) in Q4 FY26; running at 80–90% and a third line being built",
    "adds": "₹80–100cr of revenue in FY27, ₹180–200cr in 2–3 years",
@@ -11423,7 +11423,7 @@
   {
    "id": "senores-pharmaceutic-oral-capacity",
    "company": "Senores Pharmaceutic",
-   "sector": "Pharma CDMO",
+   "sector": "Pharma",
    "name": "Tablet capacity from IPO money",
    "what": "Unused IPO money moved from a new sterile-injectables plant to oral-solid capacity in India and the US, keeping only a small injectables pilot",
    "cost": "about ₹100cr",
@@ -11674,7 +11674,7 @@
   {
    "id": "q-line-biotech-lucknow",
    "company": "Q-Line Biotech",
-   "sector": "Pharma Others",
+   "sector": "Healthcare",
    "name": "Lucknow Unit 4",
    "what": "Largest plant, commissioned in FY26; clinical-chemistry reagents move here from Delhi first, then rapid and molecular tests",
    "adds": "3–4 times today's business without more capital",
@@ -11793,7 +11793,7 @@
   {
    "id": "orchid-pharma-7aca",
    "company": "Orchid Pharma",
-   "sector": "Pharma",
+   "sector": "Pharma API",
    "name": "7-ACA fermentation plant, Jammu",
    "what": "Backward integration into 7-ACA, the key cephalosporin intermediate now imported from China; long-term 80% for own use and 20% sold",
    "cost": "about ₹750cr (management, with downstream steps); CARE puts it at ₹596cr",
@@ -11806,7 +11806,7 @@
   {
    "id": "orchid-pharma-cefiderocol",
    "company": "Orchid Pharma",
-   "sector": "Pharma",
+   "sector": "Pharma API",
    "name": "Cefiderocol and sterile fill-finish plant",
    "what": "Injectable plant for cefiderocol (for India and GARDP's 135-country access programme), with fill-finish to later make US sterile cephalosporin injectables",
    "cost": "$20–25m (Q1 FY27 call); the fill-finish part about ₹50cr, mostly filing and development (Q4 FY26 call)",

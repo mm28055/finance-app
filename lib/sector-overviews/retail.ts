@@ -44,10 +44,11 @@ export const retail: SectorOverview = {
             'Go Fashion (India) (GoColors)': 10,
             'Aditya Birla Fashion & Retail': null,
             'Sastasundar Ventures': null,
+            'Zota Health Care': null,
         },
     },
     standfirst:
-        "Nineteen companies that sell to shoppers, or to the shops. Seven sell fashion under their own or licensed brands: Manyavar wedding wear (Vedant Fashions), Louis Philippe and Van Heusen (Aditya Birla Lifestyle Brands), Pantaloons and ethnic labels (Aditya Birla Fashion & Retail), U.S. Polo Assn. and Tommy Hilfiger (Arvind Fashions), GoColors leggings (Go Fashion), South Indian silk sarees (Sai Silks) and Shoppers Stop's department stores. Three sell cheap clothes and baby goods: V2 Retail, V-Mart and FirstCry (Brainbees). Three sell big-ticket goods: Electronics Mart and Aditya Vision (appliances and phones) and Landmark Cars (a Mercedes, Honda and BYD dealer). Three sell medicines: MedPlus (pharmacies), Entero (a wholesaler to chemists) and Sastasundar, now called Health X Platform (an online distributor to small chemists and consumers, which moved here from the Healthcare note on 1 October 2026). Three are not shops at all but sell to businesses: IndiaMART (an online directory of suppliers), SG Mart (steel processing and distribution) and Crizac (it recruits students for British universities). This edition was built from both earnings calls for every company (Aditya Vision has filed no official Q1 transcript), the FY26 annual reports, rating reports, and industry work from CRISIL, CareEdge, Redseer, KPMG, the Retailers Association of India, ICRA, IDC, FADA and the UK Home Office. The headline: value fashion is winning, with new stores rather than busier old ones doing the work, while wedding wear, premium brands and department stores grow slowly. The annual reports turned up promoters with 60.7% of their shares pledged, a ₹1,525cr buy-out obligation, a ₹272cr inherited tax demand, an auditor's warning on an unconfirmed advance, and a lot of headline profit that is not the filed profit. Every chart uses filed results.",
+        "Twenty companies that sell to shoppers, or to the shops. Seven sell fashion under their own or licensed brands: Manyavar wedding wear (Vedant Fashions), Louis Philippe and Van Heusen (Aditya Birla Lifestyle Brands), Pantaloons and ethnic labels (Aditya Birla Fashion & Retail), U.S. Polo Assn. and Tommy Hilfiger (Arvind Fashions), GoColors leggings (Go Fashion), South Indian silk sarees (Sai Silks) and Shoppers Stop's department stores. Three sell cheap clothes and baby goods: V2 Retail, V-Mart and FirstCry (Brainbees). Three sell big-ticket goods: Electronics Mart and Aditya Vision (appliances and phones) and Landmark Cars (a Mercedes, Honda and BYD dealer). Four sell medicines: MedPlus (pharmacies), Zota Health Care (the Davaindia generic pharmacy chain, which moved here from Pharma Others on 21 December 2026), Entero (a wholesaler to chemists) and Sastasundar, now called Health X Platform (an online distributor to small chemists and consumers, which moved here from the Healthcare note on 1 October 2026). Three are not shops at all but sell to businesses: IndiaMART (an online directory of suppliers), SG Mart (steel processing and distribution) and Crizac (it recruits students for British universities). This edition was built from both earnings calls for every company (Aditya Vision has filed no official Q1 transcript), the FY26 annual reports, rating reports, and industry work from CRISIL, CareEdge, Redseer, KPMG, the Retailers Association of India, ICRA, IDC, FADA and the UK Home Office. The headline: value fashion is winning, with new stores rather than busier old ones doing the work, while wedding wear, premium brands and department stores grow slowly. The annual reports turned up promoters with 60.7% of their shares pledged, a ₹1,525cr buy-out obligation, a ₹272cr inherited tax demand, an auditor's warning on an unconfirmed advance, and a lot of headline profit that is not the filed profit. Every chart uses filed results.",
     lastUpdated: '2026-10-01',
     asOfQuarter: 'Q1 FY27',
 
@@ -80,6 +81,7 @@ export const retail: SectorOverview = {
                 'Go Fashion (India) (GoColors)': [31, 30, 27, 26, 27],
                 'Sai Silks (Kalamandir)': [15, 16, 17, 15, 14],
                 'Sastasundar Ventures': [2, -8, -3, -7, -2],
+                'Zota Health Care': [4, 5, 0, 6, -7],
             },
             cellNotes: {
                 'Vedant Fashions (Manyavar)': "Franchisees run the stores and take their margin before Vedant books revenue, so the margin is high. The company's own Q1 FY27 EBITDA margin is 44.6%.",
@@ -128,6 +130,7 @@ export const retail: SectorOverview = {
                 'Go Fashion (India) (GoColors)': [1, 7, -9, -4, 0],
                 'Sai Silks (Kalamandir)': [42, 28, -8, 5, -1],
                 'Sastasundar Ventures': [10, 10, 23, 31, 50],
+                'Zota Health Care': [86, 93, 99, 68, 67],
             },
             cellNotes: {
                 'Entero': "Includes acquisitions. Organic growth in Q1 FY27 was 17.8%.",
@@ -174,6 +177,7 @@ export const retail: SectorOverview = {
                 'Go Fashion (India) (GoColors)': [12, 18, 16, 15, 11],
                 'Sai Silks (Kalamandir)': [19, 24, 16, 12, 14],
                 'Sastasundar Ventures': [-7, -11, -3, -1, 0],
+                'Zota Health Care': [15, -2, -7, -17, -8],
             },
             cellNotes: {
                 'Aditya Birla Lifesty': "Listed in June 2025 after the demerger from ABFRL; only FY26 is on Screener.",
@@ -217,6 +221,7 @@ export const retail: SectorOverview = {
                 'Go Fashion (India) (GoColors)': [466, 366, 302, 338, 399],
                 'Sai Silks (Kalamandir)': [172, 205, 298, 323, 249],
                 'Sastasundar Ventures': [55, 59, 31, 22, 20],
+                'Zota Health Care': [145, 140, 131, 217, 198],
             },
             cellNotes: {
                 'Go Fashion (India) (GoColors)': "Screener counts inventory at cost; the company's own figure was 100 days of inventory and 139 days of working capital in June 2026.",
@@ -257,8 +262,10 @@ export const retail: SectorOverview = {
                 'Go Fashion (India) (GoColors)': [27, 48, 89, 73, 69, 66],
                 'Sai Silks (Kalamandir)': [33, 19, -10, 49, 121, 47],
                 'Sastasundar Ventures': [-19, null, null, null, null, -41],
+                'Zota Health Care': [87, -29, -75, null, null, null],
             },
             cellNotes: {
+                'Zota Health Care': 'Operating cash has been negative for four years as it opened stores; FY25 operating profit was negative and FY26’s tiny.',
                 'Brainbees Solutions': "Operating profit was tiny or negative in early years, so the ratio swings; FY26 operating cash was ₹365cr.",
                 'SG Mart': "FY25 operating cash was negative as revenue more than doubled to ₹5,856cr; FY26 was ₹258cr.",
                 'V2 Retail': "FY26 operating cash was −₹103cr after about ₹300cr of supplier prepayments and ₹300cr of extra stock.",
@@ -298,6 +305,7 @@ export const retail: SectorOverview = {
                 'Go Fashion (India) (GoColors)': [3.2, 10.4, 23.1, 18.8, 15.0, 15.4],
                 'Sai Silks (Kalamandir)': [1.9, -1.4, -4.5, 3.7, 16.4, 3.8],
                 'Sastasundar Ventures': [-11.8, -12.4, 1.5, -2.3, -6.7, -6.5],
+                'Zota Health Care': [7.6, -10.1, -12.8, -32.9, -38.7, -25.9],
             },
             cellNotes: {
                 'Medplus': "Excludes lease rent: Q1 FY27 free cash after capex and ₹75cr of lease payments was only ₹16cr.",
@@ -338,6 +346,7 @@ export const retail: SectorOverview = {
                 'Go Fashion (India) (GoColors)': [0.8, 1.1, 1.1, 1.0, 1.6],
                 'Sai Silks (Kalamandir)': [2.2, 2.2, 0.3, 0.5, 0.0],
                 'Sastasundar Ventures': [-0.8, null, null, null, null],
+                'Zota Health Care': [-1.3, 5.1, 11.1, null, -4.7],
             },
             cellNotes: {
                 'Medplus': "No bank debt: this is ₹1,424cr of lease liabilities, against ₹622cr of cash in June 2026.",
@@ -384,6 +393,7 @@ export const retail: SectorOverview = {
                 'Go Fashion (India) (GoColors)': [5.0, 5.3, 5.6, 4.7, 4.7, 5.0],
                 'Sai Silks (Kalamandir)': [2.2, 4.4, 3.0, 3.6, 3.1, 3.3],
                 'Sastasundar Ventures': [0.3, 1.8, 1.0, 0.9, 1.1, 0.9],
+                'Zota Health Care': [2.3, 8.6, 9.4, 15.8, 23.4, 15.9],
             },
             cellNotes: {
                 'V2 Retail': "Screener shows almost no fixed-asset purchases in FY25–FY26 although V2 opened 136 net stores in FY26 at about ₹1.2cr each; its FY26 investing outflow was ₹219cr.",
@@ -904,6 +914,12 @@ export const retail: SectorOverview = {
             what: "Now Health X Platform: an online medicine distributor supplying about 75,000 small pharmacies (RetailerShakti) and consumers (SastaSundar), about 70% of it in West Bengal, plus a treasury of about ₹500cr.",
             view: "**Growth without profit.** Company revenue rose 58% in Q1 and gross margin improved to 7.8%, but it lost ₹14.9cr at EBITDA, has never sustained an operating profit, and its managing director says it will not be EBITDA-positive for two to three years. Its profit comes from treasury income on unlisted NSE shares, private debt and funds, some dealings involve vehicles linked to its managers, and promised segment accounts have not appeared. It has no meaningful P/E.",
             watch: 'RetailerShakti turning EBITDA-positive in Q3; working capital back below 20 days; the demerger and what stays in the treasury.',
+        },
+        {
+            company: 'Zota Health Care', rank: 20, stance: 'TURNAROUND', segment: HEALTH,
+            what: "Runs Davaindia, India's largest private chain of generic pharmacies selling its own low-priced medicines (2,825 stores, 1,855 company-run).",
+            view: "**Pass: a store model that may work, run with weak governance.** Revenue +68% and older stores earn well, but the net loss has widened to ₹104cr over four quarters, Q1's ₹44cr was the worst yet, and marketing broke its own promise within a quarter. Promoter directors are paid a share of turnover, not profit, their pay more than doubled in a loss-making year, and IiAS opposed four resolutions. No earnings to value. 8 Nov 2026: Q2 FY27 operating profit turned positive at about ₹3cr (1.5% margin) on revenue up 55%, as promised, but the quarter still lost about ₹27cr before tax; one thin quarter does not fix the governance, so it stays pass.",
+            watch: 'The AGM vote on pay and related-party resolutions; operating profit staying positive after Q2’s ₹3cr; cash breakeven by Q4 FY27–Q1 FY28 without a new share issue.',
         },
     ],
 

@@ -36,10 +36,12 @@ export const chemicalsCustom: SectorOverview = {
             'Neogen Chemicals': 35,
             'Laxmi Organic': 5,
             'Camlin Fine': null,
+            'Jubilant Ingrevia': 14,
+            'Aether Industries': 20,
         },
     },
     standfirst:
-        "Twelve companies that make multi-step or niche molecules for other manufacturers: agrochemical, drug and polymer makers, tyre and lubricant companies, feed and food firms, and battery makers. This is one of five groups on the Chemicals page; the others cover the fluorine and refrigerant chain, commodity and petrochemical spread businesses, carbon, colour and rubber additives, and formulations, ingredients, gases and industrial services. Four do custom synthesis or make agro, pharma and polymer intermediates: **Aarti Industries**, **Anupam Rasayan**, **Tatva Chintan** and **Excel Industries**. Three make amines, solvents and acetyls: **Alkyl Amines**, **Balaji Amines** and **Laxmi Organic**. Five make niche additives, mineral chemicals and battery materials: **Clean Science**, **Neogen Chemicals**, **Vishnu Chemicals**, **Yasho Industries** and **Camlin Fine**. This edition was built from the last two earnings calls for every company (Alkyl, Balaji and Excel hold calls only twice a year, and Vishnu held none for Q4), the Q1 FY27 presentations, the FY26 annual reports, rating reports from CRISIL, ICRA, CARE and India Ratings, and sector work from Crisil, ICRA, CareEdge and Fitch. The headline: Q1 FY27 was a war windfall. The West Asia conflict doubled ammonia prices and shut rival plants, so amine and acetyl makers raised prices 30–40% and reported record margins that their own managements call temporary; Crisil expects FY27 margins 150–200 basis points lower. Underneath, the group’s real problem is capital: most of these companies built new plants in FY22–FY25 that turn only 0.6–1.5 times their cost into revenue, against 2–4 times for the old ones, so seven of the twelve earned 7% or less on capital in FY26. The annual reports turned up a ₹1,136cr guarantee at Anupam for a company it owns 15% of, an auditor’s emphasis on Neogen’s fire-insurance claim, a depreciation change that turned Laxmi’s standalone pre-tax loss into a profit, ₹46cr paid to promoter-linked transporters at Vishnu, about ₹1,000cr of group-company shares counted as Excel’s ‘cash’, and covenant-waiver language at Camlin. Every chart uses filed results.",
+        "Fourteen companies that make multi-step or niche molecules for other manufacturers: agrochemical, drug and polymer makers, tyre and lubricant companies, feed and food firms, and battery makers. This is one of five groups on the Chemicals page; the others cover the fluorine and refrigerant chain, commodity and petrochemical spread businesses, carbon, colour and rubber additives, and formulations, ingredients, gases and industrial services. Six do custom synthesis or make agro, pharma and polymer intermediates: **Aarti Industries**, **Anupam Rasayan**, **Tatva Chintan** and **Excel Industries**, plus **Aether Industries** and **Jubilant Ingrevia**, which moved here from Pharma CDMO on 21 December 2026. Three make amines, solvents and acetyls: **Alkyl Amines**, **Balaji Amines** and **Laxmi Organic**. Five make niche additives, mineral chemicals and battery materials: **Clean Science**, **Neogen Chemicals**, **Vishnu Chemicals**, **Yasho Industries** and **Camlin Fine**. This edition was built from the last two earnings calls for every company (Alkyl, Balaji and Excel hold calls only twice a year, and Vishnu held none for Q4), the Q1 FY27 presentations, the FY26 annual reports, rating reports from CRISIL, ICRA, CARE and India Ratings, and sector work from Crisil, ICRA, CareEdge and Fitch. The headline: Q1 FY27 was a war windfall. The West Asia conflict doubled ammonia prices and shut rival plants, so amine and acetyl makers raised prices 30–40% and reported record margins that their own managements call temporary; Crisil expects FY27 margins 150–200 basis points lower. Underneath, the group’s real problem is capital: most of these companies built new plants in FY22–FY25 that turn only 0.6–1.5 times their cost into revenue, against 2–4 times for the old ones, so seven of the twelve earned 7% or less on capital in FY26. The annual reports turned up a ₹1,136cr guarantee at Anupam for a company it owns 15% of, an auditor’s emphasis on Neogen’s fire-insurance claim, a depreciation change that turned Laxmi’s standalone pre-tax loss into a profit, ₹46cr paid to promoter-linked transporters at Vishnu, about ₹1,000cr of group-company shares counted as Excel’s ‘cash’, and covenant-waiver language at Camlin. Every chart uses filed results.",
     lastUpdated: '2026-09-27',
     asOfQuarter: 'Q1 FY27',
 
@@ -65,6 +67,8 @@ export const chemicalsCustom: SectorOverview = {
                 'Tatva Chintan': [15, 18, 19, 21, 19],
                 'Camlin Fine': [5, 7, 5, 5, 2],
                 'Excel Industries': [14, 11, 7, 8, 14],
+                'Jubilant Ingrevia': [14, 12, 12, 14, 15],
+                'Aether Industries': [32, 31, 35, 27, 32],
             },
             cellNotes: {
                 "Aarti Industries": "Q1 FY27 includes about ₹50–60cr of forex and inventory gains from buying raw materials before prices spiked; management ‘did not say that the EBITDA run rate can be maintained’.",
@@ -102,6 +106,8 @@ export const chemicalsCustom: SectorOverview = {
                 'Tatva Chintan': [11, 49, 52, 24, 43],
                 'Camlin Fine': [7, 10, 2, -2, 27],
                 'Excel Industries': [17, 0, 19, 13, -5],
+                'Jubilant Ingrevia': [1, 7, -1, 12, 25],
+                'Aether Industries': [43, 41, 45, 27, 27],
             },
             cellNotes: {
                 "Aarti Industries": "Q1 FY27 compares with a weak Q1 FY26; volumes fell 12% from Q4 and Middle East sales dropped from about 15% to 2% of revenue.",
@@ -139,6 +145,8 @@ export const chemicalsCustom: SectorOverview = {
                 'Tatva Chintan': [26, 9, 7, 1, 7],
                 'Camlin Fine': [10, 10, 8, 12, 5],
                 'Excel Industries': [21, 9, 2, 7, 6],
+                'Jubilant Ingrevia': [29, 16, 10, 11, 11],
+                'Aether Industries': [null, 18, 7, 10, 12],
             },
             cellNotes: {
                 "Anupam Rasayan": "FY26 capital includes ₹540cr of goodwill on Jayhawk.",
@@ -174,6 +182,8 @@ export const chemicalsCustom: SectorOverview = {
                 'Tatva Chintan': [283, 283, 291, 271, 310],
                 'Camlin Fine': [143, 192, 174, 127, 78],
                 'Excel Industries': [52, 67, 23, 64, 74],
+                'Jubilant Ingrevia': [57, 72, 80, 75, 55],
+                'Aether Industries': [227, 348, 429, 367, 341],
             },
             cellNotes: {
                 "Aarti Industries": "Payable days of 137 include ₹246cr of supplier finance (banks paying suppliers on Aarti’s behalf).",
@@ -208,8 +218,11 @@ export const chemicalsCustom: SectorOverview = {
                 'Tatva Chintan': [18, 46, 142, 71, 33, 55],
                 'Camlin Fine': [92, 24, 82, 10, 69, 50],
                 'Excel Industries': [47, 97, 288, 51, 46, 68],
+                'Jubilant Ingrevia': [54, 84, 101, 98, 92, 82],
+                'Aether Industries': [-3, -4, -12, 41, 39, 20],
             },
             cellNotes: {
+                'Aether Industries': 'Borrowings rose from ₹16cr (FY23) to ₹458cr (FY26).',
                 "Neogen Chemicals": "FY25’s 144% came from stretching supplier payments after the fire; FY26 swung to −₹231cr. Management expects consistently positive operating cash only by FY29.",
                 "Yasho Industries": "FY26 includes a ₹51cr advance from a multinational customer for a dedicated plant.",
                 "Laxmi Organic": "FY24’s 219% was a one-off release of working capital.",
@@ -239,6 +252,8 @@ export const chemicalsCustom: SectorOverview = {
                 'Tatva Chintan': [-15.9, -41.3, -7.9, -13.3, -16.4, -19.1],
                 'Camlin Fine': [-4.9, -5.5, 5.4, -1.2, 1.2, -1.1],
                 'Excel Industries': [3.0, 8.4, 4.8, 1.8, -2.4, 3.1],
+                'Jubilant Ingrevia': [4.5, -0.4, -3.3, 3.4, 5.1, 1.9],
+                'Aether Industries': [-9.8, -62.7, -44.1, -24.3, -28.7, -33.0],
             },
             cellNotes: {
                 "Neogen Chemicals": "FY26 reflects the ₹1,795cr battery-materials build; ₹1,298cr had been spent by June 2026.",
@@ -270,6 +285,8 @@ export const chemicalsCustom: SectorOverview = {
                 'Tatva Chintan': [-0.5, 2.0, -0.5, 0.6, 1.1],
                 'Camlin Fine': [3.1, 3.3, 3.4, 1.9, 4.6],
                 'Excel Industries': [-2.6, -5.5, -39.8, -9.0, -10.0],
+                'Jubilant Ingrevia': [0.2, 0.6, 1.5, 1.3, 1.1],
+                'Aether Industries': [1.6, -0.5, -2.8, -0.2, 1.2],
             },
             cellNotes: {
                 "Aarti Industries": "Net debt ₹4,313cr at March 2026 by CRISIL's count (₹4,226cr on Screener); CRISIL moved its outlook to Negative (September 2026) and would downgrade if gross debt stays above 3.6 times operating profit.",
@@ -304,6 +321,8 @@ export const chemicalsCustom: SectorOverview = {
                 'Tatva Chintan': [20.5, 47.9, 32.7, 19.8, 22.5, 28.5],
                 'Camlin Fine': [15.2, 8.6, 4.2, 2.6, 3.6, 6.6],
                 'Excel Industries': [6.3, 3.0, 3.9, 4.5, 7.2, 5.1],
+                'Jubilant Ingrevia': [4.6, 10.1, 13.7, 8.8, 6.8, 8.7],
+                'Aether Industries': [9.0, 61.6, 41.5, 36.1, 40.9, 38.6],
             },
             cellNotes: {
                 "Aarti Industries": "Mostly the ~₹1,800cr Zone IV complex at Jhagadia; FY27 capex guided at ₹700–800cr, then ₹200–250cr a year.",
@@ -338,6 +357,8 @@ export const chemicalsCustom: SectorOverview = {
                 'Tatva Chintan': [2.7, 2.2, 0.9, 0.7, 0.8],
                 'Camlin Fine': [2.3, 2.0, 1.8, 2.3, 1.9],
                 'Excel Industries': [2.8, 2.5, 1.9, 2.1, 2.3],
+                'Jubilant Ingrevia': [2.8, 2.6, 1.6, 1.6, 1.4],
+                'Aether Industries': [2.3, 1.0, 0.7, 0.8, 0.8],
             },
             cellNotes: {
                 "Anupam Rasayan": "FY26 fixed assets include ₹540cr of Jayhawk goodwill; management says the standalone plants could support about ₹3,500cr of revenue against ₹1,676cr today.",
@@ -785,6 +806,18 @@ export const chemicalsCustom: SectorOverview = {
             what: "Makes food and feed antioxidants (TBHQ, BHA and 200+ custom blends) and vanillin, with plants in India, Mexico, Brazil, France and Belgium; its Italian arm is in liquidation.",
             view: "**Loss-making, and the balance sheet cannot carry idle plants.** The blends business grows, but the diphenol plant has been shut since May, vanillin runs below 30%, the Q1 margin was 1.8% against May’s 12–14% promise (since cut to 10–12%), interest takes nearly all operating profit, and it is rated BBB- with covenant-waiver language and an equity raise under consideration. It has no meaningful P/E, so no growth estimate. **4 Nov 2026:** the board approved a rights issue of up to ₹250cr (about 14% of its market value); price and ratio to come.",
             watch: 'Double-digit margins in Q3 as promised; how new capital is raised and at what dilution; the diphenol plant decision.',
+        },
+        {
+            company: 'Jubilant Ingrevia', rank: 13, stance: 'CYCLICAL', segment: CSM,
+            what: "A chemicals company: world-leading pyridines, vitamin B3 and nutrition, and acetyls, with a growing contract business including a $300m five-year agrochemical contract.",
+            view: "**A fairly priced cycle with a contract book attached.** Q1 EBITDA rose 37% and it guides ₹750–800cr for the year, with net debt down to about one year's EBITDA. But most of the gain came from acetyl prices, its anchor contract customer paused volumes, and contingent liabilities rose to ₹454cr. Q2 FY27 profit rose 61% to ₹111cr on revenue up 24%, but it is also paying ₹189.2cr for 40% of ZettaOne Technologies, an electronics contract maker far from its chemistry. The price needs about {need:Jubilant Ingrevia|18–19}% a year against my ~14%. 1 Nov 2026: the price now reads {label:Jubilant Ingrevia|fits}, but it stays wait: the anchor contract customer has not restored volumes and the ZettaOne stake takes it into electronics; the Q2 call will be read when filed. **4 Nov 2026 (after the Q2 call):** EBITDA rose 51% to ₹221cr (company), with the specialty arm at a 25% margin and nutrition up 50%, and management now expects the upper end of its ₹750–800cr EBITDA guide, before any lift from European acetyl plant closures early next year. But the big contract's future volumes are still being negotiated (‘hopefully within next few weeks’), and it is paying ₹189cr for 40% of ZettaOne, expected to grow 60–70% this year. The Gajraula plant is on track for year-end.",
+            watch: 'The big contract customer’s decision on future volumes (promised within weeks); a successor to CFO Varun Gupta, who leaves on 30 Nov 2026; acetyl prices after the war spike and the European closures; the Gajraula plant starting by December 2026.',
+        },
+        {
+            company: 'Aether Industries', rank: 14, stance: 'SCALEUP', segment: CSM,
+            what: "Specialty chemicals made under contract and exclusive supply (Baker Hughes, Milliken, Saudi Aramco), building a large new site at Panoli and entering semiconductor materials.",
+            view: "**Real growth, poor cash, rich price.** Contract revenue doubled in FY26 and grew about 75% in Q1, the margin held at 31.5%, and Crisil rated it AA-. But the cash cycle is 341 days, free cash flow has been negative for five years, borrowings are ₹521cr, and one customer is 19% of revenue. The price needs about {need:Aether Industries|32}% a year against my ~20%.",
+            watch: 'Operating cash above 60% of operating profit; revenue from the first Panoli blocks; exports back toward half of sales.',
         },
     ],
 

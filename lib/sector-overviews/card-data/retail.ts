@@ -2355,7 +2355,115 @@ export const retailCharts: Record<string, ProfileCharts> = {
             ],
             "note": "Consolidated, Screener. FY26 free cash includes plant spending."
         }
-    }
+    },
+    "Zota Health Care": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 40
+                },
+                {
+                    "label": "Power and factory costs",
+                    "share": 2
+                },
+                {
+                    "label": "Staff",
+                    "share": 33
+                },
+                {
+                    "label": "Other costs",
+                    "share": 21
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 3
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                15.0,
+                7.0,
+                8.0,
+                -6.0,
+                19.0
+            ],
+            "ocf": [
+                13.0,
+                -2.0,
+                -6.0,
+                -50.0,
+                -82.0
+            ],
+            "fcf": [
+                10.0,
+                -14.0,
+                -23.0,
+                -96.0,
+                -208.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "Loss-making"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "1575.3x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹90cr net cash",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "-295%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "4%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                102,
+                50
+            ],
+            "inventoryDays": [
+                121,
+                324
+            ],
+            "payableDays": [
+                78,
+                176
+            ],
+            "cycleDays": [
+                145,
+                198
+            ],
+            "absorbed5y": -145,
+            "receivables5y": -90,
+            "inventory5y": -165,
+            "payables5y": 136
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
@@ -2499,5 +2607,12 @@ export const retailValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 79,
         "mcapAtWriting": 1066,
         "peAtWriting": 16.6
-    }
+    },
+    "Zota Health Care": {
+        "lossMaking": true,
+        "netDebt": -90,
+        "ttmEbitda": 3.0,
+        "mcapAtWriting": 4816.0,
+        "peAtWriting": null
+    },
 };

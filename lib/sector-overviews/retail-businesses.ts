@@ -990,6 +990,33 @@ const profiles: BusinessProfile[] = [
         ],
         charts: retailCharts["Safe Enterprises Retail Fixtures"],
     },
+    {
+        company: 'Zota Health Care',
+        inShort: ["**Runs Davaindia, a fast-growing chain of about 2,825 generic-medicine pharmacies** selling its own low-priced unbranded medicines, mostly from company-owned stores.", "**Good:** revenue up 68% in Q1 FY27, a gross margin near 62% and older stores earning about 20% store-level profit. **Bad:** it is loss-making, with a net loss of about ₹104cr over the last four quarters and a cash loss of about ₹30cr in Q1 FY27, while it spends ₹40–45cr on marketing and opens 600–650 stores this year.", "**Verdict:** The store model may work, but losses are widening and governance is weak: directors are paid a share of turnover, and the proxy adviser IiAS opposed four resolutions."],
+        tagline: "An Indian pharmacy retailer (Davaindia) selling its own private-label generic medicines, plus an older generic-drug business and new brands such as Ugo Generics.",
+        revenue: '₹538cr (FY26, consolidated)',
+        products: [
+            { name: 'Company-owned stores (COCO)', text: "1,855 Davaindia stores run by the company; 201 of the 264 stores opened in Q1 FY27. Stores opened in 2021–24 sell about ₹4.1 lakh a month each." },
+            { name: 'Franchise stores (FOFO)', text: "970 Davaindia stores run by franchisees who buy their stock from Zota." },
+            { name: 'Private-label generics', text: "Its own generic medicines for long-term conditions such as heart disease and diabetes, stomach problems, children's and women's health, priced well below branded drugs." },
+            { name: 'New ventures', text: "UGO Generic and SKIA (held through Curexis Ventures), both at pilot stage with about ₹2cr invested in each in Q1 FY27, plus KMHP Ventures (marketing) and 87.78% of Everyday Herbal (OTC products and cosmetics)." },
+        ],
+        revenueText: "Its presentation splits Q1 FY27 revenue into **Davaindia ₹143cr (83%)**, the older domestic generics business ₹18cr (10%), exports ₹6cr (3%) and Everyday Herbal ₹6.5cr (4%); the non-Davaindia businesses shrank on the year. Q1 FY27 revenue was **₹174cr, up 68%**, from **60 lakh customer visits** (35 lakh a year earlier) and store sales (GMV) of ₹164cr. It opened 264 stores and closed 18 in the quarter.",
+        mixes: [
+            { caption: 'Revenue by business, Q1 FY27 (company presentation)', parts: [{ label: 'Davaindia', share: 83 }, { label: 'Domestic generics', share: 10 }, { label: 'Exports', share: 3 }, { label: 'Everyday Herbal', share: 4 }] },
+        ],
+        customers: ["**Cash-paying patients** looking for cheaper medicines, mainly for long-term conditions.", "**Franchisees** who run 970 Davaindia stores and buy stock from Zota."],
+        difficulty: { level: 'Medium', text: "Opening pharmacies is easy; the hard parts are persuading Indians used to branded medicines to trust unbranded generics, and running thousands of stores, staff and stock profitably." },
+        moat: "Owning both the brand and the supply chain lets it keep about 62% gross margin, far above an ordinary chemist, and its store network is now large. The weakness is that the brand still needs heavy advertising, and government Jan Aushadhi stores also sell cheap generics.",
+        salesDrivers: ["**Store openings**: 600–650 planned in FY27, slower in Q2 and faster in Q3–Q4; about 1,000 stores are still immature.", "**Store maturity**: a store breaks even at about ₹2.5 lakh a month after 12–18 months and adds about ₹1 lakh a month each year; the 803 stores opened in FY26 average ₹1.6 lakh and are still loss-making.", "**Marketing**: ₹15–17cr in Q1 FY27 on campaigns with MS Dhoni, Suniel Shetty and Akshay Kumar and local health camps, against ₹18cr for all of FY26; the FY27 budget is ₹40–45cr.", "**Shift from branded to generic medicines**: India has 8–9 lakh pharmacies and only about 14,000–15,000 organised ones, leaving plenty of room."],
+        inputs: "**Generic medicines sold under its own label, and their packaging**, plus store rent (about ₹18.5cr a quarter) and staff. Materials were 40% of sales in FY26 and staff 33%.",
+        costEffect: "**Partly passed on, with a lag.** War-driven packaging and input costs cut gross margin by 1.5 points in Q1 FY27; the company plans MRP increases to recover it over two to three quarters. **Rule of thumb:** a 10% rise in material costs not passed on would cut the margin by about 4 points (4% to 0%). **What happened:** gross margin rose from 56% to 62% in a year, but the operating margin has stayed between about −8% and 5% because new stores, staff, rent and advertising eat the gross profit. Q1 FY27 was −7%.",
+        competitors: [{ name: 'Jan Aushadhi stores', note: 'Government-backed generic pharmacies: 20,149 at 30 June 2026 (government figures), targeted to reach 25,000 by March 2027, at 50–80% below branded prices.' }, { name: 'MedPlus and other organised chains', note: 'Expanding quickly in the same towns.' }, { name: 'Neighbourhood chemists', note: 'About 8–9 lakh pharmacies, mostly selling branded medicines.' }],
+        position: "**By its own description, India's largest organised private-label pharmacy platform**, with 2,825 stores, still small against the country's 8–9 lakh chemists.",
+        money: "Screener shows **₹90cr of net cash** at March 2026, after large share sales in FY26 (reserves rose from ₹195cr to ₹659cr despite losses). The business still burns cash: about ₹30cr of cash loss in Q1 FY27 before spending on new stores; management says cash breakeven will come in Q4 FY27 or Q1 FY28. It bought Globo Tech IT Consultancy to bring IT in-house. The ₹350cr raised from institutions in December 2025 was still unspent at March 2026. Each promoter executive director is paid 0.1% of turnover and the chairman 0.30%, and the proxy adviser IiAS recommended voting against four resolutions at the 28 September 2026 AGM, including the MD's reappointment and directors' pay. Promoters hold **49%**, down from 66% in September 2023.",
+        watch: ["Cash loss ending by Q4 FY27 or Q1 FY28, as promised.", "Marketing staying within ₹40–45cr for FY27.", "Sales per store in the 803 stores opened in FY26."],
+        charts: retailCharts['Zota Health Care'],
+    },
 ];
 
 export const retailBusinesses = { intro, profiles };

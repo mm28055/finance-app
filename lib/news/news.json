@@ -646,7 +646,7 @@
     {
       "id": "2026-12-16|Syngene International|move",
       "company": "Syngene International",
-      "sector": "Healthcare",
+      "sector": "Pharma CDMO",
       "date": "2026-12-16",
       "kind": "move",
       "pct": -8.1,
@@ -5053,7 +5053,7 @@
     {
       "id": "2026-11-18|Q-Line Biotech|move",
       "company": "Q-Line Biotech",
-      "sector": "Pharma Others",
+      "sector": "Healthcare",
       "date": "2026-11-18",
       "kind": "move",
       "pct": -8.3,
@@ -5638,7 +5638,7 @@
     {
       "id": "2026-11-16|Q-Line Biotech|move",
       "company": "Q-Line Biotech",
-      "sector": "Pharma Others",
+      "sector": "Healthcare",
       "date": "2026-11-16",
       "kind": "move",
       "pct": -10,
@@ -6021,7 +6021,7 @@
     {
       "id": "2026-11-13|Q-Line Biotech|move",
       "company": "Q-Line Biotech",
-      "sector": "Pharma Others",
+      "sector": "Healthcare",
       "date": "2026-11-13",
       "kind": "move",
       "pct": -11.8,
@@ -9296,7 +9296,7 @@
     {
       "id": "2026-11-02|Zota Health Care|move",
       "company": "Zota Health Care",
-      "sector": "Pharma Others",
+      "sector": "Retail",
       "date": "2026-11-02",
       "kind": "move",
       "pct": -8.4,
@@ -9963,7 +9963,7 @@
     {
       "id": "2026-10-29|Senores Pharmaceutic|move",
       "company": "Senores Pharmaceutic",
-      "sector": "Pharma CDMO",
+      "sector": "Pharma",
       "date": "2026-10-29",
       "kind": "move",
       "pct": -7.9,
@@ -10179,7 +10179,7 @@
     {
       "id": "2026-10-28|Jubilant Ingrevia|holder",
       "company": "Jubilant Ingrevia",
-      "sector": "Pharma CDMO",
+      "sector": "Chemicals",
       "date": "2026-10-28",
       "kind": "holder",
       "tone": "good",
@@ -10346,7 +10346,7 @@
     {
       "id": "2026-10-28|Syngene International|move",
       "company": "Syngene International",
-      "sector": "Healthcare",
+      "sector": "Pharma CDMO",
       "date": "2026-10-28",
       "kind": "move",
       "pct": 12.2,
@@ -10924,7 +10924,7 @@
     {
       "id": "2026-10-27|Zota Health Care|move",
       "company": "Zota Health Care",
-      "sector": "Pharma Others",
+      "sector": "Retail",
       "date": "2026-10-27",
       "kind": "move",
       "pct": 7.1,
@@ -12741,7 +12741,7 @@
     {
       "id": "2026-10-14|Zota Health Care|move",
       "company": "Zota Health Care",
-      "sector": "Pharma Others",
+      "sector": "Retail",
       "date": "2026-10-14",
       "kind": "move",
       "pct": 9.1,
@@ -12934,7 +12934,7 @@
     {
       "id": "2026-10-12|Aether Industries|holder",
       "company": "Aether Industries",
-      "sector": "Pharma CDMO",
+      "sector": "Chemicals",
       "date": "2026-10-12",
       "kind": "holder",
       "tone": "good",
@@ -13224,7 +13224,7 @@
     {
       "id": "2026-10-12|Syngene International|move",
       "company": "Syngene International",
-      "sector": "Healthcare",
+      "sector": "Pharma CDMO",
       "date": "2026-10-12",
       "kind": "move",
       "pct": 7.1,
@@ -13441,7 +13441,7 @@
     {
       "id": "2026-10-09|Syngene International|policy|export-status-for-cros",
       "company": "Syngene International",
-      "sector": "Healthcare",
+      "sector": "Pharma CDMO",
       "date": "2026-10-09",
       "kind": "policy",
       "tone": "good",
@@ -13718,7 +13718,7 @@
     {
       "id": "2026-10-06|Aether Industries|move",
       "company": "Aether Industries",
-      "sector": "Pharma CDMO",
+      "sector": "Chemicals",
       "date": "2026-10-06",
       "kind": "move",
       "pct": 8.4,
@@ -14836,7 +14836,7 @@
     {
       "id": "2026-09-25|Aether Industries|move",
       "company": "Aether Industries",
-      "sector": "Pharma CDMO",
+      "sector": "Chemicals",
       "date": "2026-09-25",
       "kind": "move",
       "pct": 7.3,

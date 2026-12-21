@@ -7,7 +7,7 @@ const Q = ['Q1 FY26', 'Q2 FY26', 'Q3 FY26', 'Q4 FY26', 'Q1 FY27'];
 const FY = ['FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 
 // Segment labels. The metric grid, the moat table and the company cards are grouped by these.
-const KITS = 'Diagnostic kits';
+const KITS = 'Diagnostic kits and machines';
 const SERV = 'Research and pharma services';
 const DIAL = 'Dialysis clinics';
 
@@ -23,16 +23,16 @@ export const healthcare: SectorOverview = {
         inputs: healthcareValuationInputs,
         // My base-case earnings growth, % a year over three to five years (section 6).
         myGrowth: {
-            'Syngene International': 15,
             'Molbio Diagnostics': 18,
             'Indegene': 15,
             'Nephrocare Health': 22,
             'Vimta Labs': 14,
             '3B Blackbio Diagnostics': 12,
+            'Q-Line Biotech': 15,
         },
     },
     standfirst:
-        "Six healthcare companies that are neither hospitals, drug makers, diagnostic chains nor pharmacies. The six listed diagnostic chains that used to sit here have their own note, Healthcare Diagnostic; GPT Healthcare (ILS Hospitals) is now covered in the Hospitals note and Sastasundar (Health X Platform) in the Retail note. Three sell research and services to drug companies: Syngene (contract research and manufacturing), Vimta (testing) and Indegene (marketing and medical content). Two make diagnostic kits: Molbio (Truenat TB tests, sold mostly to governments) and 3B BlackBio (PCR test kits for labs). One delivers care: NephroPlus (dialysis clinics). This edition was built from both earnings calls for every company (Molbio has held one), the FY26 annual reports (Molbio's prospectus), rating reports, and industry work from Frost & Sullivan, the Health Ministry, the Global Fund and Charles River. The headline: these six do not move together. Dialysis and pharma marketing services are growing fast, contract research is shrinking after one lost product, and the kit makers depend on government tenders and lab validation; most of the shares are priced for more growth than I expect. The annual reports turned up commissions that rose 2.6 times alongside an anti-corruption notice, sales to director-linked firms that more than doubled, and adjusted profits well above filed ones. Every chart uses filed results.",
+        "Six healthcare companies that are neither hospitals, drug makers, diagnostic chains nor pharmacies. The six listed diagnostic chains that used to sit here have their own note, Healthcare Diagnostic; GPT Healthcare (ILS Hospitals) is now covered in the Hospitals note and Sastasundar (Health X Platform) in the Retail note. Two sell research and services to drug companies: Vimta (testing) and Indegene (marketing and medical content). Three make diagnostic kits and machines: Molbio (Truenat TB tests, sold mostly to governments), 3B BlackBio (PCR test kits for labs) and Q-Line (blood-test machines and their reagents, moved here from Pharma Others on 21 December 2026). Syngene moved to the Pharma CDMO note the same day. One delivers care: NephroPlus (dialysis clinics). This edition was built from both earnings calls for every company (Molbio has held one), the FY26 annual reports (Molbio's prospectus), rating reports, and industry work from Frost & Sullivan, the Health Ministry, the Global Fund and Charles River. The headline: these six do not move together. Dialysis and pharma marketing services are growing fast, contract research is shrinking after one lost product, and the kit makers depend on government tenders and lab validation; most of the shares are priced for more growth than I expect. The annual reports turned up commissions that rose 2.6 times alongside an anti-corruption notice, sales to director-linked firms that more than doubled, and adjusted profits well above filed ones. Every chart uses filed results.",
     lastUpdated: '2026-10-01',
     asOfQuarter: 'Q1 FY27',
 
@@ -46,15 +46,15 @@ export const healthcare: SectorOverview = {
             source: 'Filed quarterly results (Screener). Operating profit ÷ revenue. Consolidated except Vimta (standalone).',
             note: "Margins mean different things here. 3B BlackBio's Indian kits earn about 55% before its loss-making Belgian purchase is added, Vimta's testing lab about 35%, and dialysis about 20%. Molbio listed in August 2026, so Screener shows only three of its quarters.",
             values: {
-                'Syngene International': [24, 22, 23, 29, 12],
                 'Molbio Diagnostics': [-16, null, null, 28, 25],
                 'Indegene': [20, 18, 17, 16, 16],
                 'Nephrocare Health': [21, 26, 23, 19, 21],
                 'Vimta Labs': [35, 33, 34, 36, 34],
                 '3B Blackbio Diagnostics': [53, 43, 43, 24, 25],
+                'Q-Line Biotech': [null, null, null, 31, null],
             },
             cellNotes: {
-                'Syngene International': "Q1 FY27 includes a ₹50cr loss on currency hedges; without it the margin would have been about 19%. Revenue fell 16% after Zoetis stopped buying Librela.",
+                'Q-Line Biotech': 'Listed recently; only the latest half-year is filed.',
                 'Molbio Diagnostics': "Listed in August 2026; Screener shows only three quarters. Q1 FY26 was a small ₹100cr quarter because government orders are lumpy.",
                 '3B Blackbio Diagnostics': "Falls from Q2 FY26 as the loss-making Belgian rapid-test maker Coris (bought 29 Aug 2025) is added. The India kit business alone earns about 55–58%.",
                 'Nephrocare Health': "Q4 FY26 includes a one-time ₹10cr bad-debt provision on two old accounts; without it the company says the margin would have been about 25%.",
@@ -69,17 +69,16 @@ export const healthcare: SectorOverview = {
             source: 'Filed quarterly revenue, each quarter against the same quarter a year earlier. Consolidated except Vimta (standalone).',
             note: "Research services split: Indegene grew with an acquisition while Syngene shrank after losing its largest manufacturing product. NephroPlus grew 24% in Q1 FY27, and Molbio's figures swing with government orders. Blanks are quarters before listing.",
             values: {
-                'Syngene International': [11, 2, -3, 2, -16],
                 'Molbio Diagnostics': [null, null, null, null, 308],
                 'Indegene': [13, 17, 31, 33, 40],
                 'Nephrocare Health': [null, null, 32, 21, 24],
                 'Vimta Labs': [31, 20, 10, 16, 11],
                 '3B Blackbio Diagnostics': [14, 16, 98, 57, 51],
+                'Q-Line Biotech': [null, null, null, -9, null],
             },
             cellNotes: {
                 'Molbio Diagnostics': "Q1 FY27 was about four times Q1 FY26 because government orders are lumpy; earlier quarters are not published. FY26 revenue grew 42%.",
                 'Indegene': "Includes the BioPharm acquisition from October 2025 and currency gains. In US dollars Q1 growth was 26.5%; organic growth is no longer disclosed.",
-                'Syngene International': "Q1 FY27 fell 16% after Zoetis stopped taking Librela (about $50 million of revenue). Guidance is now a single-digit decline for FY27.",
                 '3B Blackbio Diagnostics': "Includes Coris from September 2025. Excluding Coris, Q1 FY27 revenue grew 11.8%.",
                 'Nephrocare Health': "Listed in December 2025; earlier quarterly figures are not on Screener.",
             },
@@ -94,12 +93,12 @@ export const healthcare: SectorOverview = {
             source: 'Filed annual ratios (Screener): return on capital employed. Consolidated except Vimta (standalone).',
             note: "3B BlackBio and Vimta earn about 25% on capital. Syngene has slid to 10% as new plants sit under-used, and Indegene has fallen from 46% to 19% after acquisitions. Several companies hold large cash piles that pull these returns down.",
             values: {
-                'Syngene International': [13, 15, 15, 13, 10],
                 'Molbio Diagnostics': [null, null, null, 21, 18],
                 'Indegene': [46, 33, 29, 25, 19],
                 'Nephrocare Health': [-4, 1, 8, 14, 15],
                 'Vimta Labs': [24, 24, 20, 25, 25],
                 '3B Blackbio Diagnostics': [27, 19, 21, 26, 25],
+                'Q-Line Biotech': [null, null, 16, 25, 22],
             },
             cellNotes: {
                 'Nephrocare Health': "Early years were loss-making; FY26 is diluted by IPO cash. The company's own adjusted pre-tax figure is 21–23%.",
@@ -118,12 +117,12 @@ export const healthcare: SectorOverview = {
             source: 'Filed annual ratios (Screener): debtor days + inventory days − payable days. Consolidated except Vimta (standalone).',
             note: "Syngene's cycle is negative because customers pay advances. Kit makers and testing labs tie up cash for seven to nine months in stock and receivables, and NephroPlus waits three to four months for governments to pay.",
             values: {
-                'Syngene International': [45, 92, 40, -23, -32],
                 'Molbio Diagnostics': [null, null, 423, 278, 261],
                 'Indegene': [97, 102, 91, 97, 102],
                 'Nephrocare Health': [103, 137, 131, 129, 116],
                 'Vimta Labs': [147, 164, 283, 235, 219],
                 '3B Blackbio Diagnostics': [136, 296, 253, 235, 245],
+                'Q-Line Biotech': [null, 82, 228, 183, 251],
             },
             cellNotes: {
                 'Molbio Diagnostics': "285 inventory days in FY26; the company says inventory fell to 230 days by June 2026.",
@@ -141,12 +140,12 @@ export const healthcare: SectorOverview = {
             source: 'Filed cash-flow statements and P&L (Screener). The last column uses all five years. Consolidated except Vimta (standalone).',
             note: "Operating cash is after tax, so 80–90% is healthy, and Syngene, Indegene, Vimta, NephroPlus and 3B BlackBio are at or above that over five years. Molbio has converted only 43% as stock and receivables grew.",
             values: {
-                'Syngene International': [78, 87, 102, 112, 99, 97],
                 'Molbio Diagnostics': [null, null, 4, 110, 16, 43],
                 'Indegene': [103, 33, 101, 81, 105, 86],
                 'Nephrocare Health': [88, 22, 71, 81, 104, 83],
                 'Vimta Labs': [74, 93, 65, 77, 104, 84],
                 '3B Blackbio Diagnostics': [100, 69, 82, 86, 91, 87],
+                'Q-Line Biotech': [null, 74, -63, -1, 16, 7],
             },
             cellNotes: {
                 'Molbio Diagnostics': "FY26 operating cash was ₹50cr against ₹320cr of operating profit.",
@@ -162,12 +161,12 @@ export const healthcare: SectorOverview = {
             source: 'Filed cash-flow statements (Screener): operating cash minus spending on fixed assets, as a share of revenue. Consolidated except Vimta (standalone).',
             note: "Indegene and Syngene turned about 15–17% of FY26 revenue into free cash, and 3B BlackBio more on a small base. NephroPlus has turned positive as its clinics mature. Molbio produced no free cash in FY26.",
             values: {
-                'Syngene International': [4.0, 9.6, 15.2, 10.9, 14.6, 11.3],
                 'Molbio Diagnostics': [null, null, -0.7, 22.7, 0.0, 6.8],
                 'Indegene': [16.3, 4.8, 19.2, 14.5, 17.3, 14.7],
                 'Nephrocare Health': [-20.4, -14.4, -1.4, 4.5, 11.4, 0.4],
                 'Vimta Labs': [7.2, 11.7, -5.5, 4.4, 11.5, 6.3],
                 '3B Blackbio Diagnostics': [42.9, 29.0, 35.8, 43.9, 18.7, 32.5],
+                'Q-Line Biotech': [null, -2.5, -35.9, -18.2, -5.8, -14.8],
             },
             cellNotes: {
                 '3B Blackbio Diagnostics': "High ratios on a small base (FY26 revenue ₹142cr); FY26 free cash was ₹27cr.",
@@ -184,14 +183,15 @@ export const healthcare: SectorOverview = {
             source: 'Filed balance sheets and P&L (Screener): borrowings (including lease liabilities) minus cash and treasury investments, ÷ operating profit. Consolidated except Vimta (standalone).',
             note: "Below zero means more cash than debt. Five of the six hold net cash; Molbio carried a little net debt at March 2026, before its IPO money. NephroPlus moved to net cash after its December 2025 IPO.",
             values: {
-                'Syngene International': [-0.7, -0.7, -0.5, -0.8, -1.2],
                 'Molbio Diagnostics': [null, null, 0.7, 0.1, 0.3],
                 'Indegene': [-2.0, -0.5, -1.0, -2.9, -2.2],
                 'Nephrocare Health': [-1.5, 1.5, 2.1, 0.3, -1.6],
                 'Vimta Labs': [0.1, -0.3, -0.1, -0.2, -0.4],
                 '3B Blackbio Diagnostics': [-3.2, -5.1, -5.4, -4.5, -4.5],
+                'Q-Line Biotech': [null, -0.5, 1.8, 1.6, 1.5],
             },
             cellNotes: {
+                'Q-Line Biotech': 'March 2026, before its May 2026 IPO; ₹76cr of debt was repaid from the proceeds by June.',
                 'Nephrocare Health': "Net cash in FY26 after its December 2025 IPO.",
             },
         },
@@ -205,12 +205,12 @@ export const healthcare: SectorOverview = {
             source: 'Filed cash-flow statements (Screener): spending on fixed assets as a share of revenue. Consolidated except Vimta (standalone).',
             note: "Indegene needs almost no fixed assets (about 1% of revenue). Vimta's new labs, Syngene's plants and NephroPlus's clinics took about 15–21% of revenue over five years.",
             values: {
-                'Syngene International': [18.3, 16.2, 14.6, 21.1, 9.8, 15.9],
                 'Molbio Diagnostics': [null, null, 1.9, 5.4, 3.5, 3.7],
                 'Indegene': [1.5, 0.8, 0.4, 1.1, 1.3, 1.0],
                 'Nephrocare Health': [24.8, 16.9, 14.1, 13.4, 11.9, 14.7],
                 'Vimta Labs': [14.1, 15.9, 26.6, 23.0, 24.6, 21.2],
                 '3B Blackbio Diagnostics': [2.8, 3.3, 0.7, 0.9, 18.0, 6.9],
+                'Q-Line Biotech': [null, 16.2, 24.1, 17.9, 10.5, 16.4],
             },
             cellNotes: {
                 '3B Blackbio Diagnostics': "FY26 includes ₹11.3cr of R&D capital spending (₹4.7cr in FY25).",
@@ -236,8 +236,6 @@ export const healthcare: SectorOverview = {
                 grades: { scale: { grade: 'C', note: 'About 15% of a ₹500–600cr kit market' }, sticky: { grade: 'B', note: 'Labs take a year to validate kits' }, price: { grade: 'B', note: 'India margin about 55%' }, capital: { grade: 'A', note: 'Plant half used' }, cash: { grade: 'C', note: 'Family board; idle cash' } } },
             { company: 'Nephrocare Health', trend: 'widening', trendNote: 'Revenue +24%; 26 clinics added in Q1; Saudi tender pushed out three to four quarters.',
                 grades: { scale: { grade: 'A', note: 'Over half of organised dialysis' }, sticky: { grade: 'B', note: '95%+ hospital renewals' }, price: { grade: 'C', note: 'Prices set by payers' }, capital: { grade: 'C', note: '₹10–11 lakh a bed in India' }, cash: { grade: 'B', note: 'Net cash after IPO; adjusted profit headlined' } } },
-            { company: 'Syngene International', trend: 'narrowing', trendNote: 'Revenue −16%; guide cut within 90 days; CEO, general counsel and an independent director left.',
-                grades: { scale: { grade: 'A', note: 'Largest listed Indian CRDMO' }, sticky: { grade: 'B', note: 'BMS signed to 2035' }, price: { grade: 'C', note: 'Discovery work ‘commoditized’' }, capital: { grade: 'D', note: 'Return on capital 10%' }, cash: { grade: 'B', note: 'Net cash ₹1,541cr (company, June); AA+' } } },
             { company: 'Molbio Diagnostics', trend: 'stable', trendNote: 'New two-year TB rate contract; HPV test validated; top customer 56.5% of product sales.',
                 grades: { scale: { grade: 'A', note: 'About 90% of India’s molecular TB base' }, sticky: { grade: 'A', note: 'Closed kits; WHO-endorsed' }, price: { grade: 'C', note: 'Tender prices' }, capital: { grade: 'C', note: '285 inventory days' }, cash: { grade: 'D', note: 'Commissions 11.6% of revenue; anti-corruption notice' } } },
         ],
@@ -535,16 +533,16 @@ export const healthcare: SectorOverview = {
             watch: 'Filed profit closing the gap with adjusted profit; the Andhra Pradesh PPP renewal; the Saudi tender result.',
         },
         {
-            company: 'Syngene International', rank: 5, stance: 'TURNAROUND', segment: SERV,
-            what: "India's largest listed contract research, development and manufacturing company for drug makers, with about 400 clients and plants in Bengaluru, Hyderabad, Mangaluru and Baltimore; 52.6% owned by Biocon.",
-            view: "**A turnaround with a strong balance sheet.** It holds ₹1,541cr of net cash by its own June count (₹1,116cr on Screener), is rated AA+ and has BMS signed to 2035. But dollar revenue has been flat for three years, Q1 revenue fell 16% after losing Librela, FY27 guidance was cut within 90 days, return on capital is down to 10%, and the CEO, general counsel and an independent director have left; on 27 October 2026 the CFO resigned too (staying until at least the end of Q3) as Q2 revenue fell 9% to ₹833cr. The price needs about {need:Syngene International|24–25}% a year against my ~15% from a depressed base.",
-            watch: 'H2 margin reaching 27–30% (CRISIL’s trigger is 25%); named manufacturing wins at Bayview; no further guidance cuts.',
-        },
-        {
-            company: 'Molbio Diagnostics', rank: 6, stance: 'SCALEUP', segment: KITS,
+            company: 'Molbio Diagnostics', rank: 5, stance: 'SCALEUP', segment: KITS,
             what: "Makes Truenat, a battery-powered PCR machine whose test chips work only on its own machines, with 43 tests for 30 diseases led by TB; about 90% of India's molecular TB machines are Truenat. Listed in August 2026.",
             view: "**A real moat sold to one buyer.** FY26 revenue grew 42%, kits are 74% of product sales, and a new two-year TB rate contract was signed in August. But its top customer is 56.5% of product sales and governments and aid agencies 84.6%, commissions rose to 11.6% of revenue, a subsidiary received an anti-corruption notice, and FY26 operating cash was ₹50cr on ₹320cr of operating profit. The price needs about {need:Molbio Diagnostics|26–27}% a year against my ~18%.",
             watch: 'Commissions falling from 11.6% of revenue; the anti-corruption matter; HPV programme orders and exports above 15% of sales.',
+        },
+        {
+            company: 'Q-Line Biotech', rank: 6, stance: 'SCALEUP', segment: KITS,
+            what: "Makes blood-test analysers and the reagents they use, moving from importing to making; about 65% of sales to government health programmes; SME-listed, reports half-yearly.",
+            view: "**Better margins, doubtful revenue quality.** Gross margin rose from 53% to 61% and profit about doubled in FY26, but about 66% of FY26 sales by the annual report (about 44% by CARE's rating note) go to a partnership with one of its directors as partner, free cash has been negative four years and group guarantees rose. The price needs about {need:Q-Line Biotech|17}% a year against my ~15%. By 28 September the price had fallen about 6% and the price check reads {label:Q-Line Biotech|fits}; the call stays wait until the November half-year results and a smaller related-party share of sales.",
+            watch: 'H1 FY27 revenue of about ₹185–195cr (November); the related-party share of sales and receivables; guarantees actually closing.',
         },
     ],
 

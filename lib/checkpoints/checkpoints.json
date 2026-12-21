@@ -12918,7 +12918,7 @@
   {
    "id": "syngene-international-q2fy27-1",
    "company": "Syngene International",
-   "sector": "Healthcare",
+   "sector": "Pharma CDMO",
    "text": "No further cut to FY27 guidance (single-digit revenue decline)",
    "due": "Q2 FY27",
    "ifMissed": "No change to the view",
@@ -12928,7 +12928,7 @@
   {
    "id": "syngene-international-q4fy27-1",
    "company": "Syngene International",
-   "sector": "Healthcare",
+   "sector": "Pharma CDMO",
    "text": "H2 FY27 margin reaching 27–30% (CRISIL's trigger is 25%)",
    "due": "Q4 FY27",
    "ifMissed": "No change to the view",
@@ -12938,7 +12938,7 @@
   {
    "id": "syngene-international-q2fy27-2",
    "company": "Syngene International",
-   "sector": "Healthcare",
+   "sector": "Pharma CDMO",
    "text": "Named manufacturing wins at the Bayview plant",
    "due": "Q2 FY27",
    "ifMet": "Would change my view for the better",
@@ -17903,7 +17903,7 @@
   {
    "id": "jubilant-ingrevia-q3fy27-1",
    "company": "Jubilant Ingrevia",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "text": "Volumes restored on the paused $300m agrochemical contract by Q3",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -17918,7 +17918,7 @@
   {
    "id": "jubilant-ingrevia-q3fy27-2",
    "company": "Jubilant Ingrevia",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "text": "Gajraula multipurpose plant starting by December 2026",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -17927,7 +17927,7 @@
   {
    "id": "jubilant-ingrevia-q4fy27-1",
    "company": "Jubilant Ingrevia",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "text": "FY27 EBITDA of ₹750–800cr, as guided",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -18066,7 +18066,7 @@
   {
    "id": "senores-pharmaceutic-q4fy27-1",
    "company": "Senores Pharmaceutic",
-   "sector": "Pharma CDMO",
+   "sector": "Pharma",
    "text": "Positive free cash flow in FY27 (−₹203cr in each of the last two years)",
    "due": "Q4 FY27",
    "ifMet": "The cash following the growth is what the wait is for",
@@ -18077,7 +18077,7 @@
   {
    "id": "senores-pharmaceutic-q2fy27-1",
    "company": "Senores Pharmaceutic",
-   "sector": "Pharma CDMO",
+   "sector": "Pharma",
    "text": "Unbilled profit-share balance (₹172cr) falling at the half-year",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -18086,7 +18086,7 @@
   {
    "id": "senores-pharmaceutic-q4fy27-2",
    "company": "Senores Pharmaceutic",
-   "sector": "Pharma CDMO",
+   "sector": "Pharma",
    "text": "FY27 revenue growth within the 30–40% guide",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -18098,7 +18098,7 @@
   {
    "id": "senores-pharmaceutic-q4fy27-3",
    "company": "Senores Pharmaceutic",
-   "sector": "Pharma CDMO",
+   "sector": "Pharma",
    "text": "FY27 operating margin within the 29–31% guide",
    "metric": "fyEbitdaMargin",
    "op": ">=",
@@ -18110,7 +18110,7 @@
   {
    "id": "aether-industries-q2fy27-1",
    "company": "Aether Industries",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "text": "Operating cash above 60% of operating profit",
    "due": "Q2 FY27",
    "ifMet": "View changes for the better",
@@ -18120,7 +18120,7 @@
   {
    "id": "aether-industries-q4fy27-1",
    "company": "Aether Industries",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "text": "FY27 operating margin within the 29–30% guide",
    "metric": "fyEbitdaMargin",
    "op": ">=",
@@ -18132,7 +18132,7 @@
   {
    "id": "aether-industries-q3fy27-1",
    "company": "Aether Industries",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "text": "Revenue from the first Panoli blocks",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -18451,7 +18451,7 @@
   {
    "id": "q-line-biotech-h1fy27-1",
    "company": "Q-Line Biotech",
-   "sector": "Pharma Others",
+   "sector": "Healthcare",
    "text": "H1 FY27 revenue of about ₹185–195cr (results in November)",
    "metric": "revenue",
    "op": ">=",
@@ -18466,7 +18466,7 @@
   {
    "id": "q-line-biotech-h1fy27-2",
    "company": "Q-Line Biotech",
-   "sector": "Pharma Others",
+   "sector": "Healthcare",
    "text": "A smaller related-party share of sales and receivables in the H1 results",
    "due": "H1 FY27",
    "ifMet": "The call can",
@@ -18477,7 +18477,7 @@
   {
    "id": "q-line-biotech-h1fy27-3",
    "company": "Q-Line Biotech",
-   "sector": "Pharma Others",
+   "sector": "Healthcare",
    "text": "Group guarantees actually closing",
    "due": "H1 FY27",
    "ifMissed": "View changes for the worse if guarantees rise again",
@@ -18506,7 +18506,7 @@
   {
    "id": "zota-health-care-q2fy27-1",
    "company": "Zota Health Care",
-   "sector": "Pharma Others",
+   "sector": "Retail",
    "text": "Positive operating profit in Q2, as promised",
    "metric": "ebitda",
    "op": ">=",
@@ -18523,7 +18523,7 @@
   {
    "id": "zota-health-care-q4fy27-1",
    "company": "Zota Health Care",
-   "sector": "Pharma Others",
+   "sector": "Retail",
    "text": "Marketing spend within ₹40–45cr for FY27",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -18532,7 +18532,7 @@
   {
    "id": "zota-health-care-q1fy28-1",
    "company": "Zota Health Care",
-   "sector": "Pharma Others",
+   "sector": "Retail",
    "text": "Cash breakeven by Q4 FY27–Q1 FY28 without a new share issue",
    "due": "Q1 FY28",
    "createdOn": "2026-09-29",
@@ -19459,7 +19459,7 @@
   {
    "id": "orchid-pharma-q2fy27-1",
    "company": "Orchid Pharma",
-   "sector": "Pharma",
+   "sector": "Pharma API",
    "text": "No further credit rating cut",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -19468,7 +19468,7 @@
   {
    "id": "orchid-pharma-q2fy27-2",
    "company": "Orchid Pharma",
-   "sector": "Pharma",
+   "sector": "Pharma API",
    "text": "A US or Japanese licence for Exblifep",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -19477,7 +19477,7 @@
   {
    "id": "orchid-pharma-q4fy27-1",
    "company": "Orchid Pharma",
-   "sector": "Pharma",
+   "sector": "Pharma API",
    "text": "7-ACA commercial production by March 2027",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -30243,7 +30243,7 @@
   {
    "id": "syngene-international-bayview-m1",
    "company": "Syngene International",
-   "sector": "Healthcare",
+   "sector": "Pharma CDMO",
    "text": "Bayview operational",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -32789,7 +32789,7 @@
   {
    "id": "jubilant-ingrevia-gajraula-mpp-m1",
    "company": "Jubilant Ingrevia",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "text": "Gajraula plant commissioned",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -32799,7 +32799,7 @@
   {
    "id": "jubilant-ingrevia-gajraula-mpp-m2",
    "company": "Jubilant Ingrevia",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "text": "Gajraula plant starts production",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -32809,7 +32809,7 @@
   {
    "id": "jubilant-ingrevia-niacinamide-m1",
    "company": "Jubilant Ingrevia",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "text": "Niacinamide plant above 70% of peak volumes",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -32819,7 +32819,7 @@
   {
    "id": "jubilant-ingrevia-bharuch-cdmo-m1",
    "company": "Jubilant Ingrevia",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "text": "Volumes restored on the paused agro contract",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -32829,7 +32829,7 @@
   {
    "id": "aether-industries-rd-site-m1",
    "company": "Aether Industries",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "text": "New R&D site commissioned",
    "due": "Q2 FY28",
    "createdOn": "2026-09-29",
@@ -33091,7 +33091,7 @@
   {
    "id": "q-line-biotech-lucknow-m1",
    "company": "Q-Line Biotech",
-   "sector": "Pharma Others",
+   "sector": "Healthcare",
    "text": "Unit 4 at 25–30% use",
    "due": "H2 FY27",
    "createdOn": "2026-09-29",
@@ -33167,7 +33167,7 @@
   {
    "id": "orchid-pharma-7aca-m1",
    "company": "Orchid Pharma",
-   "sector": "Pharma",
+   "sector": "Pharma API",
    "text": "7-ACA plant commissioned with its first commercial batch",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -33177,7 +33177,7 @@
   {
    "id": "orchid-pharma-7aca-m2",
    "company": "Orchid Pharma",
-   "sector": "Pharma",
+   "sector": "Pharma API",
    "text": "7-ACA plant at full use (hoped for within a year)",
    "due": "Q4 FY28",
    "createdOn": "2026-09-29",
@@ -33187,7 +33187,7 @@
   {
    "id": "orchid-pharma-cefiderocol-m1",
    "company": "Orchid Pharma",
-   "sector": "Pharma",
+   "sector": "Pharma API",
    "text": "Cefiderocol plant ready",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -33197,7 +33197,7 @@
   {
    "id": "orchid-pharma-cefiderocol-m2",
    "company": "Orchid Pharma",
-   "sector": "Pharma",
+   "sector": "Pharma API",
    "text": "Indian approval for cefiderocol",
    "due": "Q2 FY28",
    "createdOn": "2026-09-29",
@@ -40733,7 +40733,7 @@
   {
    "id": "orchid-pharma-cefiderocol-m3",
    "company": "Orchid Pharma",
-   "sector": "Pharma",
+   "sector": "Pharma API",
    "text": "Indian approval for cefiderocol, \"Q3 of next financial year\" (Aug 2026 call), if a clinical trial is waived",
    "due": "Q3 FY28",
    "createdOn": "2026-11-07",

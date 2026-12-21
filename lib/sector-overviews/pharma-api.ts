@@ -36,10 +36,11 @@ export const pharmaApi: SectorOverview = {
             'SMS Pharmaceuticals': 12,
             'Bajaj Healthcare': 12,
             'Solara Active Pharma': null,
+            'Orchid Pharma': null,
         },
     },
     standfirst:
-        "Thirteen companies that make the active ingredient inside somebody else's medicine, or the chemical step just before it. The customer is a drug maker whose approval names its supplier, so the question for each company is how hard it is to replace, and whether its profit turns into cash. Niche makers are written into those approvals and earn 25–40% margins. Custom-intermediate makers earn as much from one or two molecules and swing with them. Volume makers compete on cost against China and this year are earning war prices that are already easing. This version draws on the last two calls, the latest presentation, the FY26 annual report and, where one exists, the rating report for every company; every chart uses filed results and five years of history.",
+        "Fourteen companies that make the active ingredient inside somebody else's medicine, or the chemical step just before it. The customer is a drug maker whose approval names its supplier, so the question for each company is how hard it is to replace, and whether its profit turns into cash. Niche makers are written into those approvals and earn 25–40% margins. Custom-intermediate makers earn as much from one or two molecules and swing with them. Volume makers compete on cost against China and this year are earning war prices that are already easing. This version draws on the last two calls, the latest presentation, the FY26 annual report and, where one exists, the rating report for every company; every chart uses filed results and five years of history. Orchid Pharma (antibiotic ingredients) joined from Pharma on 21 December 2026.",
     lastUpdated: '2026-09-30',
     asOfQuarter: 'Q1 FY27',
 
@@ -66,6 +67,7 @@ export const pharmaApi: SectorOverview = {
                 'SMS Pharmaceuticals': [20, 20, 21, 17, 20],
                 'Bajaj Healthcare': [17, 18, 19, 15, 18],
                 'Solara Active Pharma': [18, 11, 11, 15, 16],
+                'Orchid Pharma': [-2.2, -0.8, 0.8, 8.2, 4.6],
             },
             cellNotes: {
                 'Supriya Lifescience': 'Q1 FY27: a regional water shortage stopped production for 15–20 days (₹30–35cr of sales deferred) and a retrospective solar-power charge cost about ₹8cr.',
@@ -96,6 +98,7 @@ export const pharmaApi: SectorOverview = {
                 'SMS Pharmaceuticals': [20, 23, 21, -4, 6],
                 'Bajaj Healthcare': [13, 11, 31, -1, 11],
                 'Solara Active Pharma': [-12, -10, 16, 42, 20],
+                'Orchid Pharma': [null, null, -4.6, 55.1, 15.6],
             },
             cellNotes: {
                 'Aarti Drugs': 'Q1 FY27: volume +3.5%, price +16–17% (company).',
@@ -127,6 +130,7 @@ export const pharmaApi: SectorOverview = {
                 'SMS Pharmaceuticals': [13, 4, 12, 13, 13],
                 'Bajaj Healthcare': [20, 14, 8, 11, 11],
                 'Solara Active Pharma': [0, 2, -9, 6, 5],
+                'Orchid Pharma': [-2, 5, 9, 9, 2],
             },
             cellNotes: {
                 'Alivus Life Sciences': 'Falling as ₹880cr of cash builds up; the business itself still earns 30%-plus margins.',
@@ -158,6 +162,7 @@ export const pharmaApi: SectorOverview = {
                 'SMS Pharmaceuticals': [270, 230, 192, 237, 260],
                 'Bajaj Healthcare': [148, 228, 217, 248, 256],
                 'Solara Active Pharma': [308, 252, 120, 134, 140],
+                'Orchid Pharma': [117, 170, 113, 142, 124],
             },
             cellNotes: {
                 'Concord Biotech': 'FY26: 485 inventory days as sales fell 12%. Not discussed on the Q1 FY27 call.',
@@ -187,8 +192,10 @@ export const pharmaApi: SectorOverview = {
                 'SMS Pharmaceuticals': [39, 40, 43, 59, 35, 43],
                 'Bajaj Healthcare': [1, -20, 121, 27, 55, 31],
                 'Solara Active Pharma': [null, 116, null, 103, 82, null],
+                'Orchid Pharma': [167, 21, 114, 34, 263, 92],
             },
             cellNotes: {
+                'Orchid Pharma': 'Operating profit is small, so single-year ratios swing wildly; use the five-year figure.',
                 'Shilpa Medicare': 'FY23 is inflated because operating profit collapsed to ₹99cr that year.',
                 'Blue Jet Healthcare': 'FY25: only ₹46cr of operating cash on ₹378cr of profit; recovered to 114% in FY26.',
                 'Solara Active Pharma': 'FY22 operating cash was −₹242cr and FY24 operating profit was negative, so those years and the five-year total are left blank.',
@@ -220,6 +227,7 @@ export const pharmaApi: SectorOverview = {
                 'SMS Pharmaceuticals': [3.5, -1.5, -0.3, -5.2, -8.1, -3.1],
                 'Bajaj Healthcare': [-11.5, -17.9, 13.0, 1.9, 2.4, -3.6],
                 'Solara Active Pharma': [-35.6, 3.1, 5.3, 13.5, 7.3, -1.0],
+                'Orchid Pharma': [13.9, -10.1, 7.4, -7.4, -21.4, -6.3],
             },
         },
         {
@@ -246,6 +254,7 @@ export const pharmaApi: SectorOverview = {
                 'SMS Pharmaceuticals': [1.9, 4.5, 2.1, 1.9, 1.9],
                 'Bajaj Healthcare': [2.1, 3.5, 4.3, 2.6, 2.0],
                 'Solara Active Pharma': [12.2, 7.5, null, 3.8, 3.4],
+                'Orchid Pharma': [4.7, 3.6, -1.2, -0.3, 4.6],
             },
             cellNotes: {
                 'Solara Active Pharma': 'FY24 is blank because operating profit was negative. Net debt fell to ₹479cr by June 2026 after a rights issue (company).',
@@ -274,6 +283,7 @@ export const pharmaApi: SectorOverview = {
                 'SMS Pharmaceuticals': [5.2, 5.7, 7.3, 15.7, 14.8, 10.6],
                 'Bajaj Healthcare': [11.7, 14.5, 6.4, 2.1, 7.1, 8.7],
                 'Solara Active Pharma': [16.5, 7.7, 3.2, 3.1, 3.9, 6.8],
+                'Orchid Pharma': [2.5, 12.8, 7.9, 11.0, 31.6, 15.1],
             },
         },
         {
@@ -299,6 +309,7 @@ export const pharmaApi: SectorOverview = {
                 'SMS Pharmaceuticals': [1.2, 1.3, 1.6, 1.5, 1.7],
                 'Bajaj Healthcare': [2.5, 1.8, 1.9, 2.3, 2.5],
                 'Solara Active Pharma': [0.9, 1.1, 1.0, 1.1, 1.1],
+                'Orchid Pharma': [1.0, 1.2, 1.3, 2.0, 1.8],
             },
         },
     ],
@@ -739,6 +750,12 @@ export const pharmaApi: SectorOverview = {
             what: "Very small Ankleshwar maker of multi-step pharma and specialty-chemical intermediates, trying to become a contract manufacturer for overseas agrochemical, pharma and electronics customers.",
             view: "**Revenue has sat at ₹90–126cr for four years and just fell 42%.** A European distribution agreement ended for non-performance, growth guidance was withdrawn three months after it was given, and the contract work that is meant to replace the plateaued base is undisclosed. The price needs about {need:Shree Ganesh Remed.|27}% a year against my ~8%.",
             watch: 'Two quarters back above ₹30cr of revenue; a named commercial contract supply; Block 7 running.',
+        },
+        {
+            company: 'Orchid Pharma', rank: 14, stance: 'AVOID', segment: VOLUME,
+            what: "Makes cephalosporin antibiotic ingredients, including at one of three US-approved sterile plants in the world, has merged in its promoter's Dhanuka Laboratories, and is building its own 7-ACA (key intermediate) plant.",
+            view: "**A scarce approval on a business earning almost nothing, with a record of slipping.** FY26 operating margin was about 4% as prices fell 15–20%, guidance was withdrawn, the 7-ACA plant is about two years late, CARE cut its rating, and its consolidated accounts are qualified every year. The price rests on projects due in 2027 onward. No growth estimate.",
+            watch: '7-ACA commercial production by March 2027; a US or Japanese licence for Exblifep; no further rating cut.',
         },
     ],
 

@@ -8,8 +8,8 @@ const FY = ['FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 
 // Segment labels. The metric grid, the moat table and the company cards are grouped by these.
 const INGREDIENTS = 'Ingredients for drug and food makers — excipients, enzymes, nutrients';
-const ANIMAL = 'Animal health and diagnostics';
-const CARE = 'Care for patients — Ayurvedic hospitals and generic pharmacies';
+const ANIMAL = 'Animal health';
+const CARE = 'Ayurvedic hospitals and medicines';
 
 export const pharmaOthers: SectorOverview = {
     sector: 'Pharma Others',
@@ -29,14 +29,12 @@ export const pharmaOthers: SectorOverview = {
             'Accent Microcell': 18,
             'Sequent Scientific': 20,
             'Sudeep Pharma': 18,
-            'Q-Line Biotech': 15,
             'Hester Biosciences': 12,
-            'Zota Health Care': null,
             'Sigachi Industries': 10,
         },
     },
     standfirst:
-        "Ten health businesses that are not mainstream drug makers. Five supply ingredients to drug and food makers: Sudeep (mineral excipients and nutrients), Accent Microcell and Sigachi (cellulose tablet binders), Advanced Enzyme (enzymes and probiotics) and Hexagon (vitamin premixes and nutrition foods). Three work in animal health and diagnostics: Sequent (animal medicines and drug ingredients, now renamed Viyash Scientific), Hester (poultry and goat vaccines) and Q-Line (blood-test machines and their reagents). Two serve patients directly: Jeena Sikho runs Ayurvedic hospitals and Zota runs the Davaindia generic pharmacy chain. This note draws on both recent earnings calls, the FY26 annual reports and the rating agencies' reports for every company; every chart uses filed results. **The markets these companies sell into grow 6–10% a year, while most of their share prices assume 15–30%.**",
+        "Eight health businesses that are not mainstream drug makers. Five supply ingredients to drug and food makers: Sudeep (mineral excipients and nutrients), Accent Microcell and Sigachi (cellulose tablet binders), Advanced Enzyme (enzymes and probiotics) and Hexagon (vitamin premixes and nutrition foods). Two work in animal health: Sequent (animal medicines and drug ingredients, now renamed Viyash Scientific) and Hester (poultry and goat vaccines). One serves patients directly: Jeena Sikho runs Ayurvedic hospitals. Zota Health Care moved to Retail and Q-Line Biotech to Healthcare on 21 December 2026. This note draws on both recent earnings calls, the FY26 annual reports and the rating agencies' reports for every company; every chart uses filed results. **The markets these companies sell into grow 6–10% a year, while most of their share prices assume 15–30%.**",
     lastUpdated: '2026-09-23',
     asOfQuarter: 'Q1 FY27',
 
@@ -57,14 +55,11 @@ export const pharmaOthers: SectorOverview = {
                 'Accent Microcell': [null, 17, null, 16, null],
                 'Sequent Scientific': [15, 20, 21, 20, 19],
                 'Sudeep Pharma': [35, 34, 35, 35, 35],
-                'Q-Line Biotech': [null, null, null, 31, null],
                 'Hester Biosciences': [27, 17, 23, 34, 30],
-                'Zota Health Care': [4, 5, 0, 6, -7],
                 'Sigachi Industries': [19, 7, 5, 13, 14],
             },
             cellNotes: {
                 'Hexagon Nutrition': 'Q2 FY26 not filed.',
-                'Q-Line Biotech': 'Listed recently; only the latest half-year is filed.',
             },
         },
         {
@@ -82,9 +77,7 @@ export const pharmaOthers: SectorOverview = {
                 'Accent Microcell': [null, 10, null, 51, null],
                 'Sequent Scientific': [103, 130, 11, 129, 19],
                 'Sudeep Pharma': [null, 9, 48, 15, 26],
-                'Q-Line Biotech': [null, null, null, -9, null],
                 'Hester Biosciences': [2, -15, 22, 22, -8],
-                'Zota Health Care': [86, 93, 99, 68, 67],
                 'Sigachi Industries': [34, -12, -16, -5, -5],
             },
             cellNotes: {
@@ -108,9 +101,7 @@ export const pharmaOthers: SectorOverview = {
                 'Accent Microcell': [19, 27, 31, 24, 25],
                 'Sequent Scientific': [6, -3, 0, 8, 13],
                 'Sudeep Pharma': [36, 33, 49, 36, 28],
-                'Q-Line Biotech': [null, null, 16, 25, 22],
                 'Hester Biosciences': [14, 9, 9, 10, 15],
-                'Zota Health Care': [15, -2, -7, -17, -8],
                 'Sigachi Industries': [28, 20, 17, 16, 6],
             },
         },
@@ -130,9 +121,7 @@ export const pharmaOthers: SectorOverview = {
                 'Accent Microcell': [68, 79, 114, 124, 117],
                 'Sequent Scientific': [126, 132, 135, 146, 160],
                 'Sudeep Pharma': [142, 145, 150, 298, 372],
-                'Q-Line Biotech': [null, 82, 228, 183, 251],
                 'Hester Biosciences': [409, 367, 284, 255, 318],
-                'Zota Health Care': [145, 140, 131, 217, 198],
                 'Sigachi Industries': [149, 165, 180, 234, 193],
             },
         },
@@ -151,13 +140,10 @@ export const pharmaOthers: SectorOverview = {
                 'Accent Microcell': [115, 42, 28, 60, 33, 46],
                 'Sequent Scientific': [28, 142, 51, 89, 49, 61],
                 'Sudeep Pharma': [-4, 53, 36, 26, 31, 30],
-                'Q-Line Biotech': [null, 74, -63, -1, 16, 7],
                 'Hester Biosciences': [15, 47, 89, 105, 74, 67],
-                'Zota Health Care': [87, -29, -75, null, null, null],
                 'Sigachi Industries': [11, 49, 17, 27, -80, 9],
             },
             cellNotes: {
-                'Zota Health Care': 'Operating cash has been negative for four years as it opened stores; FY25 operating profit was negative and FY26’s tiny.',
             },
         },
         {
@@ -176,9 +162,7 @@ export const pharmaOthers: SectorOverview = {
                 'Accent Microcell': [6.6, 2.0, -0.8, -4.5, -19.8, -5.6],
                 'Sequent Scientific': [-0.1, -4.9, 0.0, 7.9, 5.5, 3.3],
                 'Sudeep Pharma': [-22.4, 0.2, 3.1, -3.0, -7.5, -5.3],
-                'Q-Line Biotech': [null, -2.5, -35.9, -18.2, -5.8, -14.8],
                 'Hester Biosciences': [-36.9, -20.2, 7.7, 14.3, 13.9, -1.8],
-                'Zota Health Care': [7.6, -10.1, -12.8, -32.9, -38.7, -25.9],
                 'Sigachi Industries': [-7.2, -23.8, -18.0, -3.3, -18.4, -13.9],
             },
         },
@@ -199,14 +183,11 @@ export const pharmaOthers: SectorOverview = {
                 'Accent Microcell': [1.6, 1.1, -1.5, -1.2, -0.3],
                 'Sequent Scientific': [2.8, 33.5, 6.9, 1.3, 0.3],
                 'Sudeep Pharma': [0.9, 0.8, 0.3, 0.5, 0.2],
-                'Q-Line Biotech': [null, -0.5, 1.8, 1.6, 1.5],
                 'Hester Biosciences': [3.4, 5.1, 4.2, 3.3, 2.2],
-                'Zota Health Care': [-1.3, 5.1, 11.1, null, -4.7],
                 'Sigachi Industries': [-0.6, 0.6, 1.2, 0.7, 2.5],
             },
             cellNotes: {
                 'Sequent Scientific': 'FY23 operating profit was almost nil, so the ratio spiked.',
-                'Q-Line Biotech': 'March 2026, before its May 2026 IPO; ₹76cr of debt was repaid from the proceeds by June.',
                 'Hester Biosciences': 'Includes the Gates Foundation loan to Hester Africa, cut from $12m to $5m (and made interest-free) in Q1 FY27.',
             },
         },
@@ -226,9 +207,7 @@ export const pharmaOthers: SectorOverview = {
                 'Accent Microcell': [2.4, 2.0, 5.3, 14.0, 25.2, 11.9],
                 'Sequent Scientific': [2.3, 6.1, 2.3, 3.6, 3.9, 3.7],
                 'Sudeep Pharma': [21.6, 11.0, 11.3, 12.7, 18.4, 14.9],
-                'Q-Line Biotech': [null, 16.2, 24.1, 17.9, 10.5, 16.4],
                 'Hester Biosciences': [40.7, 29.2, 8.0, 6.6, 5.4, 16.3],
-                'Zota Health Care': [2.3, 8.6, 9.4, 15.8, 23.4, 15.9],
                 'Sigachi Industries': [9.6, 33.4, 21.3, 8.8, 9.4, 15.5],
             },
         },
@@ -248,9 +227,7 @@ export const pharmaOthers: SectorOverview = {
                 'Accent Microcell': [5.5, 6.4, 8.5, 5.5, 6.6],
                 'Sequent Scientific': [2.5, 2.3, 2.3, 1.4, 1.6],
                 'Sudeep Pharma': [2.5, 2.7, 2.5, 2.7, 1.9],
-                'Q-Line Biotech': [null, 8.0, 3.4, 3.4, 2.4],
                 'Hester Biosciences': [1.0, 1.0, 1.3, 1.3, 0.8],
-                'Zota Health Care': [4.5, 2.2, 1.7, 1.6, 1.5],
                 'Sigachi Industries': [4.7, 2.5, 1.6, 1.3, 1.5],
             },
         },
@@ -277,12 +254,8 @@ export const pharmaOthers: SectorOverview = {
                 grades: { approval: { grade: 'A', note: 'Regulated animal-health and human APIs' }, tech: { grade: 'B', note: 'Chemistry across many molecules' }, reach: { grade: 'B', note: 'Global animal-health customers' }, pass: { grade: 'B', note: 'Margin 19–21%' }, cash: { grade: 'B', note: 'Net debt ₹86cr; share options cost ₹40cr' } } },
             { company: 'Sudeep Pharma', trend: 'widening', trendNote: 'Passed on a 50% rise in phosphoric acid; battery-material plant due April 2027.',
                 grades: { approval: { grade: 'A', note: 'Mineral excipients built into formulations' }, tech: { grade: 'B', note: 'Specialist mineral chemistry' }, reach: { grade: 'B', note: 'Global pharma and food buyers' }, pass: { grade: 'A', note: 'Margins steady near 35%' }, cash: { grade: 'C', note: 'Cash conversion 30%; stock doubled' } } },
-            { company: 'Q-Line Biotech', trend: 'stable', trendNote: 'Guides 30–35% growth; only 400–500 of 1,550 machines order its reagents.',
-                grades: { approval: { grade: 'B', note: 'Diagnostics approvals' }, tech: { grade: 'C', note: 'Moving from importing to making' }, reach: { grade: 'C', note: '65% government sales' }, pass: { grade: 'B', note: 'Margin about 30%' }, cash: { grade: 'D', note: 'Cash conversion 7%; related-party distributor' } } },
             { company: 'Hester Biosciences', trend: 'stable', trendNote: 'Poultry vaccines up 48%; no guidance; Q1 profit lifted by a forgiven loan.',
                 grades: { approval: { grade: 'A', note: 'Vaccine licences' }, tech: { grade: 'A', note: 'Vaccine manufacturing' }, reach: { grade: 'B', note: 'India and Africa' }, pass: { grade: 'B', note: 'Standalone gross margin 78%' }, cash: { grade: 'B', note: 'Borrowings falling' } } },
-            { company: 'Zota Health Care', trend: 'stable', trendNote: '2,825 Davaindia stores and 600–650 more this year; still losing money.',
-                grades: { approval: { grade: 'D', note: 'Customers can buy anywhere' }, tech: { grade: 'C', note: 'Own-label generics' }, reach: { grade: 'A', note: 'Largest private generic pharmacy chain' }, pass: { grade: 'B', note: 'Gross margin about 62%' }, cash: { grade: 'D', note: 'Net loss about ₹104cr in a year' } } },
             { company: 'Sigachi Industries', trend: 'narrowing', trendNote: 'Capacity lost in the plant disaster; new plant slipped to Q2 FY28.',
                 grades: { approval: { grade: 'A', note: 'Excipients filed in customers’ drugs' }, tech: { grade: 'B', note: 'Cellulose binders' }, reach: { grade: 'B', note: 'Largely exported' }, pass: { grade: 'C', note: 'Margins 5–19%' }, cash: { grade: 'D', note: 'Fatal accident; promoter stake down to 37%' } } },
         ],
@@ -647,25 +620,13 @@ export const pharmaOthers: SectorOverview = {
             watch: 'A binding battery contract with price terms, now promised in Q4; the Poicha unit passing the pollution board’s checks over the three months after it lifted its 19 Nov closure order on 5 Dec 2026; margin holding near 37%; working capital falling from 214 days.',
         },
         {
-            company: 'Q-Line Biotech', rank: 7, stance: 'SCALEUP', segment: ANIMAL,
-            what: "Makes blood-test analysers and the reagents they use, moving from importing to making; about 65% of sales to government health programmes; SME-listed, reports half-yearly.",
-            view: "**Better margins, doubtful revenue quality.** Gross margin rose from 53% to 61% and profit about doubled in FY26, but about 66% of FY26 sales by the annual report (about 44% by CARE's rating note) go to a partnership with one of its directors as partner, free cash has been negative four years and group guarantees rose. The price needs about {need:Q-Line Biotech|17}% a year against my ~15%. By 28 September the price had fallen about 6% and the price check reads {label:Q-Line Biotech|fits}; the call stays wait until the November half-year results and a smaller related-party share of sales.",
-            watch: 'H1 FY27 revenue of about ₹185–195cr (November); the related-party share of sales and receivables; guarantees actually closing.',
-        },
-        {
-            company: 'Hester Biosciences', rank: 8, stance: 'CYCLICAL', segment: ANIMAL,
+            company: 'Hester Biosciences', rank: 7, stance: 'CYCLICAL', segment: ANIMAL,
             what: "India's second-largest poultry vaccine maker and the largest global supplier of PPR vaccine, with animal-health products and plants in Nepal and Tanzania.",
             view: "**Good poultry franchise, stalled government business, flattered profit.** Poultry +48% and India gross margin up to 78%, and CARE upgraded it after the Gates Foundation cut its African loan. But Q1 profit of ₹97cr includes an ₹85cr one-off, consolidated revenue fell 8% and management gives no guidance. The price needs about {need:Hester Biosciences|20}% a year against my ~12%, and the live P/E is flattered by the ₹85cr one-off gain.",
             watch: 'PPR and goat pox tenders being placed; profit without one-offs; receivables and the Africa unit.',
         },
         {
-            company: 'Zota Health Care', rank: 9, stance: 'TURNAROUND', segment: CARE,
-            what: "Runs Davaindia, India's largest private chain of generic pharmacies selling its own low-priced medicines (2,825 stores, 1,855 company-run).",
-            view: "**Pass: a store model that may work, run with weak governance.** Revenue +68% and older stores earn well, but the net loss has widened to ₹104cr over four quarters, Q1's ₹44cr was the worst yet, and marketing broke its own promise within a quarter. Promoter directors are paid a share of turnover, not profit, their pay more than doubled in a loss-making year, and IiAS opposed four resolutions. No earnings to value. 8 Nov 2026: Q2 FY27 operating profit turned positive at about ₹3cr (1.5% margin) on revenue up 55%, as promised, but the quarter still lost about ₹27cr before tax; one thin quarter does not fix the governance, so it stays pass.",
-            watch: 'The AGM vote on pay and related-party resolutions; operating profit staying positive after Q2’s ₹3cr; cash breakeven by Q4 FY27–Q1 FY28 without a new share issue.',
-        },
-        {
-            company: 'Sigachi Industries', rank: 10, stance: 'TURNAROUND', segment: INGREDIENTS,
+            company: 'Sigachi Industries', rank: 8, stance: 'TURNAROUND', segment: INGREDIENTS,
             what: "Makes microcrystalline cellulose excipients, mostly exported, plus some drug ingredients and plant-maintenance services; recovering from the fatal 2025 explosion at its Hyderabad plant.",
             view: "**A damaged business with a funding gap.** Margin back to 13.6% on better prices, but revenue fell 5% in Q1, new capacity slipped to FY28, and FY27 guidance needs about ₹180cr a quarter against ₹121cr. The MD was arrested, promoters have pledged 28% of their shares, and shareholders rejected the ₹290cr fundraise. The price needs about {need:Sigachi Industries|25}% a year against my ~10%.",
             watch: 'Insurance money actually received; a funding plan after the failed vote; any guidance cut or pledge invocation.',

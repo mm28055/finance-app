@@ -572,7 +572,7 @@
   },
   {
    "company": "Orchid Pharma",
-   "sector": "Pharma",
+   "sector": "Pharma API",
    "date": "2026-12-16",
    "category": "Fund-raise",
    "tone": "info",
@@ -2348,7 +2348,7 @@
   },
   {
    "company": "Aether Industries",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "date": "2026-12-04",
    "category": "Strategy",
    "tone": "info",
@@ -2732,7 +2732,7 @@
   },
   {
    "company": "Zota Health Care",
-   "sector": "Pharma Others",
+   "sector": "Retail",
    "date": "2026-12-02",
    "category": "Pledge",
    "tone": "watch",
@@ -2888,7 +2888,7 @@
   },
   {
    "company": "Senores Pharmaceutic",
-   "sector": "Pharma CDMO",
+   "sector": "Pharma",
    "date": "2026-12-02",
    "category": "Operations",
    "tone": "good",
@@ -3836,7 +3836,7 @@
   },
   {
    "company": "Q-Line Biotech",
-   "sector": "Pharma Others",
+   "sector": "Healthcare",
    "date": "2026-11-26",
    "category": "Acquisition",
    "tone": "info",
@@ -4400,7 +4400,7 @@
   },
   {
    "company": "Zota Health Care",
-   "sector": "Pharma Others",
+   "sector": "Retail",
    "date": "2026-11-21",
    "category": "Pledge",
    "tone": "watch",
@@ -4868,7 +4868,7 @@
   },
   {
    "company": "Jubilant Ingrevia",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "date": "2026-11-19",
    "category": "Management change",
    "tone": "watch",
@@ -5204,7 +5204,7 @@
   },
   {
    "company": "Senores Pharmaceutic",
-   "sector": "Pharma CDMO",
+   "sector": "Pharma",
    "date": "2026-11-17",
    "category": "Operations",
    "tone": "good",
@@ -5336,7 +5336,7 @@
   },
   {
    "company": "Aether Industries",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "date": "2026-11-17",
    "category": "Order win",
    "tone": "good",
@@ -6992,7 +6992,7 @@
   },
   {
    "company": "Q-Line Biotech",
-   "sector": "Pharma Others",
+   "sector": "Healthcare",
    "date": "2026-11-12",
    "category": "Strategy",
    "tone": "watch",
@@ -7004,7 +7004,7 @@
   },
   {
    "company": "Q-Line Biotech",
-   "sector": "Pharma Others",
+   "sector": "Healthcare",
    "date": "2026-11-12",
    "category": "Acquisition",
    "tone": "watch",
@@ -7460,7 +7460,7 @@
   },
   {
    "company": "Jubilant Ingrevia",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "date": "2026-11-08",
    "category": "Acquisition",
    "tone": "info",
@@ -11756,7 +11756,7 @@
   },
   {
    "company": "Senores Pharmaceutic",
-   "sector": "Pharma CDMO",
+   "sector": "Pharma",
    "date": "2026-10-29",
    "category": "Operations",
    "tone": "good",
@@ -12272,7 +12272,7 @@
   },
   {
    "company": "Syngene International",
-   "sector": "Healthcare",
+   "sector": "Pharma CDMO",
    "date": "2026-10-27",
    "category": "Management change",
    "tone": "watch",
@@ -12440,7 +12440,7 @@
   },
   {
    "company": "Jubilant Ingrevia",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "date": "2026-10-27",
    "category": "Earnings",
    "tone": "good",
@@ -12860,7 +12860,7 @@
   },
   {
    "company": "Orchid Pharma",
-   "sector": "Pharma",
+   "sector": "Pharma API",
    "date": "2026-10-24",
    "category": "Contract",
    "tone": "good",
@@ -17732,7 +17732,7 @@
   },
   {
    "company": "Aether Industries",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "date": "2026-09-24",
    "category": "Credit rating",
    "tone": "good",
@@ -18224,7 +18224,7 @@
   },
   {
    "company": "Orchid Pharma",
-   "sector": "Pharma",
+   "sector": "Pharma API",
    "date": "2026-09-22",
    "category": "Acquisition",
    "tone": "info",
@@ -18488,7 +18488,7 @@
   },
   {
    "company": "Zota Health Care",
-   "sector": "Pharma Others",
+   "sector": "Retail",
    "date": "2026-09-21",
    "category": "Governance",
    "tone": "watch",
@@ -19640,7 +19640,7 @@
   },
   {
    "company": "Senores Pharmaceutic",
-   "sector": "Pharma CDMO",
+   "sector": "Pharma",
    "date": "2026-09-11",
    "category": "Operations",
    "tone": "good",
@@ -20300,7 +20300,7 @@
   },
   {
    "company": "Orchid Pharma",
-   "sector": "Pharma",
+   "sector": "Pharma API",
    "date": "2026-09-07",
    "category": "Governance",
    "tone": "watch",
@@ -21020,7 +21020,7 @@
   },
   {
    "company": "Q-Line Biotech",
-   "sector": "Pharma Others",
+   "sector": "Healthcare",
    "date": "2026-09-02",
    "category": "Agreement",
    "tone": "good",

@@ -3530,163 +3530,6 @@ export const pharmaCharts: Record<string, ProfileCharts> = {
             "payables5y": 29
         }
     },
-    "Orchid Pharma": {
-        "costSplit": {
-            "year": "FY26",
-            "parts": [
-                {
-                    "label": "Materials",
-                    "share": 68
-                },
-                {
-                    "label": "Power and factory costs",
-                    "share": 11
-                },
-                {
-                    "label": "Staff",
-                    "share": 10
-                },
-                {
-                    "label": "Other costs",
-                    "share": 6
-                },
-                {
-                    "label": "Operating profit",
-                    "share": 5
-                }
-            ],
-            "note": "Filed expense split (Screener). Materials include changes in stock."
-        },
-        "marginVsInput": {
-            "input": "Acetic acid (a common chemical input) price",
-            "periods": [
-                "Q1 FY24",
-                "Q2 FY24",
-                "Q3 FY24",
-                "Q4 FY24",
-                "Q1 FY25",
-                "Q2 FY25",
-                "Q3 FY25",
-                "Q4 FY25",
-                "Q1 FY26",
-                "Q2 FY26",
-                "Q3 FY26",
-                "Q4 FY26",
-                "Q1 FY27"
-            ],
-            "margin": [
-                12.1,
-                11.7,
-                16.0,
-                13.3,
-                13.3,
-                13.6,
-                12.1,
-                11.8,
-                -2.1,
-                -0.8,
-                0.8,
-                8.2,
-                4.6
-            ],
-            "index": [
-                100,
-                101,
-                104,
-                104,
-                98,
-                94,
-                91,
-                93,
-                92,
-                88,
-                87,
-                94,
-                107
-            ],
-            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
-        },
-        "profitVsCash": {
-            "years": [
-                "FY22",
-                "FY23",
-                "FY24",
-                "FY25",
-                "FY26"
-            ],
-            "ebitda": [
-                55.0,
-                84.0,
-                111.0,
-                151.0,
-                48.0
-            ],
-            "ocf": [
-                92.0,
-                18.0,
-                126.0,
-                51.0,
-                126.0
-            ],
-            "fcf": [
-                78.0,
-                -67.0,
-                61.0,
-                -103.0,
-                -264.0
-            ]
-        },
-        "stats": [
-            {
-                "label": "P/E",
-                "value": "365.0x"
-            },
-            {
-                "label": "EV/EBITDA",
-                "value": "155.0x",
-                "note": "Market value plus net debt, ÷ operating profit over the last year."
-            },
-            {
-                "label": "Net debt",
-                "value": "₹223cr",
-                "note": "Borrowings including leases, minus cash, latest year end."
-            },
-            {
-                "label": "Cash conversion, 5 yrs",
-                "value": "92%",
-                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
-            },
-            {
-                "label": "Operating margin FY26",
-                "value": "4%"
-            }
-        ],
-        "statsAsOf": "23 Sep 2026",
-        "workingCapital": {
-            "fromYear": "FY22",
-            "toYear": "FY26",
-            "debtorDays": [
-                111,
-                113
-            ],
-            "inventoryDays": [
-                201,
-                161
-            ],
-            "payableDays": [
-                195,
-                150
-            ],
-            "cycleDays": [
-                117,
-                124
-            ],
-            "absorbed5y": -51,
-            "receivables5y": -104,
-            "inventory5y": -64,
-            "payables5y": 112
-        }
-    },
     "Kwality Pharmaceuticals": {
         "stats": [
             {
@@ -3795,7 +3638,154 @@ export const pharmaCharts: Record<string, ProfileCharts> = {
             ],
             "note": "FY22 was an unusual year: sales of ₹456cr at a 38% margin, before falling to ₹251cr in FY23."
         }
-    }
+    },
+    "Senores Pharmaceutic": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 40
+                },
+                {
+                    "label": "Staff",
+                    "share": 18
+                },
+                {
+                    "label": "Other costs",
+                    "share": 16
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 27
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Acetic acid (a common chemical input) price",
+            "periods": [
+                "Q3 FY24",
+                "Q4 FY24",
+                "Q1 FY25",
+                "Q2 FY25",
+                "Q3 FY25",
+                "Q4 FY25",
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q3 FY26",
+                "Q4 FY26",
+                "Q1 FY27"
+            ],
+            "margin": [
+                19.0,
+                21.6,
+                26.2,
+                22.8,
+                25.2,
+                16.7,
+                24.6,
+                30.9,
+                29.2,
+                26.9,
+                30.0
+            ],
+            "index": [
+                100,
+                99,
+                94,
+                90,
+                87,
+                89,
+                88,
+                85,
+                83,
+                91,
+                103
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                2.0,
+                13.0,
+                42.0,
+                90.0,
+                168.0
+            ],
+            "ocf": [
+                -10.0,
+                -1.0,
+                -26.0,
+                -46.0,
+                62.0
+            ],
+            "fcf": [
+                -21.0,
+                -48.0,
+                -78.0,
+                -204.0,
+                -203.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "51.0x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "33.0x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹182cr",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "-7%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "27%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                506,
+                187
+            ],
+            "inventoryDays": [
+                135,
+                130
+            ],
+            "payableDays": [
+                324,
+                340
+            ],
+            "cycleDays": [
+                317,
+                -24
+            ],
+            "absorbed5y": -370,
+            "receivables5y": -287,
+            "inventory5y": -53,
+            "payables5y": 179
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
@@ -3938,16 +3928,16 @@ export const pharmaValuationInputs: Record<string, ValuationInput> = {
         "mcapAtWriting": 2306.0,
         "peAtWriting": 51.9
     },
-    "Orchid Pharma": {
-        "netDebt": 223,
-        "ttmEbitda": 44.0,
-        "mcapAtWriting": 6599.0,
-        "peAtWriting": 365.0
-    },
     "Kwality Pharmaceuticals": {
         "netDebt": 127,
         "ttmEbitda": 135,
         "mcapAtWriting": 3550,
         "peAtWriting": 43.5
-    }
+    },
+    "Senores Pharmaceutic": {
+        "netDebt": 182,
+        "ttmEbitda": 201.0,
+        "mcapAtWriting": 6443.0,
+        "peAtWriting": 51.0
+    },
 };

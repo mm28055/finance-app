@@ -371,114 +371,6 @@ export const pharmaOthersCharts: Record<string, ProfileCharts> = {
             "payables5y": 16
         }
     },
-    "Zota Health Care": {
-        "costSplit": {
-            "year": "FY26",
-            "parts": [
-                {
-                    "label": "Materials",
-                    "share": 40
-                },
-                {
-                    "label": "Power and factory costs",
-                    "share": 2
-                },
-                {
-                    "label": "Staff",
-                    "share": 33
-                },
-                {
-                    "label": "Other costs",
-                    "share": 21
-                },
-                {
-                    "label": "Operating profit",
-                    "share": 3
-                }
-            ],
-            "note": "Filed expense split (Screener). Materials include changes in stock."
-        },
-        "profitVsCash": {
-            "years": [
-                "FY22",
-                "FY23",
-                "FY24",
-                "FY25",
-                "FY26"
-            ],
-            "ebitda": [
-                15.0,
-                7.0,
-                8.0,
-                -6.0,
-                19.0
-            ],
-            "ocf": [
-                13.0,
-                -2.0,
-                -6.0,
-                -50.0,
-                -82.0
-            ],
-            "fcf": [
-                10.0,
-                -14.0,
-                -23.0,
-                -96.0,
-                -208.0
-            ]
-        },
-        "stats": [
-            {
-                "label": "P/E",
-                "value": "Loss-making"
-            },
-            {
-                "label": "EV/EBITDA",
-                "value": "1575.3x",
-                "note": "Market value plus net debt, ÷ operating profit over the last year."
-            },
-            {
-                "label": "Net debt",
-                "value": "₹90cr net cash",
-                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
-            },
-            {
-                "label": "Cash conversion, 5 yrs",
-                "value": "-295%",
-                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
-            },
-            {
-                "label": "Operating margin FY26",
-                "value": "4%"
-            }
-        ],
-        "statsAsOf": "23 Sep 2026",
-        "workingCapital": {
-            "fromYear": "FY22",
-            "toYear": "FY26",
-            "debtorDays": [
-                102,
-                50
-            ],
-            "inventoryDays": [
-                121,
-                324
-            ],
-            "payableDays": [
-                78,
-                176
-            ],
-            "cycleDays": [
-                145,
-                198
-            ],
-            "absorbed5y": -145,
-            "receivables5y": -90,
-            "inventory5y": -165,
-            "payables5y": 136
-        }
-    },
     "Advanced Enzyme": {
         "costSplit": {
             "year": "FY26",
@@ -801,106 +693,6 @@ export const pharmaOthersCharts: Record<string, ProfileCharts> = {
             "receivables5y": -65,
             "inventory5y": -13,
             "payables5y": 1
-        }
-    },
-    "Q-Line Biotech": {
-        "costSplit": {
-            "year": "FY26",
-            "parts": [
-                {
-                    "label": "Materials",
-                    "share": 39
-                },
-                {
-                    "label": "Staff",
-                    "share": 12
-                },
-                {
-                    "label": "Other costs",
-                    "share": 20
-                },
-                {
-                    "label": "Operating profit",
-                    "share": 29
-                }
-            ],
-            "note": "Filed expense split (Screener). Materials include changes in stock."
-        },
-        "profitVsCash": {
-            "years": [
-                "FY23",
-                "FY24",
-                "FY25",
-                "FY26"
-            ],
-            "ebitda": [
-                34.0,
-                38.0,
-                75.0,
-                98.0
-            ],
-            "ocf": [
-                25.0,
-                -24.0,
-                -1.0,
-                16.0
-            ],
-            "fcf": [
-                -4.609999999999999,
-                -72.9,
-                -57.26,
-                -19.909999999999997
-            ]
-        },
-        "stats": [
-            {
-                "label": "P/E",
-                "value": "28.9x"
-            },
-            {
-                "label": "EV/EBITDA",
-                "value": "18.2x",
-                "note": "Market value plus net debt, ÷ operating profit over the last year."
-            },
-            {
-                "label": "Net debt",
-                "value": "₹149cr",
-                "note": "Borrowings including leases, minus cash, latest year end."
-            },
-            {
-                "label": "Cash conversion, 5 yrs",
-                "value": "n/m",
-                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
-            },
-            {
-                "label": "Operating margin FY26",
-                "value": "29%"
-            }
-        ],
-        "statsAsOf": "23 Sep 2026",
-        "workingCapital": {
-            "fromYear": "FY23",
-            "toYear": "FY26",
-            "debtorDays": [
-                66,
-                134
-            ],
-            "inventoryDays": [
-                180,
-                258
-            ],
-            "payableDays": [
-                164,
-                142
-            ],
-            "cycleDays": [
-                82,
-                251
-            ],
-            "absorbed5y": -183,
-            "receivables5y": -84,
-            "inventory5y": -60,
-            "payables5y": 17
         }
     },
     "Sigachi Industries": {
@@ -1429,13 +1221,6 @@ export const pharmaOthersValuationInputs: Record<string, ValuationInput> = {
         "mcapAtWriting": 6518.0,
         "peAtWriting": 27.6
     },
-    "Zota Health Care": {
-        "lossMaking": true,
-        "netDebt": -90,
-        "ttmEbitda": 3.0,
-        "mcapAtWriting": 4816.0,
-        "peAtWriting": null
-    },
     "Advanced Enzyme": {
         "netDebt": -668,
         "ttmEbitda": 224.0,
@@ -1453,12 +1238,6 @@ export const pharmaOthersValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 57.0,
         "mcapAtWriting": 1608.0,
         "peAtWriting": 36.7
-    },
-    "Q-Line Biotech": {
-        "netDebt": 149,
-        "ttmEbitda": 98.0,
-        "mcapAtWriting": 1632.0,
-        "peAtWriting": 28.9
     },
     "Sigachi Industries": {
         "netDebt": 136,

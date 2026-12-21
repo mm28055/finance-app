@@ -2951,7 +2951,7 @@
   },
   {
    "company": "Q-Line Biotech",
-   "sector": "Pharma Others",
+   "sector": "Healthcare",
    "kind": "results",
    "date": "2026-11-12",
    "quarter": "Q2 FY27",
@@ -3609,7 +3609,7 @@
   },
   {
    "company": "Q-Line Biotech",
-   "sector": "Pharma Others",
+   "sector": "Healthcare",
    "kind": "call",
    "date": "2026-11-13",
    "time": "12:30 pm",
@@ -4090,7 +4090,7 @@
   },
   {
    "company": "Orchid Pharma",
-   "sector": "Pharma",
+   "sector": "Pharma API",
    "kind": "results",
    "date": "2026-11-14",
    "quarter": "Q2 FY27",
@@ -4671,7 +4671,7 @@
   },
   {
    "company": "Orchid Pharma",
-   "sector": "Pharma",
+   "sector": "Pharma API",
    "kind": "call",
    "date": "2026-11-17",
    "time": "4: 30 P.M.",

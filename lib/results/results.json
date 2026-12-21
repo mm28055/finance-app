@@ -1292,7 +1292,7 @@
   },
   {
    "company": "Orchid Pharma",
-   "sector": "Pharma",
+   "sector": "Pharma API",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-11-14",
    "readOn": "2026-11-15",
@@ -8329,7 +8329,7 @@
   },
   {
    "company": "Q-Line Biotech",
-   "sector": "Pharma Others",
+   "sector": "Healthcare",
    "quarter": "H1 FY27",
    "resultsDate": "2026-11-12",
    "readOn": "2026-11-14",
@@ -37115,7 +37115,7 @@
   },
   {
    "company": "Aether Industries",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-10-30",
    "readOn": "2026-10-31",
@@ -42200,7 +42200,7 @@
   },
   {
    "company": "Senores Pharmaceutic",
-   "sector": "Pharma CDMO",
+   "sector": "Pharma",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-10-29",
    "readOn": "2026-10-30",
@@ -45751,7 +45751,7 @@
   },
   {
    "company": "Zota Health Care",
-   "sector": "Pharma Others",
+   "sector": "Retail",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-10-28",
    "readOn": "2026-10-29",
@@ -46646,7 +46646,7 @@
   },
   {
    "company": "Jubilant Ingrevia",
-   "sector": "Pharma CDMO",
+   "sector": "Chemicals",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-10-27",
    "readOn": "2026-10-28",
@@ -47907,7 +47907,7 @@
   },
   {
    "company": "Syngene International",
-   "sector": "Healthcare",
+   "sector": "Pharma CDMO",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-10-27",
    "readOn": "2026-10-28",

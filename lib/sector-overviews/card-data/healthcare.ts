@@ -2,114 +2,6 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const healthcareCharts: Record<string, ProfileCharts> = {
-    "Syngene International": {
-        "costSplit": {
-            "year": "FY26",
-            "parts": [
-                {
-                    "label": "Reagents, consumables and goods bought",
-                    "share": 25
-                },
-                {
-                    "label": "Lab, clinic and running costs",
-                    "share": 10
-                },
-                {
-                    "label": "Staff",
-                    "share": 30
-                },
-                {
-                    "label": "Other costs",
-                    "share": 11
-                },
-                {
-                    "label": "Operating profit",
-                    "share": 25
-                }
-            ],
-            "note": "Filed expense split (Screener). Materials include changes in stock."
-        },
-        "profitVsCash": {
-            "years": [
-                "FY22",
-                "FY23",
-                "FY24",
-                "FY25",
-                "FY26"
-            ],
-            "ebitda": [
-                743.0,
-                942.0,
-                1017.0,
-                1045.0,
-                921.0
-            ],
-            "ocf": [
-                581.0,
-                824.0,
-                1042.0,
-                1168.0,
-                915.0
-            ],
-            "fcf": [
-                105.0,
-                306.0,
-                531.0,
-                398.0,
-                547.0
-            ]
-        },
-        "stats": [
-            {
-                "label": "P/E",
-                "value": "52.0x"
-            },
-            {
-                "label": "EV/EBITDA",
-                "value": "17.8x",
-                "note": "Market value plus net debt, ÷ operating profit over the last year."
-            },
-            {
-                "label": "Net debt",
-                "value": "₹1,116cr net cash",
-                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
-            },
-            {
-                "label": "Cash conversion, 5 yrs",
-                "value": "97%",
-                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
-            },
-            {
-                "label": "Operating margin FY26",
-                "value": "25%"
-            }
-        ],
-        "statsAsOf": "23 Sep 2026",
-        "workingCapital": {
-            "fromYear": "FY22",
-            "toYear": "FY26",
-            "debtorDays": [
-                71,
-                50
-            ],
-            "inventoryDays": [
-                87,
-                56
-            ],
-            "payableDays": [
-                113,
-                138
-            ],
-            "cycleDays": [
-                45,
-                -32
-            ],
-            "absorbed5y": 168,
-            "receivables5y": -56,
-            "inventory5y": -107,
-            "payables5y": 559
-        }
-    },
     "Molbio Diagnostics": {
         "costSplit": {
             "year": "FY26",
@@ -705,17 +597,111 @@ export const healthcareCharts: Record<string, ProfileCharts> = {
             }
         ],
         "statsAsOf": "25 Nov 2026"
-    }
+    },
+    "Q-Line Biotech": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 39
+                },
+                {
+                    "label": "Staff",
+                    "share": 12
+                },
+                {
+                    "label": "Other costs",
+                    "share": 20
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 29
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                34.0,
+                38.0,
+                75.0,
+                98.0
+            ],
+            "ocf": [
+                25.0,
+                -24.0,
+                -1.0,
+                16.0
+            ],
+            "fcf": [
+                -4.609999999999999,
+                -72.9,
+                -57.26,
+                -19.909999999999997
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "28.9x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "18.2x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹149cr",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "n/m",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "29%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY23",
+            "toYear": "FY26",
+            "debtorDays": [
+                66,
+                134
+            ],
+            "inventoryDays": [
+                180,
+                258
+            ],
+            "payableDays": [
+                164,
+                142
+            ],
+            "cycleDays": [
+                82,
+                251
+            ],
+            "absorbed5y": -183,
+            "receivables5y": -84,
+            "inventory5y": -60,
+            "payables5y": 17
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const healthcareValuationInputs: Record<string, ValuationInput> = {
-    "Syngene International": {
-        "netDebt": -1116,
-        "ttmEbitda": 803.0,
-        "mcapAtWriting": 15414.0,
-        "peAtWriting": 52.0
-    },
     "Molbio Diagnostics": {
         "netDebt": 83,
         "ttmEbitda": 320.0,
@@ -751,5 +737,11 @@ export const healthcareValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 190.0,
         "mcapAtWriting": 2043.0,
         "peAtWriting": 18.2
-    }
+    },
+    "Q-Line Biotech": {
+        "netDebt": 149,
+        "ttmEbitda": 98.0,
+        "mcapAtWriting": 1632.0,
+        "peAtWriting": 28.9
+    },
 };

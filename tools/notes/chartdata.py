@@ -222,6 +222,7 @@ CONFIG = {
         'Pyramid Technoplast': ('PYRAMID_s', None, PE, False),
     },
     'pharma-api': {
+        'Orchid Pharma': ('ORCHPHARMA', None, ACETIC, False),
         'Alivus Life Sciences': ('ALIVUS', None, ACETIC, True),
         'Concord Biotech': ('CONCORDBIO', None, ACETIC, True),
         'Supriya Lifescience': ('SUPRIYA', None, ACETIC, True),
@@ -236,6 +237,7 @@ CONFIG = {
         'SMS Pharmaceuticals': ('SMSPHARMA', None, ACETIC, False),
     },
     'pharma-cdmo': {
+        'Syngene International': ('SYNGENE', None, None, True),
         'Anthem Biosciences': ('ANTHEM', None, ACETIC, True),
         'Sai Life Sciences': ('SAILIFE', None, ACETIC, False),
         'Neuland Laboratories': ('NEULANDLAB', None, ACETIC, False),
@@ -248,9 +250,6 @@ CONFIG = {
         'Akums Drugs': ('AKUMS', None, ACETIC, False),
         'Innova Captab': ('INNOVACAP', None, ACETIC, False),
         'Windlas Biotech': ('WINDLAS', 'WINDLAS_s', ACETIC, True),
-        'Senores Pharmaceutic': ('SENORES', None, ACETIC, False),
-        'Aether Industries': ('AETHER', None, ACETIC, False),
-        'Jubilant Ingrevia': ('JUBLINGREA', None, ACETIC, False),
         'Aarti Pharmalabs': ('AARTIPHARM', None, ACETIC, False),
     },
     'rubber': {
@@ -398,11 +397,9 @@ CONFIG = {
         'Sudeep Pharma': ('SUDEEPPHRM', None, None, True),
         'Sequent Scientific': ('VIYASH', None, ACETIC, False),
         'Jeena Sikho Lifecare': ('JSLL', None, None, True),
-        'Zota Health Care': ('ZOTA', None, None, True),
         'Advanced Enzyme': ('ADVENZYMES', None, None, True),
         'Hester Biosciences': ('HESTERBIO', None, None, False),
         'Accent Microcell': ('ACCENTMIC_s', None, None, True),
-        'Q-Line Biotech': ('QLINE', None, None, False),
         'Sigachi Industries': ('SIGACHI', None, None, False),
         'Hexagon Nutrition': ('HEXAGON', None, None, True),
     },
@@ -452,7 +449,7 @@ CONFIG = {
         'Krystal Integrated Services': ('KRYSTAL', None, None, True),
     },
     'healthcare': {
-        'Syngene International': ('SYNGENE', None, None, True),
+        'Q-Line Biotech': ('QLINE', None, None, False),
         'Molbio Diagnostics': ('MOLBIO', None, None, False),
         'Indegene': ('INDGN', None, None, True),
         'Nephrocare Health': ('NEPHROPLUS', None, None, True),
@@ -468,6 +465,7 @@ CONFIG = {
         'Krsnaa Diagnostics': ('KRSNAA', None, None, False),
     },
     'retail': {
+        'Zota Health Care': ('ZOTA', None, None, True),
         'Vedant Fashions (Manyavar)': ('MANYAVAR_s', None, None, True),
         'Indiamart Intermesh': ('INDIAMART', None, None, True),
         'Aditya Birla Lifesty': ('ABLBL', None, None, False),
@@ -613,6 +611,8 @@ CONFIG = {
         'Fidel Softech': ('FIDEL', None, None, True),
     },
     'chemicals': {
+        'Aether Industries': ('AETHER', None, ACETIC, False),
+        'Jubilant Ingrevia': ('JUBLINGREA', None, ACETIC, False),
         'Gujarat Fluorochemic': ('FLUOROCHEM', None, None, True),
         'Navin Fluorine Intl': ('NAVINFLUOR', None, None, True),
         'Himadri Speciality': ('HSCL', None, None, True),
@@ -763,6 +763,7 @@ CONFIG = {
         'JK Tyre & Indust': ('JKTYRE', None, RUBBER, False),
     },
     'pharma': {
+        'Senores Pharmaceutic': ('SENORES', None, ACETIC, False),
         'Emcure Pharma': ('EMCURE', None, ACETIC, False),
         'Corona Remedies': ('CORONA_s', None, ACETIC, False),
         'RPG Life Sciences': ('RPGLIFE_s', None, ACETIC, True),
@@ -786,7 +787,6 @@ CONFIG = {
         'Gufic Biosciences': ('GUFICBIO_s', None, ACETIC, False),
         'Beta Drugs': ('BETA', None, ACETIC, False),
         'Fredun Pharma': ('FREDUN_s', None, ACETIC, False),
-        'Orchid Pharma': ('ORCHPHARMA', None, ACETIC, False),
     },
 }
 

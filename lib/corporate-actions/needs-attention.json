@@ -1146,7 +1146,7 @@
   },
   {
     "company": "Q-Line Biotech",
-    "sector": "Pharma Others",
+    "sector": "Healthcare",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
     "addedOn": "2026-10-12",
@@ -2664,7 +2664,7 @@
   },
   {
     "company": "Orchid Pharma",
-    "sector": "Pharma",
+    "sector": "Pharma API",
     "subject": "Capacity picture follow-up: milestone",
     "why": "Cefiderocol India approval milestone: the official August call says Q3 of next financial year (Q3 FY28), not Q2 FY28. (Found by the capacity-picture checks, 23 Oct 2026; after editing, redraw and stamp the picture.)",
     "addedOn": "2026-10-23",
@@ -3832,7 +3832,7 @@
   },
   {
     "company": "Jubilant Ingrevia",
-    "sector": "Pharma CDMO",
+    "sector": "Chemicals",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
     "addedOn": "2026-10-30",
@@ -4308,7 +4308,7 @@
   },
   {
     "company": "Jubilant Ingrevia",
-    "sector": "Pharma CDMO",
+    "sector": "Chemicals",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-03",
@@ -4803,7 +4803,7 @@
   },
   {
     "company": "Zota Health Care",
-    "sector": "Pharma Others",
+    "sector": "Retail",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-04",
@@ -4899,7 +4899,7 @@
   },
   {
     "company": "Zota Health Care",
-    "sector": "Pharma Others",
+    "sector": "Retail",
     "subject": "Checkpoint met: zota-health-care-q2fy27-1",
     "why": "Positive operating profit in Q2, as promised — actual ₹3cr (met). View changes for the better (with pay tied to profit) Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-11-04",
@@ -5303,7 +5303,7 @@
   },
   {
     "company": "Aether Industries",
-    "sector": "Pharma CDMO",
+    "sector": "Chemicals",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-09",
@@ -6063,7 +6063,7 @@
   },
   {
     "company": "Senores Pharmaceutic",
-    "sector": "Pharma CDMO",
+    "sector": "Pharma",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-09",
@@ -9903,7 +9903,7 @@
   },
   {
     "company": "Q-Line Biotech",
-    "sector": "Pharma Others",
+    "sector": "Healthcare",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-20",
@@ -10047,7 +10047,7 @@
   },
   {
     "company": "Orchid Pharma",
-    "sector": "Pharma",
+    "sector": "Pharma API",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-20",
@@ -10507,7 +10507,7 @@
   },
   {
     "company": "Q-Line Biotech",
-    "sector": "Pharma Others",
+    "sector": "Healthcare",
     "subject": "Checkpoint missed: q-line-biotech-h1fy27-1",
     "why": "H1 FY27 revenue of about ₹185–195cr (results in November) — actual ₹152cr (missed).  Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-11-20"
@@ -10603,7 +10603,7 @@
   },
   {
     "company": "Syngene International",
-    "sector": "Healthcare",
+    "sector": "Pharma CDMO",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-24",

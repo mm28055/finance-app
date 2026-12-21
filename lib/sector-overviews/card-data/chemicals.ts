@@ -5827,7 +5827,321 @@ export const chemicalsCharts: Record<string, ProfileCharts> = {
                 11
             ]
         }
-    }
+    },
+    "Jubilant Ingrevia": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 52
+                },
+                {
+                    "label": "Power and factory costs",
+                    "share": 16
+                },
+                {
+                    "label": "Staff",
+                    "share": 10
+                },
+                {
+                    "label": "Other costs",
+                    "share": 9
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 13
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Acetic acid (a common chemical input) price",
+            "periods": [
+                "Q1 FY24",
+                "Q2 FY24",
+                "Q3 FY24",
+                "Q4 FY24",
+                "Q1 FY25",
+                "Q2 FY25",
+                "Q3 FY25",
+                "Q4 FY25",
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q3 FY26",
+                "Q4 FY26",
+                "Q1 FY27"
+            ],
+            "margin": [
+                10.9,
+                11.6,
+                9.9,
+                8.5,
+                10.7,
+                11.9,
+                13.1,
+                14.0,
+                13.7,
+                12.0,
+                12.0,
+                13.8,
+                15.3
+            ],
+            "index": [
+                100,
+                101,
+                104,
+                104,
+                98,
+                94,
+                91,
+                93,
+                92,
+                88,
+                87,
+                94,
+                107
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                841.0,
+                549.0,
+                427.0,
+                519.0,
+                568.0
+            ],
+            "ocf": [
+                453.0,
+                462.0,
+                430.0,
+                508.0,
+                524.0
+            ],
+            "fcf": [
+                223.0,
+                -19.0,
+                -138.0,
+                142.0,
+                225.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "31.6x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "17.0x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹602cr",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "82%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "13%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                43,
+                65
+            ],
+            "inventoryDays": [
+                117,
+                140
+            ],
+            "payableDays": [
+                103,
+                150
+            ],
+            "cycleDays": [
+                57,
+                55
+            ],
+            "absorbed5y": -317,
+            "receivables5y": -297,
+            "inventory5y": -275,
+            "payables5y": 228
+        }
+    },
+    "Aether Industries": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 49
+                },
+                {
+                    "label": "Power and factory costs",
+                    "share": 10
+                },
+                {
+                    "label": "Staff",
+                    "share": 5
+                },
+                {
+                    "label": "Other costs",
+                    "share": 4
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 31
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Acetic acid (a common chemical input) price",
+            "periods": [
+                "Q1 FY24",
+                "Q2 FY24",
+                "Q3 FY24",
+                "Q4 FY24",
+                "Q1 FY25",
+                "Q2 FY25",
+                "Q3 FY25",
+                "Q4 FY25",
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q3 FY26",
+                "Q4 FY26",
+                "Q1 FY27"
+            ],
+            "margin": [
+                28.0,
+                28.0,
+                20.0,
+                8.5,
+                23.9,
+                27.1,
+                29.5,
+                33.3,
+                31.5,
+                31.4,
+                35.1,
+                27.2,
+                31.5
+            ],
+            "index": [
+                100,
+                101,
+                104,
+                104,
+                98,
+                94,
+                91,
+                93,
+                92,
+                88,
+                87,
+                94,
+                107
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                168.0,
+                186.0,
+                132.0,
+                243.0,
+                364.0
+            ],
+            "ocf": [
+                -5.0,
+                -7.0,
+                -16.0,
+                100.0,
+                142.0
+            ],
+            "fcf": [
+                -58.0,
+                -408.0,
+                -264.0,
+                -204.0,
+                -333.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "90.9x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "57.7x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹452cr",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "20%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "31%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                101,
+                123
+            ],
+            "inventoryDays": [
+                221,
+                345
+            ],
+            "payableDays": [
+                95,
+                126
+            ],
+            "cycleDays": [
+                227,
+                341
+            ],
+            "absorbed5y": -703,
+            "receivables5y": -271,
+            "inventory5y": -460,
+            "payables5y": 149
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
@@ -6153,5 +6467,17 @@ export const chemicalsValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 189,
         "mcapAtWriting": 4237,
         "peAtWriting": 35.1
-    }
+    },
+    "Jubilant Ingrevia": {
+        "netDebt": 602,
+        "ttmEbitda": 624.0,
+        "mcapAtWriting": 10016.0,
+        "peAtWriting": 31.6
+    },
+    "Aether Industries": {
+        "netDebt": 452,
+        "ttmEbitda": 386.0,
+        "mcapAtWriting": 21810.0,
+        "peAtWriting": 90.9
+    },
 };
