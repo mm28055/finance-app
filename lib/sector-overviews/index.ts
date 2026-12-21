@@ -1,6 +1,6 @@
 // Every note's full text (~13 MB): server code only. Browser components import from './shared'.
 import { SectorOverview, ValuationBlock } from './types';
-import { liveSeries, liveValuationBlock, chartRows, type LiveStore } from './live-metrics';
+import { liveSeries, liveValuationBlock, chartRows, noteCompanies, type LiveStore } from './live-metrics';
 import liveStore from './live-metrics.json';
 import type { BusinessFound, NoteIndex } from './shared';
 import { pharmaCdmo } from './pharma-cdmo';
@@ -109,7 +109,22 @@ export function allSectorOverviews(): SectorOverview[] {
 
 /** The small index the dashboard is sent instead of the notes: which sectors have one. */
 export function noteIndex(): NoteIndex {
-    return { sectors: OVERVIEWS.map(o => o.sector.toLowerCase()) };
+    const groups: NonNullable<NoteIndex['groups']> = {};
+    for (const o of OVERVIEWS) {
+        const list: { label: string; companies: string[] }[] = [];
+        const seen = new Set<string>();
+        for (const v of noteCompanies(o)) {
+            const key = v.company.trim().toLowerCase();
+            if (seen.has(key)) continue;
+            seen.add(key);
+            const label = v.segment || 'Other';
+            let g = list.find(x => x.label === label);
+            if (!g) { g = { label, companies: [] }; list.push(g); }
+            g.companies.push(key);
+        }
+        if (list.length > 1) groups[o.sector.toLowerCase()] = list;
+    }
+    return { sectors: OVERVIEWS.map(o => o.sector.toLowerCase()), groups };
 }
 
 /** A company's "what the company does" card, wherever it is written (bucket notes included). */

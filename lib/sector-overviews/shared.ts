@@ -23,4 +23,10 @@ export interface BusinessFound {
 export interface NoteIndex {
     /** Sector names (lower case) that have a written note. */
     sectors: string[];
+    /**
+     * The note's business groups (the same groups its charts use), by sector name in lower case:
+     * each group's label and its companies' names in lower case, in the note's order. For the
+     * dashboard's "By business" view.
+     */
+    groups?: Record<string, { label: string; companies: string[] }[]>;
 }

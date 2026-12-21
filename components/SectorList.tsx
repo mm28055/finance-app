@@ -194,6 +194,25 @@ export const SectorList = ({ sectors, noteIndex, toolbarExtras }: { sectors: Sec
 
 
     const [sortBy, setSortBy] = useState<'marketCap' | 'gemini'>('gemini');
+    // "By business": inside each sector, companies sit under the business groups of the sector
+    // note (the groups its charts use). Remembered on this device.
+    const [byBusiness, setByBusiness] = useState(false);
+    useEffect(() => { if (localStorage.getItem('dashboard-by-business') === '1') setByBusiness(true); }, []);
+    const toggleByBusiness = () => setByBusiness(v => { localStorage.setItem('dashboard-by-business', v ? '0' : '1'); return !v; });
+    // A sector's companies split into its note's groups, in the note's order; companies the note
+    // does not cover come last. Null when the sector has no groups.
+    const groupCompanies = (sector: string, companies: EnrichedCompany[]) => {
+        const groups = noteIndex.groups?.[sector.toLowerCase()];
+        if (!groups || isPortfolioSector(sector)) return null;
+        const out = groups.map(g => ({ label: g.label, companies: [] as EnrichedCompany[] }));
+        const rest: EnrichedCompany[] = [];
+        for (const co of companies) {
+            const i = groups.findIndex(g => g.companies.includes(co.name.trim().toLowerCase()));
+            if (i >= 0) out[i].companies.push(co); else rest.push(co);
+        }
+        if (rest.length) out.push({ label: 'Not in a group yet', companies: rest });
+        return out.filter(g => g.companies.length > 0);
+    };
     const [convictionFilter, setConvictionFilter] = useState<'ALL' | 'HIGH' | 'MEDIUM' | 'LOW'>('ALL');
     // Independent of conviction: keeps only the companies whose name renders blue,
     // i.e. those guiding at or above the growth threshold.
@@ -371,6 +390,11 @@ export const SectorList = ({ sectors, noteIndex, toolbarExtras }: { sectors: Sec
                             AI Rank
                         </button>
                     </div>
+                    <button
+                        onClick={toggleByBusiness}
+                        title="Inside each sector, group companies by their line of business, as in the sector overview"
+                        className={`flex-shrink-0 px-2.5 max-md:px-2 py-2 text-xs font-medium rounded-lg border transition-all ${byBusiness ? 'bg-[#E0F2FE] text-[#0284C7] border-[#BAE6FD]' : 'bg-gray-50 text-gray-400 border-gray-200 hover:text-gray-600'}`}
+                    >By business</button>
                 </div>
 
                 {/* Row 2: Conviction Filter, and the other filters; on a phone one line that slides sideways */}
@@ -483,7 +507,8 @@ export const SectorList = ({ sectors, noteIndex, toolbarExtras }: { sectors: Sec
                     allCompanies={allCompanies}
                     defaultOpen={searchQuery.length > 0 || convictionFilter !== 'ALL' || guidanceOnly || scoreBand !== null || bigMoveOnly || holdingOnly || !!activeTag || !!activeTheme}
                 >
-                    {s.companies.map(co => {
+                    {(() => {
+                    const renderRow = (co: EnrichedCompany) => {
                         const rowKey = `${s.sector}:${co.ticker}`;
                         // With a theme on, each row says why the company is in it.
                         const th = activeTheme ? themeBy.get(co.name) : undefined;
@@ -505,7 +530,18 @@ export const SectorList = ({ sectors, noteIndex, toolbarExtras }: { sectors: Sec
                                 />
                             </React.Fragment>
                         );
-                    })}
+                    };
+                    const groups = byBusiness ? groupCompanies(s.sector, s.companies) : null;
+                    if (!groups) return s.companies.map(renderRow);
+                    return groups.map(g => (
+                        <React.Fragment key={`group:${g.label}`}>
+                            <div className="px-3 pt-3 pb-1 bg-[#F7FAFD] border-y border-gray-100 text-[10px] font-semibold uppercase tracking-wide text-[#4A7AAF]">
+                                {g.label} <span className="font-normal text-gray-400 normal-case tracking-normal">· {g.companies.length}</span>
+                            </div>
+                            {g.companies.map(renderRow)}
+                        </React.Fragment>
+                    ));
+                    })()}
                 </SectorSection>
             ))}
         </div>
