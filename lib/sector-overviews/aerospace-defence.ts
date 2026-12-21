@@ -281,7 +281,7 @@ export const aerospaceDefence: SectorOverview = {
                 'Krishna Defence & Allied Industries': [null, 1.2, -2.2, -0.4, -0.5],
             },
             cellNotes: {
-                'Raymond': 'Borrowings minus cash only; it also holds about ₹1,700cr of investments (Screener), which are not counted here. FY24 is distorted by the demergers.',
+                'Raymond': 'Borrowings minus cash only. Its ₹1,695cr of investments are not counted: about ₹1,057cr of that is shares in group and promoter companies, and only about ₹600cr is spare money (FY26 annual report). FY24 is distorted by the demergers.',
                 'AXISCADES Technologies': 'FY26: continuing operations earn little, so modest debt looks large; sale proceeds from its engineering business had not all arrived.',
             },
         },
@@ -582,7 +582,7 @@ export const aerospaceDefence: SectorOverview = {
                         ['Data Patterns (India)', '₹150cr (presentation) or ‘₹200cr plus’ (call) of capex over two years; cash cycle to settle at 320–340 days', 'Cash and investments ₹530cr on the call, ₹465.9cr in the presentation (June); no debt; CRISIL A+, outlook Positive'],
                         ['MTAR Technologies', 'Capex ~₹500cr from profits and debt; working capital 50 days at September (target ~100 by March); H1 operating cash ₹350cr', 'Borrowings ₹423.6cr (June), about ₹465cr at September (company); upgraded to ICRA A+'],
                         ['Sansera Engineering', 'Capex ₹134cr in Q1, about ₹500cr for FY27; no fundraise ‘at this moment’', 'Net debt about ₹195cr (March), 0.3x operating profit; ICRA AA'],
-                        ['Raymond', 'About ₹1,000cr over five years (₹510cr aerospace, ₹430cr auto); ₹331cr of promoter warrants for acquisitions', '‘Net cash’ ₹129cr (June) nets the parent’s investments against about ₹1,055cr of subsidiary borrowings'],
+                        ['Raymond', 'About ₹1,000cr over five years (₹510cr aerospace, ₹430cr auto); ₹331cr of promoter warrants for acquisitions', '‘Net cash’ ₹129cr (June) counts all ₹1,695cr of the parent’s investments, of which about ₹1,057cr is group and promoter company shares; counting only the ~₹600cr of spare money, net debt was about ₹270cr in March'],
                         ['Azad Engineering', '~₹180–190cr of share-sale money left for the last plants; working capital ~200 days in H1, 160–180 in H2 via bill discounting', 'Gross debt ₹457cr, net ₹272cr after ₹184cr of treasury (company, March; Screener ₹474cr and ₹289cr); CARE A (Stable)'],
                         ['Unimech Aerospace', 'Gross block to roughly double by March 2027, mostly the Saudi venture (~$10m in August); ₹750cr QIP authorised', 'About ₹450cr of March cash paid for Hobel in April; borrowings ₹127cr, mostly export credit; CARE A'],
                         ['Zen Technologies', 'No large capex; working capital 257 days (196 in March)', 'Cash ₹1,217cr (June) from ₹1,308cr; debt-free; CRISIL A/Positive'],
@@ -738,7 +738,7 @@ export const aerospaceDefence: SectorOverview = {
             points: [
                 {
                     label: 'What EV/EBITDA changes',
-                    text: "**Data Patterns, Zen, Krishna and Digilogic** hold net cash, so they are a little cheaper than their P/Es suggest; **Unimech**'s cash mostly went on Hobel, which the table's figure already reflects, and **ideaForge**'s ₹500cr July placement is not yet in it. **Raymond**'s ₹873cr of net debt leaves out ₹1,695cr of parent investments, so it is cheaper on EV/EBITDA than it looks. **Rossell** (₹361cr), **Apollo** (₹387cr), **MTAR** (₹356cr, though the company counts investments to reach ₹20–30cr), **Aequs** (₹344cr), **AXISCADES** (₹343cr) and **MIDHANI** (₹215cr) carry debt the P/E ignores.",
+                    text: "**Data Patterns, Zen, Krishna and Digilogic** hold net cash, so they are a little cheaper than their P/Es suggest; **Unimech**'s cash mostly went on Hobel, which the table's figure already reflects, and **ideaForge**'s ₹500cr July placement is not yet in it. **Raymond**'s ₹873cr of net debt leaves out ₹1,695cr of investments, but only about ₹600cr of that is spare money (mutual funds, debentures and short-term loans to lenders); about ₹1,057cr is shares in group and promoter companies, so net of that spare money it still carries roughly ₹270cr of debt. **Rossell** (₹361cr), **Apollo** (₹387cr), **MTAR** (₹356cr, though the company counts investments to reach ₹20–30cr), **Aequs** (₹344cr), **AXISCADES** (₹343cr) and **MIDHANI** (₹215cr) carry debt the P/E ignores.",
                 },
                 {
                     label: 'Fits: a price that asks for about what I expect',
@@ -799,7 +799,7 @@ export const aerospaceDefence: SectorOverview = {
         {
             company: 'Raymond', rank: 6, stance: 'SCALEUP', segment: AERO,
             what: "Engineering holding company after its demergers: owns about two-thirds of JK Maini Precision Technology (flexplates, ring gears and files; about 78% of revenue) and JK Maini Global Aerospace (350+ LEAP engine parts).",
-            view: "**A cheaper way into the engine supply chain, with holding-company leakage.** Aerospace grew 72% in Q2 (₹139cr) and 56% in H1 against a 25% commitment, and the Bengaluru plant can now reach ₹700–750cr of aerospace revenue, up from ₹600–650cr, before Gudipalli starts in December 2027 (28 Oct 2026 call). The aerospace margin is still about 21% against the 25% target, and auto grew 15% at 13%. But FY26 operating cash was only ₹42cr, the subsidiaries carry about ₹1,055cr of borrowings behind a 'net cash' figure that counts the parent's investments, a third of profit belongs to minorities, and the promoter took warrants at ₹497, about 60% below today's price. The price needs about {need:Raymond|22–23}% a year against my ~18%.",
+            view: "**A cheaper way into the engine supply chain, with holding-company leakage.** Aerospace grew 72% in Q2 (₹139cr) and 56% in H1 against a 25% commitment, and the Bengaluru plant can now reach ₹700–750cr of aerospace revenue, up from ₹600–650cr, before Gudipalli starts in December 2027 (28 Oct 2026 call). The aerospace margin is still about 21% against the 25% target, and auto grew 15% at 13%. But FY26 operating cash was only ₹42cr, the subsidiaries carry about ₹1,055cr of borrowings behind a 'net cash' figure that counts the parent's investments, about two-thirds of which are shares in group and promoter companies, a third of profit belongs to minorities, and the promoter took warrants at ₹497, about 60% below today's price. The price needs about {need:Raymond|22–23}% a year against my ~18%.",
             watch: 'The Gudipalli aerospace plant producing from December 2027; the aerospace margin moving from 21% towards 25%; operating cash catching up with operating profit; what the warrant money buys (still a war chest in October); the value and timing of the fighter wing and centre-fuselage work won in September, its first aircraft-structures contract.',
         },
         {
