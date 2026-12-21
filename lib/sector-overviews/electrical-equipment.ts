@@ -7,7 +7,7 @@ const Q = ['Q1 FY26', 'Q2 FY26', 'Q3 FY26', 'Q4 FY26', 'Q1 FY27'];
 const FY = ['FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 
 // Segment labels. The ranking, the metric grid and the moat table are grouped by these.
-const MACHINES = 'Generators, turbines and gears — engineered machines';
+const MACHINES = 'Generators and turbines — engineered machines';
 const GRID = 'Conductors, cables, meters and switchgear — grid spending';
 const WIND = 'Wind turbines and steel structures';
 const POWERELEC = 'Power electronics and EV charging — early stage';
@@ -29,7 +29,6 @@ export const electricalEquipment: SectorOverview = {
         },
         // My base-case earnings growth, % a year over three to five years (section 6).
         myGrowth: {
-            'Elecon Engg.Co': 15,
             'TD Power Systems': 22,
             'Triveni Turbine': 14,
             'GE Power': 5,
@@ -45,7 +44,7 @@ export const electricalEquipment: SectorOverview = {
         },
     },
     standfirst:
-        "Thirteen companies that make the hardware of electricity, from generators and steam turbines to conductors, smart meters, wind turbines and EV chargers. They share a tailwind (India's grid build-out and a global shortage of power equipment) but not a business model. The engineered-machine makers earn high returns and collect their cash; most of the grid, wind and power-electronics names report profits that have not yet become cash, and several carry governance questions that only show up in their annual reports. This rewrite draws on both of each company's latest calls, its presentation, its FY26 annual report and its rating report. No company is a clear buy at today's prices; Elecon is the closest.",
+        "Twelve companies that make the hardware of electricity, from generators and steam turbines to conductors, smart meters, wind turbines and EV chargers. They share a tailwind (India's grid build-out and a global shortage of power equipment) but not a business model. The engineered-machine makers earn high returns and collect their cash; most of the grid, wind and power-electronics names report profits that have not yet become cash, and several carry governance questions that only show up in their annual reports. This rewrite draws on both of each company's latest calls, its presentation, its FY26 annual report and its rating report. No company is a clear buy at today's prices; Elecon is the closest.",
     lastUpdated: '2026-09-28',
     asOfQuarter: 'Q1 FY27',
 
@@ -61,7 +60,6 @@ export const electricalEquipment: SectorOverview = {
             values: {
                 'TD Power Systems': [19, 18, 18, 17, 19],
                 'Triveni Turbine': [20, 23, 21, 19, 12],
-                'Elecon Engg.Co': [26, 22, 20, 21, 21],
                 'GE Power': [0, 10, 32, 34, 15],
                 'Apar Inds.': [9, 8, 8, 8, 12],
                 'Genus Power': [21, 20, 19, 17, 19],
@@ -92,7 +90,6 @@ export const electricalEquipment: SectorOverview = {
             values: {
                 'TD Power Systems': [36, 48, 27, 69, 72],
                 'Triveni Turbine': [-20, 1, 24, 26, 19],
-                'Elecon Engg.Co': [25, 14, 4, -7, 6],
                 'GE Power': [17, 29, 22, 19, 8],
                 'Apar Inds.': [27, 23, 16, 27, 29],
                 'Genus Power': [128, 136, 86, 64, 45],
@@ -105,7 +102,6 @@ export const electricalEquipment: SectorOverview = {
                 'RIR Power Electr': [0, 36, 2, -9, 29],
             },
             cellNotes: {
-                'Elecon Engg.Co': 'Q1 FY27: +11.9% against the company’s adjusted base, which strips out one-off arbitration income a year earlier.',
                 'RMC Switchgears': 'Q1 FY27: revenue ₹37cr against ₹85cr a year earlier.',
                 'Apar Inds.': 'Q1 FY27: conductor volumes fell 6.7% and oil volumes 13.7%; growth came from higher metal prices and a richer mix.',
             },
@@ -122,7 +118,6 @@ export const electricalEquipment: SectorOverview = {
             values: {
                 'TD Power Systems': [16, 22, 25, 30, 34],
                 'Triveni Turbine': [21, 29, 38, 41, 34],
-                'Elecon Engg.Co': [17, 25, 31, 28, 21],
                 'GE Power': [-4, -29, -16, 27, 82],
                 'Apar Inds.': [27, 51, 44, 33, 32],
                 'Genus Power': [8, 6, 11, 19, 25],
@@ -147,7 +142,6 @@ export const electricalEquipment: SectorOverview = {
             values: {
                 'TD Power Systems': [147, 154, 173, 189, 173],
                 'Triveni Turbine': [97, 96, 70, 20, 15],
-                'Elecon Engg.Co': [119, 125, 102, 87, 115],
                 'GE Power': [91, 112, -108, -63, -69],
                 'Apar Inds.': [1, -5, 32, 25, 30],
                 'Genus Power': [320, 299, 244, 275, 188],
@@ -171,7 +165,6 @@ export const electricalEquipment: SectorOverview = {
             values: {
                 'TD Power Systems': [11, 66, 49, 17, 39, 36],
                 'Triveni Turbine': [269, 83, 84, 43, 25, 75],
-                'Elecon Engg.Co': [88, 91, 77, 78, 60, 76],
                 'GE Power': [null, null, null, null, 174, null],
                 'Apar Inds.': [42, 55, -18, 81, 50, 42],
                 'Genus Power': [47, 109, -112, -94, -23, -41],
@@ -200,7 +193,6 @@ export const electricalEquipment: SectorOverview = {
             source: 'Filed cash-flow statements (Screener): operating cash minus spending on fixed assets, as a share of sales. The last column uses five-year totals.',
             note: 'Shows who funds growth from its own cash and who needs borrowing or new shares. Acquisitions are not included.',
             values: {
-                'Elecon Engg.Co': [16.6, 17.1, 17.2, 16.1, 8.2, 14.6],
                 'TD Power Systems': [-0.5, 7.8, 3.9, -1.3, 1.0, 1.8],
                 'Triveni Turbine': [48.9, 12.6, 14.4, 7.2, 1.8, 12.5],
                 'GE Power': [1.7, 4.8, 17.3, 35.9, 36.8, 14.9],
@@ -231,7 +223,6 @@ export const electricalEquipment: SectorOverview = {
             source: 'Filed balance sheets and profit and loss (Screener): borrowings (including leases) minus cash, ÷ operating profit. Mutual-fund investments are counted as cash for Elecon and Triveni only.',
             note: 'How many years of operating profit it would take to repay net debt. Below zero means more cash than debt. Blank where operating profit was negative.',
             values: {
-                'Elecon Engg.Co': [-0.1, -0.7, -1.0, -1.2, -1.3],
                 'TD Power Systems': [-0.9, -1.3, -1.2, -0.8, -0.5],
                 'Triveni Turbine': [-4.7, -2.8, -2.7, -1.4, -1.2],
                 'GE Power': [null, null, null, null, -1.5],
@@ -261,7 +252,6 @@ export const electricalEquipment: SectorOverview = {
             source: 'Filed cash-flow statements (Screener): spending on fixed assets as a share of sales. The last column uses five-year totals.',
             note: 'How capital-hungry growth is. Above 10% means the company is building plants much faster than sales.',
             values: {
-                'Elecon Engg.Co': [1.8, 3.1, 1.6, 3.0, 5.1, 3.1],
                 'TD Power Systems': [1.9, 2.4, 4.5, 4.4, 6.0, 4.3],
                 'Triveni Turbine': [1.9, 3.1, 1.9, 2.1, 3.3, 2.5],
                 'GE Power': [0.2, 0.2, 0.2, 0.3, 0.2, 0.2],
@@ -286,7 +276,6 @@ export const electricalEquipment: SectorOverview = {
             source: 'Filed accounts (Screener): sales ÷ net fixed assets at year end.',
             note: 'Higher means more sales from each rupee of plant and machinery. Service and trading-heavy businesses (GE Power, Apar) score high; heavy fabrication and new plants score low.',
             values: {
-                'Elecon Engg.Co': [1.6, 2.0, 2.5, 2.4, 2.5],
                 'TD Power Systems': [4.8, 5.3, 5.4, 6.2, 6.3],
                 'Triveni Turbine': [3.4, 4.6, 5.8, 6.2, 6.0],
                 'GE Power': [19.7, 16.3, 10.6, 16.6, 31.7],
@@ -315,7 +304,6 @@ export const electricalEquipment: SectorOverview = {
             source: 'Latest order book from the Q1 FY27 call or presentation ÷ sales over the last four quarters (Screener).',
             note: 'Years of work already booked. Blank where the company does not publish an order book or reports it in other units (Inox Wind: 4.4 GW). Catalogue businesses such as Elecon’s gears need little order book.',
             values: {
-                'Elecon Engg.Co': [0.6],
                 'TD Power Systems': [1.0],
                 'Triveni Turbine': [1.0],
                 'GE Power': [null],
@@ -349,8 +337,6 @@ export const electricalEquipment: SectorOverview = {
                 grades: { tech: { grade: 'B', note: 'Own generator designs; steam-turbine generators up to 250 MW' }, qual: { grade: 'A', note: 'Qualified with major global engine and turbine OEMs' }, scale: { grade: 'B', note: 'Capacity heading to ₹3,200cr of revenue' }, service: { grade: 'C', note: 'Service only 5–6% of sales' }, price: { grade: 'B', note: 'Price-variation clauses; margins held at 17–19%' } } },
             { company: 'Triveni Turbine', trend: 'stable', trendNote: 'Aftermarket order book up 115% and exports rising, but domestic orders fell 35% in Q1.',
                 grades: { tech: { grade: 'A', note: 'Own steam-turbine designs up to 100 MW' }, qual: { grade: 'A', note: 'Qualified with US consultants, OEMs and EPC firms' }, scale: { grade: 'B', note: '6,000+ turbines in 80+ countries' }, service: { grade: 'B', note: 'Aftermarket 29% of order book' }, price: { grade: 'B', note: 'Competitive bids; negative working capital' } } },
-            { company: 'Elecon Engg.Co', trend: 'stable', trendNote: 'Q2 FY27 margin back to 23.1% on price rises and exports (+31%); order book ₹1,635cr; H2 guided at about 15% growth.',
-                grades: { tech: { grade: 'B', note: 'Engineered gearboxes; naval gearbox done' }, qual: { grade: 'B', note: 'Defence and PSU approvals' }, scale: { grade: 'A', note: 'Leader in India’s organised industrial gears' }, service: { grade: 'C', note: 'Small service business' }, price: { grade: 'C', note: 'Catalogue prices monthly; PSU-heavy demand' } } },
             { company: 'GE Power', trend: 'stable', trendNote: 'Services order booking up 34% in FY26; exiting the Durgapur factory to JSW Energy.',
                 grades: { tech: { grade: 'A', note: 'GE Vernova and legacy Alstom designs' }, qual: { grade: 'B', note: 'NTPC and state utility references' }, scale: { grade: 'C', note: 'Shrunk to a services business' }, service: { grade: 'A', note: 'Large installed base of steam turbines and boilers' }, price: { grade: 'B', note: 'Chooses only cash-accretive work' } } },
             { company: 'Apar Inds.', trend: 'widening', trendNote: 'Approved by Google, Microsoft and Meta for US data-centre cables; large US and European utility conductor contracts.',
@@ -698,79 +684,73 @@ export const electricalEquipment: SectorOverview = {
 
     verdicts: [
         {
-            company: 'Elecon Engg.Co', rank: 1, stance: 'PRICED', segment: MACHINES,
-            what: "India's leading industrial gearbox maker (38–40% share), plus material-handling equipment (conveyors, stackers, wagon tipplers), with assembly and sales companies in Europe, the UK, the US, Singapore and now Mexico.",
-            view: "**The strongest franchise here, priced right at the line.** It holds about ₹700cr of net cash (company figure; ₹683cr on Screener), turned 76% of operating profit into cash over five years, and its order book is a record ₹1,635cr (gears ₹1,056cr, +37%; material handling ₹579cr, +27%). Q2 FY27 revenue rose 10.5% and the margin recovered to 23.1% (gear EBIT 22.1%, from 18.8% in Q1) on price rises and exports up 31%; on 15 Oct 2026 management guided about 15% growth for H2 at a margin at least at FY26's level. But FY26 revenue grew only 6%, domestic demand is flat, some finished goods were still waiting to ship, and the Navy frigate orders it hoped for are now expected only at the start of FY29. The price needs about {need:Elecon Engg.Co|19}% a year against my ~15%.",
-            watch: 'H2 revenue growth of about 15%, as guided on 15 Oct 2026; the gear margin holding near Q2’s 22% EBIT as catalogue prices are reset; material-handling EBIT back to 22–24% from 20.2%; overseas revenue (27% of H1) still growing 25–30%.',
-        },
-        {
-            company: 'TD Power Systems', rank: 2, stance: 'PRICED', segment: MACHINES,
+            company: 'TD Power Systems', rank: 1, stance: 'PRICED', segment: MACHINES,
             what: "Makes custom generators for gas engines, gas and steam turbines (up to 250 MW) and hydro plants, plus motors, mostly for global engine and turbine makers; about 70% of FY26 sales were exports.",
             view: "**The best growth in the sector, and the price knows it.** Q1 revenue rose 72% at a 19% margin, FY27 guidance was raised to ₹2,600cr, and a ten-year Siemens Energy agreement was signed in August. But ten customers are 84% of revenue, debtor days have risen to 146, free cash was ₹19cr in FY26, and it is issuing shares. The price needs about {need:TD Power Systems|31}% a year against my ~22%. 24 Oct 2026: growth estimate cut from 28% to 22%, because management's own capacity plan (₹4,000cr-plus by FY29–FY30 at flat margins) supports about 21% a year; the price no longer fits. Stays follow: the ₹600cr QIP of 12 October adds 77.4 lakh shares, and 146 debtor days and thin free cash would keep it short of own even at a fitting price.",
             watch: 'The large-generator capex plan promised for the Q2 call; quarterly order inflow holding near ₹700cr; receivables growing more slowly than sales.',
         },
         {
-            company: 'Genus Power', rank: 3, stance: 'SCALEUP', segment: GRID,
+            company: 'Genus Power', rank: 2, stance: 'SCALEUP', segment: GRID,
             what: "One of India's largest smart-meter makers, and a meter service provider (AMISP) that installs, owns and runs meters for utilities under 8–9 year concessions through a platform owned 74% by GIC and 26% by Genus.",
             view: "**Superb execution, but the boom has an end date.** Revenue nearly doubled in FY26 and all 24 projects are live. But operating cash has been negative for three years, net debt is ₹1,573cr and heading for about ₹2,000cr, the order book is shrinking, RDSS ends in March 2028, and its auditor flags an Enforcement Directorate complaint now before a Patna court. I cut my estimate to ~12%; the price needs about {need:Genus Power|10}%. On 26 October 2026 the board approved a ₹148.2cr buyback at ₹312 a share (1.56% of shares, record date 30 October), cash returned while operating cash is negative and debt is rising.",
             watch: 'Q2 installs and a margin of 18% or better; new metering awards to refill the ₹24,020cr order book; any step in the Patna PMLA case.',
         },
         {
-            company: 'Apar Inds.', rank: 4, stance: 'PRICED', segment: GRID,
+            company: 'Apar Inds.', rank: 3, stance: 'PRICED', segment: GRID,
             what: "One of the world's largest makers of power-line conductors (52% of FY26 segment revenue), plus transformer and specialty oils (22%) and power, railway, defence and data-centre cables (25%).",
             view: "**A widening moat, but Q1 flatters it.** Conductor profit per tonne reached ₹53,418, cables grew 29.5%, and it won US hyperscaler approvals and ₹2,800cr of US and European utility orders. But about ₹224cr of Q1's ₹313cr rise in operating profit came from a one-off oil gain, conductor volume fell 6.7%, US revenue fell 11.1%, and ₹8,520cr is tied up in working capital. The price needs about {need:Apar Inds.|27}% a year against my ~18%.",
             watch: 'Oil profit per kilolitre falling back toward ₹6,000–8,000; conductor volume recovering in Q2–Q3; US revenue turning positive.',
         },
         {
-            company: 'Triveni Turbine', rank: 5, stance: 'PRICED', segment: MACHINES,
+            company: 'Triveni Turbine', rank: 4, stance: 'PRICED', segment: MACHINES,
             what: "Designs and makes industrial steam turbines under 100 MW and services and refurbishes turbines worldwide; one of the top two in its class, with 6,000+ installed in 80+ countries.",
             view: "**A high-quality franchise whose growth has stalled.** It is debt-free with ₹1,020cr of cash, earned 34% on capital in FY26, and its aftermarket order book more than doubled. But FY26 profit fell 3%, the Q1 operating margin was 12%, management swapped its 25% margin anchor for ‘over 20%’ before tax, and domestic orders fell 35%. I trim my estimate to ~14%; the price needs about {need:Triveni Turbine|24}%.",
             watch: 'Export dispatches and the margin back above 20% in H2; the first US combined-cycle product order; domestic ordering stabilising.',
         },
         {
-            company: 'KP Green Engg.', rank: 6, stance: 'SCALEUP', segment: WIND,
+            company: 'KP Green Engg.', rank: 5, stance: 'SCALEUP', segment: WIND,
             what: "Steel structures: transmission and telecom towers, solar mounting structures, poles, crash barriers and pre-engineered buildings, with Asia's largest galvanising kettle. Part of Dr Faruk Patel's KP group; listed on the BSE SME platform and reports half-yearly.",
             view: "**Real growth, with money moving to the promoter.** FY26 revenue grew 79% at a 20% margin, and the ₹1,831cr order book sits on plants only 31% used. But about 47% of FY26 revenue came from group companies, the promoter took a ₹19.2cr brand royalty and holds ₹32.9cr of advances for property, borrowings rose to ₹349cr and free cash was −₹211cr. The price needs only about {need:KP Green Engg.|7}% a year against my ~25%, but I would not buy until the governance is cleaned up.",
             watch: 'H1 FY27 results in November; outside customers above 60% of revenue; the property advance returned and stock back toward 100 days.',
         },
         {
-            company: 'GE Power', rank: 7, stance: 'TURNAROUND', segment: MACHINES,
+            company: 'GE Power', rank: 6, stance: 'TURNAROUND', segment: MACHINES,
             what: "The Indian services arm of GE Vernova's steam power business: repairs, upgrades and spares for steam turbines and boilers, including other makers' fleets. Its Durgapur factory is being demerged to JSW Energy.",
             view: "**A finished turnaround with flattered earnings.** Operating losses have become an underlying 11–14% margin, it holds about ₹880cr of liquidity and it paid its first dividend in four years. But about ₹156cr of FY26's ₹340cr pre-tax profit was one-off, ₹450cr of its cash is lent on demand to a GE Vernova group company, contingent liabilities of about ₹458cr are close to its net worth, and its market is coal. I cut my estimate to ~5%; the price needs about {need:GE Power|8}%. By 25 Oct 2026 the price had moved into the fits band; it stays pass, because the fit rests on profit flattered by one-offs and nothing filed since has changed the ₹450cr group deposit.",
             watch: 'NCLT sanction of the Durgapur demerger (ICRA expects Q3 FY27); whether the ₹450cr group deposit is recalled or grows; core services orders in FY27.',
         },
         {
-            company: 'Salzer Electronics', rank: 8, stance: 'SCALEUP', segment: GRID,
+            company: 'Salzer Electronics', rank: 7, stance: 'SCALEUP', segment: GRID,
             what: "Industrial switchgear (the leader in cam-operated rotary switches), wires and cables (70% white-label), and building electrical products; about 15% sold through Lauritz Knudsen (Schneider).",
             view: "**Steady demand, weak economics.** Revenue grew 24% in FY26, but profit grew 3%, Q1 profit fell 52%, and margin guidance has been cut twice to 8–8.5%, below CRISIL's 8% downgrade trigger for two quarters. Borrowings of ₹535cr fund a 5%-margin wires business and a near-idle smart-meter plant, and interest takes about a third of operating profit. The price needs about {need:Salzer Electronics|15}% a year, in line with my estimate, but only if the margin returns to 9% in H2.",
             watch: 'Switchgear margin back to 9–9.5% in Q3–Q4; a decision on the smart-meter plant; debt falling toward 25% of sales.',
         },
         {
-            company: 'Exicom Tele-Sys.', rank: 9, stance: 'TURNAROUND', segment: POWERELEC,
+            company: 'Exicom Tele-Sys.', rank: 8, stance: 'TURNAROUND', segment: POWERELEC,
             what: "Power systems and lithium batteries for telecom towers and BharatNet, EV chargers (home wallbox and DC fast chargers), and Tritium, a DC fast-charger maker it bought out of administration; part of the HFCL group.",
             view: "**A profitable Indian business carrying a loss-making acquisition.** Standalone Q1 revenue rose 57% at an 8.8% margin, but Tritium pushed the group to a ₹21.9cr operating loss and a ₹74cr net loss, after operating break-even in Q4. It is rated BBB with a negative outlook, relies on promoter loans, and part of the promoter's stake is pledged. Management promised group break-even in Q2–Q3 and Tritium break-even in Q4 FY27, but on 4 Nov 2026 the board approved a non-binding term sheet to sell Tritium at an indicative $85m enterprise value, which it says would make Exicom debt-free; it is also moving Gurugram output (about 10% of FY26 standalone sales) to Hyderabad and Solan. There is no P/E to judge.",
             watch: 'A binding Tritium sale near the $85m indication, and what the cash repays; the standalone business holding its margin through the Gurugram move; operating cash turning positive.',
         },
         {
-            company: 'Inox Wind', rank: 10, stance: 'AVOID', segment: WIND,
+            company: 'Inox Wind', rank: 9, stance: 'AVOID', segment: WIND,
             what: "Wind-turbine maker (2 MW and 3.3 MW platforms, a 4.4 MW prototype) with a 4.4 GW order book; part of the Inox GFL group, whose Inox Green services the turbines and whose Inox Clean is a major buyer.",
             view: "**Big order book, poor cash and governance record.** Over five years it booked ₹1,349cr of operating profit but consumed ₹2,401cr of operating cash, and receivables reached ₹4,249cr (353 days) in March. It missed guidance three quarters running, its auditor flags ₹55.8cr of invoked guarantees on group wind projects, CRISIL withdrew its rating at its request, and share issues cut earnings per share 28% in FY26. I cut my estimate to ~14%; the price needs about {need:Inox Wind|21}%.",
             watch: 'Q2 revenue (the +75% guide needs about double last year’s run-rate from here); disclosure of receivable days; the size of the next equity raise.',
         },
         {
-            company: 'RIR Power Electr', rank: 11, stance: 'AVOID', segment: POWERELEC,
+            company: 'RIR Power Electr', rank: 10, stance: 'AVOID', segment: POWERELEC,
             what: "A small maker of high-power silicon semiconductors (thyristors, diodes) for industry, railways, defence and HVDC, building India's first silicon-carbide epitaxial-wafer plant in Odisha.",
             view: "**A story stock tangled with promoter entities.** The core business has ₹91cr of revenue, grew 29% in Q1 and earned 14.7%. But the {mcap:RIR Power Electr|₹1,525cr} market value rests on a ₹618cr silicon-carbide plant whose start has slipped repeatedly and whose ₹70cr bank loan is unsanctioned; ₹41.95cr of its know-how was bought from a company in which a director is interested, and its auditor flagged the sale of its silicon-carbide subsidiary to the chairman's US company. In Q2 FY27 standalone revenue rose 25% on the quarter to ₹34cr; the bank has approved the loan internally but not yet issued a sanction letter, and management expects first epi-wafer revenue within three months (30 Oct 2026 call). The price needs about {need:RIR Power Electr|43}% a year.",
             watch: 'Epi-wafer revenue billed in Q3 FY27, as promised again in October; the bank loan sanctioned and Phase 2 funded; clear disclosure of what RIR owns in the technology.',
         },
         {
-            company: 'Servotech Renew', rank: 12, stance: 'AVOID', segment: POWERELEC,
+            company: 'Servotech Renew', rank: 11, stance: 'AVOID', segment: POWERELEC,
             what: "Solar inverters and rooftop solar, EV chargers (7 kW to 360 kW), battery packs for storage and e-rickshaws, and government solar and charging contracts; also owns a loss-making cricket franchise.",
             view: "**Growth, but promises reversed within a quarter.** Revenue rose 58% in Q1 and H2 FY26 margins of about 12% were its best. But in May management promised no new long-term debt and a possible equity raise; in July it said ‘the debt can increase’ and started a ₹400cr Haryana plant. Borrowings rose from ₹78cr to ₹211cr, free cash was −₹105cr, and its annual report describes a commodities business it does not run. The price needs about {need:Servotech Renew|22}% a year against my ~15%.",
             watch: 'Positive operating cash; the cost and funding of the Haryana plant; receivables below 90 days.',
         },
         {
-            company: 'RMC Switchgears', rank: 13, stance: 'AVOID', segment: GRID,
+            company: 'RMC Switchgears', rank: 12, stance: 'AVOID', segment: GRID,
             what: "Jaipur-based maker of meter enclosures and feeder pillars, plus electrical and solar EPC for state utilities; almost all revenue from government, and about 55% of FY25 sales from one Maharashtra utility.",
             view: "**Cheap for reasons in its filings.** Q1 revenue fell 56% to ₹37cr, FY26 profit fell 27%, operating cash was negative, and receivables rose from ₹148cr to ₹205cr. CARE still carries a ‘D, issuer not cooperating’ rating, a promoter traded in breach of insider-trading rules, and a 51% subsidiary was pledged to a lender and dropped from the accounts. New Gujarat awards lifted the order book to about ₹1,188cr. The price needs about {need:RMC Switchgears|7}% a year against my ~5%.",
             watch: 'Positive operating cash in H1 FY27 and the ~₹58cr of retention money collected; profitable execution of the Gujarat orders; a first paid PulseBox order.',

@@ -9,6 +9,7 @@ const FY = ['FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 // Segment labels. The metric grid, the moat table and the company cards are grouped by these.
 const TOOLS = 'Machine tools — metal-cutting machines';
 const PROCESS = 'Textile and packaging machinery — process lines and spares';
+const GEARS = 'Gearboxes and drives';
 
 export const industrialMachinery: SectorOverview = {
     sector: 'Industrial Machinery',
@@ -26,10 +27,11 @@ export const industrialMachinery: SectorOverview = {
             'Mamata Machinery': 20,
             'Jyoti CNC Auto.': 25,
             'Macpower CNC': 22,
+            'Elecon Engg.Co': 15,
         },
     },
     standfirst:
-        "Four machine builders: two in metal-cutting machine tools (Jyoti CNC and Macpower), one in textile spinning machinery with machine tools and aerospace parts on the side (LMW), and one in plastic-packaging machines (Mamata). India used ₹36,419cr of machine tools in FY26 and imported about 59% of them, so a domestic maker grows by replacing imports, not by beating its neighbour. But the notes and annual reports show three different problems under one label: profit that does not turn into cash (Jyoti, Macpower), profit that sits at the bottom of a cycle (LMW, Mamata), and governance flags that matter more than the growth rate (Jyoti's French subsidiary). **None is cheap enough to own today; Macpower is the one to follow.** Every chart uses filed results and five years of history.",
+        "Four machine builders: two in metal-cutting machine tools (Jyoti CNC and Macpower), one in textile spinning machinery with machine tools and aerospace parts on the side (LMW), and one in plastic-packaging machines (Mamata). India used ₹36,419cr of machine tools in FY26 and imported about 59% of them, so a domestic maker grows by replacing imports, not by beating its neighbour. But the notes and annual reports show three different problems under one label: profit that does not turn into cash (Jyoti, Macpower), profit that sits at the bottom of a cycle (LMW, Mamata), and governance flags that matter more than the growth rate (Jyoti's French subsidiary). **None is cheap enough to own today; Macpower is the one to follow.** Every chart uses filed results and five years of history. Gearbox makers Bonfiglioli (listed October 2026) and Elecon (moved from Electrical Equipment on 21 December 2026) sit in their own group.",
     lastUpdated: '2026-09-23',
     asOfQuarter: 'Q1 FY27',
 
@@ -47,6 +49,7 @@ export const industrialMachinery: SectorOverview = {
                 'Mamata Machinery': [8, 12, 13, 5, -13],
                 'Jyoti CNC Auto.': [24, 25, 27, 25, 21],
                 'Macpower CNC': [13, 17, 18, 16, 16],
+                'Elecon Engg.Co': [26, 22, 20, 21, 21],
             },
             cellNotes: {
                 'Jyoti CNC Auto.': 'Consolidated. The standalone Indian business earns about 27%; Huron, its French unit, is loss-making.',
@@ -66,6 +69,10 @@ export const industrialMachinery: SectorOverview = {
                 'Mamata Machinery': [40, 25, -8, -34, -6],
                 'Jyoti CNC Auto.': [13, 18, 28, 4, 24],
                 'Macpower CNC': [22, 21, 43, 25, 56],
+                'Elecon Engg.Co': [25, 14, 4, -7, 6],
+            },
+            cellNotes: {
+                'Elecon Engg.Co': 'Q1 FY27: +11.9% against the company’s adjusted base, which strips out one-off arbitration income a year earlier.',
             },
         },
         {
@@ -82,6 +89,7 @@ export const industrialMachinery: SectorOverview = {
                 'Mamata Machinery': [31, 22, 33, 35, 13],
                 'Jyoti CNC Auto.': [5, 8, 21, 24, 21],
                 'Macpower CNC': [23, 19, 30, 27, 29],
+                'Elecon Engg.Co': [17, 25, 31, 28, 21],
             },
         },
         {
@@ -98,6 +106,7 @@ export const industrialMachinery: SectorOverview = {
                 'Mamata Machinery': [208, 211, 206, 244, 227],
                 'Jyoti CNC Auto.': [392, 327, 336, 304, 359],
                 'Macpower CNC': [105, 134, 139, 167, 182],
+                'Elecon Engg.Co': [119, 125, 102, 87, 115],
             },
         },
         {
@@ -113,6 +122,7 @@ export const industrialMachinery: SectorOverview = {
                 'Mamata Machinery': [123, 71, 85, 131, 9, 94],
                 'Jyoti CNC Auto.': [53, 55, -16, -21, 10, -1],
                 'Macpower CNC': [-35, 24, 49, 17, 26, 21],
+                'Elecon Engg.Co': [88, 91, 77, 78, 60, 76],
             },
             cellNotes: {
                 'Jyoti CNC Auto.': 'Five years of operating profit, almost none of it collected as cash, as stock and new capacity absorbed it.',
@@ -132,6 +142,7 @@ export const industrialMachinery: SectorOverview = {
                 'Mamata Machinery': [18.5, 7.9, 16.3, 27.5, -2.2, 13.9],
                 'Jyoti CNC Auto.': [-0.3, 0.9, -12.1, -22.8, -12.9, -12.1],
                 'Macpower CNC': [-6.2, -1.0, 2.7, -3.4, 0.9, -1.1],
+                'Elecon Engg.Co': [16.6, 17.1, 17.2, 16.1, 8.2, 14.6],
             },
         },
         {
@@ -149,6 +160,7 @@ export const industrialMachinery: SectorOverview = {
                 'Mamata Machinery': [0.7, 0.6, 0.2, -1.1, -0.7],
                 'Jyoti CNC Auto.': [10.5, 10.5, -0.3, 0.8, 1.4],
                 'Macpower CNC': [-0.5, -0.2, -0.3, -0.1, -0.1],
+                'Elecon Engg.Co': [-0.1, -0.7, -1.0, -1.2, -1.3],
             },
             cellNotes: {
                 'Jyoti CNC Auto.': 'FY24: IPO money repaid most of its debt; borrowing has risen again with the Huron business and expansion.',
@@ -168,6 +180,7 @@ export const industrialMachinery: SectorOverview = {
                 'Mamata Machinery': [0.8, 0.5, 0.6, 0.7, 3.0, 1.1],
                 'Jyoti CNC Auto.': [5.5, 3.7, 8.5, 17.1, 15.4, 11.9],
                 'Macpower CNC': [2.6, 3.4, 4.4, 6.1, 3.3, 4.0],
+                'Elecon Engg.Co': [1.8, 3.1, 1.6, 3.0, 5.1, 3.1],
             },
         },
         {
@@ -184,6 +197,7 @@ export const industrialMachinery: SectorOverview = {
                 'Mamata Machinery': [3.1, 3.2, 3.8, 4.0, 3.6],
                 'Jyoti CNC Auto.': [2.6, 3.3, 4.2, 3.9, 2.9],
                 'Macpower CNC': [4.8, 4.6, 5.1, 4.8, 5.5],
+                'Elecon Engg.Co': [1.6, 2.0, 2.5, 2.4, 2.5],
             },
         },
         {
@@ -200,6 +214,7 @@ export const industrialMachinery: SectorOverview = {
                 'Mamata Machinery': [null],
                 'Jyoti CNC Auto.': [2.3],
                 'Macpower CNC': [null],
+                'Elecon Engg.Co': [0.6],
             },
             cellNotes: {
                 'Jyoti CNC Auto.': '₹4,848cr, 38% of it aerospace and defence.',
@@ -542,6 +557,12 @@ export const industrialMachinery: SectorOverview = {
             what: "Ahmedabad maker of bag and pouch-making, form-fill-seal packaging and blown-film machines, sold in 80+ countries, with patented sealing technology and a recyclable-film process (RecTech).",
             view: "**Real engineering in a broken year.** FY26 revenue fell 8% and the operating margin halved to 10%; Q1 FY27 was a loss as customers delayed deliveries, after two sets of guidance were missed. It holds about ₹69cr of cash, domestic packaging grew 55% and RecTech is certified recyclable in Europe. The price needs about {need:Mamata Machinery|32}% a year against my ~20%, which already assumes a partial recovery.",
             watch: 'H1 FY27 results and the ₹80cr of promised deliveries; US orders; director pay and related-party spending against profit.',
+        },
+        {
+            company: 'Elecon Engg.Co', rank: 5, stance: 'PRICED', segment: GEARS,
+            what: "India's leading industrial gearbox maker (38–40% share), plus material-handling equipment (conveyors, stackers, wagon tipplers), with assembly and sales companies in Europe, the UK, the US, Singapore and now Mexico.",
+            view: "**The strongest franchise here, priced right at the line.** It holds about ₹700cr of net cash (company figure; ₹683cr on Screener), turned 76% of operating profit into cash over five years, and its order book is a record ₹1,635cr (gears ₹1,056cr, +37%; material handling ₹579cr, +27%). Q2 FY27 revenue rose 10.5% and the margin recovered to 23.1% (gear EBIT 22.1%, from 18.8% in Q1) on price rises and exports up 31%; on 15 Oct 2026 management guided about 15% growth for H2 at a margin at least at FY26's level. But FY26 revenue grew only 6%, domestic demand is flat, some finished goods were still waiting to ship, and the Navy frigate orders it hoped for are now expected only at the start of FY29. The price needs about {need:Elecon Engg.Co|19}% a year against my ~15%.",
+            watch: 'H2 revenue growth of about 15%, as guided on 15 Oct 2026; the gear margin holding near Q2’s 22% EBIT as catalogue prices are reset; material-handling EBIT back to 22–24% from 20.2%; overseas revenue (27% of H1) still growing 25–30%.',
         },
     ],
 

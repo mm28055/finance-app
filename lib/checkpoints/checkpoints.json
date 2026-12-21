@@ -9504,7 +9504,7 @@
   {
    "id": "elecon-engg-co-q4fy27-1",
    "company": "Elecon Engg.Co",
-   "sector": "Electrical Equipment",
+   "sector": "Industrial Machinery",
    "text": "FY27 revenue growth at least low double digits (about 10%+), as guided",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -9522,7 +9522,7 @@
   {
    "id": "elecon-engg-co-q2fy27-1",
    "company": "Elecon Engg.Co",
-   "sector": "Electrical Equipment",
+   "sector": "Industrial Machinery",
    "text": "Q2 converts the record ₹1,518cr order book without more finished goods slipping past quarter-end",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -9535,7 +9535,7 @@
   {
    "id": "elecon-engg-co-q4fy27-2",
    "company": "Elecon Engg.Co",
-   "sector": "Electrical Equipment",
+   "sector": "Industrial Machinery",
    "text": "Gear-segment EBITDA margin moving back toward the ~24% guided for FY27 (from 18.8%)",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -9544,7 +9544,7 @@
   {
    "id": "elecon-engg-co-q4fy27-3",
    "company": "Elecon Engg.Co",
-   "sector": "Electrical Equipment",
+   "sector": "Industrial Machinery",
    "text": "The Navy carrier-gear order booked, expected in Q4 FY27",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -29087,7 +29087,7 @@
   {
    "id": "elecon-engg-co-capex-400-m1",
    "company": "Elecon Engg.Co",
-   "sector": "Electrical Equipment",
+   "sector": "Industrial Machinery",
    "text": "₹400cr programme completed",
    "due": "Q4 FY28",
    "createdOn": "2026-09-29",

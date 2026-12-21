@@ -58,7 +58,6 @@ WIREROD = ('Wire Rod (Electrod / Mild Steel / Alloy Steel)', 'Steel wire rod')
 # company name → (card file for annual/valuation, card file for quarterly chart, WPI input, investments count as cash?)
 CONFIG = {
     'electrical-equipment': {
-        'Elecon Engg.Co': ('ELECON', None, STEEL_FORGE, True),
         'TD Power Systems': ('TDPOWERSYS', None, COPPER, False),
         'Triveni Turbine': ('TRITURBINE', None, STEEL_FORGE, True),
         'GE Power': ('GVPIL', None, CASTING, False),
@@ -167,6 +166,7 @@ CONFIG = {
         'Frontier Springs': ('FRONTSP_s', None, ALLOYSTEEL, True),
     },
     'industrial-machinery': {
+        'Elecon Engg.Co': ('ELECON', None, STEEL_FORGE, True),
         'Jyoti CNC Auto.': ('JYOTICNC', None, CASTING, False),
         'LMW': ('LMW', None, CASTING, True),
         'Macpower CNC': ('MACPOWER_s', None, CASTING, False),
