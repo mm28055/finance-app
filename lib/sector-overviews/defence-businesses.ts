@@ -426,7 +426,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Centum Electronics',
-        segment: 'Indian defence electronics and systems',
+        segment: 'Defence electronics built to order (contract makers)',
         tagline: "Bengaluru maker of defence, space and radar systems to its own designs, plus contract manufacturing for global industrial and semiconductor-equipment customers.",
         revenue: '₹973cr (FY26, standalone)',
         products: [
@@ -456,7 +456,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Vinyas Innovativ',
-        segment: 'Indian defence electronics and systems',
+        segment: 'Defence electronics built to order (contract makers)',
         tagline: "Mysuru contract manufacturer of boards, cables and systems for defence, aerospace, medical and industrial customers; listed on the NSE SME platform.",
         revenue: '₹514cr (FY26, standalone)',
         products: [

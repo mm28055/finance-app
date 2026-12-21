@@ -8,6 +8,7 @@ const FY = ['FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 
 // Segment labels. The metric grid and the company cards are grouped by these.
 const AERO = 'Global aircraft supply chain — qualified parts';
+const AERO_EMS = 'Aircraft electronics and wiring, built to print';
 const ENERGY = 'Energy turbines and fuel cells — aerospace-grade parts sold into power';
 
 // Split from the Aerospace & Defence note on 21 December 2026 (the defence makers are in defence.ts).
@@ -351,13 +352,13 @@ export const aerospace: SectorOverview = {
             watch: 'A new, dated consumer break-even target and utilisation climbing back from 17% toward the 50% break-even point; consolidated operating cash turning positive (Q2 FY27 revenue rose 45% to ₹409cr, but the quarter’s loss widened to about ₹52cr); the ₹650cr of promoter warrants, allotted on 5 Nov 2026 at ₹231.55 with half paid upfront (about 4% dilution on conversion), and whether the promoters’ 15% pledge (held since 21 September) is used to pay for them or grows.',
         },
         {
-            company: 'Rossell Techsys', rank: 7, stance: 'AVOID', segment: AERO,
+            company: 'Rossell Techsys', rank: 7, stance: 'AVOID', segment: AERO_EMS,
             what: "Wire harnesses, panels and test equipment built to customers' drawings, about 98% exported, mainly to US defence and aerospace primes (Boeing about 40%), with growing space and semiconductor work.",
             view: "**Fast growth on borrowed money and a related-party structure.** Revenue grew 87% in FY26 and 78% in Q1. But the margin was 13% against 17–18% promised, interest took about 44% of Q1 operating profit, borrowings of ₹409cr are about 2.6 times net worth and secured partly on the promoter's tea estates, the auditor flagged sales still routed through that tea company, and the ₹300cr QIP has slipped three times.",
             watch: 'The QIP closing; margin above 16% once the loss-making Boeing batch ends; positive operating cash.',
         },
         {
-            company: 'Cyient DLM', rank: 8, stance: 'TURNAROUND', segment: AERO,
+            company: 'Cyient DLM', rank: 8, stance: 'TURNAROUND', segment: AERO_EMS,
             what: "Hyderabad, Mysuru and Bengaluru contract manufacturer for aerospace, defence, medical and industrial customers, 94% exported; 52% owned by Cyient Ltd.",
             view: "**Growth is back; cash is not.** Revenue grew 34% in Q1 with a record ₹2,599cr order book (orders running 1.5 times sales) and Honeywell and Thales ramping up. But FY26 profit leaned on a ₹19.6cr earn-out reversal, working capital rose to 161 days, and customers above 10% of sales are 56% of revenue. **28 Oct 2026:** Q2 revenue grew 26.5% and the order book reached ₹2,813cr (orders 1.6 times sales), with box builds up 85% and working capital down to 153 days. But the margin fell to 8.7%, management cut its FY27 margin guide to about 9% from 10–11% (double digits only from FY28) because of new sales and engineering costs, Q2 profit again includes an ₹18.2cr earn-out reversal (normalised ₹15.8cr), and the AI and robotics push is only 'exploring'. The price needs about {need:Cyient DLM|29}% a year against my ~25%.",
             watch: 'H2 FY27 growth above 30%, as guided; the margin back in double digits from FY28; working capital below 150 days and falling.',

@@ -11,6 +11,7 @@ const AERO = 'Global aircraft supply chain — qualified parts';
 const ENERGY = 'Energy turbines and fuel cells — aerospace-grade parts sold into power';
 const ELEC = 'Indian defence electronics and systems';
 const MAT = 'Strategic materials and naval components';
+const DEF_EMS = 'Defence electronics built to order (contract makers)';
 
 export const defence: SectorOverview = {
     sector: 'Defence',
@@ -772,13 +773,13 @@ export const defence: SectorOverview = {
             watch: 'A disclosed order book above ₹25cr; a first sizeable defence order; operating cash turning positive.',
         },
         {
-            company: 'Centum Electronics', rank: 12, stance: 'PRICED', segment: ELEC,
+            company: 'Centum Electronics', rank: 12, stance: 'PRICED', segment: DEF_EMS,
             what: "Bengaluru maker of defence, space and radar systems to its own designs (28% of sales), plus contract manufacturing for global industrial and semiconductor-equipment customers (72%); India-only since leaving France in June 2026.",
             view: "**Real design skill, but Q1 undercut the story.** The order book is ₹1,797cr (+31%), own-design order inflow rose 150% in Q1 and semiconductor-equipment sales passed ₹100cr in FY26. But Q1 revenue grew only 11% at an 11.3% margin, guidance slipped to about 25% growth and ‘above 13%’ margin, stock is 254 days, and the chairman sold 4.53% in 2025. The price needs about {need:Centum Electronics|31}% against my ~24%, so I move it from follow to wait. **9 Dec 2026:** the price briefly fitted in November and CRISIL raised its rating two notches to A-/Stable on 7 December, but the price reads {label:Centum Electronics|full} again and the Q2 results call is still to be read here, so it stays wait.",
             watch: 'Own-design revenue jumping in H2 (helicopter radar, satellites); semiconductor sales toward $25–30m; lease terms for the new plant on promoter-group land.',
         },
         {
-            company: 'Vinyas Innovativ', rank: 13, stance: 'SCALEUP', segment: ELEC,
+            company: 'Vinyas Innovativ', rank: 13, stance: 'SCALEUP', segment: DEF_EMS,
             what: "Mysuru contract manufacturer of circuit boards, cables and systems for defence, aerospace, industrial and medical customers, about half exported; listed on the NSE SME platform and reporting half-yearly.",
             view: "**A defence order book at a full price, with related-party questions.** FY26 revenue grew 30% to ₹514cr at a 12% margin, the order book is ₹1,309cr (2.5 times sales), and CRISIL upgraded it to A- in August. But operating cash was −₹32cr, the promoter owns 29%, and shareholders approved up to ₹550cr of dealings with two part-owned associates. The price needs about {need:Vinyas Innovativ|27–28}% a year against my ~24%. **4 Oct 2026:** the price check now reads {label:Vinyas Innovativ|fits} after the share fell, but it stays wait: no profit has yet arrived as operating cash over five years, and the H1 FY27 results (October–November) must show cash before it can move up. **9 Dec 2026:** the H1 FY27 margin of 11.7% met the raised 11–12% guide, but that was never the question; it stays wait until the H1 cash flow shows profit arriving as cash. Singularity Equity Fund rose above 5% in November by converting warrants, part of the ₹150cr issue already counted here.",
             watch: 'H1 FY27 results in October: March receivables collected and operating cash positive; revenue flowing through Nexus and the US associate; the remaining ₹89cr of warrant money.',

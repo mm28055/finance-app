@@ -344,7 +344,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Cyient DLM',
-        segment: 'Global aircraft supply chain — qualified parts',
+        segment: 'Aircraft electronics and wiring, built to print',
         tagline: "Hyderabad and Mysuru contract manufacturer for aerospace, defence, medical and industrial customers, 94% exported; part of the Cyient engineering group.",
         revenue: '₹1,261cr (FY26, consolidated)',
         products: [
