@@ -109,7 +109,7 @@ export function NotesPanel() {
     const images = imagesIn(content);
 
     return (
-        <div className={`fixed inset-0 z-50 md:inset-auto md:bottom-6 md:left-64 md:w-[560px] bg-white md:rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.12)] flex flex-col animate-in slide-in-from-bottom-5 duration-300 overflow-hidden ${isMinimized ? 'md:h-auto' : 'md:h-[640px]'}`}>
+        <div className={`fixed inset-0 z-50 md:inset-auto md:bottom-6 md:left-64 md:w-[820px] md:max-w-[calc(100vw-18rem)] bg-white md:rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.12)] flex flex-col animate-in slide-in-from-bottom-5 duration-300 overflow-hidden ${isMinimized ? 'md:h-auto' : 'md:h-[min(880px,calc(100vh-3rem))]'}`}>
 
             {/* Header */}
             <div className="p-4 border-b border-gray-100 flex justify-between items-center bg-white/80 backdrop-blur-md z-10 sticky top-0">
