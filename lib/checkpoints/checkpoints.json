@@ -4,7 +4,7 @@
   {
    "id": "krishna-defence-and-allied-industries-q3fy27-1",
    "company": "Krishna Defence & Allied Industries",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Order book passing ₹150cr by December as the ₹289cr tender pipeline converts",
    "metric": "orderBook",
    "op": ">=",
@@ -18,7 +18,7 @@
   {
    "id": "krishna-defence-and-allied-industries-q4fy27-1",
    "company": "Krishna Defence & Allied Industries",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "FY27 revenue growth of 30%-plus as guided",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -30,7 +30,7 @@
   {
    "id": "krishna-defence-and-allied-industries-q3fy27-2",
    "company": "Krishna Defence & Allied Industries",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Bulb-bar orders from the next-generation corvette programme",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -39,7 +39,7 @@
   {
    "id": "krishna-defence-and-allied-industries-q2fy27-1",
    "company": "Krishna Defence & Allied Industries",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Late-delivery charges falling (₹9.97cr in FY26) and inventory rebuilding from the ₹16.3cr March low",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -52,7 +52,7 @@
   {
    "id": "astra-microwave-products-q4fy27-1",
    "company": "Astra Microwave Products",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "FY27 revenue reaching ₹1,350cr (±₹25cr) after a weak Q1",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -61,7 +61,7 @@
   {
    "id": "astra-microwave-products-q2fy27-1",
    "company": "Astra Microwave Products",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "QRSAM and Su-30 production orders won",
    "due": "Q2 FY27",
    "ifMet": "View improves",
@@ -71,7 +71,7 @@
   {
    "id": "astra-microwave-products-q3fy27-1",
    "company": "Astra Microwave Products",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "About ₹130cr of warrant money received by December",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -80,7 +80,7 @@
   {
    "id": "astra-microwave-products-q4fy27-2",
    "company": "Astra Microwave Products",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "FY27 margin similar to FY26 as guided",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -89,7 +89,7 @@
   {
    "id": "data-patterns-india-q4fy27-1",
    "company": "Data Patterns (India)",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "FY27 order inflow reaching about ₹2,000cr",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -98,7 +98,7 @@
   {
    "id": "data-patterns-india-q4fy27-2",
    "company": "Data Patterns (India)",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Operating cash above half of profit",
    "due": "Q4 FY27",
    "ifMet": "View improves (profit turning into cash)",
@@ -108,7 +108,7 @@
   {
    "id": "data-patterns-india-q4fy27-3",
    "company": "Data Patterns (India)",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "FY27 revenue growth of 20–25% as guided",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -120,7 +120,7 @@
   {
    "id": "data-patterns-india-q4fy27-4",
    "company": "Data Patterns (India)",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "FY27 margin within the widened 35–40% guide",
    "metric": "fyEbitdaMargin",
    "op": ">=",
@@ -132,7 +132,7 @@
   {
    "id": "mtar-technologies-q3fy27-1",
    "company": "MTAR Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Phase 2 hot-box capacity on time in Q3 FY27",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -141,7 +141,7 @@
   {
    "id": "mtar-technologies-q4fy27-1",
    "company": "MTAR Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Phase 3 hot-box capacity on time by March 2027",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -156,7 +156,7 @@
   {
    "id": "mtar-technologies-q4fy27-2",
    "company": "MTAR Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "FY27 revenue growth of 80% (±5%) as guided",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -168,7 +168,7 @@
   {
    "id": "mtar-technologies-q2fy27-1",
    "company": "MTAR Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "No second hot-box supplier added at Bloom",
    "due": "Q2 FY27",
    "ifMissed": "Single-customer risk rises",
@@ -182,7 +182,7 @@
   {
    "id": "sansera-engineering-q4fy27-1",
    "company": "Sansera Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Aerospace, defence and semiconductor revenue of ₹550–600cr in FY27",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -191,7 +191,7 @@
   {
    "id": "sansera-engineering-q4fy27-2",
    "company": "Sansera Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "FY27 revenue growth in the high teens to 20% (raised guide)",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -203,7 +203,7 @@
   {
    "id": "sansera-engineering-q4fy27-3",
    "company": "Sansera Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Free cash turning positive in FY27",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -212,7 +212,7 @@
   {
    "id": "sansera-engineering-q2fy27-1",
    "company": "Sansera Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "New hangar's part approvals and NADCAP for surface treatment",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -221,7 +221,7 @@
   {
    "id": "raymond-q4fy27-1",
    "company": "Raymond",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Operating cash catching up with operating profit (₹42cr in FY26)",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -230,7 +230,7 @@
   {
    "id": "raymond-q2fy27-1",
    "company": "Raymond",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Aerospace revenue growth of 25%-plus as committed",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -243,7 +243,7 @@
   {
    "id": "raymond-q4fy27-2",
    "company": "Raymond",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Aerospace margin moving from 21% towards the 25% target",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -252,7 +252,7 @@
   {
    "id": "raymond-q2fy27-2",
    "company": "Raymond",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Use of the promoter warrant money disclosed",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -265,7 +265,7 @@
   {
    "id": "azad-engineering-q3fy27-1",
    "company": "Azad Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "H2 FY27 revenue growth above 30% as new plants ship",
    "metric": "revenueYoY",
    "op": ">=",
@@ -278,7 +278,7 @@
   {
    "id": "azad-engineering-q4fy27-1",
    "company": "Azad Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Positive operating cash without more bill discounting",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -287,7 +287,7 @@
   {
    "id": "azad-engineering-q4fy27-2",
    "company": "Azad Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Working capital falling to 160–180 days by the second half of FY27",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -296,7 +296,7 @@
   {
    "id": "azad-engineering-q2fy27-1",
    "company": "Azad Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Operating margin within the 32–35% guide",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -311,7 +311,7 @@
   {
    "id": "unimech-aerospace-q2fy27-1",
    "company": "Unimech Aerospace",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Serial parts and the FACC contract replacing one-off tooling",
    "due": "Q2 FY27",
    "ifMet": "Condition to look again",
@@ -325,7 +325,7 @@
   {
    "id": "unimech-aerospace-q4fy27-1",
    "company": "Unimech Aerospace",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Utilisation above 70% (from 58%)",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -334,7 +334,7 @@
   {
    "id": "unimech-aerospace-q4fy27-2",
    "company": "Unimech Aerospace",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "FY27 margin of 34–35% as guided (raised)",
    "metric": "fyEbitdaMargin",
    "op": ">=",
@@ -346,7 +346,7 @@
   {
    "id": "unimech-aerospace-q2fy27-2",
    "company": "Unimech Aerospace",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Size and price of the ₹750cr share sale",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -359,7 +359,7 @@
   {
    "id": "zen-technologies-q3fy27-1",
    "company": "Zen Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "₹700–800cr of simulator orders and a large anti-drone order by Q3",
    "due": "Q3 FY27",
    "ifMet": "Condition to look again",
@@ -370,7 +370,7 @@
   {
    "id": "zen-technologies-q4fy27-1",
    "company": "Zen Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Order book reaching ₹2,500cr by March 2027",
    "metric": "orderBook",
    "op": ">=",
@@ -382,7 +382,7 @@
   {
    "id": "zen-technologies-q4fy27-2",
    "company": "Zen Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Working capital back under 200 days (257 now)",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -391,7 +391,7 @@
   {
    "id": "aequs-q4fy27-1",
    "company": "Aequs",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Consumer arm at EBITDA breakeven by Q4 FY27, with utilisation rising from 22% to 40–50%",
    "due": "Q4 FY27",
    "ifMet": "Condition to look again",
@@ -408,7 +408,7 @@
   {
    "id": "aequs-q3fy27-1",
    "company": "Aequs",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "22 October shareholder vote on the ₹650cr promoter warrants",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -417,7 +417,7 @@
   {
    "id": "aequs-q4fy27-2",
    "company": "Aequs",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Consolidated operating cash turning positive",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -426,7 +426,7 @@
   {
    "id": "aequs-q4fy27-3",
    "company": "Aequs",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "FY27 revenue growth of 45–50% as guided",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -438,7 +438,7 @@
   {
    "id": "ideaforge-technology-q4fy27-1",
    "company": "ideaForge Technology",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Army fast-track and field-commander drone orders placed in H2 FY27, before the book runs out after December",
    "due": "Q4 FY27",
    "ifMet": "Condition to look again",
@@ -449,7 +449,7 @@
   {
    "id": "ideaforge-technology-q2fy27-1",
    "company": "ideaForge Technology",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Gross margin back in the 50–55% band (49% in Q1)",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -458,7 +458,7 @@
   {
    "id": "ideaforge-technology-q4fy27-2",
    "company": "ideaForge Technology",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Less development spending capitalised than FY26's ₹81.6cr",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -467,7 +467,7 @@
   {
    "id": "avantel-q2fy27-1",
    "company": "Avantel",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Quarterly revenue above ₹80cr",
    "metric": "revenue",
    "op": ">=",
@@ -479,7 +479,7 @@
   {
    "id": "avantel-q2fy27-2",
    "company": "Avantel",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Operating margin above 24%",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -491,7 +491,7 @@
   {
    "id": "avantel-q4fy27-1",
    "company": "Avantel",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "FY27 revenue of about ₹300cr as guided",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -500,7 +500,7 @@
   {
    "id": "avantel-q2fy27-3",
    "company": "Avantel",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Sale of the Imeds health subsidiary, with receivables and inventory falling",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -514,7 +514,7 @@
   {
    "id": "mishra-dhatu-nigam-midhani-q3fy27-1",
    "company": "Mishra Dhatu Nigam (MIDHANI)",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Margin back to 20–21% from Q3 FY27 (15% in Q1)",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -526,7 +526,7 @@
   {
    "id": "mishra-dhatu-nigam-midhani-q2fy27-1",
    "company": "Mishra Dhatu Nigam (MIDHANI)",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Approval of the ₹1,000cr modernisation",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -535,7 +535,7 @@
   {
    "id": "mishra-dhatu-nigam-midhani-q4fy27-1",
    "company": "Mishra Dhatu Nigam (MIDHANI)",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "FY27 revenue growth above FY26's 12.5%",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -547,7 +547,7 @@
   {
    "id": "digilogic-systems-h1fy27-1",
    "company": "Digilogic Systems",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "₹100cr-plus of orders promised by September, visible in the H1 FY27 results",
    "due": "H1 FY27",
    "ifMissed": "No change to the view (second missed promise)",
@@ -557,7 +557,7 @@
   {
    "id": "digilogic-systems-h2fy27-1",
    "company": "Digilogic Systems",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "FY27 revenue growth of 25–30% as guided",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -569,7 +569,7 @@
   {
    "id": "digilogic-systems-h1fy27-2",
    "company": "Digilogic Systems",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "AGM vote on the proposed family pay (about ₹3.1cr fixed plus up to 8% of profit)",
    "due": "H1 FY27",
    "createdOn": "2026-09-29",
@@ -583,7 +583,7 @@
   {
    "id": "apollo-micro-systems-q4fy27-1",
    "company": "Apollo Micro Systems",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Underwater-mine order signed, expected December–January",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -592,7 +592,7 @@
   {
    "id": "apollo-micro-systems-q3fy27-1",
    "company": "Apollo Micro Systems",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Premier Explosives consolidating from Q3",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -601,7 +601,7 @@
   {
    "id": "apollo-micro-systems-q2fy27-1",
    "company": "Apollo Micro Systems",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Promoter pledge (about 39%) actually falling",
    "due": "Q2 FY27",
    "ifMissed": "No change to the view",
@@ -611,7 +611,7 @@
   {
    "id": "apollo-micro-systems-q4fy27-2",
    "company": "Apollo Micro Systems",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Order book of ₹3,500–4,000cr by March 2027",
    "metric": "orderBook",
    "op": ">=",
@@ -623,7 +623,7 @@
   {
    "id": "axiscades-technologies-q2fy27-1",
    "company": "AXISCADES Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Both phases of the Akkodis sale proceeds actually received on the new dates",
    "due": "Q2 FY27",
    "ifMissed": "No change to the view",
@@ -633,7 +633,7 @@
   {
    "id": "axiscades-technologies-q2fy27-2",
    "company": "AXISCADES Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Retained business reporting a margin in the mid-teens (4.7% now), covering interest and depreciation",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -642,7 +642,7 @@
   {
    "id": "axiscades-technologies-q2fy27-3",
    "company": "AXISCADES Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Aerospace acquisition signed and closed, with its price disclosed",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -656,7 +656,7 @@
   {
    "id": "rossell-techsys-q2fy27-1",
    "company": "Rossell Techsys",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "The ₹300cr QIP actually closing",
    "due": "Q2 FY27",
    "ifMissed": "No change to the view",
@@ -666,7 +666,7 @@
   {
    "id": "rossell-techsys-q2fy27-2",
    "company": "Rossell Techsys",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Margin above 16% once the loss-making Boeing batch ends",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -681,7 +681,7 @@
   {
    "id": "rossell-techsys-q4fy27-1",
    "company": "Rossell Techsys",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Positive operating cash flow",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -690,7 +690,7 @@
   {
    "id": "rossell-techsys-q4fy27-2",
    "company": "Rossell Techsys",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "FY27 revenue growth of 80–90% as guided",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -702,7 +702,7 @@
   {
    "id": "aartech-solonics-q2fy27-1",
    "company": "Aartech Solonics",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "A disclosed order book above ₹25cr",
    "due": "Q2 FY27",
    "ifMissed": "No change to the view",
@@ -712,7 +712,7 @@
   {
    "id": "aartech-solonics-q2fy27-2",
    "company": "Aartech Solonics",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "A first sizeable defence order beyond trial quantities",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -721,7 +721,7 @@
   {
    "id": "aartech-solonics-q4fy27-1",
    "company": "Aartech Solonics",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Operating cash turning positive",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -10501,7 +10501,7 @@
   {
    "id": "centum-electronics-q4fy27-1",
    "company": "Centum Electronics",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Own-design defence revenue jumping in H2 FY27 (helicopter radar, satellites)",
    "due": "Q4 FY27",
    "ifMissed": "No change to the view",
@@ -10511,7 +10511,7 @@
   {
    "id": "centum-electronics-q4fy27-2",
    "company": "Centum Electronics",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "FY27 revenue up about 25%, as guided (was 25–30%)",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -10523,7 +10523,7 @@
   {
    "id": "centum-electronics-q4fy27-3",
    "company": "Centum Electronics",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "FY27 operating margin above about 13%, as guided",
    "metric": "fyEbitdaMargin",
    "op": ">=",
@@ -10535,7 +10535,7 @@
   {
    "id": "centum-electronics-q2fy27-1",
    "company": "Centum Electronics",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Lease terms disclosed for the new plant on promoter-group land",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -10544,7 +10544,7 @@
   {
    "id": "vinyas-innovativ-h1fy27-1",
    "company": "Vinyas Innovativ",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "H1 FY27: March receivables collected and operating cash positive",
    "due": "H1 FY27",
    "createdOn": "2026-09-29",
@@ -10553,7 +10553,7 @@
   {
    "id": "vinyas-innovativ-h1fy27-2",
    "company": "Vinyas Innovativ",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "H1 FY27 operating margin within the raised 11–12% guide",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -10569,7 +10569,7 @@
   {
    "id": "vinyas-innovativ-h2fy27-1",
    "company": "Vinyas Innovativ",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "FY27 revenue growth of 25–30%, as guided",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -10581,7 +10581,7 @@
   {
    "id": "cyient-dlm-q2fy27-1",
    "company": "Cyient DLM",
-   "sector": "EMS & Electronics",
+   "sector": "Aerospace",
    "text": "Operating margin reaching the promised 11–13% (current guide 10–11%)",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -10597,7 +10597,7 @@
   {
    "id": "cyient-dlm-q2fy27-2",
    "company": "Cyient DLM",
-   "sector": "EMS & Electronics",
+   "sector": "Aerospace",
    "text": "Revenue growth in every quarter, as guided",
    "metric": "revenueYoY",
    "op": ">=",
@@ -10613,7 +10613,7 @@
   {
    "id": "cyient-dlm-q2fy27-3",
    "company": "Cyient DLM",
-   "sector": "EMS & Electronics",
+   "sector": "Aerospace",
    "text": "Working capital falling from 161 days toward 120",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -10626,7 +10626,7 @@
   {
    "id": "cyient-dlm-q2fy27-4",
    "company": "Cyient DLM",
-   "sector": "EMS & Electronics",
+   "sector": "Aerospace",
    "text": "First AI-hardware and robotics orders",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -24837,7 +24837,7 @@
   {
    "id": "azad-engineering-dedicated-plants-ramp-m1",
    "company": "Azad Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Stabilisation of the new plants fully closed",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -24847,7 +24847,7 @@
   {
    "id": "azad-engineering-dedicated-plants-ramp-m2",
    "company": "Azad Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Substantive revenue from the new plants (H2 FY27 growth)",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -24857,7 +24857,7 @@
   {
    "id": "azad-engineering-remaining-plants-m1",
    "company": "Azad Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Civil construction of the remaining plants complete",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -24867,7 +24867,7 @@
   {
    "id": "raymond-gudipalli-m1",
    "company": "Raymond",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Gudipalli plant starts commercial production",
    "due": "Q3 FY28",
    "createdOn": "2026-09-29",
@@ -24877,7 +24877,7 @@
   {
    "id": "aartech-solonics-narmadapuram-m1",
    "company": "Aartech Solonics",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Narmadapuram plant starts operations",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -24887,7 +24887,7 @@
   {
    "id": "mishra-dhatu-nigam-midhani-modernisation-m1",
    "company": "Mishra Dhatu Nigam (MIDHANI)",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Modernisation capex proposal approved and announced",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -24897,7 +24897,7 @@
   {
    "id": "rossell-techsys-leased-facility-m1",
    "company": "Rossell Techsys",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Leased facility operating",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -24907,7 +24907,7 @@
   {
    "id": "avantel-vijayawada-m1",
    "company": "Avantel",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Vijayawada plant inaugurated",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -24917,7 +24917,7 @@
   {
    "id": "unimech-aerospace-saudi-jv-m1",
    "company": "Unimech Aerospace",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Saudi joint-venture capex done (gross block about double)",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -24927,7 +24927,7 @@
   {
    "id": "axiscades-technologies-aero-acquisition-m1",
    "company": "AXISCADES Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Aerospace acquisition signed and closed",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -24942,7 +24942,7 @@
   {
    "id": "axiscades-technologies-q2fy27-4",
    "company": "AXISCADES Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "No new one-off provisions: reported and \"normalised\" operating profit within about ₹3cr of each other (the Q1 gap was ₹13.1cr, of which ₹9.62cr was a provision on an aged defence receivable)",
    "due": "Q2 FY27",
    "ifMet": "The Q1 adjustments were one-offs",
@@ -24953,7 +24953,7 @@
   {
    "id": "axiscades-technologies-q2fy27-5",
    "company": "AXISCADES Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Figures on the call and in the presentation agree (in Q1 the CFO said XiDA margin 33%, defence operating profit ₹13cr and phase 2 proceeds about ₹525cr; the slides said 29.7%, ₹11.2cr and ₹718cr)",
    "due": "Q2 FY27",
    "ifMissed": "Disclosure quality stays a concern in a year of carve-outs",
@@ -24963,7 +24963,7 @@
   {
    "id": "axiscades-technologies-q3fy27-1",
    "company": "AXISCADES Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "XiDA: growth of the original business shown separately from the business transferred in (which earned a 46.2% margin in Q1), and the two large new customers placing repeat orders",
    "due": "Q3 FY27",
    "ifMet": "XiDA is a repeatable business, not only an acquired one",
@@ -24974,7 +24974,7 @@
   {
    "id": "axiscades-technologies-q4fy27-1",
    "company": "AXISCADES Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Aerospace manufacturing at a yearly run rate above ₹375cr of revenue and ₹84cr of operating profit, as management targets (₹6.1cr of revenue in Q1; includes Cloud Wave)",
    "due": "Q4 FY27",
    "ifMet": "The ₹74cr of aerospace profit sold has been replaced",
@@ -24985,7 +24985,7 @@
   {
    "id": "axiscades-technologies-q4fy27-2",
    "company": "AXISCADES Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "The kept business covers its interest and depreciation from reported operating profit, with no adjustments (Q1: ₹8.7cr against ₹8.9cr of interest and ₹8.8cr of depreciation)",
    "due": "Q4 FY27",
    "ifMet": "The rebuild pays for itself: grounds to improve the view",
@@ -24996,7 +24996,7 @@
   {
    "id": "axiscades-technologies-q4fy27-3",
    "company": "AXISCADES Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Defence orders turning into cash: the aged Ministry of Defence receivable recovered or not provided for again, and defence receivables not growing faster than defence revenue (₹4,557cr of forecast orders rests on this)",
    "due": "Q4 FY27",
    "ifMissed": "Order visibility is not becoming cash",
@@ -25006,7 +25006,7 @@
   {
    "id": "sansera-engineering-ads-hangar-m1",
    "company": "Sansera Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "New ADS hangar commissioned",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -25016,7 +25016,7 @@
   {
    "id": "sansera-engineering-surface-treatment-m1",
    "company": "Sansera Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "NADCAP approval for surface treatment",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -25026,7 +25026,7 @@
   {
    "id": "mtar-technologies-hotbox-phase2-m1",
    "company": "MTAR Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Hot-box Phase 2 commissioned",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -25042,7 +25042,7 @@
   {
    "id": "mtar-technologies-hotbox-phase3-m1",
    "company": "MTAR Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Hot-box Phase 3 completed",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -25058,7 +25058,7 @@
   {
    "id": "mtar-technologies-oil-gas-plant-m1",
    "company": "MTAR Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Oil and gas plant commissioned",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -25072,7 +25072,7 @@
   {
    "id": "aequs-hubballi-consumer-m1",
    "company": "Aequs",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Consumer utilisation reaches 40–50%",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -25088,7 +25088,7 @@
   {
    "id": "aequs-hubballi-consumer-m2",
    "company": "Aequs",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Consumer segment at EBITDA break-even",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -25104,7 +25104,7 @@
   {
    "id": "apollo-micro-systems-unit-3-m1",
    "company": "Apollo Micro Systems",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Unit 3 in full production",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -25114,7 +25114,7 @@
   {
    "id": "apollo-micro-systems-premier-m1",
    "company": "Apollo Micro Systems",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Premier Explosives consolidated",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -25124,7 +25124,7 @@
   {
    "id": "digilogic-systems-udaan-m1",
    "company": "Digilogic Systems",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Udaan plant starts production",
    "due": "H1 FY29",
    "createdOn": "2026-09-29",
@@ -29477,7 +29477,7 @@
   {
    "id": "centum-electronics-new-plant-m1",
    "company": "Centum Electronics",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Centum's spending on the new plant begins",
    "due": "Q4 FY28",
    "createdOn": "2026-09-29",
@@ -29487,7 +29487,7 @@
   {
    "id": "vinyas-innovativ-expansion-25k-m1",
    "company": "Vinyas Innovativ",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "New capacity available",
    "due": "H1 FY27",
    "createdOn": "2026-09-29",
@@ -35521,7 +35521,7 @@
   {
    "id": "raymond-shift-1",
    "company": "Raymond",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Aerospace revenue of at least ₹490cr in FY27 (the 25% commitment)",
    "due": "Q4 FY27",
    "createdOn": "2026-10-07",
@@ -35531,7 +35531,7 @@
   {
    "id": "raymond-shift-2",
    "company": "Raymond",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Aerospace at least 21% of the two engineering segments' FY27 revenue (19% in FY26)",
    "due": "Q4 FY27",
    "createdOn": "2026-10-07",
@@ -35541,7 +35541,7 @@
   {
    "id": "raymond-shift-3",
    "company": "Raymond",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Five-year slice of the aerospace order book above ₹2,765cr",
    "due": "Q2 FY27",
    "createdOn": "2026-10-07",
@@ -35551,7 +35551,7 @@
   {
    "id": "raymond-shift-4",
    "company": "Raymond",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "First revenue from the Tejas structural-assembly order",
    "due": "Q1 FY28",
    "createdOn": "2026-10-07",
@@ -35561,7 +35561,7 @@
   {
    "id": "raymond-shift-5",
    "company": "Raymond",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Gudipalli aerospace plant starts commercial production by December 2027",
    "due": "Q3 FY28",
    "createdOn": "2026-10-07",
@@ -35571,7 +35571,7 @@
   {
    "id": "raymond-shift-6",
    "company": "Raymond",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Any acquisition funded by the warrant money: what it adds to aerospace and at what price",
    "due": "Q4 FY28",
    "createdOn": "2026-10-07",
@@ -35581,7 +35581,7 @@
   {
    "id": "sansera-engineering-shift-1",
    "company": "Sansera Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "ADS revenue of at least ₹550cr in FY27 (guide ₹550–600cr)",
    "due": "Q4 FY27",
    "createdOn": "2026-10-07",
@@ -35591,7 +35591,7 @@
   {
    "id": "sansera-engineering-shift-2",
    "company": "Sansera Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "New hangar commissioned and surface-treatment plant NADCAP-approved",
    "due": "Q3 FY27",
    "createdOn": "2026-10-07",
@@ -35601,7 +35601,7 @@
   {
    "id": "sansera-engineering-shift-3",
    "company": "Sansera Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "ADS backlog above ₹5,750cr after the order conversions management expects in Q2 and Q3",
    "due": "Q3 FY27",
    "createdOn": "2026-10-07",
@@ -35611,7 +35611,7 @@
   {
    "id": "sansera-engineering-shift-4",
    "company": "Sansera Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Non-auto at least 20% of FY27 sales (20.8% in Q1)",
    "due": "Q4 FY27",
    "createdOn": "2026-10-07",
@@ -35621,7 +35621,7 @@
   {
    "id": "sansera-engineering-shift-5",
    "company": "Sansera Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "FY28 ADS guidance of at least ₹800cr, promised around the end of FY27",
    "due": "Q4 FY27",
    "createdOn": "2026-10-07",
@@ -35631,7 +35631,7 @@
   {
    "id": "sansera-engineering-shift-6",
    "company": "Sansera Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "ADS revenue of ₹250cr or more in a single quarter",
    "due": "Q4 FY28",
    "createdOn": "2026-10-07",
@@ -38281,7 +38281,7 @@
   {
    "id": "apsisaero-h1fy27-1",
    "company": "Apsis Aerocom",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Unit 2 (about ₹60cr, 25 imported machines in the first lot) starts partial production from August 2026, as promised on the June call",
    "due": "H1 FY27",
    "ifMet": "The FY27 plan of ₹18cr from Unit 2 is alive",
@@ -38292,7 +38292,7 @@
   {
    "id": "apsisaero-h2fy27-1",
    "company": "Apsis Aerocom",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "All Unit 2 machines delivered and installed by about December 2026, so the plant can be fully running in FY28",
    "due": "H2 FY27",
    "ifMet": "The FY28 run-rate of ₹90–100cr becomes plausible",
@@ -38303,7 +38303,7 @@
   {
    "id": "apsisaero-q4fy27-1",
    "company": "Apsis Aerocom",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "FY27 revenue of about ₹48cr (₹30cr from the full first plant, ₹18cr from Unit 2), growth of about 57% on FY26's ₹30.65cr",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -38317,7 +38317,7 @@
   {
    "id": "apsisaero-q4fy27-2",
    "company": "Apsis Aerocom",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "FY27 EBITDA margin between 37% and 40%, the band the MD said he could 'confidently' hold (company basis matches Screener's: 37.5% in FY26)",
    "metric": "fyEbitdaMargin",
    "op": "between",
@@ -39874,7 +39874,7 @@
   {
    "id": "cyient-dlm-q4fy27-1",
    "company": "Cyient DLM",
-   "sector": "EMS & Electronics",
+   "sector": "Aerospace",
    "text": "H2 FY27 revenue growth above 30%, as guided in the Q2 call",
    "due": "Q4 FY27",
    "createdOn": "2026-10-28",
@@ -39883,7 +39883,7 @@
   {
    "id": "cyient-dlm-q1fy28-1",
    "company": "Cyient DLM",
-   "sector": "EMS & Electronics",
+   "sector": "Aerospace",
    "text": "Operating margin back in double digits from Q1 FY28, as promised after the FY27 guide cut to about 9%",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -39895,7 +39895,7 @@
   {
    "id": "cyient-dlm-q4fy27-2",
    "company": "Cyient DLM",
-   "sector": "EMS & Electronics",
+   "sector": "Aerospace",
    "text": "Working capital below 140 days (153 at September 2026)",
    "due": "Q4 FY27",
    "createdOn": "2026-10-28",
@@ -40943,7 +40943,7 @@
   {
    "id": "apsis-aerocom-unit-2-m1",
    "company": "Apsis Aerocom",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Partial production starts at Unit 2 (from August 2026)",
    "due": "Q2 FY27",
    "createdOn": "2026-11-07",
@@ -40953,7 +40953,7 @@
   {
    "id": "apsis-aerocom-unit-2-m2",
    "company": "Apsis Aerocom",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "All Unit 2 machines delivered and installed (by about end-December 2026)",
    "due": "Q3 FY27",
    "createdOn": "2026-11-07",
@@ -40963,7 +40963,7 @@
   {
    "id": "apsis-aerocom-unit-2-m3",
    "company": "Apsis Aerocom",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Unit 2 fully running with about 35 machines (FY28), supporting a ₹90–100cr annual run-rate with Unit 1",
    "due": "Q1 FY28",
    "createdOn": "2026-11-07",
@@ -42204,7 +42204,7 @@
   {
    "id": "krishna-defence-and-allied-industries-q4fy27-2",
    "company": "Krishna Defence & Allied Industries",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "Receivables back below ₹50cr by March 2027 (₹89cr at September after late-quarter billing; management says 45–60 day payment)",
    "due": "Q4 FY27",
    "createdOn": "2026-11-08",
@@ -42472,7 +42472,7 @@
   {
    "id": "sigma-advanced-systems-q4fy27-1",
    "company": "Sigma Advanced Systems",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "FY27 revenue of at least ₹1,900cr, the bottom of the ₹1,900–2,000cr guided on 6 November 2026; that is about 286% growth on FY26's ₹492cr and needs H2 revenue of at least ₹1,109cr after H1's ₹791cr",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -42486,7 +42486,7 @@
   {
    "id": "sigma-advanced-systems-q4fy27-2",
    "company": "Sigma Advanced Systems",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "FY27 operating margin of about 20%, as guided on 6 November 2026 (H1 was 18.6% on Screener's basis; the company's 'operational EBITDA' margin was 18.1%)",
    "metric": "fyEbitdaMargin",
    "op": ">=",
@@ -42500,7 +42500,7 @@
   {
    "id": "sigma-advanced-systems-q4fy28-1",
    "company": "Sigma Advanced Systems",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Aerospace segment EBITDA margin of 25–30% in FY28 (12–14% in Q2 FY27), and group margin a further 4–6 points higher by end FY28, as said on the 6 November 2026 call",
    "due": "Q4 FY28",
    "ifMet": "The India–UK model works and the growth estimate can rise",
@@ -42511,7 +42511,7 @@
   {
    "id": "sigma-advanced-systems-sri-city-m1",
    "company": "Sigma Advanced Systems",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Fabrication, surface-treatment and testing processes live at Sri City (Q1 FY27 presentation: 'going live in Q4 FY27'), with Rolls-Royce source-change approval for Sri City parts",
    "due": "Q4 FY27",
    "createdOn": "2026-11-10",
@@ -42521,7 +42521,7 @@
   {
    "id": "sigma-advanced-systems-sri-city-m2",
    "company": "Sigma Advanced Systems",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Rest of the 500,000 sq ft Sri City campus running, about 12 months after September 2026 (press release of 10 Sep 2026)",
    "due": "Q2 FY28",
    "createdOn": "2026-11-10",
@@ -42531,7 +42531,7 @@
   {
    "id": "sigma-advanced-systems-acquisitions-m1",
    "company": "Sigma Advanced Systems",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Shareholders approve the up-to-₹3,000cr raise by postal ballot (notice approved by the board on 6 November 2026)",
    "due": "Q3 FY27",
    "createdOn": "2026-11-10",
@@ -42541,7 +42541,7 @@
   {
    "id": "sigma-advanced-systems-acquisitions-m2",
    "company": "Sigma Advanced Systems",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "First acquisition closed ('possibly Q3, Q4', 6 November 2026 call)",
    "due": "Q4 FY27",
    "createdOn": "2026-11-10",
@@ -42551,7 +42551,7 @@
   {
    "id": "tonbo-imaging-q4fy27-1",
    "company": "Tonbo Imaging",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "FY27 revenue of at least about ₹440cr, i.e. H2 FY27 above H1's ₹219cr: about 21% growth on FY26's ₹363cr. The CFO said on 6 November that H2 revenue is 'likely to be materially better than H1', backed by the ₹250cr order book and ₹408cr under negotiation",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -42565,7 +42565,7 @@
   {
    "id": "tonbo-imaging-q4fy27-2",
    "company": "Tonbo Imaging",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "FY27 operating margin above H1's 14.2%, as the CFO expects once higher H2 revenue spreads the largely fixed staff cost (FY26: 29%, helped by an ₹18.8cr provision write-back)",
    "metric": "fyEbitdaMargin",
    "op": ">=",
@@ -42577,7 +42577,7 @@
   {
    "id": "tonbo-imaging-q3fy27-1",
    "company": "Tonbo Imaging",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "A large part of the ₹408cr of contracts under negotiation (about ₹250cr tactical, the rest platform, including the up-to-€13m European seeker option) signed as firm orders by the Q3 FY27 results; on 6 November the CFO hoped to convert the pipeline 'in the next 2 to 3 months'",
    "due": "Q3 FY27",
    "ifMissed": "Revenue visibility stays weak; the order book was only ₹250cr at September",
@@ -42587,7 +42587,7 @@
   {
    "id": "tonbo-imaging-hpm-m1",
    "company": "Tonbo Imaging",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "High-power microwave system past technology readiness level 4: product-engineering and testing risk retired by FY29, as the CEO said on 6 November 2026",
    "due": "Q4 FY29",
    "createdOn": "2026-11-10",
@@ -42597,7 +42597,7 @@
   {
    "id": "tonbo-imaging-hpm-m2",
    "company": "Tonbo Imaging",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "text": "First high-power microwave systems delivered to customers (the Indian Navy and a European buyer hold letters of intent for 11 units), not before FY29–FY30 per the CEO",
    "due": "Q4 FY30",
    "createdOn": "2026-11-10",
@@ -43259,7 +43259,7 @@
   {
    "id": "mtar-technologies-hotbox-phase3-m2",
    "company": "MTAR Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Hot-box Phase 3 expansion fully completed (management: by June 2028)",
    "due": "Q1 FY29",
    "createdOn": "2026-11-29",
@@ -43269,7 +43269,7 @@
   {
    "id": "mtar-technologies-oil-gas-plant-m2",
    "company": "MTAR Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "text": "Oil and gas plant operational (management: by end of November 2026)",
    "due": "Q3 FY27",
    "createdOn": "2026-11-29",

@@ -20,7 +20,7 @@
     {
       "id": "2026-12-18|Centum Electronics|move",
       "company": "Centum Electronics",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-12-18",
       "kind": "move",
       "pct": 7.5,
@@ -429,7 +429,7 @@
     {
       "id": "2026-12-17|Unimech Aerospace|move",
       "company": "Unimech Aerospace",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-12-17",
       "kind": "move",
       "pct": 9.9,
@@ -500,7 +500,7 @@
     {
       "id": "2026-12-16|Data Patterns (India)|move",
       "company": "Data Patterns (India)",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-12-16",
       "kind": "move",
       "pct": 8.7,
@@ -592,7 +592,7 @@
     {
       "id": "2026-12-16|Raymond|move",
       "company": "Raymond",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-12-16",
       "kind": "move",
       "pct": -5,
@@ -618,7 +618,7 @@
     {
       "id": "2026-12-16|Sansera Engineering|holder",
       "company": "Sansera Engineering",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-12-16",
       "kind": "holder",
       "tone": "watch",
@@ -833,7 +833,7 @@
     {
       "id": "2026-12-15|Raymond|move",
       "company": "Raymond",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-12-15",
       "kind": "move",
       "pct": -5,
@@ -1530,7 +1530,7 @@
     {
       "id": "2026-12-08|Centum Electronics|move",
       "company": "Centum Electronics",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-12-08",
       "kind": "move",
       "pct": 13.3,
@@ -1545,7 +1545,7 @@
     {
       "id": "2026-12-08|Data Patterns (India)|move",
       "company": "Data Patterns (India)",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-12-08",
       "kind": "move",
       "pct": 9.6,
@@ -1653,7 +1653,7 @@
     {
       "id": "2026-12-08|Rossell Techsys|move",
       "company": "Rossell Techsys",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-12-08",
       "kind": "move",
       "pct": 8.8,
@@ -2850,7 +2850,7 @@
     {
       "id": "2026-12-01|Krishna Defence & Allied Industries|move",
       "company": "Krishna Defence & Allied Industries",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-12-01",
       "kind": "move",
       "pct": 7.6,
@@ -2876,7 +2876,7 @@
     {
       "id": "2026-12-01|MTAR Technologies|move",
       "company": "MTAR Technologies",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-12-01",
       "kind": "move",
       "pct": 20,
@@ -2917,7 +2917,7 @@
     {
       "id": "2026-12-01|Sigma Advanced Systems|move",
       "company": "Sigma Advanced Systems",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-12-01",
       "kind": "move",
       "pct": 5,
@@ -2971,7 +2971,7 @@
     {
       "id": "2026-12-01|Vinyas Innovativ|move",
       "company": "Vinyas Innovativ",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-12-01",
       "kind": "move",
       "pct": 8.1,
@@ -3332,7 +3332,7 @@
     {
       "id": "2026-11-27|ideaForge Technology|move",
       "company": "ideaForge Technology",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-11-27",
       "kind": "move",
       "pct": 7.9,
@@ -3371,7 +3371,7 @@
     {
       "id": "2026-11-27|Krishna Defence & Allied Industries|move",
       "company": "Krishna Defence & Allied Industries",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-11-27",
       "kind": "move",
       "pct": 7.2,
@@ -3425,7 +3425,7 @@
     {
       "id": "2026-11-27|Raymond|move",
       "company": "Raymond",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-11-27",
       "kind": "move",
       "pct": 8.1,
@@ -4026,7 +4026,7 @@
     {
       "id": "2026-11-25|Rossell Techsys|move",
       "company": "Rossell Techsys",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-11-25",
       "kind": "move",
       "pct": -7.9,
@@ -4561,7 +4561,7 @@
     {
       "id": "2026-11-19|Apsis Aerocom|move",
       "company": "Apsis Aerocom",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-11-19",
       "kind": "move",
       "pct": 2,
@@ -4873,7 +4873,7 @@
     {
       "id": "2026-11-18|Apsis Aerocom|move",
       "company": "Apsis Aerocom",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-11-18",
       "kind": "move",
       "pct": 2,
@@ -4886,7 +4886,7 @@
     {
       "id": "2026-11-18|Azad Engineering|holder",
       "company": "Azad Engineering",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-11-18",
       "kind": "holder",
       "tone": "watch",
@@ -5092,7 +5092,7 @@
     {
       "id": "2026-11-18|Tonbo Imaging|move",
       "company": "Tonbo Imaging",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-11-18",
       "kind": "move",
       "pct": -7,
@@ -5133,7 +5133,7 @@
     {
       "id": "2026-11-17|Apsis Aerocom|move",
       "company": "Apsis Aerocom",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-11-17",
       "kind": "move",
       "pct": 2,
@@ -5278,7 +5278,7 @@
     {
       "id": "2026-11-17|Sigma Advanced Systems|move",
       "company": "Sigma Advanced Systems",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-11-17",
       "kind": "move",
       "pct": 5,
@@ -5839,7 +5839,7 @@
     {
       "id": "2026-11-13|Apollo Micro Systems|move",
       "company": "Apollo Micro Systems",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-11-13",
       "kind": "move",
       "pct": 8.1,
@@ -5854,7 +5854,7 @@
     {
       "id": "2026-11-13|Apsis Aerocom|move",
       "company": "Apsis Aerocom",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-11-13",
       "kind": "move",
       "pct": 2,
@@ -6051,7 +6051,7 @@
     {
       "id": "2026-11-13|Sigma Advanced Systems|move",
       "company": "Sigma Advanced Systems",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-11-13",
       "kind": "move",
       "pct": -5,
@@ -6131,7 +6131,7 @@
     {
       "id": "2026-11-12|Apsis Aerocom|move",
       "company": "Apsis Aerocom",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-11-12",
       "kind": "move",
       "pct": 2,
@@ -6295,7 +6295,7 @@
     {
       "id": "2026-11-11|Apollo Micro Systems|move",
       "company": "Apollo Micro Systems",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-11-11",
       "kind": "move",
       "pct": 9.7,
@@ -6308,7 +6308,7 @@
     {
       "id": "2026-11-11|Apsis Aerocom|move",
       "company": "Apsis Aerocom",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-11-11",
       "kind": "move",
       "pct": 2,
@@ -6349,7 +6349,7 @@
     {
       "id": "2026-11-11|Avantel|move",
       "company": "Avantel",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-11-11",
       "kind": "move",
       "pct": 14.4,
@@ -6739,7 +6739,7 @@
     {
       "id": "2026-11-09|Data Patterns (India)|move",
       "company": "Data Patterns (India)",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-11-09",
       "kind": "move",
       "pct": 8.7,
@@ -7483,7 +7483,7 @@
     {
       "id": "2026-11-05|Cyient DLM|move",
       "company": "Cyient DLM",
-      "sector": "EMS & Electronics",
+      "sector": "Aerospace",
       "date": "2026-11-05",
       "kind": "move",
       "pct": 8,
@@ -8308,7 +8308,7 @@
     {
       "id": "2026-11-04|Unimech Aerospace|move",
       "company": "Unimech Aerospace",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-11-04",
       "kind": "move",
       "pct": 9.3,
@@ -8375,7 +8375,7 @@
     {
       "id": "2026-11-03|Aartech Solonics|move",
       "company": "Aartech Solonics",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-11-03",
       "kind": "move",
       "pct": 10.1,
@@ -8429,7 +8429,7 @@
     {
       "id": "2026-11-03|Apsis Aerocom|move",
       "company": "Apsis Aerocom",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-11-03",
       "kind": "move",
       "pct": -2,
@@ -9281,7 +9281,7 @@
     {
       "id": "2026-11-02|Zen Technologies|move",
       "company": "Zen Technologies",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-11-02",
       "kind": "move",
       "pct": 8.3,
@@ -9309,7 +9309,7 @@
     {
       "id": "2026-10-30|Aartech Solonics|move",
       "company": "Aartech Solonics",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-10-30",
       "kind": "move",
       "pct": -7.7,
@@ -9487,7 +9487,7 @@
     {
       "id": "2026-10-30|ideaForge Technology|move",
       "company": "ideaForge Technology",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-10-30",
       "kind": "move",
       "pct": -7.1,
@@ -10071,7 +10071,7 @@
     {
       "id": "2026-10-28|Aartech Solonics|move",
       "company": "Aartech Solonics",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-10-28",
       "kind": "move",
       "pct": -7.8,
@@ -10469,7 +10469,7 @@
     {
       "id": "2026-10-27|Aequs|move",
       "company": "Aequs",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-10-27",
       "kind": "move",
       "pct": -9.6,
@@ -10525,7 +10525,7 @@
     {
       "id": "2026-10-27|Data Patterns (India)|move",
       "company": "Data Patterns (India)",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-10-27",
       "kind": "move",
       "pct": 9.2,
@@ -10636,7 +10636,7 @@
     {
       "id": "2026-10-27|ideaForge Technology|move",
       "company": "ideaForge Technology",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-10-27",
       "kind": "move",
       "pct": 10,
@@ -10950,7 +10950,7 @@
     {
       "id": "2026-10-26|Apollo Micro Systems|move",
       "company": "Apollo Micro Systems",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-10-26",
       "kind": "move",
       "pct": 9.6,
@@ -11293,7 +11293,7 @@
     {
       "id": "2026-10-23|Aartech Solonics|move",
       "company": "Aartech Solonics",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-10-23",
       "kind": "move",
       "pct": -12.3,
@@ -11460,7 +11460,7 @@
     {
       "id": "2026-10-22|Apsis Aerocom|move",
       "company": "Apsis Aerocom",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-10-22",
       "kind": "move",
       "pct": -2,
@@ -11764,7 +11764,7 @@
     {
       "id": "2026-10-21|Mishra Dhatu Nigam (MIDHANI)|policy|china-tungsten-export-ban",
       "company": "Mishra Dhatu Nigam (MIDHANI)",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-10-21",
       "kind": "policy",
       "tone": "watch",
@@ -11874,7 +11874,7 @@
     {
       "id": "2026-10-19|Cyient DLM|move",
       "company": "Cyient DLM",
-      "sector": "EMS & Electronics",
+      "sector": "Aerospace",
       "date": "2026-10-19",
       "kind": "move",
       "pct": -16.7,
@@ -12206,7 +12206,7 @@
     {
       "id": "2026-10-16|Cyient DLM|move",
       "company": "Cyient DLM",
-      "sector": "EMS & Electronics",
+      "sector": "Aerospace",
       "date": "2026-10-16",
       "kind": "move",
       "pct": -12.9,
@@ -13015,7 +13015,7 @@
     {
       "id": "2026-10-12|Cyient DLM|holder",
       "company": "Cyient DLM",
-      "sector": "EMS & Electronics",
+      "sector": "Aerospace",
       "date": "2026-10-12",
       "kind": "holder",
       "tone": "watch",
@@ -13099,7 +13099,7 @@
     {
       "id": "2026-10-12|ideaForge Technology|move",
       "company": "ideaForge Technology",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-10-12",
       "kind": "move",
       "pct": 10,
@@ -13908,7 +13908,7 @@
     {
       "id": "2026-10-06|Krishna Defence & Allied Industries|move",
       "company": "Krishna Defence & Allied Industries",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-10-06",
       "kind": "move",
       "pct": 9.3,
@@ -14094,7 +14094,7 @@
     {
       "id": "2026-10-05|Krishna Defence & Allied Industries|move",
       "company": "Krishna Defence & Allied Industries",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-10-05",
       "kind": "move",
       "pct": 20,
@@ -14133,7 +14133,7 @@
     {
       "id": "2026-10-05|Raymond|move",
       "company": "Raymond",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-10-05",
       "kind": "move",
       "pct": 8.6,
@@ -14381,7 +14381,7 @@
     {
       "id": "2026-09-30|AXISCADES Technologies|move",
       "company": "AXISCADES Technologies",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-09-30",
       "kind": "move",
       "pct": 7.9,
@@ -14506,7 +14506,7 @@
     {
       "id": "2026-09-30|MTAR Technologies|move",
       "company": "MTAR Technologies",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-09-30",
       "kind": "move",
       "pct": 5,
@@ -14616,7 +14616,7 @@
     {
       "id": "2026-09-29|AXISCADES Technologies|move",
       "company": "AXISCADES Technologies",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-09-29",
       "kind": "move",
       "pct": 10,
@@ -14631,7 +14631,7 @@
     {
       "id": "2026-09-29|Azad Engineering|move",
       "company": "Azad Engineering",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-09-29",
       "kind": "move",
       "pct": 7,
@@ -14646,7 +14646,7 @@
     {
       "id": "2026-09-29|Centum Electronics|move",
       "company": "Centum Electronics",
-      "sector": "Aerospace defence",
+      "sector": "Defence",
       "date": "2026-09-29",
       "kind": "move",
       "pct": 7.6,
@@ -15080,7 +15080,7 @@
     {
       "id": "2026-09-24|Raymond|move",
       "company": "Raymond",
-      "sector": "Aerospace defence",
+      "sector": "Aerospace",
       "date": "2026-09-24",
       "kind": "move",
       "pct": 8,

@@ -243,7 +243,7 @@
   },
   {
     "company": "AXISCADES Technologies",
-    "sector": "Aerospace defence",
+    "sector": "Defence",
     "subject": "Promoter sale: Sep 2026",
     "why": "Promoter Jupiter Capital sold about 10.9% of AXISCADES on 28–29 Sep 2026, taking its stake to about 44.8% (found while researching management). Check the filing for price and buyer, add a dated sentence to the company section and weigh it in the call.",
     "addedOn": "2026-09-29",
@@ -306,7 +306,7 @@
   },
   {
     "company": "Vinyas Innovativ",
-    "sector": "Aerospace defence",
+    "sector": "Defence",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
     "addedOn": "2026-10-01",
@@ -514,7 +514,7 @@
   },
   {
     "company": "Digilogic Systems",
-    "sector": "Aerospace defence",
+    "sector": "Defence",
     "subject": "New General 30 Sep 2026",
     "why": "General 30 Sep 2026 (held after the note was written). Add any new guidance, targets or plans to this company's section.",
     "addedOn": "2026-10-06",
@@ -1256,7 +1256,7 @@
   },
   {
     "company": "Aequs",
-    "sector": "Aerospace defence",
+    "sector": "Aerospace",
     "subject": "Shareholding Sep 2026",
     "why": "Pledged share of promoter holding jumped to 25.4% from 0% (Jun 2026 → Sep 2026) — find out why (sale, dilution, pledge) and update the sector note",
     "addedOn": "2026-10-16",
@@ -1304,7 +1304,7 @@
   },
   {
     "company": "Aartech Solonics",
-    "sector": "Aerospace defence",
+    "sector": "Defence",
     "subject": "Big holder change: Sep 2026",
     "why": "Kailash Kabra (public holder) cut its stake from 5.1% to 1.46%. Find out why (block deal, share issue, index change, fund exit) and mention it in the company's section only if it matters.",
     "addedOn": "2026-10-19",
@@ -1928,7 +1928,7 @@
   },
   {
     "company": "Apsis Aerocom",
-    "sector": "Aerospace defence",
+    "sector": "Aerospace",
     "subject": "Not in the Aerospace defence note",
     "why": "Add a company section to the Aerospace defence note (or write the note if the sector has none).",
     "addedOn": "2026-10-20",
@@ -3216,7 +3216,7 @@
   },
   {
     "company": "AXISCADES Technologies",
-    "sector": "Aerospace defence",
+    "sector": "Defence",
     "subject": "Shareholding Sep 2026",
     "why": "Promoter holding fell 13.2 pts (58% in Jun 2026 → 44.8% in Sep 2026) — find out why (sale, dilution, pledge) and update the sector note",
     "addedOn": "2026-10-26",
@@ -3280,7 +3280,7 @@
   },
   {
     "company": "Cyient DLM",
-    "sector": "EMS & Electronics",
+    "sector": "Aerospace",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-10-26",
@@ -3352,7 +3352,7 @@
   },
   {
     "company": "Cyient DLM",
-    "sector": "EMS & Electronics",
+    "sector": "Aerospace",
     "subject": "Checkpoint missed: cyient-dlm-q2fy27-1",
     "why": "Operating margin reaching the promised 11–13% (current guide 10–11%) — actual 8.7% (missed).  Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-10-26",
@@ -3360,7 +3360,7 @@
   },
   {
     "company": "Cyient DLM",
-    "sector": "EMS & Electronics",
+    "sector": "Aerospace",
     "subject": "Checkpoint met: cyient-dlm-q2fy27-2",
     "why": "Revenue growth in every quarter, as guided — actual 26.4% (met).  Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-10-26",
@@ -3928,7 +3928,7 @@
   },
   {
     "company": "Aequs",
-    "sector": "Aerospace defence",
+    "sector": "Aerospace",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-10-30",
@@ -4227,7 +4227,7 @@
   },
   {
     "company": "Unimech Aerospace",
-    "sector": "Aerospace defence",
+    "sector": "Aerospace",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-02",
@@ -4659,7 +4659,7 @@
   },
   {
     "company": "Krishna Defence & Allied Industries",
-    "sector": "Aerospace defence",
+    "sector": "Defence",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants. 6 Nov 2026: the transcript is filed only on NSE, which this session cannot reach; left open for the next run.",
     "addedOn": "2026-11-04",
@@ -4915,7 +4915,7 @@
   },
   {
     "company": "MTAR Technologies",
-    "sector": "Aerospace defence",
+    "sector": "Aerospace",
     "subject": "Call drift: follow → Fits",
     "why": "Call is follow; the price check has moved from full to fits since the note — a possible upgrade to own. Revisit the call.",
     "addedOn": "2026-11-05",
@@ -5175,7 +5175,7 @@
   },
   {
     "company": "Raymond",
-    "sector": "Aerospace defence",
+    "sector": "Aerospace",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-06",
@@ -5551,7 +5551,7 @@
   },
   {
     "company": "Zen Technologies",
-    "sector": "Aerospace defence",
+    "sector": "Defence",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-09",
@@ -5911,7 +5911,7 @@
   },
   {
     "company": "MTAR Technologies",
-    "sector": "Aerospace defence",
+    "sector": "Aerospace",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-09",
@@ -6864,7 +6864,7 @@
   },
   {
     "company": "Sigma Advanced Systems",
-    "sector": "Aerospace defence",
+    "sector": "Aerospace",
     "exDate": null,
     "subject": "Shareholding Sep 2026",
     "why": "Promoter holding fell 5.1 pts (71.2% in Jun 2026 → 66.1% in Sep 2026) — find out why (sale, dilution, pledge) and update the sector note",
@@ -6889,7 +6889,7 @@
   },
   {
     "company": "Sigma Advanced Systems",
-    "sector": "Aerospace defence",
+    "sector": "Aerospace",
     "subject": "Not in the Aerospace defence note",
     "why": "Add a company section to the Aerospace defence note (or write the note if the sector has none).",
     "addedOn": "2026-11-10",
@@ -6897,7 +6897,7 @@
   },
   {
     "company": "Tonbo Imaging",
-    "sector": "Aerospace defence",
+    "sector": "Defence",
     "subject": "Not in the Aerospace defence note",
     "why": "Add a company section to the Aerospace defence note (or write the note if the sector has none).",
     "addedOn": "2026-11-10",
@@ -7117,7 +7117,7 @@
   },
   {
     "company": "Tonbo Imaging",
-    "sector": "Aerospace defence",
+    "sector": "Defence",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-11",
@@ -7125,7 +7125,7 @@
   },
   {
     "company": "Sigma Advanced Systems",
-    "sector": "Aerospace defence",
+    "sector": "Aerospace",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-11",
@@ -7349,7 +7349,7 @@
   },
   {
     "company": "Centum Electronics",
-    "sector": "Aerospace defence",
+    "sector": "Defence",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-11",
@@ -7739,7 +7739,7 @@
   },
   {
     "company": "ideaForge Technology",
-    "sector": "Aerospace defence",
+    "sector": "Defence",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-12",
@@ -8363,7 +8363,7 @@
   },
   {
     "company": "Rossell Techsys",
-    "sector": "Aerospace defence",
+    "sector": "Aerospace",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-13",
@@ -8459,7 +8459,7 @@
   },
   {
     "company": "Rossell Techsys",
-    "sector": "Aerospace defence",
+    "sector": "Aerospace",
     "subject": "Checkpoint missed: rossell-techsys-q2fy27-2",
     "why": "Margin above 16% once the loss-making Boeing batch ends — actual 13.8% (missed).  Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-11-13"
@@ -8618,7 +8618,7 @@
   },
   {
     "company": "Sansera Engineering",
-    "sector": "Aerospace defence",
+    "sector": "Aerospace",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-16",
@@ -8842,7 +8842,7 @@
   },
   {
     "company": "Azad Engineering",
-    "sector": "Aerospace defence",
+    "sector": "Aerospace",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-16",
@@ -8882,7 +8882,7 @@
   },
   {
     "company": "Digilogic Systems",
-    "sector": "Aerospace defence",
+    "sector": "Defence",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-16",
@@ -8906,7 +8906,7 @@
   },
   {
     "company": "Azad Engineering",
-    "sector": "Aerospace defence",
+    "sector": "Aerospace",
     "subject": "Checkpoint met: azad-engineering-q2fy27-1",
     "why": "Operating margin within the 32–35% guide — actual 37.7% (met).  Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-11-16"
@@ -9202,7 +9202,7 @@
   },
   {
     "company": "Data Patterns (India)",
-    "sector": "Aerospace defence",
+    "sector": "Defence",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-17",
@@ -9431,7 +9431,7 @@
   },
   {
     "company": "Vinyas Innovativ",
-    "sector": "Aerospace defence",
+    "sector": "Defence",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-18",
@@ -9510,7 +9510,7 @@
   },
   {
     "company": "Vinyas Innovativ",
-    "sector": "Aerospace defence",
+    "sector": "Defence",
     "subject": "Checkpoint met: vinyas-innovativ-h1fy27-2",
     "why": "H1 FY27 operating margin within the raised 11–12% guide — actual 11.7% (met).  Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-11-18",
@@ -9711,7 +9711,7 @@
   },
   {
     "company": "Apsis Aerocom",
-    "sector": "Aerospace defence",
+    "sector": "Aerospace",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-20",
@@ -9759,7 +9759,7 @@
   },
   {
     "company": "Astra Microwave Products",
-    "sector": "Aerospace defence",
+    "sector": "Defence",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-20",
@@ -10319,7 +10319,7 @@
   },
   {
     "company": "Apollo Micro Systems",
-    "sector": "Aerospace defence",
+    "sector": "Defence",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-20",
@@ -10351,7 +10351,7 @@
   },
   {
     "company": "AXISCADES Technologies",
-    "sector": "Aerospace defence",
+    "sector": "Defence",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-20",
@@ -10885,7 +10885,7 @@
   },
   {
     "company": "Centum Electronics",
-    "sector": "Aerospace defence",
+    "sector": "Defence",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from stretched to fits since the note. Revisit the call.",
     "addedOn": "2026-11-25",
@@ -10978,7 +10978,7 @@
   },
   {
     "company": "Mishra Dhatu Nigam (MIDHANI)",
-    "sector": "Aerospace defence",
+    "sector": "Defence",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-26",
@@ -11328,7 +11328,7 @@
   },
   {
     "company": "Vinyas Innovativ",
-    "sector": "Aerospace defence",
+    "sector": "Defence",
     "subject": "Big holder change: Dec 2026",
     "why": "Singularity Equity Fund I (DII) raised its stake from 1.74% to 5.25%. Find out why (block deal, share issue, index change, fund exit) and mention it in the company's section only if it matters.",
     "addedOn": "2026-12-09",

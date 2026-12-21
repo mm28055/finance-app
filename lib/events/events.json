@@ -217,7 +217,7 @@
   },
   {
    "company": "Centum Electronics",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "kind": "call",
    "date": "2026-11-05",
    "time": "16:00 hours (IST)",
@@ -1046,7 +1046,7 @@
   },
   {
    "company": "Sansera Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "kind": "results",
    "date": "2026-11-05",
    "quarter": "Q2 FY27",
@@ -1495,7 +1495,7 @@
   },
   {
    "company": "Azad Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "kind": "results",
    "date": "2026-11-06",
    "quarter": "Q2 FY27",
@@ -1595,7 +1595,7 @@
   },
   {
    "company": "Data Patterns (India)",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "kind": "results",
    "date": "2026-11-06",
    "quarter": "Q2 FY27",
@@ -1985,7 +1985,7 @@
   },
   {
    "company": "Rossell Techsys",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "kind": "call",
    "date": "2026-11-06",
    "time": "4:00 pm",
@@ -1994,7 +1994,7 @@
   },
   {
    "company": "Rossell Techsys",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "kind": "results",
    "date": "2026-11-06",
    "quarter": "Q2 FY27",
@@ -2027,7 +2027,7 @@
   },
   {
    "company": "Sansera Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "kind": "call",
    "date": "2026-11-06",
    "time": "10:00 am",
@@ -2295,7 +2295,7 @@
   },
   {
    "company": "Apsis Aerocom",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "kind": "results",
    "date": "2026-11-07",
    "quarter": "Q2 FY27",
@@ -2303,7 +2303,7 @@
   },
   {
    "company": "Azad Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "kind": "call",
    "date": "2026-11-07",
    "time": "12:00 Noon, IST",
@@ -2393,7 +2393,7 @@
   },
   {
    "company": "Data Patterns (India)",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "kind": "call",
    "date": "2026-11-09",
    "time": "11:00 am",
@@ -2533,7 +2533,7 @@
   },
   {
    "company": "Mishra Dhatu Nigam (MIDHANI)",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "kind": "results",
    "date": "2026-11-11",
    "quarter": "Q2 FY27",
@@ -2600,7 +2600,7 @@
   },
   {
    "company": "Vinyas Innovativ",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "kind": "results",
    "date": "2026-11-11",
    "quarter": "Q2 FY27",
@@ -2656,7 +2656,7 @@
   },
   {
    "company": "Astra Microwave Products",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "kind": "results",
    "date": "2026-11-12",
    "quarter": "Q2 FY27",
@@ -3084,7 +3084,7 @@
   },
   {
    "company": "Vinyas Innovativ",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "kind": "call",
    "date": "2026-11-12",
    "time": "4:00 pm",
@@ -3143,7 +3143,7 @@
   },
   {
    "company": "Astra Microwave Products",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "kind": "call",
    "date": "2026-11-13",
    "time": "2:00 pm",
@@ -3170,7 +3170,7 @@
   },
   {
    "company": "AXISCADES Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "kind": "results",
    "date": "2026-11-13",
    "quarter": "Q2 FY27",
@@ -3919,7 +3919,7 @@
   },
   {
    "company": "Aartech Solonics",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "kind": "results",
    "date": "2026-11-14",
    "quarter": "Q2 FY27",
@@ -3951,7 +3951,7 @@
   },
   {
    "company": "Apsis Aerocom",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "kind": "call",
    "date": "2026-11-14",
    "time": "12:00 pm",
@@ -4232,7 +4232,7 @@
   },
   {
    "company": "AXISCADES Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "kind": "call",
    "date": "2026-11-16",
    "time": "4:30 pm",
@@ -4759,7 +4759,7 @@
   },
   {
    "company": "Mishra Dhatu Nigam (MIDHANI)",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "kind": "call",
    "date": "2026-11-19",
    "time": "11:00 hrs",

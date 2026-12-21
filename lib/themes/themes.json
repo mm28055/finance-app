@@ -5,7 +5,7 @@
   {
    "key": "defence",
    "label": "Defence",
-   "scope": "Companies outside the Aerospace & defence sector with defence revenue, orders or committed defence capex.",
+   "scope": "Companies outside the Defence sector with defence revenue, orders or committed defence capex.",
    "companies": [
     {
      "company": "Premier Explosives",

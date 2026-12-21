@@ -25,7 +25,6 @@ export const emsElectronics: SectorOverview = {
         // My base-case earnings growth, % a year over three to five years (section 6).
         myGrowth: {
             'Avalon Tech': 27,
-            'Cyient DLM': 25,
             'Aimtron': 28,
             'Syrma SGS Tech.': 24,
             'Kaynes Technology': 20,
@@ -53,7 +52,6 @@ export const emsElectronics: SectorOverview = {
             note: 'Aimtron, Sahasra and Maxvolt (SME platforms) report half-yearly: H1 and H2 FY26 sit in the Q2 and Q4 columns.',
             values: {
                 'Avalon Tech': [9, 10, 11, 12, 12],
-                'Cyient DLM': [9, 10, 9, 12, 10],
                 'Aimtron': [null, 24, null, 20, null],
                 'Syrma SGS Tech.': [9, 10, 13, 12, 10],
                 'Kaynes Technology': [17, 16, 15, 16, 16],
@@ -81,7 +79,6 @@ export const emsElectronics: SectorOverview = {
             note: 'Blank where a comparable period is not filed. Virtuoso began filing consolidated results in FY25.',
             values: {
                 'Avalon Tech': [62, 39, 49, 40, 50],
-                'Cyient DLM': [8, -20, -32, -14, 35],
                 'Aimtron': [null, 112, null, 75, null],
                 'Syrma SGS Tech.': [-19, 38, 45, 59, 68],
                 'Kaynes Technology': [34, 58, 22, 26, 41],
@@ -94,7 +91,6 @@ export const emsElectronics: SectorOverview = {
             },
             cellNotes: {
                 'Kaynes Technology': 'Q1 FY27: core EMS grew about 48%; smart-meter sales fell 12% because the company slowed supplies until state utilities pay.',
-                'Cyient DLM': 'FY26 revenue fell as large programmes ended; growth returned in Q4 FY26.',
                 'PG Electroplast': 'Air-conditioner sales swing with the summer: a weak season in 2025, a strong one in 2026.',
                 'Maxvolt Energy Indus': 'Half-years against the same half a year earlier, from a small base (₹40cr in H1 FY25).',
             },
@@ -110,7 +106,6 @@ export const emsElectronics: SectorOverview = {
             note: 'Returns fell at IKIO, Kaynes and PG Electroplast after they raised equity and built plants that are not yet full.',
             values: {
                 'Avalon Tech': [24, 17, 6, 13, 19],
-                'Cyient DLM': [null, null, 14, 11, 10],
                 'Aimtron': [-6, 45, 34, 29, 29],
                 'Syrma SGS Tech.': [16, 15, 10, 12, 17],
                 'Kaynes Technology': [25, 22, 15, 14, 13],
@@ -136,7 +131,6 @@ export const emsElectronics: SectorOverview = {
             note: 'Consumer-durable makers run short cycles because brands pay quickly; defence and aerospace makers carry long ones because programmes take years.',
             values: {
                 'Avalon Tech': [152, 187, 223, 182, 160],
-                'Cyient DLM': [null, 150, 131, 189, 270],
                 'Aimtron': [194, 296, 257, 161, 241],
                 'Syrma SGS Tech.': [99, 95, 76, 52, 48],
                 'Kaynes Technology': [148, 162, 123, 102, 193],
@@ -162,7 +156,6 @@ export const emsElectronics: SectorOverview = {
             note: 'Operating cash is after tax, so 70–80% is healthy. Negative means the business consumed cash while reporting a profit. Blank where operating profit was negative or not filed.',
             values: {
                 'Avalon Tech': [16, -12, 27, 22, 33, 18],
-                'Cyient DLM': [null, 61, -64, -45, 43, -5],
                 'Aimtron': [null, -36, 29, -56, -4, -10],
                 'Syrma SGS Tech.': [-10, -36, -54, 54, 53, 20],
                 'Kaynes Technology': [22, -25, 34, -20, -104, -41],
@@ -176,7 +169,6 @@ export const emsElectronics: SectorOverview = {
             cellNotes: {
                 'Amber Enterprises': 'High because brands pay quickly and suppliers give credit; the cash then goes into factories and acquisitions (free cash −₹826cr over five years).',
                 'Kaynes Technology': 'FY26: −₹600cr of operating cash on ₹578cr of operating profit, mostly unpaid smart-meter bills.',
-                'Cyient DLM': 'Four years (FY23–FY26).',
                 'Sahasra Electronic': 'Three years (FY24–FY26).',
                 'Maxvolt Energy Indus': 'FY22 blank: operating profit was close to zero. Five years: −₹84cr of operating cash against ₹58cr of operating profit.',
             },
@@ -192,7 +184,6 @@ export const emsElectronics: SectorOverview = {
             note: 'Shows who funds growth from its own cash and who needs borrowing or new shares. Acquisitions are not included, which flatters Amber, Kaynes and Aimtron.',
             values: {
                 'Avalon Tech': [-0.2, -4.2, -2.2, -1.9, 0.2, -1.5],
-                'Cyient DLM': [null, 5.5, -8.8, -7.4, 0.7, -3.4],
                 'Aimtron': [-53.8, -11.7, 3.3, -19.6, -2.5, -9.4],
                 'Syrma SGS Tech.': [-8.1, -9.2, -14.2, -1.8, 2.0, -4.7],
                 'Kaynes Technology': [-3.0, -8.9, -16.3, -37.9, -50.7, -32.9],
@@ -205,7 +196,6 @@ export const emsElectronics: SectorOverview = {
             },
             cellNotes: {
                 'Kaynes Technology': 'FY25–FY26: about ₹800cr a year on chip-packaging and circuit-board plants, plus unpaid smart-meter bills.',
-                'Cyient DLM': 'Four filed years (FY23–FY26).',
                 'Sahasra Electronic': 'Three filed years (FY24–FY26).',
                 'Aimtron': 'FY22: a small base (₹26cr of sales) and a new plant.',
                 'Maxvolt Energy Indus': 'FY22: a tiny base (₹6cr of sales). FY25–FY26: stock and dealer credit grew with sales, which more than doubled each year.',
@@ -223,7 +213,6 @@ export const emsElectronics: SectorOverview = {
             note: 'How many years of operating profit it would take to repay net debt. Below zero means more cash than debt. Treasury investments are not counted as cash, so companies that hold them (Syrma) look slightly more indebted than they say.',
             values: {
                 'Avalon Tech': [3.1, -0.7, 1.6, 0.7, 0.8],
-                'Cyient DLM': [null, 2.1, -3.1, 0.1, 0.4],
                 'Aimtron': [null, 0.7, 0.5, -0.9, -0.2],
                 'Syrma SGS Tech.': [1.4, 1.7, 2.7, 1.1, 0.2],
                 'Kaynes Technology': [1.8, -1.9, -4.7, -0.4, 0.2],
@@ -252,7 +241,6 @@ export const emsElectronics: SectorOverview = {
             note: 'How capital-hungry growth is. Above 10% means the company is building plants much faster than sales.',
             values: {
                 'Avalon Tech': [2.1, 2.9, 4.2, 4.2, 3.4, 3.4],
-                'Cyient DLM': [null, 1.0, 2.9, 3.3, 3.6, 2.9],
                 'Aimtron': [84.6, 2.2, 4.3, 8.2, 1.7, 7.3],
                 'Syrma SGS Tech.': [7.1, 5.8, 10.7, 6.5, 4.0, 6.5],
                 'Kaynes Technology': [5.9, 5.2, 21.2, 34.9, 34.2, 26.8],
@@ -275,10 +263,9 @@ export const emsElectronics: SectorOverview = {
             periods: FY,
             scale: 'sequential',
             source: 'Filed accounts (Screener): sales ÷ net fixed assets at year end.',
-            note: 'Higher means more sales from each rupee of plant and machinery. Assembly (Avalon, Cyient DLM) needs little plant; circuit-board, chip and compressor plants need a lot.',
+            note: 'Higher means more sales from each rupee of plant and machinery. Assembly (Avalon) needs little plant; circuit-board, chip and compressor plants need a lot.',
             values: {
                 'Avalon Tech': [7.4, 7.4, 5.9, 5.9, 8.3],
-                'Cyient DLM': [null, 5.2, 6.2, 4.4, 3.6],
                 'Aimtron': [1.0, 3.7, 4.0, 5.1, 8.9],
                 'Syrma SGS Tech.': [3.4, 3.8, 2.9, 3.3, 3.3],
                 'Kaynes Technology': [6.2, 8.5, 5.7, 3.2, 2.3],
@@ -306,7 +293,6 @@ export const emsElectronics: SectorOverview = {
             note: 'Years of work already booked. Blank where the company does not publish an order book: appliance makers work to seasonal schedules rather than a book.',
             values: {
                 'Avalon Tech': [1.3],
-                'Cyient DLM': [1.9],
                 'Aimtron': [2.3],
                 'Syrma SGS Tech.': [1.2],
                 'Kaynes Technology': [2.3],
@@ -670,7 +656,7 @@ export const emsElectronics: SectorOverview = {
                 },
                 {
                     label: 'Which profit the price is measured against',
-                    text: "The live P/E uses reported trailing profit, which misleads in four cases. **Amber**'s reported profit is well below its own ‘adjusted’ profit (₹226cr against ₹338cr in FY26), but exceptional items recur, so I do not accept the adjusted figure either; my ~22% already assumes some recovery. **Cyient DLM**'s includes the ₹19.6cr earn-out reversal, so on normalised profit it is dearer than it looks. **Sahasra**'s leans on other income, which will shrink as its IPO money is spent. **Maxvolt**'s consolidated profit is ₹3.6cr higher than its standalone profit only because of a one-off tax credit, so I measure it on the standalone figure (₹24.4cr), which also includes an H2 profit that fell 11% from H1.",
+                    text: "The live P/E uses reported trailing profit, which misleads in three cases. **Amber**'s reported profit is well below its own ‘adjusted’ profit (₹226cr against ₹338cr in FY26), but exceptional items recur, so I do not accept the adjusted figure either; my ~22% already assumes some recovery. **Sahasra**'s leans on other income, which will shrink as its IPO money is spent. **Maxvolt**'s consolidated profit is ₹3.6cr higher than its standalone profit only because of a one-off tax credit, so I measure it on the standalone figure (₹24.4cr), which also includes an H2 profit that fell 11% from H1.",
                 },
                 {
                     label: 'Fits',
@@ -682,7 +668,7 @@ export const emsElectronics: SectorOverview = {
                 },
                 {
                     label: 'Stretched',
-                    text: "**Cyient DLM** (needs about {need:Cyient DLM|31}% against my ~25%) and **Kaynes** (about {need:Kaynes Technology|28}% against ~20%) are good businesses priced ahead of what they are delivering. **PG Electroplast** (about {need:PG Electroplast|29}% against ~22%), **Virtuoso** (about {need:Virtuoso Optoelectro|33}% against ~25%) and **Amber** (about {need:Amber Enterprises|35–36}% against ~22%) are thin-margin appliance assembly priced like high-return businesses. **Sahasra** has run up since this was written and now needs close to {need:Sahasra Electronic|29}% a year against my ~20%; it is an avoid whatever the price. **The gap is widest where the accounts are weakest (Amber).**",
+                    text: "**Kaynes** (needs about {need:Kaynes Technology|28}% against my ~20%) is a good business priced ahead of what it is delivering. **PG Electroplast** (about {need:PG Electroplast|29}% against ~22%), **Virtuoso** (about {need:Virtuoso Optoelectro|33}% against ~25%) and **Amber** (about {need:Amber Enterprises|35–36}% against ~22%) are thin-margin appliance assembly priced like high-return businesses. **Sahasra** has run up since this was written and now needs close to {need:Sahasra Electronic|29}% a year against my ~20%; it is an avoid whatever the price. **The gap is widest where the accounts are weakest (Amber).**",
                 },
             ],
             embed: 'valuation',
@@ -707,12 +693,6 @@ export const emsElectronics: SectorOverview = {
             what: "Noida designer and maker of LED lighting (home, retail, refrigeration and car lamps), hearables and wearables, and Honeywell alarm products, for brands in India and abroad.",
             view: "**A price that fits, on a business that has lost its old margins.** Revenue grew 41% in Q1 and the home-lighting work for one big customer is now 27% of sales. But the operating margin has halved since FY23, guidance was trimmed to 18–20% growth at 13–14%, the cash cycle is 253 days, operating cash was only ₹88cr against ₹236cr of profit over FY22–FY26 (37%), and free cash has been negative three years running. The price needs about {need:IKIO Technologies|20}% a year, close to my ~18%.",
             watch: 'Margin holding at 13–14% as chip costs bite; Block II filling and asset turns rising from about 2 times; Signify volumes after its Dixon venture.',
-        },
-        {
-            company: 'Cyient DLM', rank: 6, stance: 'TURNAROUND', segment: HIGHMIX,
-            what: "Hyderabad, Mysuru and Bengaluru contract manufacturer for aerospace, defence, medical and industrial customers, 94% exported; 52% owned by Cyient Ltd.",
-            view: "**Growth is back; cash is not.** Revenue grew 34% in Q1 with a record ₹2,599cr order book (orders running 1.5 times sales) and Honeywell and Thales ramping up. But FY26 profit leaned on a ₹19.6cr earn-out reversal, working capital rose to 161 days, and customers above 10% of sales are 56% of revenue. **28 Oct 2026:** Q2 revenue grew 26.5% and the order book reached ₹2,813cr (orders 1.6 times sales), with box builds up 85% and working capital down to 153 days. But the margin fell to 8.7%, management cut its FY27 margin guide to about 9% from 10–11% (double digits only from FY28) because of new sales and engineering costs, Q2 profit again includes an ₹18.2cr earn-out reversal (normalised ₹15.8cr), and the AI and robotics push is only 'exploring'. The price needs about {need:Cyient DLM|29}% a year against my ~25%.",
-            watch: 'H2 FY27 growth above 30%, as guided; the margin back in double digits from FY28; working capital below 150 days and falling.',
         },
         {
             company: 'Aimtron', rank: 7, stance: 'SCALEUP', segment: HIGHMIX,

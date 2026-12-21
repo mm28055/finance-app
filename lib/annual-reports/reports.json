@@ -3,7 +3,7 @@
  "reports": [
   {
    "company": "Aartech Solonics",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "year": "FY26",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=da7209f2-d16c-4b64-90dc-f78ece853822.pdf",
    "auditor": "The auditor included an emphasis of matter regarding a management dispute with the 30% associate Enerqual Technology. Due to this dispute, the company receives no financial information from the associate. The investment is kept at its cost of ₹3 lakh without impairment testing.",
@@ -197,7 +197,7 @@
   },
   {
    "company": "Aequs",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "year": "FY26",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/5df6dd47-8094-41a8-a0da-56a373756aca.pdf",
    "auditor": "The standalone auditor's report highlighted a key audit matter regarding investments in subsidiaries, noting a cumulative impairment provision of ₹662.7 crore (70.6% of standalone assets). Additionally, the auditor remarked that the audit trail was not enabled at the application level for certain tables across significant processes between April 1 and October 9, 2025.",
@@ -598,7 +598,7 @@
   },
   {
    "company": "Apollo Micro Systems",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "year": "FY26",
    "url": "https://apollo-micro.in/api/files/reports/",
    "auditor": "The auditor flagged key audit matters including judgement on capitalising ₹75.1 crore in costs, obsolescence risk on ₹760 crore of inventory, related-party transactions, and the open purchase-price allocation for ₹145.2 crore of goodwill on IDL. The CARO report noted inadequate documentation for subsidiary loans and stated the company raised share capital to meet subsidiary obligations.",
@@ -731,7 +731,7 @@
   },
   {
    "company": "Astra Microwave Products",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "year": "FY26",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/006109cf-3709-427d-8b15-87513e040708.pdf",
    "auditor": "The auditor issued an unmodified opinion. However, they included a remark noting that an audit trail was not maintained for direct database changes. The auditor also highlighted the expected-credit-loss provision on trade receivables (a ₹14.8 crore provision against ₹708 crore in receivables) as a key audit matter.",
@@ -831,7 +831,7 @@
   },
   {
    "company": "Avantel",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "year": "FY26",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/735548e6-17af-4f49-b06f-73e4113829af.pdf",
    "auditor": "The auditor gave an unmodified opinion. They noted one Key Audit Matter regarding the valuation of trade receivables, which are mostly government dues and have no provision made against them.",
@@ -868,7 +868,7 @@
   },
   {
    "company": "AXISCADES Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "year": "FY26",
    "url": "https://axiscadespdfs.b-cdn.net/Annual%20Report/ANNUAL%20REPORTS%202025-2026/Business%20Responsibility%20and%20Sustainability%20Report/ACTL-Annual-Report-FY-2025-26.pdf",
    "auditor": "S.R. Batliboi gave an unmodified opinion but noted several CARO points. They flagged serious delays in depositing ₹59.25 lakh in provident funds, fresh loans given to subsidiaries to repay overdue loans, and missing audit trails for one software. Eleven subsidiaries were audited by other firms, who also flagged CARO clauses. A ₹150.5 crore goodwill balance was listed as a key audit matter, and ₹7.98 crore of goodwill was impaired.",
@@ -887,7 +887,7 @@
   },
   {
    "company": "Azad Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "year": "FY26",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3c0edba7-5073-4bcd-808e-64dee477b299.pdf",
    "auditor": "The auditor gave an unmodified opinion. The key audit matter was revenue cut-off. The auditor noted under CARO that the audit trail was not enabled at the database level for one accounting software, meaning direct data changes were not logged. Title deeds for property worth ₹27.2 crore are pledged with banks.",
@@ -1441,7 +1441,7 @@
   },
   {
    "company": "Centum Electronics",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "year": "FY26",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/794200c8-623d-4906-abb6-beafee998806.pdf",
    "auditor": "The auditor gave an unmodified opinion. Inventory obsolescence for the ₹457 crore balance was highlighted as a key audit matter. A CARO remark noted that audit-trail logging was not enabled for privileged-access changes. It also stated that the lease deed for the KIADB land expired in December 2023, and the title transfer is still pending.",
@@ -1724,7 +1724,7 @@
   },
   {
    "company": "Cyient DLM",
-   "sector": "EMS & Electronics",
+   "sector": "Aerospace",
    "year": "FY26",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/e9db52d2-dc53-448e-afcb-319a80320e67.pdf",
    "auditor": "S.R. Batliboi & Associates (EY) gave an unmodified opinion and noted the audit trail operated all year. They tested the ₹71.8 crore goodwill on the Altek acquisition as a key audit matter.",
@@ -1741,7 +1741,7 @@
   },
   {
    "company": "Data Patterns (India)",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "year": "FY26",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/7cce9795-d29c-4001-99bb-13870f3ac42e.pdf",
    "auditor": "Deloitte Haskins & Sells issued an unmodified opinion. Revenue recognition regarding control transfer and cut-off was named a key audit matter. The auditor noted an audit-trail gap in a third-party payroll software that was not enabled on 1–2 April 2025, and they were unable to comment on it for January to March 2026.",
@@ -1895,7 +1895,7 @@
   },
   {
    "company": "Digilogic Systems",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "year": "FY26",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=43b42017-9a07-4de2-810b-331c097360d4.pdf",
    "auditor": "The auditor's report contains no qualifications or adverse remarks. A CARO point confirms that IPO funds were applied for their stated purposes.",
@@ -3147,7 +3147,7 @@
   },
   {
    "company": "ideaForge Technology",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "year": "FY26",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3197bd93-cd6f-483e-a942-680404dab873.pdf",
    "auditor": "The auditor provided an unmodified opinion but highlighted two Key Audit Matters. First, they flagged the capitalization of product under development due to the risk that costs are capitalized without meeting proper criteria. Second, they flagged revenue recognition, noting the risk that revenue might be booked early to meet expectations.",
@@ -3938,7 +3938,7 @@
   },
   {
    "company": "Krishna Defence & Allied Industries",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "year": "FY26",
    "url": "https://archives.nseindia.com/annual_reports/AR_29415_KRISHNADEF_2025_2026_A_3617486_20062026172705.pdf",
    "auditor": "The auditor gave an unmodified opinion with no key audit matters reported. The report also noted that the audit trail operated successfully.",
@@ -4346,7 +4346,7 @@
   },
   {
    "company": "Mishra Dhatu Nigam (MIDHANI)",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "year": "FY26",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=de1b3f89-90a9-4fa9-97ff-20a2b6b4e3c8.pdf",
    "auditor": "The auditor re-issued the reports with an 'Other Matter' added at the CAG's request, noting the FY26 accounts were approved without an audit committee because the company had no independent directors. An emphasis of matter stated that receivables, payables, and advances are subject to balance confirmation. Key audit matters included revenue recognition, inventory valuation, and raw-material consumption. Under CARO, the auditor noted that conveyance deeds for 275 acres of land are not yet in the company's name, and 1.5 acres are encroached.",
@@ -4448,7 +4448,7 @@
   },
   {
    "company": "MTAR Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "year": "FY26",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=99b4f1ca-070a-4ee0-b54e-37e99d14d78b.pdf",
    "auditor": "The auditor gave an unmodified opinion. The only key audit matter was revenue recognition, covering ₹147.4 crore in domestic sales and ₹717.9 crore in exports. The auditor also remarked that electronic backups of the books were not kept on servers in India from April to August 2025.",
@@ -5325,7 +5325,7 @@
   },
   {
    "company": "Raymond",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "year": "FY26",
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9acf1216-e428-42a8-8b82-1300b9e55a02.pdf",
    "auditor": "The auditor gave an unmodified opinion with an emphasis of matter regarding the realty-demerger accounting. The fair value of ₹1,695 crore in investments was flagged as a key audit matter. The auditor noted that the accounting software audit trail was not operated throughout the year for the holding company, five subsidiaries, one associate, and one joint venture. There were also adverse CARO remarks regarding property and asset records at JKMPTL, JKMGAL, and Everblue Apparel.",
@@ -5529,7 +5529,7 @@
   },
   {
    "company": "Rossell Techsys",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "year": "FY26",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=126084a5-1d9d-4a73-a8fb-85af28d22318.pdf",
    "auditor": "The auditor gave an unmodified opinion but included an emphasis of matter. They noted that 18 months after the company's demerger, supply agreements with some customers are still in the name of the promoter's tea company, Rossell India Ltd. As a result, those supplies and revenues have been routed through the demerged entity.",
@@ -5792,7 +5792,7 @@
   },
   {
    "company": "Sansera Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "year": "FY26",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ad34d837-f408-46ae-ace7-f1c0d7435854.pdf",
    "auditor": "Deloitte Haskins & Sells gave an unmodified opinion but noted revenue cut-off as a key audit matter. The auditor flagged that the accounting software's audit trail feature was not enabled between 1 April 2023 and 20 May 2024. The auditors also reported two fraud instances: a former employee forged invoices to misappropriate ₹1.22 crore, and subsidiary Fitwel Tools & Forgings suffered ₹9.12 crore in fraudulent payments.",
@@ -6138,7 +6138,7 @@
   },
   {
    "company": "Sigma Advanced Systems",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "year": "FY26",
    "url": "https://nsearchives.nseindia.com/annual_reports/AR_31892_SIGMAADV_2025_2026_A_7695356_08092026180505.pdf",
    "auditor": "The auditor issued an unmodified opinion with an emphasis of matter on the merger accounting and a GST dispute over joint-development transactions, where ₹16.8 crore was paid under protest. Key audit matters included uncertain tax positions and the merger. A separate auditor noted the UK subsidiary generated ₹348 crore in revenue but recorded a ₹19.1 crore net loss.",
@@ -7167,7 +7167,7 @@
   },
   {
    "company": "Unimech Aerospace",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "year": "FY26",
    "url": "https://nsearchives.nseindia.com/annual_reports/AR_30184_UNIMECH_2025_2026_A_8036853_04082026171506.pdf",
    "auditor": "The auditor gave an unmodified opinion. The key audit matter was the timing of revenue recognition. The CARO report was clean regarding loans, noting regular repayments. The CARO report also noted outstanding standalone guarantees of ₹115 crore for a subsidiary and outstanding loans of ₹52.3 crore at the end of March 2026.",
@@ -7314,7 +7314,7 @@
   },
   {
    "company": "Vinyas Innovativ",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "year": "FY26",
    "url": "https://archives.nseindia.com/annual_reports/SME_AR_30897_VINYAS_2025_2026_A_4018107_31082026173022.pdf",
    "auditor": "The auditor gave an unmodified opinion on the company's financial results.",
@@ -7623,7 +7623,7 @@
   },
   {
    "company": "Zen Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "year": "FY26",
    "url": "https://www.zentechnologies.com/assets/uploads/files/zen-technologies-limited-33rd-Annual-Report-2025-26.pdf",
    "auditor": "The auditor gave an unmodified opinion. The key audit matter was the timing of revenue recognition. An 'Other Matter' paragraph noted that 11 subsidiaries, an associate, and a joint venture were audited by other auditors. The CARO report contained one qualification for the subsidiary Anawave regarding the title deeds of its property.",

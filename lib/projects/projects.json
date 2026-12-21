@@ -4,7 +4,7 @@
   {
    "id": "azad-engineering-dedicated-plants-ramp",
    "company": "Azad Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "name": "Ramp-up of four dedicated customer plants (Tumkur-Bollaram)",
    "what": "Dedicated turbine-part plants for GE, Siemens Energy, Mitsubishi and Baker Hughes (Baker Hughes opened April 2026), now filling to committed volumes",
    "cost": "About ₹900cr spent on plants over two years",
@@ -17,7 +17,7 @@
   {
    "id": "azad-engineering-remaining-plants",
    "company": "Azad Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "name": "Remaining dedicated plants at the Azad Center of Excellence",
    "what": "The other four of eight customer-dedicated plants still under construction or in capital work in progress",
    "expectedStart": "Q4 FY27",
@@ -29,7 +29,7 @@
   {
    "id": "raymond-gudipalli",
    "company": "Raymond",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "name": "Gudipalli greenfield aerospace plant (Andhra Pradesh)",
    "what": "New aerospace plant at Gudipalli, Andhra Pradesh, just over the Karnataka border (management calls it near Bengaluru airport), adding special processes and heat treatment; a training and production facility nearby comes first",
    "cost": "₹510cr (aerospace part of a ₹1,000cr five-year plan)",
@@ -42,7 +42,7 @@
   {
    "id": "aartech-solonics-narmadapuram",
    "company": "Aartech Solonics",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "name": "Narmadapuram energy-storage and power-equipment plant",
    "what": "New plant on land allotted by the MP government in the Narmadapuram cluster, for energy storage (ultracapacitors) and power equipment",
    "expectedStart": "Q4 FY27",
@@ -53,7 +53,7 @@
   {
    "id": "mishra-dhatu-nigam-midhani-modernisation",
    "company": "Mishra Dhatu Nigam (MIDHANI)",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "name": "₹1,000cr downstream modernisation",
    "what": "Replacing 1980s downstream equipment with modern automated forging facilities",
    "cost": "About ₹1,000cr over 2–3 years once approved (FY27 capex only ₹50–60cr)",
@@ -66,7 +66,7 @@
   {
    "id": "mishra-dhatu-nigam-midhani-fasteners",
    "company": "Mishra Dhatu Nigam (MIDHANI)",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "name": "Aerospace fastener plant",
    "what": "New plant making aerospace-grade bolts for the missile and space sectors",
    "cost": "About ₹40cr",
@@ -79,7 +79,7 @@
   {
    "id": "mishra-dhatu-nigam-midhani-titanium-var",
    "company": "Mishra Dhatu Nigam (MIDHANI)",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "name": "New titanium melting facility",
    "what": "New vacuum arc remelting furnace raising titanium melting capacity well beyond last year's ~700 tonnes",
    "adds": "Titanium orders of about ₹600cr to fill it",
@@ -91,7 +91,7 @@
   {
    "id": "rossell-techsys-leased-facility",
    "company": "Rossell Techsys",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "name": "Leased 210,000 sq ft facility (Bengaluru)",
    "what": "Additional leased building next to the existing plant; space and semiconductor programmes move there",
    "cost": "About ₹67cr of FY27 capex; ₹300cr preferential issue to SBI Mutual Fund approved by the board on 18 Sep 2026 (May call had planned a QIP)",
@@ -105,7 +105,7 @@
   {
    "id": "avantel-vijayawada",
    "company": "Avantel",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "name": "Vijayawada manufacturing facility",
    "what": "New rights-issue-funded plant near Vijayawada",
    "cost": "Rights-issue funded; FY26 capex about ₹91cr, mainly new facilities",
@@ -119,7 +119,7 @@
   {
    "id": "unimech-aerospace-saudi-jv",
    "company": "Unimech Aerospace",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "name": "Saudi Arabia joint-venture plant with Kanoo Group",
    "what": "51% venture with the Kanoo Group for a precision manufacturing plant in Saudi Arabia, its first outside India",
    "cost": "About $10m going in (₹39.4cr first tranche paid 1 Oct 2026; a second equal tranche later)",
@@ -133,7 +133,7 @@
   {
    "id": "unimech-aerospace-hobel",
    "company": "Unimech Aerospace",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "name": "Hobel Bellows acquisition",
    "what": "Bought metal-bellows maker Hobel (locomotives, gensets, power) with a 200,000 sq ft plant, adding assemblies and subsystems",
    "cost": "About ₹450cr (paid April 2026)",
@@ -145,7 +145,7 @@
   {
    "id": "axiscades-technologies-dac",
    "company": "AXISCADES Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "name": "Devanahalli advanced manufacturing complex",
    "what": "Devanahalli Atmanirbhar Complex (DAC): flagship aerospace, defence and space manufacturing hub on a 20-acre plot next to DAL, including a satellite assembly and test facility; a separate 240,000 sq ft Centre for Advanced Manufacturing is also planned nearby",
    "cost": "About ₹1,200cr",
@@ -157,7 +157,7 @@
   {
    "id": "axiscades-technologies-hyderabad-missile",
    "company": "AXISCADES Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "name": "Hyderabad missile complex",
    "what": "Missile self-reliance complex on 8.28 acres in Hyderabad",
    "cost": "About ₹300cr (₹40cr paid for land)",
@@ -169,7 +169,7 @@
   {
    "id": "axiscades-technologies-dal",
    "company": "AXISCADES Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "name": "Devanahalli Aeroland facility",
    "what": "165,000 sq ft leased facility with supply chain, test labs and SMT lines",
    "cost": "About ₹100–120cr spent",
@@ -181,7 +181,7 @@
   {
    "id": "axiscades-technologies-aero-acquisition",
    "company": "AXISCADES Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "name": "Aerospace machining acquisition",
    "what": "Buying an aerospace machining firm (about ₹180cr revenue) to start high-value manufacturing",
    "cost": "₹234cr for 90% of Cloud Wave Technologies (part of about ₹600cr set aside for acquisitions)",
@@ -193,7 +193,7 @@
   {
    "id": "data-patterns-india-factory-expansion",
    "company": "Data Patterns (India)",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "name": "Factory and test infrastructure expansion",
    "what": "Nine floors of new factory space, clean rooms, integration halls and production and test lines for large contracts and exports",
    "cost": "₹200cr or more over two years (MD); the CFO said ₹150–200cr at least",
@@ -205,7 +205,7 @@
   {
    "id": "sansera-engineering-ads-hangar",
    "company": "Sansera Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "name": "New aerospace and defence hangar",
    "what": "80,000 sq ft hangar next to the ADS plant, where new lines are installed and validated by customers; defence work also moves to a dedicated facility",
    "cost": "Part of about ₹250cr of ADS capex guided in May 2026 for the then ₹4,500cr backlog (2–2.25x asset turns); order book now ₹5,700cr and the capex figure not yet updated",
@@ -219,7 +219,7 @@
   {
    "id": "sansera-engineering-surface-treatment",
    "company": "Sansera Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "name": "Surface treatment facility",
    "what": "In-house surface treatment next to the ADS plant so parts are finished in one facility",
    "status": "started",
@@ -229,7 +229,7 @@
   {
    "id": "sansera-engineering-auto-capacity",
    "company": "Sansera Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "name": "Auto forging and machining expansion",
    "what": "Extra crankshaft and connecting-rod forging and machining at Pantnagar (Plant 6) and Manesar (Plant 4), and xEV machining at Bengaluru Plant 2; existing plants at peak use",
    "cost": "Part of about ₹500cr of FY27 capex (₹134cr in Q1)",
@@ -240,7 +240,7 @@
   {
    "id": "sansera-engineering-airport-land",
    "company": "Sansera Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "name": "New ADS site near Bengaluru airport",
    "what": "About 10 acres near the international airport and aerospace park, plus a build-to-suit facility under discussion, for future ADS capacity",
    "adds": "Room for ADS growth once nearby sites fill up (no revenue figure given)",
@@ -252,7 +252,7 @@
   {
    "id": "mtar-technologies-hotbox-phase2",
    "company": "MTAR Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "name": "Fuel-cell hot-box capacity, Phase 2",
    "what": "Second phase of hot-box capacity for Bloom Energy's fuel cells",
    "cost": "Part of about ₹500cr of capex over FY27–H1 FY28",
@@ -271,7 +271,7 @@
   {
    "id": "mtar-technologies-hotbox-phase3",
    "company": "MTAR Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "name": "Fuel-cell hot-box capacity, Phase 3",
    "what": "A multi-fold expansion of hot-box capacity for Bloom Energy, in a new dedicated facility built to hold several products",
    "cost": "Part of about ₹500cr of capex (₹100cr in FY26, ₹400cr in FY27), of which about ₹350cr is for fuel cells",
@@ -290,7 +290,7 @@
   {
    "id": "mtar-technologies-oil-gas-plant",
    "company": "MTAR Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "name": "Oil and gas plant",
    "what": "New plant for oil and gas products; first-article qualification with Weatherford done, others in progress",
    "expectedStart": "Q3 FY27",
@@ -309,7 +309,7 @@
   {
    "id": "mtar-technologies-data-centre-facility",
    "company": "MTAR Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "name": "Dedicated data-centre products facility",
    "what": "Separate facility for data-centre and infrastructure products; first-article orders of about ₹45cr, with potential of ₹350–450cr of revenue over two years",
    "cost": "Part of about ₹500cr of capex over FY27–H1 FY28",
@@ -320,7 +320,7 @@
   {
    "id": "aequs-hubballi-consumer",
    "company": "Aequs",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "name": "Hubballi consumer-products capacity ramp-up",
    "what": "Recently commissioned consumer-electronics casing, toy and cookware capacity at Hubballi, running at about 22% use",
    "adds": "Consumer EBITDA break-even by Q4 FY27",
@@ -331,7 +331,7 @@
   {
    "id": "aequs-belagavi-expansion",
    "company": "Aequs",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "name": "Belagavi aerospace expansion",
    "what": "More aerospace capacity at Belagavi (engine and landing-gear parts, A320 wheel assembly for Safran); may be accelerated for new wins",
    "cost": "About ₹160cr of FY27's ₹660cr capex (may be brought forward); ₹2,856cr Karnataka MoU over 5 years (Belagavi and Hubballi)",
@@ -342,7 +342,7 @@
   {
    "id": "aequs-hosur",
    "company": "Aequs",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "name": "Hosur aerospace ecosystem (Tamil Nadu)",
    "what": "Vertically integrated aero-engine and landing-gear parts campus on 250 acres at SIPCOT Shoolagiri, Hosur",
    "cost": "₹1,900cr over about 10 years",
@@ -354,7 +354,7 @@
   {
    "id": "apollo-micro-systems-unit-3",
    "company": "Apollo Micro Systems",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "name": "Unit 3 factory (Hardware Park, Hyderabad)",
    "what": "Large new factory with in-house test facilities and an RF seeker test facility, meant for mass production and export orders; machinery moves over from Unit 1 in stages",
    "expectedStart": "Q4 FY27",
@@ -365,7 +365,7 @@
   {
    "id": "apollo-micro-systems-premier",
    "company": "Apollo Micro Systems",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "name": "Premier Explosives acquisition",
    "what": "Buying 41.33% of propellant maker Premier Explosives plus an open offer, for backward and forward integration",
    "cost": "About ₹2,500cr (from a ₹3,322cr preferential issue)",
@@ -376,7 +376,7 @@
   {
    "id": "digilogic-systems-udaan",
    "company": "Digilogic Systems",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "name": "Project Udaan manufacturing plant",
    "what": "New plant about four times the current space (20–25 systems per six months against six now); current setup supports only ₹150–160cr of revenue",
    "cost": "₹51.74cr of IPO money",
@@ -6259,7 +6259,7 @@
   {
    "id": "centum-electronics-new-plant",
    "company": "Centum Electronics",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "name": "New plant on promoter-group land",
    "what": "New factory with clean rooms; design done and the shell (built by a group company) to start soon; Centum pays for fit-out and machines",
    "cost": "₹50–70cr",
@@ -6270,7 +6270,7 @@
   {
    "id": "vinyas-innovativ-expansion-25k",
    "company": "Vinyas Innovativ",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "name": "25,000 sq ft expansion",
    "what": "Extra space for Class 3 and system-integration work, then qualified with customers",
    "cost": "about ₹30cr",
@@ -14543,7 +14543,7 @@
   {
    "id": "apsis-aerocom-unit-2",
    "company": "Apsis Aerocom",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "name": "Unit 2, Devanahalli",
    "what": "Second precision-machining plant at the Hitech Defence and Aerospace Park near Bengaluru airport, twice Unit 1's size: 25 imported machines in the first lot (6–10 month lead times from Europe and Japan), about 35 when full",
    "cost": "about ₹60cr (IPO-funded)",
@@ -16352,7 +16352,7 @@
   {
    "id": "sigma-advanced-systems-sri-city",
    "company": "Sigma Advanced Systems",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "name": "Sri City aerospace campus (Andhra Pradesh)",
    "what": "A 23-acre campus planned for 500,000 sq ft of machining, fabrication, surface treatment and testing, to take over high-volume UK aerospace parts (Rolls-Royce and others) and lift group margins; it also makes 155 mm shell bodies from bought-in forgings. About 70% of the manufacturing process is to move to India once the campus is complete, and it should employ 500+ people in two to three years",
    "cost": "Not disclosed",
@@ -16376,7 +16376,7 @@
   {
    "id": "sigma-advanced-systems-acquisitions",
    "company": "Sigma Advanced Systems",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "name": "Acquisitions funded by a ₹3,000cr raise",
    "what": "Purchases of aerospace and defence companies with about $100–150m of revenue each in the UK, Europe or the US, to win new aircraft and engine customers and move work to India; the same playbook as Nasmyth and Bromford",
    "cost": "Up to ₹3,000cr of new equity (QIP, preferential, rights or other routes), approved by the board on 6 Nov 2026 subject to a postal ballot; at the November share price roughly 17% more shares",
@@ -16389,7 +16389,7 @@
   {
    "id": "tonbo-imaging-hpm",
    "company": "Tonbo Imaging",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "name": "WaveStrike high-power microwave (directed-energy) system",
    "what": "A long-range high-power microwave weapon to disable drones and drone swarms at 3–5 km, built on its own multi-beam klystron, pulse compressor and antennas; land (Army), naval (Indian Navy, under the iDEX Aditi contract) and shorter-range airborne versions. The drone-detection part (T-Rex) is already sold, and a positioning system is being built for a Middle East customer",
    "cost": "About ₹160cr for the first system: about ₹120cr of materials and hardware, about ₹40cr of soft costs (interest during construction, testing, about ₹20cr of staff cost capitalised over 2.5 years). Funded by a ₹120cr EXIM Bank loan (sanctioned), a ₹25cr iDEX Aditi grant and ₹15cr of its own money",

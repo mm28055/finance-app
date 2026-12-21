@@ -3,7 +3,7 @@
  "companies": [
   {
    "name": "Aartech Solonics",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "ticker": "AARTECH",
    "isin": "INE01C001026",
    "price": 43.32,
@@ -12,7 +12,7 @@
   },
   {
    "name": "Aequs",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "ticker": "AEQUS",
    "isin": "INE947N01017",
    "price": 230.49,
@@ -21,7 +21,7 @@
   },
   {
    "name": "Apollo Micro Systems",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "ticker": "Apollo Micro Systems",
    "isin": "INE713T01028",
    "price": 419.6,
@@ -30,7 +30,7 @@
   },
   {
    "name": "Apsis Aerocom",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "ticker": "APSISAERO",
    "isin": "INE1OOJ01011",
    "price": 605.35,
@@ -39,7 +39,7 @@
   },
   {
    "name": "Astra Microwave Products",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "ticker": "ASTRAMICRO",
    "isin": "INE386C01029",
    "price": 1795.6,
@@ -48,7 +48,7 @@
   },
   {
    "name": "Avantel",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "ticker": "AVANTEL",
    "isin": "INE005B01027",
    "price": 148.9,
@@ -57,7 +57,7 @@
   },
   {
    "name": "AXISCADES Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "ticker": "AXISCADES",
    "isin": "INE555B01013",
    "price": 1805,
@@ -66,7 +66,7 @@
   },
   {
    "name": "Azad Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "ticker": "Azad Engineering",
    "isin": "INE02IJ01035",
    "price": 2719.9,
@@ -75,7 +75,7 @@
   },
   {
    "name": "Data Patterns (India)",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "ticker": "DATAPATTNS",
    "isin": "INE0IX101010",
    "price": 5095,
@@ -84,7 +84,7 @@
   },
   {
    "name": "Digilogic Systems",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "ticker": "DIGILOGIC",
    "isin": "INE1OOT01028",
    "price": 179,
@@ -93,7 +93,7 @@
   },
   {
    "name": "ideaForge Technology",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "ticker": "IDEAFORGE",
    "isin": "INE349Y01013",
    "price": 862.3,
@@ -102,7 +102,7 @@
   },
   {
    "name": "Krishna Defence & Allied Industries",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "ticker": "KRISHNADEF",
    "isin": "INE0J5601015",
    "price": 1491.1,
@@ -111,7 +111,7 @@
   },
   {
    "name": "Mishra Dhatu Nigam (MIDHANI)",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "ticker": "MIDHANI",
    "isin": "INE099Z01011",
    "price": 381.35,
@@ -120,7 +120,7 @@
   },
   {
    "name": "MTAR Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "ticker": "MTAR Technologies",
    "isin": "INE864I01014",
    "price": 7177.5,
@@ -129,7 +129,7 @@
   },
   {
    "name": "Raymond",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "ticker": "Raymond",
    "isin": "INE301A01014",
    "price": 1125.1,
@@ -138,7 +138,7 @@
   },
   {
    "name": "Rossell Techsys",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "ticker": "Rossell Techsys",
    "isin": "INE0OJW01016",
    "price": 1640.6,
@@ -147,7 +147,7 @@
   },
   {
    "name": "Sansera Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "ticker": "Sansera Engineering",
    "isin": "INE953O01021",
    "price": 5263.6,
@@ -156,7 +156,7 @@
   },
   {
    "name": "Sigma Advanced Systems",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "ticker": "SIGMAADV",
    "isin": "INE933B01012",
    "price": 1010.5,
@@ -165,7 +165,7 @@
   },
   {
    "name": "Tonbo Imaging",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "ticker": "TONBO",
    "isin": "INE0LDG01026",
    "price": 1617.3,
@@ -174,7 +174,7 @@
   },
   {
    "name": "Unimech Aerospace",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "ticker": "Unimech Aerospace",
    "isin": "INE0U3I01011",
    "price": 2006.9,
@@ -183,7 +183,7 @@
   },
   {
    "name": "Zen Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "ticker": "Zen Technologies",
    "isin": "INE251B01027",
    "price": 1860.1,
@@ -2658,7 +2658,7 @@
   },
   {
    "name": "Centum Electronics",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "ticker": "CENTUM",
    "isin": "INE320B01020",
    "price": 5264.5,
@@ -2667,7 +2667,7 @@
   },
   {
    "name": "Cyient DLM",
-   "sector": "EMS & Electronics",
+   "sector": "Aerospace",
    "ticker": "Cyient DLM",
    "isin": "INE055S01018",
    "price": 855.7,
@@ -2730,7 +2730,7 @@
   },
   {
    "name": "Vinyas Innovativ",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "ticker": "VINYAS",
    "isin": "INE0OLS01010",
    "price": 1521.65,

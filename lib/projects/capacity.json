@@ -3,7 +3,7 @@
  "capacity": [
   {
    "company": "Krishna Defence & Allied Industries",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "today": "One plant at Halol, Gujarat, with its own steel melting; bulb bars doubled to about 4,000–4,500 t a year in April 2025; adjoining 50,000 sq ft plot bought for later",
    "fullUse": "Current plant can support about ₹400–500cr of revenue (management)",
    "capexStatus": "Big step done in FY26; now only ₹5–10cr a year of automation capex, plus a Chennai joint venture and the Halol land",
@@ -11,21 +11,21 @@
   },
   {
    "company": "Astra Microwave Products",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "today": "Radar, electronic-warfare and RF subsystem plants; no capacity figure given",
    "capexStatus": "₹40–50cr a year of equipment upgrades; management says no extra capex is needed to triple revenue, only working capital",
    "source": "Q4 FY26 call (May 2026), Q1 FY27 call (Aug 2026) and sector note"
   },
   {
    "company": "Data Patterns (India)",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "today": "Design and production facilities, with capacity already built for expected contracts; no output figure given",
    "capexStatus": "₹200cr or more over two years (MD); the CFO said ₹150–200cr at least: nine floors of new factory space, clean rooms, integration halls and production and test lines for large contracts and exports",
    "source": "Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026) and sector note"
   },
   {
    "company": "MTAR Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "today": "Precision-engineering plants: fuel-cell hot-box Phase 1 running, a dedicated aerospace facility with special processes, nuclear and space lines",
    "utilisation": "Hot-box demand ahead of capacity: the order book can be executed only as fast as new phases come in (Q1 FY27 call)",
    "capexStatus": "About ₹500cr over FY27 and H1 FY28 (₹80cr capitalised in Q1): hot-box Phase 2 (Sep–Oct 2026) and Phase 3 (by March 2027), an oil and gas plant and a data-centre products facility; some debt needed",
@@ -33,7 +33,7 @@
   },
   {
    "company": "Sansera Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "today": "Auto forging and machining plants (including Bengaluru Plant 2, Manesar Plant 4 and Pantnagar Plant 6) and an aerospace, defence and semiconductor (ADS) plant plus a new surface-treatment unit",
    "utilisation": "Auto plants at peak use; the ADS plant 'relatively full' (Q4 FY26 call)",
    "fullUse": "ADS plant about ₹600cr of revenue at full use; ADS asset turn about 2x",
@@ -42,7 +42,7 @@
   },
   {
    "company": "Raymond",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "today": "Aerospace (JK Maini Global Aerospace) and precision and auto component plants; no capacity figure given",
    "utilisation": "Existing aerospace plant has room for about 25% a year growth until the new plant opens (Q4 FY26 call)",
    "capexStatus": "₹1,000cr five-year plan (₹510cr aerospace, ₹430cr auto), including the Gudipalli greenfield aerospace plant for late 2027",
@@ -50,7 +50,7 @@
   },
   {
    "company": "Azad Engineering",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "today": "Hyderabad plants: older lines plus six customer-dedicated plants (three for GE, including two GE Vernova gas-power plants opened 28 Sep 2026; Siemens Energy; Mitsubishi; and a 7,600 sq m Baker Hughes plant opened April 2026); more being built at Tumkur-Bollaram",
    "utilisation": "New plants still ramping: 80% of stabilisation done in Q1 FY27, rest by mid-Q2, fuller revenue from H2 FY27",
    "fullUse": "About ₹150–180cr of revenue per dedicated plant; the new plants support about ₹1,200cr of peak revenue (Q1 FY27 standalone revenue was ₹170.5cr)",
@@ -59,7 +59,7 @@
   },
   {
    "company": "Unimech Aerospace",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "today": "Precision machining and tooling plants with a free-trade warehouse, plus Hobel Bellows' 200,000 sq ft plant and 20,000 sq ft warehouse in the Visakhapatnam SEZ",
    "utilisation": "About 58% in Q1 FY27 plus about 10% used for qualification work; Hobel 50–60%",
    "capexStatus": "No big core capex planned for FY27, though some may be brought forward; the Saudi joint venture (about $10m) roughly doubles gross block by March 2027",
@@ -67,14 +67,14 @@
   },
   {
    "company": "Zen Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "today": "Simulator and anti-drone works at Hardware Park, Hyderabad; Vector Technics drone propulsion capacity of 300,000 units a year; a new drone line of about 5,000 units per shift a month, expandable to 15,000",
    "capexStatus": "No large capex; growth limited by orders, not plant; ₹1,217cr of cash",
    "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note"
   },
   {
    "company": "Aequs",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "today": "2.22 million sq ft across Belagavi, Hubballi and Koppal plus Cholet (France) and Paris (Texas): 4.70 million machining and moulding hours a year, 434 CNC and 179 moulding machines",
    "utilisation": "Aerospace about 70% (75% seen as comfortable); consumer about 22% in Q1 FY27, targeting 40–50% by year-end",
    "capexStatus": "About ₹660cr in FY27 (₹83cr in Q1), planned as ₹500cr consumer and ₹160cr aerospace; aerospace may be brought forward for new wins and consumer trimmed; ₹2,856cr Karnataka plan over five years and a ₹1,900cr Hosur campus over ten",
@@ -82,14 +82,14 @@
   },
   {
    "company": "ideaForge Technology",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "today": "Drone plant running one shift; can add two more shifts, so capacity is not a limit",
    "capexStatus": "No capex planned beyond product development (Q1 FY27 call); ₹500cr raised in a share placement",
    "source": "Q1 FY27 call (Aug 2026) and sector note"
   },
   {
    "company": "Avantel",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "today": "Existing plants plus a 100,000 sq ft facility opened last year (mostly R&D) and the new Vijayawada plant; management says capacity is for ₹1,000cr-plus of revenue",
    "utilisation": "Management says utilisation is hard to define given the wide product mix; FY27 revenue guided at about ₹300cr",
    "capexStatus": "About ₹91cr in FY26 on new facilities, mainly the rights-issue-funded Vijayawada plant (opening September 2026)",
@@ -97,14 +97,14 @@
   },
   {
    "company": "Mishra Dhatu Nigam (MIDHANI)",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "today": "Superalloy, titanium and special-steel plant; a new titanium vacuum arc remelting furnace (about 700 t of titanium made last year, capacity 'much more'); new spring and aerospace fastener plants",
    "capexStatus": "About ₹50–60cr of normal capex in FY27; a ₹1,000cr downstream modernisation over 2–3 years once approved, replacing 1980s forging equipment rather than adding plants",
    "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (Jun 2026) and sector note"
   },
   {
    "company": "Digilogic Systems",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "today": "Test and simulation systems facility building about six systems every six months",
    "fullUse": "Current setup supports about ₹150–160cr of revenue (management)",
    "capexStatus": "Project Udaan: ₹51.74cr of IPO money for a plant about four times larger, due around December 2027 to mid-2028",
@@ -112,28 +112,28 @@
   },
   {
    "company": "Apollo Micro Systems",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "today": "Units 1 and 2 in Hyderabad, first phase of Unit 3 at Hardware Park now producing, and IDL Explosives (explosives and propellants)",
    "capexStatus": "Unit 3 fully running before March 2027 (with an RF seeker test facility; Unit 1 machines move over); about ₹2,500cr for 41.33% of Premier Explosives plus an open offer",
    "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note"
   },
   {
    "company": "AXISCADES Technologies",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "today": "Devanahalli Aeroland (DAL) leased facility of 165,000 sq ft with supply chain, test labs and SMT lines, now running; engineering services being sold",
    "capexStatus": "About ₹1,600cr of facilities (Devanahalli Atmanirbhar Complex (DAC) ~₹1,200cr, Hyderabad missile complex ~₹300cr, DAL ₹100–120cr spent) and ₹600cr for acquisitions, funded from the Akkodis sale; a further 240,000 sq ft centre planned at Devanahalli; plant and equipment rose ₹40cr in Q1",
    "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note"
   },
   {
    "company": "Rossell Techsys",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "today": "Harness and electronics plant in Bengaluru (with a 20,000 sq ft extension) and a small US facility",
    "capexStatus": "About ₹67cr in FY27 for a leased 210,000 sq ft Bengaluru facility (due H2 FY27); a ₹300cr preferential issue to SBI Mutual Fund approved by the board on 18 Sep 2026 (shareholder vote 15 Oct), where the May call had planned a QIP; 'phase two' expansion around 2028–29",
    "source": "Q4 FY26 call (May 2026), Q3 FY26 call (Feb 2026) and sector note"
   },
   {
    "company": "Aartech Solonics",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "today": "Two small plants, Mandideep (MP) and Parwanoo (HP), making bus-transfer systems, panels and ultracapacitor modules; no capacity figure",
    "capexStatus": "New Narmadapuram energy-storage and power-equipment plant on government land, due late FY27–FY28; cost not disclosed",
    "source": "Q1 FY27 and Q4 FY26 calls and sector note"
@@ -2138,14 +2138,14 @@
   },
   {
    "company": "Centum Electronics",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "today": "Defence and space electronics plants in India (capacity not given); overseas French units exited in June 2026",
    "capexStatus": "₹40–45cr in FY27, split between build-to-spec R&D and manufacturing; a new clean-room plant on group-company land, with ₹50–70cr of Centum spend from late FY28",
    "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note"
   },
   {
    "company": "Vinyas Innovativ",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "today": "SMT board-assembly lines (each good for ₹500–600cr of sales) plus cable, electro-mechanical and system-integration areas; 25,000 sq ft being added",
    "utilisation": "35–40% once the new space is in",
    "fullUse": "about ₹2,000–2,100cr of sales, almost 4 times current revenue (management); high-mix defence work will not run at peak",
@@ -2154,7 +2154,7 @@
   },
   {
    "company": "Cyient DLM",
-   "sector": "EMS & Electronics",
+   "sector": "Aerospace",
    "today": "Board-assembly and box-build plants in India plus a build-to-spec lab raised from 6,000 to 15,000 sq ft",
    "utilisation": "about 50–57% (plants can take 1.75–2x today's revenue)",
    "fullUse": "about 1.75–2 times today's revenue from existing plants",
@@ -5233,7 +5233,7 @@
   },
   {
    "company": "Apsis Aerocom",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "today": "One precision-machining plant (Unit 1) in Bengaluru, about ₹30cr of sales a year; Unit 2 at the Hitech Defence and Aerospace Park, Devanahalli, twice its size, starting up (8 of the first 25 machines had arrived by June 2026)",
    "utilisation": "Unit 1 fully used (MD, June 2026); it turns work away for lack of capacity",
    "fullUse": "About ₹30cr a year from Unit 1; ₹90–100cr a year with Unit 2 full in FY28",
@@ -5791,7 +5791,7 @@
   },
   {
    "company": "Sigma Advanced Systems",
-   "sector": "Aerospace defence",
+   "sector": "Aerospace",
    "today": "Seven aerospace factories in the UK (Nasmyth and Bromford; sites include Nottingham, Leicester, Coventry, Bournemouth and Worthing) and plants in India at Hyderabad (defence electronics) and Sri City (aerospace parts and ammunition): about 350,000 sq ft and 800+ staff in all. Sri City phase 1 is 75,000 sq ft with 100,000 machining hours a year, budgeted to reach about 300,000 hours in the same building",
    "utilisation": "India aerospace capacity about 15% used, ammunition about 20%, defence electronics on a single shift (CEO, 6 Nov 2026 call)",
    "capexStatus": "Management says the capex already made covers the next few years. About £8–9m went into the UK plants (machines, automation and working capital); fixed-asset spending was ₹60cr in FY26 (Screener) and about ₹61cr in H1 FY27. The rest of the 23-acre, 500,000 sq ft Sri City campus is to be running within about 12 months of September 2026; no cost is disclosed. Growth beyond that is planned through acquisitions funded by up to ₹3,000cr of new equity",
@@ -5799,7 +5799,7 @@
   },
   {
    "company": "Tonbo Imaging",
-   "sector": "Aerospace defence",
+   "sector": "Defence",
    "today": "Fabless: no factories of its own. Pilot units are built at its Bengaluru R&D centre (with an in-house clean room); volume production is outsourced to Kaynes Technology and Avalon Technology under non-exclusive contracts. Capacity is the partners' and is not stated in units",
    "utilisation": "Not disclosed. The CBO said supplying large volumes is not a concern, and the CFO said common sub-assemblies are kept in stock so tactical orders can be delivered in 3–4 months",
    "capexStatus": "No plant capex (property, plant and equipment about ₹23cr). Spending goes to R&D: about ₹30cr in FY27, of which about ₹25cr capitalised, plus the ₹160cr first high-power microwave (directed-energy) system over about 2.5 years, funded by a ₹120cr EXIM Bank loan, a ₹25cr iDEX Aditi grant and ₹15cr of its own money",
