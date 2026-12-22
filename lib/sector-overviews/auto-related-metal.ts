@@ -40,10 +40,13 @@ export const autoRelatedMetal: SectorOverview = {
             'Alicon Castalloy': 15,
             'Precision Camshafts': 8,
             'Sterling Tools': 18,
+            'Happy Forgings': 20,
+            'MM Forgings': 12,
+            'Nelcast': 12,
         },
     },
     standfirst:
-        "Seventeen companies that turn steel, iron, aluminium and copper alloys into the parts that make an engine, gearbox, wheel or brake work: pistons and rings, crankshafts and axle beams, bearing rings and engine bearings, gears, gaskets, fasteners, camshafts, tyre bead wire and aluminium die-castings. This is one of five groups on the Auto Related page; the others cover EV, electronics and electrical content, batteries and brand-led replacement, truck, tractor and off-highway systems, and vehicle systems and assemblies for two-wheeler and car makers. Six make **engine and powertrain parts**: **Shriram Pistons** (renamed SPR Auto Technologies), **Craftsman Automation**, **Talbros**, **Menon Bearings**, **RACL Geartech** and **Precision Camshafts**. Four make **forgings, bearing rings and steel wire**: **CIE Automotive**, **Ramkrishna Forgings**, **Rolex Rings** and **Rajratan Global Wire**. Seven make **castings, fasteners and precision components**: **ASK Automotive**, **Alicon**, **Rico Auto**, **Poojaa Precision**, **OBSC Perfection**, **Sundram Fasteners** and **Sterling Tools**. This edition was built from both earnings calls for every company that holds them, the Q1 FY27 presentations, the FY26 annual reports (auditor's reports, related parties, contingent liabilities), rating reports from CRISIL, ICRA and CARE, and sector work from ACMA, Crisil Ratings, ICRA, CareEdge and Elara Capital. The headline: Q1 FY27 revenue looked superb, but much of it was the GST-cut lift in vehicle volumes, aluminium prices passed on to customers, and acquisitions; margins fell almost everywhere, and ICRA expects truck volumes to fall in H2 FY27. The annual reports turned up a ₹220cr inventory overstatement and ₹525cr of joint-venture loan support at Ramkrishna Forgings, a government investigation at Precision Camshafts that its annual report does not mention, a drafting note left in Poojaa's published report, promoter-family selling at Menon and Craftsman, and plant bought from a promoter company at Alicon. Every chart uses filed results.",
+        "Twenty companies that turn steel, iron, aluminium and copper alloys into the parts that make an engine, gearbox, wheel or brake work: pistons and rings, crankshafts and axle beams, bearing rings and engine bearings, gears, gaskets, fasteners, camshafts, tyre bead wire and aluminium die-castings. This is one of five groups on the Auto Related page; the others cover EV, electronics and electrical content, batteries and brand-led replacement, truck, tractor and off-highway systems, and vehicle systems and assemblies for two-wheeler and car makers. Six make **engine and powertrain parts**: **Shriram Pistons** (renamed SPR Auto Technologies), **Craftsman Automation**, **Talbros**, **Menon Bearings**, **RACL Geartech** and **Precision Camshafts**. Four make **forgings, bearing rings and steel wire**: **CIE Automotive**, **Ramkrishna Forgings**, **Rolex Rings** and **Rajratan Global Wire**. Seven make **castings, fasteners and precision components**: **ASK Automotive**, **Alicon**, **Rico Auto**, **Poojaa Precision**, **OBSC Perfection**, **Sundram Fasteners** and **Sterling Tools**. This edition was built from both earnings calls for every company that holds them, the Q1 FY27 presentations, the FY26 annual reports (auditor's reports, related parties, contingent liabilities), rating reports from CRISIL, ICRA and CARE, and sector work from ACMA, Crisil Ratings, ICRA, CareEdge and Elara Capital. The headline: Q1 FY27 revenue looked superb, but much of it was the GST-cut lift in vehicle volumes, aluminium prices passed on to customers, and acquisitions; margins fell almost everywhere, and ICRA expects truck volumes to fall in H2 FY27. The annual reports turned up a ₹220cr inventory overstatement and ₹525cr of joint-venture loan support at Ramkrishna Forgings, a government investigation at Precision Camshafts that its annual report does not mention, a drafting note left in Poojaa's published report, promoter-family selling at Menon and Craftsman, and plant bought from a promoter company at Alicon. Every chart uses filed results. Three truck and tractor parts makers joined from Forging on 22 December 2026: **Happy Forgings** and **MM Forgings** (forged and machined crankshafts and axle parts) and **Nelcast** (iron castings).",
     lastUpdated: '2026-09-28',
     asOfQuarter: 'Q1 FY27',
 
@@ -74,6 +77,7 @@ export const autoRelatedMetal: SectorOverview = {
                 "Alicon Castalloy": "Aluminium price rises inflate revenue and depress the percentage; management's ‘aluminium-adjusted’ Q1 FY27 margin was 11.4%. A ₹30–35cr aluminium cost hit fell in Q4 FY26.",
                 "Precision Camshafts": "Dragged by the Dutch e-truck driveline arm EMOSS (₹4.6cr EBITDA loss in Q1 FY27); the company quotes about 13% for standalone camshafts. Q4 FY26 was the one strong quarter.",
                 "Sterling Tools": "Q4 FY26 fell to 3.6% on a ₹21cr bad-debt provision against a large EV customer at the motor-controller subsidiary. Standalone fasteners earned 15.4% in Q1 FY27; the EV arms lose about ₹10cr a quarter.",
+                'Nelcast': 'The company’s 5.8% for Q1 FY27 (₹9.5 a kilogram) includes other income; the filed operating margin is 4.6%.',
             },
             values: {
                 'Shriram Pistons': [20, 20, 20, 18, 18],
@@ -93,6 +97,9 @@ export const autoRelatedMetal: SectorOverview = {
                 'Alicon Castalloy': [12, 13, 10, 9, 9],
                 'Precision Camshafts': [7, 7, 8, 13, 4],
                 'Sterling Tools': [11, 11, 11, 4, 11],
+                'Happy Forgings': [29, 31, 31, 31, 31],
+                'MM Forgings': [17, 17, 17, 19, 18],
+                'Nelcast': [9, 6, 10, 9, 5],
             },
         },
         {
@@ -121,6 +128,7 @@ export const autoRelatedMetal: SectorOverview = {
                 "Alicon Castalloy": "Q1 FY27 +38% reported, about 17.5% excluding aluminium; tonnage rose only about 1%.",
                 "Precision Camshafts": "Exports fell 25% in FY26 and the Dutch EMOSS arm halved in Q1 FY27; standalone camshafts grew 6.6% on the previous quarter.",
                 "Sterling Tools": "FY26 quarters fell 21–32% after the EV subsidiary's anchor customer took motor controllers in-house, removing about ₹280cr of revenue; standalone fasteners grew 23.7% in Q1 FY27.",
+                'MM Forgings': 'Revenue only. Q1 FY27 profit after tax of ₹90cr also included a ₹56cr after-tax gain on selling land; without it, about ₹35cr.',
             },
             values: {
                 'Shriram Pistons': [15, 16, 21, 47, 53],
@@ -140,6 +148,9 @@ export const autoRelatedMetal: SectorOverview = {
                 'Alicon Castalloy': [-5, -8, 10, 16, 38],
                 'Precision Camshafts': [-24, -12, -8, 6, -4],
                 'Sterling Tools': [-32, -27, -21, 11, 11],
+                'Happy Forgings': [4, 4, 10, 20, 27],
+                'MM Forgings': [-5, -3, 11, 16, 16],
+                'Nelcast': [11, -10, 13, 12, 3],
             },
         },
         {
@@ -184,6 +195,9 @@ export const autoRelatedMetal: SectorOverview = {
                 'Alicon Castalloy': [9, 12, 15, 12, 11],
                 'Precision Camshafts': [4, 8, 6, 6, 7],
                 'Sterling Tools': [9, 13, 15, 14, 7],
+                'Happy Forgings': [22, 26, 23, 19, 18],
+                'MM Forgings': [14, 15, 15, 12, 9],
+                'Nelcast': [7, 10, 10, 10, 11],
             },
         },
         {
@@ -229,6 +243,9 @@ export const autoRelatedMetal: SectorOverview = {
                 'Alicon Castalloy': [79, 93, 69, 61, 37],
                 'Precision Camshafts': [166, 144, 86, 92, 64],
                 'Sterling Tools': [182, 137, 112, 103, 136],
+                'Happy Forgings': [226, 175, 199, 226, 193],
+                'MM Forgings': [118, 123, 158, 178, 165],
+                'Nelcast': [77, 60, 69, 54, 51],
             },
         },
         {
@@ -271,6 +288,9 @@ export const autoRelatedMetal: SectorOverview = {
                 'Alicon Castalloy': [68, 56, 81, 105, 120, 89],
                 'Precision Camshafts': [77, 93, 130, 174, 174, 123],
                 'Sterling Tools': [38, 64, 94, 113, 73, 81],
+                'Happy Forgings': [35, 61, 49, 72, 94, 66],
+                'MM Forgings': [72, 59, 51, 61, 81, 64],
+                'Nelcast': [-22, 100, 22, 118, 83, 66],
             },
         },
         {
@@ -312,6 +332,9 @@ export const autoRelatedMetal: SectorOverview = {
                 'Alicon Castalloy': [0.3, 0.1, 3.1, 1.3, 5.2, 2.2],
                 'Precision Camshafts': [3.6, 3.8, 6.4, 10.3, 5.4, 5.8],
                 'Sterling Tools': [-5.3, 3.9, 7.8, 4.7, 0.1, 3.1],
+                'Happy Forgings': [-12.9, 2.8, -0.4, 0.8, -1.0, -1.4],
+                'MM Forgings': [3.2, -2.8, -6.7, -14.5, 2.4, -4.0],
+                'Nelcast': [-5.9, 4.8, -0.1, 1.9, 5.6, 1.7],
             },
         },
         {
@@ -357,6 +380,9 @@ export const autoRelatedMetal: SectorOverview = {
                 'Alicon Castalloy': [2.2, 1.9, 1.6, 1.8, 1.6],
                 'Precision Camshafts': [-1.0, -1.2, -2.0, -3.6, -5.5],
                 'Sterling Tools': [1.2, 0.6, 0.0, -0.1, -0.2],
+                'Happy Forgings': [1.0, 0.6, 0.1, 0.0, 0.1],
+                'MM Forgings': [2.2, 2.0, 2.5, 3.3, 3.6],
+                'Nelcast': [3.7, 2.5, 2.7, 2.4, 1.5],
             },
         },
         {
@@ -399,6 +425,9 @@ export const autoRelatedMetal: SectorOverview = {
                 'Alicon Castalloy': [6.9, 6.1, 7.1, 10.6, 8.3, 7.9],
                 'Precision Camshafts': [6.3, 5.7, 6.3, 6.2, 10.1, 6.8],
                 'Sterling Tools': [10.2, 4.3, 3.1, 7.4, 6.6, 6.0],
+                'Happy Forgings': [22.2, 14.6, 14.3, 19.9, 29.8, 20.4],
+                'MM Forgings': [9.9, 13.7, 16.3, 26.4, 11.9, 15.9],
+                'Nelcast': [4.5, 1.5, 1.6, 6.5, 1.3, 3.0],
             },
         },
     ],
@@ -879,6 +908,24 @@ export const autoRelatedMetal: SectorOverview = {
             what: "A Jamshedpur forger and caster of axle beams, crankshafts and ring-rolled parts for Indian and US truck makers, with a Mexican machining plant and a rail-wheel joint venture with Titagarh.",
             view: "**A real operating recovery, but the record weighs more.** The margin rose from 13% to 18% and FY26 operating cash was a record ₹840cr. But return on capital is 6%, two years of accounts were restated for a ₹220cr inventory overstatement, it backs ₹525cr of JV loans outside its balance sheet, CRISIL's outlook is Negative, and the ₹8,000cr target is a year late. The price needs about {need:Ramkrishna Forgings|35}% a year against my ~22%.",
             watch: 'Rail-wheel bulk supply by December; net debt towards ₹1,500cr by March 2027; CRISIL’s outlook.',
+        },
+        {
+            company: 'Happy Forgings', rank: 18, stance: 'PRICED', segment: FORGE,
+            what: "Forges and machines crankshafts and other heavy parts for trucks, tractors, construction machines, cars and industrial equipment in Ludhiana, for India and export.",
+            view: "**Best-in-class and delivering, fully priced.** Q1 volume rose 23% against a high-teen guide, the margin held at 31% and its first price rise in three years stuck. But ₹800–900cr of capex keeps free cash near zero, return on capital will dip to 16–17%, truck exports fell, and its CFO breached the insider-trading code in March. The price needs about {need:Happy Forgings|26}% a year against my ~20%.",
+            watch: 'Trials and first sales from the heavy-parts line in Q3–Q4 FY27; truck exports recovering; margin above 30% with the full price rise.',
+        },
+        {
+            company: 'MM Forgings', rank: 19, stance: 'TURNAROUND', segment: FORGE,
+            what: "Forges and machines axle, steering and engine parts, mainly for trucks in India, the US and Europe, from Tamil Nadu, with a small electric-motor subsidiary.",
+            view: "**Growing again, weighed by debt.** Revenue rose 16% in Q1 inside its ₹1,800–1,900cr guide, machined parts reached 67% and interest is falling. But net debt is ₹1,010cr, return on capital 9%, profit fell two years running, the 16,500-tonne press slipped to Q4 FY27, two subsidiaries lose money and Q1 profit included a ₹56cr land gain. The price needs about {need:MM Forgings|16}% a year against my ~12%, so follow rather than buy. 23 Oct 2026: stays follow though the price now fits; net debt of about ₹1,010cr and a 9% return on capital come first.",
+            watch: 'Quarterly tonnes of 23,000–25,000 from Q2; interest toward ₹14cr a quarter; the big press starting with named customers.',
+        },
+        {
+            company: 'Nelcast', rank: 20, stance: 'TURNAROUND', segment: CAST,
+            what: "Makes grey and ductile iron castings for trucks, tractors and off-road machines from three plants in Andhra Pradesh and Tamil Nadu, about a third exported, mostly to North America.",
+            view: "**Spare capacity, but the profit keeps slipping.** It has 160,000 tonnes of capacity, low debt and ₹76cr of FY26 free cash. But Q1 profit per kilogram fell to ₹9.5 against a ₹15 full-year target, its newest plant ran at 21%, profit after tax fell 59%, and it fell short of its own Q1 volume promise (21,184 tonnes made against 'over 23,000'). The price needs about {need:Nelcast|15}% a year against my ~12%.",
+            watch: 'Profit per kilogram above ₹14 in Q2; Pedapariya above 35%; the three new programmes ramping up.',
         },
     ],
 

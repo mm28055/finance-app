@@ -11922,7 +11922,7 @@
   {
    "id": "mm-forgings-q2fy27-1",
    "company": "MM Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "Quarterly volume of 23,000–25,000 tonnes from Q2 (Q1: 20,200)",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -11931,7 +11931,7 @@
   {
    "id": "mm-forgings-q2fy27-2",
    "company": "MM Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "Net debt cut below ₹900cr (now ₹1,010cr)",
    "due": "Q2 FY27",
    "ifMet": "Would change my view for the better",
@@ -11942,7 +11942,7 @@
   {
    "id": "mm-forgings-q4fy27-1",
    "company": "MM Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "FY27 revenue of ₹1,800–1,900cr and over 90,000 tonnes (guidance)",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -11951,7 +11951,7 @@
   {
    "id": "mm-forgings-q4fy27-2",
    "company": "MM Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "16,500-tonne press starting in Q4 FY27 with named customers",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -12000,7 +12000,7 @@
   {
    "id": "happy-forgings-q2fy27-1",
    "company": "Happy Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "Operating margin above 30% as the full price rise comes through",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -12015,7 +12015,7 @@
   {
    "id": "happy-forgings-q3fy27-1",
    "company": "Happy Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "Heavy-parts line starting trials in Q3 FY27",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -12024,7 +12024,7 @@
   {
    "id": "happy-forgings-q4fy27-1",
    "company": "Happy Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "First output and sales from the heavy-parts line in Q4 FY27",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -12033,7 +12033,7 @@
   {
    "id": "happy-forgings-q4fy27-2",
    "company": "Happy Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "FY27 volume growth in the high teens (guidance)",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -12042,7 +12042,7 @@
   {
    "id": "nelcast-q2fy27-1",
    "company": "Nelcast",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "Operating profit per kilogram above ₹14 in Q2 (Q1: ₹9.5)",
    "due": "Q2 FY27",
    "ifMissed": "No change to the view",
@@ -12052,7 +12052,7 @@
   {
    "id": "nelcast-q2fy27-2",
    "company": "Nelcast",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "Pedapariya plant use back above 35% (Q1: 21%)",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -12061,7 +12061,7 @@
   {
    "id": "nelcast-q4fy27-1",
    "company": "Nelcast",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "₹15 a kilogram of operating profit for FY27 (call guidance)",
    "due": "Q4 FY27",
    "ifMet": "Would change my view for the better",
@@ -12072,7 +12072,7 @@
   {
    "id": "nelcast-q4fy27-2",
    "company": "Nelcast",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "Three new large-casting programmes at ₹200–250cr a year by Q4 FY27",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -29943,7 +29943,7 @@
   {
    "id": "happy-forgings-heavy-line-m1",
    "company": "Happy Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "Trials start on the heavy line",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -29953,7 +29953,7 @@
   {
    "id": "happy-forgings-heavy-line-m2",
    "company": "Happy Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "First output from the heavy line (from January 2027)",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -29963,7 +29963,7 @@
   {
    "id": "happy-forgings-solar-m1",
    "company": "Happy Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "Solar plant running with partial power savings",
    "due": "Q1 FY28",
    "createdOn": "2026-09-29",
@@ -29973,7 +29973,7 @@
   {
    "id": "happy-forgings-new-presses-m1",
    "company": "Happy Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "Forging capacity reaches 161,000 tonnes",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -29983,7 +29983,7 @@
   {
    "id": "happy-forgings-new-presses-m2",
    "company": "Happy Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "Forging capacity reaches 187,000 tonnes",
    "due": "Q4 FY28",
    "createdOn": "2026-09-29",
@@ -30023,7 +30023,7 @@
   {
    "id": "mm-forgings-16500t-press-m1",
    "company": "MM Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "16,500-tonne press starts production with named customers",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -30033,7 +30033,7 @@
   {
    "id": "mm-forgings-4000t-press-m1",
    "company": "MM Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "Quarterly volume of 23,000–25,000 tonnes",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -30043,7 +30043,7 @@
   {
    "id": "nelcast-pedapariya-m1",
    "company": "Nelcast",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "New large-casting programmes at ₹200–250cr a year run-rate",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -35161,7 +35161,7 @@
   {
    "id": "happy-forgings-shift-1",
    "company": "Happy Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "Heavy-parts line installed, with trials under way by March 2027",
    "due": "Q4 FY27",
    "createdOn": "2026-10-07",
@@ -35171,7 +35171,7 @@
   {
    "id": "happy-forgings-shift-2",
    "company": "Happy Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "Industrial at least 17% of FY27 revenue (16% in Q1)",
    "due": "Q4 FY27",
    "createdOn": "2026-10-07",
@@ -35181,7 +35181,7 @@
   {
    "id": "happy-forgings-shift-3",
    "company": "Happy Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "Cars at least 8% of FY27 revenue",
    "due": "Q4 FY27",
    "createdOn": "2026-10-07",
@@ -35191,7 +35191,7 @@
   {
    "id": "happy-forgings-shift-4",
    "company": "Happy Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "Order book of new business above ₹1,000cr of peak yearly revenue",
    "due": "Q3 FY27",
    "createdOn": "2026-10-07",
@@ -35201,7 +35201,7 @@
   {
    "id": "happy-forgings-shift-5",
    "company": "Happy Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "First sales of heavy data-centre engine parts",
    "due": "Q3 FY28",
    "createdOn": "2026-10-07",
@@ -35211,7 +35211,7 @@
   {
    "id": "happy-forgings-shift-6",
    "company": "Happy Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "text": "Industrial at least 20% of revenue in a quarter",
    "due": "Q4 FY28",
    "createdOn": "2026-10-07",

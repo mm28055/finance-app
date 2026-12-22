@@ -25,14 +25,11 @@ export const forging: SectorOverview = {
         myGrowth: {
             'Steelcast': 20,
             'AIA Engineering': 10,
-            'Happy Forgings': 20,
-            'MM Forgings': 12,
-            'Nelcast': 12,
             'Synergy Green': null,
         },
     },
     standfirst:
-        "Six Indian companies that shape steel and iron into parts that must not break. Happy Forgings and MM Forgings forge crankshafts and axle parts for trucks, tractors and machines. Four cast metal instead: AIA Engineering makes high-chrome grinding balls and mill liners for mines and cement plants worldwide; Steelcast makes steel castings for mining and earthmoving machines; Nelcast makes iron castings for trucks and tractors; and Synergy Green makes heavy iron castings for wind turbines. This version was rebuilt from the official call transcripts, annual reports, rating reports and industry sources, and it corrects several figures and quotes that earlier versions took from machine-rewritten transcripts. Neetu Yoshi is SME-listed and reports half-yearly. Every chart uses filed results and five years of history. Neetu Yoshi, which makes railway safety castings, moved to Industrial - Railway on 22 December 2026.",
+        "Three Indian companies that shape steel and iron into parts that must not break. All three cast metal: AIA Engineering makes high-chrome grinding balls and mill liners for mines and cement plants worldwide; Steelcast makes steel castings for mining and earthmoving machines; and Synergy Green makes heavy iron castings for wind turbines. This version was rebuilt from the official call transcripts, annual reports, rating reports and industry sources, and it corrects several figures and quotes that earlier versions took from machine-rewritten transcripts. Every chart uses filed results and five years of history. Neetu Yoshi, which makes railway safety castings, moved to Industrial - Railway on 22 December 2026. Happy Forgings, MM Forgings and Nelcast, which sell mostly to truck, tractor and car makers, moved to Auto Related on 22 December 2026, beside Ramkrishna Forgings and CIE.",
     lastUpdated: '2026-09-23',
     asOfQuarter: 'Q1 FY27',
 
@@ -48,15 +45,11 @@ export const forging: SectorOverview = {
             values: {
                 'Steelcast': [25, 28, 29, 26, 26],
                 'AIA Engineering': [29, 28, 27, 29, 26],
-                'Happy Forgings': [29, 31, 31, 31, 31],
-                'MM Forgings': [17, 17, 17, 19, 18],
-                'Nelcast': [9, 6, 10, 9, 5],
                 'Synergy Green': [13, 12, 9, 8, 7],
             },
             cellNotes: {
                 'Steelcast': 'The company reports 28.2% for Q1 FY27 on its own definition; Screener’s figure excludes other income.',
                 'AIA Engineering': 'The company’s own “EBITDA” margin of 36–40% includes treasury and currency income (₹110cr in Q1 FY27); the filed operating margin shown here is 26–29%.',
-                'Nelcast': 'The company’s 5.8% for Q1 FY27 (₹9.5 a kilogram) includes other income; the filed operating margin is 4.6%.',
                 'Synergy Green': 'The company’s 7.0% for Q1 FY27 and 13.1% for FY26 include other income; Screener shows 6% and 11%.',
             },
         },
@@ -71,13 +64,9 @@ export const forging: SectorOverview = {
             values: {
                 'Steelcast': [39, 43, -5, -7, 17],
                 'AIA Engineering': [2, 0, 0, 9, 12],
-                'Happy Forgings': [4, 4, 10, 20, 27],
-                'MM Forgings': [-5, -3, 11, 16, 16],
-                'Nelcast': [11, -10, 13, 12, 3],
                 'Synergy Green': [6, -19, -5, 23, -11],
             },
             cellNotes: {
-                'MM Forgings': 'Revenue only. Q1 FY27 profit after tax of ₹90cr also included a ₹56cr after-tax gain on selling land; without it, about ₹35cr.',
             },
         },
         {
@@ -92,9 +81,6 @@ export const forging: SectorOverview = {
             values: {
                 'Steelcast': [25, 42, 40, 33, 32],
                 'AIA Engineering': [17, 25, 23, 19, 21],
-                'Happy Forgings': [22, 26, 23, 19, 18],
-                'MM Forgings': [14, 15, 15, 12, 9],
-                'Nelcast': [7, 10, 10, 10, 11],
                 'Synergy Green': [13, 12, 24, 21, 9],
             },
             cellNotes: {
@@ -113,9 +99,6 @@ export const forging: SectorOverview = {
             values: {
                 'Steelcast': [230, 78, 111, 153, 158],
                 'AIA Engineering': [337, 233, 247, 243, 320],
-                'Happy Forgings': [226, 175, 199, 226, 193],
-                'MM Forgings': [118, 123, 158, 178, 165],
-                'Nelcast': [77, 60, 69, 54, 51],
                 'Synergy Green': [29, 61, 45, 41, 43],
             },
         },
@@ -130,9 +113,6 @@ export const forging: SectorOverview = {
             values: {
                 'Steelcast': [0, 94, 70, 73, 75, 68],
                 'AIA Engineering': [-6, 70, 67, 101, 47, 61],
-                'Happy Forgings': [35, 61, 49, 72, 94, 66],
-                'MM Forgings': [72, 59, 51, 61, 81, 64],
-                'Nelcast': [-22, 100, 22, 118, 83, 66],
                 'Synergy Green': [117, 100, 97, -31, 49, 53],
             },
         },
@@ -148,9 +128,6 @@ export const forging: SectorOverview = {
             values: {
                 'Steelcast': [-10.9, 12.6, 15.6, 15.0, 12.5, 10.1],
                 'AIA Engineering': [-4.6, 13.7, 14.3, 23.9, 11.0, 12.3],
-                'Happy Forgings': [-12.9, 2.8, -0.4, 0.8, -1.0, -1.4],
-                'MM Forgings': [3.2, -2.8, -6.7, -14.5, 2.4, -4.0],
-                'Nelcast': [-5.9, 4.8, -0.1, 1.9, 5.6, 1.7],
                 'Synergy Green': [0.7, 5.5, 5.8, -28.5, -32.8, -11.4],
             },
         },
@@ -167,9 +144,6 @@ export const forging: SectorOverview = {
             values: {
                 'Steelcast': [1.0, 0.1, -0.3, -0.4, -0.8],
                 'AIA Engineering': [-2.1, -2.1, -2.3, -3.4, -3.6],
-                'Happy Forgings': [1.0, 0.6, 0.1, 0.0, 0.1],
-                'MM Forgings': [2.2, 2.0, 2.5, 3.3, 3.6],
-                'Nelcast': [3.7, 2.5, 2.7, 2.4, 1.5],
                 'Synergy Green': [3.3, 3.0, 1.8, 1.9, 6.1],
             },
         },
@@ -185,9 +159,6 @@ export const forging: SectorOverview = {
             values: {
                 'Steelcast': [10.9, 9.9, 4.4, 5.1, 7.8, 7.6],
                 'AIA Engineering': [3.5, 4.0, 4.3, 3.2, 2.4, 3.5],
-                'Happy Forgings': [22.2, 14.6, 14.3, 19.9, 29.8, 20.4],
-                'MM Forgings': [9.9, 13.7, 16.3, 26.4, 11.9, 15.9],
-                'Nelcast': [4.5, 1.5, 1.6, 6.5, 1.3, 3.0],
                 'Synergy Green': [9.2, 3.4, 5.8, 24.0, 38.0, 17.3],
             },
         },
@@ -203,9 +174,6 @@ export const forging: SectorOverview = {
             values: {
                 'Steelcast': [2.8, 3.4, 3.0, 2.6, 2.7],
                 'AIA Engineering': [4.5, 4.9, 4.4, 3.6, 3.6],
-                'Happy Forgings': [1.9, 1.8, 1.8, 1.6, 1.4],
-                'MM Forgings': [1.6, 1.8, 1.7, 1.6, 1.4],
-                'Nelcast': [2.1, 2.9, 3.0, 2.6, 2.9],
                 'Synergy Green': [3.7, 4.2, 4.1, 3.6, 1.5],
             },
         },
@@ -224,12 +192,6 @@ export const forging: SectorOverview = {
                 grades: { qual: { grade: 'A', note: 'Approved by global mining and earthmoving OEMs' }, tech: { grade: 'B', note: 'Alloy steel castings' }, cust: { grade: 'C', note: 'A few large machine makers' }, pass: { grade: 'A', note: 'Formula for all main materials; price rise from 1 July' }, cash: { grade: 'A', note: 'Debt-free; steady free cash' } } },
             { company: 'AIA Engineering', trend: 'stable', trendNote: 'Volumes stuck at 60,000–65,000 tonnes a quarter; a new Chile order helps; capex raised for a corporate house.',
                 grades: { qual: { grade: 'A', note: 'Trials at mines take years' }, tech: { grade: 'A', note: 'One of very few high-chrome specialists' }, cust: { grade: 'A', note: 'Mines and cement plants worldwide' }, pass: { grade: 'A', note: 'Alloy and freight costs passed on' }, cash: { grade: 'A', note: '₹4,516cr net cash' } } },
-            { company: 'Happy Forgings', trend: 'widening', trendNote: '₹950cr pipeline of new parts, 60% export; a heavy-parts line (up to 3 tonnes) with first output due in Q4 FY27.',
-                grades: { qual: { grade: 'A', note: 'Approved for crankshafts and safety parts' }, tech: { grade: 'A', note: 'Heavy forging plus in-house machining' }, cust: { grade: 'B', note: 'Trucks, tractors, industry; exports growing' }, pass: { grade: 'B', note: 'Steel passed on; other costs negotiated' }, cash: { grade: 'C', note: 'Capex takes all its cash' } } },
-            { company: 'MM Forgings', trend: 'stable', trendNote: 'Guides about 18% growth in FY27 and a 16,500-tonne press; debt still high.',
-                grades: { qual: { grade: 'B', note: 'Approved truck supplier in India and abroad' }, tech: { grade: 'B', note: 'Two-thirds of sales machined' }, cust: { grade: 'C', note: 'Mostly trucks' }, pass: { grade: 'C', note: 'Q1 fuel and pay costs not recovered' }, cash: { grade: 'C', note: 'Net debt 3.6x operating profit' } } },
-            { company: 'Nelcast', trend: 'stable', trendNote: 'New Pedapariya plant ran at 21%; operating profit ₹9.5 a kilogram in Q1 against a ₹15 full-year target.',
-                grades: { qual: { grade: 'B', note: 'Approved by truck and tractor makers' }, tech: { grade: 'C', note: 'Iron castings, many rivals' }, cust: { grade: 'B', note: 'About a third exported' }, pass: { grade: 'B', note: 'Metal passed on with a quarter’s lag' }, cash: { grade: 'B', note: 'Modest debt; cash conversion 66%' } } },
             { company: 'Synergy Green', trend: 'stable', trendNote: 'Plant use rising to about 85% in July; targets ₹500cr of sales in FY27 but margin has halved.',
                 grades: { qual: { grade: 'B', note: 'Approved by six turbine makers' }, tech: { grade: 'B', note: 'Castings of 3–30 tonnes' }, cust: { grade: 'C', note: 'Wind turbine makers only' }, pass: { grade: 'C', note: 'Metal indexed a quarter late' }, cash: { grade: 'D', note: 'Net debt 6x operating profit' } } },
         ],
@@ -539,31 +501,13 @@ export const forging: SectorOverview = {
             watch: 'H2 revenue growth that delivers about 30% for FY27; the margin excluding other income back above 26% in Q4 as September costs are passed on; the new foundry on track for about April 2028; an explanation of the 1.48% pledge.',
         },
         {
-            company: 'MM Forgings', rank: 2, stance: 'TURNAROUND', segment: AUTO,
-            what: "Forges and machines axle, steering and engine parts, mainly for trucks in India, the US and Europe, from Tamil Nadu, with a small electric-motor subsidiary.",
-            view: "**Growing again, weighed by debt.** Revenue rose 16% in Q1 inside its ₹1,800–1,900cr guide, machined parts reached 67% and interest is falling. But net debt is ₹1,010cr, return on capital 9%, profit fell two years running, the 16,500-tonne press slipped to Q4 FY27, two subsidiaries lose money and Q1 profit included a ₹56cr land gain. The price needs about {need:MM Forgings|16}% a year against my ~12%, so follow rather than buy. 23 Oct 2026: stays follow though the price now fits; net debt of about ₹1,010cr and a 9% return on capital come first.",
-            watch: 'Quarterly tonnes of 23,000–25,000 from Q2; interest toward ₹14cr a quarter; the big press starting with named customers.',
-        },
-        {
-            company: 'AIA Engineering', rank: 3, stance: 'PRICED', segment: SPECIAL,
+            company: 'AIA Engineering', rank: 2, stance: 'PRICED', segment: SPECIAL,
             what: "The world's second-largest maker of grinding media, making high-chrome balls and mill liners that wear away inside the mills of mines and cement plants; about 64% of FY26 sales were exported.",
             view: "**A superb niche, stalled.** Filed margins of 26–29%, about 20% of the world market and ₹4,516cr of net cash. But FY26 volume of 258,002 tonnes was flat for a third year, a second big mine trial slipped, FY27 capex jumped to ₹350–400cr for an office and land, and about 30% of pre-tax profit is other income. The price needs about {need:AIA Engineering|18}% a year against my ~10%.",
             watch: 'A volume guide on the Q2 call; the second mine trial result; what it does with ₹4,500cr of cash.',
         },
         {
-            company: 'Happy Forgings', rank: 4, stance: 'PRICED', segment: AUTO,
-            what: "Forges and machines crankshafts and other heavy parts for trucks, tractors, construction machines, cars and industrial equipment in Ludhiana, for India and export.",
-            view: "**Best-in-class and delivering, fully priced.** Q1 volume rose 23% against a high-teen guide, the margin held at 31% and its first price rise in three years stuck. But ₹800–900cr of capex keeps free cash near zero, return on capital will dip to 16–17%, truck exports fell, and its CFO breached the insider-trading code in March. The price needs about {need:Happy Forgings|26}% a year against my ~20%.",
-            watch: 'Trials and first sales from the heavy-parts line in Q3–Q4 FY27; truck exports recovering; margin above 30% with the full price rise.',
-        },
-        {
-            company: 'Nelcast', rank: 5, stance: 'TURNAROUND', segment: AUTO,
-            what: "Makes grey and ductile iron castings for trucks, tractors and off-road machines from three plants in Andhra Pradesh and Tamil Nadu, about a third exported, mostly to North America.",
-            view: "**Spare capacity, but the profit keeps slipping.** It has 160,000 tonnes of capacity, low debt and ₹76cr of FY26 free cash. But Q1 profit per kilogram fell to ₹9.5 against a ₹15 full-year target, its newest plant ran at 21%, profit after tax fell 59%, and it fell short of its own Q1 volume promise (21,184 tonnes made against 'over 23,000'). The price needs about {need:Nelcast|15}% a year against my ~12%.",
-            watch: 'Profit per kilogram above ₹14 in Q2; Pedapariya above 35%; the three new programmes ramping up.',
-        },
-        {
-            company: 'Synergy Green', rank: 6, stance: 'TURNAROUND', segment: WIND,
+            company: 'Synergy Green', rank: 3, stance: 'TURNAROUND', segment: WIND,
             what: "Makes heavy iron castings (3–30 tonnes) for wind-turbine makers such as Vestas, Nordex and Siemens Gamesa, and gearbox makers, from Kolhapur, with its own machining.",
             view: "**Busy plant, loss-making quarter, heavy debt.** Capacity rose by half and July output ran at about 85%, with new Vestas and Nordex parts coming. But Q1 sales fell 11% to ₹75cr with a ₹10cr loss, net debt was about ₹234cr on ₹101cr of equity at June (company), and the ₹500cr FY27 target now needs nearly double Q1's sales each quarter. Its profit is too small to value it on.",
             watch: 'Q2 sales above ₹120cr with the margin back above 13%; stock falling as castings ship; how the next plant is funded.',

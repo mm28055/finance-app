@@ -2991,7 +2991,7 @@
   },
   {
    "name": "Happy Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "ticker": "Happy Forgings",
    "isin": "INE330T01021",
    "price": 1793.4,
@@ -3000,7 +3000,7 @@
   },
   {
    "name": "MM Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "ticker": "MMFL",
    "isin": "INE227C01017",
    "price": 730.3,
@@ -3018,7 +3018,7 @@
   },
   {
    "name": "Nelcast",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "ticker": "Nelcast",
    "isin": "INE189I01024",
    "price": 214.36,

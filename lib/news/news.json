@@ -1530,7 +1530,7 @@
     {
       "id": "2026-12-09|MM Forgings|move",
       "company": "MM Forgings",
-      "sector": "Forging",
+      "sector": "Auto Related",
       "date": "2026-12-09",
       "kind": "move",
       "pct": 7.3,
@@ -1543,7 +1543,7 @@
     {
       "id": "2026-12-09|Nelcast|move",
       "company": "Nelcast",
-      "sector": "Forging",
+      "sector": "Auto Related",
       "date": "2026-12-09",
       "kind": "move",
       "pct": 14.1,
@@ -6168,7 +6168,7 @@
     {
       "id": "2026-11-13|MM Forgings|move",
       "company": "MM Forgings",
-      "sector": "Forging",
+      "sector": "Auto Related",
       "date": "2026-11-13",
       "kind": "move",
       "pct": 7.2,
@@ -7311,7 +7311,7 @@
     {
       "id": "2026-11-06|Happy Forgings|move",
       "company": "Happy Forgings",
-      "sector": "Forging",
+      "sector": "Auto Related",
       "date": "2026-11-06",
       "kind": "move",
       "pct": -10,
@@ -7365,7 +7365,7 @@
     {
       "id": "2026-11-06|MM Forgings|move",
       "company": "MM Forgings",
-      "sector": "Forging",
+      "sector": "Auto Related",
       "date": "2026-11-06",
       "kind": "move",
       "pct": 20,
@@ -8932,7 +8932,7 @@
     {
       "id": "2026-11-03|Nelcast|move",
       "company": "Nelcast",
-      "sector": "Forging",
+      "sector": "Auto Related",
       "date": "2026-11-03",
       "kind": "move",
       "pct": 14.2,
@@ -9350,7 +9350,7 @@
     {
       "id": "2026-11-02|Nelcast|move",
       "company": "Nelcast",
-      "sector": "Forging",
+      "sector": "Auto Related",
       "date": "2026-11-02",
       "kind": "move",
       "pct": 8.4,
@@ -13828,7 +13828,7 @@
     {
       "id": "2026-10-07|Nelcast|move",
       "company": "Nelcast",
-      "sector": "Forging",
+      "sector": "Auto Related",
       "date": "2026-10-07",
       "kind": "move",
       "pct": 17.5,
@@ -15065,7 +15065,7 @@
     {
       "id": "2026-09-25|Nelcast|move",
       "company": "Nelcast",
-      "sector": "Forging",
+      "sector": "Auto Related",
       "date": "2026-09-25",
       "kind": "move",
       "pct": 8.7,

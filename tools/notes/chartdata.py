@@ -322,11 +322,8 @@ CONFIG = {
     },
     'forging': {
         'AIA Engineering': ('AIAENG', None, FERROCHROME, True),
-        'Happy Forgings': ('HAPPYFORGE', None, ALLOYBILLET, True),
         'Steelcast': ('STEELCAS_s', None, SCRAP, True),
-        'MM Forgings': ('MMFL', None, ALLOYBILLET, False),
         'Synergy Green': ('SGIL_s', None, PIG, False),
-        'Nelcast': ('NELCAST_s', None, PIG, False),
     },
     'platform': {
         'Crizac': ('CRIZAC', None, None, True),
@@ -704,6 +701,9 @@ CONFIG = {
         'Rushil Decor': ('RUSHIL', None, None, True),
     },
     'auto-related': {
+        'Nelcast': ('NELCAST_s', None, PIG, False),
+        'MM Forgings': ('MMFL', None, ALLOYBILLET, False),
+        'Happy Forgings': ('HAPPYFORGE', None, ALLOYBILLET, True),
         'Subros': ('SUBROS', None, ALU, True),
         'Mayur Uniquoters': ('MAYURUNIQ', None, None, True),
         'Shriram Pistons': ('SHRIPISTON', None, ALU, True),

@@ -6930,7 +6930,7 @@
   {
    "id": "happy-forgings-heavy-line",
    "company": "Happy Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "name": "Heavy-parts forging line (up to 3 tonnes)",
    "what": "New heavy press line for forged and machined parts of 250 kg to 3 tonnes for energy, data-centre and heavy-engine customers",
    "cost": "part of a ₹650cr capex programme; most already spent",
@@ -6944,7 +6944,7 @@
   {
    "id": "happy-forgings-solar",
    "company": "Happy Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "name": "35 MW captive solar plant",
    "what": "Captive solar plant on 80 acres of leased land",
    "cost": "up to ₹170cr",
@@ -6958,7 +6958,7 @@
   {
    "id": "happy-forgings-new-presses",
    "company": "Happy Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "name": "New 10,000-t and 4,000-t press lines",
    "what": "10,000-tonne press line (Q4 FY26) and 4,000-tonne press line (Q1 FY27) plus 7,200 tonnes of machining added in Q1",
    "adds": "forging capacity 152,000 tonnes (59% used), machining 75,200 tonnes (78% used)",
@@ -6996,7 +6996,7 @@
   {
    "id": "mm-forgings-16500t-press",
    "company": "MM Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "name": "16,500-tonne press",
    "what": "Very large forging press for heavy parts",
    "cost": "about ₹180cr already invested",
@@ -7010,7 +7010,7 @@
   {
    "id": "mm-forgings-4000t-press",
    "company": "MM Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "name": "4,000-tonne press",
    "what": "New 4,000-tonne forging press; with the big press, capacity reaches 150,000 tonnes",
    "expectedStart": "Q2 FY27",
@@ -7023,7 +7023,7 @@
   {
    "id": "mm-forgings-fy27-capex",
    "company": "MM Forgings",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "name": "FY27 machining and debottlenecking",
    "what": "Mostly machining capex, plus ₹50cr of debottlenecking (₹40cr forging, ₹10cr machining) and up to ₹50cr of replacement",
    "cost": "about ₹150cr in FY27",
@@ -7035,7 +7035,7 @@
   {
    "id": "nelcast-pedapariya",
    "company": "Nelcast",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "name": "Pedapariya large-castings plant ramp-up",
    "what": "Newest plant, built for large castings; stopped briefly in Q1 FY27 for upgrades needed for new programmes",
    "adds": "three new large-casting programmes worth ₹200–250cr a year at full volume; PBT break-even at 40–45% use",
@@ -7047,7 +7047,7 @@
   {
    "id": "nelcast-machining",
    "company": "Nelcast",
-   "sector": "Forging",
+   "sector": "Auto Related",
    "name": "Machining division at Gudur",
    "what": "In-house machining and assembly of its own castings at Gudur, Andhra Pradesh, so it can sell finished parts rather than raw castings",
    "cost": "about ₹75cr, from internal cash and borrowing",
