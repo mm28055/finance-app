@@ -5,6 +5,7 @@ import { AnalysisPanel } from './AnalysisPanel';
 import { FinancialTrendChart } from './FinancialTrendChart';
 import { Trash2, ArrowRight, FileText, Briefcase, EyeOff, Newspaper, CalendarDays, Mic } from 'lucide-react';
 import { useRouter } from 'next/navigation';
+import { createPortal } from 'react-dom';
 import { toast } from 'sonner';
 import type { EnrichedCompany } from './SectorList';
 import { useAdmin } from '@/context/AdminContext';
@@ -75,6 +76,9 @@ export const CompanyRow = ({ company, colorTheme = { bg: 'bg-[#D4E5F7]', text: '
     const { isAdminMode } = useAdmin();
     const [isDeleting, setIsDeleting] = useState(false);
     const [showColorPicker, setShowColorPicker] = useState(false);
+    // Hovering the ticker badge shows the company's notes (read-only); writing stays in the card's NOTES tab.
+    const [notesPeek, setNotesPeek] = useState<{ x: number; y: number } | null>(null);
+    const notesPeekTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
     const [customColorTag, setCustomColorTag] = useState<string | null>(company.colorTag || null);
     const [selectedQuarterIdx, setSelectedQuarterIdx] = useState(0); // 0 = latest
     // Set once a quarter tab is clicked; until then the Financials box shows the newest filed quarter.
@@ -376,6 +380,15 @@ export const CompanyRow = ({ company, colorTheme = { bg: 'bg-[#D4E5F7]', text: '
                     <div className="relative">
                         <div
                             className={`w-7 h-7 rounded-md ${effectiveTheme.bg} ${effectiveTheme.text} flex items-center justify-center text-[10px] font-semibold flex-shrink-0 transition-colors cursor-context-menu`}
+                            onMouseEnter={(e) => {
+                                const r = e.currentTarget.getBoundingClientRect();
+                                if (notesPeekTimer.current) clearTimeout(notesPeekTimer.current);
+                                notesPeekTimer.current = setTimeout(() => setNotesPeek({ x: r.right + 8, y: r.top }), 250);
+                            }}
+                            onMouseLeave={() => {
+                                if (notesPeekTimer.current) clearTimeout(notesPeekTimer.current);
+                                setNotesPeek(null);
+                            }}
                             onContextMenu={(e) => {
                                 e.preventDefault();
                                 e.stopPropagation();
@@ -384,6 +397,26 @@ export const CompanyRow = ({ company, colorTheme = { bg: 'bg-[#D4E5F7]', text: '
                         >
                             {company.ticker.substring(0, 2)}
                         </div>
+
+                        {/* Notes peek: the saved notes, once the card has loaded them its live copy */}
+                        {notesPeek && !showColorPicker && (() => {
+                            const text = (detail ? localNotes : company.notes || '').trim();
+                            if (!text) return null;
+                            // Drawn on the page itself so the sector box doesn't clip it; kept inside the window.
+                            // In the lower half of the window it opens upward, level with the badge's bottom edge.
+                            const lower = notesPeek.y > window.innerHeight / 2;
+                            const place = lower ? { bottom: Math.max(8, window.innerHeight - notesPeek.y - 28) } : { top: Math.max(8, notesPeek.y) };
+                            return createPortal(
+                                <div
+                                    style={{ left: notesPeek.x, ...place }}
+                                    className="fixed z-[100] w-96 max-h-[60vh] overflow-hidden bg-white border border-gray-200 rounded-lg shadow-xl p-3 text-[12px] leading-relaxed text-gray-700 whitespace-pre-wrap pointer-events-none"
+                                >
+                                    <div className="text-[10px] text-gray-400 font-medium mb-1.5 uppercase tracking-wider">Your notes</div>
+                                    {text}
+                                </div>,
+                                document.body
+                            );
+                        })()}
 
                         {/* Color Context Menu */}
                         {showColorPicker && (
