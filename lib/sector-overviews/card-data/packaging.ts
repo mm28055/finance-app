@@ -1533,7 +1533,164 @@ export const packagingCharts: Record<string, ProfileCharts> = {
             "inventory5y": -85,
             "payables5y": 1
         }
-    }
+    },
+    "Time Technoplast": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 71
+                },
+                {
+                    "label": "Power and factory costs",
+                    "share": 5
+                },
+                {
+                    "label": "Staff",
+                    "share": 5
+                },
+                {
+                    "label": "Other costs",
+                    "share": 5
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 14
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Polyethylene (HDPE) price",
+            "periods": [
+                "Q1 FY24",
+                "Q2 FY24",
+                "Q3 FY24",
+                "Q4 FY24",
+                "Q1 FY25",
+                "Q2 FY25",
+                "Q3 FY25",
+                "Q4 FY25",
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q3 FY26",
+                "Q4 FY26",
+                "Q1 FY27"
+            ],
+            "margin": [
+                13.6,
+                14.0,
+                14.4,
+                13.3,
+                14.1,
+                14.3,
+                14.5,
+                14.6,
+                14.4,
+                14.8,
+                15.0,
+                14.4,
+                13.2
+            ],
+            "index": [
+                100,
+                98,
+                91,
+                93,
+                92,
+                91,
+                89,
+                89,
+                87,
+                90,
+                88,
+                99,
+                130
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                506.0,
+                577.0,
+                691.0,
+                785.0,
+                892.0
+            ],
+            "ocf": [
+                291.0,
+                370.0,
+                406.0,
+                431.0,
+                233.0
+            ],
+            "fcf": [
+                103.0,
+                145.0,
+                225.0,
+                235.0,
+                -137.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "18.3x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "9.9x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹153cr",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "50%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "15%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                87,
+                87
+            ],
+            "inventoryDays": [
+                129,
+                111
+            ],
+            "payableDays": [
+                55,
+                37
+            ],
+            "cycleDays": [
+                161,
+                161
+            ],
+            "absorbed5y": -1297,
+            "receivables5y": -674,
+            "inventory5y": -568,
+            "payables5y": 129
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
@@ -1597,5 +1754,11 @@ export const packagingValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 63.0,
         "mcapAtWriting": 582.0,
         "peAtWriting": 18.6
-    }
+    },
+    "Time Technoplast": {
+        "netDebt": 153,
+        "ttmEbitda": 922.0,
+        "mcapAtWriting": 8974.0,
+        "peAtWriting": 18.3
+    },
 };

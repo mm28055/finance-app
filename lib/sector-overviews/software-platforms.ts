@@ -27,13 +27,12 @@ export const softwarePlatforms: SectorOverview = {
             'Affle 3i': 18,
             'Route Mobile': 5,
             'Black Box': 20,
-            'Netweb Technologies': 25,
             'Mobavenue Ai Tech': 25,
             'E2E Networks': 40,
         },
     },
     standfirst:
-        "Seven companies that do not sell programmers' hours. They sell volume and capacity instead: messages sent, advertising results delivered, computers shipped and GPU hours rented. This is one of five groups on the Software page; the others cover IT services and data analytics, engineering services, business-process and healthcare operations, and software products. Two here are **business-messaging** companies, which send the bank OTPs, alerts and marketing messages that Indians receive by SMS and WhatsApp: **Tanla** (India's largest by its own estimate, serving 8 of the top 10 banks) and **Route Mobile** (75% owned by Belgium's Proximus). Two are **mobile-advertising platforms** paid only when an ad produces a result such as an install or a purchase: **Affle** and the much smaller **Mobavenue**. Three ride the **AI and data-centre build-out**: **Netweb** makes GPU servers and supercomputers in Faridabad, **E2E Networks** rents GPU capacity by the hour, and **Black Box** cables and fits out data centres, mostly in the US. This edition was built from the last two earnings calls for every company (Black Box held a Capital Markets Day in place of a Q4 call, and Tanla's Q1 transcript was not published, so its Q1 investor update stands in), the Q1 FY27 presentations, the FY26 annual reports, rating reports from CRISIL and CARE, and sector work from NASSCOM, Gartner and ISG. The headline: the AI names grew fastest (Netweb +172% and E2E +336% in Q1 on filed figures), but their prices ask for years of that; the messaging companies are cheap, cash-rich and slow, because telecom companies and Meta set their input prices. The annual reports turned up an unimpaired ₹136cr stake in an insolvent company at Affle, receivables sold to banks and a foreign-exchange-law lapse at Black Box, ₹136cr of prepayment write-offs at Route Mobile, and a listed company paying its own promoters ₹60cr for their business at Mobavenue.",
+        "Six companies that do not sell programmers' hours. They sell volume and capacity instead: messages sent, advertising results delivered, computers shipped and GPU hours rented. This is one of five groups on the Software page; the others cover IT services and data analytics, engineering services, business-process and healthcare operations, and software products. Two here are **business-messaging** companies, which send the bank OTPs, alerts and marketing messages that Indians receive by SMS and WhatsApp: **Tanla** (India's largest by its own estimate, serving 8 of the top 10 banks) and **Route Mobile** (75% owned by Belgium's Proximus). Two are **mobile-advertising platforms** paid only when an ad produces a result such as an install or a purchase: **Affle** and the much smaller **Mobavenue**. Two ride the **AI and data-centre build-out**: **E2E Networks** rents GPU capacity by the hour, and **Black Box** cables and fits out data centres, mostly in the US. This edition was built from the last two earnings calls for every company (Black Box held a Capital Markets Day in place of a Q4 call, and Tanla's Q1 transcript was not published, so its Q1 investor update stands in), the Q1 FY27 presentations, the FY26 annual reports, rating reports from CRISIL and CARE, and sector work from NASSCOM, Gartner and ISG. The headline: the AI names grew fastest (Netweb +172% and E2E +336% in Q1 on filed figures), but their prices ask for years of that; the messaging companies are cheap, cash-rich and slow, because telecom companies and Meta set their input prices. The annual reports turned up an unimpaired ₹136cr stake in an insolvent company at Affle, receivables sold to banks and a foreign-exchange-law lapse at Black Box, ₹136cr of prepayment write-offs at Route Mobile, and a listed company paying its own promoters ₹60cr for their business at Mobavenue. Netweb, the GPU-server maker, moved to Hardware on 22 December 2026.",
     lastUpdated: '2026-09-27',
     asOfQuarter: 'Q1 FY27',
 
@@ -47,7 +46,6 @@ export const softwarePlatforms: SectorOverview = {
             source: 'Filed quarterly results (Screener). Operating profit ÷ revenue. Consolidated unless noted as standalone; Netweb files standalone only.',
             note: 'Three margin levels, set by who owns the input. The messaging companies keep 9–17% because telecom companies and Meta set the price of each message and about four-fifths of revenue is paid straight out to them. Black Box and Netweb pass hardware and labour through and keep 8–15%. The adtech platforms keep 20–23% after paying about 60% of revenue for ad space and data. E2E is the outlier at 75%, because it rents out GPUs it owns while they are scarce; depreciation, which sits below this line, takes about half of that.',
             values: {
-                'Netweb Technologies': [15, 15, 12, 13, 15],
                 'Affle 3i': [23, 23, 23, 22, 22],
                 'Black Box': [8, 9, 9, 10, 9],
                 'E2E Networks': [31, null, null, 60, 75],
@@ -56,7 +54,6 @@ export const softwarePlatforms: SectorOverview = {
                 'Mobavenue Ai Tech': [20, 20, 22, 21, 21],
             },
             cellNotes: {
-                'Netweb Technologies': 'Standalone. Margin dips to 12% in quarters dominated by one very large GPU order (Q3–Q4 FY26); management guides 13–14%.',
                 'E2E Networks': 'Gaps in the filed series. Screener’s standalone page, which is almost the whole company, shows 41% in Q2 FY26 and 57% in Q3 FY26. Q1 FY27 depreciation was ₹61cr against ₹118cr of operating profit.',
                 'Route Mobile': 'Q1 FY27 fell to 9% as gross margin slipped from 23.3% to 20.9% (company figures) when one Indian bank’s traffic was disrupted; management guides about 12% for FY27.',
                 'Affle 3i': 'Flattered by capitalising product-development cost: about ₹165cr of intangible assets were capitalised in FY26 instead of being expensed.',
@@ -72,7 +69,6 @@ export const softwarePlatforms: SectorOverview = {
             source: 'Filed quarterly revenue, each quarter against the same quarter a year earlier. Consolidated unless noted as standalone.',
             note: 'The AI names grew fastest in Q1 FY27: Netweb +172% as one very large GPU order billed, E2E +336% as new Nvidia B200 GPUs went live. Affle has grown about 20% every quarter; Tanla has accelerated for five quarters to 18%; Route Mobile returned to growth only in Q1 after four weak quarters. Mobavenue’s earlier figures are distorted by a part-year base; its own growth rates were 41.9% in Q4 FY26 and 56.9% in Q1 FY27.',
             values: {
-                'Netweb Technologies': [102, 21, 141, 87, 172],
                 'Affle 3i': [19, 19, 19, 20, 20],
                 'Black Box': [-3, 6, 11, 9, 24],
                 'E2E Networks': [null, null, null, null, 336],
@@ -84,7 +80,6 @@ export const softwarePlatforms: SectorOverview = {
                 'Mobavenue Ai Tech': 'The operating business was bought from the promoters and its FY25 figures run only from September 2024, so FY26 growth rates against a part-year are meaningless. Company figures: Q4 FY26 +41.9%, Q1 FY27 +56.9%.',
                 'Black Box': 'Q1 FY27 includes about ₹60cr from 2S, a Brazilian company bought in May; the company puts organic growth at about 19%.',
                 'E2E Networks': 'Earlier quarters are gaps in the filed series. The company reported Q1 FY27 revenue of ₹156.8cr, up 334%, and its monthly revenue run-rate nearly doubled from ₹37.4cr in March to ₹71.8cr in June.',
-                'Netweb Technologies': 'Standalone. About ₹430cr of a ₹1,600cr order for one strategic AI customer was delivered in Q1; revenue has run at ₹775–820cr a quarter for three quarters.',
             },
         },
         {
@@ -97,7 +92,6 @@ export const softwarePlatforms: SectorOverview = {
             source: 'Filed annual ratios (Screener): return on capital employed. Consolidated unless noted as standalone.',
             note: 'Netweb earns 32–64% because it needs almost no plant; its capital is stock and customer credit. Tanla has fallen from 59% to 26% as margins shrank and cash piled up. Affle sits at 16–17% because its capital base carries goodwill from acquisitions and a large cash pile. Mobavenue’s 72% is earned on a small equity base of about ₹91cr.',
             values: {
-                'Netweb Technologies': [52, 64, 38, 32, 37],
                 'Affle 3i': [28, 20, 16, 17, 17],
                 'Black Box': [26, 20, 31, 30, 22],
                 'E2E Networks': [null, null, null, null, null],
@@ -122,7 +116,6 @@ export const softwarePlatforms: SectorOverview = {
             source: 'Filed annual ratios (Screener): debtor days + inventory days − payable days. Consolidated unless noted as standalone.',
             note: 'The messaging and adtech companies wait 50–100 days for customers to pay but hold no stock. Netweb’s cycle jumped to 121 days in FY26 because it bought memory chips and GPUs ahead of shortages. Black Box looks best, but only because it pays suppliers slowly and sells some of its receivables to banks.',
             values: {
-                'Netweb Technologies': [86, 69, 85, 83, 121],
                 'Affle 3i': [79, 62, 63, 48, 52],
                 'Black Box': [-137, -118, -74, -34, -10],
                 'E2E Networks': [null, null, null, null, null],
@@ -131,7 +124,6 @@ export const softwarePlatforms: SectorOverview = {
                 'Mobavenue Ai Tech': [null, null, null, 193, 99],
             },
             cellNotes: {
-                'Netweb Technologies': 'Standalone; FY26 inventory 170 days. On the company’s own quarterly definition the cycle was 96 days in June 2026, up from 84 in March; management guides 90–110 days.',
                 'Black Box': 'Negative because payables exceed debtors, but debtor days rose from 22 to 67 over FY24–FY26 and ₹354cr of receivables had been sold to banks at March 2026, so true credit to customers is longer.',
                 'E2E Networks': 'Not in the filed series. Screener’s standalone page shows debtor days of 10, 22 and 25 for FY24–FY26; there is no stock.',
                 'Mobavenue Ai Tech': 'FY25 is a part-year. Receivables plus unbilled revenue were about 146 days of FY26 revenue; the auditor made their recovery a key audit matter.',
@@ -147,7 +139,6 @@ export const softwarePlatforms: SectorOverview = {
             source: 'Filed cash-flow statements and P&L (Screener). The last column uses all five years. Consolidated unless noted as standalone.',
             note: 'Affle (85% over five years) and Tanla (74%) turn most of their profit into cash, which is what a healthy asset-light business should do. Black Box converts only 11%, because growth and the US billing cycle keep absorbing working capital. Netweb’s FY26 figure is an outlier that the company’s own account does not support.',
             values: {
-                'Netweb Technologies': [14, 39, 17, -8, 277, 127],
                 'Affle 3i': [97, 90, 73, 88, 82, 85],
                 'Black Box': [37, 5, 30, -16, 15, 11],
                 'E2E Networks': [null, null, null, null, null, null],
@@ -156,7 +147,6 @@ export const softwarePlatforms: SectorOverview = {
                 'Mobavenue Ai Tech': [null, null, null, -29, 76, 52],
             },
             cellNotes: {
-                'Netweb Technologies': 'Standalone. Screener shows FY26 operating cash of ₹790cr; management gave ₹171.5cr on its Q4 call. The gap is not explained, so treat FY26, and the five-year figure, as unclear.',
                 'E2E Networks': 'Not in the filed series. Screener’s standalone page shows operating cash of ₹43cr, ₹88cr and ₹122cr in FY24–FY26, far below what it spent on GPUs.',
                 'Route Mobile': 'FY24 was negative as vendor prepayments rose; ₹136cr of such prepayments were written off in FY26.',
                 'Affle 3i': 'Q1 FY27 cash fell to about 41% of profit (an analyst’s figure); management blames collections pulled into March and promises 80–85% by Q3.',
@@ -172,7 +162,6 @@ export const softwarePlatforms: SectorOverview = {
             source: 'Filed cash-flow statements (Screener): operating cash minus spending on fixed assets, as a share of revenue. Consolidated unless noted as standalone.',
             note: 'Four of the seven produce free cash every year: Affle, Tanla and Route Mobile about 6–11% of revenue over five years, and Mobavenue in FY26. Black Box has produced none over five years. E2E, the one heavy spender, is not in this series; it spent ₹983cr on GPUs in FY25 and ₹429cr in FY26 against revenue of ₹164cr and ₹246cr.',
             values: {
-                'Netweb Technologies': [0.0, 3.1, -0.1, -3.1, 35.7, 15.9],
                 'Affle 3i': [12.3, 11.7, 7.9, 11.7, 10.7, 10.8],
                 'Black Box': [0.8, -1.4, 1.2, -2.2, 0.2, -0.3],
                 'E2E Networks': [null, null, null, null, null, null],
@@ -181,7 +170,6 @@ export const softwarePlatforms: SectorOverview = {
                 'Mobavenue Ai Tech': [null, null, null, -4.8, 10.3, 6.0],
             },
             cellNotes: {
-                'Netweb Technologies': 'FY26 rests on the disputed ₹790cr operating-cash figure; by the company’s account free cash was far smaller, and it moved from net cash to about ₹200cr of net debt in Q1 FY27.',
                 'E2E Networks': 'Not in the filed series. Free cash is deeply negative: investing outflows were ₹983cr (FY25) and ₹429cr (FY26), and Q1 FY27 borrowing rose to about ₹450cr.',
             },
         },
@@ -196,7 +184,6 @@ export const softwarePlatforms: SectorOverview = {
             source: 'Filed balance sheets and P&L (Screener): borrowings minus cash and treasury investments, ÷ operating profit. Consolidated unless noted as standalone.',
             note: 'Five of the seven held net cash at March 2026, and at the messaging companies the cash is large: about ₹1,036cr at Tanla and ₹1,364cr at Route Mobile. The two that borrow are Black Box, to fund working capital and acquisitions, and E2E, which is buying GPUs with debt. Netweb moved into net debt after March.',
             values: {
-                'Netweb Technologies': [0.7, 0.3, -2.1, -1.1, -1.1],
                 'Affle 3i': [-2.8, -1.9, -3.0, -2.8, -2.3],
                 'Black Box': [0.7, 1.4, 1.1, 1.3, 1.1],
                 'E2E Networks': [null, null, null, null, null],
@@ -205,7 +192,6 @@ export const softwarePlatforms: SectorOverview = {
                 'Mobavenue Ai Tech': [null, null, null, -0.6, -1.4],
             },
             cellNotes: {
-                'Netweb Technologies': 'Standalone, at March. The company reported net debt of about ₹200cr in June 2026 as stock rose, and its board has approved raising up to ₹1,200cr, mainly for working capital.',
                 'Black Box': 'Includes about ₹326cr of lease liabilities; excluding leases, net debt was about ₹287cr at March 2026. Management says debt could rise to equal equity to fund acquisitions.',
                 'E2E Networks': 'Not in the filed series. Borrowings were about ₹103cr at March 2026 and about ₹450cr by the Q1 call, with more to come; management would not give a peak figure.',
                 'Mobavenue Ai Tech': 'Before about ₹45.7cr still owed to the promoters for the business they sold to the company.',
@@ -221,7 +207,6 @@ export const softwarePlatforms: SectorOverview = {
             source: 'Filed cash-flow statements (Screener): spending on fixed assets as a share of revenue. Consolidated unless noted as standalone.',
             note: 'Most of this group owns little: Netweb, Black Box and Route Mobile spend 1–3% of revenue. Affle’s 6–8% and Tanla’s 2–5% are mostly their own programmers’ time, capitalised as software rather than counted as a cost. E2E is the exception, spending several times its revenue on GPUs.',
             values: {
-                'Netweb Technologies': [2.0, 2.9, 2.6, 2.0, 0.5, 1.5],
                 'Affle 3i': [6.7, 6.4, 6.3, 7.1, 7.8, 7.0],
                 'Black Box': [0.9, 1.6, 0.8, 0.7, 1.1, 1.0],
                 'E2E Networks': [null, null, null, null, null, null],
@@ -255,8 +240,6 @@ export const softwarePlatforms: SectorOverview = {
                 grades: { scale: { grade: 'B', note: '280+ direct telecom connections' }, pricing: { grade: 'D', note: 'Price per message ~29p → ~25p' }, sticky: { grade: 'C', note: 'Retention 98%; top 10 = 43%' }, delivery: { grade: 'C', note: 'Margin 9.5% against ~12% guide' }, cash: { grade: 'C', note: 'Net cash ₹1,345cr; ₹136cr write-offs' } } },
             { company: 'Black Box', trend: 'widening', trendNote: 'Backlog up from $504m to $949m in 15 months and a fourth big US cloud company won; company EBITDA margin up from 4.3% in FY23 to 9.0% in FY26.',
                 grades: { scale: { grade: 'B', note: '‘Close to a gigawatt’ of data centres' }, pricing: { grade: 'C', note: 'Gross margin ~30%; cost-plus deals' }, sticky: { grade: 'A', note: 'Top-10 clients stay 20+ years' }, delivery: { grade: 'B', note: 'Record quarter; 10% margin goal softened' }, cash: { grade: 'D', note: 'Cash 11% of profit; receivables sold' } } },
-            { company: 'Netweb Technologies', trend: 'widening', trendNote: 'AI systems rose to 62% of Q1 revenue (+484%) and the order book plus lowest-bidder positions of ₹3,355cr now exceeds FY26 revenue.',
-                grades: { scale: { grade: 'B', note: 'Designs and makes servers in India' }, pricing: { grade: 'C', note: '13–15% margin on bought-in GPUs' }, sticky: { grade: 'C', note: 'Top-5 customers = 65–70% of revenue' }, delivery: { grade: 'A', note: 'Q1 +172%; margin 14.7%' }, cash: { grade: 'C', note: 'Stock 110 days; net debt; promoter sale' } } },
             { company: 'Mobavenue Ai Tech', trend: 'widening', trendNote: 'Results delivered up 57% and price per result up 11% in Q1 (company), with the margin steady at 21%; but more of the business now comes through one reseller.',
                 grades: { scale: { grade: 'D', note: '155+ brands; rivals far larger' }, pricing: { grade: 'B', note: 'Price per result ₹45 → ₹50' }, sticky: { grade: 'C', note: 'About 80% from returning clients' }, delivery: { grade: 'B', note: 'Growth target met; direct share fell' }, cash: { grade: 'D', note: 'Bought promoters’ firm; loans to linked firms' } } },
             { company: 'E2E Networks', trend: 'stable', trendNote: 'Run-rate ₹75.1cr in September and Q2 profit ₹73cr; the B200 cluster is now on a ₹1,000cr contract to 2029, but the edge is early access to scarce GPUs, which fades as supply grows.',
@@ -598,13 +581,7 @@ export const softwarePlatforms: SectorOverview = {
             watch: 'H2 revenue growth of 30–40% as the new US client starts in November and the $500m order begins; operating cash above 60% of EBITDA, now that one client is so large; a year without exceptional charges.',
         },
         {
-            company: 'Netweb Technologies', rank: 6, stance: 'SCALEUP', segment: AI,
-            what: "A Faridabad maker of GPU servers, supercomputers and private-cloud systems under the Tyrone brand, selling to government research bodies, IndiaAI projects, Indian IT companies and GPU clouds such as Yotta.",
-            view: "**Real growth, a thin margin and a very high price.** Revenue rose 172% in Q1 at a 14.7% margin, orders and lowest-bidder positions of ₹3,355cr exceed FY26 revenue, CRISIL rates it A+ and its audit was clean. But five customers give 65–70% of revenue, three suppliers 65–70% of purchases, stock rose to 110 days, it moved into about ₹200cr of net debt in June, promoters sold about 4% in February, and a raise of up to ₹1,200cr is approved. The price needs about {need:Netweb Technologies|33}% a year against my ~25%. 1 Nov 2026, after the Q2 call. Revenue rose 4.4 times to ₹1,323cr at a 14.9% margin, and the ₹1,200cr share sale was done, leaving ₹14cr of net cash. But stock rose to 117 days, orders and lowest-bidder positions slipped to ₹3,282cr as most of the ₹2,200cr strategic order has now been delivered, and management still promises only 30–40% a year with about ₹4,000cr of FY27 revenue. 8 Nov 2026: the price fell 17% and now fits, but stock days and the order book after the strategic order are what I am waiting on; it stays wait.",
-            watch: 'Stock back under 90 days; the ₹11,152cr pipeline turning into orders now the strategic order is mostly delivered; the margin holding near 13–14% on large low-margin deals.',
-        },
-        {
-            company: 'Mobavenue Ai Tech', rank: 7, stance: 'SCALEUP', segment: ADS,
+            company: 'Mobavenue Ai Tech', rank: 6, stance: 'SCALEUP', segment: ADS,
             what: "A small Indian mobile-advertising platform paid per result (install, purchase or lead) for 155+ brands in quick commerce, fintech and retail, listed through a former shell company that bought the business from its promoters in 2025.",
             view: "**Strong numbers inside a structure I do not like.** Revenue rose 57% in Q1 at a 21% filed margin, the price per result rose 11%, and it has produced free cash. But the listed company bought the business from its own promoters for ₹59.68cr with ₹45.7cr still owed, lends to promoter-linked firms that are also customers and suppliers, capitalised ₹11cr of salaries including directors' pay, and carries an auditor's emphasis on a Russian subsidiary. The price needs about {need:Mobavenue Ai Tech|28}% a year against my ~25%. By 25 Oct 2026 the price had moved into the fits band; it stays pass, because no filing since has settled the promoter payment or the linked-party loans.",
             watch: 'The promoter payment settled and linked-party loans and trades wound down; direct-client share recovering; how the ₹50cr raise is spent.',

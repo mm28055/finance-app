@@ -1195,7 +1195,7 @@
   },
   {
    "company": "Redington",
-   "sector": "Commercial Services",
+   "sector": "Hardware",
    "today": "Asset-light: a distributor with warehouses and logistics in 30-plus countries and about 70,000 resellers; no factories – its capacity is the working capital it can carry",
    "capexStatus": "No plant capex; growth ties up working capital instead (about ₹9,600cr absorbed over five years)",
    "source": "Sector note"
@@ -1297,7 +1297,7 @@
   },
   {
    "company": "Man Infra",
-   "sector": "Construction",
+   "sector": "Realty",
    "today": "Mainly a Mumbai housing developer, so capacity is its project pipeline, not plants: projects worth over ₹17,500cr by sale value (about ₹13,300cr unsold), about ₹6,600cr of launches planned for FY27, plus about $1.4bn of Florida projects; small outside construction book of ₹392cr",
    "utilisation": "Q1 FY27 pre-sales ₹290cr against about ₹2,500cr a year targeted",
    "capexStatus": "No plant capex: capital goes into land, joint ventures and loans to project companies (about ₹1,461cr lent)",
@@ -1417,14 +1417,14 @@
   },
   {
    "company": "Sterling and Wilson",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "today": "Asset-light solar contractor, so capacity is execution: built about 4.5 GW (AC) in FY26, about 15% of India's utility solar; about 10.5 GW under way; order book about ₹13,000cr (about 1.7 years of work); maintains 18.3 GWp of plants",
    "capexStatus": "Almost no fixed-asset capex; runs on a negative working-capital model",
    "source": "Q1 FY27 call (Jul 2026), Q4 FY26 call and sector note"
   },
   {
    "company": "Solarworld Energy So",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "today": "Solar and battery contractor (order book ₹3,155cr, September 2026) with a 1.552 GW module line at Roorkee, a 3.4 GWh battery-pack line (about 740 containers a year) in trials and a 5 GW junction-box joint venture",
    "utilisation": "Module line: about 600 MW of NTPC orders fill about 40–45% of it, 60–65% expected as orders grow; break-even at 30–35% (Q4 FY26 call; the Q3 FY26 call had said full capacity); no Q1 FY27 call",
    "fullUse": "Battery line: about ₹3,330cr of revenue a year at full use (management)",
@@ -2417,7 +2417,7 @@
   },
   {
    "company": "Neetu Yoshi",
-   "sector": "Forging",
+   "sector": "Industrial - Railway",
    "today": "Haridwar plant in two phases: first phase worth about ₹100cr of sales a year, last year's expansion about ₹50–60cr; new bogie plant (parts up to 1,000 kg, against 100 kg before) started 13 September 2026",
    "utilisation": "First phase 90–95%; last year's expansion about 50% (about ₹30cr of sales); new plant just starting",
    "fullUse": "About ₹150–160cr of sales from the older plant, plus about ₹200cr a year from the new bogie plant at full use",
@@ -2955,7 +2955,7 @@
   },
   {
    "company": "Shree Refrigrations",
-   "sector": "Industrials",
+   "sector": "Defence",
    "today": "Two Karad plants, about 70,000 sq ft: Unit 1 (20,000 sq ft, now assembly and testing) and the new Amberwadi plant (50,000 sq ft, opened 28 June 2026, expandable to 1 lakh)",
    "utilisation": "About 40% on FY26 sales (₹154cr against about ₹400cr)",
    "fullUse": "about ₹400cr of sales a year",
@@ -3101,7 +3101,7 @@
   },
   {
    "company": "Borosil Renewables",
-   "sector": "Industrials",
+   "sector": "Solar PV Cells EPC",
    "today": "Solar-glass furnaces of 1,000 t a day (of India's about 2,600 t)",
    "utilisation": "Full (Q1 FY27)",
    "fullUse": "Already at full use: about ₹400–410cr of sales a quarter",
@@ -3126,7 +3126,7 @@
   },
   {
    "company": "Subros",
-   "sector": "Industrials",
+   "sector": "Auto Related",
    "today": "Car air-conditioning and compressor plants, incl. Noida (compressors); no unit capacity given",
    "utilisation": "Noida compressor plant fully used",
    "capexStatus": "₹150cr Kharkhoda plant started October 2026 (4.5 lakh units a year); about ₹175cr Gujarat electric-compressor plant (start November 2027), on approved long-term loans; a western plant for Maruti's Gujarat factory under study",
@@ -3134,7 +3134,7 @@
   },
   {
    "company": "Vilas Transcore",
-   "sector": "Industrials",
+   "sector": "Electrical Transformers",
    "today": "Three Vadodara plants (5 lakh sq ft): CRGO laminations 36,000 t a year, radiators 7,200 t, nanocrystalline cores, and copper conductors 1,500–1,800 t (new)",
    "utilisation": "Laminations about 73% on the Q1 FY27 run-rate (6,550 t); FY27 target 25,000–30,000 t; radiators about 3,000 t targeted",
    "capexStatus": "No new capex for now: Unit 3 (~₹60cr) paid for; copper phase 1 ₹25–30cr done; land bought for a bigger copper plant and bushings later",
@@ -3142,7 +3142,7 @@
   },
   {
    "company": "Airfloa Rail Techno.",
-   "sector": "Industrials",
+   "sector": "Industrial - Railway",
    "today": "Existing coach-interior plants run on two shifts; cannot make ₹600cr+ of sales",
    "utilisation": "About 90% (Jun 2026 call; about 85% in Nov 2025)",
    "fullUse": "about ₹500cr of sales (FY27 target), short of ₹600cr",
@@ -3269,7 +3269,7 @@
   },
   {
    "company": "Aegis Logistics",
-   "sector": "Logistics",
+   "sector": "Oil",
    "today": "About 2 million cubic metres of liquid tanks at six ports (Kandla 952,000, Mumbai 334,000, Haldia 226,890, Mangalore about 193,000, JNPA 101,900, Kochi 82,545) and about 2.5 lakh t of LPG storage at seven ports (incl. Mangalore 82,000 t and Pipavav 70,800 t); a 36,000 t ammonia terminal at Pipavav since August 2026",
    "utilisation": "Mumbai at high use; LPG throughput 1.124 million t in Q1 FY27 (below Q4's 1.23 million) despite new Mangalore and Pipavav capacity",
    "capexStatus": "Cumulative capex to reach about US$1.2bn by March 2027, rising to about US$5bn in all by FY31: JNPA (₹1,675cr), Mumbai (₹125cr), Kandla CRL-4, a 52,000 t JNPA LPG tank, more at Kochi and Mangalore",
@@ -3340,7 +3340,7 @@
   },
   {
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "today": "Iron-ore pellets 4.7 Mt a year (three plants); Ari Dongri mine permit 6 Mt and Boria Tibbu 0.7 Mt; sponge iron cleared to 0.65 Mt and HB wire to 0.115 Mt; 190 MW captive solar and 49 MW waste-heat power",
    "utilisation": "Pellets 77% in Q1 FY27 (80–85% hoped for FY27, but one 2 Mt plant shut in July as costly market ore and gas were unviable at low pellet prices); Boria Tibbu mine 0.2–0.3 Mt against its 0.7 Mt permit",
    "capexStatus": "About ₹2,000cr left over FY27–FY28: about ₹1,000cr on the cold-rolling mill and ₹700–800cr on the battery factory, plus the ore beneficiation plant and solar; the 1 Mt steel plant is on hold",
@@ -4057,7 +4057,7 @@
   },
   {
    "company": "Time Technoplast",
-   "sector": "Plastics",
+   "sector": "Packaging",
    "today": "Many packaging, pipe and composite plants in India and abroad; includes Silvassa IBC plant 150,000 a year, Mora CNG cascade plant 1,080 cascades a year (PESO audit of the new plant done in Q2 FY27), Bhilad recycling 12,000 t, a fifth US plant in Georgia, and a new IBC line at TPL Plastech's Bhuj drum plant (about ₹100cr of sales potential in three years)",
    "utilisation": "About 83% in India and 86% overseas (Q2 FY27); it starts expanding when a plant stays above 90% for six months",
    "capexStatus": "About ₹375cr in FY27 (₹174cr in H1) for Silvassa phase 2, Sanand, Cuttack, Chiplun, Dammam, recycling and automation; about ₹250cr net if ₹134cr of non-core assets are sold (₹18cr sold in H1); from FY28 up to ₹250cr a year for maintenance and brownfield",
@@ -4427,7 +4427,7 @@
   },
   {
    "company": "Indiamart Intermesh",
-   "sector": "Retail",
+   "sector": "Platform Cos",
    "today": "Asset-light: online B2B marketplace with about 2.18 lakh paying suppliers; no stores or plants",
    "capexStatus": "Almost no capex (₹687cr free cash in FY26)",
    "source": "Sector note"
@@ -4476,7 +4476,7 @@
   },
   {
    "company": "Crizac",
-   "sector": "Retail",
+   "sector": "Platform Cos",
    "today": "Asset-light: student-recruitment agency for UK and other universities; no stores or plants",
    "capexStatus": "Needs little capex; no debt",
    "source": "Sector note"
@@ -4675,7 +4675,7 @@
   },
   {
    "company": "Netweb Technologies",
-   "sector": "Software",
+   "sector": "Hardware",
    "today": "Faridabad plants building GPU servers and supercomputers, including a new 15,000 sq ft facility for liquid-cooled racks",
    "utilisation": "About 65–70% (Q4 FY26 call)",
    "fullUse": "Over ₹3,000cr of revenue from today's plants (management)",
@@ -4903,7 +4903,7 @@
   },
   {
    "company": "Clean Max Env. Energ",
-   "sector": "Solar PV Cells EPC",
+   "sector": "Utilities",
    "today": "3,638 MW of solar and wind plants selling power to companies (2,899 MWp solar, 739 MW wind) and about 830 MW built for clients, at 30 September 2026; 6.3 GW contracted in all, 2.6 GW of it under construction",
    "capexStatus": "At least 1.5 GW of new power-sales plants in FY27 (550 MW done in H1, so about 950 MW in H2; about ₹3.5cr per MW solar, ₹7.8cr per MW wind, 70–80% project debt); more than ₹10,000cr of capex a year (company, Q2 call); 2.6 GW contracted and under construction; 127 MW being built for clients; battery storage being added at a farm",
    "source": "Q2 FY27 call and presentation (4 Nov 2026), Q1 FY27 call (Aug 2026) and sector note"
@@ -5396,7 +5396,7 @@
   },
   {
    "company": "iValue Infosolutions",
-   "sector": "Software",
+   "sector": "Hardware",
    "today": "An asset-light distributor and solution integrator of enterprise cybersecurity, data-centre, cloud and data-management technology. It measures itself by gross sales (₹641cr in Q1 FY27), its top 15 technology makers (about 74% of gross sales) and recurring (annuity) business (46.4% of gross sales). Revenue started in Vietnam, the Philippines and the Middle East in Q1 FY27",
    "capexStatus": "No expansion or plant; asset-light services business. The Centre of Excellence gets steady, small spending, with no extra capex in FY27 over earlier years",
    "source": "Q1 FY27 call (Jul 2026)"

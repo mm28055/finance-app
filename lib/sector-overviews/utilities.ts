@@ -10,6 +10,7 @@ const FY = ['FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 const WATERTECH = 'Water technology — design, equipment and chemicals';
 const CIVIC = 'Civic contractors and operators — state and city clients';
 const STEAM = 'Industrial steam — piped to factories';
+const POWERGEN = 'Power generators';
 
 export const utilities: SectorOverview = {
     sector: 'Utilities',
@@ -29,10 +30,11 @@ export const utilities: SectorOverview = {
             'EMS Limited': 5,
             'Antony Waste Hand': 10,
             'Steamhouse India': 22,
+            'Clean Max Env. Energ': 30,
         },
     },
     standfirst:
-        "Five companies that clean water and collect waste, mostly for governments. **Wabag** and **Ion Exchange** design water-treatment plants and sell the technology, equipment and chemicals behind them; **Enviro Infra** and **EMS** build sewage and water plants for state governments; **Antony Waste** collects and processes city rubbish under long municipal contracts. Government money is back: in March the rural drinking-water mission's total outlay was more than doubled to ₹8.69 lakh crore. But in FY26 that mission spent only about ₹17,000cr of a ₹67,000cr budget, state payments are still slow, and margins fell at all five companies in Q1 FY27. What separates them is who pays them and whether their profit turns into cash. Steamhouse India, which pipes steam from shared boilers to factories in Gujarat, joined from Chemicals on 21 December 2026. The charts use filed results; the text draws on the latest calls, presentations, annual reports and credit-rating reports.",
+        "Five companies that clean water and collect waste, mostly for governments. **Wabag** and **Ion Exchange** design water-treatment plants and sell the technology, equipment and chemicals behind them; **Enviro Infra** and **EMS** build sewage and water plants for state governments; **Antony Waste** collects and processes city rubbish under long municipal contracts. Government money is back: in March the rural drinking-water mission's total outlay was more than doubled to ₹8.69 lakh crore. But in FY26 that mission spent only about ₹17,000cr of a ₹67,000cr budget, state payments are still slow, and margins fell at all five companies in Q1 FY27. What separates them is who pays them and whether their profit turns into cash. Steamhouse India, which pipes steam from shared boilers to factories in Gujarat, joined from Chemicals on 21 December 2026. The charts use filed results; the text draws on the latest calls, presentations, annual reports and credit-rating reports. Clean Max, which owns solar and wind plants and sells their power to companies on long contracts, joined from Solar on 22 December 2026.",
     lastUpdated: '2026-09-23',
     asOfQuarter: 'Q1 FY27',
 
@@ -52,8 +54,10 @@ export const utilities: SectorOverview = {
                 'EMS Limited': [23, 21, 16, 15, 17],
                 'Antony Waste Hand': [22, 20, 16, 20, 14],
                 'Steamhouse India': [17, 11, 21, 19, 24],
+                'Clean Max Env. Energ': [66, 63, 62, 48, 51],
             },
             cellNotes: {
+                'Clean Max Env. Energ': 'A power seller, not a manufacturer. The dip from 62–66% to 48–51% is mix: its low-margin plant-building business (RE Services) jumped from ₹41cr to ₹300cr of Q1 revenue. Its power-sales business alone earned 84% in Q1 FY27, up from 76% (company). Screener excludes other income; the company’s own EBITDA includes it.',
                 "Steamhouse India": "Standalone. Listed September 2026, so Q2 and Q3 FY26 come from its prospectus and presentation rather than Screener. Most of the Q1 FY27 jump is the end of near-zero-margin coal trading (₹28cr of Q1 FY26 sales); without it Q1 FY26 was about 23%. Q2 is always the weakest quarter (wet fuel, monsoon).",
                 'Va Tech Wabag': 'The company reports 13.1% for Q1 FY27, but that includes a ₹37cr foreign-exchange gain (a ₹14cr loss a year earlier). Without it the margin was about 9%, which is the filed figure shown.',
                 'ION Exchage': 'Q1 FY27 profit after tax was only ₹3cr: the specialty-chemicals profit fell 52% and the projects arm lost ₹17cr.',
@@ -77,8 +81,10 @@ export const utilities: SectorOverview = {
                 'EMS Limited': [16, -26, -18, -56, -34],
                 'Antony Waste Hand': [9, 16, 8, 18, 6],
                 'Steamhouse India': [null, null, null, null, 14],
+                'Clean Max Env. Energ': [null, null, 13, 25, 107],
             },
             cellNotes: {
+                'Clean Max Env. Energ': 'Listed in March 2026; Screener’s quarterly history starts in December 2024, so the first two quarters are blank. Q1 FY27’s 107% includes a six-fold jump in plant-building revenue; power sales grew 47%.',
                 "Steamhouse India": "No FY25 quarters are filed. Q1 FY27 revenue rose 14% even though coal trading stopped on 1 April 2026: steam revenue rose 46%, on 17% more tonnes at 25% higher prices as dearer coal was passed on.",
             },
         },
@@ -98,6 +104,7 @@ export const utilities: SectorOverview = {
                 'EMS Limited': [33, 33, 29, 27, 13],
                 'Antony Waste Hand': [20, 15, 14, 12, 11],
                 'Steamhouse India': [41, 41, 24, 16, 16],
+                'Clean Max Env. Energ': [10, 7, 8, 7, 6],
             },
             cellNotes: {
                 "Steamhouse India": "Standalone. Fell as boilers were built ahead of demand: its plants ran at only 41% in FY26, and ₹165cr of unfinished work sat on the balance sheet.",
@@ -119,6 +126,7 @@ export const utilities: SectorOverview = {
                 'EMS Limited': [160, 84, 112, 160, 333],
                 'Antony Waste Hand': [100, 92, 106, 104, 112],
                 'Steamhouse India': [-32, 1, 49, -13, -26],
+                'Clean Max Env. Energ': [52, 67, 66, 46, 53],
             },
             cellNotes: {
                 "Steamhouse India": "Standalone. Below zero because customers pay within 7–15 days of fortnightly bills while coal suppliers waited about 99 days. Coal has been bought for cash since May 2026, and management guides a cycle of 35–40 days.",
@@ -141,8 +149,10 @@ export const utilities: SectorOverview = {
                 'EMS Limited': [20, 3, -57, 14, -10, -8],
                 'Antony Waste Hand': [71, 61, 81, 96, 69, 77],
                 'Steamhouse India': [113, 79, 31, 155, 120, 100],
+                'Clean Max Env. Energ': [147, 247, 12, 156, 153, 134],
             },
             cellNotes: {
+                'Clean Max Env. Energ': 'Above 100% in most years because clients pay within about 22–25 days and some customer money (advances, client equity in plant companies) flows through operations. FY24 (12%) was the exception.',
                 "Steamhouse India": "Standalone. FY25–FY26 were helped by paying coal suppliers later (payables released ₹58cr over the two years); that help ended when it moved to buying coal for cash in May 2026.",
             },
         },
@@ -162,8 +172,10 @@ export const utilities: SectorOverview = {
                 'EMS Limited': [2.5, -0.9, -18.8, 3.1, -12.0, -6.0],
                 'Antony Waste Hand': [-0.6, -20.8, -1.5, -1.3, 7.9, -2.8],
                 'Steamhouse India': [2.7, -11.4, -27.1, -8.4, -7.9, -10.8],
+                'Clean Max Env. Energ': [-53.7, -206.2, -128.1, -100.7, -210.3, -149.4],
             },
             cellNotes: {
+                'Clean Max Env. Energ': 'FY26 capex was ₹5,754cr against sales of ₹1,913cr (Screener). Each plant is funded 70–80% with project debt and repaid from 23-year power contracts, so negative free cash is expected while it grows.',
                 "Steamhouse India": "Standalone. About ₹230cr more is planned for eight boilers over FY27–FY29, partly from IPO money; spending on the four boilers being built is already 17–105% above their budgets.",
             },
         },
@@ -184,8 +196,10 @@ export const utilities: SectorOverview = {
                 'EMS Limited': [-0.8, -0.5, -0.2, -0.3, 0.7],
                 'Antony Waste Hand': [0.6, 1.9, 2.1, 1.9, 1.6],
                 'Steamhouse India': [null, null, null, 3.8, 3.9],
+                'Clean Max Env. Energ': [4.3, 9.2, 7.3, 7.7, 9.2],
             },
             cellNotes: {
+                'Clean Max Env. Energ': 'Screener: borrowings ₹12,684cr less cash ₹2,288cr at March 2026. The company counts ₹9,684cr at March and ₹11,809cr at June; on plants running more than a year it is about 3.8 times their operating profit (my arithmetic), the rest funds plants not yet earning.',
                 "Steamhouse India": "Standalone, March 2026, before the IPO; borrowings include ₹54cr of leases. Cash for FY22–FY24 is not filed separately, so those years are blank. Debt reached ₹400cr in July 2026; ₹180cr of IPO money is to repay debt in FY27, which would leave about ₹220cr, about 2.3 times operating profit against ICRA’s 2.5 times downgrade trigger.",
             },
         },
@@ -205,6 +219,7 @@ export const utilities: SectorOverview = {
                 'EMS Limited': [3.9, 1.7, 4.2, 0.6, 10.0, 4.0],
                 'Antony Waste Hand': [16.8, 31.4, 17.7, 21.4, 5.7, 18.1],
                 'Steamhouse India': [12.0, 25.9, 34.2, 35.4, 28.3, 28.8],
+                'Clean Max Env. Energ': [115.5, 306.0, 134.2, 194.6, 300.8, 220.6],
             },
             cellNotes: {
                 "Steamhouse India": "Standalone. A 60 tonnes-an-hour boiler with 3km of pipeline costs about ₹38cr on the IPO plan; capacity is to rise from 345 to 705 tonnes an hour by Q1 FY29.",
@@ -225,6 +240,7 @@ export const utilities: SectorOverview = {
                 'Enviro Infra Engine.': [22.4, 18.8, 15.5, 15.2, 4.5],
                 'EMS Limited': [7.1, 10.0, 8.4, 10.1, 5.9],
                 'Antony Waste Hand': [2.7, 2.8, 1.3, 1.3, 1.4],
+                'Clean Max Env. Energ': [0.3, 0.3, 0.2, 0.2, 0.2],
             },
         },
         {
@@ -604,6 +620,12 @@ export const utilities: SectorOverview = {
             what: "Shared coal and waste-fired boilers in Gujarat's industrial estates (Vapi, Ankleshwar, Sarigam, Nandesari, Panoli) that sell steam by pipeline to about 200 chemical, pharma and textile factories; listed September 2026.",
             view: "**A useful utility with a promoter-heavy past, priced for its plan.** Operating profit a tonne rose to ₹1,011 in Q1 FY27 and five years of operating cash matched operating profit. But most of the margin jump is the end of coal trading, plants are 41% used, every boiler being built is late or over budget, and debt was ₹400cr in July before ₹180cr is repaid. Dealings with the promoter's Sanjoo companies were 74% of FY26 revenue, and it charters an aircraft from the promoter's US company. In Q2 FY27 operating profit a tonne fell back to about ₹818 on monsoon and cost pressures (H1 ₹916), operating profit was ₹24.7cr and net debt to equity dropped to 0.16x after the IPO repaid loans (Q2 call). The price needs about {need:Steamhouse India|30}% a year against my ~22%.",
             watch: 'Four boilers live and ₹1,000+ a tonne by Q4 FY27 (about ₹818 in Q2); debt down to about ₹220cr; steam bought from Sanjoo falling; the Una contract signed.',
+        },
+        {
+            company: 'Clean Max Env. Energ', rank: 7, stance: 'PRICED', segment: POWERGEN,
+            what: "Clean Max Enviro Energy Solutions (CleanMax): India's largest seller of solar and wind power to companies, owning 3.5 GW of plants and selling their output on contracts of about 23 years to about 600 firms, 42% of contracted capacity to data centres and AI; it also builds plants for clients. Listed in March 2026.",
+            view: "**The best business in this note, priced for it.** Q2 FY27 revenue rose 37% to ₹728cr and operating profit 56% to ₹524cr; the power business's margin held at 84%, and management repeated both targets: at least 1.5 GW added in FY27 and at least ₹3,000cr of FY28 EBITDA, 2.3 times FY26. 2.6 GW is contracted at about ₹4.00 a unit, and CRISIL upgraded it to AA. Against that: net debt rose to ₹13,838cr in September, only about 150 MW was added in Q2 (550 MW in H1), and a founder group had pledged about a tenth of the company's shares. Bikaner's curtailment has eased, from about 70% in Q1 to 26% in October. The price needs about {need:Clean Max Env. Energ|33}% a year against my ~30%, which is {label:Clean Max Env. Energ|full}. 23 Oct 2026: stays follow though the price now fits; ₹2,500cr more of green bonds in September adds to heavy debt, and Bikaner's curtailment is unresolved. 2 Dec 2026, after the Q2 call. The price fits only just, and H2 must deliver about 950 MW while debt keeps climbing.",
+            watch: 'About 950 MW commissioned in H2 FY27 to reach 1.5 GW (550 MW in H1), including the two Koppal grid bays (220 MW by December, 300 MW in January), and FY28 on track for ₹3,000cr of EBITDA; Bikaner curtailment staying near October’s 26%; net debt (₹13,838cr) against 5.5 times EBITDA, the founder pledge and Brookfield’s lock-in ending in February 2027.',
         },
     ],
 

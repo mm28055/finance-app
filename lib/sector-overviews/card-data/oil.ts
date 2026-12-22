@@ -1319,7 +1319,164 @@ export const oilCharts: Record<string, ProfileCharts> = {
             }
         ],
         "statsAsOf": "4 Dec 2026"
-    }
+    },
+    "Aegis Logistics": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 77
+                },
+                {
+                    "label": "Power and factory costs",
+                    "share": 2
+                },
+                {
+                    "label": "Staff",
+                    "share": 1
+                },
+                {
+                    "label": "Other costs",
+                    "share": 2
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 18
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Diesel price",
+            "periods": [
+                "Q1 FY24",
+                "Q2 FY24",
+                "Q3 FY24",
+                "Q4 FY24",
+                "Q1 FY25",
+                "Q2 FY25",
+                "Q3 FY25",
+                "Q4 FY25",
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q3 FY26",
+                "Q4 FY26",
+                "Q1 FY27"
+            ],
+            "margin": [
+                9.3,
+                16.8,
+                11.3,
+                16.7,
+                14.5,
+                12.8,
+                13.6,
+                24.0,
+                14.0,
+                12.7,
+                17.2,
+                24.1,
+                30.3
+            ],
+            "index": [
+                100,
+                101,
+                102,
+                101,
+                98,
+                98,
+                97,
+                97,
+                94,
+                95,
+                95,
+                96,
+                119
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                535.0,
+                672.0,
+                923.0,
+                1098.0,
+                1452.0
+            ],
+            "ocf": [
+                280.0,
+                358.0,
+                656.0,
+                558.0,
+                2028.0
+            ],
+            "fcf": [
+                -113.0,
+                -180.0,
+                40.0,
+                -387.0,
+                1207.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "39.4x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "25.6x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹45cr net cash",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "83%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "17%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                58,
+                21
+            ],
+            "inventoryDays": [
+                9,
+                7
+            ],
+            "payableDays": [
+                63,
+                40
+            ],
+            "cycleDays": [
+                3,
+                -12
+            ],
+            "absorbed5y": 381,
+            "receivables5y": -395,
+            "inventory5y": -75,
+            "payables5y": 642
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
@@ -1395,5 +1552,11 @@ export const oilValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 179.0,
         "mcapAtWriting": 634.0,
         "peAtWriting": 6.95
-    }
+    },
+    "Aegis Logistics": {
+        "netDebt": -45,
+        "ttmEbitda": 1926.0,
+        "mcapAtWriting": 49335.0,
+        "peAtWriting": 39.4
+    },
 };

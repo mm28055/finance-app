@@ -12,7 +12,7 @@ export const construction: SectorOverview = {
     sector: 'Construction',
     title: 'Construction',
     standfirst:
-        "Thirty-two contractors and project companies, split into five groups because they earn money in very different ways. Government project managers earn fees with little capital; road builders live on government award cycles and bid discounts; diversified contractors build metros, tunnels, water and power plants; building contractors depend on property developers; and the energy and steel-building firms ride factory, solar and data-centre spending. Pick a group below: each has its own analysis and its own company profiles, and prices are checked live.",
+        "Twenty-nine contractors and project companies, split into five groups because they earn money in very different ways. Government project managers earn fees with little capital; road builders live on government award cycles and bid discounts; diversified contractors build metros, tunnels, water and power plants; building contractors depend on property developers; and the energy and steel-building firms ride factory, solar and data-centre spending. Pick a group below: each has its own analysis and its own company profiles, and prices are checked live. Man Infra moved to Realty, and Sterling and Wilson and Solarworld to Solar on 22 December 2026.",
     lastUpdated: '2026-09-27',
     asOfQuarter: 'Q1 FY27',
     sections: [],

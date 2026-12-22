@@ -51,7 +51,7 @@
   },
   {
     "company": "Clean Max Env. Energ",
-    "sector": "Solar PV Cells EPC",
+    "sector": "Utilities",
     "subject": "Not in the Solar PV Cells EPC note",
     "why": "Add a company section to the Solar PV Cells EPC note (or write the note if the sector has none).",
     "addedOn": "2026-09-28",
@@ -139,7 +139,7 @@
   },
   {
     "company": "Hemant Surgical Inds",
-    "sector": "Healthcare",
+    "sector": "Health Products",
     "subject": "Shareholding May 2026",
     "why": "Promoter holding fell 6.1 pts (58.9% in Mar 2026 → 52.8% in May 2026) — find out why (sale, dilution, pledge) and update the sector note",
     "addedOn": "2026-09-28",
@@ -370,7 +370,7 @@
   },
   {
     "company": "Neetu Yoshi",
-    "sector": "Forging",
+    "sector": "Industrial - Railway",
     "subject": "New Special call 25 Sep 2026",
     "why": "Special call 25 Sep 2026 (held after the note was written). Add any new guidance, targets or plans to this company's section.",
     "addedOn": "2026-10-06",
@@ -850,7 +850,7 @@
   },
   {
     "company": "Godavari Power",
-    "sector": "Mining & Metals Recycle",
+    "sector": "Iron and Steel",
     "subject": "New General 28 Sep 2026",
     "why": "General 28 Sep 2026 (held after the note was written). Add any new guidance, targets or plans to this company's section.",
     "addedOn": "2026-10-06",
@@ -954,7 +954,7 @@
   },
   {
     "company": "Borosil Renewables",
-    "sector": "Industrials",
+    "sector": "Solar PV Cells EPC",
     "subject": "Call drift: follow → Fits",
     "why": "Call is follow; the price check has moved from full to fits since the note — a possible upgrade to own. Revisit the call.",
     "addedOn": "2026-10-07",
@@ -1034,7 +1034,7 @@
   },
   {
     "company": "Godavari Power",
-    "sector": "Mining & Metals Recycle",
+    "sector": "Iron and Steel",
     "subject": "Call drift: follow → Fits",
     "why": "Call is follow; the price check has moved from full to fits since the note — a possible upgrade to own. Revisit the call.",
     "addedOn": "2026-10-08",
@@ -1130,7 +1130,7 @@
   },
   {
     "company": "Man Infra",
-    "sector": "Construction",
+    "sector": "Realty",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
     "addedOn": "2026-10-12",
@@ -1186,7 +1186,7 @@
   },
   {
     "company": "Crizac",
-    "sector": "Retail",
+    "sector": "Platform Cos",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
     "addedOn": "2026-10-13",
@@ -1464,7 +1464,7 @@
   },
   {
     "company": "Clean Max Env. Energ",
-    "sector": "Solar PV Cells EPC",
+    "sector": "Utilities",
     "subject": "Big holder change: Sep 2026",
     "why": "Augment India I Holdings Llc (public holder) cut its stake from 9.5% to 2.24%. Find out why (block deal, share issue, index change, fund exit) and mention it in the company's section only if it matters.",
     "addedOn": "2026-10-20",
@@ -1544,7 +1544,7 @@
   },
   {
     "company": "iValue Infosolutions",
-    "sector": "Software",
+    "sector": "Hardware",
     "subject": "Not in the Software note",
     "why": "Add a company section to the Software note (or write the note if the sector has none).",
     "addedOn": "2026-10-20",
@@ -2128,7 +2128,7 @@
   },
   {
     "company": "Solarworld Energy So",
-    "sector": "Construction",
+    "sector": "Solar PV Cells EPC",
     "subject": "Call drift: pass → Fits",
     "why": "Call is pass; the price check has moved from full to fits since the note. Revisit the call.",
     "addedOn": "2026-10-21",
@@ -2224,7 +2224,7 @@
   },
   {
     "company": "Clean Max Env. Energ",
-    "sector": "Solar PV Cells EPC",
+    "sector": "Utilities",
     "subject": "Call drift: follow → Fits",
     "why": "Call is follow; the price check has moved from full to fits since the note — a possible upgrade to own. Revisit the call.",
     "addedOn": "2026-10-21",
@@ -2856,7 +2856,7 @@
   },
   {
     "company": "Aegis Logistics",
-    "sector": "Logistics",
+    "sector": "Oil",
     "subject": "Call drift: follow → Fits",
     "why": "Call is follow; the price check has moved from full to fits since the note — a possible upgrade to own. Revisit the call.",
     "addedOn": "2026-10-23",
@@ -3288,7 +3288,7 @@
   },
   {
     "company": "Sterling and Wilson",
-    "sector": "Construction",
+    "sector": "Solar PV Cells EPC",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-10-26",
@@ -3336,7 +3336,7 @@
   },
   {
     "company": "Sterling and Wilson",
-    "sector": "Construction",
+    "sector": "Solar PV Cells EPC",
     "subject": "Checkpoint partly: sterling-and-wilson-q2fy27-1",
     "why": "Q2 FY27 revenue near ₹1,600cr — actual ₹1,528cr (partly).  Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-10-26",
@@ -3776,7 +3776,7 @@
   },
   {
     "company": "Shree Refrigrations",
-    "sector": "Industrials",
+    "sector": "Defence",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from stretched to fits since the note. Revisit the call.",
     "addedOn": "2026-10-30",
@@ -3792,7 +3792,7 @@
   },
   {
     "company": "Vilas Transcore",
-    "sector": "Industrials",
+    "sector": "Electrical Transformers",
     "subject": "Call drift: pass → Fits",
     "why": "Call is pass; the price check has moved from full to fits since the note. Revisit the call.",
     "addedOn": "2026-10-30",
@@ -3904,7 +3904,7 @@
   },
   {
     "company": "Netweb Technologies",
-    "sector": "Software",
+    "sector": "Hardware",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-10-30",
@@ -3984,7 +3984,7 @@
   },
   {
     "company": "Netweb Technologies",
-    "sector": "Software",
+    "sector": "Hardware",
     "subject": "Checkpoint met: netweb-technologies-q2fy27-2",
     "why": "Operating margin within the 13–14% guided — actual 14.9% (met).  Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-10-30",
@@ -4187,7 +4187,7 @@
   },
   {
     "company": "Indiamart Intermesh",
-    "sector": "Retail",
+    "sector": "Platform Cos",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-02",
@@ -4267,7 +4267,7 @@
   },
   {
     "company": "Indiamart Intermesh",
-    "sector": "Retail",
+    "sector": "Platform Cos",
     "subject": "Checkpoint partly: indiamart-intermesh-q2fy27-1",
     "why": "Revenue grows in double digits, as guided — actual 9.7% (partly).  Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-11-02",
@@ -5151,7 +5151,7 @@
   },
   {
     "company": "Netweb Technologies",
-    "sector": "Software",
+    "sector": "Hardware",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from stretched to fits since the note. Revisit the call.",
     "addedOn": "2026-11-06",
@@ -5191,7 +5191,7 @@
   },
   {
     "company": "Borosil Renewables",
-    "sector": "Industrials",
+    "sector": "Solar PV Cells EPC",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-06",
@@ -5383,7 +5383,7 @@
   },
   {
     "company": "Crizac",
-    "sector": "Retail",
+    "sector": "Platform Cos",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-09",
@@ -5951,7 +5951,7 @@
   },
   {
     "company": "Clean Max Env. Energ",
-    "sector": "Solar PV Cells EPC",
+    "sector": "Utilities",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-09",
@@ -6159,7 +6159,7 @@
   },
   {
     "company": "Shree Refrigrations",
-    "sector": "Industrials",
+    "sector": "Defence",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-09",
@@ -6671,7 +6671,7 @@
   },
   {
     "company": "Shree Refrigrations",
-    "sector": "Industrials",
+    "sector": "Defence",
     "subject": "Checkpoint met: shree-refrigrations-h1fy27-1",
     "why": "H1 FY27 revenue growth near the guided 40% (a steadier first half) — actual 86.0% (met).  Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-11-09",
@@ -6679,7 +6679,7 @@
   },
   {
     "company": "Shree Refrigrations",
-    "sector": "Industrials",
+    "sector": "Defence",
     "subject": "Checkpoint missed: shree-refrigrations-h1fy27-2",
     "why": "H1 FY27 operating margin within the guided 20–24% — actual 14.0% (missed).  Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-11-09",
@@ -6687,7 +6687,7 @@
   },
   {
     "company": "Borosil Renewables",
-    "sector": "Industrials",
+    "sector": "Solar PV Cells EPC",
     "subject": "Checkpoint partly: borosil-renewables-q2fy27-1",
     "why": "Quarterly revenue of ₹400–410cr (guidance) — actual ₹397cr (partly).  Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-11-09",
@@ -6695,7 +6695,7 @@
   },
   {
     "company": "Borosil Renewables",
-    "sector": "Industrials",
+    "sector": "Solar PV Cells EPC",
     "subject": "Checkpoint missed: borosil-renewables-q2fy27-2",
     "why": "Operating margin of 30–33% (guidance) — actual 26.4% (missed).  Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-11-09",
@@ -7213,7 +7213,7 @@
   },
   {
     "company": "Redington",
-    "sector": "Commercial Services",
+    "sector": "Hardware",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-11",
@@ -7405,7 +7405,7 @@
   },
   {
     "company": "Aegis Logistics",
-    "sector": "Logistics",
+    "sector": "Oil",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-11",
@@ -8083,7 +8083,7 @@
   },
   {
     "company": "Vilas Transcore",
-    "sector": "Industrials",
+    "sector": "Electrical Transformers",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-13",
@@ -8690,7 +8690,7 @@
   },
   {
     "company": "Time Technoplast",
-    "sector": "Plastics",
+    "sector": "Packaging",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-16",
@@ -8762,7 +8762,7 @@
   },
   {
     "company": "iValue Infosolutions",
-    "sector": "Software",
+    "sector": "Hardware",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-16",
@@ -9567,7 +9567,7 @@
   },
   {
     "company": "Aegis Logistics",
-    "sector": "Logistics",
+    "sector": "Oil",
     "subject": "Big holder change: Nov 2026",
     "why": "Smallcap World Fund, Inc. (FII) raised its stake from 2.54% to 4.87%; Quant Mutual Fund - Quant Small Cap Fund (DII) raised its stake from 2.57% to 4.77%. Find out why (block deal, share issue, index change, fund exit) and mention it in the company's section only if it matters.",
     "addedOn": "2026-11-20",
@@ -9911,7 +9911,7 @@
   },
   {
     "company": "Godavari Power",
-    "sector": "Mining & Metals Recycle",
+    "sector": "Iron and Steel",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-20",
@@ -10263,7 +10263,7 @@
   },
   {
     "company": "Airfloa Rail Techno.",
-    "sector": "Industrials",
+    "sector": "Industrial - Railway",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-20",
@@ -10367,7 +10367,7 @@
   },
   {
     "company": "Solarworld Energy So",
-    "sector": "Construction",
+    "sector": "Solar PV Cells EPC",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-20",
@@ -10428,7 +10428,7 @@
   },
   {
     "company": "Solarworld Energy So",
-    "sector": "Construction",
+    "sector": "Solar PV Cells EPC",
     "subject": "Checkpoint missed: solarworld-energy-so-q2fy27-1",
     "why": "Q2 FY27 revenue above ₹400cr (Q1: ₹168cr) — actual ₹244cr (missed).  Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-11-20"
@@ -10838,7 +10838,7 @@
   },
   {
     "company": "Neetu Yoshi",
-    "sector": "Forging",
+    "sector": "Industrial - Railway",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-24",
@@ -11352,7 +11352,7 @@
   },
   {
     "company": "Subros",
-    "sector": "Industrials",
+    "sector": "Auto Related",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-12-09",
@@ -11368,7 +11368,7 @@
   },
   {
     "company": "Subros",
-    "sector": "Industrials",
+    "sector": "Auto Related",
     "subject": "Checkpoint missed: subros-q2fy27-1",
     "why": "Customers compensate the wage rises: operating margin back above 9.5% — actual 7.0% (missed).  Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-12-09"
@@ -11446,7 +11446,7 @@
   },
   {
     "company": "Indiamart Intermesh",
-    "sector": "Retail",
+    "sector": "Platform Cos",
     "subject": "Call drift: follow → Fits",
     "why": "Call is follow; the price check has moved from full to fits since the note — a possible upgrade to own. Revisit the call.",
     "addedOn": "2026-12-16",

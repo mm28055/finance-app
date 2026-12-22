@@ -2174,6 +2174,136 @@ export const defenceCharts: Record<string, ProfileCharts> = {
             "payables5y": 105
         }
     },
+    "Shree Refrigrations": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 52
+                },
+                {
+                    "label": "Power and factory costs",
+                    "share": 5
+                },
+                {
+                    "label": "Staff",
+                    "share": 14
+                },
+                {
+                    "label": "Other costs",
+                    "share": 7
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 22
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Copper price",
+            "periods": [
+                "H1 FY25",
+                "H2 FY25",
+                "H1 FY26",
+                "H2 FY26"
+            ],
+            "margin": [
+                29.4,
+                25.0,
+                12.0,
+                26.2
+            ],
+            "index": [
+                100,
+                100,
+                107,
+                121
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                12.0,
+                12.0,
+                25.0,
+                27.0,
+                33.0
+            ],
+            "ocf": [
+                null,
+                -4.0,
+                -5.0,
+                -25.0,
+                14.0
+            ],
+            "fcf": [
+                null,
+                -4.63,
+                -6.43,
+                -32.82,
+                -10.379999999999999
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "63.1x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "40.6x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹21cr net cash",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "n/m",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "21%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                172,
+                251
+            ],
+            "inventoryDays": [
+                429,
+                249
+            ],
+            "payableDays": [
+                186,
+                123
+            ],
+            "cycleDays": [
+                414,
+                377
+            ],
+            "absorbed5y": -117,
+            "receivables5y": -81,
+            "inventory5y": -43,
+            "payables5y": 13
+        }
+    },
 };
 
 export const defenceValuationInputs: Record<string, ValuationInput> = {
@@ -2266,5 +2396,11 @@ export const defenceValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 24.0,
         "mcapAtWriting": 3658.0,
         "peAtWriting": 106.0
+    },
+    "Shree Refrigrations": {
+        "netDebt": -21,
+        "ttmEbitda": 33.0,
+        "mcapAtWriting": 1360.0,
+        "peAtWriting": 63.1
     },
 };

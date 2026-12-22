@@ -214,114 +214,6 @@ export const softwareCharts: Record<string, ProfileCharts> = {
             "payables5y": 215
         }
     },
-    "Netweb Technologies": {
-        "costSplit": {
-            "year": "FY26",
-            "parts": [
-                {
-                    "label": "Hardware, licences and goods bought",
-                    "share": 79
-                },
-                {
-                    "label": "Delivery, subcontract and running costs",
-                    "share": 1
-                },
-                {
-                    "label": "Staff",
-                    "share": 4
-                },
-                {
-                    "label": "Other costs",
-                    "share": 3
-                },
-                {
-                    "label": "Operating profit",
-                    "share": 13
-                }
-            ],
-            "note": "Filed expense split (Screener). Materials include changes in stock."
-        },
-        "profitVsCash": {
-            "years": [
-                "FY22",
-                "FY23",
-                "FY24",
-                "FY25",
-                "FY26"
-            ],
-            "ebitda": [
-                35.0,
-                70.0,
-                103.0,
-                159.0,
-                285.0
-            ],
-            "ocf": [
-                5.0,
-                27.0,
-                18.0,
-                -13.0,
-                790.0
-            ],
-            "fcf": [
-                0.0,
-                14.0,
-                -1.0,
-                -36.0,
-                780.0
-            ]
-        },
-        "stats": [
-            {
-                "label": "P/E",
-                "value": "104.0x"
-            },
-            {
-                "label": "EV/EBITDA",
-                "value": "74.2x",
-                "note": "Market value plus net debt, ÷ operating profit over the last year."
-            },
-            {
-                "label": "Net debt",
-                "value": "₹307cr net cash",
-                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
-            },
-            {
-                "label": "Cash conversion, 5 yrs",
-                "value": "127%",
-                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
-            },
-            {
-                "label": "Operating margin FY26",
-                "value": "13%"
-            }
-        ],
-        "statsAsOf": "23 Sep 2026",
-        "workingCapital": {
-            "fromYear": "FY22",
-            "toYear": "FY26",
-            "debtorDays": [
-                115,
-                112
-            ],
-            "inventoryDays": [
-                75,
-                170
-            ],
-            "payableDays": [
-                104,
-                161
-            ],
-            "cycleDays": [
-                86,
-                121
-            ],
-            "absorbed5y": 289,
-            "receivables5y": 2,
-            "inventory5y": -777,
-            "payables5y": 712
-        }
-    },
     "Affle 3i": {
         "costSplit": {
             "year": "FY26",
@@ -4729,90 +4621,6 @@ export const softwareCharts: Record<string, ProfileCharts> = {
             "note": "Consolidated, Screener. FY26 cash includes about ₹1,177cr of advance from one GPU customer."
         }
     },
-    "iValue Infosolutions": {
-        "stats": [
-            {
-                "label": "P/E",
-                "value": "11.1x"
-            },
-            {
-                "label": "EV/EBITDA",
-                "value": "8.0x",
-                "note": "Market value minus ₹84cr (investments less borrowings, March 2026), ÷ operating profit over the last year; bank cash not deducted."
-            },
-            {
-                "label": "Net cash",
-                "value": "₹84cr",
-                "note": "Investments of ₹153cr minus borrowings of ₹69cr, March 2026; excludes bank balances."
-            },
-            {
-                "label": "Operating margin FY26",
-                "value": "13%",
-                "note": "On filed revenue; about 5% on gross sales."
-            },
-            {
-                "label": "Recurring share of sales",
-                "value": "46%",
-                "note": "Annuity renewals, Q1 FY27 gross sales."
-            }
-        ],
-        "statsAsOf": "21 Oct 2026",
-        "workingCapital": {
-            "fromYear": "FY22",
-            "toYear": "FY26",
-            "debtorDays": [
-                120,
-                336
-            ],
-            "inventoryDays": [
-                9,
-                3
-            ],
-            "payableDays": [
-                97,
-                341
-            ],
-            "cycleDays": [
-                32,
-                -1
-            ],
-            "absorbed5y": null,
-            "receivables5y": null,
-            "inventory5y": null,
-            "payables5y": null
-        },
-        "profitVsCash": {
-            "years": [
-                "FY22",
-                "FY23",
-                "FY24",
-                "FY25",
-                "FY26"
-            ],
-            "ebitda": [
-                64,
-                84,
-                101,
-                115,
-                136
-            ],
-            "ocf": [
-                33,
-                -23,
-                66,
-                46,
-                108
-            ],
-            "fcf": [
-                31,
-                -25,
-                62,
-                45,
-                108
-            ],
-            "note": "Consolidated, Screener. Day counts use filed revenue, which is far smaller than gross sales, so they look long."
-        }
-    },
     "Excelsoft Technologies": {
         "stats": [
             {
@@ -5012,12 +4820,6 @@ export const softwareValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 920.0,
         "mcapAtWriting": 28547.0,
         "peAtWriting": 43.9
-    },
-    "Netweb Technologies": {
-        "netDebt": -307,
-        "ttmEbitda": 360.0,
-        "mcapAtWriting": 27019.0,
-        "peAtWriting": 104.0
     },
     "Affle 3i": {
         "netDebt": -1393,
@@ -5277,12 +5079,6 @@ export const softwareValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 238,
         "mcapAtWriting": 15974,
         "peAtWriting": 129
-    },
-    "iValue Infosolutions": {
-        "netDebt": -84,
-        "ttmEbitda": 138,
-        "mcapAtWriting": 1188,
-        "peAtWriting": 11.1
     },
     "Excelsoft Technologies": {
         "netDebt": -393,

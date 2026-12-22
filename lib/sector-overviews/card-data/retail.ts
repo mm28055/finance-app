@@ -110,110 +110,6 @@ export const retailCharts: Record<string, ProfileCharts> = {
             "payables5y": 23
         }
     },
-    "Indiamart Intermesh": {
-        "costSplit": {
-            "year": "FY26",
-            "parts": [
-                {
-                    "label": "Store running, power and upkeep",
-                    "share": 12
-                },
-                {
-                    "label": "Staff",
-                    "share": 44
-                },
-                {
-                    "label": "Other costs",
-                    "share": 14
-                },
-                {
-                    "label": "Operating profit",
-                    "share": 30
-                }
-            ],
-            "note": "Filed expense split (Screener). Materials include changes in stock."
-        },
-        "profitVsCash": {
-            "years": [
-                "FY22",
-                "FY23",
-                "FY24",
-                "FY25",
-                "FY26"
-            ],
-            "ebitda": [
-                296.0,
-                230.0,
-                291.0,
-                474.0,
-                475.0
-            ],
-            "ocf": [
-                402.0,
-                476.0,
-                559.0,
-                623.0,
-                694.0
-            ],
-            "fcf": [
-                398.0,
-                459.0,
-                544.0,
-                615.0,
-                687.0
-            ]
-        },
-        "stats": [
-            {
-                "label": "P/E",
-                "value": "20.1x"
-            },
-            {
-                "label": "EV/EBITDA",
-                "value": "12.5x",
-                "note": "Market value plus net debt, ÷ operating profit over the last year."
-            },
-            {
-                "label": "Net debt",
-                "value": "₹3,860cr net cash",
-                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
-            },
-            {
-                "label": "Cash conversion, 5 yrs",
-                "value": "156%",
-                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
-            },
-            {
-                "label": "Operating margin FY26",
-                "value": "30%"
-            }
-        ],
-        "statsAsOf": "23 Sep 2026",
-        "workingCapital": {
-            "fromYear": "FY22",
-            "toYear": "FY26",
-            "debtorDays": [
-                1,
-                1
-            ],
-            "inventoryDays": [
-                null,
-                null
-            ],
-            "payableDays": [
-                null,
-                null
-            ],
-            "cycleDays": [
-                1,
-                1
-            ],
-            "absorbed5y": 1247,
-            "receivables5y": 4,
-            "inventory5y": null,
-            "payables5y": 15
-        }
-    },
     "Aditya Birla Lifesty": {
         "costSplit": {
             "year": "FY26",
@@ -1490,110 +1386,6 @@ export const retailCharts: Record<string, ProfileCharts> = {
             "payables5y": 1351
         }
     },
-    "Crizac": {
-        "costSplit": {
-            "year": "FY26",
-            "parts": [
-                {
-                    "label": "Store running, power and upkeep",
-                    "share": 68
-                },
-                {
-                    "label": "Staff",
-                    "share": 3
-                },
-                {
-                    "label": "Other costs",
-                    "share": 2
-                },
-                {
-                    "label": "Operating profit",
-                    "share": 27
-                }
-            ],
-            "note": "Filed expense split (Screener). Materials include changes in stock."
-        },
-        "profitVsCash": {
-            "years": [
-                "FY22",
-                "FY23",
-                "FY24",
-                "FY25",
-                "FY26"
-            ],
-            "ebitda": [
-                89.0,
-                107.0,
-                145.0,
-                215.0,
-                286.0
-            ],
-            "ocf": [
-                null,
-                null,
-                114.0,
-                184.0,
-                144.0
-            ],
-            "fcf": [
-                null,
-                null,
-                -6.0,
-                178.0,
-                127.0
-            ]
-        },
-        "stats": [
-            {
-                "label": "P/E",
-                "value": "14.0x"
-            },
-            {
-                "label": "EV/EBITDA",
-                "value": "10.1x",
-                "note": "Market value plus net debt, ÷ operating profit over the last year."
-            },
-            {
-                "label": "Net debt",
-                "value": "₹194cr net cash",
-                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
-            },
-            {
-                "label": "Cash conversion, 5 yrs",
-                "value": "n/m",
-                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
-            },
-            {
-                "label": "Operating margin FY26",
-                "value": "27%"
-            }
-        ],
-        "statsAsOf": "23 Sep 2026",
-        "workingCapital": {
-            "fromYear": "FY22",
-            "toYear": "FY26",
-            "debtorDays": [
-                43,
-                84
-            ],
-            "inventoryDays": [
-                null,
-                null
-            ],
-            "payableDays": [
-                null,
-                null
-            ],
-            "cycleDays": [
-                43,
-                84
-            ],
-            "absorbed5y": 45,
-            "receivables5y": -229,
-            "inventory5y": null,
-            "payables5y": 161
-        }
-    },
     "Landmark Cars": {
         "costSplit": {
             "year": "FY26",
@@ -2690,12 +2482,6 @@ export const retailValuationInputs: Record<string, ValuationInput> = {
         "mcapAtWriting": 12906.0,
         "peAtWriting": 33.4
     },
-    "Indiamart Intermesh": {
-        "netDebt": -3860,
-        "ttmEbitda": 488.0,
-        "mcapAtWriting": 9938.0,
-        "peAtWriting": 20.1
-    },
     "Aditya Birla Lifesty": {
         "netDebt": 2926,
         "ttmEbitda": 1389.0,
@@ -2768,12 +2554,6 @@ export const retailValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 760.0,
         "mcapAtWriting": 4310.0,
         "peAtWriting": null
-    },
-    "Crizac": {
-        "netDebt": -194,
-        "ttmEbitda": 286.0,
-        "mcapAtWriting": 3088.0,
-        "peAtWriting": 14.0
     },
     "Landmark Cars": {
         "netDebt": 820,

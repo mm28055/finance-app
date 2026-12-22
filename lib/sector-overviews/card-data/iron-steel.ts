@@ -3087,7 +3087,164 @@ export const ironSteelCharts: Record<string, ProfileCharts> = {
             "inventory5y": -754,
             "payables5y": 363
         }
-    }
+    },
+    "Godavari Power": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 51
+                },
+                {
+                    "label": "Power and factory costs",
+                    "share": 15
+                },
+                {
+                    "label": "Staff",
+                    "share": 6
+                },
+                {
+                    "label": "Other costs",
+                    "share": 4
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 24
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Iron ore price",
+            "periods": [
+                "Q1 FY24",
+                "Q2 FY24",
+                "Q3 FY24",
+                "Q4 FY24",
+                "Q1 FY25",
+                "Q2 FY25",
+                "Q3 FY25",
+                "Q4 FY25",
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q3 FY26",
+                "Q4 FY26",
+                "Q1 FY27"
+            ],
+            "margin": [
+                23.2,
+                28.0,
+                25.3,
+                21.5,
+                30.4,
+                19.5,
+                17.0,
+                21.7,
+                24.5,
+                19.9,
+                19.1,
+                27.3,
+                19.1
+            ],
+            "index": [
+                100,
+                91,
+                99,
+                111,
+                118,
+                111,
+                119,
+                116,
+                120,
+                116,
+                110,
+                111,
+                123
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                1868.0,
+                1134.0,
+                1328.0,
+                1194.0,
+                1263.0
+            ],
+            "ocf": [
+                1330.0,
+                962.0,
+                1044.0,
+                898.0,
+                1157.0
+            ],
+            "fcf": [
+                717.0,
+                506.0,
+                621.0,
+                360.0,
+                68.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "19.3x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "11.8x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹1,093cr net cash",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "79%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "23%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                24,
+                9
+            ],
+            "inventoryDays": [
+                133,
+                124
+            ],
+            "payableDays": [
+                81,
+                59
+            ],
+            "cycleDays": [
+                76,
+                73
+            ],
+            "absorbed5y": -5,
+            "receivables5y": 139,
+            "inventory5y": -431,
+            "payables5y": 250
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
@@ -3218,5 +3375,11 @@ export const ironSteelValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 323.0,
         "mcapAtWriting": 4856.0,
         "peAtWriting": 30.5
-    }
+    },
+    "Godavari Power": {
+        "netDebt": -1093,
+        "ttmEbitda": 1251.0,
+        "mcapAtWriting": 15854.0,
+        "peAtWriting": 19.3
+    },
 };

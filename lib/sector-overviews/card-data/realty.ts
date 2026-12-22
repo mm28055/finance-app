@@ -2306,7 +2306,115 @@ export const realtyCharts: Record<string, ProfileCharts> = {
             ],
             "note": "Filed operating cash runs far ahead of filed operating profit because customer advances come in before revenue is booked and interest paid is counted under financing; borrowings still rose over the period."
         }
-    }
+    },
+    "Man Infra": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials (steel, cement, bitumen and parts)",
+                    "share": 1
+                },
+                {
+                    "label": "Site, subcontract and running costs",
+                    "share": 48
+                },
+                {
+                    "label": "Staff",
+                    "share": 12
+                },
+                {
+                    "label": "Other costs",
+                    "share": 19
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 20
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                248.0,
+                414.0,
+                326.0,
+                301.0,
+                129.0
+            ],
+            "ocf": [
+                187.0,
+                448.0,
+                573.0,
+                133.0,
+                -50.0
+            ],
+            "fcf": [
+                187.0,
+                441.0,
+                573.0,
+                130.0,
+                -55.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "24.2x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "30.5x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹371cr net cash",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "91%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "20%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                48,
+                41
+            ],
+            "inventoryDays": [
+                null,
+                null
+            ],
+            "payableDays": [
+                null,
+                null
+            ],
+            "cycleDays": [
+                690,
+                41
+            ],
+            "absorbed5y": 222,
+            "receivables5y": 346,
+            "inventory5y": -329,
+            "payables5y": 198
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
@@ -2444,5 +2552,11 @@ export const realtyValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 101,
         "mcapAtWriting": 5198,
         "peAtWriting": 42.3
-    }
+    },
+    "Man Infra": {
+        "netDebt": -371,
+        "ttmEbitda": 160.0,
+        "mcapAtWriting": 5246.0,
+        "peAtWriting": 24.2
+    },
 };

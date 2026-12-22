@@ -24,12 +24,11 @@ export const constructionBuildings: SectorOverview = {
         myGrowth: {
             'Ahluwalia Contr.': 12,
             'Capacite Infraproj.': 12,
-            'Man Infra': 13,
             'PSP Projects': 18,
         },
     },
     standfirst:
-        "The Construction sector is too large for one note, so it is split into five groups, each a complete note with its own two tabs. This group holds the four companies that put up buildings. Three are contractors paid to build for others: **Ahluwalia Contracts** builds towers, hospitals, airports and government offices, about half of it in Delhi and its suburbs; **Capacit'e Infraprojects** builds high-rise and mass housing, mostly around Mumbai; and **PSP Projects** builds factories, offices and housing in Gujarat and Mumbai, and is now part-owned by the Adani group, which supplies about 70% of its orders. The fourth, **Man Infraconstruction**, has become mainly a Mumbai housing developer that builds its own projects. This edition was built from the last two earnings calls for each company, the FY26 annual reports, the rating reports of CARE and Infomerics, and sector work from ICRA, ANAROCK, JLL, India Ratings and PRS. The headline: the three contractors' order books are four to five times a year's revenue, but labour shortages, a 35–40% rise in minimum wages around Delhi, late site handovers and cost spikes held Ahluwalia's and Capacit'e's growth well below plan and cut margins, while PSP grew fast on work from its co-owner. The annual reports turned up a qualified audit opinion, a chief executive leaving a week after a call, and a co-owner that is also the main customer. {Count:fits|Two} of the {count:live|four} are priced to fit my estimates. Every chart uses filed results.",
+        "The Construction sector is too large for one note, so it is split into five groups, each a complete note with its own two tabs. This group holds the three contractors that put up buildings. Three are contractors paid to build for others: **Ahluwalia Contracts** builds towers, hospitals, airports and government offices, about half of it in Delhi and its suburbs; **Capacit'e Infraprojects** builds high-rise and mass housing, mostly around Mumbai; and **PSP Projects** builds factories, offices and housing in Gujarat and Mumbai, and is now part-owned by the Adani group, which supplies about 70% of its orders. **Man Infraconstruction**, now mainly a Mumbai housing developer, moved to Realty on 22 December 2026. This edition was built from the last two earnings calls for each company, the FY26 annual reports, the rating reports of CARE and Infomerics, and sector work from ICRA, ANAROCK, JLL, India Ratings and PRS. The headline: the three contractors' order books are four to five times a year's revenue, but labour shortages, a 35–40% rise in minimum wages around Delhi, late site handovers and cost spikes held Ahluwalia's and Capacit'e's growth well below plan and cut margins, while PSP grew fast on work from its co-owner. The annual reports turned up a qualified audit opinion, a chief executive leaving a week after a call, and a co-owner that is also the main customer. {Count:fits|Two} of the {count:live|four} are priced to fit my estimates. Every chart uses filed results.",
     lastUpdated: '2026-09-27',
     asOfQuarter: 'Q1 FY27',
 
@@ -43,7 +42,6 @@ export const constructionBuildings: SectorOverview = {
             source: 'Filed quarterly results (Screener). Operating profit ÷ revenue. Consolidated unless noted as standalone.',
             note: "The three contractors earn 4–17%: Capacit'e about 16% on specialist high-rise work, Ahluwalia about 9% until a wage shock cut Q1 FY27 to 4%, and PSP 5–7% on work for its new co-owner, the Adani group. Man Infra's 13–33% is a property developer's margin, which swings with the projects it completes and sells in each quarter.",
             values: {
-                'Man Infra': [22, 25, 22, 13, 33],
                 'Ahluwalia Contr.': [9, 11, 9, 9, 4],
                 'PSP Projects': [5, 7, 7, 5, 6],
                 'Capacite Infraproj.': [17, 17, 16, 15, 16],
@@ -52,7 +50,6 @@ export const constructionBuildings: SectorOverview = {
                 'Ahluwalia Contr.': "Q1 FY27 was hit by a 35–40% rise in minimum wages in Haryana and UP (about 1.5 points, company estimate) and a ₹29cr cut to the AIIMS Jammu final bill (about 2.6 points). The company puts the margin at 4.29% against 8.59% a year earlier.",
                 'PSP Projects': "Q4 FY26 absorbed a provision of about ₹30cr; management says the margin would otherwise have been about 8%.",
                 'Capacite Infraproj.': "Q4 FY26 and Q1 FY27 each include a ₹10cr provision because aluminium and electrical costs rose faster than the price indices that set its escalation payments.",
-                'Man Infra': "A developer: revenue is booked as projects are completed, so the margin moves with the mix of projects handed over, not with construction efficiency.",
             },
         },
         {
@@ -64,13 +61,11 @@ export const constructionBuildings: SectorOverview = {
             source: 'Filed quarterly revenue, each quarter against the same quarter a year earlier. Consolidated unless noted as standalone.',
             note: "PSP is growing fastest (65% in Q1) as work for the Adani group ramps up. Ahluwalia and Capacit'e grow at 7–12% although their order books are four to five times a year's revenue, because sites are handed over late and labour has been short. Man Infra's reported revenue fell for four quarters while its home sales held up, because a developer books revenue only when flats are completed.",
             values: {
-                'Man Infra': [-46, -35, -37, -50, 19],
                 'Ahluwalia Contr.': [9, 16, 11, 9, 12],
                 'PSP Projects': [-17, 20, 29, 66, 65],
                 'Capacite Infraproj.': [3, 25, 14, 6, 7],
             },
             cellNotes: {
-                'Man Infra': "Screener shows Q1 FY27 revenue up 19%; the company says 8%, on its own basis.",
                 'PSP Projects': "Q1 FY26 revenue of ₹518cr was a low base. The order book has since doubled to ₹13,245cr, about 70% of it Adani group work.",
                 'Capacite Infraproj.': "Management says only ₹8,000–9,000cr of its ₹13,535cr order book could actually be worked on, because sites at IIT Bombay, CIDCO and others were handed over late.",
             },
@@ -85,7 +80,6 @@ export const constructionBuildings: SectorOverview = {
             source: 'Filed annual ratios (Screener): return on capital employed. Consolidated unless noted as standalone.',
             note: "Ahluwalia has held about 20% as margins recovered. PSP has collapsed from 35% to 8% as its margin more than halved. Capacit'e has improved from 10% to 15–18% as it cut debt. Man Infra's fell to 13% in FY26 as revenue recognition lagged sales and warrant money swelled its capital.",
             values: {
-                'Man Infra': [33, 32, 28, 24, 13],
                 'Ahluwalia Contr.': [25, 25, 24, 18, 20],
                 'PSP Projects': [35, 25, 19, 9, 8],
                 'Capacite Infraproj.': [10, 17, 16, 18, 15],
@@ -105,13 +99,11 @@ export const constructionBuildings: SectorOverview = {
             source: 'Filed annual ratios (Screener): debtor days + inventory days − payable days. Consolidated unless noted as standalone.',
             note: "This measure misses the items that tie up a contractor's cash: unbilled work, money retained by clients until a job is finished, and mobilisation advances. The companies' own working-capital measures are longer: Ahluwalia's rose from 104 days in March to 119 in June. PSP's cycle has lengthened from −64 to 71 days in four years.",
             values: {
-                'Man Infra': [690, 153, 604, 838, 41],
                 'Ahluwalia Contr.': [-52, -37, -6, -33, -32],
                 'PSP Projects': [-64, -53, 3, 35, 71],
                 'Capacite Infraproj.': [-167, -222, -264, -163, -173],
             },
             cellNotes: {
-                'Man Infra': "A developer's land and unsold flats sit in inventory, so the cycle swings with project timing. Screener's working-capital days were about 740 in FY26.",
                 'Capacite Infraproj.': "Negative only because Screener's payable days are very large. Debtor days are 151 and working-capital days 128 on Screener.",
                 'Ahluwalia Contr.': "CARE counts collection days rising from 77 (FY22) to 136 (FY25), with about 60% of receivables more than six months old.",
             },
@@ -126,14 +118,12 @@ export const constructionBuildings: SectorOverview = {
             source: 'Filed cash-flow statements and P&L (Screener). The last column uses all five years. Consolidated unless noted as standalone.',
             note: "Operating cash is after tax, so 70–80% is healthy for a contractor. Ahluwalia has converted 73% over five years. Capacit'e has converted only 22% and PSP 31%, although both improved in FY26 as client advances came in. Man Infra's cash follows land purchases and project sales, not the profit and loss account.",
             values: {
-                'Man Infra': [75, 108, 176, 44, -39, 91],
                 'Ahluwalia Contr.': [26, 99, 66, 105, 65, 73],
                 'PSP Projects': [57, 20, -86, 29, 170, 31],
                 'Capacite Infraproj.': [16, 28, -12, 14, 52, 22],
             },
             cellNotes: {
                 'PSP Projects': "FY26 operating cash of ₹323cr was helped by ₹836cr of interest-free mobilisation advances from the Adani group (June 2026 balance).",
-                'Man Infra': "FY26 operating cash was −₹50cr as it bought into new redevelopment projects.",
                 'Capacite Infraproj.': "FY26 operating cash was ₹224cr against ₹52cr in FY25 as working-capital days fell by 43 (company figure).",
             },
         },
@@ -147,7 +137,6 @@ export const constructionBuildings: SectorOverview = {
             source: 'Filed cash-flow statements (Screener): operating cash minus spending on fixed assets, as a share of revenue. Consolidated unless noted as standalone.',
             note: "Building contractors keep little free cash: Ahluwalia 3% of revenue over five years, PSP and Capacit'e slightly negative, because cranes, formwork and working capital absorb what the sites earn. Man Infra's high ratio reflects a developer collecting on flats sold, on a small revenue base.",
             values: {
-                'Man Infra': [19.5, 23.3, 45.4, 11.7, -8.7, 21.8],
                 'Ahluwalia Contr.': [1.4, 6.9, 3.7, 4.1, 0.3, 3.1],
                 'PSP Projects': [4.0, -1.8, -14.6, -0.6, 4.1, -1.8],
                 'Capacite Infraproj.': [-5.1, 0.5, -6.4, -2.2, 1.8, -1.9],
@@ -167,7 +156,6 @@ export const constructionBuildings: SectorOverview = {
             source: 'Filed balance sheets and P&L (Screener): borrowings minus cash and treasury investments, ÷ operating profit. Consolidated unless noted as standalone.',
             note: "Below zero means more cash than debt. Ahluwalia and Man Infra hold net cash; PSP shows slight net cash on Screener, but counting only lien-free deposits, management expects to become net debt-free within two to three quarters; Capacit'e carries modest net debt that it aims to clear within eight quarters. Part of each contractor's cash is pledged as margin for bank guarantees, and part is funded by client advances.",
             values: {
-                'Man Infra': [0.8, -0.2, -1.3, -1.3, -2.9],
                 'Ahluwalia Contr.': [-1.5, -1.7, -1.7, -2.6, -1.7],
                 'PSP Projects': [-0.4, -0.4, 0.9, 0.3, -0.5],
                 'Capacite Infraproj.': [0.7, 0.6, 0.4, 0.9, 0.7],
@@ -188,13 +176,11 @@ export const constructionBuildings: SectorOverview = {
             source: 'Filed cash-flow statements (Screener): spending on fixed assets as a share of revenue. Consolidated unless noted as standalone.',
             note: "Contractors are spending more on machinery to replace scarce labour: Ahluwalia 5.8% of revenue in FY26, Capacit'e 6.7% on aluminium and tunnel formwork and tower cranes, PSP 6.1% including its precast plant. Man Infra puts its capital into land and project companies, not fixed assets.",
             values: {
-                'Man Infra': [-0.0, 0.4, -0.0, 0.3, 0.8, 0.3],
                 'Ahluwalia Contr.': [1.0, 3.7, 3.0, 4.6, 5.8, 3.9],
                 'PSP Projects': [4.4, 4.1, 5.7, 2.7, 6.1, 4.7],
                 'Capacite Infraproj.': [7.6, 5.1, 4.4, 4.4, 6.7, 5.5],
             },
             cellNotes: {
-                'Man Infra': "Close to zero: it holds only about ₹61cr of fixed assets.",
             },
         },
     ],
@@ -212,8 +198,6 @@ export const constructionBuildings: SectorOverview = {
                 grades: { clients: { grade: 'A', note: 'DLF, Godrej, Central Vista, AAI, Railways' }, skill: { grade: 'B', note: 'Wide range; mechanising' }, terms: { grade: 'B', note: '89% escalation-linked, but no labour clause' }, balance: { grade: 'A', note: 'About ₹920cr cash, almost no debt' }, cash: { grade: 'B', note: '73% cash conversion; clean audit' } } },
             { company: 'Capacite Infraproj.', trend: 'stable', trendNote: 'Margin steady at about 16%; rating upgraded to BBB+; but growth 7% against 20% and the CEO resigned in August.',
                 grades: { clients: { grade: 'B', note: 'CIDCO, MHADA via Tata JV, Mahindra Lifespace' }, skill: { grade: 'A', note: 'Super-high-rise formwork' }, terms: { grade: 'C', note: 'Index escalation lags; ₹20cr provided' }, balance: { grade: 'C', note: 'BBB+; gross debt ₹522cr' }, cash: { grade: 'D', note: 'Qualified audit; 22% cash conversion' } } },
-            { company: 'Man Infra', trend: 'widening', trendNote: 'FY27 launch pipeline raised from about ₹5,600cr to ₹6,600cr of sale value; but Q1 pre-sales only ₹290cr; Marine Lines handed to Godrej for a revenue share.',
-                grades: { clients: { grade: 'B', note: 'Projects 60–90% sold' }, skill: { grade: 'B', note: 'Fast in-house building' }, terms: { grade: 'B', note: 'Plans at zero price increase' }, balance: { grade: 'A', note: '₹768cr cash; CARE A+' }, cash: { grade: 'C', note: 'Thin disclosure; US projects' } } },
             { company: 'PSP Projects', trend: 'narrowing', trendNote: 'Order book doubled to ₹13,245cr, but 70% is Adani group work and the margin has more than halved since FY22.',
                 grades: { clients: { grade: 'C', note: 'Adani about 70% of the book' }, skill: { grade: 'B', note: 'Precast; Kashi corridor' }, terms: { grade: 'B', note: 'Adani work pass-through' }, balance: { grade: 'B', note: 'CARE A+; short-term cut to A1' }, cash: { grade: 'C', note: 'Related-party work; old dues' } } },
         ],
@@ -521,13 +505,7 @@ export const constructionBuildings: SectorOverview = {
             watch: 'Q3 and Q4 revenue above ₹850cr each; the audit qualification cleared; the remaining pledge released by end-FY27.',
         },
         {
-            company: 'Man Infra', rank: 3, stance: 'CYCLICAL', segment: BLD_DEV,
-            what: "Now mainly a Mumbai housing developer (redevelopment, joint ventures and development-management deals) with its own construction arm, a ₹392cr outside construction order book and luxury projects in Florida.",
-            view: "**A net-cash developer with thin disclosure.** It holds ₹768cr of cash, CARE rates it A+, its main projects are 60–90% sold, and attributable profit rose 29% in Q1 against a 25%-plus guide. But reported revenue fell 43% in FY26 as completions lagged, Q1 pre-sales were ₹290cr against a ₹2,500cr-a-year target and management deferred most data questions. On 28 September 2026 it handed the development rights of Marine Lines, its slipping flagship launch (more than ₹6,000cr of sale value), to Godrej Properties: it recoups more than ₹300cr it had put in and keeps a revenue share, but no longer sells those flats itself, and the filing gives no share percentage. It has also bought back 87 lakh shares by 12 October. The price needs about {need:Man Infra|15}% a year against my ~13%, which now {label:Man Infra|fits}; I keep it on wait until the Q2 pre-sales and the Godrej terms show what the pipeline now earns (14 October 2026).",
-            watch: 'Pre-sales towards ₹2,500cr in FY27 as Tardeo and Mount Mary launch, now without Marine Lines; the size of its revenue share from Godrej; Ghatkopar completion by March 2027; money sent to Florida.',
-        },
-        {
-            company: 'PSP Projects', rank: 4, stance: 'SCALEUP', segment: BLD_CON,
+            company: 'PSP Projects', rank: 3, stance: 'SCALEUP', segment: BLD_CON,
             what: "An Ahmedabad building contractor for factories, offices, housing, temples and government buildings, 34.41% owned by the Adani group, which supplies about 70% of its ₹13,245cr order book.",
             view: "**Volume without margin.** Revenue rose 65% in Q1, the book doubled, and interest-free Adani advances repaired its cash flow. But its margin fell from 15% in FY22 to 6%, return on equity is about 5%, CARE cut its short-term rating in December, about ₹190cr of old dues are still uncollected, and the 7–8% margin target has moved to H2. The price needs about {need:PSP Projects|22}% a year against my ~18%. 8 Nov 2026: Q2 revenue rose 58% but the margin fell to 6% again; the price reads Full, and it stays pass.",
             watch: 'H2 margin at 7–8%; the non-Adani share of new orders; collection of the Surat Diamond Bourse and UP dues.',

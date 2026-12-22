@@ -45,10 +45,11 @@ export const realty: SectorOverview = {
             'Arihant Superstruct.': 10,
             'Ganesh Housing': 5,
             'Marathon NextgenReal': 6,
+            'Man Infra': 13,
         },
     },
     standfirst:
-        "Twenty listed property developers, most of them building homes in one or two cities. Four are large multi-city builders: Brigade and Sobha (both Bengaluru-led; Brigade also owns offices, malls and hotels), Mahindra Lifespace (the Mahindra group's developer) and Puravankara. Six are Mumbai luxury and redevelopment specialists: Sri Lotus, Keystone (Rustomjee), Sunteck, Raymond Realty, Suraj Estate and Marathon Nextgen. Three sell mid-market homes in Mumbai's suburbs and Navi Mumbai: Ajmera, Arkade and Arihant. Four work in NCR and North India: Signatureglobal and Max Estates (Gurugram and Noida), Ashiana (senior living and family homes in several northern and western cities) and Eldeco (Lucknow). Three are regional: Arvind SmartSpaces (Ahmedabad, Bengaluru and Mumbai), Shriram Properties (Bengaluru, Chennai and Kolkata) and Ganesh Housing (Ahmedabad land). **Read this sector differently from any other.** A developer takes a buyer's booking and most of the cash years before it books the sale as revenue, so the numbers that show how the business is doing are pre-sales (the value of homes booked), collections (cash received) and net debt, not the profit line. This edition was built from both earnings calls for every company, the FY26 annual reports, rating reports from CRISIL, ICRA, CARE, India Ratings and Acuite, and industry work from ICRA, CRISIL, Anarock, PropEquity, Knight Frank and JLL. The headline: housing has moved from boom to what the industry calls normalisation, with prices rising 3–7% and volumes flat, and this group is splitting between developers with net cash or AA ratings and small companies borrowing to buy land. The annual reports turned up ₹823cr lent on demand to a promoter company, related-party advances an auditor doubts will come back, income tax paid more than six months late, a ₹201.6cr land attachment by the Enforcement Directorate and a ₹182cr write-off. Every chart uses filed results.",
+        "Twenty-one listed property developers, most of them building homes in one or two cities. Four are large multi-city builders: Brigade and Sobha (both Bengaluru-led; Brigade also owns offices, malls and hotels), Mahindra Lifespace (the Mahindra group's developer) and Puravankara. Six are Mumbai luxury and redevelopment specialists: Sri Lotus, Keystone (Rustomjee), Sunteck, Raymond Realty, Suraj Estate, Marathon Nextgen and Man Infraconstruction (moved here from Construction on 22 December 2026). Three sell mid-market homes in Mumbai's suburbs and Navi Mumbai: Ajmera, Arkade and Arihant. Four work in NCR and North India: Signatureglobal and Max Estates (Gurugram and Noida), Ashiana (senior living and family homes in several northern and western cities) and Eldeco (Lucknow). Three are regional: Arvind SmartSpaces (Ahmedabad, Bengaluru and Mumbai), Shriram Properties (Bengaluru, Chennai and Kolkata) and Ganesh Housing (Ahmedabad land). **Read this sector differently from any other.** A developer takes a buyer's booking and most of the cash years before it books the sale as revenue, so the numbers that show how the business is doing are pre-sales (the value of homes booked), collections (cash received) and net debt, not the profit line. This edition was built from both earnings calls for every company, the FY26 annual reports, rating reports from CRISIL, ICRA, CARE, India Ratings and Acuite, and industry work from ICRA, CRISIL, Anarock, PropEquity, Knight Frank and JLL. The headline: housing has moved from boom to what the industry calls normalisation, with prices rising 3–7% and volumes flat, and this group is splitting between developers with net cash or AA ratings and small companies borrowing to buy land. The annual reports turned up ₹823cr lent on demand to a promoter company, related-party advances an auditor doubts will come back, income tax paid more than six months late, a ₹201.6cr land attachment by the Enforcement Directorate and a ₹182cr write-off. Every chart uses filed results.",
     lastUpdated: '2026-09-27',
     asOfQuarter: 'Q1 FY27',
 
@@ -82,8 +83,10 @@ export const realty: SectorOverview = {
                 'Arihant Superstruct.': [31, 24, 23, 17, 21],
                 'Suraj Estate': [38, 45, 30, 51, 37],
                 'Eldeco Housing & Ind': [10, 9, 42, 12, 35],
+                'Man Infra': [22, 25, 22, 13, 33],
             },
             cellNotes: {
+                'Man Infra': "A developer: revenue is booked as projects are completed, so the margin moves with the mix of projects handed over, not with construction efficiency.",
                 'Brigade Enterprises': "Includes leasing (about 70% margin) and hotels (31%). The residential business alone earned 21% in Q1 FY27, up from 12% a year earlier (company figures).",
                 'Sobha': "Homes handed over now were mostly sold in FY22–FY23 at lower prices while costs rose. Management guides 17–20% by Q4 FY27; the recovery has been pushed out more than once.",
                 'Signatureglobal Ind.': "Handovers are affordable and low-rise stock sold at under ₹6,000–6,900 per sq ft against about ₹17,000 now. The company's adjusted figure, which adds back interest inside cost of sales, was 6.3% in Q1 FY27.",
@@ -129,8 +132,10 @@ export const realty: SectorOverview = {
                 'Arihant Superstruct.': [45, 10, -16, 18, 9],
                 'Suraj Estate': [-1, 33, 6, -27, 10],
                 'Eldeco Housing & Ind': [0, 0, 23, 62, 69],
+                'Man Infra': [-46, -35, -37, -50, 19],
             },
             cellNotes: {
+                'Man Infra': "Screener shows Q1 FY27 revenue up 19%; the company says 8%, on its own basis.",
                 'Mahindra Life. Dev': "Q4 FY26 and Q1 FY27 compare with tiny consolidated quarters a year earlier (Q1 FY26 revenue was ₹32cr), because most projects sat in joint ventures. Pre-sales grew 21% in FY26 and 106% in Q1 FY27.",
                 'Raymond Realty': "The FY25 quarters belong to the business before its July 2025 listing as a separate company (FY25 revenue ₹565cr), so FY26 growth rates are not meaningful.",
                 'Signatureglobal Ind.': "Revenue follows completions, which were delayed by heavy rain and construction bans; pre-sales fell 19% in FY26 and 25% in Q1 FY27.",
@@ -173,6 +178,7 @@ export const realty: SectorOverview = {
                 'Arihant Superstruct.': [14, 14, 16, 11, 11],
                 'Suraj Estate': [20, 22, 29, 17, 15],
                 'Eldeco Housing & Ind': [24, 18, 12, 7, 8],
+                'Man Infra': [33, 32, 28, 24, 13],
             },
             cellNotes: {
                 'Ganesh Housing': "FY24–FY25 returns came from land sales at decades-old cost; they fell to 19% in FY26 as fewer deals closed.",
@@ -215,8 +221,10 @@ export const realty: SectorOverview = {
                 'Arihant Superstruct.': [66, 80, 75, 83, 955],
                 'Suraj Estate': [125, 92, 94, 38, 77],
                 'Eldeco Housing & Ind': [18, 6, 11, 4, 3278],
+                'Man Infra': [690, 153, 604, 838, 41],
             },
             cellNotes: {
+                'Man Infra': "A developer's land and unsold flats sit in inventory, so the cycle swings with project timing. Screener's working-capital days were about 740 in FY26.",
                 'Sunteck Realty': "FY25's 14,577 days, like the other four- and five-digit figures here, reflects how Screener treats developers' costs, not a real change in the business.",
                 'Shriram Properties': "FY23–FY26 run into thousands of days for the same reason; read the company's unsold-stock figures instead.",
             },
@@ -251,8 +259,10 @@ export const realty: SectorOverview = {
                 'Arihant Superstruct.': [30, -15, -117, -171, -56, -75],
                 'Suraj Estate': [53, 126, 4, -151, -25, -10],
                 'Eldeco Housing & Ind': [28, 40, -328, -27, 335, 3],
+                'Man Infra': [75, 108, 176, 44, -39, 91],
             },
             cellNotes: {
+                'Man Infra': "FY26 operating cash was −₹50cr as it bought into new redevelopment projects.",
                 'Mahindra Life. Dev': "Not meaningful: operating profit was negative in all five years because most projects are joint ventures. Operating cash was −₹545cr on Screener in FY26, against +₹840cr on the company's definition.",
                 'Signatureglobal Ind.': "Not meaningful where operating profit is negative or near zero. FY26 operating cash was ₹126cr on Screener against about ₹2,100cr on the company's definition.",
                 'Max Estates': "Ratios run into thousands because operating profit comes only from its offices (₹24cr in FY26). Operating cash was −₹616cr on Screener against ₹450–500cr on the company's definition.",
@@ -293,6 +303,7 @@ export const realty: SectorOverview = {
                 'Arihant Superstruct.': [5.7, -3.9, -25.2, -51.0, -18.4, -21.1],
                 'Suraj Estate': [25.2, 61.8, -4.0, -55.9, -10.3, -5.8],
                 'Eldeco Housing & Ind': [13.1, 14.5, -114.4, -5.3, 62.9, 0.6],
+                'Man Infra': [19.5, 23.3, 45.4, 11.7, -8.7, 21.8],
             },
             cellNotes: {
                 'Max Estates': "Revenue is only office income (₹199cr in FY26: ₹150–155cr of rent plus maintenance fees and other income) while cash goes into offices under construction and land, so the ratio runs to about −350%.",
@@ -333,6 +344,7 @@ export const realty: SectorOverview = {
                 'Arihant Superstruct.': [4.1, 4.2, 4.3, 6.9, 6.7],
                 'Suraj Estate': [4.7, 3.7, 1.4, 2.1, 2.7],
                 'Eldeco Housing & Ind': [-2.6, -3.0, -0.4, -0.3, -3.5],
+                'Man Infra': [0.8, -0.2, -1.3, -1.3, -2.9],
             },
             cellNotes: {
                 'Signatureglobal Ind.': "Not meaningful when operating profit is negative. Company net debt was ₹390cr at June 2026, and about ₹1,700cr of its cash sits in RERA and escrow accounts.",
@@ -376,8 +388,10 @@ export const realty: SectorOverview = {
                 'Arihant Superstruct.': [0.6, 0.8, 0.2, 15.3, 5.5, 5.0],
                 'Suraj Estate': [0.5, 0.3, 6.2, 0.1, 0.6, 1.5],
                 'Eldeco Housing & Ind': [0.3, 1.0, 0.1, 0.1, 0.1, 0.3],
+                'Man Infra': [-0.0, 0.4, -0.0, 0.3, 0.8, 0.3],
             },
             cellNotes: {
+                'Man Infra': "Close to zero: it holds only about ₹61cr of fixed assets.",
                 'Max Estates': "Building Max Square Two and Max District (about 2.6 mn sq ft of offices) while revenue is only rent, so the ratio runs above 100%.",
                 'Brigade Enterprises': "FY26 includes new offices and malls; ₹3,598cr of committed commercial spending remains.",
                 'Raymond Realty': "FY24's 66.7% is on ₹3cr of revenue before the demerger.",
@@ -933,6 +947,12 @@ export const realty: SectorOverview = {
             what: "The listed arm of Mumbai's Marathon group: Monte South (Byculla), Nexzone (Panvel), the Neo projects (Bhandup) and Futurex offices, with a merger of promoter entities pending.",
             view: "**A listed company that lends to its promoter.** A ₹900cr QIP cleared its bank debt, and the merger would bring in about 418 acres. But it has lent ₹822.9cr on demand to its promoter's holding company (₹605.9cr a year earlier), its auditor notes loans given ‘without specifying terms or period of repayment’, shareholders were asked to allow up to ₹1,000cr, other income was 57% of FY26 pre-tax profit, and Q1 bookings were ₹86cr. The price needs about {need:Marathon NextgenReal|9}% a year against my ~6%. 1 Nov 2026: the board approved buying Adani's 60% of the Monte South project in Byculla for about ₹335cr, taking it to 100% (about 59% of a year's sales); it stays avoid while the loans to its promoter remain.",
             watch: "The promoter loans repaid or settled in the merger; NCLT approval and the swap terms; operating cash turning positive.",
+        },
+        {
+            company: 'Man Infra', rank: 21, stance: 'CYCLICAL', segment: MUMLUX,
+            what: "Now mainly a Mumbai housing developer (redevelopment, joint ventures and development-management deals) with its own construction arm, a ₹392cr outside construction order book and luxury projects in Florida.",
+            view: "**A net-cash developer with thin disclosure.** It holds ₹768cr of cash, CARE rates it A+, its main projects are 60–90% sold, and attributable profit rose 29% in Q1 against a 25%-plus guide. But reported revenue fell 43% in FY26 as completions lagged, Q1 pre-sales were ₹290cr against a ₹2,500cr-a-year target and management deferred most data questions. On 28 September 2026 it handed the development rights of Marine Lines, its slipping flagship launch (more than ₹6,000cr of sale value), to Godrej Properties: it recoups more than ₹300cr it had put in and keeps a revenue share, but no longer sells those flats itself, and the filing gives no share percentage. It has also bought back 87 lakh shares by 12 October. The price needs about {need:Man Infra|15}% a year against my ~13%, which now {label:Man Infra|fits}; I keep it on wait until the Q2 pre-sales and the Godrej terms show what the pipeline now earns (14 October 2026).",
+            watch: 'Pre-sales towards ₹2,500cr in FY27 as Tardeo and Mount Mary launch, now without Marine Lines; the size of its revenue share from Godrej; Ghatkopar completion by March 2027; money sent to Florida.',
         },
     ],
 

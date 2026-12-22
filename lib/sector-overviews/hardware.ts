@@ -8,7 +8,7 @@ const FY = ['FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 
 // Segment labels. The metric grid, the moat table and the company cards are grouped by these.
 const TRADE = 'Selling other brands’ computers — refurbished or distributed';
-const MAKE = 'Making and servicing equipment';
+const MAKE = 'Making and servicing equipment, from printers to AI servers';
 
 export const hardware: SectorOverview = {
     sector: 'Hardware',
@@ -26,10 +26,12 @@ export const hardware: SectorOverview = {
             'Rashi Peripheral': 12,
             'Control Print': 11,
             'TVS Electronics': null,
+            'Redington': 10,
+            'Netweb Technologies': 25,
         },
     },
     standfirst:
-        "Four small companies that sell computer and office hardware in very different ways. GNG refurbishes used business laptops and sells them with a warranty in India and abroad. Rashi distributes Dell, Intel, AMD, NVIDIA and about 80 other brands across India. Control Print makes the printers that stamp dates and batch codes on packs, and sells the ink. TVS Electronics sells point-of-sale machines and printers and services IT and solar equipment. This year a global memory-chip shortage has made new laptops much dearer, which has flattered the first two. The note draws on filed results, both recent earnings calls, the FY26 annual reports, rating reports and industry research.",
+        "Seven companies that sell computer and office hardware in very different ways. GNG refurbishes used business laptops and sells them with a warranty in India and abroad. Rashi distributes Dell, Intel, AMD, NVIDIA and about 80 other brands across India. Control Print makes the printers that stamp dates and batch codes on packs, and sells the ink. TVS Electronics sells point-of-sale machines and printers and services IT and solar equipment. This year a global memory-chip shortage has made new laptops much dearer, which has flattered the first two. The note draws on filed results, both recent earnings calls, the FY26 annual reports, rating reports and industry research. Three joined on 22 December 2026: Redington (India's largest distributor of phones, PCs and software, from Commercial Services), iValue (a distributor of security and data-centre technology, from Software) and Netweb (a maker of AI servers and supercomputers, from Software).",
     lastUpdated: '2026-09-23',
     asOfQuarter: 'Q1 FY27',
 
@@ -47,8 +49,11 @@ export const hardware: SectorOverview = {
                 'Rashi Peripheral': [3, 3, 3, 3, 3],
                 'Control Print': [17, 23, 15, 19, 13],
                 'TVS Electronics': [1, 4, 6, 6, -2],
+                'Redington': [2, 2, 2, 2, 2],
+                'Netweb Technologies': [15, 15, 12, 13, 15],
             },
             cellNotes: {
+                'Netweb Technologies': 'Standalone. Margin dips to 12% in quarters dominated by one very large GPU order (Q3–Q4 FY26); management guides 13–14%.',
                 'Control Print': 'Consolidated margin is pulled down by losses at its Italian packaging-machine business, V-Shapes.',
                 'TVS Electronics': 'No Q1 FY27 call was held; the Q1 figures come from its results presentation. Its latest call is for Q4 FY26.',
             },
@@ -66,8 +71,12 @@ export const hardware: SectorOverview = {
                 'Rashi Peripheral': [-26, 12, 43, 51, 62],
                 'Control Print': [14, 10, 15, 15, 4],
                 'TVS Electronics': [-13, 22, 14, 2, 10],
+                'Redington': [22, 17, 16, 26, 35],
+                'Netweb Technologies': [102, 21, 141, 87, 172],
             },
             cellNotes: {
+                'Netweb Technologies': 'Standalone. About ₹430cr of a ₹1,600cr order for one strategic AI customer was delivered in Q1; revenue has run at ₹775–820cr a quarter for three quarters.',
+                'Redington': 'Much of the FY27 growth is price: PC prices rose 25–50% over two to three quarters while unit volumes grew in single digits.',
                 'Rashi Peripheral': 'Q1 FY26 fell against a quarter that included a one-off ₹2,000cr AI data-centre project (Yotta) in FY25. Without it, FY26 growth was about 31%, not the reported 15% (company).',
             },
         },
@@ -85,6 +94,8 @@ export const hardware: SectorOverview = {
                 'Rashi Peripheral': [25, 16, 14, 14, 17],
                 'Control Print': [19, 23, 24, 18, 16],
                 'TVS Electronics': [22, 12, 1, -2, 6],
+                'Redington': [28, 25, 19, 19, 18],
+                'Netweb Technologies': [52, 64, 38, 32, 37],
             },
         },
         {
@@ -101,8 +112,11 @@ export const hardware: SectorOverview = {
                 'Rashi Peripheral': [48, 56, 57, 60, 60],
                 'Control Print': [265, 255, 260, 241, 283],
                 'TVS Electronics': [-9, 36, 30, 29, 59],
+                'Redington': [15, 36, 34, 36, 34],
+                'Netweb Technologies': [86, 69, 85, 83, 121],
             },
             cellNotes: {
+                'Netweb Technologies': 'Standalone; FY26 inventory 170 days. On the company’s own quarterly definition the cycle was 96 days in June 2026, up from 84 in March; management guides 90–110 days.',
                 'GNG Electronics': 'FY26’s 40 days looks wrong: it matches Screener’s debtor days alone, while stock rose from ₹490cr to ₹743cr. Screener’s working-capital days rose from 52 to 112. In June 2026 stock was about ₹700cr and net debt ₹406cr (company).',
             },
         },
@@ -119,6 +133,11 @@ export const hardware: SectorOverview = {
                 'Rashi Peripheral': [-105, -45, -34, -98, 25, -44],
                 'Control Print': [85, 72, 58, 62, 56, 65],
                 'TVS Electronics': [96, -40, 140, 64, 30, 51],
+                'Redington': [54, -147, 54, 14, 10, -6],
+                'Netweb Technologies': [14, 39, 17, -8, 277, 127],
+            },
+            cellNotes: {
+                'Netweb Technologies': 'Standalone. Screener shows FY26 operating cash of ₹790cr; management gave ₹171.5cr on its Q4 call. The gap is not explained, so treat FY26, and the five-year figure, as unclear.',
             },
         },
         {
@@ -135,6 +154,11 @@ export const hardware: SectorOverview = {
                 'Rashi Peripheral': [-3.5, -1.3, -1.0, -2.2, 0.7, -1.3],
                 'Control Print': [15.2, 9.2, 2.2, 5.4, 5.0, 6.7],
                 'TVS Electronics': [7.2, -6.7, -3.8, -0.4, 0.3, -0.8],
+                'Redington': [1.4, -4.3, 1.1, 0.1, 0.0, -0.3],
+                'Netweb Technologies': [0.0, 3.1, -0.1, -3.1, 35.7, 15.9],
+            },
+            cellNotes: {
+                'Netweb Technologies': 'FY26 rests on the disputed ₹790cr operating-cash figure; by the company’s account free cash was far smaller, and it moved from net cash to about ₹200cr of net debt in Q1 FY27.',
             },
         },
         {
@@ -152,8 +176,11 @@ export const hardware: SectorOverview = {
                 'Rashi Peripheral': [2.8, 4.1, 1.9, 2.9, 2.0],
                 'Control Print': [-0.9, -0.8, -0.7, -0.7, -0.7],
                 'TVS Electronics': [-0.1, 0.1, 3.6, 3.4, 2.5],
+                'Redington': [-1.5, 0.6, 0.7, 0.7, 0.7],
+                'Netweb Technologies': [0.7, 0.3, -2.1, -1.1, -1.1],
             },
             cellNotes: {
+                'Netweb Technologies': 'Standalone, at March. The company reported net debt of about ₹200cr in June 2026 as stock rose, and its board has approved raising up to ₹1,200cr, mainly for working capital.',
                 'GNG Electronics': 'FY26 uses Screener’s net debt of about ₹315cr. Management put March 2026 net debt at about ₹300cr on both the Q4 and Q1 calls (Screener counts leases, which may explain the gap); it was ₹406cr in June 2026 (company).',
             },
         },
@@ -171,6 +198,8 @@ export const hardware: SectorOverview = {
                 'Rashi Peripheral': [0.1, 0.1, 0.1, 0.1, 0.1, 0.1],
                 'Control Print': [4.3, 8.9, 11.7, 6.4, 5.4, 7.3],
                 'TVS Electronics': [1.3, 4.4, 7.6, 2.1, 1.0, 3.2],
+                'Redington': [0.2, 0.2, 0.1, 0.2, 0.2, 0.2],
+                'Netweb Technologies': [2.0, 2.9, 2.6, 2.0, 0.5, 1.5],
             },
         },
         {
@@ -526,13 +555,25 @@ export const hardware: SectorOverview = {
             view: "**Avoid: a turnaround that reversed on its first test.** The margin reached 6% in Q4 FY26, then fell to minus 2.3% in Q1 FY27 with a ₹6.6cr loss and no call, and operating profit has shrunk from ₹27cr (FY22) to ₹16cr. It carries ₹54.8cr of unprovided tax claims (about 57% of net worth) and pays a promoter-family firm a brand fee of up to 1% of sales. No growth estimate.",
             watch: 'Two quarters of operating margin above 5%; circuit-board lines above 40% used; any settlement of the customs and GST claims.',
         },
+        {
+            company: 'Redington', rank: 5, stance: 'SCALEUP', segment: TRADE,
+            what: "Distributes phones, PCs, servers and cloud software in India, the Middle East, Africa and Turkey; it has no promoter.",
+            view: "**Fast growth that is partly price, and profit that does not arrive as cash.** Operating cash was −₹642cr against ₹7,098cr of profit over FY22–FY26, and only ₹231cr against ₹1,284cr in FY26 (18%), as stock and credit to resellers absorbed it. Revenue rose 35% in Q1, India 63%, and ROCE reached 22%, but PC prices rose 25–50%, IDC expects a second-half slowdown and the Turkish arm lost ₹64cr. The price needs about {need:Redington|12}% a year against my ~10%; I'd look again once operating cash converts most of its profit and the price-led boom settles.",
+            watch: 'Operating cash back above ₹1,000cr; revenue after the festive season; a decision on Arena.',
+        },
+        {
+            company: 'Netweb Technologies', rank: 6, stance: 'SCALEUP', segment: MAKE,
+            what: "A Faridabad maker of GPU servers, supercomputers and private-cloud systems under the Tyrone brand, selling to government research bodies, IndiaAI projects, Indian IT companies and GPU clouds such as Yotta.",
+            view: "**Real growth, a thin margin and a very high price.** Revenue rose 172% in Q1 at a 14.7% margin, orders and lowest-bidder positions of ₹3,355cr exceed FY26 revenue, CRISIL rates it A+ and its audit was clean. But five customers give 65–70% of revenue, three suppliers 65–70% of purchases, stock rose to 110 days, it moved into about ₹200cr of net debt in June, promoters sold about 4% in February, and a raise of up to ₹1,200cr is approved. The price needs about {need:Netweb Technologies|33}% a year against my ~25%. 1 Nov 2026, after the Q2 call. Revenue rose 4.4 times to ₹1,323cr at a 14.9% margin, and the ₹1,200cr share sale was done, leaving ₹14cr of net cash. But stock rose to 117 days, orders and lowest-bidder positions slipped to ₹3,282cr as most of the ₹2,200cr strategic order has now been delivered, and management still promises only 30–40% a year with about ₹4,000cr of FY27 revenue. 8 Nov 2026: the price fell 17% and now fits, but stock days and the order book after the strategic order are what I am waiting on; it stays wait.",
+            watch: 'Stock back under 90 days; the ₹11,152cr pipeline turning into orders now the strategic order is mostly delivered; the margin holding near 13–14% on large low-margin deals.',
+        },
     ],
 
     closing: {
         heading: '9. Summary review',
         body: [
             "**Refurbishing and distributing.** **Rashi Peripheral: follow.** A fair price for a well-run distributor in a very good year; the year will not last, and operating cash was −₹717cr against ₹942cr of profit over FY22–FY26 before FY26 turned positive (₹114cr, 40% of profit). **GNG Electronics: wait**, down from follow. The most structural growth here, but −₹248cr of operating cash against ₹306cr of profit over FY22–FY26; I'd look again once operating cash turns positive and covers most of its profit, and its debt and overseas audit also need to catch up.",
-            "**Making and servicing equipment.** **Control Print: wait** until the Italian losses clearly shrink; the price is {label:Control Print|full} for my ~11%, and the core alone is worth owning at the right price. **TVS Electronics: avoid.** Shrinking operating profit, a reversed margin, large unprovided tax claims and a promoter brand fee.",
+            "**Making and servicing equipment, from printers to AI servers.** **Control Print: wait** until the Italian losses clearly shrink; the price is {label:Control Print|full} for my ~11%, and the core alone is worth owning at the right price. **TVS Electronics: avoid.** Shrinking operating profit, a reversed margin, large unprovided tax claims and a promoter brand fee.",
             "**What would change my view.** For the better: GNG's operating cash turning positive while its margin holds; Control Print fixing or closing Italy. For the worse: memory prices falling in 2027 while GNG and Rashi hold large stocks; dealers cutting their stocks; another loss at TVS Electronics.",
             "**What to watch next quarter.** GNG: cash flow and net debt in the September half-year accounts. Rashi: growth, the price share of it, and VDA. Control Print: Italian losses and core growth. TVS Electronics: a return to profit, and whether it holds a call.",
         ],

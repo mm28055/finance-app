@@ -1362,7 +1362,7 @@
   },
   {
    "name": "Redington",
-   "sector": "Commercial Services",
+   "sector": "Hardware",
    "ticker": "Redington",
    "isin": "INE891D01026",
    "price": 306.65,
@@ -1623,7 +1623,7 @@
   },
   {
    "name": "Man Infra",
-   "sector": "Construction",
+   "sector": "Realty",
    "ticker": "MANINFRA",
    "isin": "INE949H01023",
    "price": 100.12,
@@ -1713,7 +1713,7 @@
   },
   {
    "name": "Solarworld Energy So",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "ticker": "Solarworld Energy So",
    "isin": "INE0TY101024",
    "price": 102.71,
@@ -1731,7 +1731,7 @@
   },
   {
    "name": "Sterling and Wilson",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "ticker": "Sterling and Wilson",
    "isin": "INE00M201021",
    "price": 155.8,
@@ -3009,7 +3009,7 @@
   },
   {
    "name": "Neetu Yoshi",
-   "sector": "Forging",
+   "sector": "Industrial - Railway",
    "ticker": "Neetu Yoshi",
    "isin": "INE0UZO01024",
    "price": 151,
@@ -3657,7 +3657,7 @@
   },
   {
    "name": "Airfloa Rail Techno.",
-   "sector": "Industrials",
+   "sector": "Industrial - Railway",
    "ticker": "AIRFLOA",
    "isin": "INE0XBS01012",
    "price": 438,
@@ -3666,7 +3666,7 @@
   },
   {
    "name": "Borosil Renewables",
-   "sector": "Industrials",
+   "sector": "Solar PV Cells EPC",
    "ticker": "Borosil Renewables",
    "isin": "INE666D01022",
    "price": 367.05,
@@ -3900,7 +3900,7 @@
   },
   {
    "name": "Shree Refrigrations",
-   "sector": "Industrials",
+   "sector": "Defence",
    "ticker": "SHREEREF",
    "isin": "INE0FMZ01045",
    "price": 277,
@@ -3918,7 +3918,7 @@
   },
   {
    "name": "Subros",
-   "sector": "Industrials",
+   "sector": "Auto Related",
    "ticker": "Subros",
    "isin": "INE287B01021",
    "price": 651.5,
@@ -3963,7 +3963,7 @@
   },
   {
    "name": "Vilas Transcore",
-   "sector": "Industrials",
+   "sector": "Electrical Transformers",
    "ticker": "VILAS",
    "isin": "INE0AZY01017",
    "price": 283.1,
@@ -4170,7 +4170,7 @@
   },
   {
    "name": "Aegis Logistics",
-   "sector": "Logistics",
+   "sector": "Oil",
    "ticker": "AEGISLOG",
    "isin": "INE208C01025",
    "price": 1479,
@@ -4341,7 +4341,7 @@
   },
   {
    "name": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "ticker": "GPIL",
    "isin": "INE177H01039",
    "price": 206.95,
@@ -5241,7 +5241,7 @@
   },
   {
    "name": "Time Technoplast",
-   "sector": "Plastics",
+   "sector": "Packaging",
    "ticker": "Time Technoplast",
    "isin": "INE508G01029",
    "price": 200.15,
@@ -5727,7 +5727,7 @@
   },
   {
    "name": "Crizac",
-   "sector": "Retail",
+   "sector": "Platform Cos",
    "ticker": "Crizac",
    "isin": "INE0S4R01014",
    "price": 141.77,
@@ -5763,7 +5763,7 @@
   },
   {
    "name": "Indiamart Intermesh",
-   "sector": "Retail",
+   "sector": "Platform Cos",
    "ticker": "Indiamart Intermesh",
    "isin": "INE933S01016",
    "price": 1479.2,
@@ -6132,7 +6132,7 @@
   },
   {
    "name": "iValue Infosolutions",
-   "sector": "Software",
+   "sector": "Hardware",
    "ticker": "IVALUE",
    "isin": "INE056801025",
    "price": 315.72,
@@ -6186,7 +6186,7 @@
   },
   {
    "name": "Netweb Technologies",
-   "sector": "Software",
+   "sector": "Hardware",
    "ticker": "Netweb Technologies",
    "isin": "INE0NT901020",
    "price": 4474.5,
@@ -6384,7 +6384,7 @@
   },
   {
    "name": "Clean Max Env. Energ",
-   "sector": "Solar PV Cells EPC",
+   "sector": "Utilities",
    "ticker": "CLEANMAX",
    "isin": "INE647U01026",
    "price": 1312.1,

@@ -511,6 +511,39 @@ const profiles: BusinessProfile[] = [
         watch: ["Apollo's open offer closing in Q3 FY27.", "Quarterly revenue above ₹150cr at a 15%+ margin.", "Export licences granted and a clean audit opinion."],
         charts: defenceCharts['Premier Explosives'],
     },
+    {
+        company: 'Shree Refrigrations',
+        inShort: ["**Naval air-conditioning and refrigeration specialist**: the only Indian firm cleared by all three of the Navy's equipment directorates, with about 64% of the market for warship and submarine cooling.", "**Good:** a near-monopoly in a fleet growing from about 150 to 230 ships, and a ₹270cr order book (1.8 times sales). **Bad:** cash is tied up for about 370 days, three shipyards give about 69% of revenue, its naval contracts carry no escalation clause, and sales swing wildly between half-years.", "**Verdict:** A fine niche, but I want working capital to keep falling and a steadier first half before paying up."],
+        tagline: "Designs and builds air-conditioning plants, ventilation, NBC air filtration and control panels for Indian Navy warships and submarines, and is trying the same chillers in data centres.",
+        revenue: '₹154cr (FY26, standalone)',
+        products: [
+            { name: 'AC and refrigeration plants', text: "Its original product: ship air-conditioning plants in the Navy's six standard sizes (four already type-tested), including oil-free-compressor chillers supplied for the Nilgiri-class (P-17A) frigates." },
+            { name: 'HVAC and air filtration', text: "Air-handling units, ventilation fans and filtration units that protect crews against nuclear, biological and chemical attack. Almost all Navy sizes are type-tested, so repeat orders need no fresh testing." },
+            { name: 'Control panels', text: "Electrical control panels made in-house, so it can take whole turnkey cooling packages that rivals must team up to deliver." },
+            { name: 'Spares and service', text: "Spares and maintenance for ships already fitted. It is also the authorised Indian service partner for Danfoss Turbocor oil-free compressors (about 1,200-1,300 in India)." },
+            { name: 'Data-centre chillers', text: "Oil-free chillers with partner Smardt; a first reference installation is planned in FY27 and revenue from FY28. None of this is in the guidance." },
+        ],
+        revenueText: "**Equipment supply was about 93% of FY26 revenue** and spares and services only 7%, down from about 30% in FY25; management wants services back to 15-20%. All revenue is in India. Sales are very lumpy: ₹50cr in the first half of FY26 and ₹103cr in the second, following shipyard delivery dates.",
+        mixes: [
+            { caption: 'Revenue by type, FY26 (company)', parts: [{ label: 'Equipment supply', share: 93 }, { label: 'Spares and services', share: 7 }] },
+            { caption: 'Revenue by type, FY25 (company, approximate)', parts: [{ label: 'Equipment supply', share: 70 }, { label: 'Spares and services', share: 30 }], note: 'Spares earn higher margins; their fall explains most of the drop in margin.' },
+        ],
+        customers: ["**Naval shipyards** building and refitting warships and submarines (Garden Reach, Mazagon Dock, Goa Shipyard, Hindustan Shipyard), which place the orders and set delivery dates; the top three customers were about 69% of FY26 revenue (CARE).", "**The Indian Navy and defence PSUs** for spares, maintenance and retrofits, where its win rate is close to 100%.", "**Private industry and data-centre operators**, a small new market it is targeting."],
+        difficulty: { level: 'Very high', text: "Naval equipment must meet military specifications (including working while tilted at 45 degrees in a submarine), pass type tests and be cleared by DGQA and the Navy's marine engineering, electrical and naval architecture directorates. Only four or five firms qualify, and Shree has indigenised the entire submarine air-conditioning system for the Scorpene class." },
+        moat: "Clearance by all three naval directorates, in-house panels and type-tested products make it the natural single supplier for turnkey jobs, and once fitted to a class of ship it is rarely replaced. The weakness is one buyer: the Navy's budgets and shipyard schedules decide everything.",
+        salesDrivers: ["**Navy fleet expansion**: from about 150 to 230 ships. Approvals worth ₹2.3-2.4 lakh crore imply about ₹2,500cr of cooling work over two years, and about ₹1,000cr of defence tenders are expected this year.", "**Merchant shipbuilding**: a government push to make India a top shipbuilding nation adds an estimated ₹500-600cr of opportunity.", "**Shipyard delivery dates**: revenue is booked when shipyards need equipment, so halves swing sharply; management expects FY27 to be less skewed.", "**Spares and service**: every ship delivered adds a tail of spares; getting that back to 15-20% of sales would lift margins.", "**Capacity**: a ₹25cr expansion at Amberwadi came on stream in June 2026, taking capacity to about ₹400cr of revenue a year. Management guides 40% annual growth and ₹1,000cr of revenue by FY31."],
+        inputs: "**Copper tubing, steel and specialty metals**, compressors, fans, motors and electrical parts for panels; some raw materials are imported. Materials were 52% of sales in FY26.",
+        costEffect: "**Partly protected.** Contracts run 2-3 years at fixed prices, with expected inflation built into each bid; a sharp, unexpected spike cannot be recovered until the next order. **Rule of thumb:** a 10% rise in material costs not passed on would cut the margin by about 5 points (21% to 16%). **What happened:** India's copper price index rose 21% (100 to 121 from H1 FY25) while the half-yearly margin slipped only from 29.4% to 26.2%. The big swing was the first half of FY26, at 12%, caused by low sales against fixed staff costs and by spares falling from 30% to 7% of revenue, not by copper.",
+        competitors: [
+            { name: 'Four or five other approved naval suppliers', note: 'Mostly firms that make either the plant or the air-handling units and must buy in panels; Shree won all but three tenders it bid for last year.' },
+            { name: 'Foreign suppliers', note: "The traditional source of submarine and warship cooling systems, being replaced by indigenised products such as Shree's." },
+            { name: 'Global chiller makers', note: 'In data centres it faces 30-40 established players, about 70% of them present in India.' },
+        ],
+        position: "**Market leader in Indian naval cooling, with about 64% share** and a retrofit win rate close to 100%; eight projects are under way.",
+        money: "Net cash of about ₹21cr on Screener (₹58cr cash against ₹37cr debt), helped by a ₹95cr IPO on the SME platform in FY26 that also paid off costly loans. No major capex is planned for two years. CARE upgraded it to BBB-/Stable in September 2026. Cash is tied up for about 370 days (down from 570), with receivables around 250 days. Promoters hold **44.6%**. At a market value of about {mcap:Shree Refrigrations|₹1,446cr} and a P/E of about {pe:Shree Refrigrations|67}, the price needs about {need:Shree Refrigrations|28}% a year against my ~20%, which is **{Label:Shree Refrigrations|Stretched}**.",
+        watch: ["Working capital falling further below 370 days.", "The margin back inside the guided 20–24%: H1 FY27 revenue rose 86%, but the margin was only 14%.", "Spares and service rising back toward 15% of sales."],
+        charts: defenceCharts['Shree Refrigrations'],
+    },
 ];
 
 export const defenceBusinesses = { intro, profiles };

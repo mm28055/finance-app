@@ -225,7 +225,7 @@
   },
   {
    "company": "Sterling and Wilson",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "date": "2026-12-21",
    "category": "Order win",
    "tone": "good",
@@ -1209,7 +1209,7 @@
   },
   {
    "company": "Time Technoplast",
-   "sector": "Plastics",
+   "sector": "Packaging",
    "date": "2026-12-14",
    "category": "Strategy",
    "tone": "good",
@@ -2169,7 +2169,7 @@
   },
   {
    "company": "Solarworld Energy So",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "date": "2026-12-08",
    "category": "Order win",
    "tone": "good",
@@ -2673,7 +2673,7 @@
   },
   {
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "date": "2026-12-04",
    "category": "Operations",
    "tone": "good",
@@ -3369,7 +3369,7 @@
   },
   {
    "company": "Sterling and Wilson",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "date": "2026-11-30",
    "category": "Legal",
    "tone": "info",
@@ -4245,7 +4245,7 @@
   },
   {
    "company": "Clean Max Env. Energ",
-   "sector": "Solar PV Cells EPC",
+   "sector": "Utilities",
    "date": "2026-11-24",
    "category": "Governance",
    "tone": "watch",
@@ -4365,7 +4365,7 @@
   },
   {
    "company": "Clean Max Env. Energ",
-   "sector": "Solar PV Cells EPC",
+   "sector": "Utilities",
    "date": "2026-11-24",
    "category": "Strategy",
    "tone": "info",
@@ -4497,7 +4497,7 @@
   },
   {
    "company": "Solarworld Energy So",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "date": "2026-11-23",
    "category": "Operations",
    "tone": "good",
@@ -4533,7 +4533,7 @@
   },
   {
    "company": "Sterling and Wilson",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "date": "2026-11-23",
    "category": "Order win",
    "tone": "good",
@@ -5061,7 +5061,7 @@
   },
   {
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "date": "2026-11-19",
    "category": "Operations",
    "tone": "good",
@@ -5649,7 +5649,7 @@
   },
   {
    "company": "Aegis Logistics",
-   "sector": "Logistics",
+   "sector": "Oil",
    "date": "2026-11-16",
    "category": "Fund-raise",
    "tone": "info",
@@ -6321,7 +6321,7 @@
   },
   {
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "date": "2026-11-13",
    "category": "Strategy",
    "tone": "info",
@@ -6465,7 +6465,7 @@
   },
   {
    "company": "Solarworld Energy So",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "date": "2026-11-13",
    "category": "Strategy",
    "tone": "watch",
@@ -6693,7 +6693,7 @@
   },
   {
    "company": "Solarworld Energy So",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "date": "2026-11-13",
    "category": "Legal",
    "tone": "good",
@@ -7161,7 +7161,7 @@
   },
   {
    "company": "Clean Max Env. Energ",
-   "sector": "Solar PV Cells EPC",
+   "sector": "Utilities",
    "date": "2026-11-12",
    "category": "Strategy",
    "tone": "good",
@@ -9393,7 +9393,7 @@
   },
   {
    "company": "Vilas Transcore",
-   "sector": "Industrials",
+   "sector": "Electrical Transformers",
    "date": "2026-11-05",
    "category": "Financial results",
    "tone": "watch",
@@ -10101,7 +10101,7 @@
   },
   {
    "company": "Clean Max Env. Energ",
-   "sector": "Solar PV Cells EPC",
+   "sector": "Utilities",
    "date": "2026-11-03",
    "category": "Operations",
    "tone": "good",
@@ -10185,7 +10185,7 @@
   },
   {
    "company": "Clean Max Env. Energ",
-   "sector": "Solar PV Cells EPC",
+   "sector": "Utilities",
    "date": "2026-11-03",
    "category": "Legal",
    "tone": "good",
@@ -10401,7 +10401,7 @@
   },
   {
    "company": "Man Infra",
-   "sector": "Construction",
+   "sector": "Realty",
    "date": "2026-11-03",
    "category": "Order win",
    "tone": "good",
@@ -11421,7 +11421,7 @@
   },
   {
    "company": "Borosil Renewables",
-   "sector": "Industrials",
+   "sector": "Solar PV Cells EPC",
    "date": "2026-10-30",
    "category": "Credit rating",
    "tone": "good",
@@ -12153,7 +12153,7 @@
   },
   {
    "company": "Man Infra",
-   "sector": "Construction",
+   "sector": "Realty",
    "date": "2026-10-29",
    "category": "Governance",
    "tone": "watch",
@@ -12345,7 +12345,7 @@
   },
   {
    "company": "Subros",
-   "sector": "Industrials",
+   "sector": "Auto Related",
    "date": "2026-10-28",
    "category": "Operations",
    "tone": "good",
@@ -12405,7 +12405,7 @@
   },
   {
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "date": "2026-10-28",
    "category": "Operations",
    "tone": "good",
@@ -12621,7 +12621,7 @@
   },
   {
    "company": "Subros",
-   "sector": "Industrials",
+   "sector": "Auto Related",
    "date": "2026-10-27",
    "category": "Order win",
    "tone": "good",
@@ -13737,7 +13737,7 @@
   },
   {
    "company": "Aegis Logistics",
-   "sector": "Logistics",
+   "sector": "Oil",
    "date": "2026-10-21",
    "category": "Credit rating",
    "tone": "info",
@@ -14361,7 +14361,7 @@
   },
   {
    "company": "Aegis Logistics",
-   "sector": "Logistics",
+   "sector": "Oil",
    "date": "2026-10-15",
    "category": "Operations",
    "tone": "good",
@@ -14721,7 +14721,7 @@
   },
   {
    "company": "Aegis Logistics",
-   "sector": "Logistics",
+   "sector": "Oil",
    "date": "2026-10-13",
    "category": "Acquisition",
    "tone": "info",
@@ -15693,7 +15693,7 @@
   },
   {
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "date": "2026-10-06",
    "category": "Operations",
    "tone": "good",
@@ -16545,7 +16545,7 @@
   },
   {
    "company": "Solarworld Energy So",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "date": "2026-09-30",
    "category": "Strategy",
    "tone": "good",
@@ -16665,7 +16665,7 @@
   },
   {
    "company": "Solarworld Energy So",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "date": "2026-09-30",
    "category": "Order win",
    "tone": "good",
@@ -16845,7 +16845,7 @@
   },
   {
    "company": "Time Technoplast",
-   "sector": "Plastics",
+   "sector": "Packaging",
    "date": "2026-09-29",
    "category": "Merger",
    "tone": "info",
@@ -17253,7 +17253,7 @@
   },
   {
    "company": "Clean Max Env. Energ",
-   "sector": "Solar PV Cells EPC",
+   "sector": "Utilities",
    "date": "2026-09-28",
    "category": "Debt",
    "tone": "info",
@@ -17373,7 +17373,7 @@
   },
   {
    "company": "Man Infra",
-   "sector": "Construction",
+   "sector": "Realty",
    "date": "2026-09-28",
    "category": "Agreement",
    "tone": "good",
@@ -18633,7 +18633,7 @@
   },
   {
    "company": "Sterling and Wilson",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "date": "2026-09-22",
    "category": "Order win",
    "tone": "good",
@@ -19113,7 +19113,7 @@
   },
   {
    "company": "Solarworld Energy So",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "date": "2026-09-18",
    "category": "Legal",
    "tone": "good",
@@ -19245,7 +19245,7 @@
   },
   {
    "company": "Time Technoplast",
-   "sector": "Plastics",
+   "sector": "Packaging",
    "date": "2026-09-17",
    "category": "Operations",
    "tone": "good",
@@ -20541,7 +20541,7 @@
   },
   {
    "company": "Solarworld Energy So",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "date": "2026-09-07",
    "category": "Acquisition",
    "tone": "info",
@@ -20877,7 +20877,7 @@
   },
   {
    "company": "Man Infra",
-   "sector": "Construction",
+   "sector": "Realty",
    "date": "2026-09-04",
    "category": "Buyback",
    "tone": "good",

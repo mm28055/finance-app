@@ -1030,86 +1030,6 @@ export const solarCharts: Record<string, ProfileCharts> = {
             "payables5y": 131
         }
     },
-    "Clean Max Env. Energ": {
-        "costSplit": {
-            "year": "FY26",
-            "parts": [
-                {
-                    "label": "Power and factory costs",
-                    "share": 26
-                },
-                {
-                    "label": "Staff",
-                    "share": 5
-                },
-                {
-                    "label": "Other costs",
-                    "share": 9
-                },
-                {
-                    "label": "Operating profit",
-                    "share": 59
-                }
-            ],
-            "note": "Filed expense split (Screener). Materials include changes in stock."
-        },
-        "profitVsCash": {
-            "years": [
-                "FY22",
-                "FY23",
-                "FY24",
-                "FY25",
-                "FY26"
-            ],
-            "ebitda": [
-                295.0,
-                375.0,
-                706.0,
-                901.0,
-                1132.0
-            ],
-            "ocf": [
-                434.0,
-                928.0,
-                86.0,
-                1404.0,
-                1731.0
-            ],
-            "fcf": [
-                -377.0,
-                -1918.0,
-                -1780.0,
-                -1507.0,
-                -4023.0
-            ]
-        },
-        "stats": [
-            {
-                "label": "P/E",
-                "value": "103.0x"
-            },
-            {
-                "label": "EV/EBITDA",
-                "value": "20.6x",
-                "note": "Market value plus net debt, ÷ operating profit over the last year."
-            },
-            {
-                "label": "Net debt",
-                "value": "₹10,396cr",
-                "note": "Borrowings including leases, minus cash, latest year end."
-            },
-            {
-                "label": "Cash conversion, 5 yrs",
-                "value": "134%",
-                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
-            },
-            {
-                "label": "Operating margin FY26",
-                "value": "59%"
-            }
-        ],
-        "statsAsOf": "23 Sep 2026"
-    },
     "Fujiyama Power Systems": {
         "stats": [
             {
@@ -1211,7 +1131,376 @@ export const solarCharts: Record<string, ProfileCharts> = {
             ],
             "note": "Five-year operating cash of ₹120cr against ₹938cr of operating profit (13%); stock build-up absorbed ₹837cr."
         }
-    }
+    },
+    "Sterling and Wilson": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Site, subcontract and running costs",
+                    "share": 91
+                },
+                {
+                    "label": "Staff",
+                    "share": 2
+                },
+                {
+                    "label": "Other costs",
+                    "share": 3
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 4
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                -903.0,
+                -1124.0,
+                -7.0,
+                264.0,
+                314.0
+            ],
+            "ocf": [
+                -1690.0,
+                -1829.0,
+                538.0,
+                38.0,
+                -257.0
+            ],
+            "fcf": [
+                -1703.0,
+                -1838.0,
+                537.0,
+                34.0,
+                -268.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "13.2x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "16.2x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹657cr",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "n/m",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "4%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                55,
+                87
+            ],
+            "inventoryDays": [
+                null,
+                null
+            ],
+            "payableDays": [
+                null,
+                null
+            ],
+            "cycleDays": [
+                55,
+                87
+            ],
+            "absorbed5y": -1913,
+            "receivables5y": -941,
+            "inventory5y": 0,
+            "payables5y": 809
+        }
+    },
+    "Solarworld Energy So": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials (steel, cement, bitumen and parts)",
+                    "share": 79
+                },
+                {
+                    "label": "Site, subcontract and running costs",
+                    "share": 8
+                },
+                {
+                    "label": "Staff",
+                    "share": 2
+                },
+                {
+                    "label": "Other costs",
+                    "share": 1
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 10
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                2.0,
+                21.0,
+                69.0,
+                107.0,
+                147.0
+            ],
+            "ocf": [
+                -4.0,
+                -7.0,
+                7.0,
+                54.0,
+                -50.0
+            ],
+            "fcf": [
+                -4.0,
+                -8.0,
+                7.0,
+                -98.0,
+                -110.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "10.0x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "5.7x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹317cr net cash",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "0%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "11%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                140,
+                92
+            ],
+            "inventoryDays": [
+                30,
+                36
+            ],
+            "payableDays": [
+                65,
+                150
+            ],
+            "cycleDays": [
+                105,
+                -22
+            ],
+            "absorbed5y": -278,
+            "receivables5y": -371,
+            "inventory5y": -104,
+            "payables5y": 455
+        }
+    },
+    "Borosil Renewables": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 24
+                },
+                {
+                    "label": "Power and factory costs",
+                    "share": 22
+                },
+                {
+                    "label": "Staff",
+                    "share": 7
+                },
+                {
+                    "label": "Other costs",
+                    "share": 18
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 28
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Soda ash price",
+            "periods": [
+                "Q1 FY24",
+                "Q2 FY24",
+                "Q3 FY24",
+                "Q4 FY24",
+                "Q1 FY25",
+                "Q2 FY25",
+                "Q3 FY25",
+                "Q4 FY25",
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q3 FY26",
+                "Q4 FY26",
+                "Q1 FY27"
+            ],
+            "margin": [
+                7.3,
+                8.0,
+                6.1,
+                -9.2,
+                5.9,
+                7.8,
+                -2.8,
+                4.0,
+                18.2,
+                31.1,
+                31.5,
+                30.9,
+                31.3
+            ],
+            "index": [
+                100,
+                88,
+                86,
+                80,
+                79,
+                79,
+                80,
+                80,
+                79,
+                78,
+                76,
+                76,
+                80
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY19",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                109.0,
+                143.0,
+                58.0,
+                58.0,
+                440.0
+            ],
+            "ocf": [
+                -25.0,
+                -6.0,
+                69.0,
+                100.0,
+                423.0
+            ],
+            "fcf": [
+                -217.0,
+                -354.0,
+                -148.0,
+                -9.0,
+                224.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "18.9x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "12.9x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹522cr net cash",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "69%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "28%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY19",
+            "toYear": "FY26",
+            "debtorDays": [
+                55,
+                28
+            ],
+            "inventoryDays": [
+                265,
+                115
+            ],
+            "payableDays": [
+                76,
+                48
+            ],
+            "cycleDays": [
+                245,
+                96
+            ],
+            "absorbed5y": -215,
+            "receivables5y": -36,
+            "inventory5y": -142,
+            "payables5y": -38
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
@@ -1276,16 +1565,28 @@ export const solarValuationInputs: Record<string, ValuationInput> = {
         "mcapAtWriting": 475.0,
         "peAtWriting": 8.21
     },
-    "Clean Max Env. Energ": {
-        "netDebt": 10396,
-        "ttmEbitda": 1287.0,
-        "mcapAtWriting": 16125.0,
-        "peAtWriting": 103.0
-    },
     "Fujiyama Power Systems": {
         "netDebt": 380,
         "ttmEbitda": 639,
         "mcapAtWriting": 10931,
         "peAtWriting": 26.2
-    }
+    },
+    "Sterling and Wilson": {
+        "netDebt": 657,
+        "ttmEbitda": 295.0,
+        "mcapAtWriting": 4126.0,
+        "peAtWriting": 13.2
+    },
+    "Solarworld Energy So": {
+        "netDebt": -317,
+        "ttmEbitda": 149.0,
+        "mcapAtWriting": 1168.0,
+        "peAtWriting": 9.98
+    },
+    "Borosil Renewables": {
+        "netDebt": -522,
+        "ttmEbitda": 504.0,
+        "mcapAtWriting": 7000.0,
+        "peAtWriting": 18.9
+    },
 };

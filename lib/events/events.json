@@ -1027,7 +1027,7 @@
   },
   {
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "kind": "results",
    "date": "2026-11-13",
    "quarter": "Q2 FY27",
@@ -1425,7 +1425,7 @@
   },
   {
    "company": "Solarworld Energy So",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "kind": "call",
    "date": "2026-11-13",
    "time": "5:30 pm",
@@ -1434,7 +1434,7 @@
   },
   {
    "company": "Solarworld Energy So",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "kind": "results",
    "date": "2026-11-13",
    "quarter": "Q2 FY27",
@@ -2036,7 +2036,7 @@
   },
   {
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "kind": "call",
    "date": "2026-11-16",
    "time": "12:00 Noon IST",

@@ -7926,7 +7926,7 @@
   },
   {
    "company": "Redington",
-   "sector": "Commercial Services",
+   "sector": "Hardware",
    "style": "Professional",
    "styleNote": "SEBI has classed Redington as a listed company with no promoter since July 2019. Its largest holder is Taiwan's Synnex Technology (24.1%), which has 'significant influence' but does not run it; HDFC Mutual Fund holds 9%. The chairman is a non-executive, non-independent director, and a hired MD & Group CEO runs the business. No director is related to another.",
    "people": [
@@ -8661,7 +8661,7 @@
   },
   {
    "company": "Man Infra",
-   "sector": "Construction",
+   "sector": "Realty",
    "style": "Promoter-run",
    "styleNote": "The Shah family runs it. Parag K. Shah, who joined the business in 1991 and is the largest holder (29.66%), is now a non-executive Chairman Emeritus; his son Manan P. Shah is Managing Director. The promoter group owns 62.46% with nothing pledged. The board chair has been lawyer Berjis Desai (non-executive), but he is not seeking re-election at the 2026 AGM. The only other executive director is the CFO, Ashok Mehta.",
    "people": [
@@ -9370,7 +9370,7 @@
   },
   {
    "company": "Sterling and Wilson",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "style": "Promoter-owned, professionally run",
    "styleNote": "Reliance New Energy is the largest promoter at 32.49%, alongside the Shapoorji Pallonji group and the Daruvala family; promoters own 45.73% in all. No promoter holds an executive job and the company has no MD. It is run by a hired Manager and Global CEO, Chandra Kishore Thakur. Promoter-side directors such as Khurshed Daruvala (Chairman of the Sterling & Wilson group) sit on the board as non-executive directors.",
    "people": [
@@ -9401,7 +9401,7 @@
   },
   {
    "company": "Solarworld Energy So",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "style": "Promoter-run",
    "styleNote": "Promoter-led: Kartik Teltia is Chairman and MD and the only executive director. His father, Mangal Chand Teltia, sits on the board as a non-executive director. Sushil Kumar Jain and his son Rishabh Jain (a whole-time director until early 2026) are also non-executive directors. Promoters own 65.77%, including 32.01% held through Pioneer Facor IT Infradevelopers.",
    "people": [
@@ -16572,7 +16572,7 @@
   },
   {
    "company": "Neetu Yoshi",
-   "sector": "Forging",
+   "sector": "Industrial - Railway",
    "style": "Promoter-run",
    "styleNote": "A young Lohia-family company set up in January 2020 and listed on the BSE SME platform in July 2025. Two brothers run it: Himanshu Lohia is MD and also CFO, and Subodh Lohia is whole-time director. Himanshu's wife Saundarya, a chartered accountant, is a non-executive director. There is no separate finance head. Promoters own about 70%; they also took part in the August 2026 warrant issue.",
    "people": [
@@ -19657,7 +19657,7 @@
   },
   {
    "company": "Shree Refrigrations",
-   "sector": "Industrials",
+   "sector": "Defence",
    "style": "Promoter-run",
    "styleNote": "Founder Ravalnath Shende is Chairman & Managing Director; his wife Rajashri and their daughters Devashree Nampurkar and Rucha Shende are whole-time directors. A retired naval commodore, Sunil Kaushik, is the one non-family whole-time director. The founding couple own about 44.6%.",
    "people": [
@@ -20699,7 +20699,7 @@
   },
   {
    "company": "Borosil Renewables",
-   "sector": "Industrials",
+   "sector": "Solar PV Cells EPC",
    "style": "Promoter-run",
    "styleNote": "A Kheruka family company. Pradeep Kumar Kheruka, with the company since it began, is Executive Chairman and was paid ₹12.4cr in FY26. His son Shreevar Kheruka is non-executive Vice Chairman and runs the sister company Borosil Ltd. A hired CEO, Melwyn Moses (since December 2024), runs operations, and Sunil Roongta is Whole-time Director & CFO. Promoters own 56.0%.",
    "people": [
@@ -20890,7 +20890,7 @@
   },
   {
    "company": "Subros",
-   "sector": "Industrials",
+   "sector": "Auto Related",
    "style": "Promoter-run",
    "styleNote": "A joint venture of the Suri family (36.8%), Denso (20%) and Suzuki (12%). Shradha Suri Marwah, daughter of the late Lalit Suri (founder of Bharat Hotels / The LaLiT), is Chairperson & MD. Her mother Dr Jyotsna Suri, who runs The LaLiT hotels, is a non-executive director. Denso and Suzuki appoint nominee directors. A long-serving professional, Parmod Duggal, is Executive Director & CEO.",
    "people": [
@@ -20945,7 +20945,7 @@
   },
   {
    "company": "Vilas Transcore",
-   "sector": "Industrials",
+   "sector": "Electrical Transformers",
    "style": "Promoter-run",
    "styleNote": "A one-man founder business. Nilesh Patel turned his sole proprietorship, M/s Vilas Transcore, into the company and owns 73.05% himself. His daughter Natasha Patel is a paid non-executive director. The only other executive director is Vipulkumar Patel (not related), who handles accounts and finance. The CFO post changed hands twice in FY26, and the Company Secretary post has been vacant since July 2026. Nilesh also owns 98.7% of Atlas Transformers India, a related party the company deals with.",
    "people": [
@@ -20997,7 +20997,7 @@
   },
   {
    "company": "Airfloa Rail Techno.",
-   "sector": "Industrials",
+   "sector": "Industrial - Railway",
    "style": "Promoter-run",
    "styleNote": "A Chennai family business run by two brothers, set up in 1998 as Air Flow Equipments (India). Venkatesan Dakshinamoorthy is Chairman & MD and his younger brother Manikandan Dakshna Moorthy is Joint MD; they own 27.1% each (54.2% together). Venkatesan's son Sathishkumar is a whole-time director and Manikandan's wife Nandhini is a non-executive director. Both joined the board in July 2024, ahead of the September 2025 SME listing. Company disclosures on the promoters' backgrounds are thin.",
    "people": [
@@ -21873,7 +21873,7 @@
   },
   {
    "company": "Aegis Logistics",
-   "sector": "Logistics",
+   "sector": "Oil",
    "style": "Promoter-run",
    "styleNote": "Controlled by the Chandaria family through two overseas promoter companies, Huron Holdings (31.67%) and Trans Asia Petroleum (26.43%), 58.1% in all. Raj Chandaria is Chairman & MD, and also Chairman & MD of the listed subsidiary Aegis Vopak Terminals. Day-to-day operations are run by a hired CEO, Sudhir Malhotra, and a professional team. Raj's son Amal Chandaria, a designer who runs Spaghetti Studios, sits as a non-executive director.",
    "people": [
@@ -22317,7 +22317,7 @@
   },
   {
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "style": "Promoter-run",
    "styleNote": "Part of the Raipur-based Hira Group. Founder B.L. Agrawal is Chairman and MD; his sons Abhishek and Siddharth Agrawal are whole-time directors, as is fellow promoter Dinesh Agrawal (whom the annual report does not list as a relative). The one hired professional on the board is Dinesh Kumar Gandhi. Promoters own 63.34%, spread across many Agrawal family members, HUFs and group companies.",
    "people": [
@@ -27093,7 +27093,7 @@
   },
   {
    "company": "Time Technoplast",
-   "sector": "Plastics",
+   "sector": "Packaging",
    "style": "Promoter-run",
    "styleNote": "Started in the early 1990s by a small group of first-generation founders, three of whom still run it as executive directors. After founder-MD Anil Jain died in an accident in February 2022, co-founder Bharat Kumar Vageria became MD. The chairman, Sanjaya Kulkarni (on the board since 1993), is non-executive. The annual report says no director is related to another. Promoters own 47.56%, much of it through Time Securities Services Pvt Ltd.",
    "people": [
@@ -29932,7 +29932,7 @@
   },
   {
    "company": "Indiamart Intermesh",
-   "sector": "Retail",
+   "sector": "Platform Cos",
    "style": "Promoter-run",
    "styleNote": "Founder-led. Co-founder Dinesh Chandra Agarwal is MD & CEO and his cousin Brijesh Kumar Agrawal is a whole-time director; together they own about 47% and the promoter group about 49%. The board has no executive chairman, and daily functions (finance, operations, product, strategy) are run by long-serving hired executives. The lawyer Manoj Bhargava joined the board as a third whole-time director in January 2025.",
    "people": [
@@ -30342,7 +30342,7 @@
   },
   {
    "company": "Crizac",
-   "sector": "Retail",
+   "sector": "Platform Cos",
    "style": "Promoter-run",
    "styleNote": "A family business founded in Kolkata by brothers Vikash Agarwal (Chairman & MD) and Manish Agarwal (whole-time director & CFO). Vikash's wife Pinky Agarwal is a non-executive director and the largest single shareholder (30.1%, down from 46.9% after selling in the IPO); the brothers' wives, sisters and a sister-in-law also hold shares. Promoters own about 80% after the July 2025 IPO, which was entirely a promoter sale. The UK subsidiary's former CEO, Christopher Nagle, moved to a non-executive board seat in August 2026.",
    "people": [
@@ -31823,7 +31823,7 @@
   },
   {
    "company": "Netweb Technologies",
-   "sector": "Software",
+   "sector": "Hardware",
    "style": "Promoter-run",
    "styleNote": "A Lodha family company. Founder Sanjay Lodha is Chairman & MD, and three other Lodhas are whole-time directors, each running sales in one region. The annual report names two pairs of brothers: Sanjay and Vivek, and Navin and Niraj. A relative, Raghav Lodha, joined as Technology Evangelist in February 2026. Operations, R&D and finance are run by long-serving hired executives. Promoters own about 67.0% (March 2026), down from about 71.0% a year earlier after the four directors each sold part of their stakes.",
    "people": [
@@ -33590,7 +33590,7 @@
   },
   {
    "company": "Clean Max Env. Energ",
-   "sector": "Solar PV Cells EPC",
+   "sector": "Utilities",
    "style": "Promoter-run",
    "styleNote": "Founder Kuldeep Jain, an ex-McKinsey partner, is Chairperson and MD. Brookfield (via BGTF One Holdings) is a co-promoter with 21.3% and has two nominees on the board. Kuldeep's father Pratap Jain is a non-executive director. A team of long-serving hired professionals runs finance, the rooftop business, big projects and sales. Promoters together own about 49.5%; about 1.16 crore of Kuldeep's and his LLP's shares were pledged at March 2026 for a loan to the LLP.",
    "people": [
@@ -36952,7 +36952,7 @@
   },
   {
    "company": "iValue Infosolutions",
-   "sector": "Software",
+   "sector": "Hardware",
    "style": "Promoter-run",
    "styleNote": "Co-founders Sunil Kumar Pillai (Chairman and MD) and Krishna Raj Sharma (Executive Director) run the company again after the professional CEO left for personal reasons in mid-2026; Pillai now leads India and Sharma the overseas business. Promoters hold 32.09% (September 2026), little changed since the September 2025 listing (32.73%); no pledge is shown. Private-equity investor Creador, the long-time anchor shareholder, sold out in 2026, and its nominee Kabir Thakur stays on the board as a non-executive director; mutual funds and other institutions bought (domestic institutions rose from 11.2% to 19.1%). Analysts on the July call noted three senior exits in a few months; management said there is no restructuring and named a new Chief Business Officer, Chief Revenue Officer and CTO.",
    "people": [

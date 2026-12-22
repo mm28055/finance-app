@@ -23,7 +23,6 @@ export const logistics: SectorOverview = {
         inputs: logisticsValuationInputs,
         // My base-case earnings growth, % a year over three to five years (section 6).
         myGrowth: {
-            'Aegis Logistics': 14,
             'Delhivery': null,
             'Shadowfax Tech.': 30,
             'TVS Supply Chain Sol': 25,
@@ -31,7 +30,7 @@ export const logistics: SectorOverview = {
         },
     },
     standfirst:
-        "Four companies under one label that do three very different jobs. Aegis owns port terminals that store LPG, chemicals and now ammonia, and sells LPG inland; this year's record profit rests partly on a war-time jump in its LPG margin. Delhivery and Shadowfax deliver parcels for online shops and quick-commerce apps: volumes are booming, but fuel and wage rises squeezed margins in Q1 FY27, and Shadowfax gets about two-thirds of its revenue from two customers. TVS Supply Chain runs warehouses and factory supply lines for large companies and forwards freight by sea and air, winning record orders but keeping only about 1% of revenue as pre-tax profit. None is a buy today; two are worth following. Refex Industries, which trucks fly ash and coal for power stations, joined from Chemicals on 21 December 2026. Written from the last two earnings calls, the latest presentations, the FY26 annual reports and rating reports, and sector work by NCAER, Redseer, ICRA and Colliers.",
+        "Four companies under one label that do three very different jobs. Delhivery and Shadowfax deliver parcels for online shops and quick-commerce apps: volumes are booming, but fuel and wage rises squeezed margins in Q1 FY27, and Shadowfax gets about two-thirds of its revenue from two customers. TVS Supply Chain runs warehouses and factory supply lines for large companies and forwards freight by sea and air, winning record orders but keeping only about 1% of revenue as pre-tax profit. None is a buy today; two are worth following. Refex Industries, which trucks fly ash and coal for power stations, joined from Chemicals on 21 December 2026. Written from the last two earnings calls, the latest presentations, the FY26 annual reports and rating reports, and sector work by NCAER, Redseer, ICRA and Colliers. Aegis Logistics, whose revenue is mostly LPG, moved to Oil on 22 December 2026, beside its terminal company Aegis Vopak.",
     lastUpdated: '2026-09-23',
     asOfQuarter: 'Q1 FY27',
 
@@ -45,7 +44,6 @@ export const logistics: SectorOverview = {
             source: 'Filed quarterly results (Screener, consolidated), operating profit ÷ sales.',
             note: 'Aegis is a different kind of business: terminal fees plus LPG sales. The three delivery and supply-chain companies earn 3–8%.',
             values: {
-                'Aegis Logistics': [14, 13, 17, 24, 30],
                 'Delhivery': [6, 3, 7, 8, 5],
                 'Shadowfax Tech.': [3, 4, 6, 7, 7],
                 'TVS Supply Chain Sol': [7, 7, 8, 7, 7],
@@ -53,7 +51,6 @@ export const logistics: SectorOverview = {
             },
             cellNotes: {
                 "Refex Industries": "Q1 FY27 fell because ₹295cr of wind-turbine sales earned about nothing; the standalone ash business earned 17.0% (company).",
-                'Aegis Logistics': 'Q1 FY27: LPG distribution volumes nearly doubled and the margin per tonne stayed near ₹7,000 (company), partly helped by this year’s disrupted energy markets.',
                 'Delhivery': 'Q1 FY27: ₹30–35cr of one-off costs from a month’s lag in passing on diesel, state minimum-wage rises and extra staff for elections and weather (company).',
             },
         },
@@ -66,7 +63,6 @@ export const logistics: SectorOverview = {
             source: 'Filed quarterly revenue, each quarter against the same quarter a year earlier.',
             note: 'Delhivery’s growth includes Ecom Express, which it bought. Shadowfax has grown 65–74% for three quarters.',
             values: {
-                'Aegis Logistics': [7, 31, 1, 52, 37],
                 'Delhivery': [6, 17, 18, 30, 28],
                 'Shadowfax Tech.': [null, null, 65, 74, 65],
                 'TVS Supply Chain Sol': [2, 6, 11, 21, 29],
@@ -87,7 +83,6 @@ export const logistics: SectorOverview = {
             source: 'Filed annual ratios (Screener): return on capital employed.',
             note: 'Only Aegis has earned a double-digit return for five years. Delhivery is only just above zero.',
             values: {
-                'Aegis Logistics': [17, 16, 15, 13, 13],
                 'Delhivery': [-17, -11, -2, 2, 1],
                 'Shadowfax Tech.': [null, null, 1, 4, 10],
                 'TVS Supply Chain Sol': [6, 6, 5, 5, 10],
@@ -107,7 +102,6 @@ export const logistics: SectorOverview = {
             source: 'Filed annual ratios (Screener): debtor days + inventory days − payable days.',
             note: 'TVS Supply Chain’s strongly negative figure reflects the very large payables of its freight-forwarding business, not unusual efficiency.',
             values: {
-                'Aegis Logistics': [3, 1, 3, 20, -12],
                 'Delhivery': [53, 77, 64, 58, 48],
                 'Shadowfax Tech.': [null, 40, 36, 48, 45],
                 'TVS Supply Chain Sol': [-314, -243, -162, -161, -170],
@@ -126,7 +120,6 @@ export const logistics: SectorOverview = {
             source: 'Filed annual cash-flow statements and profit and loss (Screener): cash from operating activities ÷ operating profit. The last column uses all five years.',
             note: 'Operating cash is after tax, so 70–80% is healthy. Blank where operating profit was negative or too small for the ratio to mean anything.',
             values: {
-                'Aegis Logistics': [52, 53, 71, 51, 140, 83],
                 'Delhivery': [null, null, 372, 151, 142, null],
                 'Shadowfax Tech.': [null, null, null, 79, 158, null],
                 'TVS Supply Chain Sol': [97, 109, 18, 100, 96, 84],
@@ -135,7 +128,6 @@ export const logistics: SectorOverview = {
             cellNotes: {
                 "Refex Industries": "FY25 was −₹248cr as unbilled ash revenue and receivables grew; FY26 was ₹107cr against ₹362cr of operating profit.",
                 'Delhivery': 'Operating losses in FY22–FY23 make the five-year figure meaningless. Its operating cash has exceeded operating profit since FY24.',
-                'Aegis Logistics': 'FY26: ₹2,028cr of operating cash on ₹1,452cr of operating profit.',
             },
         },
         {
@@ -148,7 +140,6 @@ export const logistics: SectorOverview = {
             source: 'Filed cash-flow statements (Screener): operating cash minus spending on fixed assets, as a share of sales. The last column uses all filed years.',
             note: 'TVS Supply Chain has produced steady free cash; Delhivery turned positive in FY25. Aegis spends heavily on new terminals, so its free cash swings.',
             values: {
-                'Aegis Logistics': [-2.4, -2.1, 0.6, -5.7, 14.5, 1.6],
                 'Delhivery': [-11.4, -8.7, -1.1, 0.9, 4.7, -2.2],
                 'Shadowfax Tech.': [null, -8.5, 4.2, -1.4, 3.9, 0.9],
                 'TVS Supply Chain Sol': [5.2, 5.9, 0.0, 5.0, 4.3, 4.1],
@@ -166,7 +157,6 @@ export const logistics: SectorOverview = {
             source: 'Filed balance sheets and profit and loss (Screener): borrowings (including leases) minus cash, ÷ operating profit. Treasury investments are counted as cash for Delhivery and Shadowfax.',
             note: 'Below zero means more cash than debt. Delhivery and Shadowfax hold cash from their share sales; TVS Supply Chain carries the most debt.',
             values: {
-                'Aegis Logistics': [1.3, 1.0, 1.0, 1.3, -0.0],
                 'Delhivery': [null, null, -15.8, -6.6, -2.7],
                 'Shadowfax Tech.': [null, null, -6.6, -2.0, -3.6],
                 'TVS Supply Chain Sol': [3.1, 3.2, 2.3, 2.2, 2.6],
@@ -186,7 +176,6 @@ export const logistics: SectorOverview = {
             source: 'Filed cash-flow statements (Screener): spending on fixed assets as a share of sales. The last column uses all filed years.',
             note: 'Aegis is the capital-heavy one. Delhivery’s spending has fallen below 5% of sales now that its network is built.',
             values: {
-                'Aegis Logistics': [8.5, 6.2, 8.7, 14.0, 9.9, 9.4],
                 'Delhivery': [7.9, 8.3, 6.9, 5.4, 4.0, 6.3],
                 'Shadowfax Tech.': [null, 3.3, 2.8, 3.5, 4.4, 3.7],
                 'TVS Supply Chain Sol': [1.3, 1.5, 1.3, 1.8, 2.5, 1.7],
@@ -203,7 +192,6 @@ export const logistics: SectorOverview = {
             source: 'Filed accounts (Screener): sales ÷ net fixed assets at year end.',
             note: 'Shadowfax owns very little; Aegis owns tanks and jetties. The ratio tells you how asset-heavy each model is.',
             values: {
-                'Aegis Logistics': [1.9, 2.4, 1.7, 1.3, 1.3],
                 'Delhivery': [2.3, 2.4, 2.4, 2.3, 1.9],
                 'Shadowfax Tech.': [null, 17.0, 16.0, 7.6, 7.1],
                 'TVS Supply Chain Sol': [4.3, 4.4, 3.9, 4.6, 3.8],
@@ -220,8 +208,6 @@ export const logistics: SectorOverview = {
             { key: 'pass', label: 'Pricing power', description: 'Whether fuel, wage and freight cost rises are passed on.' },
         ],
         rows: [
-            { company: 'Aegis Logistics', trend: 'widening', trendNote: 'Commissioned its ammonia terminal at Pipavav in August and approved new LPG and liquid tanks at JNPA and Kochi; terminal volumes fell 3% in Q1.',
-                grades: { asset: { grade: 'A', note: 'Terminals at seven ports; waterfront is scarce' }, density: { grade: 'B', note: 'Pipeline and rail links inland' }, lock: { grade: 'A', note: '15–20-year take-or-pay deals (HPCL, Hindustan Zinc)' }, breadth: { grade: 'B', note: 'Oil companies and industry; one gas customer was 22% of FY26 revenue' }, pass: { grade: 'B', note: 'Distribution margin ~₹7,000 a tonne, partly war-driven' } } },
             { company: 'Delhivery', trend: 'widening', trendNote: 'Bought Ecom Express, removing a rival; says shippers move to it when others falter.',
                 grades: { asset: { grade: 'A', note: 'National network; 322 million parcels in Q1' }, density: { grade: 'A', note: 'Largest third-party parcel network' }, lock: { grade: 'C', note: 'Mostly transactional' }, breadth: { grade: 'B', note: 'Marketplaces plus thousands of brands' }, pass: { grade: 'B', note: 'Says labour-code costs can be passed on' } } },
             { company: 'Shadowfax Tech.', trend: 'widening', trendNote: 'Raised FY27 revenue guidance to 38–40%; won Amazon Now’s quick-commerce deliveries.',
@@ -537,31 +523,25 @@ export const logistics: SectorOverview = {
 
     verdicts: [
         {
-            company: 'Aegis Logistics', rank: 1, stance: 'PRICED', segment: TERMINAL,
-            what: "Owns LPG, chemical and ammonia terminals at seven Indian ports, much of it through the listed Aegis Vopak Terminals, and imports LPG to sell to factories, autogas stations and distributors.",
-            view: "**The best business here, priced for most of it, with a windfall inside.** Return on capital has held at 13–17% for five years, contracts run to 2038, and Q1 profit more than tripled to ₹545cr on a 30% margin and LPG sales up 91%. But the ₹7,000-a-tonne selling margin is partly war-driven, terminal volumes fell 3%, outsiders own 55% of Aegis Vopak, it raised ₹3,500cr from institutions at ₹1,210 a share on 16 Nov 2026 (about 8% more shares, within the ₹6,000cr approved), and on 13 October it agreed to buy 89.8% of Dubai's Tristar for US$809mn, a lower-margin international fuel-logistics business with about US$1.4bn of revenue, due to complete in Q4 FY27. The price needs about {need:Aegis Logistics|21}% a year against my ~14%. **24 Oct 2026:** growth estimate cut from 18% to 14%, because trailing profit includes two war-boosted quarters and even management's 25%-a-year goal from FY26 works out to about 16% a year from here, before more depreciation, interest and Aegis Vopak's share; the price no longer fits. **28 Oct 2026:** the price fitted briefly before my 24 October cut and is now well past it; Q2 profit rose 31% on revenue down 3.5%, and CARE put its AA rating on watch over the Tristar purchase, so it stays follow.",
-            watch: 'The LPG selling margin in H2 FY27 against ₹7,000 a tonne; terminal volumes after the Kandla–Gorakhpur pipeline link; how much of the US$809mn Tristar purchase the ₹3,500cr share sale covers, whether more of the ₹6,000cr is raised, and whether it closes in Q4 FY27.',
-        },
-        {
-            company: 'Shadowfax Tech.', rank: 2, stance: 'SCALEUP', segment: PARCEL,
+            company: 'Shadowfax Tech.', rank: 1, stance: 'SCALEUP', segment: PARCEL,
             what: "A delivery company for online marketplaces, quick-commerce apps and brands, using gig riders: next-day parcels, ten-minute local deliveries, heavy goods and shared dark stores; listed in January 2026.",
             view: "**The fastest grower, riding two customers.** Revenue rose 65% in Q1, the FY27 guide was raised to 38–40%, its after-rent margin rose from 2.9% to 4.9% and it holds ₹1,537cr of cash with no bank debt. But two customers gave about 64% of FY26 revenue, pre-IPO holders sold after the lock-in (by September 2026 Flipkart was down from 7.3% to 1.5%, Eight Roads from 9.5% to 1.5% and TPG's Newquest from 11.5% to 7.4%, and Qualcomm had left), and its auditor flagged manually calculated revenue. Q2 (call of 29 Oct 2026) kept the pace: revenue +57% to ₹1,538cr (H1 +60%), orders +70%, a first 5% after-rent margin and ₹67cr of profit, even with the festive season moving into Q3; management kept the 38–40% guide until it sees Q3 and gave no update on customer concentration. The price needs about {need:Shadowfax Tech.|33}% a year against my ~30%. **13 Dec 2026:** the price now reads {label:Shadowfax Tech.|fits}, but the top two customers' share is still undisclosed and it agreed only a small ₹23.3cr purchase (WeFast, intra-city goods), so it stays follow until the customer list broadens.",
             watch: 'The top two customers’ share falling below half (not disclosed on the Q2 call); Q3 festive volumes and any raise of the 38–40% guide; after-rent margin rising 1–1.2 points a year from 5%.',
         },
         {
-            company: 'Delhivery', rank: 3, stance: 'SCALEUP', segment: PARCEL,
+            company: 'Delhivery', rank: 2, stance: 'SCALEUP', segment: PARCEL,
             what: "India's largest third-party logistics network: express parcels, part-truckload freight, warehousing and cross-border services, enlarged by buying Ecom Express in July 2025; it has no promoter.",
             view: "**The biggest network, still not earning its capital back.** Parcel volume rose 55% and revenue 28%, and it holds ₹4,677cr of cash with nine days of working capital. But its own adjusted operating profit halved in a quarter to ₹76cr, the express margin fell to 15.6%, FY26 profit after tax (₹153cr) was less than half its treasury income, and its operating chief left. Return on capital is about 1%, so its profit is too small to value it on.",
             watch: 'Express margin back in the 16–18% band in H2; corporate overheads falling below 9% of revenue; the largest customer’s share and any further senior departures.',
         },
         {
-            company: 'TVS Supply Chain Sol', rank: 4, stance: 'TURNAROUND', segment: CONTRACT,
+            company: 'TVS Supply Chain Sol', rank: 3, stance: 'TURNAROUND', segment: CONTRACT,
             what: "Runs warehouses, factory supply lines and spare-parts networks for large manufacturers (72% of Q1 revenue), plus sea and air freight forwarding (28%), in 26 countries; part of the TVS Mobility group.",
             view: "**Winning orders, keeping little of them.** Revenue rose 29% in Q1 on a record ₹543cr of new business, the pipeline is above ₹7,500cr and India Ratings raised its outlook to positive. But pre-tax profit is about 1% of revenue, FY26 profit leaned on a ₹177cr one-off gain, leases take most of operating profit, and both its supply-chain and 4% pre-tax margin targets have slipped. The price needs about {need:TVS Supply Chain Sol|30}% a year against my ~25%.",
             watch: 'Supply-chain margin at 9% in Q2 and 9.5–10% by Q4; forwarding margin holding near 4% as freight rates ease; churn staying well below new wins.',
         },
         {
-            company: 'Refex Industries', rank: 5, stance: 'AVOID', segment: CONTRACT,
+            company: 'Refex Industries', rank: 4, stance: 'AVOID', segment: CONTRACT,
             what: "Once a refrigerant-gas refiller, now a fly-ash and coal logistics firm for 42 power stations (NTPC 28% of revenue) with a new wind-turbine assembly business.",
             view: "**Cheap for reasons that are not about the business.** Ash profit is growing fast and the price needs only about {need:Refex Industries|9}% a year against my ~12%. But unbilled revenue rose from ₹151cr to ₹696cr, ash receivables and unbilled work are 58% of the segment's assets, the promoter pledge rose to 47% for ‘personal use’, an income-tax search is unresolved and ₹509cr of guarantees back the wind arm. In Q2 FY27 standalone revenue was ₹560cr at a 16% margin, but wind revenue fell to ₹201cr from ₹297cr, the wind order book is about ₹1,100cr and management now expects only a 2.5–3% net margin there this year (29 Oct 2026 call); the call said nothing on unbilled revenue or the pledge.",
             watch: 'Unbilled revenue turning into cash; the pledge actually falling; the income-tax search order.',

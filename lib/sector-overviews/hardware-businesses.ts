@@ -167,6 +167,155 @@ const profiles: BusinessProfile[] = [
         watch: ["A return to profit after the June 2026 loss.", "Use of the Tumakuru EMS lines rising above 30–40%.", "Debt and money owed by customers."],
         charts: hardwareCharts['TVS Electronics'],
     },
+    {
+        company: 'Redington',
+        inShort: ["**The biggest technology distributor in India and the Middle East and Africa**: it buys phones, PCs, servers and cloud software from brands such as Apple, Lenovo, Samsung and Microsoft and sells them to about 70,000 resellers and retailers in India, the Middle East, Africa and Turkey.", "**Good:** revenue grew 34% in Q1 FY27 and profit 77%, cloud and data-centre sales are growing over 50%, and return on capital is about 22% (company). **Bad:** the operating margin is only about 2%, PC growth came from 25–50% price rises rather than volumes, Turkey's Arena lost ₹64cr in the quarter, and operating cash flow has been weak.", "**Verdict:** Its profit does not arrive as cash: operating cash was −₹642cr against ₹7,098cr of profit over FY22–FY26, and only ₹231cr against ₹1,284cr in FY26 (18%), as stock and credit to resellers absorbed it. A well-run leader in a price-driven boom; I'd look again once operating cash converts most of its profit (above ₹1,000cr a year) and the PC price boom settles."],
+        tagline: "A leading distributor of phones, PCs, printers, servers, cloud subscriptions and software across India, the Middle East, Africa and Turkey, adding cloud, AI and professional services on top.",
+        revenue: '₹119,162cr (FY26, consolidated)',
+        products: [
+            { name: 'Mobility', text: "Smartphones and accessories, strongest in premium phones; it built about 6,000 dedicated outlets with one premium brand. 35% of Q1 FY27 revenue, up 21%." },
+            { name: 'Endpoint solutions', text: "PCs, laptops and printers: 29% of revenue, up 35% in Q1 FY27, but mostly because component shortages pushed prices up 25–50%; unit growth was flat to single digit. AI PCs are 36% of its Indian commercial PC sales." },
+            { name: 'Technology solutions', text: "Servers, storage and networking for companies and data centres: 17% of revenue, up 50%, with nearly ₹1,000cr of large deals in Q1 (about ₹700cr from Indian data centres)." },
+            { name: 'Software solutions', text: "Resale of cloud (AWS, Microsoft, Google), software and security, plus services such as cloud migration and an AI-agent marketplace: 17% of revenue, up 52%, with cloud up 67%. Services are about 2.5% of total revenue." },
+            { name: 'Arena (Turkey)', text: "A Turkish subsidiary that exited phones and lira-based business but still lost ₹64cr in Q1 FY27 (₹31cr Redington's share); management says it needs structural change and is weighing strategic options." },
+        ],
+        revenueText: "By business, Q1 FY27 revenue of ₹34,966cr was **mobility 35%, endpoint (PCs) 29%, technology solutions 17% and software 17%**. India grew 63% and the Middle East and Africa 15% (Africa up 39%, the UAE and Saudi Arabia flat to down). Excluding Arena, revenue was ₹33,794cr. The top 10 brands supply 75% of revenue; the company does not give an exact country split on the call.",
+        mixes: [
+            { caption: 'Revenue by business, Q1 FY27 (company call)', parts: [{ label: 'Mobility', share: 35 }, { label: 'Endpoint (PCs, printers)', share: 29 }, { label: 'Technology solutions', share: 17 }, { label: 'Software and cloud', share: 17 }], note: 'Shares add to 98% as given by the company.' },
+        ],
+        customers: ["**Resellers, system integrators and retailers**: about 70,000 channel partners (Screener), from regional large-format chains and quick-commerce apps to small shops served through its digital platform.", "**Companies, data-centre operators and governments**, reached through partners, for servers, cloud and software; 'neo-cloud' GPU-cloud operators drove big data-centre deals in Q1.", "**Brands**, which rely on it to hold stock, give credit and deliver across emerging markets; Microsoft moved into its top five this year, replacing Samsung."],
+        difficulty: { level: 'Medium', text: "Distribution needs no factories, but it needs a strong balance sheet to carry stock and give credit, warehouses and logistics across 30-plus countries, and long vendor relationships. The cloud and data-centre work also needs certified technical staff." },
+        moat: "Scale gives it better vendor terms, the best resellers and cheaper credit; it is number one in India and the Middle East and Africa (Omdia) and a Microsoft Frontier Partner. The weakness is a thin margin, reliance on a few brands (top 10 give 75%) and the risk of brands or cloud marketplaces selling direct.",
+        salesDrivers: ["**Brand launches and prices**: new phones lift Q2 and the festive season Q3. PC and phone prices have risen 25–50%, lifting revenue, but management warns consumer demand may weaken after another quarter.", "**Data-centre and AI build-out**: the pipeline is several times the ₹1,000cr of large deals done in Q1, helped by India's tax holiday for data centres; large deals carry lower margins.", "**Cloud and software**: hyperscalers increasingly sell through distributors in India, which provide migration and services too.", "**Middle East conditions**: the West Asia conflict forced air freight and routing via Fujairah, adding about $3m of costs in Q1, only partly recovered.", "**Channel stocking**: partners hold 2–3 months of PC stock, built ahead of price rises, which could unwind."],
+        inputs: "**Products bought from brands for resale.** Goods bought were 95% of sales in FY26, staff 1% and other costs 1%. The other big need is working capital (stock and credit to resellers, less supplier credit); working-capital days improved to 32 in Q1 FY27 from 37 a year earlier.",
+        costEffect: "**Passed on straight away.** A distributor resells at a small mark-up, so brands' price rises flow through to buyers; what matters is the spread and the cost of financing stock. **Rule of thumb:** because goods are 95% of sales, a 10% rise in purchase prices that could not be passed on would cut the margin by about 10 points (2% to about –8%), which is why distributors never carry that risk for long. **What happened:** PC prices rose 25–50% over two to three quarters and revenue jumped, but the operating margin stayed at about 2% in every one of the last five quarters (Screener). EBITDA rose 67% in Q1 FY27 as software and data-centre sales grew and costs rose slower than revenue.",
+        competitors: [{ name: 'Ingram Micro', note: 'Global distributor and its main rival in India and the Middle East.' }, { name: 'TD Synnex', note: 'Another global IT distributor active in its markets.' }, { name: 'Direct sales and cloud marketplaces', note: "Brands and hyperscalers sell direct to large companies; management sees marketplaces as a channel it can also use." }],
+        position: "**Number one technology distributor in India and in the Middle East and Africa** (Omdia) and among the world's top 10 distributors, despite having no presence in the US, Europe or China.",
+        money: "Screener shows **₹1,720cr of net debt**, under a year's operating profit. Working capital absorbed about ₹9,600cr of cash over five years, so operating cash flow has been small: ₹231cr in FY26 against ₹2,348cr of operating profit, and –6% cash conversion over five years. Finance costs rose to ₹89cr in Q1 from ₹72cr in Q4 as stock built up, and management expects that level to continue. Arena's debt is down to $90m. Redington has **no promoter**; foreign investors own about 62%.",
+        watch: ["Whether PC and phone demand holds after the festive season once price rises bite.", "Conversion of the data-centre pipeline and its effect on margins.", "A decision on Arena, and better cash conversion."],
+        charts: hardwareCharts['Redington'],
+    },
+    {
+        company: 'Netweb Technologies',
+        inShort: ["**A Faridabad maker of GPU servers, supercomputers and private-cloud systems** under the Tyrone brand, selling to government research bodies, IndiaAI projects, Indian IT companies and GPU clouds.", "**Good:** revenue rose 4.4 times in Q2 FY27 to ₹1,323cr, H1 profit already beats all of FY26, and orders plus lowest-bidder positions are ₹3,282cr. **Bad:** it earns a 13–15% margin on bought-in chips, five customers give 65–70% of revenue, stock rose to 117 days, promoters sold about 4% in February, and it issued ₹1,200cr of new shares in Q2.", "**Verdict:** The growth is real, but the price needs more than I expect from a hardware maker with lumpy orders."],
+        tagline: "India's leading home-grown maker of high-performance computers: AI (GPU) servers, supercomputers and private-cloud systems, designed and built in Faridabad.",
+        revenue: '₹2,184cr (FY26, standalone)',
+        products: [
+            { name: 'AI systems', text: "GPU-packed servers with liquid cooling and orchestration software for training and running AI models. ₹510.6cr in Q1 FY27: 62.3% of revenue, up 484%." },
+            { name: 'Private cloud and HCI', text: "Ready-built data-centre stacks that let companies run their own cloud. ₹135.3cr in Q1 (16.5%)." },
+            { name: 'Supercomputers (HPC)', text: "Built the PARAM and Kabru machines and 300+ high-performance systems for the National Supercomputing Mission, ISRO, IITs and C-DAC. ₹125.3cr in Q1 (15.3%)." },
+            { name: 'Servers, storage and services', text: "Ordinary data-centre servers, storage and software make up the remaining 6% or so." },
+        ],
+        revenueText: "**AI systems were 62.3% of Q1 FY27 revenue** and 43.4% of FY26 revenue, which rose about 460% that year. Customers are roughly **half government, public-sector and research bodies, half companies**. Almost everything is sold in India: exports were ₹30.5cr in FY26 (1.4%). Usually 30–40% of a year's revenue lands in Q4.",
+        mixes: [
+            { caption: 'Revenue by product, Q1 FY27 (company)', parts: [{ label: 'AI systems', share: 62.3 }, { label: 'Private cloud', share: 16.5 }, { label: 'Supercomputers (HPC)', share: 15.3 }, { label: 'Other', share: 5.9 }] },
+            { caption: 'Revenue by customer type (company, approximate)', parts: [{ label: 'Government, public sector and research', share: 50 }, { label: 'Companies', share: 50 }] },
+        ],
+        customers: ["**Government and research bodies**: the National Supercomputing Mission, ISRO, IITs, C-DAC and IndiaAI projects, about half of revenue.", "**Indian IT companies and GPU clouds**, such as TCS, Infosys and Yotta.", "**Highly concentrated**: the five largest customers give 65–70% of revenue, and three each passed 10% of FY26 revenue."],
+        difficulty: { level: 'High', text: "It designs its own motherboards, chassis and firmware and assembles liquid-cooled GPU racks, which few Indian companies can do; that qualifies it for 'design and make in India' tenders. But the chips themselves are bought from Nvidia, AMD and Intel." },
+        moat: "Local design and a record of 300+ supercomputers give it an edge where government rules favour Indian makers, and it sees chip roadmaps 9–12 months early. In private-sector orders it competes with Dell, HPE and Supermicro, and customers can switch easily.",
+        salesDrivers: ["**IndiaAI and sovereign-AI spending**: the government's ₹10,372cr mission and its GPU tenders; about half of revenue is government, public-sector and research.", "**Order book**: firm orders of ₹2,507cr plus ₹848cr where it is lowest bidder, and a pipeline 'upwards of ₹10,000cr' that converts about 60% over 18–24 months.", "**A few very large orders**: one strategic order of ₹1,600cr, of which about ₹430cr was delivered in Q1. Big orders make revenue lumpy, and 30–40% of a year lands in Q4.", "**Chip supply**: new Nvidia platforms (B300, Vera Rubin) and memory availability decide what it can ship; an order takes 16–20 weeks to deliver.", "**Capacity is not a limit**: current plants can support ₹3,000cr+ of revenue at 65–70% use, so growth needs working capital, not factories."],
+        inputs: "**GPUs, processors, memory and other parts from Nvidia, AMD, Intel, Samsung and similar**, mostly shipped from Taiwan: hardware, licences and goods bought were 79% of sales in FY26. The top three suppliers give 65–70% of purchases, and only about 30% is bought in India. Staff were 4% and other costs 3%.",
+        costEffect: "**Passed on, order by order.** Each bid is priced on current chip and memory costs, so a price rise hits only orders already signed; management held the margin while memory prices rose by repricing new bids, and stocked up ahead of shortages. **Rule of thumb:** a 10% rise in hardware costs not passed on would cut the margin by about 8 points (13% to 5%). **What happened:** there is no Indian price index for GPUs. The filed margin has stayed at 12–15%: 14% in FY24 and FY25 and 13% in FY26, dipping to 12% in the two quarters dominated by the big GPU order and back to 15% in Q1 FY27 on a broader mix.",
+        competitors: [{ name: 'Dell and HPE', note: 'Global server makers with deep company relationships and far bigger scale; strongest in private-sector orders.' }, { name: 'Supermicro', note: 'US maker of GPU servers and a direct rival in AI systems; like Netweb, it builds on Nvidia chips.' }],
+        position: "**One of the few Indian-origin makers that designs its own computers**; management says it ships 'the highest number of large GPU deals' in India, but gives no market-share figure.",
+        money: "Net cash of **₹307cr** at March (Screener); the company puts it at ₹124cr, and says it became about **₹200cr of net debt** in June as stock rose to 110 days. It raised ₹1,200cr of new shares in Q2 FY27 (₹767cr used by September), leaving **₹14cr of net cash** at September with stock at 117 days and receivables at 62 days; routine capex is ₹20–25cr a year. Bank lines are ₹2,420cr and CRISIL rates it A+/Stable. Promoters hold **66.98%**, down from 75.45% in Sep 2023, including a sale of about 4% in February 2026.",
+        watch: ["Stock back under 90 days (117 in Q2) and positive operating cash.", "New large orders from the ₹11,152cr pipeline now that the strategic order is mostly delivered.", "The margin holding at 13–14% as large deals bring lower gross margins."],
+        charts: hardwareCharts['Netweb Technologies'],
+    },
+    {
+        "company": "iValue Infosolutions",
+        "segment": "Selling other brands’ computers — refurbished or distributed",
+        "inShort": [
+            "**A Bengaluru 'value-added distributor' of enterprise technology**: it designs and sells cybersecurity, data-centre, storage and cloud products from over 100 makers (OEMs) through about 800 system integrators to about 2,900 Indian and Asian companies, banks and government bodies.",
+            "**Good:** profit grew from ₹34cr in FY21 to ₹98cr in FY26, about 46% of sales are repeat renewals, and the shares trade at about **11 times earnings**. **Bad:** gross sales grew only 3–12% in the last three quarters, the professional CEO has left, customers take about **336 days of filed revenue to pay** (matched by supplier credit), and only 46% of five years' operating profit turned into cash.",
+            "**Verdict:** The price asks for little growth, but I want H2 FY27 to show the promised 20% and cash to follow profit before buying."
+        ],
+        "tagline": "A Bengaluru IT distributor and solutions designer, founded in 2008 by Sunil Kumar Pillai and Krishna Raj Sharma, that sells security, data-centre and cloud technology through system integrators, listed in September 2025.",
+        "revenue": "₹1,056cr (FY26, consolidated, filed revenue; gross sales are higher)",
+        "products": [
+            {
+                "name": "Cybersecurity",
+                "text": "Firewalls, identity, data security and compliance tools from many vendors, often combined into one solution. **About 44% of Q1 FY27 gross sales**, growing 8%."
+            },
+            {
+                "name": "Data-centre infrastructure",
+                "text": "Servers, networking (Arista is a key vendor) and storage for private AI and GPU data centres; **about 22% of Q1 gross sales**, up about 180%, expected at 18–20% for the year."
+            },
+            {
+                "name": "Information lifecycle, application lifecycle and cloud",
+                "text": "Storage and data management (including Hitachi), developer and cloud tools; information-lifecycle sales fell sharply in Q1 as budgets went to GPUs, while cloud and application tools grew about 47%."
+            }
+        ],
+        "revenueText": "**Q1 FY27 gross sales were ₹641cr**, filed revenue ₹180cr: some software resale is booked net, so filed revenue understates throughput. **About 46% of gross sales is annuity**, renewals in years two to five of multi-year deals. **India gave about 87%** and overseas 13%. In FY25 the top vendor was 16.7% of gross sales, the top five vendors 45.9% and the top 15 about 74% in Q1 FY27; the top five integrators were 25.0%. The open sales pipeline was ₹6,150cr, of which it usually wins 30–35% in a year. Business is heavily skewed to the second half.",
+        "mixes": [
+            {
+                "caption": "Gross sales by line, Q1 FY27 (approximate, company)",
+                "parts": [
+                    {
+                        "label": "Cybersecurity",
+                        "share": 44
+                    },
+                    {
+                        "label": "Data-centre infrastructure",
+                        "share": 22
+                    },
+                    {
+                        "label": "Storage, applications and cloud",
+                        "share": 34
+                    }
+                ]
+            },
+            {
+                "caption": "Gross sales by region, Q1 FY27 (company)",
+                "parts": [
+                    {
+                        "label": "India",
+                        "share": 87
+                    },
+                    {
+                        "label": "Overseas",
+                        "share": 13
+                    }
+                ]
+            }
+        ],
+        "customers": [
+            "**Large Indian enterprises, banks, government, telecom and health groups**, reached through about 800 system integrators who place the orders.",
+            "**Technology makers (OEMs)**: over 100 partners; the top 15 give about three-quarters of sales, so losing one large vendor would hurt."
+        ],
+        "difficulty": {
+            "level": "Medium",
+            "text": "Shipping boxes is easy; designing and supporting multi-vendor security and data-centre solutions, with demo labs and pre-sales engineers, takes skill and vendor trust built over years. But vendors can and do change distributors, and larger rivals have more capital."
+        },
+        "moat": "Technical know-how, a centre of excellence that shows customers combined solutions, and renewals that tend to come back through it give a modest edge over plain distributors. It does not own the products, and vendor consolidation (Palo Alto, Cisco, IBM buying smaller makers) can move business away.",
+        "salesDrivers": [
+            "**Enterprise IT budgets**, especially security spending and private data centres for AI.",
+            "**Large one-off deals**: a single ₹150cr government (GSTN) deal lifted Q2 FY26, a tough base for Q2 FY27.",
+            "**Hardware prices and the rupee**: a weaker rupee hurt Q1 FY26 margins; hardware price rises squeeze fixed customer budgets.",
+            "**Overseas expansion** into South-East Asia and the Middle East, still small."
+        ],
+        "inputs": "**Products bought from technology makers**, about two-thirds of them through overseas vendors (FY25), plus pre-sales and support engineers. Its gross margin is only about 8–10% of gross sales.",
+        "costEffect": "**A distributor's spread: the margin depends on the value it adds and on the rupee, not on raw materials.** Gross margin was 8.1% of gross sales in Q1 FY27 against 6.8% a year earlier, when the rupee fell before quotes were hedged and some low-margin deals were taken. **Rule of thumb:** gross profit was ₹266cr in FY26 at roughly 9–10% of gross sales, so each point of gross margin is worth roughly ₹25–30cr of operating profit, about a fifth of the total.",
+        "competitors": [
+            {
+                "name": "Redington, Ingram Micro, Rashi Peripherals",
+                "note": "Much larger broad-line distributors; compete on scale and credit rather than solution design."
+            },
+            {
+                "name": "Inflow Technologies, Savex, Arrow",
+                "note": "Specialist value-added distributors in security and data-centre products."
+            }
+        ],
+        "position": "**A mid-sized specialist IT distributor in India**, with about 2,900 end customers, 800 integrators and 109 vendors in FY25; much smaller than the broad-line distributors.",
+        "money": "Screener shows **₹69cr of borrowings and ₹153cr of investments** at March 2026, so it is roughly net cash before counting bank balances (not separately available). **Receivables were ₹846cr at March 2025**, balanced by similar supplier credit; **over FY22–FY26 operating cash was ₹230cr against ₹500cr of operating profit (46%)**. Capex is minimal. ICRA rates it A (Stable). The September 2025 IPO was ₹560cr at ₹299 a share; Creador sold its remaining stake in 2026. Promoters hold **32.09%**, with no pledge shown.",
+        "watch": [
+            "H2 FY27 gross sales and PAT growth of 20% or more.",
+            "Stability of the senior team after the CEO and other exits.",
+            "Operating cash covering at least two-thirds of profit."
+        ],
+        charts: hardwareCharts["iValue Infosolutions"],
+    },
 ];
 
 export const hardwareBusinesses = { intro, profiles };

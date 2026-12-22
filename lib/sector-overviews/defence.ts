@@ -10,7 +10,7 @@ const FY = ['FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 const AERO = 'Global aircraft supply chain — qualified parts';
 const ENERGY = 'Energy turbines and fuel cells — aerospace-grade parts sold into power';
 const ELEC = 'Indian defence electronics and systems';
-const MAT = 'Strategic materials, propellants and naval components';
+const MAT = 'Strategic materials, propellants and naval equipment';
 const DEF_EMS = 'Defence electronics built to order (contract makers)';
 
 export const defence: SectorOverview = {
@@ -39,10 +39,11 @@ export const defence: SectorOverview = {
             'Centum Electronics': 24,
             'Vinyas Innovativ': 24,
             'Premier Explosives': 20,
+            'Shree Refrigrations': 20,
         },
     },
     standfirst:
-        "Fourteen Indian defence companies, almost none of which sell a finished missile, radar or ship. They design and build electronics, simulators, drones and subsystems, or make strategic metals and naval steels, mostly for the armed forces, DRDO, ISRO and state-owned companies such as HAL and BEL. Split from the old Aerospace & Defence note on 21 December 2026; the aircraft and turbine parts makers are now in Aerospace. Premier Explosives (missile and rocket propellants) joined from Chemicals the same day.",
+        "Fifteen Indian defence companies, almost none of which sell a finished missile, radar or ship. They design and build electronics, simulators, drones and subsystems, or make strategic metals and naval steels, mostly for the armed forces, DRDO, ISRO and state-owned companies such as HAL and BEL. Split from the old Aerospace & Defence note on 21 December 2026; the aircraft and turbine parts makers are now in Aerospace. Premier Explosives (missile and rocket propellants) joined from Chemicals the same day. Shree Refrigerations (air-conditioning for Navy warships and submarines) joined from Industrials on 22 December 2026.",
     lastUpdated: '2026-09-28',
     asOfQuarter: 'Q1 FY27',
 
@@ -70,6 +71,7 @@ export const defence: SectorOverview = {
                 'Centum Electronics': [14, 12, 11, 13, 11],
                 'Vinyas Innovativ': [null, 10, null, 13, null],
                 'Premier Explosives': [15, 9, 14, 0, 6],
+                'Shree Refrigrations': [null, 12, null, 26, null],
             },
             cellNotes: {
                 "Premier Explosives": "Q4 FY26 was a small operating loss (−₹0.4cr). Reported profit leaned on ₹42.1cr of FY26 other income, mostly a one-off settlement with a supplier.",
@@ -101,6 +103,7 @@ export const defence: SectorOverview = {
                 'Centum Electronics': [39, 23, 27, 26, 11],
                 'Vinyas Innovativ': [null, 41, null, 22, null],
                 'Premier Explosives': [72, -20, -51, 20, -28],
+                'Shree Refrigrations': [null, -2, null, 115, null],
             },
             cellNotes: {
                 "Premier Explosives": "Defence deliveries are lumpy; Q1 FY27 defence revenue fell 35.5% as a flares order and a raw-material approval slipped.",
@@ -132,6 +135,7 @@ export const defence: SectorOverview = {
                 'Centum Electronics': [8, 11, 16, 17, 19],
                 'Vinyas Innovativ': [11, 18, 19, 16, 19],
                 'Premier Explosives': [5, 7, 18, 17, 23],
+                'Shree Refrigrations': [17, 13, 25, 18, 14],
             },
             cellNotes: {
                 "Premier Explosives": "FY26 is lifted by ₹42.1cr of mostly one-off other income; company EBITDA fell from ₹58.0cr to ₹38.8cr.",
@@ -161,6 +165,7 @@ export const defence: SectorOverview = {
                 'Centum Electronics': [320, 244, 252, 272, 227],
                 'Vinyas Innovativ': [217, 173, 193, 216, 232],
                 'Premier Explosives': [193, 365, 336, 90, 150],
+                'Shree Refrigrations': [414, 534, 474, 583, 377],
             },
             cellNotes: {
                 "Premier Explosives": "FY26: inventory 168 days, debtors 50 and payables 68.",
@@ -189,6 +194,7 @@ export const defence: SectorOverview = {
                 'Centum Electronics': [158, 39, 106, -20, 23, 45],
                 'Vinyas Innovativ': [100, 57, -88, 22, -52, -17],
                 'Premier Explosives': [-10, 81, 136, 203, -2, 106],
+                'Shree Refrigrations': [null, -33, -20, -93, 42, -21],
             },
             cellNotes: {
                 "Premier Explosives": "FY25’s 203% came from customer advances; FY26 swung to −₹1cr.",
@@ -218,6 +224,7 @@ export const defence: SectorOverview = {
                 'Centum Electronics': [16.8, 2.2, 9.7, -4.7, -1.2, 2.6],
                 'Vinyas Innovativ': [5.3, 4.9, -18.9, 1.7, -12.2, -5.6],
                 'Premier Explosives': [-8.3, 3.3, 20.4, 25.1, -7.4, 8.2],
+                'Shree Refrigrations': [null, -9.1, -8.0, -33.2, -6.7, -14.1],
             },
             cellNotes: {
                 "Premier Explosives": "FY24–FY25 were helped by customer advances on defence orders.",
@@ -248,6 +255,7 @@ export const defence: SectorOverview = {
                 'Centum Electronics': [1.7, 1.6, 1.0, -0.1, 0.0],
                 'Vinyas Innovativ': [7.4, 3.9, 2.5, 2.2, 1.9],
                 'Premier Explosives': [3.5, 2.9, 0.6, -1.0, -0.7],
+                'Shree Refrigrations': [4.3, 4.2, 1.5, 1.4, -0.6],
             },
             cellNotes: {
                 'AXISCADES Technologies': 'FY26: continuing operations earn little, so modest debt looks large; sale proceeds from its engineering business had not all arrived.',
@@ -277,6 +285,7 @@ export const defence: SectorOverview = {
                 'Centum Electronics': [2.7, 2.0, 3.6, 2.0, 4.1, 3.0],
                 'Vinyas Innovativ': [0.5, 0.2, 9.8, 0.6, 6.0, 3.9],
                 'Premier Explosives': [7.3, 7.1, 8.6, 3.2, 7.2, 6.3],
+                'Shree Refrigrations': [null, 1.2, 1.8, 7.9, 15.8, 8.9],
             },
             cellNotes: {
                 'ideaForge Technology': 'Includes capitalised research spending on new drones.',
@@ -305,6 +314,7 @@ export const defence: SectorOverview = {
                 'Krishna Defence & Allied Industries': [null, 5.3, 7.1, 8.3, 7.2],
                 'Centum Electronics': [3.1, 4.6, 5.6, 6.8, 7.0],
                 'Vinyas Innovativ': [13.9, 18.1, 7.5, 9.9, 7.9],
+                'Shree Refrigrations': [7.5, 4.2, 6.7, 5.5, 7.0],
             },
         },
         {
@@ -806,6 +816,12 @@ export const defence: SectorOverview = {
             what: "Missile propellants, rocket motors, chaff and flares, high explosives and mining explosives for DRDO, the armed forces, ISRO and export buyers; being taken over by Apollo Micro Systems.",
             view: "**Valuable licences, broken execution, a takeover price.** It is the sole domestic supplier of chaff and flares and holds a ₹1,393cr order book, but Q1 revenue fell 28% at a 5.7% margin, FY26 profit rested on one-off supplier discounts, four people died in a 2025 blast and the auditor qualified its internal controls. The price needs about {need:Premier Explosives|34}% a year against my ~20%, and is held near Apollo's ₹698 offer.",
             watch: 'Apollo’s open offer closing in Q3 FY27; quarterly revenue above ₹150cr at 15%+ margin; delivery of the ₹311cr export defence order won on 21 Nov 2026 (about 74% of a year’s sales, due within 12 months) and the export licences it needs.',
+        },
+        {
+            company: 'Shree Refrigrations', rank: 15, stance: 'SCALEUP', segment: MAT,
+            what: "Air-conditioning, ventilation and refrigeration systems for naval warships and submarines, plus spares and service; listed on the SME platform and reporting half-yearly.",
+            view: "**The registration is the moat; the first half is the test.** The only Indian firm cleared by all three naval directorates, about 64% of naval cooling tenders, a ₹270cr order book (company, March, repeated in September) and 40% growth guided. But three shipyards give about 69% of revenue, the cash cycle is about 370 days on its own count (377 on Screener's), spares fell to 7% of sales, and FY26 profit carried a 14% tax rate. At a P/E of about {pe:Shree Refrigrations|67} it needs about {need:Shree Refrigrations|28}% a year against my ~20%, which is {Label:Shree Refrigrations|Stretched}. 1 Nov 2026: the price now reads {label:Shree Refrigrations|fits} after a 19% fall, but it stays wait for the November half-year results, which test the 40% growth guide and the 370-day cash cycle.",
+            watch: 'H1 FY27 results in November; spares back toward 15% of sales; working capital toward 325–330 days.',
         },
     ],
 

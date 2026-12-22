@@ -42,10 +42,11 @@ export const ironSteel: SectorOverview = {
             'Shivalik Bimetal': 20,
             'Welspun Specialty': 25,
             'Ratnaveer Precision': 12,
+            'Godavari Power': 10,
         },
     },
     standfirst:
-        "Seventeen companies that make steel or turn it into something more useful, in five groups. Two make their own steel from iron ore: Shyam Metalics, an east-India maker of steel, ferro alloys, stainless steel and aluminium foil, and Sambhv Steel Tubes, which makes pipes and stainless-steel coil in Chhattisgarh. Three make carbon-steel pipe or sheet: Man Industries makes large pipes for oil, gas and water pipelines and in May bought a pipe plant in Saudi Arabia; Maharashtra Seamless, India's largest seamless-pipe maker, sells oil-well and boiler pipe to ONGC, Oil India and industry; Manaksia coats and paints steel sheet, mostly for export. Six work in stainless steel: Ratnamani, Venus and Scoda make pipes and tubes, Welspun Specialty melts its own stainless and nickel-alloy bar and extrudes tubes, Ratnaveer makes washers, fasteners and tubes, and Aeroflex makes flexible hoses and, since late 2025, cooling equipment for AI data centres. Three sell steel made to a customer's specification: Vardhman Special Steels makes alloy bars for car parts, and Usha Martin and Bharat Wire Ropes make wire rope for cranes, lifts, mines and offshore rigs. Three make engineered steel products: Shivalik Bimetal (bimetal strips and current-sensing shunts for breakers, meters and EV batteries), Technocraft (drum closures, scaffolding and formwork) and Goodluck India (precision tubes, structures, forgings and, since 2025, artillery shells). The steel makers' profit follows the steel price; the others' depends on how much they add on top of the steel, how fast they pass on cost changes and how quickly orders turn into cash. This note draws on each company's last two earnings calls (Ratnamani and Ratnaveer held no Q1 FY27 call, Maharashtra Seamless held none for Q4 FY26, and Bharat Wire Ropes holds no calls), FY26 annual report, latest presentation and rating report, and on ICRA, CRISIL, CARE, India Ratings and government data for the sector. Every chart uses filed results and up to five years of history.",
+        "Eighteen companies that make steel or turn it into something more useful, in five groups. Three make their own steel from iron ore: Godavari Power (pellets, sponge iron and steel from its own mines, moved here from Mining on 22 December 2026), Shyam Metalics, an east-India maker of steel, ferro alloys, stainless steel and aluminium foil, and Sambhv Steel Tubes, which makes pipes and stainless-steel coil in Chhattisgarh. Three make carbon-steel pipe or sheet: Man Industries makes large pipes for oil, gas and water pipelines and in May bought a pipe plant in Saudi Arabia; Maharashtra Seamless, India's largest seamless-pipe maker, sells oil-well and boiler pipe to ONGC, Oil India and industry; Manaksia coats and paints steel sheet, mostly for export. Six work in stainless steel: Ratnamani, Venus and Scoda make pipes and tubes, Welspun Specialty melts its own stainless and nickel-alloy bar and extrudes tubes, Ratnaveer makes washers, fasteners and tubes, and Aeroflex makes flexible hoses and, since late 2025, cooling equipment for AI data centres. Three sell steel made to a customer's specification: Vardhman Special Steels makes alloy bars for car parts, and Usha Martin and Bharat Wire Ropes make wire rope for cranes, lifts, mines and offshore rigs. Three make engineered steel products: Shivalik Bimetal (bimetal strips and current-sensing shunts for breakers, meters and EV batteries), Technocraft (drum closures, scaffolding and formwork) and Goodluck India (precision tubes, structures, forgings and, since 2025, artillery shells). The steel makers' profit follows the steel price; the others' depends on how much they add on top of the steel, how fast they pass on cost changes and how quickly orders turn into cash. This note draws on each company's last two earnings calls (Ratnamani and Ratnaveer held no Q1 FY27 call, Maharashtra Seamless held none for Q4 FY26, and Bharat Wire Ropes holds no calls), FY26 annual report, latest presentation and rating report, and on ICRA, CRISIL, CARE, India Ratings and government data for the sector. Every chart uses filed results and up to five years of history.",
     lastUpdated: '2026-10-12',
     asOfQuarter: 'Q1 FY27',
 
@@ -76,6 +77,7 @@ export const ironSteel: SectorOverview = {
                 'Welspun Specialty': [2, 6, 8, 5, 5],
                 'Ratnaveer Precision': [10, 10, 11, 11, 10],
                 'Bharat Wire Ropes': [21, 23, 23, 21, 20],
+                'Godavari Power': [24, 20, 19, 27, 19],
             },
             cellNotes: {
                 'Ratnamani Metals': 'Q1 FY27’s 17% is held up by the spooling subsidiary (₹120cr of revenue, about ₹64cr of operating profit on the company’s slide); the standalone pipe business earned 11%.',
@@ -119,6 +121,7 @@ export const ironSteel: SectorOverview = {
                 'Welspun Specialty': [24, 43, 16, 10, -4],
                 'Ratnaveer Precision': [30, 24, 5, 23, 19],
                 'Bharat Wire Ropes': [7, 9, -12, -18, -8],
+                'Godavari Power': [-1, 3, -12, 10, 32],
             },
             cellNotes: {
                 'Ratnamani Metals': 'The standalone pipe business fell 30% in Q1 FY27 as carbon-steel capacity was moved between plants; the spooling subsidiary grew from ₹13cr to ₹120cr.',
@@ -159,8 +162,10 @@ export const ironSteel: SectorOverview = {
                 'Welspun Specialty': [-6, 6, 20, 10, 10],
                 'Ratnaveer Precision': [11, 14, 13, 14, 12],
                 'Bharat Wire Ropes': [6, 16, 19, 13, 12],
+                'Godavari Power': [54, 27, 29, 23, 21],
             },
             cellNotes: {
+                'Godavari Power': 'FY22 was a peak year for iron ore and steel prices.',
                 'Maharashtra Seamless': 'Held down by about ₹3,800cr of cash and fund investments, nearly half the company’s market value, which earn treasury returns rather than pipe margins.',
                 'Vardhman Special Steels': 'FY26 includes ₹385cr of new equity from Aichi Steel received in July 2025 and not yet spent.',
                 'Bharat Wire Ropes': 'Screener counts ₹383cr of lender-held preference shares as debt, so capital employed includes them.',
@@ -196,6 +201,7 @@ export const ironSteel: SectorOverview = {
                 'Welspun Specialty': [211, 34, 76, 51, -2],
                 'Ratnaveer Precision': [168, 205, 171, 110, 87],
                 'Bharat Wire Ropes': [104, 132, 150, 164, 188],
+                'Godavari Power': [76, 50, 60, 67, 73],
             },
             cellNotes: {
                 'Welspun Specialty': 'Negative because payables reached 214 days in FY26 (153 days of stock, 59 of receivables), much of it letters of credit; that is why interest stays high with little bank debt.',
@@ -235,6 +241,7 @@ export const ironSteel: SectorOverview = {
                 'Welspun Specialty': [null, 294, 12, 187, 272, 120],
                 'Ratnaveer Precision': [-57, 0, 24, 110, -43, 13],
                 'Bharat Wire Ropes': [39, 60, 52, 55, 75, 58],
+                'Godavari Power': [71, 85, 79, 75, 92, 79],
             },
             cellNotes: {
                 'Welspun Specialty': 'Flattered by a small operating profit and by stretching suppliers (payables 214 days in FY26); FY22 left blank because operating profit was negative.',
@@ -273,6 +280,7 @@ export const ironSteel: SectorOverview = {
                 'Welspun Specialty': [-54.0, 10.5, -0.9, 5.8, 7.6, 2.0],
                 'Ratnaveer Precision': [-6.8, -3.8, -9.1, -4.8, -15.2, -8.8],
                 'Bharat Wire Ropes': [5.6, 12.4, 11.1, 6.9, 4.1, 8.2],
+                'Godavari Power': [13.3, 8.8, 11.4, 6.7, 1.3, 8.3],
             },
             cellNotes: {
                 'Goodluck India': 'Negative four years running while it built the defence plant (about ₹500cr) and new tube lines.',
@@ -310,8 +318,10 @@ export const ironSteel: SectorOverview = {
                 'Welspun Specialty': [null, 13.6, 4.6, -2.5, -2.6],
                 'Ratnaveer Precision': [6.1, 4.3, 2.9, 1.5, 0.6],
                 'Bharat Wire Ropes': [10.5, 4.0, 3.1, 3.8, 3.4],
+                'Godavari Power': [-0.2, -0.6, -0.8, -0.7, -0.9],
             },
             cellNotes: {
+                'Godavari Power': 'Counts treasury investments as cash. The company states net cash of ₹837cr at March 2026 and CRISIL about ₹700cr; borrowings were ₹443cr, so it is net cash, not debt-free.',
                 'Bharat Wire Ropes': 'Overstated: Screener counts ₹383cr of preference shares issued to lenders, which the company books as equity, as debt. Bank debt was ₹74cr at March 2026. The preference shares can convert into equity from year 13 of their 20-year life.',
                 'Goodluck India': 'Excludes ₹219cr of bills discounted with banks at March 2026, shown only as a contingent liability; CRISIL says bank limits were about 84% used.',
                 'Ratnaveer Precision': 'Counts ₹178cr of deposits held as margin money as cash; they are not freely usable. A ₹330cr rights issue in September came after this date.',
@@ -352,6 +362,7 @@ export const ironSteel: SectorOverview = {
                 'Welspun Specialty': [2.5, 1.4, 1.9, 2.2, 6.9, 3.5],
                 'Ratnaveer Precision': [3.0, 3.8, 11.1, 15.5, 10.7, 10.1],
                 'Bharat Wire Ropes': [0.2, 1.7, 2.6, 4.8, 12.5, 4.6],
+                'Godavari Power': [11.4, 7.9, 7.8, 10.0, 20.3, 11.4],
             },
             cellNotes: {
                 'Maharashtra Seamless': 'Of an ₹852cr plan, the ₹350cr upgrade of the Nagothane mill has not started and the Telangana finishing line is late; ICRA calls the spending “delayed”.',
@@ -386,6 +397,7 @@ export const ironSteel: SectorOverview = {
                 'Welspun Specialty': [0.8, 2.0, 3.5, 3.7, 4.4],
                 'Ratnaveer Precision': [10.4, 9.6, 8.0, 4.8, 4.4],
                 'Bharat Wire Ropes': [0.8, 1.2, 1.3, 1.3, 1.1],
+                'Godavari Power': [3.5, 2.8, 2.3, 2.0, 1.6],
             },
             cellNotes: {
                 'Maharashtra Seamless': '100,000 tonnes of its 650,000 tonnes of seamless capacity cannot be used until the Telangana finishing line is installed.',
@@ -971,6 +983,12 @@ export const ironSteel: SectorOverview = {
             what: "Makes stainless-steel washers, fasteners, tubes and finished sheet in Gujarat, and is building a plant for copper-clad laminate, the base sheet of printed circuit boards.",
             view: "**Accounting and dilution I cannot get past: avoid.** In FY26 it capitalised ₹56.8cr of self-made dies and tools as research, about half its operating profit, which the auditor notes as an other matter. Free cash has been negative every year, equity has been raised every year (most recently ₹330cr in September), the promoter's stake fell to 38.7%, receivables nearly trebled, and the managing director is also the finance chief. It cut its FY27 target to ₹1,350cr and is staking about ₹650cr on a laminate plant with no firm orders. The price asks for about {need:Ratnaveer Precision|22}% a year against my ~12%.",
             watch: "Capitalised research falling sharply; operating cash positive for two years; laminate line 1 running with named customer approvals.",
+        },
+        {
+            company: 'Godavari Power', rank: 18, stance: 'CYCLICAL', segment: INTEGRATED,
+            what: "Mines its own iron ore in Chhattisgarh and turns it into pellets, sponge iron, billets and wire, and is building a battery-storage factory and a cold-rolling mill in Maharashtra.",
+            view: "**Low-cost ore and net cash, but a year that started badly.** Its ore costs about ₹3,300 a tonne against about ₹5,500 in the market and it holds ₹837cr of net cash. But Q1's margin was 19% against 24–25% promised, a pellet plant is shut, the steel plant is shelved, CRISIL cut its outlook, and 66% of its FY26 loans went to related parties. The price needs about {need:Godavari Power|13}% a year against my ~10%, which is {Label:Godavari Power|Full}. On 9 Oct 2026 the price moved into the fits band; I keep it at follow, not own, until the mine ramps up and the margin recovers, and while two-thirds of its lending goes to related parties. The only filing in six weeks is the battery factory's environmental clearance.",
+            watch: 'The Ari Dongri ramp-up back to 6 million tonnes a year (tree-felling permission came on 18 Nov 2026, with 3–4 weeks of clearing to follow); Q4 FY27 margin back above 23%; first battery-storage orders.',
         },
     ],
 

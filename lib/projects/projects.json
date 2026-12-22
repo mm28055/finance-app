@@ -4480,7 +4480,7 @@
   {
    "id": "solarworld-energy-so-cell-plant",
    "company": "Solarworld Energy So",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "name": "Solar cell plant",
    "what": "A 1.2 GW cell plant at Pandhurana was an IPO object; on 7 September the board proposed moving the money into a 50:50 venture with Rays Power Infra for a 2.4 GW plant at Mohasa (MP), subject to a shareholder vote",
    "status": "on hold",
@@ -4491,7 +4491,7 @@
   {
    "id": "solarworld-energy-so-bess-line",
    "company": "Solarworld Energy So",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "name": "Battery-pack plant (3.4 GWh)",
    "what": "Automated battery-container line with Kuka robots, built and in trials; about 740 containers a year at full capacity",
    "cost": "About ₹55–60cr",
@@ -4504,7 +4504,7 @@
   {
    "id": "solarworld-energy-so-roorkee-modules",
    "company": "Solarworld Energy So",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "name": "Roorkee solar-module plant (1.5 GW)",
    "what": "TOPCon module line at Roorkee, commissioned July 2025 and approved for government projects (ALMM) in December 2025",
    "status": "ramping",
@@ -6970,7 +6970,7 @@
   {
    "id": "neetu-yoshi-bogie-plant",
    "company": "Neetu Yoshi",
-   "sector": "Forging",
+   "sector": "Industrial - Railway",
    "name": "New bogie plant (parts up to 1,000 kg)",
    "what": "New plant for complete bogies, couplers and other large railway castings up to 1,000 kg, with in-house fabrication",
    "cost": "₹50cr of IPO money",
@@ -6984,7 +6984,7 @@
   {
    "id": "neetu-yoshi-phase-2",
    "company": "Neetu Yoshi",
-   "sector": "Forging",
+   "sector": "Industrial - Railway",
    "name": "Last year's expansion (phase 2)",
    "what": "Expansion added last year worth about ₹50–60cr of sales, now about half used",
    "adds": "₹50–60cr of sales at full use",
@@ -8672,7 +8672,7 @@
   {
    "id": "shree-refrigrations-karad-plant",
    "company": "Shree Refrigrations",
-   "sector": "Industrials",
+   "sector": "Defence",
    "name": "New Karad (Amberwadi) plant",
    "what": "6-acre plant with a 50,000 sq ft shop floor (expandable to 1 lakh), with its own laser cutting, bending and painting; opened 28 June 2026",
    "cost": "about ₹25cr, with a 40–50% capex subsidy",
@@ -8806,7 +8806,7 @@
   {
    "id": "borosil-renewables-600tpd",
    "company": "Borosil Renewables",
-   "sector": "Industrials",
+   "sector": "Solar PV Cells EPC",
    "name": "600 tonnes-a-day solar glass expansion",
    "what": "Two new furnaces at the existing site adding 600 tonnes a day of solar glass to today's 1,000",
    "cost": "₹1,100cr (up ₹150cr in September 2026), fully funded from own money",
@@ -8875,7 +8875,7 @@
   {
    "id": "subros-kharkhoda",
    "company": "Subros",
-   "sector": "Industrials",
+   "sector": "Auto Related",
    "name": "Kharkhoda plant for Maruti",
    "what": "Greenfield air-conditioning plant next to Maruti's new Sonipat/Kharkhoda factory, 4.75 lakh units in phase 1 (9.5 lakh with phase 2)",
    "cost": "₹150cr, on approved long-term loans",
@@ -8889,7 +8889,7 @@
   {
    "id": "subros-e-compressor",
    "company": "Subros",
-   "sector": "Industrials",
+   "sector": "Auto Related",
    "name": "Electric compressor plant in Gujarat",
    "what": "Greenfield compressor plant in Gujarat for Maruti's electric and hybrid cars (3 variants), plus more ICE compressor capacity; starts as CKD assembly, 70% local later",
    "cost": "about ₹175cr",
@@ -9044,7 +9044,7 @@
   {
    "id": "vilas-transcore-copper",
    "company": "Vilas Transcore",
-   "sector": "Industrials",
+   "sector": "Electrical Transformers",
    "name": "Copper conductor plant",
    "what": "Phase 1 plant for paper-insulated copper and aluminium conductors for transformers, 1,500–1,800 tonnes a year; bigger phase planned on new land nearby",
    "cost": "₹25–30cr for phase 1",
@@ -9058,7 +9058,7 @@
   {
    "id": "vilas-transcore-unit3",
    "company": "Vilas Transcore",
-   "sector": "Industrials",
+   "sector": "Electrical Transformers",
    "name": "Unit 3 CRGO lamination plant",
    "what": "Unit 3 tripled lamination capacity from 12,000 to 36,000 tonnes a year, with radiators and nanocrystalline cores added",
    "adds": "FY26 volume up about 64% year on year; Q1 volume 6,550 tonnes",
@@ -9070,7 +9070,7 @@
   {
    "id": "airfloa-rail-techno-14-acre",
    "company": "Airfloa Rail Techno.",
-   "sector": "Industrials",
+   "sector": "Industrial - Railway",
    "name": "14-acre plant",
    "what": "A second, bigger plant on 14 acres to separate metro and main-line coach work: 50,000 sq ft first, then 1 lakh sq ft",
    "cost": "₹30–35cr (₹20–30cr to start)",
@@ -9083,7 +9083,7 @@
   {
    "id": "airfloa-rail-techno-kin",
    "company": "Airfloa Rail Techno.",
-   "sector": "Industrials",
+   "sector": "Industrial - Railway",
    "name": "Purchase of KIN Railway Equipment business",
    "what": "Buying the business of KIN Railway Equipment, with a ₹180cr order book, funded by debt and cash",
    "cost": "₹48cr",
@@ -9606,7 +9606,7 @@
   {
    "id": "aegis-logistics-jnpa",
    "company": "Aegis Logistics",
-   "sector": "Logistics",
+   "sector": "Oil",
    "name": "JNPA terminal expansion",
    "what": "About 318,100 cubic metres of new liquid tanks, 77,236 tonnes of LPG storage and a 35,000-tonne-a-year LPG bottling plant at JNPA, on top of about 102,000 cubic metres today",
    "cost": "about ₹1,675cr",
@@ -9620,7 +9620,7 @@
   {
    "id": "aegis-logistics-pipavav-ammonia",
    "company": "Aegis Logistics",
-   "sector": "Logistics",
+   "sector": "Oil",
    "name": "Pipavav ammonia terminal and LPG jetty",
    "what": "India's first independent ammonia terminal (36,000 tonnes) at Pipavav, commissioned 10 August 2026, plus a new VLGC-ready jetty, rail gantry and pipeline link for LPG",
    "cost": "₹525cr for the ammonia terminal (sold to its Pipavav subsidiary, 10% owned by ITOCHU)",
@@ -9634,7 +9634,7 @@
   {
    "id": "aegis-logistics-mumbai-liquids",
    "company": "Aegis Logistics",
-   "sector": "Logistics",
+   "sector": "Oil",
    "name": "Mumbai liquid storage addition",
    "what": "64,000 cubic metres of new liquid tanks at Mumbai, where 334,000 cubic metres run at high use",
    "cost": "about ₹125cr",
@@ -9647,7 +9647,7 @@
   {
    "id": "aegis-logistics-kandla-crl4",
    "company": "Aegis Logistics",
-   "sector": "Logistics",
+   "sector": "Oil",
    "name": "Kandla CRL-4 liquid terminal",
    "what": "New liquid terminal adding 94,148 cubic metres at Kandla, its largest site (952,000 cubic metres)",
    "status": "building",
@@ -9658,7 +9658,7 @@
   {
    "id": "aegis-logistics-jnpa-lpg-tank",
    "company": "Aegis Logistics",
-   "sector": "Logistics",
+   "sector": "Oil",
    "name": "52,000-tonne LPG tank at JNPA",
    "what": "A refrigerated double-walled steel LPG tank at JNPA to strengthen West Coast gas handling",
    "status": "planned",
@@ -9925,7 +9925,7 @@
   {
    "id": "godavari-power-bess",
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "name": "Battery-storage (BESS) factory",
    "what": "A 20 GWh battery energy storage assembly plant in Maharashtra, using LFP cells from EVE Power",
    "cost": "about ₹1,425cr, half debt (about ₹500cr spent; ₹700–800cr left)",
@@ -9939,7 +9939,7 @@
   {
    "id": "godavari-power-crm",
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "name": "Cold-rolling mill (CRM)",
    "what": "A 0.7 million tonne cold-rolling mill complex, moved from Chhattisgarh to near Sambhaji Nagar, Maharashtra, aimed at car makers",
    "cost": "₹1,100cr (₹550cr debt)",
@@ -9953,7 +9953,7 @@
   {
    "id": "godavari-power-beneficiation",
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "name": "Ari Dongri ore beneficiation plant",
    "what": "A 5.4-million-tonne iron-ore upgrading plant at the Ari Dongri mine, whose permit rose from 2.35 to 6 million tonnes",
    "cost": "about ₹325cr (₹218cr spent by June 2026)",
@@ -9967,7 +9967,7 @@
   {
    "id": "godavari-power-solar",
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "name": "Captive solar to 290 MW",
    "what": "Captive solar from 165 to 290 MW (25 MW commissioned May 2026, 100 MW under construction) plus 45 MW of battery storage; a further 150 MW is on hold",
    "adds": "cheaper power for the mines and pellet plants",
@@ -9979,7 +9979,7 @@
   {
    "id": "godavari-power-steel-plant",
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "name": "1 million tonne integrated steel plant",
    "what": "Board-approved plant for structural steel and wire rods, shelved after delays in water allocation and the final environmental clearance",
    "status": "on hold",
@@ -12076,7 +12076,7 @@
   {
    "id": "time-technoplast-silvassa-ibc",
    "company": "Time Technoplast",
-   "sector": "Plastics",
+   "sector": "Packaging",
    "name": "Silvassa IBC phase 2",
    "what": "Second phase of the fully automated Silvassa plant for IBCs (1,000-litre caged tanks), doubling it from 150,000 to 300,000 a year",
    "expectedStart": "Q4 FY27",
@@ -12088,7 +12088,7 @@
   {
    "id": "time-technoplast-fy27-plants",
    "company": "Time Technoplast",
-   "sector": "Plastics",
+   "sector": "Packaging",
    "name": "FY27 new plants (Sanand, Cuttack, Chiplun, Dammam, recycling)",
    "what": "PE pipe unit at Sanand; packaging and PE pipes at Cuttack; packaging at Chiplun; a packaging plant in Dammam, Saudi Arabia; more captive recycling units in North and South India (India plants run at about 80%)",
    "cost": "part of FY27 capex of about ₹375cr (₹174cr spent in H1; ₹75cr in Q1, ₹47cr of it on IBCs and composites)",
@@ -12100,7 +12100,7 @@
   {
    "id": "time-technoplast-mora-cng",
    "company": "Time Technoplast",
-   "sector": "Plastics",
+   "sector": "Packaging",
    "name": "Mora CNG cascade plant",
    "what": "Fully automated CNG cascade plant at Mora near Vapi with 1,080 cascades a year (Daman's 480 moved in plus 600 new)",
    "expectedStart": "Q4 FY26",
@@ -12113,7 +12113,7 @@
   {
    "id": "time-technoplast-georgia",
    "company": "Time Technoplast",
-   "sector": "Plastics",
+   "sector": "Packaging",
    "name": "Georgia (US) plant expansion",
    "what": "Another IBC line and a drum line at the fifth US plant in Georgia, making it the largest US factory and avoiding tariffs",
    "status": "started",
@@ -13145,7 +13145,7 @@
   {
    "id": "clean-max-env-energ-fy27-capacity",
    "company": "Clean Max Env. Energ",
-   "sector": "Solar PV Cells EPC",
+   "sector": "Utilities",
    "name": "1.5 GW of new power plants in FY27",
    "what": "Solar and wind plants for company buyers (42% for data-centre and AI clients); 2.5 GW contracted and under construction at about ₹4.00 a unit",
    "cost": "About ₹3.5cr per MW of solar and ₹7.8cr per MW of wind; 70–80% project debt",
@@ -13159,7 +13159,7 @@
   {
    "id": "clean-max-env-energ-battery",
    "company": "Clean Max Env. Energ",
-   "sector": "Solar PV Cells EPC",
+   "sector": "Utilities",
    "name": "First battery-storage project",
    "what": "Battery storage added to solar and wind farms for customers connected to state grids: a first project approved in Rajasthan, and a farm with some storage being built, with more contracts in states such as Maharashtra; too small to report separately yet",
    "adds": "Management expects about ₹3.5 a unit or more for storage as a service (about 2 hours of storage)",

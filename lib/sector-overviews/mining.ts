@@ -24,7 +24,6 @@ export const miningMetalsRecycle: SectorOverview = {
         myGrowth: {
             'Gravita India': 17,
             '20 Microns': 8,
-            'Godavari Power': 10,
             'Pondy Oxides & Chem.': 20,
             'Ardee Industries': 12,
             'Ashapura Minechem': 7,
@@ -33,7 +32,7 @@ export const miningMetalsRecycle: SectorOverview = {
         },
     },
     standfirst:
-        "Eight companies that dig up or recycle metals and minerals. Four recycle scrap: Gravita (lead, aluminium, plastic and copper, in India and abroad), Pondy Oxides (lead and copper), Ardee (lead) and CMR Green (aluminium for car-part makers). Four mine or serve mines: Godavari Power mines iron ore and makes pellets and steel; Ashapura mines bauxite in Guinea and bentonite in India; 20 Microns grinds minerals into fillers for paint and plastics; and Caliber removes earth and digs coal for Coal India. This edition was rebuilt from the last two earnings calls of every company (checked against the official transcripts), the FY26 annual reports or IPO prospectus, rating reports from CRISIL and ICRA, and industry data from CRISIL Intelligence, ICRA, SIAM, Fastmarkets, BigMint and Alcircle. The headline: demand is fine, supply is not. A Gulf ban on scrap exports and slow shipping cut the recyclers' volumes in Q1 even as their profit per tonne hit records; a price slump and a planned export cap in Guinea squeezed Ashapura; and Godavari had to buy ore in the market and shut a pellet plant. The annual reports added related-party loans, guarantees and disputed claims that the calls barely mentioned. Every chart uses filed results; three of the companies listed only in 2026.",
+        "Seven companies that dig up or recycle metals and minerals. Four recycle scrap: Gravita (lead, aluminium, plastic and copper, in India and abroad), Pondy Oxides (lead and copper), Ardee (lead) and CMR Green (aluminium for car-part makers). Three mine or serve mines: Ashapura mines bauxite in Guinea and bentonite in India; 20 Microns grinds minerals into fillers for paint and plastics; and Caliber removes earth and digs coal for Coal India. This edition was rebuilt from the last two earnings calls of every company (checked against the official transcripts), the FY26 annual reports or IPO prospectus, rating reports from CRISIL and ICRA, and industry data from CRISIL Intelligence, ICRA, SIAM, Fastmarkets, BigMint and Alcircle. The headline: demand is fine, supply is not. A Gulf ban on scrap exports and slow shipping cut the recyclers' volumes in Q1 even as their profit per tonne hit records; a price slump and a planned export cap in Guinea squeezed Ashapura; and Godavari had to buy ore in the market and shut a pellet plant. The annual reports added related-party loans, guarantees and disputed claims that the calls barely mentioned. Every chart uses filed results; three of the companies listed only in 2026. Godavari Power, which mines iron ore and makes pellets and steel, moved to Iron and Steel on 22 December 2026.",
     lastUpdated: '2026-09-23',
     asOfQuarter: 'Q1 FY27',
 
@@ -49,7 +48,6 @@ export const miningMetalsRecycle: SectorOverview = {
             values: {
                 'Gravita India': [10, 10, 12, 10, 7],
                 '20 Microns': [13, 14, 13, 12, 13],
-                'Godavari Power': [24, 20, 19, 27, 19],
                 'Pondy Oxides & Chem.': [7, 8, 7, 6, 6],
                 'Ardee Industries': [14, null, null, 11, 10],
                 'Ashapura Minechem': [13, 14, 12, 7, 11],
@@ -73,7 +71,6 @@ export const miningMetalsRecycle: SectorOverview = {
             values: {
                 'Gravita India': [15, 12, 2, 13, 42],
                 '20 Microns': [7, -4, 0, 15, -1],
-                'Godavari Power': [-1, 3, -12, 10, 32],
                 'Pondy Oxides & Chem.': [36, 11, 53, 78, 55],
                 'Ardee Industries': [null, null, null, null, 35],
                 'Ashapura Minechem': [90, 58, 11, 255, 19],
@@ -93,7 +90,6 @@ export const miningMetalsRecycle: SectorOverview = {
             values: {
                 'Gravita India': [31, 32, 28, 22, 16],
                 '20 Microns': [19, 19, 22, 19, 17],
-                'Godavari Power': [54, 27, 29, 23, 21],
                 'Pondy Oxides & Chem.': [null, null, 14, 16, 23],
                 'Ardee Industries': [null, null, 16, 29, 49],
                 'Ashapura Minechem': [12, 16, 17, 19, 21],
@@ -101,7 +97,6 @@ export const miningMetalsRecycle: SectorOverview = {
                 'CMR Green Tech': [20, 7, 8, 12, 14],
             },
             cellNotes: {
-                'Godavari Power': 'FY22 was a peak year for iron ore and steel prices.',
                 'Ardee Industries': 'FY26 is inflated by a tiny equity base before the August 2026 IPO; management expects ‘20-plus’ once the new equity is counted.',
                 'Caliber Mining & Log': 'Screener has no FY25–FY26 ratio. The company reports 20.8% for FY25 and 16.6% for FY26.',
             },
@@ -118,7 +113,6 @@ export const miningMetalsRecycle: SectorOverview = {
             values: {
                 'Gravita India': [119, 99, 117, 92, 139],
                 '20 Microns': [94, 87, 104, 126, 126],
-                'Godavari Power': [76, 50, 60, 67, 73],
                 'Pondy Oxides & Chem.': [null, 68, 57, 66, 69],
                 'Ardee Industries': [null, 41, 64, 43, 49],
                 'Ashapura Minechem': [154, 158, 12, 103, -22],
@@ -137,7 +131,6 @@ export const miningMetalsRecycle: SectorOverview = {
             values: {
                 'Gravita India': [5, 97, 15, 86, 38, 48],
                 '20 Microns': [44, 73, 51, 27, 85, 56],
-                'Godavari Power': [71, 85, 79, 75, 92, 79],
                 'Pondy Oxides & Chem.': [null, 99, 92, -76, -21, 4],
                 'Ardee Industries': [null, -61, -89, 12, 20, 0],
                 'Ashapura Minechem': [112, 54, 59, 50, 83, 69],
@@ -157,7 +150,6 @@ export const miningMetalsRecycle: SectorOverview = {
             values: {
                 'Gravita India': [-2.8, 3.3, -1.8, 4.5, -1.1, 0.6],
                 '20 Microns': [1.2, 7.2, 4.4, -4.9, 8.1, 3.2],
-                'Godavari Power': [13.3, 8.8, 11.4, 6.7, 1.3, 8.3],
                 'Pondy Oxides & Chem.': [1.8, -2.2, 1.8, -8.3, -3.2, -3.1],
                 'Ardee Industries': [null, -8.7, -9.8, -2.3, 1.5, -2.9],
                 'Ashapura Minechem': [-2.7, -2.0, -6.9, -7.8, 3.5, -2.1],
@@ -178,7 +170,6 @@ export const miningMetalsRecycle: SectorOverview = {
             values: {
                 'Gravita India': [1.7, 1.5, 1.6, -0.4, 1.2],
                 '20 Microns': [1.3, 0.9, 0.6, 1.1, 0.6],
-                'Godavari Power': [-0.2, -0.6, -0.8, -0.7, -0.9],
                 'Pondy Oxides & Chem.': [4.9, 2.0, 1.0, 0.7, 0.7],
                 'Ardee Industries': [null, 3.5, 5.0, 2.5, 1.1],
                 'Ashapura Minechem': [5.9, 3.8, 3.3, 2.8, 2.0],
@@ -187,7 +178,6 @@ export const miningMetalsRecycle: SectorOverview = {
             },
             cellNotes: {
                 'Caliber Mining & Log': 'FY25 figures were not filed on Screener.',
-                'Godavari Power': 'Counts treasury investments as cash. The company states net cash of ₹837cr at March 2026 and CRISIL about ₹700cr; borrowings were ₹443cr, so it is net cash, not debt-free.',
                 'Gravita India': 'Screener counts ₹736cr of borrowings against cash only. Counting its investments, the company put net debt at about ₹118cr in March and ₹150cr in June 2026.',
             },
         },
@@ -203,7 +193,6 @@ export const miningMetalsRecycle: SectorOverview = {
             values: {
                 'Gravita India': [3.3, 3.9, 3.1, 2.8, 5.1, 3.7],
                 '20 Microns': [4.5, 1.8, 2.6, 8.4, 2.8, 4.1],
-                'Godavari Power': [11.4, 7.9, 7.8, 10.0, 20.3, 11.4],
                 'Pondy Oxides & Chem.': [0.2, 7.5, 2.4, 4.3, 1.7, 3.4],
                 'Ardee Industries': [null, 5.3, 4.4, 3.4, 1.1, 2.9],
                 'Ashapura Minechem': [11.6, 7.3, 12.5, 14.6, 5.3, 9.4],
@@ -223,7 +212,6 @@ export const miningMetalsRecycle: SectorOverview = {
             values: {
                 'Gravita India': [11.6, 10.3, 9.1, 8.9, 4.5],
                 '20 Microns': [3.0, 3.3, 3.7, 3.2, 3.2],
-                'Godavari Power': [3.5, 2.8, 2.3, 2.0, 1.6],
                 'Pondy Oxides & Chem.': [20.8, 10.0, 9.5, 11.8, 11.7],
                 'Ardee Industries': [null, 10.6, 10.3, 11.1, 16.2],
                 'Ashapura Minechem': [2.4, 3.1, 4.6, 2.0, 3.5],
@@ -246,8 +234,6 @@ export const miningMetalsRecycle: SectorOverview = {
                 grades: { cost: { grade: 'B', note: 'Scrap sourced in many countries' }, licence: { grade: 'A', note: 'Recycling plants in India and abroad' }, cust: { grade: 'A', note: 'Many battery, cable and plastic buyers' }, value: { grade: 'B', note: 'Alloys; copper earns ₹55,151 a tonne' }, cash: { grade: 'C', note: 'Five-year cash conversion 48%' } } },
             { company: '20 Microns', trend: 'stable', trendNote: 'Steady margins near 13%; plans ₹100cr of capex including Malaysia.',
                 grades: { cost: { grade: 'B', note: 'Own mines supply about 30% of raw material' }, licence: { grade: 'B', note: 'Mining leases' }, cust: { grade: 'B', note: 'Paint makers 46% of revenue' }, value: { grade: 'B', note: 'Ground and specialty minerals' }, cash: { grade: 'B', note: 'Modest debt; free cash most years' } } },
-            { company: 'Godavari Power', trend: 'stable', trendNote: 'One pellet plant shut; cold-rolling mill cost raised to ₹1,100cr.',
-                grades: { cost: { grade: 'A', note: 'Own iron ore at ₹3,000–3,500 a tonne' }, licence: { grade: 'A', note: 'Captive iron ore mines' }, cust: { grade: 'B', note: 'Steel and pellet buyers' }, value: { grade: 'B', note: 'Pellets, sponge iron, wire' }, cash: { grade: 'A', note: 'Net cash; 79% cash conversion' } } },
             { company: 'Pondy Oxides & Chem.', trend: 'widening', trendNote: 'Lead earning ₹21,595 a tonne; a copper cathode plant starts in December 2026.',
                 grades: { cost: { grade: 'B', note: 'Imported scrap' }, licence: { grade: 'B', note: 'Approved battery-maker supplier' }, cust: { grade: 'B', note: 'Battery makers in India and abroad' }, value: { grade: 'B', note: 'Alloys to order' }, cash: { grade: 'C', note: 'Operating cash negative two years' } } },
             { company: 'Ardee Industries', trend: 'widening', trendNote: 'Capacity raised to 156,950 tonnes; guides about 85,000 tonnes this year.',
@@ -588,37 +574,31 @@ export const miningMetalsRecycle: SectorOverview = {
             watch: 'Quarterly revenue above ₹250cr in H2 FY27; the margin back above 12% as the mines start in December and solar in Q4; Malaysian plant on time; paint makers’ pressure on prices.',
         },
         {
-            company: 'Godavari Power', rank: 3, stance: 'CYCLICAL', segment: MINING,
-            what: "Mines its own iron ore in Chhattisgarh and turns it into pellets, sponge iron, billets and wire, and is building a battery-storage factory and a cold-rolling mill in Maharashtra.",
-            view: "**Low-cost ore and net cash, but a year that started badly.** Its ore costs about ₹3,300 a tonne against about ₹5,500 in the market and it holds ₹837cr of net cash. But Q1's margin was 19% against 24–25% promised, a pellet plant is shut, the steel plant is shelved, CRISIL cut its outlook, and 66% of its FY26 loans went to related parties. The price needs about {need:Godavari Power|13}% a year against my ~10%, which is {Label:Godavari Power|Full}. On 9 Oct 2026 the price moved into the fits band; I keep it at follow, not own, until the mine ramps up and the margin recovers, and while two-thirds of its lending goes to related parties. The only filing in six weeks is the battery factory's environmental clearance.",
-            watch: 'The Ari Dongri ramp-up back to 6 million tonnes a year (tree-felling permission came on 18 Nov 2026, with 3–4 weeks of clearing to follow); Q4 FY27 margin back above 23%; first battery-storage orders.',
-        },
-        {
-            company: 'Ardee Industries', rank: 4, stance: 'SCALEUP', segment: RECYCLE,
+            company: 'Ardee Industries', rank: 3, stance: 'SCALEUP', segment: RECYCLE,
             what: "Recycles used lead-acid batteries at one plant in Andhra Pradesh into refined lead and alloys for battery makers in India and eight other countries; listed in August 2026.",
             view: "**Cheap capacity, weak cash, one big customer.** It added 51% capacity for about ₹15cr and grew Q1 revenue 35%. But its margin fell to 10% and is guided there, one customer took 41% of FY26 sales, operating cash was −₹1cr against ₹136cr of profit over FY23–FY26 (FY26 converted 35%, ₹30cr of ₹85cr), and promoters face two criminal cases. The price needs about {need:Ardee Industries|13}% a year against my ~12%.",
             watch: 'Volume toward 85,000 tonnes; the largest customer’s share; operating cash after the IPO money goes into stock.',
         },
         {
-            company: 'Ashapura Minechem', rank: 5, stance: 'CYCLICAL', segment: MINING,
+            company: 'Ashapura Minechem', rank: 4, stance: 'CYCLICAL', segment: MINING,
             what: "Mines and exports bauxite from Guinea through its own ports (84% of revenue), and mines and processes bentonite, kaolin and other clays in India.",
             view: "**Cheap, but one country and a thinner spread.** FY26 profit rose 44% on volume, but bauxite now earns about $6 a tonne against $10, this year's volume target was in effect cut to 9–11 million tonnes, borrowings reached ₹1,444cr, and contingent claims are ₹465cr with loss-making Guinea subsidiaries. The price needs about {need:Ashapura Minechem|8}% a year against my ~7%.",
             watch: 'Guinea’s export quota and Ashapura’s share; Q3 volume above 3 million tonnes; the contingent claims in the FY27 accounts.',
         },
         {
-            company: 'Pondy Oxides & Chem.', rank: 6, stance: 'SCALEUP', segment: RECYCLE,
+            company: 'Pondy Oxides & Chem.', rank: 5, stance: 'SCALEUP', segment: RECYCLE,
             what: "Recycles imported lead and copper scrap into pure lead, custom lead alloys and copper for battery and wire makers, and is building a 36,000-tonne copper cathode plant in Tamil Nadu.",
             view: "**Profit not arriving as cash.** Operating cash was ₹18cr against ₹297cr of profit over FY23–FY26 (6%), and −₹44cr against ₹132cr of profit in FY26. Lead earned a record ₹21,595 a tonne and copper ₹48,488, and both guides were raised, but lead volume fell about 29% and the FY27 lead target looks out of reach. The price needs about {need:Pondy Oxides & Chem.|16}% a year against my ~20%; I'd look again when operating cash turns positive and covers most of profit, with the cathode plant running.",
             watch: 'Cathode trial production in December 2026; lead volume back above 20,000 tonnes a quarter; positive operating cash in FY27.',
         },
         {
-            company: 'Caliber Mining & Log', rank: 7, stance: 'SCALEUP', segment: MINING,
+            company: 'Caliber Mining & Log', rank: 6, stance: 'SCALEUP', segment: MINING,
             what: "Removes overburden, digs coal and moves it by road and rail for Coal India subsidiaries in Maharashtra and Madhya Pradesh under multi-year contracts; listed in August 2026.",
             view: "**A big order book bought with debt, and a web of related parties.** Orders reached ₹9,124cr and revenue rose 67%, but Q1 profit fell 22%, over 80% of revenue is Coal India, unpledged cash was ₹7cr at March, and it did ₹190cr of FY26 business with a joint venture partly owned by promoter relatives. The price needs about {need:Caliber Mining & Log|14}% a year against my ~15%; I want debt to fall first. 22 Oct 2026: Coal India's subsidiaries will now repay diesel at actual bulk prices, backdated to 20 March, which should restore much of the margin lost to the fuel spike; the call stays wait until debt falls.",
             watch: 'Debt toward ₹750cr by March 2027; margin back to 23%; related-party business against the approved limits.',
         },
         {
-            company: 'CMR Green Tech', rank: 8, stance: 'SCALEUP', segment: RECYCLE,
+            company: 'CMR Green Tech', rank: 7, stance: 'SCALEUP', segment: RECYCLE,
             what: "India's largest aluminium recycler, delivering liquid and solid aluminium alloys to car-part makers from 13 plants, plus billets and other scrap metals; listed in June 2026.",
             view: "**A strong franchise that burns cash.** Volume rose 25% and profit per kg reached ₹12.4, up from ₹6.9 in FY24. But operating cash was −₹410cr in FY26, borrowings reached ₹1,426cr, it has guaranteed ₹594cr of subsidiaries' loans, its CFO resigned on 3 October, the second CFO exit since August 2025, and promoters' 84% must come down. The price needs about {need:CMR Green Tech|14}% a year against my ~15%; I want to see cash.",
             watch: 'Two quarters of positive operating cash; debt-to-equity back toward 0.5; profit per kg holding at the ₹12 now guided.',

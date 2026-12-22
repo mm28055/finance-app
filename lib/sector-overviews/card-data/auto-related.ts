@@ -6378,6 +6378,163 @@ export const autoRelatedCharts: Record<string, ProfileCharts> = {
             "payables5y": 41
         }
     },
+    "Subros": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 73
+                },
+                {
+                    "label": "Power and factory costs",
+                    "share": 5
+                },
+                {
+                    "label": "Staff",
+                    "share": 10
+                },
+                {
+                    "label": "Other costs",
+                    "share": 4
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 8
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Aluminium price",
+            "periods": [
+                "Q1 FY24",
+                "Q2 FY24",
+                "Q3 FY24",
+                "Q4 FY24",
+                "Q1 FY25",
+                "Q2 FY25",
+                "Q3 FY25",
+                "Q4 FY25",
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q3 FY26",
+                "Q4 FY26",
+                "Q1 FY27"
+            ],
+            "margin": [
+                6.8,
+                8.6,
+                8.2,
+                9.3,
+                9.5,
+                9.2,
+                9.3,
+                10.2,
+                9.3,
+                7.7,
+                8.5,
+                8.8,
+                7.8
+            ],
+            "index": [
+                100,
+                98,
+                99,
+                100,
+                109,
+                109,
+                114,
+                117,
+                114,
+                118,
+                125,
+                137,
+                159
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                149.0,
+                168.0,
+                255.0,
+                323.0,
+                325.0
+            ],
+            "ocf": [
+                151.0,
+                141.0,
+                166.0,
+                175.0,
+                105.0
+            ],
+            "fcf": [
+                45.0,
+                31.0,
+                46.0,
+                57.0,
+                -45.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "27.9x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "14.5x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹106cr net cash",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "60%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "9%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                37,
+                56
+            ],
+            "inventoryDays": [
+                70,
+                60
+            ],
+            "payableDays": [
+                107,
+                82
+            ],
+            "cycleDays": [
+                -1,
+                34
+            ],
+            "absorbed5y": -335,
+            "receivables5y": -373,
+            "inventory5y": -169,
+            "payables5y": 153
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
@@ -6681,5 +6838,11 @@ export const autoRelatedValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 251.0,
         "mcapAtWriting": 3170.0,
         "peAtWriting": 15.3
+    },
+    "Subros": {
+        "netDebt": -106,
+        "ttmEbitda": 323.0,
+        "mcapAtWriting": 4791.0,
+        "peAtWriting": 27.9
     },
 };

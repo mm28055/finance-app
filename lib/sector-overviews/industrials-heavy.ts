@@ -30,7 +30,6 @@ export const industrialsHeavy: SectorOverview = {
             'Jash Engineering': 18,
             'DEE Development': 22,
             'Isgec Heavy Engg.': 15,
-            'Shree Refrigrations': 20,
             'JNK': 15,
             'WPIL': 12,
             'John Cockerill': null,
@@ -39,7 +38,7 @@ export const industrialsHeavy: SectorOverview = {
         },
     },
     standfirst:
-        "Nine companies that build heavy equipment to order for steel, power, refinery, water, defence and cold-chain projects: process piping for power plants and gas turbines (DEE), boilers, presses and process equipment (Isgec), fired heaters for refineries (JNK), steel processing lines (John Cockerill), heat exchangers (United Heat Transfer), water-control gates (Jash), engineered pumps and water projects (WPIL), naval air-conditioning (Shree Refrigerations) and cold rooms (ICE Make). **Their revenue follows project awards and execution, so a quarter tells you which orders were shipped, not how the business is doing.** This is one of the groups on the Industrials page. Power is the strongest source of demand, refinery awards are slipping because of the West Asia war, Indian water-scheme money has not been paid, the navy's fleet keeps growing, and fixed-price contracts absorbed this year's steel and freight spike. **None of the nine is a clear buy at today's prices; Jash Engineering, DEE Development and Isgec are worth following.**",
+        "Eight companies that build heavy equipment to order for steel, power, refinery, water, defence and cold-chain projects: process piping for power plants and gas turbines (DEE), boilers, presses and process equipment (Isgec), fired heaters for refineries (JNK), steel processing lines (John Cockerill), heat exchangers (United Heat Transfer), water-control gates (Jash), engineered pumps and water projects (WPIL) and cold rooms (ICE Make). **Their revenue follows project awards and execution, so a quarter tells you which orders were shipped, not how the business is doing.** This is one of the groups on the Industrials page. Power is the strongest source of demand, refinery awards are slipping because of the West Asia war, Indian water-scheme money has not been paid, the navy's fleet keeps growing, and fixed-price contracts absorbed this year's steel and freight spike. **None of the nine is a clear buy at today's prices; Jash Engineering, DEE Development and Isgec are worth following.** Shree Refrigerations, which air-conditions Navy warships, moved to Defence on 22 December 2026.",
     lastUpdated: '2026-09-29',
     asOfQuarter: 'Q1 FY27',
 
@@ -55,7 +54,6 @@ export const industrialsHeavy: SectorOverview = {
             values: {
                 'Jash Engineering': [-3, 13, 11, 24, 5],
                 'DEE Development': [16, 16, 17, 18, 17],
-                'Shree Refrigrations': [null, 12, null, 26, null],
                 'JNK': [3, 9, 13, 14, 9],
                 'WPIL': [13, 19, 21, 15, 15],
                 'John Cockerill': [2, 12, 10, 6, -2],
@@ -75,7 +73,6 @@ export const industrialsHeavy: SectorOverview = {
             values: {
                 'Jash Engineering': [11, 13, -11, -3, 17],
                 'DEE Development': [21, 39, 77, 27, 31],
-                'Shree Refrigrations': [null, -2, null, 115, null],
                 'JNK': [13, 72, 116, 77, 82],
                 'WPIL': [4, -13, 41, -11, 32],
                 'John Cockerill': [-12, 28, 41, 162, 82],
@@ -93,7 +90,6 @@ export const industrialsHeavy: SectorOverview = {
             values: {
                 'Jash Engineering': [17, 23, 25, 25, 18],
                 'DEE Development': [6, 7, 10, 9, 11],
-                'Shree Refrigrations': [17, 13, 25, 18, 14],
                 'JNK': [76, 53, 46, 15, 17],
                 'WPIL': [19, 24, 20, 16, 15],
                 'John Cockerill': [9, 10, 14, -2, 11],
@@ -112,7 +108,6 @@ export const industrialsHeavy: SectorOverview = {
             values: {
                 'Jash Engineering': [170, 255, 270, 229, 251],
                 'DEE Development': [416, 407, 323, 637, 486],
-                'Shree Refrigrations': [414, 534, 474, 583, 377],
                 'JNK': [203, 212, 113, 162, 57],
                 'WPIL': [14, -12, 67, 127, 246],
                 'John Cockerill': [29, -179, -106, -1, -66],
@@ -130,7 +125,6 @@ export const industrialsHeavy: SectorOverview = {
             values: {
                 'Jash Engineering': [30, 53, 59, 43, 55, 49],
                 'DEE Development': [99, 19, 94, -91, 10, 15],
-                'Shree Refrigrations': [null, -33, -20, -93, 42, -21],
                 'JNK': [63, 29, -10, -138, -2, -6],
                 'WPIL': [55, 70, -30, -51, -29, -2],
                 'John Cockerill': [null, null, null, null, null, null],
@@ -153,7 +147,6 @@ export const industrialsHeavy: SectorOverview = {
             values: {
                 'Jash Engineering': [0.3, 4.5, 6.6, 1.4, 2.6, 3.0],
                 'DEE Development': [8.9, -7.6, -3.9, -34.1, -14.9, -12.8],
-                'Shree Refrigrations': [null, -9.1, -8.0, -33.2, -6.7, -14.1],
                 'JNK': [4.7, 3.2, -3.8, -15.3, -1.3, -3.0],
                 'WPIL': [7.6, 9.2, -8.0, -10.5, -8.0, -2.9],
                 'John Cockerill': [13.8, null, null, -19.8, 42.7, 11.6],
@@ -173,7 +166,6 @@ export const industrialsHeavy: SectorOverview = {
             values: {
                 'Jash Engineering': [1.2, 0.8, -0.2, -0.0, 0.1],
                 'DEE Development': [3.9, 4.5, 3.9, 3.6, 3.5],
-                'Shree Refrigrations': [4.3, 4.2, 1.5, 1.4, -0.6],
                 'JNK': [-0.2, -0.0, 0.4, -3.6, -1.2],
                 'WPIL': [0.5, -0.0, -1.4, 0.1, -0.1],
                 'John Cockerill': [-13.2, null, null, null, -9.6],
@@ -192,7 +184,6 @@ export const industrialsHeavy: SectorOverview = {
             values: {
                 'Jash Engineering': [3.5, 4.0, 4.7, 6.1, 5.0, 4.9],
                 'DEE Development': [5.6, 9.9, 17.0, 19.8, 16.6, 15.0],
-                'Shree Refrigrations': [null, 1.2, 1.8, 7.9, 15.8, 8.9],
                 'JNK': [6.8, 1.7, 1.7, 1.7, 1.1, 2.1],
                 'WPIL': [2.1, 2.5, 2.6, 2.2, 3.0, 2.5],
                 'John Cockerill': [0.8, null, null, 2.8, 1.7, 1.7],
@@ -211,7 +202,6 @@ export const industrialsHeavy: SectorOverview = {
             values: {
                 'Jash Engineering': [3.3, 3.5, 4.1, 4.3, 3.5],
                 'DEE Development': [1.3, 1.6, 1.9, 2.0, 1.7],
-                'Shree Refrigrations': [7.5, 4.2, 6.7, 5.5, 7.0],
                 'JNK': [14.8, 19.4, 20.9, 16.4, 17.1],
                 'WPIL': [2.8, 3.4, 3.8, 3.6, 2.8],
                 'John Cockerill': [9.7, null, null, 6.8, 6.3],
@@ -235,8 +225,6 @@ export const industrialsHeavy: SectorOverview = {
                 grades: { qual: { grade: 'A', note: 'Approved by GE, Siemens, Nooter/Eriksen' }, tech: { grade: 'C', note: 'Builds to customer design' }, after: { grade: 'B', note: 'Repeat gas-turbine work' }, pass: { grade: 'C', note: 'Fixed price' }, price: { grade: 'B', note: '16–18% margins' } } },
             { company: 'Isgec Heavy Engg.', trend: 'stable', trendNote: 'Manufacturing holds a 12–13% margin and exports doubled; the Philippine ethanol plant still loses money.',
                 grades: { qual: { grade: 'B', note: 'Boiler, process and sugar-plant approvals; customers in 99 countries' }, tech: { grade: 'B', note: 'Licensed technologies (Hitachi Zosen and others)' }, after: { grade: 'C', note: 'New services division; small O&M base' }, pass: { grade: 'B', note: 'Back-to-back supplier orders plus contingency' }, price: { grade: 'C', note: 'Projects earn about 5%' } } },
-            { company: 'Shree Refrigrations', trend: 'widening', trendNote: 'Fleet growing from 150 toward 230 ships; near-100% retrofit wins.',
-                grades: { qual: { grade: 'A', note: 'Registered with all three naval directorates' }, tech: { grade: 'B', note: 'Indigenised submarine air-conditioning' }, after: { grade: 'B', note: 'Spares fell from 30% to 7% of sales' }, pass: { grade: 'B', note: 'Defence contracts' }, price: { grade: 'B', note: 'About 64% share' } } },
             { company: 'JNK', trend: 'narrowing', trendNote: 'Korean parent’s cooperation agreement lapsed; a licensor cancelled an export order.',
                 grades: { qual: { grade: 'B', note: 'Refinery licensor pre-qualification' }, tech: { grade: 'C', note: 'Parent holds the qualification' }, after: { grade: 'C', note: 'Project-based' }, pass: { grade: 'C', note: 'Fixed price' }, price: { grade: 'C', note: 'Tendered' } } },
             { company: 'WPIL', trend: 'stable', trendNote: 'International arm strong; Indian scheme payments stuck.',
@@ -559,37 +547,31 @@ export const industrialsHeavy: SectorOverview = {
             watch: 'Philippine plant at 90% use with positive operating profit, or sold; standalone guidance raised at the half-year; project margins toward 5–6%.',
         },
         {
-            company: 'Shree Refrigrations', rank: 4, stance: 'SCALEUP', segment: INFRA,
-            what: "Air-conditioning, ventilation and refrigeration systems for naval warships and submarines, plus spares and service; listed on the SME platform and reporting half-yearly.",
-            view: "**The registration is the moat; the first half is the test.** The only Indian firm cleared by all three naval directorates, about 64% of naval cooling tenders, a ₹270cr order book (company, March, repeated in September) and 40% growth guided. But three shipyards give about 69% of revenue, the cash cycle is about 370 days on its own count (377 on Screener's), spares fell to 7% of sales, and FY26 profit carried a 14% tax rate. At a P/E of about {pe:Shree Refrigrations|67} it needs about {need:Shree Refrigrations|28}% a year against my ~20%, which is {Label:Shree Refrigrations|Stretched}. 1 Nov 2026: the price now reads {label:Shree Refrigrations|fits} after a 19% fall, but it stays wait for the November half-year results, which test the 40% growth guide and the 370-day cash cycle.",
-            watch: 'H1 FY27 results in November; spares back toward 15% of sales; working capital toward 325–330 days.',
-        },
-        {
-            company: 'JNK', rank: 5, stance: 'CYCLICAL', segment: CODE,
+            company: 'JNK', rank: 4, stance: 'CYCLICAL', segment: CODE,
             what: "Fired heaters, reformers and cracking furnaces for refineries, petrochemical and fertiliser plants, plus flares and a new process-technology venture; a subsidiary of JNK Global of Korea.",
             view: "**FY27 is visible; FY28 is not.** BPCL Bina and two cracker orders should carry revenue up 20–25%. But the book fell from ₹1,961cr to ₹1,801cr, an ADNOC-linked order was cancelled because the licensor had not approved JNK, guidance was trimmed, operating cash has been negative for three years, and a third of votes went against its Chemdist related-party deals. The price needs about {need:JNK|18}% a year against my ~15%. **4 Nov 2026:** its promoter JNK Global gave it a heater order for a Nigerian project worth ₹300–600cr (a third to two-thirds of a year's sales), over 18 months; it is another related-party order. 8 Nov 2026: the price now fits, but Q2 revenue grew only 3% at a 9% margin against the 20–25% and 12–14% guides, and its big new order is again from its promoter; it stays wait.",
             watch: 'A Dangote or fertiliser reformer award in Q2–Q3; formal renewal of the parent agreement; margin inside 12–14%; the order book at the half-year, after up to ₹100cr of flare orders in September.',
         },
         {
-            company: 'WPIL', rank: 6, stance: 'CYCLICAL', segment: INFRA,
+            company: 'WPIL', rank: 5, stance: 'CYCLICAL', segment: INFRA,
             what: "Engineered pumps and water projects in India, with larger subsidiaries in South Africa, Italy, Australia and Thailand that now earn about 77% of revenue.",
             view: "**A good international business attached to a stuck Indian one.** International revenue nearly doubled in Q1 with a ₹2,891cr international order book (₹5,270cr in all) on better terms. But India's water-scheme money (₹300–350cr) did not come, Indian receivables exceed a year of Indian sales with thin provisions, operating cash has been negative for three years, and about 40% of Q1 profit belonged to minority partners. The price needs about {need:WPIL|16}% a year against my ~12%.",
             watch: 'State water-scheme collections in Q2–Q3; receivables and provisions at the half-year; the Madhya Pradesh debarment.',
         },
         {
-            company: 'John Cockerill', rank: 7, stance: 'AVOID', segment: CODE,
+            company: 'John Cockerill', rank: 6, stance: 'AVOID', segment: CODE,
             what: "Steel-plant process lines (cold rolling, pickling, galvanising, colour coating) and services; the Indian arm of Belgium's John Cockerill, now holding its Chinese, German and Belgian metals businesses.",
             view: "**The valuable technology belongs to the parent.** The group book is about ₹4,600cr, but the group lost 9.1% of revenue at the operating level in the June quarter, one quarter after promising better margins; group equity is negative, service-tax demands of ₹236cr exceed standalone net worth, and the parent keeps Volteron and takes fees. The group is loss-making, so there is no growth estimate.",
             watch: 'Group operating profit turning positive in H2 CY26; a first commercial JVD order; the CESTAT tax appeal.',
         },
         {
-            company: 'ICE Make Refrig.', rank: 8, stance: 'AVOID', segment: INFRA,
+            company: 'ICE Make Refrig.', rank: 7, stance: 'AVOID', segment: INFRA,
             what: "Cold rooms, commercial freezers, insulated panels, transport refrigeration and ammonia plants for India's cold chain.",
             view: "**Buying share, not earning it.** Revenue grew 60% in Q1, but the margin was 1.7% with a loss, margin guidance was cut for the third time, depreciation was changed in the same quarter, and ₹190cr of new shares diluted holders by about 13% two months after management would not comment on a raise. The price needs about {need:ICE Make Refrig.|32}% a year against my ~10%.",
             watch: 'H2 margin after the third price rise; operating cash turning positive; debt falling as ₹40cr of the Galilei money repays loans.',
         },
         {
-            company: 'United Heat Transfer', rank: 9, stance: 'AVOID', segment: CODE,
+            company: 'United Heat Transfer', rank: 8, stance: 'AVOID', segment: CODE,
             what: "Small Nashik maker of shell-and-tube and air-cooled heat exchangers, charge-air coolers and skids for engine and compressor makers and projects; listed on the SME platform.",
             view: "**A certified workshop priced as a data-centre story.** Revenue has grown 1% a year for three years and profit has fallen two years running, while the share price is up about 2.7 times in a year on a ₹10–20 lakh Vertiv trial order. New shares are going to financial investors at about half the market price, and Crisil rates it B with the company not cooperating. On Screener it needs about 29% a year against my ~12%.",
             watch: 'H1 FY27 growth of 30–35% as guided; repeat Vertiv orders; the rating agency receiving information again.',

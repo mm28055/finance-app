@@ -22,7 +22,6 @@ export const plastics: SectorOverview = {
         inputs: plasticsValuationInputs,
         // My base-case earnings growth, % a year over three to five years (section 6).
         myGrowth: {
-            'Time Technoplast': 18,
             'Garware Hi-Tech': 17,
             'Shaily Engg. Plastic': 25,
             'Finolex Inds': 6,
@@ -32,7 +31,7 @@ export const plastics: SectorOverview = {
         },
     },
     standfirst:
-        "Six companies that turn plastic resin into something worth more, in two very different businesses. Three make products to a customer's specification: industrial containers and composite gas cylinders (Time Technoplast), car and building films (Garware) and injector pens for generic weight-loss drugs (Shaily). Three make plastic pipes for farms and homes (Finolex, Prince, Apollo), a business ruled by the price of PVC resin and, this year, by trade policy that swung from zero import duty in April to a minimum import price in July. The specified-product makers earn more and grow faster. DDev Plastiks, which blends resin into insulation compounds for cable makers, joined from Chemicals on 21 December 2026. Every chart uses filed results and five years of history; the text draws on each company's last two calls, its annual report and rating report, and industry work from CRISIL, ICRA and Motilal Oswal.",
+        "Five companies that turn plastic resin into something worth more, in two very different businesses. Two make products to a customer's specification: car and building films (Garware) and injector pens for generic weight-loss drugs (Shaily). Three make plastic pipes for farms and homes (Finolex, Prince, Apollo), a business ruled by the price of PVC resin and, this year, by trade policy that swung from zero import duty in April to a minimum import price in July. The specified-product makers earn more and grow faster. DDev Plastiks, which blends resin into insulation compounds for cable makers, joined from Chemicals on 21 December 2026. Every chart uses filed results and five years of history; the text draws on each company's last two calls, its annual report and rating report, and industry work from CRISIL, ICRA and Motilal Oswal. Time Technoplast, which makes industrial drums and containers, moved to Packaging on 22 December 2026.",
     lastUpdated: '2026-09-23',
     asOfQuarter: 'Q1 FY27',
 
@@ -46,7 +45,6 @@ export const plastics: SectorOverview = {
             source: 'Filed quarterly results (Screener): Prince and Apollo standalone, the others consolidated. Operating profit ÷ sales.',
             note: 'The pipe makers’ margins swing with PVC prices: Finolex’s 25% in Q4 FY26 came from the March resin price spike, and Apollo’s fell to 3% when prices crashed in April.',
             values: {
-                'Time Technoplast': [14, 15, 15, 14, 13],
                 'Garware Hi-Tech': [22, 21, 15, 23, 27],
                 'Shaily Engg. Plastic': [28, 31, 26, 28, 30],
                 'Finolex Inds': [9, 15, 14, 25, 12],
@@ -70,7 +68,6 @@ export const plastics: SectorOverview = {
             source: 'Filed quarterly revenue, each quarter against the same quarter a year earlier.',
             note: 'Finolex’s volumes fell 27% in Q1 as dealers destocked after the PVC price crash; its revenue fell less because its prices were about 15% higher than a year earlier.',
             values: {
-                'Time Technoplast': [10, 10, 13, 14, 25],
                 'Garware Hi-Tech': [4, -8, -2, 9, 28],
                 'Shaily Engg. Plastic': [38, 34, 26, 9, 14],
                 'Finolex Inds': [-9, 4, -10, 12, -15],
@@ -93,7 +90,6 @@ export const plastics: SectorOverview = {
             source: 'Filed annual ratios (Screener): return on capital employed.',
             note: 'Shaily’s return has risen from 11% to 29% as healthcare grew. The pipe makers earned well in FY22 and poorly since.',
             values: {
-                'Time Technoplast': [12, 13, 16, 17, 17],
                 'Garware Hi-Tech': [13, 12, 14, 21, 18],
                 'Shaily Engg. Plastic': [null, 11, 14, 20, 29],
                 'Finolex Inds': [27, 7, 11, 9, 12],
@@ -116,7 +112,6 @@ export const plastics: SectorOverview = {
             source: 'Filed annual ratios (Screener): debtor days + inventory days − payable days.',
             note: 'Time Technoplast carries long cycles because it sells to industry and government on credit; it targets about 90 days.',
             values: {
-                'Time Technoplast': [161, 150, 141, 143, 161],
                 'Garware Hi-Tech': [79, 60, 67, 68, 89],
                 'Shaily Engg. Plastic': [92, 74, 81, 114, 135],
                 'Finolex Inds': [98, 71, 98, 80, 134],
@@ -137,7 +132,6 @@ export const plastics: SectorOverview = {
             source: 'Filed annual cash-flow statements and profit and loss (Screener): cash from operating activities ÷ operating profit. The last column uses all five years.',
             note: 'Operating cash is after tax, so 70–80% is healthy. Most here are close to that; Time Technoplast is lowest at 50% because its working capital keeps rising.',
             values: {
-                'Time Technoplast': [58, 64, 59, 55, 26, 50],
                 'Garware Hi-Tech': [72, 96, 61, 75, 63, 72],
                 'Shaily Engg. Plastic': [67, 97, 78, 62, 81, 76],
                 'Finolex Inds': [61, 105, 60, 80, 28, 61],
@@ -159,7 +153,6 @@ export const plastics: SectorOverview = {
             source: 'Filed cash-flow statements (Screener): operating cash minus spending on fixed assets, as a share of sales. The last column uses all five years.',
             note: 'Garware and Finolex produce the most free cash; Shaily and Apollo have spent heavily on new capacity.',
             values: {
-                'Time Technoplast': [2.8, 3.4, 4.5, 4.3, -2.2, 2.3],
                 'Garware Hi-Tech': [3.5, 10.3, 9.2, 12.8, 5.4, 8.5],
                 'Shaily Engg. Plastic': [-11.6, -3.6, -0.5, 4.8, 4.0, -0.4],
                 'Finolex Inds': [11.6, 3.2, 6.2, 6.4, 3.1, 6.2],
@@ -179,7 +172,6 @@ export const plastics: SectorOverview = {
             source: 'Filed balance sheets and profit and loss (Screener): borrowings (including leases) minus cash, ÷ operating profit. Investments are counted as cash for Garware, Finolex and Prince.',
             note: 'Below zero means more cash than debt. Finolex’s large figure includes investments such as stakes in other companies, not just cash.',
             values: {
-                'Time Technoplast': [1.6, 1.4, 1.0, 0.7, 0.2],
                 'Garware Hi-Tech': [-0.8, -1.4, -1.7, -1.7, -2.0],
                 'Shaily Engg. Plastic': [1.6, 1.8, 1.6, 0.9, 0.5],
                 'Finolex Inds': [-2.5, -11.8, -7.2, -10.1, -6.7],
@@ -198,7 +190,6 @@ export const plastics: SectorOverview = {
             source: 'Filed cash-flow statements (Screener): spending on fixed assets as a share of sales. The last column uses all five years.',
             note: 'Shaily spends the most, on pen-injector lines. Finolex spends the least.',
             values: {
-                'Time Technoplast': [5.2, 5.2, 3.6, 3.6, 6.1, 4.7],
                 'Garware Hi-Tech': [9.7, 4.9, 1.0, 2.8, 7.6, 5.0],
                 'Shaily Engg. Plastic': [21.3, 18.5, 14.8, 9.1, 18.8, 16.3],
                 'Finolex Inds': [1.8, 3.8, 2.0, 2.8, 1.6, 2.4],
@@ -217,7 +208,6 @@ export const plastics: SectorOverview = {
             source: 'Filed accounts (Screener): sales ÷ net fixed assets at year end.',
             note: 'Film and medical-device plants are capital-heavy; pipe plants turn over faster.',
             values: {
-                'Time Technoplast': [2.8, 3.1, 3.6, 4.0, 4.3],
                 'Garware Hi-Tech': [1.0, 1.0, 1.2, 1.5, 1.3],
                 'Shaily Engg. Plastic': [1.7, 1.7, 1.4, 1.6, 1.6],
                 'Finolex Inds': [4.7, 4.2, 4.1, 4.1, 4.0],
@@ -236,8 +226,6 @@ export const plastics: SectorOverview = {
             { key: 'cash', label: 'Balance sheet', description: 'Debt, cash and investments.' },
         ],
         rows: [
-            { company: 'Time Technoplast', trend: 'widening', trendNote: 'Composite products ₹430cr in H1 FY27, heading for ₹800–900cr this year; guides EBITDA growth above 20% and profit above 25% a year for three years.',
-                grades: { spec: { grade: 'B', note: 'Approved by chemical and gas companies' }, brand: { grade: 'B', note: 'Leader in industrial packaging in many countries' }, tech: { grade: 'A', note: 'Type-4 composite cylinders' }, cost: { grade: 'A', note: 'Resin passed on monthly' }, cash: { grade: 'B', note: 'Net debt cut to near zero' } } },
             { company: 'Garware Hi-Tech', trend: 'widening', trendNote: 'Record margin; paint-protection and architectural films growing; TPU line due Q3.',
                 grades: { spec: { grade: 'B', note: 'Installer network' }, brand: { grade: 'A', note: 'Garware studios in India and abroad' }, tech: { grade: 'A', note: 'Dyed and specialty polyester films' }, cost: { grade: 'B', note: 'Makes its own base film' }, cash: { grade: 'A', note: 'No borrowings' } } },
             { company: 'Shaily Engg. Plastic', trend: 'widening', trendNote: 'Record Q2 FY27: healthcare +78% and 55% of revenue; second new pen line still in qualification.',
@@ -551,43 +539,37 @@ export const plastics: SectorOverview = {
 
     verdicts: [
         {
-            company: 'Time Technoplast', rank: 1, stance: 'COMPOUNDER', segment: ENGINEERED,
-            what: "Makes industrial plastic packaging (drums, jerry cans, 1,000-litre bulk containers) in India and ten other countries, plus composite LPG and CNG cylinders, PE pipes and batteries.",
-            view: "**Steady compounding at a price that fits.** Profit rose from ₹316cr to ₹477cr in two years, resin is passed on monthly, composites grew 29% in Q1 and brought ₹430cr in H1, and on 6 Nov 2026 management lifted its guide to more than 25% profit growth a year for three years after a record Q2 (profit +27%). It dropped the Ebullient purchase. But first-half volume grew 13% against a 15% target, five-year cash conversion is 50%, and half the group is audited by other firms. The price asks for about {need:Time Technoplast|12}% a year against my ~18% estimate. A tailwind arrived on 12 Dec 2026: new household LPG connections may now be given only with 10 kg composite cylinders, which it supplies to the oil companies; the size of the orders is not yet known.",
-            watch: 'Working capital toward 100 days by March 2027; composites reaching ₹800–900cr this year, and orders from the oil companies under the new composite-only LPG connection rule; what happens to the ₹220cr of share-sale money left after Ebullient was dropped; the ₹134cr of non-core asset sales.',
-        },
-        {
-            company: 'Garware Hi-Tech', rank: 2, stance: 'PRICED', segment: ENGINEERED,
+            company: 'Garware Hi-Tech', rank: 1, stance: 'PRICED', segment: ENGINEERED,
             what: "Makes specialty polyester films from its own chips: heat-blocking window film for cars and buildings, paint-protection film for cars and industrial films, about three-quarters exported.",
             view: "**The best business in the group, priced for a little more than I expect.** Its filed margin rose from 17% in FY24 to a record 27% in Q1 FY27, it holds about ₹850cr of cash, and the US tariff has fallen from 50% to 10%. But the US is about 45% of revenue, promoter pay takes about 12% of profit, and CARE dates its new line a year later than the company. Q2 FY27 (call of 22 October) was another record: revenue ₹696cr (+22%), operating profit +42% at 24% filed (27.2% by its own measure, which includes other income), cash ₹933cr, and the FY27 margin guide raised by 2 points to 27% ±2 with revenue still above ₹2,500cr. The tariff refund is smaller than it said (₹11cr booked so far, about ₹16cr more in Q3), and the 50-studio home business target moved to December 2027. The price needs about {need:Garware Hi-Tech|22}% a year against my ~17% estimate. **9 Dec 2026:** the founder, Dr. S. B. Garware (born 1934), stepped down as Chairman & MD on 1 December and his daughter Monika Garware took over, settling who leads the company after him.",
             watch: 'The TPU line in Q3 FY27, as reaffirmed; the margin within the raised 27% ±2 guide; the sun-control line in H1 FY28; new capex the board may approve.',
         },
         {
-            company: 'Shaily Engg. Plastic', rank: 3, stance: 'PRICED', segment: ENGINEERED,
+            company: 'Shaily Engg. Plastic', rank: 2, stance: 'PRICED', segment: ENGINEERED,
             what: "Makes precision plastic parts and, now mainly, pen injectors for generic semaglutide and insulin, plus home-furnishing parts for a large global retailer.",
             view: "**A real medical-device pivot with warning lights.** Healthcare went from 17% to 51% of revenue in two years and lifted the margin to about 30%, and Shaily pens are in most early semaglutide filings in Canada. But a promoter-group member sold 2.27% in June, Dr Reddy's paused semaglutide supply in July, and new lines keep running late. The price needs about {need:Shaily Engg. Plastic|29}% a year against my ~25% estimate. Q2 FY27 (call of 30 Oct 2026) was a record: revenue ₹320cr (+24%), healthcare +78% to 55% of sales and 10.4 million devices, with the consumer business steady at a lower level; but the second new pen line was only starting qualification, and the first innovator contract is now hoped for by the end of 2027.",
             watch: 'The second new pen line passing qualification and pens above 36 million; Dr Reddy’s restart; one or two original drug makers signed by the end of 2027; margins as pen prices fall.',
         },
         {
-            company: 'Prince Pipes', rank: 4, stance: 'TURNAROUND', segment: PIPES,
+            company: 'Prince Pipes', rank: 3, stance: 'TURNAROUND', segment: PIPES,
             what: "Makes PVC, CPVC, PPR and polypropylene pipes and fittings for plumbing, drainage and farms across India, plus a small bathware business (Aquel).",
             view: "**A recovery that is real but young.** The margin has held at 13% for two quarters, this time without stock gains, and working capital fell from 98 to 45 days in FY26, releasing ₹526cr of operating cash. But Q1 volume fell 7%, stock rose to 100 days, bathware still loses ₹5cr a quarter and CRISIL keeps a Negative outlook. The price needs about {need:Prince Pipes|17}% a year against my ~15% estimate, a borderline gap. By 28 September the price had fallen about 3% and the price check reads {label:Prince Pipes|fits}; the call stays wait until volume grows again and stock comes back to 65–75 days. **13 Dec 2026:** the price check again reads {label:Prince Pipes|fits}, but no filing since the note shows volume growing or stock falling, so it stays wait.",
             watch: 'Volume against the 12–15% guide; stock back to 65–75 days; bathware at break-even in the December quarter.',
         },
         {
-            company: 'Finolex Inds', rank: 5, stance: 'CYCLICAL', segment: PIPES,
+            company: 'Finolex Inds', rank: 4, stance: 'CYCLICAL', segment: PIPES,
             what: "Makes its own PVC resin at Ratnagiri and turns it into pipes and fittings, mainly for farms, and holds large cash and a stake in Finolex Cables.",
             view: "**A strong brand losing share, on a pile of cash it will not use.** Volume fell 4% in FY26 and 27% in Q1, and its share of the big makers' volume has fallen from about 27% to 22%. It holds ₹2,636cr of net cash plus a ₹1,723cr Finolex Cables stake, with no decision on using it, and no longer reports its resin profit separately. The price needs about {need:Finolex Inds|10}% a year against my ~6% estimate.",
             watch: 'Volume growth now the price floor is in place; a decision on the cash; PVC prices when the floor lapses around January.',
         },
         {
-            company: 'Apollo Pipes', rank: 6, stance: 'AVOID', segment: PIPES,
+            company: 'Apollo Pipes', rank: 5, stance: 'AVOID', segment: PIPES,
             what: "Makes PVC, CPVC and HDPE pipes, fittings, water tanks and window profiles, mainly in North India, owns 61.94% of Kisan Mouldings, and now plans to enter tiles.",
             view: "**Promises ahead of delivery.** It promised more than ₹400cr of Q1 revenue in May and reported ₹295cr at a 1% margin, then approved ₹300cr for tiles and up to ₹189cr of new warrants. Group backing lifted its CRISIL rating to AA- and a promoter-group company has bought shares, but net cash has turned to ₹59cr of net debt at June (company). Avoid: no growth estimate until it earns again.",
             watch: 'Double-digit revenue growth in Q2, as promised; margin back toward 7–8%; Kisan and the tiles plan.',
         },
         {
-            company: 'DDev Plastiks', rank: 7, stance: 'COMPOUNDER', segment: ENGINEERED,
+            company: 'DDev Plastiks', rank: 6, stance: 'COMPOUNDER', segment: ENGINEERED,
             what: "India's leading maker of polymer compounds for wire and cable insulation (XLPE, halogen-free flame-retardant and PVC), with about a third of the market, six plants and exports to 55+ countries; it is starting a battery-storage assembly business.",
             view: "**A high-return leader at a price that asks for little.** It earned 31% on capital in FY26 on sales of about ten times its fixed assets, prices at a fixed spread per kilo, and its new Bhiwadi plant should add about ₹500cr of sales for about ₹80cr. But first-half volume rose only 1–2% against a 15% target (Q2 revenue +44% was resin prices passed on), the ₹19.6 a kilo Q1 profit included a temporary export premium and Q2 fell to about ₹17, debtors rose to about ₹650cr by September, only 47% of operating profit has become cash over five years, and the battery-storage venture slipped with a lower margin guide. The price needs about {need:DDev Plastiks|8}% a year against my ~11%.",
             watch: 'Second-half volume near 60,000t a quarter (about 1,29,000t needed for the 2,31,000t year); debtors and stock coming down from about ₹650cr and ₹400cr; Bhiwadi at about 50% by March 2027; battery storage kept small until it earns more than its guided 6–8%.',

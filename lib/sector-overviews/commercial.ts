@@ -9,7 +9,7 @@ const FY = ['FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 // Segment labels. The metric grid, the moat table and the company cards are grouped by these.
 const PEOPLE = 'Staffing and facility services';
 const SPACE = 'Office space — coworking, managed offices and an office park';
-const SPECIAL = 'Specialist services — distribution, cash logistics, e-auctions, crane hire';
+const SPECIAL = 'Specialist services — cash logistics, e-auctions, crane hire';
 
 export const commercialServices: SectorOverview = {
     sector: 'Commercial Services',
@@ -26,7 +26,6 @@ export const commercialServices: SectorOverview = {
             'Quess Corp': 10,
             'CMS Info Systems': 6,
             'MSTC': 10,
-            'Redington': 10,
             'TeamLease Services': 6,
             'Nirlon': 5,
             'Sanghvi Movers': 15,
@@ -40,7 +39,7 @@ export const commercialServices: SectorOverview = {
         },
     },
     standfirst:
-        "Fourteen companies that sell services to other businesses. Four supply people: Quess and TeamLease (staffing), Updater and Krystal (facility management). Six provide office space: WeWork India, Smartworks, Indiqube, Awfis and EFC (coworking and managed offices) and Nirlon (an office park in Mumbai). Four offer specialist services: Redington (IT and phone distribution), CMS (ATM and cash logistics), MSTC (government e-auctions) and Sanghvi Movers (crane hire). This edition was rebuilt from both earnings calls, the FY26 annual reports and rating reports for every company, and industry data from JLL, Cushman & Wakefield, Colliers, ICRA, Crisil, IDC and MNRE. The headline: demand is strong (flexible offices took a record share of office leasing in 2026, wind installations hit a record), but the annual reports turned up tax and PF claims, related-party payments and auditor findings that the calls barely mentioned, and three coworking companies' headline profits are their own adjusted figures. Margins mean very different things across these models, so read each against its own kind. Every chart uses filed results.",
+        "Thirteen companies that sell services to other businesses. Four supply people: Quess and TeamLease (staffing), Updater and Krystal (facility management). Six provide office space: WeWork India, Smartworks, Indiqube, Awfis and EFC (coworking and managed offices) and Nirlon (an office park in Mumbai). Three offer specialist services: CMS (ATM and cash logistics), MSTC (government e-auctions) and Sanghvi Movers (crane hire). This edition was rebuilt from both earnings calls, the FY26 annual reports and rating reports for every company, and industry data from JLL, Cushman & Wakefield, Colliers, ICRA, Crisil, IDC and MNRE. The headline: demand is strong (flexible offices took a record share of office leasing in 2026, wind installations hit a record), but the annual reports turned up tax and PF claims, related-party payments and auditor findings that the calls barely mentioned, and three coworking companies' headline profits are their own adjusted figures. Margins mean very different things across these models, so read each against its own kind. Every chart uses filed results. Redington, which distributes computers, phones and software, moved to Hardware on 22 December 2026.",
     lastUpdated: '2026-09-23',
     asOfQuarter: 'Q1 FY27',
 
@@ -57,7 +56,6 @@ export const commercialServices: SectorOverview = {
                 'Quess Corp': [2, 2, 2, 2, 2],
                 'CMS Info Systems': [25, 22, 23, 25, 27],
                 'MSTC': [57, 59, 57, 64, 62],
-                'Redington': [2, 2, 2, 2, 2],
                 'TeamLease Services': [1, 1, 1, 2, 1],
                 'Nirlon': [79, 78, 78, 77, 77],
                 'Sanghvi Movers': [37, 39, 36, 38, 33],
@@ -89,7 +87,6 @@ export const commercialServices: SectorOverview = {
                 'Quess Corp': [2, 3, -2, 6, 15],
                 'CMS Info Systems': [5, -3, 6, 2, 1],
                 'MSTC': [12, 18, 9, 34, 22],
-                'Redington': [22, 17, 16, 26, 35],
                 'TeamLease Services': [12, 8, 2, 2, 5],
                 'Nirlon': [4, 3, 6, 8, 3],
                 'Sanghvi Movers': [81, 35, 13, 31, 39],
@@ -103,7 +100,6 @@ export const commercialServices: SectorOverview = {
             },
             cellNotes: {
                 'Quess Corp': 'Q1 FY27 includes a one-off ₹176cr labour-code billing that carries no profit; underlying growth was about 10%.',
-                'Redington': 'Much of the FY27 growth is price: PC prices rose 25–50% over two to three quarters while unit volumes grew in single digits.',
                 'Krystal Integrated Services': 'Q4 FY26 fell after it chose not to re-bid about ₹180cr of low-margin government work.',
             },
         },
@@ -120,7 +116,6 @@ export const commercialServices: SectorOverview = {
                 'Quess Corp': [13, 9, 5, 12, 24],
                 'CMS Info Systems': [28, 30, 27, 24, 18],
                 'MSTC': [31, 38, 32, 29, 30],
-                'Redington': [28, 25, 19, 19, 18],
                 'TeamLease Services': [16, 14, 13, 13, 15],
                 'Nirlon': [14, 22, 28, 30, 31],
                 'Sanghvi Movers': [null, 15, null, null, 16],
@@ -152,7 +147,6 @@ export const commercialServices: SectorOverview = {
                 'Quess Corp': [62, 57, 74, 37, 38],
                 'CMS Info Systems': [-318, -374, -401, -291, -296],
                 'MSTC': [null, null, null, null, null],
-                'Redington': [15, 36, 34, 36, 34],
                 'TeamLease Services': [21, 18, 18, 16, 17],
                 'Nirlon': [3, 2, 2, 2, 2],
                 'Sanghvi Movers': [86, 79, null, 110, 92],
@@ -182,7 +176,6 @@ export const commercialServices: SectorOverview = {
                 'Quess Corp': [89, 79, 223, 118, 71, 103],
                 'CMS Info Systems': [64, 76, 73, 77, 65, 72],
                 'MSTC': [null, 437, -345, 146, -13, 141],
-                'Redington': [54, -147, 54, 14, 10, -6],
                 'TeamLease Services': [-4, 103, 90, 75, 192, 93],
                 'Nirlon': [114, 82, 89, 95, 92, 93],
                 'Sanghvi Movers': [94, 100, null, 49, 70, 74],
@@ -211,7 +204,6 @@ export const commercialServices: SectorOverview = {
                 'Quess Corp': [3.4, 2.1, 3.1, 2.5, 1.4, 2.5],
                 'CMS Info Systems': [-1.7, 11.2, 14.7, 13.6, -0.8, 7.8],
                 'MSTC': [11.0, 112.3, -123.7, 75.6, -13.5, 27.0],
-                'Redington': [1.4, -4.3, 1.1, 0.1, 0.0, -0.3],
                 'TeamLease Services': [-0.3, 1.3, 1.0, 0.7, 2.3, 1.1],
                 'Nirlon': [46.6, 51.0, 61.4, 68.1, 64.7, 59.6],
                 'Sanghvi Movers': [21.5, 5.5, null, -9.6, -12.1, -4.1],
@@ -238,7 +230,6 @@ export const commercialServices: SectorOverview = {
                 'Quess Corp': [0.5, 0.7, 0.8, -0.5, -0.4],
                 'CMS Info Systems': [-0.7, -0.8, -1.3, -1.5, -0.9],
                 'MSTC': [null, -7.6, -11.1, -6.9, -5.4],
-                'Redington': [-1.5, 0.6, 0.7, 0.7, 0.7],
                 'TeamLease Services': [-2.0, -2.8, -1.8, -1.0, -2.5],
                 'Nirlon': [3.6, 2.4, 2.3, 1.9, 1.6],
                 'Sanghvi Movers': [1.1, 0.6, null, 1.2, 1.4],
@@ -267,7 +258,6 @@ export const commercialServices: SectorOverview = {
                 'Quess Corp': [0.6, 0.6, 0.8, 0.0, 0.1, 0.4],
                 'CMS Info Systems': [17.9, 10.1, 4.8, 6.4, 16.4, 10.7],
                 'MSTC': [8.4, 4.7, 34.2, 8.0, 5.9, 10.1],
-                'Redington': [0.2, 0.2, 0.1, 0.2, 0.2, 0.2],
                 'TeamLease Services': [0.2, 0.3, 0.2, 0.3, 0.2, 0.2],
                 'Nirlon': [41.9, 14.8, 9.1, 7.4, 6.6, 13.7],
                 'Sanghvi Movers': [17.3, 50.9, null, 30.3, 38.1, 35.4],
@@ -297,8 +287,6 @@ export const commercialServices: SectorOverview = {
                 grades: { scale: { grade: 'A', note: 'Largest domestic staffing firm' }, sticky: { grade: 'B', note: 'Embedded in clients’ payrolls' }, capital: { grade: 'A', note: 'Almost no capital needed' }, price: { grade: 'C', note: 'Margin about 2%' }, cash: { grade: 'A', note: '103% of profit to cash over five years, but falling; ₹794cr of tax claims' } } },
             { company: 'MSTC', trend: 'stable', trendNote: 'Auction fees up 28% in Q1; trading closed; coal-exchange rules threaten coal auctions.',
                 grades: { scale: { grade: 'A', note: 'The government’s main e-auction platform' }, sticky: { grade: 'A', note: 'Government mandates' }, capital: { grade: 'A', note: 'Asset-light' }, price: { grade: 'B', note: 'Margins 57–64%' }, cash: { grade: 'B', note: 'Net cash, but ₹785cr is bidders’ deposits; C&AG says profit overstated' } } },
-            { company: 'Redington', trend: 'widening', trendNote: 'Revenue up 35% and profit up 77% (company) in Q1, much of it PC price rises; Turkish arm losing more.',
-                grades: { scale: { grade: 'A', note: 'Large IT distributor in India, Gulf, Africa, Turkey' }, sticky: { grade: 'B', note: 'Brand distribution rights' }, capital: { grade: 'B', note: 'Working capital 32 days' }, price: { grade: 'D', note: 'Margin 2%' }, cash: { grade: 'D', note: 'Five-year cash conversion −6%' } } },
             { company: 'TeamLease Services', trend: 'stable', trendNote: 'Specialised staffing growing; group EBITDA up only 3% and the 20% target dropped; new CEO.',
                 grades: { scale: { grade: 'A', note: '2.9 lakh associates' }, sticky: { grade: 'B', note: 'Apprenticeship and payroll contracts' }, capital: { grade: 'A', note: 'Almost no capital needed' }, price: { grade: 'D', note: 'Margin 1–2%' }, cash: { grade: 'A', note: 'Net cash and buyback; PF claims of ₹184.6cr and ₹395cr' } } },
             { company: 'Nirlon', trend: 'stable', trendNote: '99.8% occupied; dividend raised to ₹30; debt repayment from 2027.',
@@ -694,43 +682,37 @@ export const commercialServices: SectorOverview = {
             watch: 'Cash EBITDA of ₹190–200cr for FY27 (₹93cr in H1, so ₹97–107cr in H2); mature occupancy holding above 84% (84.1% in Q2); the landlord-partnership share and seat exits.',
         },
         {
-            company: 'Redington', rank: 8, stance: 'SCALEUP', segment: SPECIAL,
-            what: "Distributes phones, PCs, servers and cloud software in India, the Middle East, Africa and Turkey; it has no promoter.",
-            view: "**Fast growth that is partly price, and profit that does not arrive as cash.** Operating cash was −₹642cr against ₹7,098cr of profit over FY22–FY26, and only ₹231cr against ₹1,284cr in FY26 (18%), as stock and credit to resellers absorbed it. Revenue rose 35% in Q1, India 63%, and ROCE reached 22%, but PC prices rose 25–50%, IDC expects a second-half slowdown and the Turkish arm lost ₹64cr. The price needs about {need:Redington|12}% a year against my ~10%; I'd look again once operating cash converts most of its profit and the price-led boom settles.",
-            watch: 'Operating cash back above ₹1,000cr; revenue after the festive season; a decision on Arena.',
-        },
-        {
-            company: 'EFC (I)', rank: 9, stance: 'SCALEUP', segment: SPACE,
+            company: 'EFC (I)', rank: 8, stance: 'SCALEUP', segment: SPACE,
             what: "A Pune-based office company that leases and now buys buildings, runs managed offices (84,387 seats), and sells office fit-outs and furniture.",
             view: "**Fast growth, weak cash and governance flags.** FY26 profit rose 67% and Q1 52%, and its design-and-build order book reached ₹228cr. But Q1 profit growth came from lower interest and depreciation, furniture earned about 7% against 25% promised, the chairman's pay rose 1,245%, and it has no credit rating and converts about 29% of profit to cash. The price needs only about {need:EFC (I)|6}% a year against my ~15%, but I would wait for cleaner governance before trusting that gap.",
             watch: 'Operating cash and debtor days; furniture margin; related-party dealings in the FY27 accounts.',
         },
         {
-            company: 'Krystal Integrated Services', rank: 10, stance: 'TURNAROUND', segment: PEOPLE,
+            company: 'Krystal Integrated Services', rank: 9, stance: 'TURNAROUND', segment: PEOPLE,
             what: "Provides housekeeping, security, staffing and catering, about 70% for government hospitals, schools and public bodies.",
             view: "**A turnaround case: orders, but cash and governance are slipping.** It has a ₹2,500cr-plus consolidated order book and a steady 6–7% margin. But FY26 revenue grew 5% against an 18–20% target, receivables reached 118 days, it lent ₹77.8cr to a former promoter-group firm, and CRISIL cut it to BBB+ (negative) without a word on the call. The price needs about {need:Krystal Integrated Services|9}% a year against my ~7%. By 28 September the price had fallen about 3% and the price check reads {label:Krystal Integrated Services|fits}; the call stays wait until the ₹77.8cr loan is repaid and the rating steadies. 30 Oct 2026: still {label:Krystal Integrated Services|fits}, and still wait; no filing since shows the loan repaid or the rating steadied.",
             watch: 'The ₹77.8cr loan being repaid; receivables below 110 days; the ₹300cr share sale.',
         },
         {
-            company: 'Updater Services', rank: 11, stance: 'TURNAROUND', segment: PEOPLE,
+            company: 'Updater Services', rank: 10, stance: 'TURNAROUND', segment: PEOPLE,
             what: "Provides facility management to factories and warehouses (77,000 staff) plus sales outsourcing, audits, background checks and airport ground handling.",
             view: "**Recovering after a messy year.** Q1 revenue rose 9% and margins returned to 5.5%, with about ₹457cr of cash and investments. But FY26 profit fell 30%, the shut transport arm drew a fraud-reporting remark from the auditor, the acquisition is on hold, and SIS has quietly bought 7.33%. The price needs about {need:Updater Services|10}% a year against my ~8%.",
             watch: 'Two clean quarters; what it does with its cash; SIS’s intentions.',
         },
         {
-            company: 'WeWork India', rank: 12, stance: 'PRICED', segment: SPACE,
+            company: 'WeWork India', rank: 11, stance: 'PRICED', segment: SPACE,
             what: "Runs WeWork-branded offices in India under licence (79 centres, about 1.34 lakh desks); promoted by the Embassy group; listed in 2025.",
             view: "**Strong brand, full price, pledged shares.** Revenue rose 28.5% in Q1, occupancy is 84.9% and its after-rent margin 19.8%, and ICRA upgraded it to A+. But on the filed accounts it lost ₹4cr in Q1, it opened half the desks it promised, and about 15% of its shares are pledged for promoter debt. The price needs about {need:WeWork India|34}% a year against my ~20%. **4 Nov 2026 (after the Q2 call):** It opened a record 11,700 desks in Q2 (about 22,900 since April, past the 22,000 target), revenue rose 32%, the after-rent margin rose to 21.2% and filed profit turned positive; it ended September with about ₹23cr of net cash. Management expects 1.50–1.55 lakh desks by March 2027 and a 20–23% margin next year. But the promoter says there is ‘no hurry’ to release the pledge, with three years to repay that debt and no block sale at today's prices.",
             watch: 'The pledge released without a big block sale (no hurry, says the promoter); after-rent margin holding at 20–23% while new desks fill; renewals of the 53% of leases due in FY27 (ICRA).',
         },
         {
-            company: 'Indiqube Spaces', rank: 13, stance: 'TURNAROUND', segment: SPACE,
+            company: 'Indiqube Spaces', rank: 12, stance: 'TURNAROUND', segment: SPACE,
             what: "Leases, fits out and manages offices for companies, mostly GCCs in Bengaluru (about 63% of its area), with its own solar plants; listed in 2025.",
             view: "**Loss-making after tax, with thinning disclosure.** Revenue rose 37% and occupancy recovered to 86%. But the filed accounts show a ₹24cr Q1 loss, it added no rent-paying area against its guide, withheld Q1 cash flow and capex, trimmed its solar plan and re-purposed ₹187cr of IPO money. No earnings to value.",
             watch: 'Audited H1 cash flow; rent-paying area rising above 7.84m sq ft; filed profit turning positive.',
         },
         {
-            company: 'Smartworks Coworking', rank: 14, stance: 'PRICED', segment: SPACE,
+            company: 'Smartworks Coworking', rank: 13, stance: 'PRICED', segment: SPACE,
             what: "Leases whole buildings and runs them as managed office campuses for large companies (10.4m sq ft operating); listed in 2025.",
             view: "**Big campuses, tiny filed profit.** Revenue rose 44% in Q1, ₹5,400cr of revenue is contracted and its after-rent margin reached 19.6%. But filed profit was ₹13cr, cash conversion missed its guide, seat retention fell to 74%, and it paid ₹108.7cr in FY26 to a related party for housekeeping and security. The price needs about {need:Smartworks Coworking|44}% a year against my ~20%. 1 Nov 2026: it raised its FY27 revenue growth guide to 33–35% (filing of 30 October); it stays wait, because the price still asks for more than twice the growth I expect.",
             watch: 'Occupancy at the Vikhroli and Pune mega-campuses; operating cash back above 1.1x EBITDA; related-party payments.',

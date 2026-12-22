@@ -5672,7 +5672,7 @@
   {
    "id": "redington-q3fy27-1",
    "company": "Redington",
-   "sector": "Commercial Services",
+   "sector": "Hardware",
    "text": "Revenue growth holds after the festive season despite PC price rises (IDC expects a H2 slowdown)",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -5681,7 +5681,7 @@
   {
    "id": "redington-q4fy27-1",
    "company": "Redington",
-   "sector": "Commercial Services",
+   "sector": "Hardware",
    "text": "FY27 operating cash back above ₹1,000cr (FY26: ₹231cr)",
    "due": "Q4 FY27",
    "ifMet": "A closer look: profit turning into cash",
@@ -5691,7 +5691,7 @@
   {
    "id": "redington-q2fy27-1",
    "company": "Redington",
-   "sector": "Commercial Services",
+   "sector": "Hardware",
    "text": "Margin excluding Turkey kept within 2.2–2.4% and ROCE above 18%",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -5700,7 +5700,7 @@
   {
    "id": "redington-q2fy27-2",
    "company": "Redington",
-   "sector": "Commercial Services",
+   "sector": "Hardware",
    "text": "A decision on the loss-making Turkish arm (Arena)",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -6153,7 +6153,7 @@
   {
    "id": "man-infra-q4fy27-1",
    "company": "Man Infra",
-   "sector": "Construction",
+   "sector": "Realty",
    "text": "Pre-sales towards ₹2,500cr in FY27 as Marine Lines, Tardeo and Mount Mary launch (Q1: ₹290cr)",
    "due": "Q4 FY27",
    "ifMissed": "No change to the view",
@@ -6169,7 +6169,7 @@
   {
    "id": "man-infra-q4fy27-2",
    "company": "Man Infra",
-   "sector": "Construction",
+   "sector": "Realty",
    "text": "Marine Lines project launched by March 2027",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -6184,7 +6184,7 @@
   {
    "id": "man-infra-q4fy27-3",
    "company": "Man Infra",
-   "sector": "Construction",
+   "sector": "Realty",
    "text": "Ghatkopar project completed by March 2027",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -6193,7 +6193,7 @@
   {
    "id": "man-infra-q4fy27-4",
    "company": "Man Infra",
-   "sector": "Construction",
+   "sector": "Realty",
    "text": "Attributable profit growth of more than 25% in FY27 as guided",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -6840,7 +6840,7 @@
   {
    "id": "sterling-and-wilson-q2fy27-1",
    "company": "Sterling and Wilson",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "text": "Q2 FY27 revenue near ₹1,600cr",
    "metric": "revenue",
    "op": ">=",
@@ -6856,7 +6856,7 @@
   {
    "id": "sterling-and-wilson-q3fy27-1",
    "company": "Sterling and Wilson",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "text": "H2 revenue near ₹2,600cr a quarter",
    "metric": "revenue",
    "op": ">=",
@@ -6874,7 +6874,7 @@
   {
    "id": "sterling-and-wilson-q2fy27-2",
    "company": "Sterling and Wilson",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "text": "The Reliance order signed on fair terms",
    "due": "Q2 FY27",
    "ifMet": "View improves",
@@ -6888,7 +6888,7 @@
   {
    "id": "sterling-and-wilson-q2fy27-3",
    "company": "Sterling and Wilson",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "text": "No further legacy charges, and indemnity cash arriving",
    "due": "Q2 FY27",
    "ifMissed": "View worsens",
@@ -6902,7 +6902,7 @@
   {
    "id": "solarworld-energy-so-q2fy27-1",
    "company": "Solarworld Energy So",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "text": "Q2 FY27 revenue above ₹400cr (Q1: ₹168cr)",
    "metric": "revenue",
    "op": ">=",
@@ -6917,7 +6917,7 @@
   {
    "id": "solarworld-energy-so-q2fy27-2",
    "company": "Solarworld Energy So",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "text": "Operating cash turning positive in H1 FY27",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -6926,7 +6926,7 @@
   {
    "id": "solarworld-energy-so-q2fy27-3",
    "company": "Solarworld Energy So",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "text": "AGM vote on moving IPO money into the 50:50 cell venture: rejected, or full terms given",
    "due": "Q2 FY27",
    "ifMet": "View improves",
@@ -6936,7 +6936,7 @@
   {
    "id": "solarworld-energy-so-q4fy27-1",
    "company": "Solarworld Energy So",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "text": "70–75% of the order book executed in FY27 (about ₹1,900–2,000cr of revenue)",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -11884,7 +11884,7 @@
   {
    "id": "neetu-yoshi-h1fy27-1",
    "company": "Neetu Yoshi",
-   "sector": "Forging",
+   "sector": "Industrial - Railway",
    "text": "H1 FY27 results show the new bogie plant's first sales (plant started 13 September)",
    "due": "H1 FY27",
    "createdOn": "2026-09-29",
@@ -11893,7 +11893,7 @@
   {
    "id": "neetu-yoshi-h1fy27-2",
    "company": "Neetu Yoshi",
-   "sector": "Forging",
+   "sector": "Industrial - Railway",
    "text": "RDSO bogie approval received",
    "due": "H1 FY27",
    "createdOn": "2026-09-29",
@@ -11902,7 +11902,7 @@
   {
    "id": "neetu-yoshi-h2fy27-1",
    "company": "Neetu Yoshi",
-   "sector": "Forging",
+   "sector": "Industrial - Railway",
    "text": "Operating cash flow catching up with operating profit (FY26: ₹4cr cash on ₹31cr profit)",
    "due": "H2 FY27",
    "ifMet": "Would improve my view",
@@ -11913,7 +11913,7 @@
   {
    "id": "neetu-yoshi-h2fy27-2",
    "company": "Neetu Yoshi",
-   "sector": "Forging",
+   "sector": "Industrial - Railway",
    "text": "FY27 revenue of ₹210–220cr (guidance; I expect ₹150–175cr)",
    "due": "H2 FY27",
    "createdOn": "2026-09-29",
@@ -14258,7 +14258,7 @@
   {
    "id": "shree-refrigrations-h1fy27-1",
    "company": "Shree Refrigrations",
-   "sector": "Industrials",
+   "sector": "Defence",
    "text": "H1 FY27 revenue growth near the guided 40% (a steadier first half)",
    "metric": "revenueYoY",
    "op": ">=",
@@ -14274,7 +14274,7 @@
   {
    "id": "shree-refrigrations-h1fy27-2",
    "company": "Shree Refrigrations",
-   "sector": "Industrials",
+   "sector": "Defence",
    "text": "H1 FY27 operating margin within the guided 20–24%",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -14290,7 +14290,7 @@
   {
    "id": "shree-refrigrations-h2fy27-1",
    "company": "Shree Refrigrations",
-   "sector": "Industrials",
+   "sector": "Defence",
    "text": "Working capital down to 325–330 days in FY27 (guidance; about 377 now)",
    "due": "H2 FY27",
    "createdOn": "2026-09-29",
@@ -14299,7 +14299,7 @@
   {
    "id": "shree-refrigrations-h1fy27-3",
    "company": "Shree Refrigrations",
-   "sector": "Industrials",
+   "sector": "Defence",
    "text": "Spares and service rising back toward 15% of sales (7% now)",
    "due": "H1 FY27",
    "createdOn": "2026-09-29",
@@ -14894,7 +14894,7 @@
   {
    "id": "borosil-renewables-q2fy27-1",
    "company": "Borosil Renewables",
-   "sector": "Industrials",
+   "sector": "Solar PV Cells EPC",
    "text": "Quarterly revenue of ₹400–410cr (guidance)",
    "metric": "revenue",
    "op": ">=",
@@ -14910,7 +14910,7 @@
   {
    "id": "borosil-renewables-q2fy27-2",
    "company": "Borosil Renewables",
-   "sector": "Industrials",
+   "sector": "Solar PV Cells EPC",
    "text": "Operating margin of 30–33% (guidance)",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -14926,7 +14926,7 @@
   {
    "id": "borosil-renewables-q4fy27-1",
    "company": "Borosil Renewables",
-   "sector": "Industrials",
+   "sector": "Solar PV Cells EPC",
    "text": "First new furnace firing by end-March 2027",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -14935,7 +14935,7 @@
   {
    "id": "borosil-renewables-q2fy27-3",
    "company": "Borosil Renewables",
-   "sector": "Industrials",
+   "sector": "Solar PV Cells EPC",
    "text": "No dilution of the anti-dumping or countervailing duties on imported solar glass",
    "due": "Q2 FY27",
    "ifMissed": "Changes the view for the worse",
@@ -15008,7 +15008,7 @@
   {
    "id": "subros-q2fy27-1",
    "company": "Subros",
-   "sector": "Industrials",
+   "sector": "Auto Related",
    "text": "Customers compensate the wage rises: operating margin back above 9.5%",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -15023,7 +15023,7 @@
   {
    "id": "subros-q3fy27-1",
    "company": "Subros",
-   "sector": "Industrials",
+   "sector": "Auto Related",
    "text": "Kharkhoda plant starting production in Q3 FY27",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -15032,7 +15032,7 @@
   {
    "id": "subros-q4fy27-1",
    "company": "Subros",
-   "sector": "Industrials",
+   "sector": "Auto Related",
    "text": "Operating cash back above ₹200cr in FY27",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -15041,7 +15041,7 @@
   {
    "id": "vilas-transcore-h1fy27-1",
    "company": "Vilas Transcore",
-   "sector": "Industrials",
+   "sector": "Electrical Transformers",
    "text": "Positive operating cash in H1 FY27",
    "due": "H1 FY27",
    "createdOn": "2026-09-29",
@@ -15050,7 +15050,7 @@
   {
    "id": "vilas-transcore-h1fy27-2",
    "company": "Vilas Transcore",
-   "sector": "Industrials",
+   "sector": "Electrical Transformers",
    "text": "PAT margin holding at 7% or more (guidance)",
    "due": "H1 FY27",
    "createdOn": "2026-09-29",
@@ -15059,7 +15059,7 @@
   {
    "id": "vilas-transcore-h2fy27-1",
    "company": "Vilas Transcore",
-   "sector": "Industrials",
+   "sector": "Electrical Transformers",
    "text": "FY27 revenue of about ₹680cr (cut guidance)",
    "due": "H2 FY27",
    "createdOn": "2026-09-29",
@@ -15068,7 +15068,7 @@
   {
    "id": "airfloa-rail-techno-h1fy27-1",
    "company": "Airfloa Rail Techno.",
-   "sector": "Industrials",
+   "sector": "Industrial - Railway",
    "text": "Positive operating cash, with the ₹214cr of receivables collected toward the promised 60–70 days",
    "due": "H1 FY27",
    "ifMissed": "No change to the view until profit becomes cash",
@@ -15078,7 +15078,7 @@
   {
    "id": "airfloa-rail-techno-h2fy27-1",
    "company": "Airfloa Rail Techno.",
-   "sector": "Industrials",
+   "sector": "Industrial - Railway",
    "text": "FY27 revenue of about ₹500cr at 12–13% PAT margin (cut guidance)",
    "due": "H2 FY27",
    "createdOn": "2026-09-29",
@@ -15678,7 +15678,7 @@
   {
    "id": "aegis-logistics-q4fy27-1",
    "company": "Aegis Logistics",
-   "sector": "Logistics",
+   "sector": "Oil",
    "text": "LPG distribution margin holds at ₹7,000+ a tonne in H2 FY27 (guidance)",
    "due": "Q4 FY27",
    "ifMet": "Holding into FY28 with terminal volumes growing changes the view for the better",
@@ -15688,7 +15688,7 @@
   {
    "id": "aegis-logistics-q2fy27-1",
    "company": "Aegis Logistics",
-   "sector": "Logistics",
+   "sector": "Oil",
    "text": "Terminal (toll) volumes growing again; management's worst case is +25% a year (Q1 −3%)",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -15697,7 +15697,7 @@
   {
    "id": "aegis-logistics-q2fy27-2",
    "company": "Aegis Logistics",
-   "sector": "Logistics",
+   "sector": "Oil",
    "text": "Fund-raise not large or cheaply priced",
    "due": "Q2 FY27",
    "ifMissed": "A large, cheaply priced share issue changes the view for the worse",
@@ -15707,7 +15707,7 @@
   {
    "id": "aegis-logistics-q4fy27-2",
    "company": "Aegis Logistics",
-   "sector": "Logistics",
+   "sector": "Oil",
    "text": "Distribution volume above 1 million tonnes in FY27 (0.75 million in FY26)",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -16045,7 +16045,7 @@
   {
    "id": "godavari-power-q4fy27-1",
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "text": "Operating margin back above 23% in Q4 FY27, when management expects the recovery (Q1: 19% against 24–25% promised)",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -16057,7 +16057,7 @@
   {
    "id": "godavari-power-q4fy27-2",
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "text": "Tree-cutting/dumping-land approval received and the mining ramp-up under way from Q4 FY27",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -16066,7 +16066,7 @@
   {
    "id": "godavari-power-q3fy27-1",
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "text": "5.4-million-tonne ore-upgrading plant (₹325cr) commissioned in Q3 FY27",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -16075,7 +16075,7 @@
   {
    "id": "godavari-power-q4fy27-3",
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "text": "FY27 revenue of ₹6,000cr-plus, the guidance kept after Q1",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -19486,7 +19486,7 @@
   {
    "id": "time-technoplast-q4fy27-1",
    "company": "Time Technoplast",
-   "sector": "Plastics",
+   "sector": "Packaging",
    "text": "Working capital falling to about 100 days by March 2027, as guided",
    "due": "Q4 FY27",
    "ifMet": "View changes for the better",
@@ -19496,7 +19496,7 @@
   {
    "id": "time-technoplast-q2fy27-1",
    "company": "Time Technoplast",
-   "sector": "Plastics",
+   "sector": "Packaging",
    "text": "Composite cylinder orders from the oil companies",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -19509,7 +19509,7 @@
   {
    "id": "time-technoplast-q4fy27-2",
    "company": "Time Technoplast",
-   "sector": "Plastics",
+   "sector": "Packaging",
    "text": "FY27 volume growth of 15% (11% in Q1)",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -19518,7 +19518,7 @@
   {
    "id": "time-technoplast-q4fy27-3",
    "company": "Time Technoplast",
-   "sector": "Plastics",
+   "sector": "Packaging",
    "text": "FY27 net profit growth of 23–24% and operating profit growth of 19–20% (raised guide)",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -21120,7 +21120,7 @@
   {
    "id": "indiamart-intermesh-q2fy27-1",
    "company": "Indiamart Intermesh",
-   "sector": "Retail",
+   "sector": "Platform Cos",
    "text": "Revenue grows in double digits, as guided",
    "metric": "revenueYoY",
    "op": ">=",
@@ -21136,7 +21136,7 @@
   {
    "id": "indiamart-intermesh-q2fy27-2",
    "company": "Indiamart Intermesh",
-   "sector": "Retail",
+   "sector": "Platform Cos",
    "text": "Cash collections growth stays above 8%",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -21149,7 +21149,7 @@
   {
    "id": "indiamart-intermesh-q3fy27-1",
    "company": "Indiamart Intermesh",
-   "sector": "Retail",
+   "sector": "Platform Cos",
    "text": "Two quarters of positive net paying-supplier additions (flat at about 2.18 lakh for a year)",
    "due": "Q3 FY27",
    "ifMet": "A buy if supplier numbers turn",
@@ -21380,7 +21380,7 @@
   {
    "id": "crizac-q4fy27-1",
    "company": "Crizac",
-   "sector": "Retail",
+   "sector": "Platform Cos",
    "text": "H2 FY27 revenue at least matches H2 FY26",
    "due": "Q4 FY27",
    "ifMissed": "Further guidance cuts would worsen the view",
@@ -21390,7 +21390,7 @@
   {
    "id": "crizac-q4fy27-2",
    "company": "Crizac",
-   "sector": "Retail",
+   "sector": "Platform Cos",
    "text": "FY27 operating margin of 25–27%, as guided",
    "metric": "fyEbitdaMargin",
    "op": ">=",
@@ -21402,7 +21402,7 @@
   {
    "id": "crizac-q4fy27-3",
    "company": "Crizac",
-   "sector": "Retail",
+   "sector": "Platform Cos",
    "text": "Signed Australian or US contracts start producing revenue",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -22392,7 +22392,7 @@
   {
    "id": "netweb-technologies-q2fy27-1",
    "company": "Netweb Technologies",
-   "sector": "Software",
+   "sector": "Hardware",
    "text": "Stock back under 90 days and positive operating cash",
    "due": "Q2 FY27",
    "ifMissed": "Keep waiting",
@@ -22406,7 +22406,7 @@
   {
    "id": "netweb-technologies-q2fy27-2",
    "company": "Netweb Technologies",
-   "sector": "Software",
+   "sector": "Hardware",
    "text": "Operating margin within the 13–14% guided",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -22422,7 +22422,7 @@
   {
    "id": "netweb-technologies-q3fy27-1",
    "company": "Netweb Technologies",
-   "sector": "Software",
+   "sector": "Hardware",
    "text": "New large orders won as the ₹1,600cr strategic order runs down",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -23604,7 +23604,7 @@
   {
    "id": "clean-max-env-energ-q4fy27-1",
    "company": "Clean Max Env. Energ",
-   "sector": "Solar PV Cells EPC",
+   "sector": "Utilities",
    "text": "At least 1.5 GW of new power-sales capacity commissioned in FY27 (403 MW in Q1)",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -23613,7 +23613,7 @@
   {
    "id": "clean-max-env-energ-q4fy27-2",
    "company": "Clean Max Env. Energ",
-   "sector": "Solar PV Cells EPC",
+   "sector": "Utilities",
    "text": "Net debt stays within 5.5 times EBITDA",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -28278,7 +28278,7 @@
   {
    "id": "solarworld-energy-so-cell-plant-m1",
    "company": "Solarworld Energy So",
-   "sector": "Construction",
+   "sector": "Solar PV Cells EPC",
    "text": "Original 1.2 GW cell plant in commercial operation (target before the change)",
    "due": "Q1 FY28",
    "createdOn": "2026-09-29",
@@ -29993,7 +29993,7 @@
   {
    "id": "neetu-yoshi-bogie-plant-m1",
    "company": "Neetu Yoshi",
-   "sector": "Forging",
+   "sector": "Industrial - Railway",
    "text": "About ₹60cr of sales from the new plant",
    "due": "H2 FY27",
    "createdOn": "2026-09-29",
@@ -30003,7 +30003,7 @@
   {
    "id": "neetu-yoshi-bogie-plant-m2",
    "company": "Neetu Yoshi",
-   "sector": "Forging",
+   "sector": "Industrial - Railway",
    "text": "About ₹200cr a year from the new plant",
    "due": "H2 FY28",
    "createdOn": "2026-09-29",
@@ -30013,7 +30013,7 @@
   {
    "id": "neetu-yoshi-phase-2-m1",
    "company": "Neetu Yoshi",
-   "sector": "Forging",
+   "sector": "Industrial - Railway",
    "text": "Phase 2 fully used",
    "due": "H2 FY27",
    "createdOn": "2026-09-29",
@@ -31069,7 +31069,7 @@
   {
    "id": "shree-refrigrations-karad-plant-m1",
    "company": "Shree Refrigrations",
-   "sector": "Industrials",
+   "sector": "Defence",
    "text": "First-half results showing growth on the 40% a year path",
    "due": "H1 FY27",
    "createdOn": "2026-09-29",
@@ -31149,7 +31149,7 @@
   {
    "id": "borosil-renewables-600tpd-m1",
    "company": "Borosil Renewables",
-   "sector": "Industrials",
+   "sector": "Solar PV Cells EPC",
    "text": "First new furnace fired and commissioned",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -31159,7 +31159,7 @@
   {
    "id": "borosil-renewables-600tpd-m2",
    "company": "Borosil Renewables",
-   "sector": "Industrials",
+   "sector": "Solar PV Cells EPC",
    "text": "Revenue from the new furnaces starts showing",
    "due": "Q1 FY28",
    "createdOn": "2026-09-29",
@@ -31215,7 +31215,7 @@
   {
    "id": "subros-kharkhoda-m1",
    "company": "Subros",
-   "sector": "Industrials",
+   "sector": "Auto Related",
    "text": "Kharkhoda starts production",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -31229,7 +31229,7 @@
   {
    "id": "subros-e-compressor-m1",
    "company": "Subros",
-   "sector": "Industrials",
+   "sector": "Auto Related",
    "text": "Plant equipped and ready",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -31239,7 +31239,7 @@
   {
    "id": "subros-e-compressor-m2",
    "company": "Subros",
-   "sector": "Industrials",
+   "sector": "Auto Related",
    "text": "First electric-compressor supplies to Maruti",
    "due": "Q3 FY28",
    "createdOn": "2026-09-29",
@@ -31249,7 +31249,7 @@
   {
    "id": "subros-e-compressor-m3",
    "company": "Subros",
-   "sector": "Industrials",
+   "sector": "Auto Related",
    "text": "Second variant starts",
    "due": "Q4 FY28",
    "createdOn": "2026-09-29",
@@ -31349,7 +31349,7 @@
   {
    "id": "vilas-transcore-copper-m1",
    "company": "Vilas Transcore",
-   "sector": "Industrials",
+   "sector": "Electrical Transformers",
    "text": "About ₹80cr of copper-conductor sales",
    "due": "H2 FY27",
    "createdOn": "2026-09-29",
@@ -31359,7 +31359,7 @@
   {
    "id": "vilas-transcore-unit3-m1",
    "company": "Vilas Transcore",
-   "sector": "Industrials",
+   "sector": "Electrical Transformers",
    "text": "FY27 revenue of about ₹680cr (cut from ₹750–800cr)",
    "due": "H2 FY27",
    "createdOn": "2026-09-29",
@@ -31369,7 +31369,7 @@
   {
    "id": "airfloa-rail-techno-14-acre-m1",
    "company": "Airfloa Rail Techno.",
-   "sector": "Industrials",
+   "sector": "Industrial - Railway",
    "text": "New 14-acre plant in place",
    "due": "H2 FY27",
    "createdOn": "2026-09-29",
@@ -31773,7 +31773,7 @@
   {
    "id": "aegis-logistics-jnpa-m1",
    "company": "Aegis Logistics",
-   "sector": "Logistics",
+   "sector": "Oil",
    "text": "First phase of JNPA liquid tanks (~100,000 cubic metres) commissioned",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -31783,7 +31783,7 @@
   {
    "id": "aegis-logistics-pipavav-ammonia-m1",
    "company": "Aegis Logistics",
-   "sector": "Logistics",
+   "sector": "Oil",
    "text": "Pipavav LPG pipeline connection and jetty in use",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -31793,7 +31793,7 @@
   {
    "id": "aegis-logistics-pipavav-ammonia-m2",
    "company": "Aegis Logistics",
-   "sector": "Logistics",
+   "sector": "Oil",
    "text": "LPG distribution above 1 million tonnes for FY27",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -31803,7 +31803,7 @@
   {
    "id": "aegis-logistics-mumbai-liquids-m1",
    "company": "Aegis Logistics",
-   "sector": "Logistics",
+   "sector": "Oil",
    "text": "Mumbai tanks commissioned",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -31953,7 +31953,7 @@
   {
    "id": "godavari-power-bess-m1",
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "text": "BESS factory commissioned",
    "due": "Q1 FY28",
    "createdOn": "2026-09-29",
@@ -31963,7 +31963,7 @@
   {
    "id": "godavari-power-crm-m1",
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "text": "Maharashtra land allotted (expected by end-Aug 2026)",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -31973,7 +31973,7 @@
   {
    "id": "godavari-power-crm-m2",
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "text": "Construction starts (October 2026)",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -31983,7 +31983,7 @@
   {
    "id": "godavari-power-crm-m3",
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "text": "Mill commissioned (December 2027)",
    "due": "Q3 FY28",
    "createdOn": "2026-09-29",
@@ -31993,7 +31993,7 @@
   {
    "id": "godavari-power-beneficiation-m1",
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "text": "Beneficiation plant commissioned; mine ramp-up begins",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -32003,7 +32003,7 @@
   {
    "id": "godavari-power-beneficiation-m2",
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "text": "Ari Dongri mine at full scale",
    "due": "Q1 FY28",
    "createdOn": "2026-09-29",
@@ -32013,7 +32013,7 @@
   {
    "id": "godavari-power-solar-m1",
    "company": "Godavari Power",
-   "sector": "Mining & Metals Recycle",
+   "sector": "Iron and Steel",
    "text": "100 MW solar plant commissioned (September 2026)",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -33313,7 +33313,7 @@
   {
    "id": "time-technoplast-silvassa-ibc-m1",
    "company": "Time Technoplast",
-   "sector": "Plastics",
+   "sector": "Packaging",
    "text": "Silvassa phase 2 complete, IBC capacity 300,000 a year",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -33323,7 +33323,7 @@
   {
    "id": "time-technoplast-fy27-plants-m1",
    "company": "Time Technoplast",
-   "sector": "Plastics",
+   "sector": "Packaging",
    "text": "Sanand, Cuttack, Chiplun and Dammam plants completed",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -33333,7 +33333,7 @@
   {
    "id": "time-technoplast-mora-cng-m1",
    "company": "Time Technoplast",
-   "sector": "Plastics",
+   "sector": "Packaging",
    "text": "Composite products (LPG and CNG) above ₹750cr of FY27 revenue",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -34184,7 +34184,7 @@
   {
    "id": "clean-max-env-energ-fy27-capacity-m1",
    "company": "Clean Max Env. Energ",
-   "sector": "Solar PV Cells EPC",
+   "sector": "Utilities",
    "text": "At least 1.5 GW commissioned in FY27 (at least 4.6 GW operating)",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -34194,7 +34194,7 @@
   {
    "id": "clean-max-env-energ-fy27-capacity-m2",
    "company": "Clean Max Env. Energ",
-   "sector": "Solar PV Cells EPC",
+   "sector": "Utilities",
    "text": "EBITDA of at least ₹3,000cr in FY28",
    "due": "Q4 FY28",
    "createdOn": "2026-09-29",
@@ -35705,7 +35705,7 @@
   {
    "id": "time-technoplast-shift-1",
    "company": "Time Technoplast",
-   "sector": "Plastics",
+   "sector": "Packaging",
    "text": "Composite products up at least 25% in FY27 (to about ₹950cr)",
    "due": "Q4 FY27",
    "createdOn": "2026-10-07",
@@ -35715,7 +35715,7 @@
   {
    "id": "time-technoplast-shift-2",
    "company": "Time Technoplast",
-   "sector": "Plastics",
+   "sector": "Packaging",
    "text": "Value-added products back to 29% or more of FY27 revenue",
    "due": "Q4 FY27",
    "createdOn": "2026-10-07",
@@ -35725,7 +35725,7 @@
   {
    "id": "time-technoplast-shift-3",
    "company": "Time Technoplast",
-   "sector": "Plastics",
+   "sector": "Packaging",
    "text": "Silvassa IBC phase 2 complete at 300,000 a year",
    "due": "Q4 FY27",
    "createdOn": "2026-10-07",
@@ -35735,7 +35735,7 @@
   {
    "id": "time-technoplast-shift-4",
    "company": "Time Technoplast",
-   "sector": "Plastics",
+   "sector": "Packaging",
    "text": "First sizeable fire-extinguisher orders from oil companies",
    "due": "Q4 FY27",
    "createdOn": "2026-10-07",
@@ -35745,7 +35745,7 @@
   {
    "id": "time-technoplast-shift-5",
    "company": "Time Technoplast",
-   "sector": "Plastics",
+   "sector": "Packaging",
    "text": "Oil companies restart the 14.2-kg composite LPG cylinder or place a large new tender",
    "due": "Q4 FY28",
    "createdOn": "2026-10-07",
@@ -37527,7 +37527,7 @@
   {
    "id": "ivalue-q4fy27-1",
    "company": "iValue Infosolutions",
-   "sector": "Software",
+   "sector": "Hardware",
    "text": "FY27 gross sales and profit after tax both up about 20%, reaffirmed on 29 Jul with profit growing faster than sales (FY26 PAT ₹98cr, so about ₹118cr). Gross sales are the full value billed (₹641cr in Q1, up 6%); filed revenue is lower because some software is booked net, so the check is on PAT and the company's gross-sales figure",
    "due": "Q4 FY27",
    "ifMet": "The slow Q1 was timing; the 10-year 20%-plus growth record holds",
@@ -37538,7 +37538,7 @@
   {
    "id": "ivalue-q3fy27-1",
    "company": "iValue Infosolutions",
-   "sector": "Software",
+   "sector": "Hardware",
    "text": "Information-lifecycle (storage and data) sales recovering from Q3 FY27 and cybersecurity growing faster than Q1's 8%, as management said on 29 Jul that budgets moved temporarily to AI and data-centre hardware",
    "due": "Q3 FY27",
    "ifMet": "Q1 was a budget shift, not lost business",
@@ -37549,7 +37549,7 @@
   {
    "id": "ivalue-q4fy27-2",
    "company": "iValue Infosolutions",
-   "sector": "Software",
+   "sector": "Hardware",
    "text": "Data-centre infrastructure about 18–20% of FY27 sales and recurring (annuity) business about 45%, as the CFO said on 29 Jul (Q1: about 22% and 46.4%)",
    "due": "Q4 FY27",
    "ifMet": "The mix is shifting towards growth areas without losing the recurring base",
@@ -40183,7 +40183,7 @@
    "status": "pending",
    "id": "netweb-technologies-q4fy27-1",
    "company": "Netweb Technologies",
-   "sector": "Software",
+   "sector": "Hardware",
    "text": "FY27 revenue of about ₹4,000cr, as the CMD suggested in the Q2 call (H1: ₹2,143cr)",
    "due": "Q4 FY27",
    "ifMet": "The step-up holds after the strategic order",
@@ -40234,7 +40234,7 @@
   {
    "id": "indiamart-intermesh-q4fy27-1",
    "company": "Indiamart Intermesh",
-   "sector": "Retail",
+   "sector": "Platform Cos",
    "text": "Net paying-supplier additions positive in Q3 and Q4 FY27 (−615 in Q2)",
    "due": "Q4 FY27",
    "ifMet": "A buy if supplier numbers turn",
@@ -42213,7 +42213,7 @@
   {
    "id": "borosil-renewables-q3fy27-1",
    "company": "Borosil Renewables",
-   "sector": "Industrials",
+   "sector": "Solar PV Cells EPC",
    "text": "Operating margin back above 31% in Q3 FY27 with the fuel surcharge restored (30.4% in Q2)",
    "metric": "ebitdaMargin",
    "op": ">=",

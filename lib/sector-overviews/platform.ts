@@ -36,10 +36,12 @@ export const platformCos: SectorOverview = {
             'Aurum Proptech': null,
             'Shiprocket': null,
             'Turtlemint Fintech': null,
+            'Indiamart Intermesh': 10,
+            'Crizac': 7,
         },
     },
     standfirst:
-        "Thirteen internet platforms that earn a fee for connecting buyers and sellers. CarTrade runs car websites, OLX India classifieds and Shriram Automall auctions; Matrimony.com runs matchmaking sites; Aurum PropTech runs co-living rentals, property software and brokerage and bought the Housing.com portal in September 2026. BlackBuck serves truck owners, TBO Tek serves travel agents, Pine Labs runs payment terminals and checkout for shops, AvenuesAI (formerly Infibeam Avenues) runs the CCAvenue payment gateway and Rediff, Macfos (SME-listed) sells electronics and drone parts online, Shiprocket ships and collects payment for small online sellers, and Turtlemint sells insurance through about 6.9 lakh part-time agents. Swiggy delivers food and groceries, Urban Company books home services and MobiKwik runs a wallet, a UPI app and small loans; all three still lose money over the last year. This edition was rebuilt from both earnings calls, the FY26 annual reports, rating reports from ICRA, CARE and CRISIL, and industry data from Redseer, Bernstein, NPCI, ICRA and the road ministry. The headline: the listing and business platforms are profitable and hold net cash, but the annual reports turned up a foreign-exchange rule case at TBO, a ₹214cr GST demand at Pine Labs, a lost brand name and a qualified governance certificate at Matrimony.com, and a customs notice of undisclosed size at Macfos, a ₹40cr merchant fraud at MobiKwik and a ₹400cr guarantee given by an AvenuesAI subsidiary for its parent's bank loan, none of which came up on the calls. Aurum PropTech moved here from the Software note; its call is unchanged. Shiprocket (listed August 2026) and Turtlemint (listed June 2026) were added on 30 September; both still lose money after share-based pay, and Turtlemint's commissions are the target of an insurance regulator proposal published on 23 September. Several dashboard figures are the companies' own adjusted numbers rather than filed ones; this note says which it quotes. Every chart uses filed results and five years of history.",
+        "Fifteen internet platforms that earn a fee for connecting buyers and sellers. CarTrade runs car websites, OLX India classifieds and Shriram Automall auctions; Matrimony.com runs matchmaking sites; Aurum PropTech runs co-living rentals, property software and brokerage and bought the Housing.com portal in September 2026. BlackBuck serves truck owners, TBO Tek serves travel agents, Pine Labs runs payment terminals and checkout for shops, AvenuesAI (formerly Infibeam Avenues) runs the CCAvenue payment gateway and Rediff, Macfos (SME-listed) sells electronics and drone parts online, Shiprocket ships and collects payment for small online sellers, and Turtlemint sells insurance through about 6.9 lakh part-time agents. Swiggy delivers food and groceries, Urban Company books home services and MobiKwik runs a wallet, a UPI app and small loans; all three still lose money over the last year. This edition was rebuilt from both earnings calls, the FY26 annual reports, rating reports from ICRA, CARE and CRISIL, and industry data from Redseer, Bernstein, NPCI, ICRA and the road ministry. The headline: the listing and business platforms are profitable and hold net cash, but the annual reports turned up a foreign-exchange rule case at TBO, a ₹214cr GST demand at Pine Labs, a lost brand name and a qualified governance certificate at Matrimony.com, and a customs notice of undisclosed size at Macfos, a ₹40cr merchant fraud at MobiKwik and a ₹400cr guarantee given by an AvenuesAI subsidiary for its parent's bank loan, none of which came up on the calls. Aurum PropTech moved here from the Software note; its call is unchanged. Shiprocket (listed August 2026) and Turtlemint (listed June 2026) were added on 30 September; both still lose money after share-based pay, and Turtlemint's commissions are the target of an insurance regulator proposal published on 23 September. Several dashboard figures are the companies' own adjusted numbers rather than filed ones; this note says which it quotes. Every chart uses filed results and five years of history. IndiaMART (an online directory of suppliers) and Crizac (which recruits students for British universities) joined from Retail on 22 December 2026.",
     lastUpdated: '2026-09-23',
     asOfQuarter: 'Q1 FY27',
 
@@ -67,8 +69,12 @@ export const platformCos: SectorOverview = {
                 'Aurum Proptech': [17, 26, 24, 23, 26],
                 'Shiprocket': [-4, null, null, -2, -2],
                 'Turtlemint Fintech': [-22, null, -14, -1, -11],
+                'Indiamart Intermesh': [32, 30, 30, 30, 32],
+                'Crizac': [29, 39, 24, 24, 30],
             },
             cellNotes: {
+                'Crizac': "Seasonal: Q2 is a small quarter, and a university commission business has few costs besides the agents it pays.",
+                'Indiamart Intermesh': "Screener's operating profit; the company's own EBITDA margin was 35% in Q1 FY27. Large treasury income (₹107cr in Q1) sits below this line.",
                 'Urban Company': 'Includes heavy spending on InstaHelp, its new on-demand house-help service.',
                 'AvenuesAI': 'On gross revenue, most of which is passed on to banks and card networks. On net revenue (the company’s measure) the Q1 FY27 margin was 68%, up from 47%.',
                 'Aurum Proptech': 'Before rent: co-living leases are booked as depreciation and interest. Company-adjusted EBITDA was about 10% in Q1 FY27.',
@@ -98,8 +104,11 @@ export const platformCos: SectorOverview = {
                 'Aurum Proptech': [0, 28, 72, 82, 72],
                 'Shiprocket': [null, null, null, null, 34],
                 'Turtlemint Fintech': [null, null, null, 42, 40],
+                'Indiamart Intermesh': [12, 12, 14, 14, 11],
+                'Crizac': [30, 25, 28, 15, -4],
             },
             cellNotes: {
+                'Crizac': "Q1 FY27 fell although enrolments rose 15%, because students chose cheaper universities and Crizac missed volume bonuses.",
                 'AvenuesAI': 'Gross revenue. Net revenue, what the company keeps after paying banks and card networks, fell 3% in Q1 FY27.',
                 'Aurum Proptech': 'Includes PropTiger, bought in FY26, from Q2 FY26.',
                 'TBO Tek': 'Reported growth since Q3 FY26 includes an acquired business; the company reports organic growth separately.',
@@ -133,6 +142,11 @@ export const platformCos: SectorOverview = {
                 'Aurum Proptech': [-11, -16, -12, -4, 1],
                 'Shiprocket': [-8, -17, -18, -3, -3],
                 'Turtlemint Fintech': [null, -64, -28, -37, -36],
+                'Indiamart Intermesh': [22, 19, 24, 34, 28],
+                'Crizac': [123, 90, 93, 49, 52],
+            },
+            cellNotes: {
+                'Crizac': "Very little capital: the business is commissions and agents, and its property and IT are about ₹120cr.",
             },
         },
         {
@@ -158,8 +172,11 @@ export const platformCos: SectorOverview = {
                 'Aurum Proptech': [180, 53, 40, 42, 50],
                 'Shiprocket': [-40, 30, 32, 33, 43],
                 'Turtlemint Fintech': [95, 91, 173, 88, 53],
+                'Indiamart Intermesh': [1, 3, 1, 1, 1],
+                'Crizac': [43, 21, 116, 110, 84],
             },
             cellNotes: {
+                'Indiamart Intermesh': "Customers pay subscriptions in advance; deferred revenue was ₹2,014cr in June 2026.",
                 'TBO Tek': 'Not meaningful: it books only its commission as revenue, while money owed by travel agents is the full booking value.',
                 'AvenuesAI': 'Not meaningful: merchants’ money in transit swamps its own revenue (Screener shows 5–23 days).',
                 'Pine Labs': 'Not meaningful: money passing through to merchants swamps its own revenue.',
@@ -190,8 +207,11 @@ export const platformCos: SectorOverview = {
                 'Aurum Proptech': [null, null, 667, 70, 75, 40],
                 'Shiprocket': [null, null, null, null, null, null],
                 'Turtlemint Fintech': [null, null, null, null, null, null],
+                'Indiamart Intermesh': [136, 207, 192, 131, 146, 156],
+                'Crizac': [null, null, 79, 86, 50, 68],
             },
             cellNotes: {
+                'Indiamart Intermesh': "Above 100% because customers prepay for subscriptions.",
                 'Swiggy': 'Operating loss every year.',
                 'Urban Company': 'Operating loss every year.',
                 'Shiprocket': 'Operating loss every year, yet operating cash was +₹53cr in FY26 because share-based pay is not cash.',
@@ -224,6 +244,8 @@ export const platformCos: SectorOverview = {
                 'Aurum Proptech': [-206.2, -55.1, -39.3, 4.3, 12.3, -13.0],
                 'Shiprocket': [-9.0, -15.5, -18.3, -0.3, 1.7, -6.5],
                 'Turtlemint Fintech': [-65.3, -71.0, -307.6, -32.9, -16.8, -44.5],
+                'Indiamart Intermesh': [52.9, 46.6, 45.4, 44.3, 43.8, 45.9],
+                'Crizac': [null, null, -1.1, 21.0, 12.2, 12.4],
             },
             cellNotes: {
                 'AvenuesAI': 'Measured on gross revenue. Against net revenue, FY26 free cash of ₹196cr was about a third.',
@@ -255,6 +277,8 @@ export const platformCos: SectorOverview = {
                 'Aurum Proptech': [null, null, 91.7, 3.4, 0.8],
                 'Shiprocket': [null, null, null, null, null],
                 'Turtlemint Fintech': [null, null, null, null, null],
+                'Indiamart Intermesh': [-9.3, -12.2, -9.6, -7.4, -8.1],
+                'Crizac': [-1.2, -2.0, -1.8, -1.0, -0.7],
             },
             cellNotes: {
                 'One Mobikwik Systems': 'Net cash of ₹626cr (Screener, March 2026; the company counts ₹437cr in June), but an operating loss in most years.',
@@ -287,6 +311,11 @@ export const platformCos: SectorOverview = {
                 'Aurum Proptech': [56.2, 15.7, 48.6, 6.7, 4.2, 16.8],
                 'Shiprocket': [2.0, 2.8, 1.9, 0.4, 0.9, 1.4],
                 'Turtlemint Fintech': [2.0, 2.9, 1.3, 0.3, 0.3, 0.9],
+                'Indiamart Intermesh': [0.5, 1.7, 1.3, 0.6, 0.4, 0.9],
+                'Crizac': [null, null, 22.6, 0.7, 1.6, 5.9],
+            },
+            cellNotes: {
+                'Crizac': "FY24 spending of about ₹120cr roughly equals its fixed assets today, which are mostly property and IT.",
             },
         },
     ],
@@ -741,6 +770,18 @@ export const platformCos: SectorOverview = {
             what: "A Mumbai-based property-technology group: co-living and family rentals, developer CRM software (Sell.do), lead generation and PropTiger brokerage, and, since September 2026, Housing.com, bought from REA Group for shares.",
             view: "**A turnaround bet paid for with dilution.** Q2 FY27 revenue rose 64% to ₹130cr, continuing operations made ₹6.8cr before tax (₹1.3cr in Q1), H1 operating cash was ₹60.8cr, and bank debt is gone, with ₹192cr of cash. On 16 Oct 2026 management promised to make Housing.com profitable within 12–18 months. But the H1 headline profit came from selling a building, Housing.com lost about ₹200cr a year, the share count rises about 37% (the deal closed on 29 September 2026, when 1.98cr new shares worth ₹458cr went to REA India, now a 24.9% holder), and management ruled out acquisitions 11 weeks before agreeing this one. Next to CarTrade's profitable classifieds the call stays pass; there is no meaningful P/E to test.",
             watch: 'Housing.com losses falling each quarter now that it is consolidated (from Q3 FY27), and profit within 12–18 months as promised on 16 Oct 2026; continuing pre-tax margin above 5% once Housing.com is in; no share issues beyond the promoter warrants.',
+        },
+        {
+            company: 'Indiamart Intermesh', rank: 14, stance: 'HARVEST', segment: LISTINGS,
+            what: "India's largest online directory of business suppliers: about 2.18 lakh small firms pay yearly subscriptions to reach 41 million buyers; also owns Busy accounting software.",
+            view: "**A cash machine whose engine has stalled.** It has ₹3,553cr of cash and treasury, no debt, a 30–32% margin and customers who prepay. But paying suppliers have been flat for a year, buyer enquiries fell 11%, collections grew 8%, and about 30% of pre-tax profit is treasury income; AI search is an open question. The price needs about {need:Indiamart Intermesh|13}% a year against my ~10%. **4 Nov 2026 (after the Q2 call):** Revenue rose 10% to ₹429cr, collections 9% and deferred revenue 16%, and the company-basis margin reached 37%. But paying suppliers fell again, by 615 to about 2.17 lakh, on churn among the cheapest (Silver) plans, and management accepts losing 10–20% of search traffic as it keeps data behind a login against AI scrapers. Other income was −₹8cr on bond losses it expects to reverse.",
+            watch: 'Net supplier additions turning positive (−615 in Q2); buyer enquiries stabilising as AI search spreads; collections growth staying above 8%.',
+        },
+        {
+            company: 'Crizac', rank: 15, stance: 'HARVEST', segment: B2B,
+            what: "Recruits overseas students for British universities through 17,400+ local agents and earns a commission per enrolment; 98.7% of revenue comes from the UK. Not a retailer.",
+            view: "**Highly profitable, in a shrinking market.** It earns about 27% at EBITDA, holds ₹570cr of net cash, pays out over 40% of profit and has doubled its share of UK study visas. But revenue fell 4% in Q1, FY27 is now guided flat after the CFO's 15–17%, Britain is cutting post-study visas and adding a levy, and a ₹55cr fee is unexplained. The price needs about {need:Crizac|9}% a year against my ~7%, which now {label:Crizac|fits}; I still wait, because a cheap price on a business guiding no growth only pays if H2 recovers, and nothing filed since the Q1 call settles that (14 October 2026).",
+            watch: 'H2 FY27 revenue at least matching H2 FY26; signed Australian or US contracts producing revenue; promoter sales to reach 75%.',
         },
     ],
 

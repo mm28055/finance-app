@@ -34,10 +34,11 @@ export const oil: SectorOverview = {
             'Chennai Petroleum Corporation': 0,
             'Aegis Vopak Terminals': 20,
             'TruAlt Bioenergy': 12,
+            'Aegis Logistics': 14,
         },
     },
     standfirst:
-        "Ten companies that earn from oil and gas, or from replacing them, in four different ways. Four rent out rigs, compressors and crews or drill exploration holes: Deep Industries, Jindal Drilling, Asian Energy and South West Pinnacle. Three turn oil into products: Chennai Petroleum refines crude for Indian Oil, Gulf Oil sells branded lubricants, and Gandhar makes white oils for creams and medicines. Two run tank terminals at ports: Aegis Vopak and Ganesh Benzoplast. One, TruAlt Bioenergy, makes the ethanol that is blended into petrol and is building compressed-biogas and jet-fuel plants. 2026 has been shaped by the near-closure of the Strait of Hormuz, which gave refiners and white-oil makers record spreads, cut India's LPG imports and left lubricant makers short of base oil, while the ethanol maker's volumes were set by an oil-company tender and a court case. This note draws on both recent earnings calls, the FY26 annual reports, rating reports and forecasts from EIA, IEA, ICRA and others; every chart uses filed results.",
+        "Eleven companies that earn from oil and gas, or from replacing them, in four different ways. Four rent out rigs, compressors and crews or drill exploration holes: Deep Industries, Jindal Drilling, Asian Energy and South West Pinnacle. Three turn oil into products: Chennai Petroleum refines crude for Indian Oil, Gulf Oil sells branded lubricants, and Gandhar makes white oils for creams and medicines. Three run tank terminals at ports: Aegis Logistics (which also sells LPG inland, and moved here from Logistics on 22 December 2026), its terminal company Aegis Vopak, and Ganesh Benzoplast. One, TruAlt Bioenergy, makes the ethanol that is blended into petrol and is building compressed-biogas and jet-fuel plants. 2026 has been shaped by the near-closure of the Strait of Hormuz, which gave refiners and white-oil makers record spreads, cut India's LPG imports and left lubricant makers short of base oil, while the ethanol maker's volumes were set by an oil-company tender and a court case. This note draws on both recent earnings calls, the FY26 annual reports, rating reports and forecasts from EIA, IEA, ICRA and others; every chart uses filed results.",
     lastUpdated: '2026-09-23',
     asOfQuarter: 'Q1 FY27',
 
@@ -61,8 +62,10 @@ export const oil: SectorOverview = {
                 'Chennai Petroleum Corporation': [1, 7, 9, 12, 6],
                 'Aegis Vopak Terminals': [75, 73, 75, 74, 76],
                 'TruAlt Bioenergy': [14, -4, 19, 22, 21],
+                'Aegis Logistics': [14, 13, 17, 24, 30],
             },
             cellNotes: {
+                'Aegis Logistics': 'Q1 FY27: LPG distribution volumes nearly doubled and the margin per tonne stayed near ₹7,000 (company), partly helped by this year’s disrupted energy markets.',
                 'Gandhar Oil Refinery (India)': 'Q1 FY27 spread jumped to ₹28,145 a kilolitre from a normal ₹8,274 as oil markets were disrupted.',
                 'Chennai Petroleum Corporation': 'Swings with refining margins and gains or losses on crude stocks. The dashboard’s stored quarterly records for this company are zero; these figures are from the filings.',
                 'Deep Industries': 'Operating profit excludes other income. The company’s own margin (43.6% in Q1 FY27) and the dashboard’s stored margins include about ₹24cr a quarter of other income.',
@@ -92,6 +95,7 @@ export const oil: SectorOverview = {
                 'Chennai Petroleum Corporation': [-13, 35, 21, -3, 85],
                 'Aegis Vopak Terminals': [35, 26, 48, 22, 12],
                 'TruAlt Bioenergy': [54, -70, 72, -34, 106],
+                'Aegis Logistics': [7, 31, 1, 52, 37],
             },
         },
         {
@@ -114,6 +118,7 @@ export const oil: SectorOverview = {
                 'Chennai Petroleum Corporation': [20, 45, 35, 4, 35],
                 'Aegis Vopak Terminals': [null, 8, 8, 9, 8],
                 'TruAlt Bioenergy': [null, null, 11, 14, 10],
+                'Aegis Logistics': [17, 16, 15, 13, 13],
             },
         },
         {
@@ -136,6 +141,7 @@ export const oil: SectorOverview = {
                 'Chennai Petroleum Corporation': [43, 17, 24, 23, 29],
                 'Aegis Vopak Terminals': [null, 72, 85, 55, 74],
                 'TruAlt Bioenergy': [null, -72, 92, -14, 170],
+                'Aegis Logistics': [3, 1, 3, 20, -12],
             },
             cellNotes: {
                 'Aegis Vopak Terminals': 'Debtor days only; FY22 not filed.',
@@ -161,8 +167,10 @@ export const oil: SectorOverview = {
                 'Chennai Petroleum Corporation': [38, 101, 60, 130, 62, 74],
                 'Aegis Vopak Terminals': [null, 75, 85, 100, 102, 95],
                 'TruAlt Bioenergy': [null, 222, 21, 110, -99, 35],
+                'Aegis Logistics': [52, 53, 71, 51, 140, 83],
             },
             cellNotes: {
+                'Aegis Logistics': 'FY26: ₹2,028cr of operating cash on ₹1,452cr of operating profit.',
                 'TruAlt Bioenergy': 'FY26 operating cash was −₹296cr on ₹290cr of operating profit, as unsold ethanol and cheap maize piled up; the last column covers four years.',
                 'Jindal Drilling and Industries': 'FY25 operating cash (₹864cr) was far above operating profit (₹241cr), a year in which ₹607cr for the Jindal Pioneer rig was still owed; FY26 operating cash (₹178cr) came after ₹476cr of that was paid (annual report).',
             },
@@ -187,6 +195,7 @@ export const oil: SectorOverview = {
                 'Chennai Petroleum Corporation': [0.8, 7.0, 3.2, 1.1, 3.2, 3.4],
                 'Aegis Vopak Terminals': [null, -2.0, -58.0, 55.8, 0.1, null],
                 'TruAlt Bioenergy': [null, -5.6, -26.3, 4.3, -46.7, -19.4],
+                'Aegis Logistics': [-2.4, -2.1, 0.6, -5.7, 14.5, 1.6],
             },
         },
         {
@@ -214,6 +223,7 @@ export const oil: SectorOverview = {
                 'Chennai Petroleum Corporation': [3.4, 0.7, 0.6, 2.6, 0.1],
                 'Aegis Vopak Terminals': [null, 10.3, 8.0, 5.7, 5.0],
                 'TruAlt Bioenergy': [null, 10.9, 8.8, 4.6, 5.4],
+                'Aegis Logistics': [1.3, 1.0, 1.0, 1.3, -0.0],
             },
         },
         {
@@ -236,6 +246,7 @@ export const oil: SectorOverview = {
                 'Chennai Petroleum Corporation': [1.6, 0.5, 0.9, 1.2, 1.4, 1.1],
                 'Aegis Vopak Terminals': [null, 50.7, 118.0, 17.2, 75.9, null],
                 'TruAlt Bioenergy': [null, 36.2, 29.2, 13.6, 29.6, 25.0],
+                'Aegis Logistics': [8.5, 6.2, 8.7, 14.0, 9.9, 9.4],
             },
         },
         {
@@ -258,6 +269,7 @@ export const oil: SectorOverview = {
                 'Chennai Petroleum Corporation': [6.2, 10.0, 8.8, 8.1, 8.8],
                 'Aegis Vopak Terminals': [null, 0.1, 0.2, 0.2, 0.1],
                 'TruAlt Bioenergy': [null, 0.6, 0.9, 1.0, 0.8],
+                'Aegis Logistics': [1.9, 2.4, 1.7, 1.3, 1.3],
             },
         },
     ],
@@ -680,6 +692,12 @@ export const oil: SectorOverview = {
             what: "India's largest fuel-ethanol maker, with five distilleries in Karnataka that run on cane molasses and, since early 2026, maize and broken rice, selling mainly to the state oil companies; it also makes compressed biogas with GAIL and Sumitomo and plans a jet-fuel plant.",
             view: "**Built out, but the tender and maize decide the profit.** Q1 FY27 revenue doubled year on year to ₹627cr at a 21% margin on cheaply stocked maize, but it has only 44 crore litres of orders for FY27 against capacity of about 55, and at today's maize prices the margin falls from ₹15–16 a litre to ₹6–7. FY26 operating cash was −₹296cr, net debt is ₹1,562cr, CRISIL rates it A- on Negative outlook, and about 26% of its shares are pledged, with a new pledge added in September. The price needs about {need:TruAlt Bioenergy|16}% a year against my ~12%. 30 Oct 2026: after the share fell it needs only about {need:TruAlt Bioenergy|9}% and reads {label:TruAlt Bioenergy|fits}, but it stays wait: the Q2 margin fell to 12% on maize costs as warned, operating cash was −₹296cr in FY26, promoters pledged more shares in September, and the 2026-27 tender terms are still not confirmed. 1 Nov 2026, after the Q2 call. Revenue rose to ₹811cr on 10.8 crore litres, the margin fell to 14% (company) on maize up 25–30%, and H1 operating cash turned positive at ₹192cr as stock was run down. The MD said the new tender bars cane juice and B-heavy molasses, as reported; he hopes for 40–42 crore litres and expects the FY27 margin 1–2 points lower. The promoters are pledging more shares to buy more, toward 75%. 13 Nov 2026: the 2026-27 allocation (filed 12 Nov) is 27.48 crore litres from the state oil companies, mostly surplus food grain and maize, with nothing from cane juice or B-heavy molasses, plus 3 crore litres to Nayara and 7 crore carried over: about 37.5 crore litres against the 40–42 hoped for, with maize at about ₹66 a litre. Stays wait.",
             watch: 'Lifting the 2026-27 allocation (about 37.5 crore litres with Nayara and the carry-over) and the grain cost against ₹60–66 a litre; the promoter pledge released and operating cash turning positive; the first Sumitomo biogas plants running and how the jet-fuel plant is financed.',
+        },
+        {
+            company: 'Aegis Logistics', rank: 11, stance: 'PRICED', segment: TERMINALS,
+            what: "Owns LPG, chemical and ammonia terminals at seven Indian ports, much of it through the listed Aegis Vopak Terminals, and imports LPG to sell to factories, autogas stations and distributors.",
+            view: "**The best business here, priced for most of it, with a windfall inside.** Return on capital has held at 13–17% for five years, contracts run to 2038, and Q1 profit more than tripled to ₹545cr on a 30% margin and LPG sales up 91%. But the ₹7,000-a-tonne selling margin is partly war-driven, terminal volumes fell 3%, outsiders own 55% of Aegis Vopak, it raised ₹3,500cr from institutions at ₹1,210 a share on 16 Nov 2026 (about 8% more shares, within the ₹6,000cr approved), and on 13 October it agreed to buy 89.8% of Dubai's Tristar for US$809mn, a lower-margin international fuel-logistics business with about US$1.4bn of revenue, due to complete in Q4 FY27. The price needs about {need:Aegis Logistics|21}% a year against my ~14%. **24 Oct 2026:** growth estimate cut from 18% to 14%, because trailing profit includes two war-boosted quarters and even management's 25%-a-year goal from FY26 works out to about 16% a year from here, before more depreciation, interest and Aegis Vopak's share; the price no longer fits. **28 Oct 2026:** the price fitted briefly before my 24 October cut and is now well past it; Q2 profit rose 31% on revenue down 3.5%, and CARE put its AA rating on watch over the Tristar purchase, so it stays follow.",
+            watch: 'The LPG selling margin in H2 FY27 against ₹7,000 a tonne; terminal volumes after the Kandla–Gorakhpur pipeline link; how much of the US$809mn Tristar purchase the ₹3,500cr share sale covers, whether more of the ₹6,000cr is raised, and whether it closes in Q4 FY27.',
         },
     ],
 

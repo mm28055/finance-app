@@ -1135,7 +1135,255 @@ export const industrialRailwayCharts: Record<string, ProfileCharts> = {
             "inventory5y": -17,
             "payables5y": -1
         }
-    }
+    },
+    "Airfloa Rail Techno.": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 66
+                },
+                {
+                    "label": "Staff",
+                    "share": 6
+                },
+                {
+                    "label": "Other costs",
+                    "share": 8
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 20
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Hot-rolled steel price",
+            "periods": [
+                "H1 FY25",
+                "H2 FY25",
+                "H1 FY26",
+                "H2 FY26"
+            ],
+            "margin": [
+                25.9,
+                24.3,
+                24.2,
+                18.3
+            ],
+            "index": [
+                100,
+                94,
+                96,
+                94
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                17.0,
+                17.0,
+                32.0,
+                48.0,
+                64.0
+            ],
+            "ocf": [
+                null,
+                10.0,
+                3.0,
+                -4.0,
+                -57.0
+            ],
+            "fcf": [
+                null,
+                7.9399999999999995,
+                2.1,
+                -10.4,
+                -74.15
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "33.5x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "21.4x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹55cr",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "n/m",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "20%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                178,
+                244
+            ],
+            "inventoryDays": [
+                181,
+                125
+            ],
+            "payableDays": [
+                186,
+                105
+            ],
+            "cycleDays": [
+                172,
+                264
+            ],
+            "absorbed5y": -192,
+            "receivables5y": -150,
+            "inventory5y": -32,
+            "payables5y": 8
+        }
+    },
+    "Neetu Yoshi": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 50
+                },
+                {
+                    "label": "Staff",
+                    "share": 6
+                },
+                {
+                    "label": "Other costs",
+                    "share": 13
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 31
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Steel scrap price",
+            "periods": [
+                "H1 FY25",
+                "H2 FY25",
+                "H1 FY26",
+                "H2 FY26"
+            ],
+            "margin": [
+                31.4,
+                34.3,
+                31.8,
+                31.5
+            ],
+            "index": [
+                100,
+                93,
+                92,
+                92
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                1.0,
+                17.0,
+                23.0,
+                31.0
+            ],
+            "ocf": [
+                -2.0,
+                8.0,
+                12.0,
+                4.0
+            ],
+            "fcf": [
+                -9.0,
+                -7.0,
+                -3.0,
+                -49.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "34.3x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "27.4x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹9cr net cash",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "n/m",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "32%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY23",
+            "toYear": "FY26",
+            "debtorDays": [
+                73,
+                118
+            ],
+            "inventoryDays": [
+                16,
+                41
+            ],
+            "payableDays": [
+                12,
+                7
+            ],
+            "cycleDays": [
+                76,
+                152
+            ],
+            "absorbed5y": -42,
+            "receivables5y": -31,
+            "inventory5y": -5,
+            "payables5y": 1
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
@@ -1187,5 +1435,17 @@ export const industrialRailwayValuationInputs: Record<string, ValuationInput> = 
         "ttmEbitda": 85.0,
         "mcapAtWriting": 1700.0,
         "peAtWriting": 29.0
-    }
+    },
+    "Airfloa Rail Techno.": {
+        "netDebt": 55,
+        "ttmEbitda": 64.0,
+        "mcapAtWriting": 1314.0,
+        "peAtWriting": 33.5
+    },
+    "Neetu Yoshi": {
+        "netDebt": -9,
+        "ttmEbitda": 31.0,
+        "mcapAtWriting": 859.0,
+        "peAtWriting": 34.3
+    },
 };

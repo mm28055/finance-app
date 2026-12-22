@@ -1482,7 +1482,143 @@ export const electricalTransformersCharts: Record<string, ProfileCharts> = {
             "inventory5y": -67,
             "payables5y": 45
         }
-    }
+    },
+    "Vilas Transcore": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 82
+                },
+                {
+                    "label": "Power and factory costs",
+                    "share": 2
+                },
+                {
+                    "label": "Staff",
+                    "share": 3
+                },
+                {
+                    "label": "Other costs",
+                    "share": 2
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 11
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Copper price",
+            "periods": [
+                "H1 FY24",
+                "H2 FY24",
+                "H1 FY25",
+                "H2 FY25",
+                "H1 FY26",
+                "H2 FY26"
+            ],
+            "margin": [
+                9.4,
+                10.0,
+                11.1,
+                14.1,
+                13.5,
+                8.6
+            ],
+            "index": [
+                100,
+                98,
+                110,
+                110,
+                117,
+                133
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                27.0,
+                29.0,
+                30.0,
+                45.0,
+                51.0
+            ],
+            "ocf": [
+                13.0,
+                13.0,
+                49.0,
+                -42.0,
+                -2.0
+            ],
+            "fcf": [
+                11.01,
+                12.09,
+                47.79,
+                -80.47,
+                -41.15
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "25.8x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "18.4x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹55cr net cash",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "17%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "11%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                35,
+                61
+            ],
+            "inventoryDays": [
+                104,
+                70
+            ],
+            "payableDays": [
+                82,
+                27
+            ],
+            "cycleDays": [
+                57,
+                104
+            ],
+            "absorbed5y": -119,
+            "receivables5y": -34,
+            "inventory5y": -51,
+            "payables5y": 1
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
@@ -1546,5 +1682,11 @@ export const electricalTransformersValuationInputs: Record<string, ValuationInpu
         "ttmEbitda": 205.0,
         "mcapAtWriting": 8075.0,
         "peAtWriting": 55.4
-    }
+    },
+    "Vilas Transcore": {
+        "netDebt": -55,
+        "ttmEbitda": 51.0,
+        "mcapAtWriting": 994.0,
+        "peAtWriting": 25.8
+    },
 };

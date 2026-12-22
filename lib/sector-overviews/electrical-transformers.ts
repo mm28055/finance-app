@@ -8,7 +8,7 @@ const FY = ['FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 
 // Segment labels. The metric grid, the moat table and the company cards are grouped by these.
 const MAKERS = 'Transformer makers';
-const PARTS = 'Components: bushings, reactors, instruments';
+const PARTS = 'Components: cores, bushings, reactors, instruments';
 const MV = 'Medium-voltage equipment (multinational)';
 
 export const electricalTransformers: SectorOverview = {
@@ -33,10 +33,11 @@ export const electricalTransformers: SectorOverview = {
             'Quality Power El': 22,
             'Rishabh Instruments': 16,
             'Schneider Ele. Infra': 15,
+            'Vilas Transcore': 12,
         },
     },
     standfirst:
-        "Ten companies riding India's largest ever grid build-out and a global shortage of transformers. Six make transformers, three make the parts that go inside or alongside them, and one (Schneider) makes medium-voltage equipment for a multinational parent. Every one has a full order book, so the order book does not separate them. What does: which voltage classes each factory is approved for, how much of each contract passes on copper and steel price rises, whether profit turns into cash, and what the annual reports and rating notes say that the calls did not. Every chart uses filed results and five years of history.",
+        "Eleven companies riding India's largest ever grid build-out and a global shortage of transformers. Six make transformers, four make the parts that go inside or alongside them, and one (Schneider) makes medium-voltage equipment for a multinational parent. Every one has a full order book, so the order book does not separate them. What does: which voltage classes each factory is approved for, how much of each contract passes on copper and steel price rises, whether profit turns into cash, and what the annual reports and rating notes say that the calls did not. Every chart uses filed results and five years of history. Vilas Transcore, which makes transformer cores, joined from Industrials on 22 December 2026.",
     lastUpdated: '2026-09-23',
     asOfQuarter: 'Q1 FY27',
 
@@ -60,6 +61,7 @@ export const electricalTransformers: SectorOverview = {
                 'Quality Power El': [18, 17, 28, 11, 18],
                 'Rishabh Instruments': [15, 17, 17, 16, 17],
                 'Schneider Ele. Infra': [11, 13, 17, 8, 5],
+                'Vilas Transcore': [null, 14, null, 9, null],
             },
             cellNotes: {
                 'Shilchar Tech.': 'Q1 FY27: company EBITDA including other income was 21.7%. Margins fell as exports stalled on freight costs and only 50–60% of raw-material inflation was passed on.',
@@ -88,6 +90,7 @@ export const electricalTransformers: SectorOverview = {
                 'Quality Power El': [190, 119, 289, 160, 32],
                 'Rishabh Instruments': [12, 8, 2, 10, 4],
                 'Schneider Ele. Infra': [5, 8, 20, 1, 5],
+                'Vilas Transcore': [null, 41, null, 21, null],
             },
             cellNotes: {
                 'Shilchar Tech.': 'Q1 FY27: about ₹30–35cr of export shipments did not move because customers deferred collection when container costs rose three to five times.',
@@ -116,6 +119,7 @@ export const electricalTransformers: SectorOverview = {
                 'Quality Power El': [null, 28, 31, 27, 32],
                 'Rishabh Instruments': [15, 14, 10, 5, 14],
                 'Schneider Ele. Infra': [14, 26, 38, 41, 30],
+                'Vilas Transcore': [23, 22, 21, 22, 16],
             },
         },
         {
@@ -138,6 +142,7 @@ export const electricalTransformers: SectorOverview = {
                 'Quality Power El': [154, 82, 23, 167, 63],
                 'Rishabh Instruments': [174, 178, 189, 165, 184],
                 'Schneider Ele. Infra': [30, 56, 65, 56, 61],
+                'Vilas Transcore': [57, 84, 40, 103, 104],
             },
         },
         {
@@ -159,6 +164,7 @@ export const electricalTransformers: SectorOverview = {
                 'Quality Power El': [39, 138, 133, 95, 45, 74],
                 'Rishabh Instruments': [18, 36, 106, 133, 85, 73],
                 'Schneider Ele. Infra': [140, 52, 64, 80, 60, 71],
+                'Vilas Transcore': [48, 45, 163, -93, -4, 17],
             },
             cellNotes: {
                 'Transformers & Rect': 'FY26: −₹105cr of operating cash on ₹383cr of operating profit, as inventory and receivables swelled. Five years: ₹111cr of cash on ₹1,039cr.',
@@ -187,6 +193,7 @@ export const electricalTransformers: SectorOverview = {
                 'Quality Power El': [2.7, 10.7, 1.3, 10.7, -5.2, 1.1],
                 'Rishabh Instruments': [-0.6, -0.4, 1.0, -1.5, -0.3, -0.3],
                 'Schneider Ele. Infra': [6.1, 2.8, 5.9, 9.3, 4.2, 5.8],
+                'Vilas Transcore': [4.7, 4.3, 15.4, -22.8, -8.9, -3.1],
             },
             cellNotes: {
                 'Supreme Power': 'FY24–FY26: building the new Kannur plant.',
@@ -216,6 +223,7 @@ export const electricalTransformers: SectorOverview = {
                 'Quality Power El': [-2.4, -1.3, -0.3, -3.1, -1.2],
                 'Rishabh Instruments': [0.0, 0.0, -1.3, -2.0, -1.0],
                 'Schneider Ele. Infra': [6.4, 3.6, 1.8, 0.9, 0.7],
+                'Vilas Transcore': [-1.3, -1.2, -2.4, -2.2, -1.1],
             },
             cellNotes: {
                 'Voltamp Transformers': 'Includes a ₹995cr investment portfolio as cash.',
@@ -243,6 +251,7 @@ export const electricalTransformers: SectorOverview = {
                 'Quality Power El': [2.2, 6.7, 15.9, 7.7, 13.6, 11.1],
                 'Rishabh Instruments': [3.4, 5.3, 10.0, 10.6, 14.2, 9.3],
                 'Schneider Ele. Infra': [1.7, 2.1, 2.6, 2.4, 3.6, 2.6],
+                'Vilas Transcore': [0.9, 0.3, 0.4, 10.9, 8.5, 5.0],
             },
         },
         {
@@ -265,6 +274,7 @@ export const electricalTransformers: SectorOverview = {
                 'Quality Power El': [5.4, 6.3, 4.6, 1.4, 3.5],
                 'Rishabh Instruments': [2.1, 2.6, 2.6, 2.3, 2.1],
                 'Schneider Ele. Infra': [5.0, 5.6, 5.5, 6.3, 6.3],
+                'Vilas Transcore': [6.3, 8.3, 9.4, 11.0, 5.7],
             },
             cellNotes: {
                 'Atlanta Electricals': 'FY26: new plants and the Atlanta Trafo purchase added fixed assets.',
@@ -708,6 +718,12 @@ export const electricalTransformers: SectorOverview = {
             what: "Schneider Electric's Indian listed unit: distribution transformers, medium-voltage switchgear and ring main units up to 33 kV, protection relays and grid software.",
             view: "**A good franchise at a price that ignores its margins.** Q1 orders were a record ₹915cr and the backlog ₹2,169cr, with data centres and chip plants over a fifth of it. But the Q1 operating margin was 5%, only 20–25% of the backlog reprices, it pays about ₹118cr a year in fees to its parent, all its borrowing is from the group, and its auditor reported ₹2.18cr of missing inventory. The price needs about {need:Schneider Ele. Infra|39}% growth a year against my ~15%.",
             watch: 'Operating margin back above 12% in Q2–Q3; the promised product-mix disclosure; parent fees as a share of sales.',
+        },
+        {
+            company: 'Vilas Transcore', rank: 11, stance: 'CYCLICAL', segment: PARTS,
+            what: "Transformer cores and laminations from imported electrical steel, plus radiators, nanocrystalline cores and copper conductors; SME-listed.",
+            view: "**Growing into a transformer boom as a price-taker.** Volume rose 65% in FY26 and capacity tripled, but revenue grew only about 30% as steel prices fell, guidance was cut within four months, and operating cash has been negative for two years. It buys ₹35cr a year from its MD's own company and keeps 75% of a new venture with the promoter. The price needs about {need:Vilas Transcore|16}% a year against my ~12%. 1 Nov 2026: the price now reads {label:Vilas Transcore|fits} after a 17% fall, but it stays pass: operating cash has been negative for two years and the related-party buying continues; no new filings.",
+            watch: 'Positive operating cash in H1 FY27; related-party purchases from Atlas; PAT margin holding at 7% or more.',
         },
     ],
 

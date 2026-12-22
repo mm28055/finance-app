@@ -2,110 +2,6 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const commercialCharts: Record<string, ProfileCharts> = {
-    "Redington": {
-        "costSplit": {
-            "year": "FY26",
-            "parts": [
-                {
-                    "label": "Goods and materials bought",
-                    "share": 95
-                },
-                {
-                    "label": "Staff",
-                    "share": 1
-                },
-                {
-                    "label": "Other costs",
-                    "share": 1
-                },
-                {
-                    "label": "Operating profit",
-                    "share": 3
-                }
-            ],
-            "note": "Filed expense split (Screener). Materials include changes in stock."
-        },
-        "profitVsCash": {
-            "years": [
-                "FY22",
-                "FY23",
-                "FY24",
-                "FY25",
-                "FY26"
-            ],
-            "ebitda": [
-                1839.0,
-                2203.0,
-                2009.0,
-                2154.0,
-                2348.0
-            ],
-            "ocf": [
-                989.0,
-                -3234.0,
-                1079.0,
-                293.0,
-                231.0
-            ],
-            "fcf": [
-                863.0,
-                -3396.0,
-                957.0,
-                130.0,
-                49.0
-            ]
-        },
-        "stats": [
-            {
-                "label": "P/E",
-                "value": "17.4x"
-            },
-            {
-                "label": "EV/EBITDA",
-                "value": "13.0x",
-                "note": "Market value plus net debt, ÷ operating profit over the last year."
-            },
-            {
-                "label": "Net debt",
-                "value": "₹1,720cr",
-                "note": "Borrowings including leases, minus cash, latest year end."
-            },
-            {
-                "label": "Cash conversion, 5 yrs",
-                "value": "-6%",
-                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
-            },
-            {
-                "label": "Operating margin FY26",
-                "value": "2%"
-            }
-        ],
-        "statsAsOf": "23 Sep 2026",
-        "workingCapital": {
-            "fromYear": "FY22",
-            "toYear": "FY26",
-            "debtorDays": [
-                51,
-                66
-            ],
-            "inventoryDays": [
-                27,
-                26
-            ],
-            "payableDays": [
-                63,
-                58
-            ],
-            "cycleDays": [
-                15,
-                34
-            ],
-            "absorbed5y": -9599,
-            "receivables5y": -14320,
-            "inventory5y": -4813,
-            "payables5y": 9592
-        }
-    },
     "WeWork India": {
         "costSplit": {
             "year": "FY26",
@@ -1733,12 +1629,6 @@ export const commercialCharts: Record<string, ProfileCharts> = {
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const commercialValuationInputs: Record<string, ValuationInput> = {
-    "Redington": {
-        "netDebt": 1720,
-        "ttmEbitda": 2537.0,
-        "mcapAtWriting": 31349.0,
-        "peAtWriting": 17.4
-    },
     "WeWork India": {
         "netDebt": 5215,
         "ttmEbitda": 1676.0,

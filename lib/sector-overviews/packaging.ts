@@ -39,10 +39,11 @@ export const packaging: SectorOverview = {
             'AGI Greenpac': 10,
             'Cosmo First': 12,
             'Ester Industries': null,
+            'Time Technoplast': 18,
         },
     },
     standfirst:
-        "Ten companies that turn polymer, board, sand and film into the thing your product arrives in. In 2026 most of their revenue growth is price: the West Asia war pushed polypropylene up by as much as 70%, and they passed it on while Indian FMCG volumes fell. What matters is who earns a fee per kilo that customers cannot easily move, who owns only a spread, whose new capacity has buyers, and what the annual reports say about debt, pay and related parties. This note draws on each company's last two earnings calls, latest presentation, annual report and rating report, and on sector data from NielsenIQ, Pharmarack, CRISIL and the government's plastic-waste rules. Every chart uses filed results and five years of history.",
+        "Eleven companies that turn polymer, board, sand and film into the thing your product arrives in. In 2026 most of their revenue growth is price: the West Asia war pushed polypropylene up by as much as 70%, and they passed it on while Indian FMCG volumes fell. What matters is who earns a fee per kilo that customers cannot easily move, who owns only a spread, whose new capacity has buyers, and what the annual reports say about debt, pay and related parties. This note draws on each company's last two earnings calls, latest presentation, annual report and rating report, and on sector data from NielsenIQ, Pharmarack, CRISIL and the government's plastic-waste rules. Every chart uses filed results and five years of history. Time Technoplast (plastic drums, containers and composite gas cylinders) joined from Plastics on 22 December 2026.",
     lastUpdated: '2026-09-27',
     asOfQuarter: 'Q1 FY27',
 
@@ -66,6 +67,7 @@ export const packaging: SectorOverview = {
                 'AGI Greenpac': [21, 25, 24, 21, 22],
                 'Cosmo First': [12, 11, 8, 12, 12],
                 'Ester Industries': [6, 4, 5, 12, 11],
+                'Time Technoplast': [14, 15, 15, 14, 13],
             },
             cellNotes: {
                 'Huhtamaki India': 'Q1 FY27 was helped by customers stockpiling ahead of price rises, management said.',
@@ -91,6 +93,7 @@ export const packaging: SectorOverview = {
                 'AGI Greenpac': [22, 1, -4, 5, 14],
                 'Cosmo First': [16, 21, 28, 37, 46],
                 'Ester Industries': [18, 7, -2, 8, 28],
+                'Time Technoplast': [10, 10, 13, 14, 25],
             },
         },
         {
@@ -112,6 +115,7 @@ export const packaging: SectorOverview = {
                 'AGI Greenpac': [9, 15, 18, 20, 20],
                 'Cosmo First': [31, 17, 7, 10, 11],
                 'Ester Industries': [14, 4, -5, 6, 3],
+                'Time Technoplast': [12, 13, 16, 17, 17],
             },
         },
         {
@@ -134,6 +138,7 @@ export const packaging: SectorOverview = {
                 'AGI Greenpac': [156, 87, 47, 172, 189],
                 'Cosmo First': [63, 25, 0, 17, 10],
                 'Ester Industries': [139, 121, 90, 101, 108],
+                'Time Technoplast': [161, 150, 141, 143, 161],
             },
         },
         {
@@ -155,6 +160,7 @@ export const packaging: SectorOverview = {
                 'AGI Greenpac': [68, 113, 105, 70, 96, 92],
                 'Cosmo First': [84, 121, 134, 58, 103, 97],
                 'Ester Industries': [36, 62, null, 76, 96, 76],
+                'Time Technoplast': [58, 64, 59, 55, 26, 50],
             },
         },
         {
@@ -177,6 +183,7 @@ export const packaging: SectorOverview = {
                 'AGI Greenpac': [-20.0, 10.6, 13.1, 6.9, 6.6, 5.5],
                 'Cosmo First': [6.5, 2.8, -2.0, -11.6, -0.4, -0.8],
                 'Ester Industries': [-31.7, -17.9, -2.7, 6.3, 2.0, -7.9],
+                'Time Technoplast': [2.8, 3.4, 4.5, 4.3, -2.2, 2.3],
             },
         },
         {
@@ -200,6 +207,7 @@ export const packaging: SectorOverview = {
                 'AGI Greenpac': [4.2, 1.0, 0.5, 0.3, 0.3],
                 'Cosmo First': [1.3, 2.3, 5.5, 4.9, 4.2],
                 'Ester Industries': [3.4, 8.2, null, 4.0, 6.7],
+                'Time Technoplast': [1.6, 1.4, 1.0, 0.7, 0.2],
             },
             cellNotes: {
                 'Knack Packaging': 'Screener has no FY26 balance sheet for it yet.',
@@ -225,6 +233,7 @@ export const packaging: SectorOverview = {
                 'AGI Greenpac': [32.7, 12.3, 11.2, 10.0, 14.9, 14.8],
                 'Cosmo First': [9.3, 12.4, 11.5, 17.3, 11.3, 12.3],
                 'Ester Industries': [37.3, 23.1, 6.9, 2.4, 4.4, 14.1],
+                'Time Technoplast': [5.2, 5.2, 3.6, 3.6, 6.1, 4.7],
             },
         },
         {
@@ -247,6 +256,7 @@ export const packaging: SectorOverview = {
                 'AGI Greenpac': [0.9, 1.2, 1.2, 1.2, 1.3],
                 'Cosmo First': [3.0, 2.1, 1.6, 1.6, 1.5],
                 'Ester Industries': [2.8, 1.1, 1.1, 1.3, 1.4],
+                'Time Technoplast': [2.8, 3.1, 3.6, 4.0, 4.3],
             },
         },
     ],
@@ -671,6 +681,12 @@ export const packaging: SectorOverview = {
             what: "Polyester (BOPET) film maker with patented specialty polymers, recycled PET and a 50:50 textile-recycling venture (ELITe) with Loop Industries.",
             view: "**A cyclical upswing on a heavy balance sheet.** Q1 FY27 operating profit more than doubled to ₹49cr on film spreads of ₹28–30 a kilo and a profitable Hyderabad subsidiary, but the last four quarters still show a small loss, gross debt is ₹722cr against a market value near {mcap:Ester Industries|₹900cr}, and specialty-polymer guidance was cut. Its share of ELITe's equity probably exceeds the ₹140cr set aside by about ₹100cr. Loss-making, so no growth estimate.",
             watch: 'Gross debt down to ₹620cr by March 2027; final anti-dumping duties on PET film; specialty-polymer demand recovering by Q4 FY27.',
+        },
+        {
+            company: 'Time Technoplast', rank: 11, stance: 'COMPOUNDER', segment: IND,
+            what: "Makes industrial plastic packaging (drums, jerry cans, 1,000-litre bulk containers) in India and ten other countries, plus composite LPG and CNG cylinders, PE pipes and batteries.",
+            view: "**Steady compounding at a price that fits.** Profit rose from ₹316cr to ₹477cr in two years, resin is passed on monthly, composites grew 29% in Q1 and brought ₹430cr in H1, and on 6 Nov 2026 management lifted its guide to more than 25% profit growth a year for three years after a record Q2 (profit +27%). It dropped the Ebullient purchase. But first-half volume grew 13% against a 15% target, five-year cash conversion is 50%, and half the group is audited by other firms. The price asks for about {need:Time Technoplast|12}% a year against my ~18% estimate. A tailwind arrived on 12 Dec 2026: new household LPG connections may now be given only with 10 kg composite cylinders, which it supplies to the oil companies; the size of the orders is not yet known.",
+            watch: 'Working capital toward 100 days by March 2027; composites reaching ₹800–900cr this year, and orders from the oil companies under the new composite-only LPG connection rule; what happens to the ₹220cr of share-sale money left after Ebullient was dropped; the ₹134cr of non-core asset sales.',
         },
     ],
 

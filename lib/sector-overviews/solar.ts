@@ -10,6 +10,7 @@ const FY = ['FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 const EPC = 'EPC and developers — building solar and battery plants';
 const CELLS = 'Cell makers — the scarce part of the chain';
 const MODULES = 'Module assemblers — the crowded part, now building cells';
+const GLASS = 'Solar glass — sold to module makers';
 const POWER = 'Power sellers — owning plants and selling green power to companies';
 
 export const solarPvCellsEpc: SectorOverview = {
@@ -25,7 +26,6 @@ export const solarPvCellsEpc: SectorOverview = {
         // My base-case earnings growth, % a year over three to five years (section 6).
         myGrowth: {
             'Waaree Renewables': 8,
-            'Clean Max Env. Energ': 30,
             'Oriana Power': 10,
             'Emmvee Photovoltaic Power Ltd': 12,
             'Alpex Solar': 10,
@@ -35,10 +35,13 @@ export const solarPvCellsEpc: SectorOverview = {
             'Vikram Solar': 0,
             'Insolation Energy': 5,
             'Saatvik Green': 5,
+            'Sterling and Wilson': 4,
+            'Solarworld Energy So': 3,
+            'Borosil Renewables': 10,
         },
     },
     standfirst:
-        "Eleven solar companies across the chain. One owns solar and wind plants and sells their power to companies on contracts of about 23 years (CleanMax, the listed Clean Max Enviro Energy Solutions). Two build solar and battery plants for others (Waaree Renewables, the Waaree group's EPC arm, and Oriana Power). Two make solar cells, the scarce part of the chain in India (Emmvee and Websol). Six assemble modules and are rushing to build cell plants (Vikram, Saatvik, Insolation, Solex, Alpex and Australian Premium Solar). India has about 233 GW of module factories running at 35–40% of capacity but only about 35 GW of cells, so profit has moved from assemblers to cell makers; yet cell capacity is forecast to reach about 100 GW by December 2027, new tender awards have collapsed, and US duties of about 249% have shut the export outlet. For CleanMax, which buys modules, the glut helps; its risks are debt, grid curtailment and state power rules. This note draws on both recent earnings calls, the FY26 annual report and the rating reports of every company, and on ICRA, CRISIL, CareEdge, IEEFA–JMK and Mercom; every chart uses filed results.",
+        "Thirteen solar companies across the chain. Four build solar and battery plants for others (Waaree Renewables, the Waaree group's EPC arm, Oriana Power, and Sterling and Wilson and Solarworld, which moved here from Construction on 22 December 2026). One, Borosil Renewables, makes the solar glass that covers the panels (moved from Industrials the same day). Two make solar cells, the scarce part of the chain in India (Emmvee and Websol). Six assemble modules and are rushing to build cell plants (Vikram, Saatvik, Insolation, Solex, Alpex and Australian Premium Solar). India has about 233 GW of module factories running at 35–40% of capacity but only about 35 GW of cells, so profit has moved from assemblers to cell makers; yet cell capacity is forecast to reach about 100 GW by December 2027, new tender awards have collapsed, and US duties of about 249% have shut the export outlet. For CleanMax, which buys modules, the glut helps; its risks are debt, grid curtailment and state power rules. This note draws on both recent earnings calls, the FY26 annual report and the rating reports of every company, and on ICRA, CRISIL, CareEdge, IEEFA–JMK and Mercom; every chart uses filed results. CleanMax, which owns solar and wind plants and sells their power to companies, moved to Utilities on 22 December 2026.",
     lastUpdated: '2026-09-23',
     asOfQuarter: 'Q1 FY27',
 
@@ -52,16 +55,17 @@ export const solarPvCellsEpc: SectorOverview = {
             source: 'Filed quarterly results (Screener), all consolidated. Oriana and Australian Premium Solar report half-yearly, so their figures sit in the Q2 and Q4 columns. Operating profit ÷ sales.',
             note: 'The split that matters: cell makers earn 34–47% (Emmvee, Websol) because Indian cells are scarce; EPC firms 19–23%; plain module assemblers have fallen to 7–15% as module capacity floods the market. CleanMax, which sells power from plants it owns, earns about half its sales as operating profit, but most of that goes on interest and depreciation.',
             cellNotes: {
-                'Clean Max Env. Energ': 'A power seller, not a manufacturer. The dip from 62–66% to 48–51% is mix: its low-margin plant-building business (RE Services) jumped from ₹41cr to ₹300cr of Q1 revenue. Its power-sales business alone earned 84% in Q1 FY27, up from 76% (company). Screener excludes other income; the company’s own EBITDA includes it.',
                 'Emmvee Photovoltaic Power Ltd': 'Q4 FY26 is 33% from the filing (operating profit ₹571cr, profit after tax ₹392cr); the dashboard stores that quarter’s profit rows as zero.',
                 'Oriana Power': 'Half-yearly reporter: H1 FY26 23%, H2 FY26 21% (Screener). The dashboard’s stored Q4 row of zeros is really H2 FY26: sales ₹1,032cr, operating profit ₹218cr, profit ₹130cr.',
                 'Australian Prem': 'Half-yearly reporter: the Q4 column is H2 FY26. The dashboard’s stored trailing revenue (₹1,123cr) is wrong; FY26 sales were ₹708cr.',
                 'Saatvik Green': 'Screener operating margin, excluding other income. The company’s own figures, which the dashboard stores, include it: Q1 FY27 8.3% against 6.6% here.',
                 'Insolation Energy': 'Q1 FY27 from Screener (sales ₹741cr, operating profit ₹72cr); the dashboard has no June-quarter row.',
+                'Borosil Renewables': 'Protected by import duties on solar glass; a fuel surcharge is being rolled back.',
+                'Solarworld Energy So': 'Q1 FY27 revenue was only ₹168cr, so fixed costs weigh heavily; the company blames war-related cost increases.',
+                'Sterling and Wilson': 'Q2 FY26 near zero; that half also booked most of the ₹611cr US arbitration loss below operating profit. The company’s own ‘operational EBITDA’, which strips out forex gains, was 5.9% for FY26 and 4.9% in Q1 FY27.',
             },
             values: {
                 'Waaree Renewables': [20, 20, 19, 19, 19],
-                'Clean Max Env. Energ': [66, 63, 62, 48, 51],
                 'Oriana Power': [null, 23, null, 21, null],
                 'Emmvee Photovoltaic Power Ltd': [34, 35, 36, 33, 35],
                 'Alpex Solar': [17, 15, 14, 13, 15],
@@ -71,6 +75,9 @@ export const solarPvCellsEpc: SectorOverview = {
                 'Vikram Solar': [21, 21, 19, 16, 8],
                 'Insolation Energy': [16, 11, 13, 14, 10],
                 'Saatvik Green': [19, 14, 12, 7, 7],
+                'Sterling and Wilson': [5, 0, 3, 8, 5],
+                'Solarworld Energy So': [13, 11, 11, 10, 7],
+                'Borosil Renewables': [18, 31, 32, 31, 31],
             },
         },
         {
@@ -82,11 +89,10 @@ export const solarPvCellsEpc: SectorOverview = {
             source: 'Filed quarterly revenue, each quarter against the same quarter a year earlier. Blank where a newly listed company did not file the quarter a year earlier.',
             note: 'Growth has been extraordinary as India installs record solar capacity, but it is slowing: Saatvik’s revenue fell 44% in Q1 and Solex’s was flat.',
             cellNotes: {
-                'Clean Max Env. Energ': 'Listed in March 2026; Screener’s quarterly history starts in December 2024, so the first two quarters are blank. Q1 FY27’s 107% includes a six-fold jump in plant-building revenue; power sales grew 47%.',
+                'Sterling and Wilson': 'About ₹9,000cr of the ₹13,000cr order book sits in six projects that had not started by the Q1 call; the company expects Q2 to be flat with Q1.',
             },
             values: {
                 'Waaree Renewables': [156, 48, 136, 131, 53],
-                'Clean Max Env. Energ': [null, null, 13, 25, 107],
                 'Oriana Power': [null, 117, null, 64, null],
                 'Emmvee Photovoltaic Power Ltd': [null, 181, 118, 62, 51],
                 'Alpex Solar': [394, 178, 245, 106, 32],
@@ -96,6 +102,9 @@ export const solarPvCellsEpc: SectorOverview = {
                 'Vikram Solar': [80, 94, 8, 22, 38],
                 'Insolation Energy': [null, null, 77, 100, 105],
                 'Saatvik Green': [272, 62, 143, 75, -44],
+                'Sterling and Wilson': [93, 70, 14, -23, -10],
+                'Solarworld Energy So': [202, -3, 184, 235, 147],
+                'Borosil Renewables': [-6, 2, 8, 18, 17],
             },
         },
         {
@@ -109,7 +118,6 @@ export const solarPvCellsEpc: SectorOverview = {
             note: 'Returns of 30–80% are far above what manufacturing normally earns; they reflect a boom in demand and a shortage of Indian cells, not a permanent level. Waaree Renewables, an EPC firm, needs little capital. CleanMax’s 6–10% is typical of a power producer carrying plants under construction and young plants still in their first years.',
             values: {
                 'Waaree Renewables': [23, 84, 100, 82, 83],
-                'Clean Max Env. Energ': [10, 7, 8, 7, 6],
                 'Oriana Power': [38, 26, 38, 42, 40],
                 'Emmvee Photovoltaic Power Ltd': [9, 6, 7, 28, 45],
                 'Alpex Solar': [7, 14, 26, 51, 44],
@@ -119,6 +127,12 @@ export const solarPvCellsEpc: SectorOverview = {
                 'Vikram Solar': [2, 13, 22, 26, 31],
                 'Insolation Energy': [null, 20, 48, 35, 22],
                 'Saatvik Green': [null, null, 51, 52, 33],
+                'Sterling and Wilson': [-66, -65, 4, 17, 27],
+                'Solarworld Energy So': [null, 35, 68, 40, 24],
+                'Borosil Renewables': [null, null, -4, -4, 25],
+            },
+            cellNotes: {
+                'Sterling and Wilson': 'Losses in FY22–FY23 came from old overseas projects. Infomerics puts adjusted net worth at only ₹416cr in September 2025, so returns on capital look high on a small base.',
             },
         },
         {
@@ -132,7 +146,6 @@ export const solarPvCellsEpc: SectorOverview = {
             note: 'Emmvee’s cycle has risen from 94 to 159 days as its stock grew; Waaree Renewables collects from clients about as fast as it pays suppliers.',
             values: {
                 'Waaree Renewables': [-54, 9, 3, 26, 19],
-                'Clean Max Env. Energ': [52, 67, 66, 46, 53],
                 'Oriana Power': [72, 99, 75, 146, 89],
                 'Emmvee Photovoltaic Power Ltd': [94, 93, 108, 136, 159],
                 'Alpex Solar': [91, 97, 65, 53, 74],
@@ -142,6 +155,13 @@ export const solarPvCellsEpc: SectorOverview = {
                 'Vikram Solar': [66, 152, 117, 75, 13],
                 'Insolation Energy': [52, 78, 48, 32, 66],
                 'Saatvik Green': [null, 56, 75, 88, 69],
+                'Sterling and Wilson': [55, 143, 100, 73, 87],
+                'Solarworld Energy So': [105, 60, 12, 32, -22],
+                'Borosil Renewables': [null, 447, 196, 174, 96],
+            },
+            cellNotes: {
+                'Solarworld Energy So': 'Negative because payables (150 days) exceed debtors (92 days).',
+                'Sterling and Wilson': 'Screener gives debtor days only. The company reports negative net working capital (−₹260cr at June 2026), shrinking from −₹407cr two quarters earlier.',
             },
         },
         {
@@ -154,7 +174,6 @@ export const solarPvCellsEpc: SectorOverview = {
             note: 'Operating cash is after tax, so 70–80% is healthy. Oriana, Vikram and Waaree Renewables convert well; Alpex, Saatvik, Australian Premium Solar and Insolation have turned little of their boom-year profit into cash.',
             values: {
                 'Waaree Renewables': [179, 77, 62, 97, 45, 65],
-                'Clean Max Env. Energ': [147, 247, 12, 156, 153, 134],
                 'Oriana Power': [75, 84, 2, 123, 85, 88],
                 'Emmvee Photovoltaic Power Ltd': [124, 105, 195, 87, 12, 46],
                 'Alpex Solar': [-20, -58, -14, 55, -36, -12],
@@ -164,10 +183,13 @@ export const solarPvCellsEpc: SectorOverview = {
                 'Vikram Solar': [341, 104, 38, 59, 73, 73],
                 'Insolation Energy': [64, -5, 37, 70, -25, 14],
                 'Saatvik Green': [null, 33, 30, 13, -5, 6],
+                'Sterling and Wilson': [null, null, null, 14, -82, null],
+                'Solarworld Energy So': [-200, -33, 10, 50, -34, 0],
+                'Borosil Renewables': [null, -4, 119, 172, 96, 84],
             },
             cellNotes: {
+                'Sterling and Wilson': 'Operating profit was negative in FY22–FY24, so the ratio has no meaning for those years or for five years together.',
                 'Emmvee Photovoltaic Power Ltd': 'FY26 operating cash was only 12% of operating profit as stock and receivables built up.',
-                'Clean Max Env. Energ': 'Above 100% in most years because clients pay within about 22–25 days and some customer money (advances, client equity in plant companies) flows through operations. FY24 (12%) was the exception.',
             },
         },
         {
@@ -180,11 +202,11 @@ export const solarPvCellsEpc: SectorOverview = {
             source: 'Filed cash-flow statements (Screener): operating cash minus spending on fixed assets, as a share of sales. The last column uses all five years.',
             note: 'Only Waaree Renewables, Vikram, Websol and Oriana have produced free cash over their filed years. The cell plants now being built will absorb far more. CleanMax’s deeply negative figures are its business model: it spends two to three times its sales on new plants each year, mostly with project loans.',
             cellNotes: {
-                'Clean Max Env. Energ': 'FY26 capex was ₹5,754cr against sales of ₹1,913cr (Screener). Each plant is funded 70–80% with project debt and repaid from 23-year power contracts, so negative free cash is expected while it grows.',
+                'Solarworld Energy So': 'FY25–FY26 include the 1.55 GW solar-module line and the battery-pack line.',
+                'Sterling and Wilson': 'FY22–FY23 losses came from old overseas projects, before Reliance bought in.',
             },
             values: {
                 'Waaree Renewables': [22.8, -5.1, 13.4, 12.6, 5.0, 8.0],
-                'Clean Max Env. Energ': [-53.7, -206.2, -128.1, -100.7, -210.3, -149.4],
                 'Oriana Power': [-0.8, -23.7, -29.2, 15.2, 10.1, 5.5],
                 'Emmvee Photovoltaic Power Ltd': [2.7, -62.5, -46.3, -15.5, -9.0, -17.1],
                 'Alpex Solar': [-1.2, -6.2, -4.1, 1.4, -20.2, -12.4],
@@ -194,6 +216,9 @@ export const solarPvCellsEpc: SectorOverview = {
                 'Vikram Solar': [3.2, 3.1, 3.2, 5.4, 8.0, 5.3],
                 'Insolation Energy': [2.8, -10.8, 1.8, 2.1, -24.3, -10.7],
                 'Saatvik Green': [null, -3.1, -1.5, -6.7, -13.8, -9.6],
+                'Sterling and Wilson': [-32.8, -91.2, 17.7, 0.5, -3.6, -13.4],
+                'Solarworld Energy So': [-14.3, -3.4, 1.4, -18.0, -8.0, -7.9],
+                'Borosil Renewables': [-28.5, -39.7, -10.8, -0.6, 14.4, -8.3],
             },
         },
         {
@@ -205,13 +230,13 @@ export const solarPvCellsEpc: SectorOverview = {
             invert: true,
             legend: ['More debt', 'Net cash'],
             cellNotes: {
-                'Clean Max Env. Energ': 'Screener: borrowings ₹12,684cr less cash ₹2,288cr at March 2026. The company counts ₹9,684cr at March and ₹11,809cr at June; on plants running more than a year it is about 3.8 times their operating profit (my arithmetic), the rest funds plants not yet earning.',
+                'Solarworld Energy So': 'FY22 operating profit was only ₹2cr, which inflates the ratio.',
+                'Sterling and Wilson': 'No figure for FY22–FY24 because operating profit was negative. Term-loan repayments are ₹615cr due in FY27.',
             },
             source: 'Filed balance sheets and profit and loss (Screener): borrowings (including leases) minus cash, ÷ operating profit. Treasury investments are counted as cash for Waaree Renewables, Emmvee, Vikram, Saatvik and Websol.',
             note: 'Below zero means more cash than debt. Vikram, Waaree Renewables and Emmvee hold net cash; Saatvik carries the most debt, and Emmvee is about to borrow ₹3,300cr for its cell plant. CleanMax is in a different league: about 9 times, as a power producer funding plants with long project loans.',
             values: {
                 'Waaree Renewables': [0.0, 0.3, -0.4, -0.7, -0.4],
-                'Clean Max Env. Energ': [4.3, 9.2, 7.3, 7.7, 9.2],
                 'Oriana Power': [2.3, 3.6, 1.4, 0.9, 0.6],
                 'Emmvee Photovoltaic Power Ltd': [3.9, 8.3, 7.7, 2.1, 0.0],
                 'Alpex Solar': [4.0, 2.8, 0.2, 0.3, 1.2],
@@ -221,6 +246,9 @@ export const solarPvCellsEpc: SectorOverview = {
                 'Vikram Solar': [9.6, 3.7, 1.8, -0.1, -1.2],
                 'Insolation Energy': [1.6, 2.4, 0.5, -1.3, 1.3],
                 'Saatvik Green': [null, 9.3, 1.7, 1.5, 1.6],
+                'Sterling and Wilson': [null, null, null, 0.9, 2.1],
+                'Solarworld Energy So': [20.0, 2.2, 0.3, -0.1, -2.2],
+                'Borosil Renewables': [-1.2, 1.9, 6.9, 2.3, -1.2],
             },
         },
         {
@@ -234,7 +262,6 @@ export const solarPvCellsEpc: SectorOverview = {
             note: 'Emmvee spent about 70% of its sales on plant in FY23 and FY24; the module makers now building cell lines (Alpex, Insolation, Saatvik) are raising spending sharply. CleanMax spends two to three times its sales, because it owns the plants it sells power from.',
             values: {
                 'Waaree Renewables': [3.7, 23.6, 1.3, 6.3, 3.7, 5.1],
-                'Clean Max Env. Energ': [115.5, 306.0, 134.2, 194.6, 300.8, 220.6],
                 'Oriana Power': [8.1, 35.6, 29.8, 14.2, 8.4, 13.5],
                 'Emmvee Photovoltaic Power Ltd': [20.5, 72.0, 70.9, 42.3, 12.9, 30.2],
                 'Alpex Solar': [0.6, 2.6, 2.9, 7.4, 14.9, 10.8],
@@ -244,6 +271,12 @@ export const solarPvCellsEpc: SectorOverview = {
                 'Vikram Solar': [8.4, 6.3, 2.9, 3.1, 5.9, 5.1],
                 'Insolation Energy': [1.4, 10.4, 2.3, 6.4, 20.9, 12.4],
                 'Saatvik Green': [null, 3.9, 5.5, 8.7, 13.2, 10.4],
+                'Sterling and Wilson': [0.3, 0.4, 0.0, 0.1, 0.1, 0.2],
+                'Solarworld Energy So': [0.0, 0.4, 0.0, 27.9, 4.4, 7.9],
+                'Borosil Renewables': [25.2, 39.1, 15.8, 7.4, 12.8, 17.6],
+            },
+            cellNotes: {
+                'Solarworld Energy So': 'FY25 is the Roorkee module line; a 1.2 GW cell plant planned from IPO money is now proposed as a 50:50 joint venture instead.',
             },
         },
         {
@@ -257,7 +290,6 @@ export const solarPvCellsEpc: SectorOverview = {
             note: 'Module assembly needs little plant (sales 5–17 times fixed assets); cell lines need far more (Emmvee and Websol about 2 times). A power producer needs most of all: CleanMax makes ₹0.2 of sales per ₹1 of plant, but on 23-year contracts.',
             values: {
                 'Waaree Renewables': [2.2, 4.7, 5.6, 8.1, 12.2],
-                'Clean Max Env. Energ': [0.3, 0.3, 0.2, 0.2, 0.2],
                 'Oriana Power': [4.4, 4.7, 2.8, 3.7, 5.8],
                 'Emmvee Photovoltaic Power Ltd': [1.1, 1.9, 3.3, 1.1, 1.9],
                 'Alpex Solar': [9.8, 11.5, 13.3, 10.0, 13.2],
@@ -267,6 +299,7 @@ export const solarPvCellsEpc: SectorOverview = {
                 'Vikram Solar': [3.2, 3.2, 5.0, 6.4, 4.5],
                 'Insolation Energy': [23.9, 7.3, 16.0, 17.3, 4.1],
                 'Saatvik Green': [null, 12.2, 9.3, 6.7, 10.1],
+                'Borosil Renewables': [2.0, 0.9, 1.5, 1.9, 2.5],
             },
         },
     ],
@@ -282,8 +315,6 @@ export const solarPvCellsEpc: SectorOverview = {
         rows: [
             { company: 'Waaree Renewables', trend: 'stable', trendNote: '₹5,300cr order book and a 37 GW pipeline; margin guided down to about 15% after buying a transmission firm.',
                 grades: { chain: { grade: 'A', note: 'EPC: gains from cheaper modules' }, orders: { grade: 'A', note: '₹5,300cr, 12–15 months of work' }, cost: { grade: 'B', note: 'Little capital needed' }, price: { grade: 'B', note: 'Margins 19–20%, guided to about 15%' }, cash: { grade: 'B', note: 'Net cash; 30–40% of orders from group companies' } } },
-            { company: 'Clean Max Env. Energ', trend: 'widening', trendNote: '3.6 GW running and 2.6 GW contracted at about ₹4.00 a unit; power-sales margin up from 76% to 84% in a year; net debt ₹13,838cr; CRISIL AA.',
-                grades: { chain: { grade: 'A', note: 'Owns plants and sells power; cheaper modules help' }, orders: { grade: 'A', note: '2.5 GW contracted; ~23-year contracts' }, cost: { grade: 'B', note: 'Debt at 8.45%; plants built under budget' }, price: { grade: 'A', note: 'Tariff on new contracts up from ₹3.85 to ₹4.00' }, cash: { grade: 'C', note: 'Net debt ₹11,809cr; founder shares pledged' } } },
             { company: 'Oriana Power', trend: 'widening', trendNote: 'About ₹6,800cr order book; battery storage now about 40% of FY27 revenue.',
                 grades: { chain: { grade: 'A', note: 'Builds and sells plants for companies' }, orders: { grade: 'A', note: 'About ₹6,800cr' }, cost: { grade: 'B', note: '835 MWp delivered' }, price: { grade: 'A', note: 'Margins 21–23%' }, cash: { grade: 'C', note: '88% cash conversion, but ₹1,385cr of project-company guarantees off the balance sheet' } } },
             { company: 'Emmvee Photovoltaic Power Ltd', trend: 'widening', trendNote: 'Cells running at 89% in Q2 (83% in Q1); cell capacity rising from 2.94 GW to 8.9 GW by early FY28; 10.4 GW order book.',
@@ -653,64 +684,76 @@ export const solarPvCellsEpc: SectorOverview = {
             watch: 'H2 operating profit near ₹650cr a quarter, or a cut to the ₹2,400cr target; the 6 GW plant on time (modules December 2026, cells March 2027); inventory (₹1,884cr at September) and receivables falling.',
         },
         {
-            company: 'Clean Max Env. Energ', rank: 2, stance: 'PRICED', segment: POWER,
-            what: "Clean Max Enviro Energy Solutions (CleanMax): India's largest seller of solar and wind power to companies, owning 3.5 GW of plants and selling their output on contracts of about 23 years to about 600 firms, 42% of contracted capacity to data centres and AI; it also builds plants for clients. Listed in March 2026.",
-            view: "**The best business in this note, priced for it.** Q2 FY27 revenue rose 37% to ₹728cr and operating profit 56% to ₹524cr; the power business's margin held at 84%, and management repeated both targets: at least 1.5 GW added in FY27 and at least ₹3,000cr of FY28 EBITDA, 2.3 times FY26. 2.6 GW is contracted at about ₹4.00 a unit, and CRISIL upgraded it to AA. Against that: net debt rose to ₹13,838cr in September, only about 150 MW was added in Q2 (550 MW in H1), and a founder group had pledged about a tenth of the company's shares. Bikaner's curtailment has eased, from about 70% in Q1 to 26% in October. The price needs about {need:Clean Max Env. Energ|33}% a year against my ~30%, which is {label:Clean Max Env. Energ|full}. 23 Oct 2026: stays follow though the price now fits; ₹2,500cr more of green bonds in September adds to heavy debt, and Bikaner's curtailment is unresolved. 2 Dec 2026, after the Q2 call. The price fits only just, and H2 must deliver about 950 MW while debt keeps climbing.",
-            watch: 'About 950 MW commissioned in H2 FY27 to reach 1.5 GW (550 MW in H1), including the two Koppal grid bays (220 MW by December, 300 MW in January), and FY28 on track for ₹3,000cr of EBITDA; Bikaner curtailment staying near October’s 26%; net debt (₹13,838cr) against 5.5 times EBITDA, the founder pledge and Brookfield’s lock-in ending in February 2027.',
-        },
-        {
-            company: 'Waaree Renewables', rank: 3, stance: 'SCALEUP', segment: EPC,
+            company: 'Waaree Renewables', rank: 2, stance: 'SCALEUP', segment: EPC,
             what: "Waaree Renewable Technologies, the Waaree group's EPC arm: designs and builds solar and battery plants for power producers and companies, and since June owns 55% of a transmission-line builder.",
             view: "**Asset-light and high-return, but less clean than it looked.** FY26 revenue doubled to ₹3,331cr at a 19% margin and Q1 grew 53%, but the solar book fell to 2,425 MWp, a mostly borrowed ₹1,225cr purchase cut the margin aim to about 15%, and the AGM approved about ₹2,050cr of sales to group companies with no revenue. The price needs about {need:Waaree Renewables|11}% a year against my ~8%. **24 Oct 2026:** growth estimate cut from 12% to 8%, because the ₹5,300cr order book covers only 12–15 months, half of it transmission work at 10–11% margins, management gives no growth figure and now aims for about a 15% margin against 19%, and the APS purchase adds interest; the price no longer fits. **30 Oct 2026:** stays follow. The Q2 call (21 Oct) showed the solar book refilled to about 3,226 MWp after 1.7 GWp of new orders (customers not named, so how much is third-party is unclear) and the order book at about ₹5,500cr; but the margin fell to 15.1%, interest and depreciation from APS cut profit 30%, and transmission still earns only 9–10%.",
             watch: 'Who the new solar orders come from (group companies or third parties); margin staying above 15%, as management promises; APS margin rising from 9–10% and its acquisition debt; receivables from group companies (standalone ₹1,171.5cr at March).',
         },
         {
-            company: 'Oriana Power', rank: 4, stance: 'SCALEUP', segment: EPC,
+            company: 'Oriana Power', rank: 3, stance: 'SCALEUP', segment: EPC,
             what: "Builds solar and battery plants for companies and state tenders, often holding them in project companies and selling them to investors such as Actis; adding green ammonia; SME-listed and reports half-yearly.",
             view: "**Fast growth, but much of it sold to itself.** Revenue rose 84% to ₹1,814cr and the order book is about ₹6,800cr, but about 60% of revenue was plants sold to its own project companies, whose ₹1,385cr of borrowings it guarantees off the balance sheet, and it missed most FY26 targets. The price needs about {need:Oriana Power|8}% a year against my ~10%, which still leaves some room for a haircut.",
             watch: 'The 238 MWp Actis sale closing in H1 FY27 with cash coming back; batteries near 40% of FY27 revenue; half-year results on time and guarantees falling.',
         },
         {
-            company: 'Alpex Solar', rank: 5, stance: 'SCALEUP', segment: MODULES,
+            company: 'Alpex Solar', rank: 4, stance: 'SCALEUP', segment: MODULES,
             what: "A module maker and solar-pump installer in Uttar Pradesh that opened a 2.2 GW TOPCon cell plant in September 2026; SME-listed.",
             view: "**A cell bet at a low price, run loosely, with no cash to show yet.** Operating cash was −₹60cr against ₹316cr of profit over FY22–FY26. The cell plant opened on 16–17 September (the annual report says 1.4 GW first), with 35–40% cell margins, about ₹1,700cr of H2 FY27 revenue and ₹4,000cr in FY28 promised. FY26 operating cash was −₹116cr, borrowings rose to ₹535cr, and the secretarial auditor qualified its related-party approvals. The price needs about {need:Alpex Solar|6}% a year against my ~10%, but it stays a wait until operating cash turns positive.",
             watch: 'Cell output, with the volume figures promised for Q2; operating cash turning positive (back to follow); the cell line entering the approved list.',
         },
         {
-            company: 'Websol Energy System Ltd', rank: 6, stance: 'CYCLICAL', segment: CELLS,
+            company: 'Websol Energy System Ltd', rank: 5, stance: 'CYCLICAL', segment: CELLS,
             what: "A PERC solar cell (1.2 GW) and module maker at Falta, West Bengal, selling only into Indian-cell schemes; upgrading one line to TOPCon and planning 4 GW more.",
             view: "**A full, debt-free cell plant past its best margins.** The margin fell every quarter from 47% to 34%, Q4's profit was taxed at 0% and depreciation has doubled, and the 4 GW expansion moved state without land. Promoters own 29.7% with pledges to non-bank lenders, and the company lent ₹15cr to a steel firm and paid SEBI fines. The price needs about {need:Websol Energy System Ltd|6}% a year and I expect none.",
             watch: 'Land and equipment orders for the West Bengal project; cell prices against about 12.5 US cents a watt; the remaining promoter pledges released.',
         },
         {
-            company: 'Solex Energy', rank: 7, stance: 'CYCLICAL', segment: MODULES,
+            company: 'Solex Energy', rank: 6, stance: 'CYCLICAL', segment: MODULES,
             what: "A Gujarat module maker with 4 GW of lines selling mainly to large power producers, planning a 2.2 GW cell plant by the end of 2027.",
             view: "**Thin margins and a slipping cell plan.** Q1 sales were flat at ₹261cr with profit down 67%, the profit-margin guide was cut to 5–6%, and land and funding for the ₹1,050cr cell plant missed the June deadline (CRISIL dates it to April 2028). Its ₹3,400cr of order visibility includes unsigned agreements; CRISIL's firm book is ₹1,332cr. The price needs about {need:Solex Energy|5–6}% a year against my ~3%. On 9 Oct 2026 the price moved into the fits band, but I keep it at wait: the new module orders (₹194cr on 6 October) help the second half, yet the cell plant is still not funded and the AGM's ₹4,000cr plan adds to what must be raised. A first ₹150cr of debentures convertible into Solex shares was approved on 19 October 2026; the investor and swap price are not disclosed.",
             watch: 'H2 sales toward the ₹2,600cr FY27 guide (₹846cr firmly slated to December); funding and power approval for the cell plant; margin back above 11%.',
         },
         {
-            company: 'Australian Prem', rank: 8, stance: 'CYCLICAL', segment: MODULES,
+            company: 'Australian Prem', rank: 7, stance: 'CYCLICAL', segment: MODULES,
             what: "Australian Premium Solar (India): a Gujarat module maker (800 MW) that uses most of its panels in its own farm-pump and rooftop installations; SME-listed and reports half-yearly.",
             view: "**Cheap and nearly debt-free, but the story shrank.** FY26 sales rose 61% to ₹708cr at a 13% margin, but growth guidance was cut from 75%-plus to 30–35%, the cell plant was dropped and pump receivables quadrupled to about ₹160cr, so operating cash turned negative. It seeks power to borrow up to ₹500cr and bought ₹35.9cr from a promoter-linked firm. The price needs about {need:Australian Prem|4}% a year against my ~5%.",
             watch: 'H1 FY27 results: receivables and the new 400 MW line; what the ₹500cr borrowing power is for; margins against the 7–9% wholesale guide.',
         },
         {
-            company: 'Vikram Solar', rank: 9, stance: 'CYCLICAL', segment: MODULES,
+            company: 'Vikram Solar', rank: 8, stance: 'CYCLICAL', segment: MODULES,
             what: "One of India's larger module makers (15.5 GW), building 9 GW of cells, 9 GW of wafers and battery plants in Tamil Nadu.",
             view: "**Margins collapsed and guidance withdrawn.** Q1 operating profit fell to ₹126cr (8.1%) from ₹242cr a year earlier, profit per watt halved to ₹1.25, and FY27 guidance of ₹1,500–1,600cr was withdrawn after three months. Debt heads to about ₹6,500cr by March 2028, and the auditor flagged ₹201cr of disputed items and the completeness of related-party disclosures, including a ₹400.6cr purchase from the promoter holding company. The price needs about {need:Vikram Solar|11}% a year against my ~0%.",
             watch: 'The revised outlook at the H1 results; first cells around December 2026–January 2027; net debt against India Ratings’ 3 times operating-profit ceiling.',
         },
         {
-            company: 'Insolation Energy', rank: 10, stance: 'AVOID', segment: MODULES,
+            company: 'Insolation Energy', rank: 9, stance: 'AVOID', segment: MODULES,
             what: "A Jaipur module maker (5.5 GW), about 85% plain modules, building a 4.5 GW cell plant in Madhya Pradesh and its own KUSUM solar plants.",
             view: "**Borrowing to grow while margins slide.** Q1 sales doubled but the margin fell to 10% against 14–15% guided, with no call to explain it, and FY27 capex of ₹2,500cr compares with its {mcap:Insolation Energy|₹2,025cr} market value as debt heads to about ₹1,500cr. It has put about ₹35cr into promoter-linked real-estate firms and lent ₹15.2cr to a promoter company. The price needs about {need:Insolation Energy|6}% a year against my ~5%, but the risk, not the price, is the problem.",
             watch: 'First cell output (December 2026 per the Q1 deck); the Q2 margin back toward 14%; any more cash going to related parties.',
         },
         {
-            company: 'Saatvik Green', rank: 11, stance: 'AVOID', segment: MODULES,
+            company: 'Saatvik Green', rank: 10, stance: 'AVOID', segment: MODULES,
             what: "An Ambala module maker (4.8 GW) building a 2.4 GW cell and 4 GW module plant in Odisha, and adding transformers and inverters.",
             view: "**Sales and margins down, debt and governance flags up.** Q1 sales were 334 MW and ₹511cr against a 3.5–4 GW, ₹6,000cr year, at a 6.6% operating margin, and net debt heads to ₹2,200–2,400cr. The annual report shows a ₹178.5cr guarantee for a promoter-group company and bank stock statements that did not match the books, and the finance chief is interim. The price needs about {need:Saatvik Green|15}% a year against my ~5%.",
             watch: 'Q2 and Q3 sales above 1 GW a quarter; the Odisha cell line passing inspection and reaching about 80% use; the promoter-group guarantee and a permanent finance chief.',
+        },
+        {
+            company: 'Sterling and Wilson', rank: 11, stance: 'TURNAROUND', segment: EPC,
+            what: "A solar and battery-storage contractor and plant maintainer that has built in 20 countries; Reliance New Energy owns 32.49%, and its former owners, the Shapoorji Pallonji group and the Daruvala family, still cover old claims above ₹300cr.",
+            view: "**A record order book on a fragile balance sheet.** Its order book is about ₹13,000cr and maintenance is growing fast. But FY26 ended in a ₹296cr loss after a ₹611cr arbitration charge the former owners do not cover, its auditor flags ₹3,654.75cr of exposure to one subsidiary, about ₹1,800cr of claims are open, Infomerics has it on Negative outlook, 27.6% of promoter shares are pledged (Screener), Q1 revenue fell 10%, and the Reliance order keeps slipping. **28 Oct 2026:** Q2 revenue fell 13% to ₹1,527cr (operating EBITDA 3.7%, profit ₹17cr) as old overseas projects ended and eight new ones had not started; the order book slipped to ₹12,481cr, the FY27 guide became 'up to 10%' growth (from 10–15%), and management now says H2 will not reach ₹2,600cr a quarter. The Reliance order is still only 'soon'. On the plus side, a Chile claim was settled and about ₹156cr of indemnity money is expected from the former owners this year. The price needs about {need:Sterling and Wilson|9}% a year against my ~4%.",
+            watch: 'H2 revenue (Q3 better than Q2, Q4 the strongest, management says); the Reliance order and its terms; indemnity cash of about ₹156cr arriving in FY27; the rating renewal.',
+        },
+        {
+            company: 'Solarworld Energy So', rank: 12, stance: 'TURNAROUND', segment: EPC,
+            what: "A Delhi-area contractor building solar and battery plants for state power companies, which has added a solar-module line, a battery-pack line and a junction-box venture with its IPO money; listed in September 2025.",
+            view: "**A rough first year, and a change of plan.** It has a ₹3,155cr order book (30 Sep 2026 AGM presentation), net cash of ₹317cr and a CRISIL A- rating. But it missed its post-IPO revenue and margin promises, Q1 revenue fell to ₹168cr from ₹592cr in Q4, it held no Q1 call, operating cash was −₹50cr in FY26, an SJVN dispute recovered about ₹40cr of ₹219.3cr claimed, and its board wants to move IPO money into a 50:50 cell venture with another company. The price needs about {need:Solarworld Energy So|6}% a year against my ~3%. By 25 Oct 2026 the price fitted; it stays pass, because the board is pressing on with a ₹420cr cell venture (30 Sep 2026) instead of the plan shareholders funded, and there is still no quarter of positive operating cash.",
+            watch: 'The result of the 30 September 2026 AGM vote on the change of IPO use (due within two working days); Q2 revenue above ₹400cr; operating cash turning positive in H1 FY27.',
+        },
+        {
+            company: 'Borosil Renewables', rank: 13, stance: 'CYCLICAL', segment: GLASS,
+            what: "India's first and largest merchant maker of solar glass for panels, running 1,000 tonnes a day at full capacity and adding 600 more.",
+            view: "**Excellent economics inside a tariff wall.** Margin went from 4% to 31% on duties, debt is nearly gone and the plant sells all it makes. But management calls prices near peak, domestic capacity (mostly captive to panel makers) nearly triples by March 2027, the expansion is ₹150cr over budget and later, and the two old furnaces need a 75-day rebuild each in H1 FY28. Q2 FY27 revenue was ₹396cr, about flat on the year, and the margin slipped to 30.4% on furnace repairs and a trimmed fuel surcharge; management restored the surcharge in October and expects margins back above 31% (30 Oct 2026 call). The price needs about {need:Borosil Renewables|13}% a year against my ~10%, on profit that includes a ₹75cr tax write-back. On 9 Oct 2026 the price moved into the fits band; I keep it at follow, not own, because these are near-peak margins resting on import duties, and the only filing since was the 22 Sep delay of the new capacity, which the note already counts.",
+            watch: 'The first new furnace firing by end-March 2027; the margin back above 31% in Q3 with the fuel surcharge restored; the older furnaces’ rebuilds in H1 FY28; any change to the duties.',
         },
     ],
 
