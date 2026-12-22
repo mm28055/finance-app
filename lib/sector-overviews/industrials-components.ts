@@ -32,11 +32,10 @@ export const industrialsComponents: SectorOverview = {
             'Omnitech Engineering': 22,
             'Tempsens Instruments': 18,
             'Patil Automation': 18,
-            'Everest Kanto Cylind': 5,
         },
     },
     standfirst:
-        "Seven companies that make parts, assemblies and systems to their customers' designs, so their revenue follows the customers' volumes and new programmes rather than a price list. This is one of three groups on the Industrials page. Five are qualified suppliers to equipment makers, several of them global: **Pitti Engineering** (the laminated steel core of motors and generators), **Gala Precision** (springs and fasteners for wind turbines and machinery), **KRN Heat Exchanger** (cooling coils, now for North American data centres), **Omnitech Engineering** (precision-machined parts for US oilfield and automation makers) and **Tempsens Instruments** (temperature sensors, cables and heaters for process plants). Three sell parts whose price someone else largely sets: **Subros** (car and truck air-conditioning, 82% of it to related parties, chiefly Maruti Suzuki), **Vilas Transcore** (transformer cores cut from imported steel) and **Everest Kanto** (gas cylinders for CNG vehicles, city gas and industry). Two sell one-off projects: **Patil Automation** (robotic production lines) and **Airfloa Rail** (train coach interiors). The research behind it is the Q1 FY27 calls and presentations, the FY26 annual reports and the rating reports read for the former Industrial Manufacturing and Industrial Products notes. The headline: **the best businesses here are designed into a customer's machine and pass metal costs on; the weakest have their price set by one buyer, a tender or the price of imported steel. Seven of the ten had negative free cash flow over their filed history, so cash, not growth, is the test.** Subros (car air-conditioning) moved to Auto Related, Vilas Transcore (transformer cores) to Electrical Transformers and Airfloa Rail (coach interiors) to Industrial - Railway on 22 December 2026.",
+        "Six companies that make parts, assemblies and systems to their customers' designs, so their revenue follows the customers' volumes and new programmes rather than a price list. This is one of three groups on the Industrials page. Five are qualified suppliers to equipment makers, several of them global: **Pitti Engineering** (the laminated steel core of motors and generators), **Gala Precision** (springs and fasteners for wind turbines and machinery), **KRN Heat Exchanger** (cooling coils, now for North American data centres), **Omnitech Engineering** (precision-machined parts for US oilfield and automation makers) and **Tempsens Instruments** (temperature sensors, cables and heaters for process plants). One sells one-off projects: **Patil Automation** (robotic production lines). The research behind it is the Q1 FY27 calls and presentations, the FY26 annual reports and the rating reports read for the former Industrial Manufacturing and Industrial Products notes. The headline: **the best businesses here are designed into a customer's machine and pass metal costs on; the weakest have their price set by one buyer, a tender or the price of imported steel. Seven of the ten had negative free cash flow over their filed history, so cash, not growth, is the test.** Subros (car air-conditioning) moved to Auto Related, Vilas Transcore (transformer cores) to Electrical Transformers and Airfloa Rail (coach interiors) to Industrial - Railway on 22 December 2026, and Everest Kanto Cylinder was taken off the dashboard the same day.",
     lastUpdated: '2026-09-29',
     asOfQuarter: 'Q1 FY27',
 
@@ -56,7 +55,6 @@ export const industrialsComponents: SectorOverview = {
                 'Omnitech Engineering': [26, 35, 38, 34, 31],
                 'Tempsens Instruments': [24, null, null, 22, 20],
                 'Patil Automation': [null, 14, null, 11, null],
-                'Everest Kanto Cylind': [16, 12, 16, 11, 14],
             },
         },
         {
@@ -73,7 +71,6 @@ export const industrialsComponents: SectorOverview = {
                 'Omnitech Engineering': [null, null, 81, 39, 62],
                 'Tempsens Instruments': [null, null, null, null, 34],
                 'Patil Automation': [null, 22, null, 32, null],
-                'Everest Kanto Cylind': [13, -2, -1, -15, -11],
             },
             cellNotes: {
                 'KRN Heat Exchan': 'Q1 FY27: data-centre revenue went from ₹20cr to ₹65cr in a quarter.',
@@ -95,7 +92,6 @@ export const industrialsComponents: SectorOverview = {
                 'Omnitech Engineering': [null, null, 18, 19, 18],
                 'Tempsens Instruments': [36, 29, 26, 23, 18],
                 'Patil Automation': [29, 17, 25, 24, 20],
-                'Everest Kanto Cylind': [41, 12, 12, 12, 12],
             },
         },
         {
@@ -114,7 +110,6 @@ export const industrialsComponents: SectorOverview = {
                 'Omnitech Engineering': [null, 388, 627, 786, 761],
                 'Tempsens Instruments': [153, 158, 151, 193, 210],
                 'Patil Automation': [12, 33, 135, 155, 204],
-                'Everest Kanto Cylind': [184, 311, 298, 256, 288],
             },
         },
         {
@@ -132,7 +127,6 @@ export const industrialsComponents: SectorOverview = {
                 'Omnitech Engineering': [null, 62, 32, -58, -1, -3],
                 'Tempsens Instruments': [33, 50, 67, 59, 42, 51],
                 'Patil Automation': [-12, 0, 54, 7, -20, 5],
-                'Everest Kanto Cylind': [41, 66, 139, 32, 70, 63],
             },
         },
         {
@@ -151,7 +145,6 @@ export const industrialsComponents: SectorOverview = {
                 'Omnitech Engineering': [null, -4.0, -68.5, -42.0, -25.2, -33.3],
                 'Tempsens Instruments': [0.1, 0.0, 3.7, 6.1, 6.3, 4.0],
                 'Patil Automation': [-2.5, -2.4, 1.4, 0.5, -32.8, -9.2],
-                'Everest Kanto Cylind': [4.9, 1.7, 13.1, -4.2, -2.1, 2.4],
             },
         },
         {
@@ -171,7 +164,6 @@ export const industrialsComponents: SectorOverview = {
                 'Omnitech Engineering': [null, 1.6, 4.0, 3.0, 1.6],
                 'Tempsens Instruments': [0.5, 0.5, 0.3, 0.0, 0.4],
                 'Patil Automation': [1.1, 1.7, 0.4, 0.2, 0.3],
-                'Everest Kanto Cylind': [0.1, 0.3, -0.3, 0.4, 0.9],
             },
         },
         {
@@ -190,7 +182,6 @@ export const industrialsComponents: SectorOverview = {
                 'Omnitech Engineering': [null, 26.0, 80.3, 21.9, 24.9, 32.3],
                 'Tempsens Instruments': [7.1, 9.1, 9.7, 8.1, 3.1, 7.0],
                 'Patil Automation': [1.4, 2.4, 4.7, 0.3, 30.1, 9.7],
-                'Everest Kanto Cylind': [4.8, 6.6, 5.4, 8.1, 11.8, 7.3],
             },
         },
         {
@@ -209,7 +200,6 @@ export const industrialsComponents: SectorOverview = {
                 'Omnitech Engineering': [null, 2.6, 0.8, 1.4, 1.5],
                 'Tempsens Instruments': [3.0, 3.0, 2.8, 1.3, 1.5],
                 'Patil Automation': [6.7, 5.6, 7.2, 9.1, 2.7],
-                'Everest Kanto Cylind': [5.1, 3.2, 3.0, 3.6, 2.5],
             },
         },
     ],
@@ -235,8 +225,6 @@ export const industrialsComponents: SectorOverview = {
                 grades: { repeat: { grade: 'B', note: 'Replacement is a third of sales' }, qual: { grade: 'B', note: 'First approval takes 3–5 years' }, power: { grade: 'A', note: 'Top 10 customers are 18.6% of sales' }, pass: { grade: 'B', note: 'Metal bought against each order' }, own: { grade: 'B', note: 'Own designs' } } },
             { company: 'Patil Automation', trend: 'stable', trendNote: 'A ₹800cr bid pipeline must turn into orders.',
                 grades: { repeat: { grade: 'C', note: 'About 60% of auto customers return' }, qual: { grade: 'C', note: 'Integration skill' }, power: { grade: 'C', note: 'Car makers' }, pass: { grade: 'C', note: 'Project by project' }, own: { grade: 'C', note: 'Bought defence and powertrain skills' } } },
-            { company: 'Everest Kanto Cylind', trend: 'narrowing', trendNote: 'Margin fell back when specialised orders did not repeat.',
-                grades: { qual: { grade: 'B', note: 'PESO and global certifications' }, own: { grade: 'C', note: 'Standard cylinders' }, repeat: { grade: 'C', note: 'Replacement demand' }, pass: { grade: 'C', note: 'Partial' }, power: { grade: 'D', note: 'A commodity once the mix reverts' } } },
         ],
     },
 
@@ -392,7 +380,6 @@ export const industrialsComponents: SectorOverview = {
                         ['Patil Automation', 'H2 FY26 call: ₹18.5cr of IPO money to be spent in 3–4 months; in September, a vote to change its use', 'Borrowings ₹21cr, an overdraft against deposits'],
                         ['Subros', 'Kharkhoda (₹150cr) and Karsanpura (~₹175cr) on approved long-term loans; operating cash to recover toward 70–75% of EBITDA', 'Borrowings ₹75cr against ₹143cr of investments (March)'],
                         ['Vilas Transcore', 'H2 FY26 call and a September conference: “at present, no” new capex; FY26’s ~₹60cr fully paid', 'Debt ₹38.9cr incl. ₹17.4cr buyers’ credit; net debt-free'],
-                        ['Everest Kanto Cylind', 'No Q1 call; no cash figure given', 'Borrowings ₹267cr (from ₹41cr two years ago); ₹162cr of unfinished projects'],
                         ['Airfloa Rail Techno.', 'H2 FY26 call: ~₹120cr of new loans at 8.25%; equity “will be done” in FY28; ₹48cr acquisition agreed in September', 'Borrowings ₹68cr (March); receivables ₹214cr'],
                     ],
                     note: 'Most companies file cash flows only half-yearly, so Q1 figures are management’s. Vilas, Patil and Airfloa are SME-listed and report half-yearly, so their figures are from the H2 FY26 call and later filings; Everest Kanto held no Q1 FY27 call, so its figures come from filings.',
@@ -457,7 +444,6 @@ export const industrialsComponents: SectorOverview = {
                         ['Airfloa Rail Techno.', 'Coach programmes; KIN acquisition; debt and capitalised research', '0% / **15%** / 25%'],
                         ['Vilas Transcore', 'Filling 36,000 tonnes; copper conductors; steel prices', '5% / **12%** / 20%'],
                         ['Subros', 'Maruti volumes; truck AC; electric compressors from FY28', '4% / **10%** / 15%'],
-                        ['Everest Kanto Cylind', 'CNG vehicles; new plants; GST case', '0% / **5%** / 12%'],
                     ],
                     note: 'My own judgement, not guidance. The growth each price needs is in the live valuation table in section 8.',
                 },
@@ -474,7 +460,6 @@ export const industrialsComponents: SectorOverview = {
                         ['Patil Automation', 'FY27 ₹260–270cr; FY28 ₹380–385cr; PAT 10–11%', 'New plant for FY28 undecided; IPO use being changed', '**Mixed**: FY26 target met; order book fell to ₹118cr'],
                         ['Subros', 'Revenue guidance withdrawn; “moderate single digits”; 12% margin pushed out', 'Kharkhoda ₹150cr (started 28 Oct 2026); Karsanpura ~₹175cr', '**Missed**: operating profit −0.8%; truck target cut; plant a quarter late'],
                         ['Vilas Transcore', 'FY27 revenue ~₹680cr (from ₹750–800cr); PAT at least 7%', 'None new “at present”', '**Walked back**: revenue and copper targets cut within four months'],
-                        ['Everest Kanto Cylind', 'None since the Q3 call (was +15–20% growth and a 15–17% margin)', 'Mundra and Egypt ramping', '**Missed**: Q1 revenue −10%; margin 13.6%'],
                         ['Airfloa Rail Techno.', 'FY27 ~₹500cr (from ₹550cr) at 12–13% PAT', '₹30–35cr plant; ₹25cr JV; ₹48cr acquisition', '**Missed**: order book ₹469cr against ₹1,000cr promised'],
                     ],
                     note: 'Vilas, Patil and Airfloa compare the H1 FY26 call with the H2 FY26 call and later conferences; Tempsens has held only one call; Everest Kanto held no Q1 FY27 call.',
@@ -581,12 +566,6 @@ export const industrialsComponents: SectorOverview = {
             what: "Robotic welding, assembly and test lines for car, electric-vehicle, battery-storage and ammunition makers, with two 60%-owned subsidiaries; SME-listed.",
             view: "**A capable integrator whose targets outrun its order book.** FY26 revenue of ₹167cr met its promise and non-automotive work has grown fast. But the order book fell from ₹170cr to ₹118cr while the FY27 target rose to ₹260–270cr, operating cash was negative, rent and pay to the promoter family are large against profit, and it is changing the use of its IPO money; in October it also sold ₹96cr of shares and warrants to outside investors at ₹246, below the market price, which cut the promoters to 63.3%. The price needs about {need:Patil Automation|24}% a year against my ~18%. **13 Dec 2026:** the price now reads {label:Patil Automation|fits}; H1 revenue rose 36% and profit 48% (filing), but the order book and operating cash, the reasons for waiting, were not updated, so it stays wait.",
             watch: 'Order book rebuilt above ₹200cr in H1 FY27; positive operating cash; the details of the IPO-money change.',
-        },
-        {
-            company: 'Everest Kanto Cylind', rank: 7, stance: 'CYCLICAL', segment: TAKER,
-            what: "Seamless steel and composite gas cylinders for CNG vehicles, city-gas stations and industrial gases, with plants in India, the US, Dubai and Egypt.",
-            view: "**Certified, cheap and shrinking.** The Indian business earned 16% in FY26, but group revenue fell 10% in Q1, guidance was dropped, no call was held, FY26 profit was lifted by about ₹42cr of tax credit and refund, and a ₹351cr GST demand is pending. I trim my estimate from 8% to 5%; the price needs about {need:Everest Kanto Cylind|5}% a year, so it fits, but for good reason.",
-            watch: 'The GST ruling; Mundra and Egypt lifting group revenue; the US and Dubai units.',
         },
     ],
 

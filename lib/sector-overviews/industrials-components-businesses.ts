@@ -227,33 +227,6 @@ const profiles: BusinessProfile[] = [
         charts: industrialsComponentsCharts['Patil Automation'],
     },
     {
-        company: 'Everest Kanto Cylind',
-        inShort: ["**India's leading maker of high-pressure seamless gas cylinders**, for CNG vehicles, city-gas stations and industrial gases, with plants in India, the US, Dubai and now Egypt.", "**Good:** CNG demand is strong and the Indian business earned a 16% margin in FY26. **Bad:** margin fell from 16.2% to 11.1% in one quarter after being called sustainable, guidance was dropped, Q1 FY27 revenue fell 10%, FY26 profit was lifted by about ₹30cr of deferred-tax credit and a ₹12.6cr US refund, and borrowings rose to ₹267cr from ₹41cr two years ago.", "**Verdict:** A steel cylinder is close to a commodity, and a ₹351cr GST demand hangs over a company worth about ₹1,240cr."],
-        tagline: "Seamless steel and composite high-pressure cylinders and cascades for compressed natural gas, industrial gases and specialist uses.",
-        revenue: '₹1,471cr (FY26, consolidated)',
-        products: [
-            { name: 'CNG cylinders for vehicles', text: "Seamless steel cylinders fitted in CNG commercial vehicles and cars, the core product in India; the commercial-vehicle side is larger than cars." },
-            { name: 'Cascades for city gas', text: "Banks of large cylinders that store and move compressed gas for city-gas stations." },
-            { name: 'Industrial and specialist cylinders', text: "Cylinders for industrial gases, and higher-value orders for defence and semiconductor plants, which lifted margins in Q3 FY26 but did not repeat." },
-            { name: 'US business (CP Industries)', text: "Large-diameter cylinders and tubes made in the US, with a US$75m order book to be executed over 18–24 months and a US$5.5m project to add composite (Type 4) cylinders." },
-        ],
-        revenueText: "The Indian company made **₹967cr of the ₹1,471cr** group revenue in FY26; the rest came from the US, Dubai and other subsidiaries. **The company does not split revenue by product or customer type.** The Dubai plant runs at about 50% of capacity because of Middle East shipping problems.",
-        mixes: [
-            { caption: 'Revenue by entity, FY26 (company)', parts: [{ label: 'India (parent company)', share: 66 }, { label: 'Overseas subsidiaries', share: 34 }], note: 'Parent-company revenue as a share of group revenue; ignores sales between group companies.' },
-        ],
-        customers: ["**Vehicle makers and CNG fitment** for trucks, buses and cars; CNG was about 22% of Indian passenger-car sales in FY26.", "**City-gas distribution companies** that buy cascades for filling stations.", "**Industrial-gas companies and specialist buyers** in defence and semiconductors, plus US industrial and clean-energy customers."],
-        difficulty: { level: 'Medium', text: "A cylinder that bursts can kill, so each design needs PESO (India's explosives regulator) and overseas safety approvals. But once approved, a standard seamless cylinder is a well-known product that Chinese and Indian rivals can also make." },
-        moat: "Approvals, scale and long relationships with vehicle makers and gas companies keep it the leading Indian supplier. The weakness is pricing: when specialist orders stop, it sells a near-commodity product and the margin drops.",
-        salesDrivers: ["**CNG vehicle sales**, which depend on the gap between CNG and petrol prices; higher LNG prices have lifted CNG pump prices a little.", "**City-gas network growth** and demand for industrial gases, compressed biogas and hydrogen storage.", "**Specialist orders** for defence and semiconductors, which carry better margins but are one-off.", "**New plants**: Mundra has started and needs about six months to stabilise; Egypt has been commissioned, starting at about 40% of target output and rising to 80% later.", "**US demand**, with a flat US$75m order book at CP Industries."],
-        inputs: "**Seamless alloy steel tubes and billets** made into cylinders, plus valves and carbon fibre for composite cylinders, and gas to fire the furnaces. Materials were 51% of sales in FY26.",
-        costEffect: "**Partly protected.** Much of its sales are standard products priced order by order, so steel increases can be passed on over time, but in a competitive market with a lag. **Rule of thumb:** a 10% rise in material costs not passed on would cut the margin by about 5 points (14% to 9%). **What happened:** India's alloy and stainless steel bar price index was flat (100 in Q1 FY24, 99 in Q1 FY27), and so was the margin (13.8% to 13.6%). In between it swung between 9% and 16% as specialist orders came and went and the Dubai plant struggled, not because of steel.",
-        competitors: [{ name: 'Chinese cylinder makers', note: 'Low-priced imports that cap prices for standard cylinders.' }, { name: 'Maruti Koatsu, Rama Cylinders and other Indian makers', note: 'Domestic rivals in steel gas cylinders.' }, { name: 'Hexagon, Luxfer', note: 'Global leaders in composite (Type 3 and Type 4) cylinders, the lighter product EKC is starting to make in the US.' }],
-        position: "**India's leading maker of high-pressure seamless gas cylinders**, with plants on four continents.",
-        money: "Screener shows net debt of **₹178cr** at March 2026, up from net cash two years earlier, as borrowings rose to ₹267cr to build Mundra and Egypt; ₹162cr of unfinished projects still sat on the balance sheet. Free cash flow was negative in FY25 and FY26. A GST, interest and penalty demand of ₹351cr (FY18–FY23) over how its product is classified is before the tax tribunal and shown as contingent, not provided; management expects clarity in 6–12 months. The auditor flagged ₹19cr of plant and projects idle because demand for some products fell. A new CEO has been appointed but no background was given. Promoters hold **67.38%**, unchanged since 2023.",
-        watch: ["The tribunal's ruling on the ₹351cr GST demand.", "Egypt and Mundra reaching their target output.", "The new CEO's plan and whether guidance returns."],
-        charts: industrialsComponentsCharts['Everest Kanto Cylind'],
-    },
-    {
         "company": "Hy-Tech Engineers",
         "segment": "Qualified suppliers to equipment makers",
         "inShort": [

@@ -193,7 +193,6 @@ CONFIG = {
         'JNK': ('JNKINDIA', None, ALLOYSTEEL, False),
         'DEE Development': ('DEEDEV', None, ALLOYSTEEL, False),
         'John Cockerill': ('COCKERILL_s', None, HR, False),
-        'Everest Kanto Cylind': ('EKC', None, ALLOYSTEEL, False),
         'Aditya Infotech': ('CPPLUS', None, PCB, False),
         'HPL Electric': ('HPL', None, PCB, False),
         'WPIL': ('WPIL', None, CASTING, False),
