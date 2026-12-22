@@ -2379,7 +2379,7 @@
   },
   {
    "name": "Apar Inds.",
-   "sector": "Electrical Equipment",
+   "sector": "Cables",
    "ticker": "APARINDS",
    "isin": "INE372A01015",
    "price": 15635,
@@ -2865,7 +2865,7 @@
   },
   {
    "name": "Kaveri Seed Company",
-   "sector": "Food Products",
+   "sector": "Agrochemical & Fertilizers",
    "ticker": "KSCL",
    "isin": "INE455I01029",
    "price": 694.65,

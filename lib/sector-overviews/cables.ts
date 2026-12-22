@@ -34,10 +34,11 @@ export const cables: SectorOverview = {
             'JD Cables': 10,
             'Sterlite Technologies': 25,
             'HFCL': 18,
+            'Apar Inds.': 18,
         },
     },
     standfirst:
-        "Ten companies in two very different trades. Eight sell copper and aluminium wrapped in plastic. That sounds like a commodity and mostly is, except in two places. In house wiring, India is one of the few countries where wire is a branded consumer purchase, and the brand and dealer network are worth more than the factory. In high-voltage and transformer products, the barrier is an approval that takes years and a customer who will not risk a failure. Everything else is a conversion fee on metal, and should be valued as one. This year is unusual: Crisil expects industry revenue to rise 28–30% on only about 10% more volume, capacity to grow twice as fast as demand, and UltraTech started its wire plant on 1 September. **The other two, Sterlite Technologies and HFCL, sell glass, not metal**: optical fibre and fibre cable, mostly to overseas telecom and data-centre buyers. There is no metal to pass through; a glass rod called preform is 65–70% of the cost of fibre, and the selling price itself is the cycle. Chinese fibre prices rose about five times in a year from a very low base, and the cycle looks near its peak, so their margins are the most borrowed in the note. Every chart uses filed results and five years of history.",
+        "Eleven companies in two very different trades. Eight sell copper and aluminium wrapped in plastic. That sounds like a commodity and mostly is, except in two places. In house wiring, India is one of the few countries where wire is a branded consumer purchase, and the brand and dealer network are worth more than the factory. In high-voltage and transformer products, the barrier is an approval that takes years and a customer who will not risk a failure. Everything else is a conversion fee on metal, and should be valued as one. This year is unusual: Crisil expects industry revenue to rise 28–30% on only about 10% more volume, capacity to grow twice as fast as demand, and UltraTech started its wire plant on 1 September. **The other two, Sterlite Technologies and HFCL, sell glass, not metal**: optical fibre and fibre cable, mostly to overseas telecom and data-centre buyers. There is no metal to pass through; a glass rod called preform is 65–70% of the cost of fibre, and the selling price itself is the cycle. Chinese fibre prices rose about five times in a year from a very low base, and the cycle looks near its peak, so their margins are the most borrowed in the note. Every chart uses filed results and five years of history. Apar Industries (one of the world's largest power-conductor makers, also selling cables and transformer oils) joined from Electrical Equipment on 22 December 2026.",
     lastUpdated: '2026-09-27',
     asOfQuarter: 'Q1 FY27',
 
@@ -61,8 +62,10 @@ export const cables: SectorOverview = {
                 'JD Cables': [null, 16, null, 12, null],
                 'Sterlite Technologies': [13, 13, 10, 14, 20],
                 'HFCL': [3, 18, 19, 17, 22],
+                'Apar Inds.': [9, 8, 8, 8, 12],
             },
             cellNotes: {
+                'Apar Inds.': 'Q1 FY27: the oil division earned ₹25,482/KL against ₹7,004 a year earlier, helped by low-cost inventory, even after a ₹93cr provision. Not a normal level.',
                 'HFCL': 'Q1 FY26’s 3% came at the bottom of the fibre price slump, after a loss-making Q4 FY25, so it is not a normal base. Q2 FY27 (out 19 October, after these columns end) was 25%, even though its government network arm lost ₹123cr in that quarter.',
                 'Sterlite Technologies': 'Q3 FY26’s 10% was hit by the 50% US tariff (the company says by about 7.6 points); Q1 FY27’s 20% came with the fibre shortage and data-centre orders.',
                 'Finolex Cables': 'Q1 FY27: the optical-fibre business earned about 30% on fibre bought cheaply before prices spiked; management said not to annualise it.',
@@ -89,8 +92,10 @@ export const cables: SectorOverview = {
                 'JD Cables': [null, 13, null, 70, null],
                 'Sterlite Technologies': [17, -4, 26, 37, 87],
                 'HFCL': [-25, -5, 20, 128, 120],
+                'Apar Inds.': [27, 23, 16, 27, 29],
             },
             cellNotes: {
+                'Apar Inds.': 'Q1 FY27: conductor volumes fell 6.7% and oil volumes 13.7%; growth came from higher metal prices and a richer mix.',
                 'HFCL': 'The 128% and 120% jumps are against weak quarters a year earlier, when sales had fallen. Q2 FY27 (out 19 October, after these columns end) grew 144%.',
                 'Sterlite Technologies': 'Continuing business only: the services arm moved to STL Networks in March 2025. Q1 FY27 grew 87% as data centres rose from 1% of FY26 revenue to 21%.',
             },
@@ -115,6 +120,7 @@ export const cables: SectorOverview = {
                 'JD Cables': [21, 16, 47, 66, 34],
                 'Sterlite Technologies': [8, 11, 3, 3, 8],
                 'HFCL': [19, 15, 13, 8, 11],
+                'Apar Inds.': [27, 51, 44, 33, 32],
             },
             cellNotes: {
                 'Sterlite Technologies': 'FY22–FY23 include the services business demerged to STL Networks in March 2025; only FY24–FY26 compare.',
@@ -141,6 +147,7 @@ export const cables: SectorOverview = {
                 'JD Cables': [69, 39, 80, 96, 168],
                 'Sterlite Technologies': [-83, -50, -151, 22, 16],
                 'HFCL': [72, 127, 175, 141, 218],
+                'Apar Inds.': [1, -5, 32, 25, 30],
             },
             cellNotes: {
                 'Sterlite Technologies': 'FY22–FY23 include the services business demerged to STL Networks in March 2025, and FY24 also looks distorted by the split; compare FY25–FY26 only. It stays short because suppliers wait about 204 days against 139 days of stock.',
@@ -166,6 +173,7 @@ export const cables: SectorOverview = {
                 'JD Cables': [0, 100, -186, -53, -154, -114],
                 'Sterlite Technologies': [88, 25, 168, 84, 91, 82],
                 'HFCL': [32, 38, -8, 88, -49, 13],
+                'Apar Inds.': [42, 55, -18, 81, 50, 42],
             },
             cellNotes: {
                 'Sterlite Technologies': 'FY22–FY23 include the services business demerged to STL Networks, and FY24 also looks distorted by the split; FY25–FY26 (84–91%) are the clean read.',
@@ -192,6 +200,7 @@ export const cables: SectorOverview = {
                 'JD Cables': [-0.0, 2.4, -14.5, -10.1, -25.2, -16.1],
                 'Sterlite Technologies': [-1.9, -2.1, 12.5, 5.3, 6.9, 3.2],
                 'HFCL': [0.5, -2.3, -10.2, -0.3, -14.6, -5.6],
+                'Apar Inds.': [1.2, 3.1, -3.8, 4.2, 1.0, 1.2],
             },
             cellNotes: {
                 'Sterlite Technologies': 'FY22–FY23 include the services business demerged to STL Networks; only FY24–FY26 compare.',
@@ -219,6 +228,7 @@ export const cables: SectorOverview = {
                 'JD Cables': [5.0, 4.0, 2.4, 1.2, 1.2],
                 'Sterlite Technologies': [4.4, 3.7, 6.3, 3.5, 2.8],
                 'HFCL': [0.4, 1.0, 1.1, 2.3, 1.9],
+                'Apar Inds.': [0.2, -0.1, -0.1, -0.1, 0.1],
             },
             cellNotes: {
                 'Sterlite Technologies': 'FY22–FY23 include the services business demerged to STL Networks. A ₹1,500cr share sale in June 2026, 75% for repaying debt, came after these columns; the June “net cash” claim also counts about ₹391cr held against a US court case.',
@@ -248,6 +258,7 @@ export const cables: SectorOverview = {
                 'JD Cables': [0.0, -0.0, 1.6, 2.9, 4.9, 3.3],
                 'Sterlite Technologies': [12.6, 5.4, 6.9, 3.4, 4.1, 6.6],
                 'HFCL': [3.9, 7.2, 9.2, 10.1, 7.0, 7.4],
+                'Apar Inds.': [1.4, 1.7, 2.0, 2.7, 3.2, 2.4],
             },
             cellNotes: {
                 'Sterlite Technologies': 'Spending doubles to about ₹1,000cr a year for three years (announced 3 September 2026), roughly a fifth of FY26 sales a year.',
@@ -274,6 +285,7 @@ export const cables: SectorOverview = {
                 'JD Cables': [27.5, 20.5, 33.7, 25.1, 17.4],
                 'Sterlite Technologies': [1.6, 2.1, 1.3, 1.4, 1.6],
                 'HFCL': [9.0, 8.7, 6.8, 4.8, 4.1],
+                'Apar Inds.': [10.6, 15.1, 13.5, 12.1, 13.3],
             },
             cellNotes: {
                 'Sterlite Technologies': 'Making preform and fibre needs heavy plant: low turnover is the price of owning the whole glass chain.',
@@ -300,8 +312,10 @@ export const cables: SectorOverview = {
                 'JD Cables': [null],
                 'Sterlite Technologies': [3.9],
                 'HFCL': [5.8],
+                'Apar Inds.': [0.5],
             },
             cellNotes: {
+                'Apar Inds.': 'Conductor (₹10,190cr) and cable (₹1,925cr) order books; oils sell without an order book.',
                 'Sterlite Technologies': '₹18,618cr at June ÷ FY26 sales. More than ₹10,000cr of it is a $1.11bn hyperscaler award letter counted in full at its “potential value”; purchase orders are released over time, so it is not a firm order.',
                 'HFCL': '₹28,911cr at September (Q2 FY27) ÷ FY26 sales. It includes ₹5,070cr of maintenance work spread over years and ₹10,105cr from government customers; 57% is export.',
                 'Dynamic Cables': '₹829cr at September 2026, up from ₹811cr; exports are about 7–8% of it.',
@@ -739,6 +753,12 @@ export const cables: SectorOverview = {
             what: "Small Kolkata maker of low-tension aerial bunched cables, power cables and aluminium conductors for state boards and contractors in the East and North-East, with one ₹407cr highway contract.",
             view: "**Cheap for reasons that show in the cash.** Revenue grew 46% in FY26 but volume only 4%, operating cash was −₹74cr, and it ended the year with ₹0.54cr of cash while the MD lent it ₹10.8cr. Guidance was cut from 50–60% to 40–50% within 16 weeks and its highway strategy reversed. The price needs only about {need:JD Cables|9}% a year against my ~10%, but I would not buy on that.",
             watch: 'H1 FY27 results (due November) showing positive operating cash; the new unit above 50% use; progress on the highway job.',
+        },
+        {
+            company: 'Apar Inds.', rank: 11, stance: 'PRICED', segment: TENDER,
+            what: "One of the world's largest makers of power-line conductors (52% of FY26 segment revenue), plus transformer and specialty oils (22%) and power, railway, defence and data-centre cables (25%).",
+            view: "**A widening moat, but Q1 flatters it.** Conductor profit per tonne reached ₹53,418, cables grew 29.5%, and it won US hyperscaler approvals and ₹2,800cr of US and European utility orders. But about ₹224cr of Q1's ₹313cr rise in operating profit came from a one-off oil gain, conductor volume fell 6.7%, US revenue fell 11.1%, and ₹8,520cr is tied up in working capital. The price needs about {need:Apar Inds.|27}% a year against my ~18%.",
+            watch: 'Oil profit per kilolitre falling back toward ₹6,000–8,000; conductor volume recovering in Q2–Q3; US revenue turning positive.',
         },
     ],
 

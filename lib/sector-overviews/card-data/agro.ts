@@ -2274,7 +2274,111 @@ export const agroCharts: Record<string, ProfileCharts> = {
                 -17
             ]
         }
-    }
+    },
+    "Kaveri Seed Company": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Raw materials and packaging",
+                    "share": 52
+                },
+                {
+                    "label": "Staff",
+                    "share": 11
+                },
+                {
+                    "label": "Other costs",
+                    "share": 13
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 24
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                203.0,
+                252.0,
+                286.0,
+                291.0,
+                337.0
+            ],
+            "ocf": [
+                110.0,
+                297.0,
+                389.0,
+                197.0,
+                -6.0
+            ],
+            "fcf": [
+                63.0,
+                187.0,
+                289.0,
+                108.0,
+                -155.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "16.6x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "12.6x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹443cr net cash",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "72%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "24%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                42,
+                29
+            ],
+            "inventoryDays": [
+                517,
+                608
+            ],
+            "payableDays": [
+                156,
+                241
+            ],
+            "cycleDays": [
+                403,
+                396
+            ],
+            "absorbed5y": -304,
+            "receivables5y": -26,
+            "inventory5y": -541,
+            "payables5y": 121
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
@@ -2368,5 +2472,11 @@ export const agroValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 185,
         "mcapAtWriting": 2101,
         "peAtWriting": 20.1
-    }
+    },
+    "Kaveri Seed Company": {
+        "netDebt": -443,
+        "ttmEbitda": 293.0,
+        "mcapAtWriting": 4139.0,
+        "peAtWriting": 16.6
+    },
 };

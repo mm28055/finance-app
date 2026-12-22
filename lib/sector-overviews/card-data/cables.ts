@@ -1543,7 +1543,164 @@ export const cablesCharts: Record<string, ProfileCharts> = {
                 -111
             ]
         }
-    }
+    },
+    "Apar Inds.": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 79
+                },
+                {
+                    "label": "Power and factory costs",
+                    "share": 4
+                },
+                {
+                    "label": "Staff",
+                    "share": 2
+                },
+                {
+                    "label": "Other costs",
+                    "share": 7
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 8
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Aluminium price",
+            "periods": [
+                "Q1 FY24",
+                "Q2 FY24",
+                "Q3 FY24",
+                "Q4 FY24",
+                "Q1 FY25",
+                "Q2 FY25",
+                "Q3 FY25",
+                "Q4 FY25",
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q3 FY26",
+                "Q4 FY26",
+                "Q1 FY27"
+            ],
+            "margin": [
+                9.2,
+                8.9,
+                10.1,
+                9.6,
+                9.4,
+                7.7,
+                7.5,
+                8.7,
+                8.9,
+                8.1,
+                8.2,
+                7.5,
+                11.5
+            ],
+            "index": [
+                100,
+                98,
+                99,
+                100,
+                109,
+                109,
+                114,
+                117,
+                114,
+                118,
+                125,
+                137,
+                159
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                578.0,
+                1267.0,
+                1568.0,
+                1601.0,
+                1922.0
+            ],
+            "ocf": [
+                244.0,
+                698.0,
+                -283.0,
+                1291.0,
+                968.0
+            ],
+            "fcf": [
+                114.0,
+                450.0,
+                -614.0,
+                781.0,
+                231.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "63.7x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "35.5x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹224cr",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "42%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "8%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                99,
+                85
+            ],
+            "inventoryDays": [
+                108,
+                84
+            ],
+            "payableDays": [
+                207,
+                138
+            ],
+            "cycleDays": [
+                1,
+                30
+            ],
+            "absorbed5y": -2556,
+            "receivables5y": -4316,
+            "inventory5y": -2554,
+            "payables5y": 4315
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
@@ -1613,5 +1770,11 @@ export const cablesValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 89,
         "mcapAtWriting": 1898,
         "peAtWriting": 30.3
-    }
+    },
+    "Apar Inds.": {
+        "netDebt": 224,
+        "ttmEbitda": 2171.0,
+        "mcapAtWriting": 76832.0,
+        "peAtWriting": 63.7
+    },
 };

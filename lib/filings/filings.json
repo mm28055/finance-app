@@ -789,7 +789,7 @@
   },
   {
    "company": "Apar Inds.",
-   "sector": "Electrical Equipment",
+   "sector": "Cables",
    "date": "2026-12-16",
    "category": "Acquisition",
    "tone": "info",
@@ -3849,7 +3849,7 @@
   },
   {
    "company": "Apar Inds.",
-   "sector": "Electrical Equipment",
+   "sector": "Cables",
    "date": "2026-11-26",
    "category": "Legal",
    "tone": "watch",
@@ -12381,7 +12381,7 @@
   },
   {
    "company": "Kaveri Seed Company",
-   "sector": "Food Products",
+   "sector": "Agrochemical & Fertilizers",
    "date": "2026-10-28",
    "category": "Management change",
    "tone": "info",
@@ -19161,7 +19161,7 @@
   },
   {
    "company": "Kaveri Seed Company",
-   "sector": "Food Products",
+   "sector": "Agrochemical & Fertilizers",
    "date": "2026-09-18",
    "category": "Legal",
    "tone": "watch",
@@ -20097,7 +20097,7 @@
   },
   {
    "company": "Apar Inds.",
-   "sector": "Electrical Equipment",
+   "sector": "Cables",
    "date": "2026-09-10",
    "category": "Credit rating",
    "tone": "good",

@@ -9643,7 +9643,7 @@
   {
    "id": "apar-inds-q2fy27-1",
    "company": "Apar Inds.",
-   "sector": "Electrical Equipment",
+   "sector": "Cables",
    "text": "Oil profit per kilolitre falling back from Q1's ₹25,482 toward a normal ₹6,000–8,000",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -9652,7 +9652,7 @@
   {
    "id": "apar-inds-q3fy27-1",
    "company": "Apar Inds.",
-   "sector": "Electrical Equipment",
+   "sector": "Cables",
    "text": "Conductor volume recovering in Q2–Q3 FY27 after Q1's 6.7% fall",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -9661,7 +9661,7 @@
   {
    "id": "apar-inds-q2fy27-2",
    "company": "Apar Inds.",
-   "sector": "Electrical Equipment",
+   "sector": "Cables",
    "text": "US revenue turning back to growth after Q1's 11.1% fall",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -11719,7 +11719,7 @@
   {
    "id": "kaveri-seed-company-q3fy27-1",
    "company": "Kaveri Seed Company",
-   "sector": "Food Products",
+   "sector": "Agrochemical & Fertilizers",
    "text": "Tax tribunal hearing on 15 October 2026 upholds the farm-income exemption",
    "due": "Q3 FY27",
    "ifMissed": "Low tax rate at risk",
@@ -11729,7 +11729,7 @@
   {
    "id": "kaveri-seed-company-q2fy27-1",
    "company": "Kaveri Seed Company",
-   "sector": "Food Products",
+   "sector": "Agrochemical & Fertilizers",
    "text": "Stock falling as production is cut",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -29077,7 +29077,7 @@
   {
    "id": "apar-inds-fy27-capacity-m1",
    "company": "Apar Inds.",
-   "sector": "Electrical Equipment",
+   "sector": "Cables",
    "text": "About ₹1,500cr of capex spent in FY27",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -40316,7 +40316,7 @@
   {
    "id": "kaveri-seed-company-q4fy27-1",
    "company": "Kaveri Seed Company",
-   "sector": "Food Products",
+   "sector": "Agrochemical & Fertilizers",
    "text": "Stock below a year earlier by March 2027 now that maize seed production has stopped (about ₹1,200cr at September)",
    "due": "Q4 FY27",
    "createdOn": "2026-11-04",

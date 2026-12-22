@@ -163,36 +163,6 @@ const profiles: BusinessProfile[] = [
 
     // ── Grid products ────────────────────────────────────────────────────────
     {
-        company: 'Apar Inds.',
-        inShort: ["**One of the world's largest makers of power-line conductors**, plus transformer oils and specialty cables.", "**Good:** global scale and new US utility and data-centre approvals; metal costs are passed through. **Bad:** thin margins (8%), weak cash conversion, and Q1 was flattered by a one-off oil gain while conductor volume fell 6.7%.", "**Verdict:** An excellent franchise, but the price needs well above the 18% a year I expect."],
-        tagline: "One of the world's largest makers of power-line conductors, also a major maker of transformer oils and specialty cables.",
-        revenue: '₹22,902cr (FY26, consolidated)',
-        products: [
-            { name: 'Conductors', text: "Conventional aluminium conductors, premium high-capacity conductors (HTLS) that upgrade existing lines, fibre-optic ground wire (OPGW), and copper conductors for railways." },
-            { name: 'Specialty oils', text: "Transformer oils (a global leader), automotive and industrial lubricants, from plants in India and the UAE." },
-            { name: 'Cables', text: "Medium-voltage power cables, rubber (elastomeric) cables for railways, defence and solar, data-centre cables for the US, and a new retail wires business." },
-        ],
-        revenueText: "In Q1 FY27 **conductors were 48% of divisional revenue, cables 27% and oils 25%**. Exports were 27.5% of the total. Premium products were 50% of conductor sales. The conductor order book is ₹10,190cr, 57% of it export. For FY26 as a whole, conductors were 52% of divisional revenue, cables 25% and oils 22%; cables overtook oils for the first time.",
-        mixes: [
-            { caption: 'Revenue by division, Q1 FY27 (before eliminations)', parts: [{ label: 'Conductors', share: 48 }, { label: 'Cables', share: 27 }, { label: 'Specialty oils', share: 25 }] },
-        ],
-        customers: [
-            "**Transmission developers and utilities** in India (Power Grid and private developers), and **large US and European utilities** (two multi-year contracts worth over ₹2,800cr in Q1).",
-            "**US data-centre electrical contractors**: it is now approved for cables at Google, Microsoft and Meta sites.",
-            "**Transformer makers** (oils), **Indian Railways and defence** (cables), and **retail** (lubricants and wires).",
-        ],
-        difficulty: { level: 'Medium', text: "Conventional conductors are made by many. Premium conductors, US utility and data-centre approvals, and specialty oils need testing, qualification and scale that few can match." },
-        moat: "Global scale, low cost, and approvals from demanding buyers (US utilities, hyperscale data centres). Metal prices are passed through, so the margin is on conversion, not on the metal.",
-        salesDrivers: ["**Transmission spending** in India and abroad: 57% of the ₹10,190cr conductor order book is export, including two US and European utility contracts worth over ₹2,800cr.", "**Metal prices**: aluminium and copper are passed through, so higher prices raise revenue without raising profit, and can delay orders when customers have not hedged.", "**Mix**: premium conductors (HTLS) are 50% of conductor sales and earn more per tonne.", "**US data centres**: new approvals from Google, Microsoft and Meta for cables.", "**Tariffs**: US duties on aluminium are borne by customers, but a change could shift demand."],
-        inputs: "**Aluminium** (conductors), **copper** (railway conductors and cables), **base oil** (transformer and specialty oils), and polymers for cable insulation.",
-        costEffect: "**Metal is passed through; margin is earned per tonne.** Contracts are priced on metal cost plus a conversion charge, so rising metal prices lower the percentage margin but not rupee profit. The oil division is the exception: its margin swings with base-oil prices and stock gains, as in Q1 FY27 when it earned 3.6 times its usual per-litre profit. **Rule of thumb:** a 10% rise in material costs, if not passed on, would wipe out almost all of its 8% margin; this is why pass-through matters so much. **What happened:** aluminium rose about 59% over three years while its margin stayed at 8–9% (11.5% in Q1 on oil gains).",
-        competitors: [{"name": "Sterlite Electric, Transrail, Hindusthan Urban Infrastructure", "note": "Indian conductor makers."}, {"name": "Prysmian, Nexans, Southwire", "note": "Global cable and conductor majors, its competitors in US and European tenders."}, {"name": "Savita Oil, Gandhar Oil, Nynas", "note": "Rivals in transformer and specialty oils."}, {"name": "KEI, Polycab, Havells", "note": "Rivals in power cables and retail wires."}],
-        position: "**One of the world's largest makers of conductors** and a global leader in transformer oils.",
-        money: "It raised ₹2,500cr through a QIP in August 2026, ₹1,875cr of it for working capital, and CARE upgraded it to AA. Promoter holding fell from **58% to 55%**. Free cash has been about 1% of sales over five years because working capital grows with metal prices; much of it is funded by supplier credit and letters of credit (about ₹7,362cr of other liabilities in March 2026).",
-        watch: ["Oil margins returning to normal after the Q1 stock gains.", "Conversion of US and European conductor contracts.", "Oil profit per kilolitre falling back from Q1's ₹25,482 toward ₹6,000–8,000."],
-        charts: electricalEquipmentCharts["Apar Inds."],
-    },
-    {
         company: 'Genus Power',
         inShort: ["**One of India's largest smart-meter makers**, which also installs and runs meters for utilities under 8–9 year contracts.", "**Good:** fast growth and a big order book. **Bad:** fixed prices with no cost pass-through, and it borrows to fund the meters (₹1,580cr net debt).", "**Verdict:** Cheap on profit, but cash only starts coming in from FY28, the order book is shrinking and a money-laundering case is before a court."],
         tagline: "One of India's largest smart-meter makers, and a meter service provider that installs, owns and runs meters for utilities under long concessions.",

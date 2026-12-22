@@ -61,7 +61,6 @@ CONFIG = {
         'TD Power Systems': ('TDPOWERSYS', None, COPPER, False),
         'Triveni Turbine': ('TRITURBINE', None, STEEL_FORGE, True),
         'GE Power': ('GVPIL', None, CASTING, False),
-        'Apar Inds.': ('APARINDS', None, ALU, False),
         'Genus Power': ('GENUSPOWER', None, PCB, False),
         'Salzer Electronics': ('SALZERELEC', None, COPPER, False),
         'RMC Switchgears': ('RMC', None, HR, False),
@@ -149,6 +148,7 @@ CONFIG = {
         'NRB Bearing': ('NRBBEARING', None, ALLOYSTEEL, False),
     },
     'cables': {
+        'Apar Inds.': ('APARINDS', None, ALU, False),
         'RR Kabel Ltd.': ('RRKABEL', None, COPPER, True),
         'Finolex Cables': ('FINCABLES', None, COPPER, True),
         'KSH International': ('KSHINTL_s', None, COPPER, False),
@@ -425,6 +425,7 @@ CONFIG = {
         'Royal Orchid Hotels': ('ROHLTD', None, None, True),
     },
     'agro': {
+        'Kaveri Seed Company': ('KSCL', None, None, True),
         'Sumitomo Chemical India': ('SUMICHEM', None, PEST, True),
         'Chambal Fert & Chem': ('CHAMBLFERT', None, AMMONIA, True),
         'Paradeep Phosphates': ('PARADEEP', None, PHOSACID, False),
@@ -504,7 +505,6 @@ CONFIG = {
         'KRBL': ('KRBL', None, ('Rice(Basmati)', 'Basmati rice'), True),
         'Hindustan Foods': ('HNDFDS', None, None, False),
         'Mrs Bectors Food': ('BECTORFOOD', None, ('Wheat Flour - Atta/Maida', 'Wheat flour'), False),
-        'Kaveri Seed Company': ('KSCL', None, None, True),
         'Gopal Snacks': ('GOPAL_s', None, None, False),
         'ADF Foods': ('ADFFOODS', None, None, True),
         'Vintage Coffee': ('VINCOFE', None, ('Coffee', 'Coffee'), False),

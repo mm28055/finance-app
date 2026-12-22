@@ -10,6 +10,7 @@ const FY = ['FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 const FERT = 'Fertiliser makers — urea, DAP, NPK and SSP';
 const BRANDS = 'Crop-protection brands for Indian farmers';
 const MAKERS = 'Crop-protection makers, registration holders and exporters';
+const SEEDS = 'Hybrid seeds — bred and sold to farmers';
 
 export const agrochemicalFertilizers: SectorOverview = {
     sector: 'Agrochemical & Fertilizers',
@@ -37,10 +38,11 @@ export const agrochemicalFertilizers: SectorOverview = {
             'Punjab Chem. & Corp': 10,
             'Madhya Bharat Agro Products': 15,
             'Meghmani Organics': 10,
+            'Kaveri Seed Company': 6,
         },
     },
     standfirst:
-        "Fourteen companies that sell to Indian farmers, read through their latest earnings calls, FY26 annual reports and rating reports. Five make fertilisers: Chambal (urea), Paradeep (DAP and NPK), GSFC (Gujarat's state fertiliser and chemicals maker), and Krishana and Madhya Bharat (sister companies making SSP, now adding DAP and NPK). Four sell branded crop protection in India: Dhanuka, Rallis (Tata), Insecticides (India) and Sumitomo Chemical India. Five make or register crop-protection products, much of it for export: Sharda, India Pesticides, Punjab Chemicals, Dharmaj and Meghmani. The West Asia war more than tripled sulphur costs while fertiliser subsidies rose about 10%, and an El Niño monsoon cut crop-protection sales in Q1. This year the annual reports matter as much as the quarters: they show a promoter pledge at Chambal, large dealings between Krishana and Madhya Bharat, auditors' emphasis of matter at Paradeep and Meghmani, and several unexplained claims. Every chart uses filed results and five years of history.",
+        "Fifteen companies that sell to Indian farmers, read through their latest earnings calls, FY26 annual reports and rating reports. Five make fertilisers: Chambal (urea), Paradeep (DAP and NPK), GSFC (Gujarat's state fertiliser and chemicals maker), and Krishana and Madhya Bharat (sister companies making SSP, now adding DAP and NPK). Four sell branded crop protection in India: Dhanuka, Rallis (Tata), Insecticides (India) and Sumitomo Chemical India. Five make or register crop-protection products, much of it for export: Sharda, India Pesticides, Punjab Chemicals, Dharmaj and Meghmani. The West Asia war more than tripled sulphur costs while fertiliser subsidies rose about 10%, and an El Niño monsoon cut crop-protection sales in Q1. This year the annual reports matter as much as the quarters: they show a promoter pledge at Chambal, large dealings between Krishana and Madhya Bharat, auditors' emphasis of matter at Paradeep and Meghmani, and several unexplained claims. Every chart uses filed results and five years of history. Kaveri Seed (hybrid rice, cotton and maize seed) joined from Food Products on 22 December 2026.",
     lastUpdated: '2026-09-24',
     asOfQuarter: 'Q1 FY27',
 
@@ -68,8 +70,10 @@ export const agrochemicalFertilizers: SectorOverview = {
                 'Punjab Chem. & Corp': [11, 10, 12, 13, 12],
                 'Madhya Bharat Agro Products': [14, 14, 11, 10, 16],
                 'Meghmani Organics': [11, 9, 7, 4, 18],
+                'Kaveri Seed Company': [39, -3, 10, -15, 40],
             },
             cellNotes: {
+                'Kaveri Seed Company': "Seed sales are seasonal: Q1 (April–June, when farmers buy kharif seed) brings 55–65% of annual revenue and all of the profit, so the other quarters show losses. The FY26 margin was 24%.",
                 'Rallis India': 'Q4 is a slow quarter for Rallis; it broke even at the operating level. Q1 FY27’s 18% includes a ₹24cr one-off reversal of staff provisions; without it the margin was about 15.7%.',
                 'Dhanuka Agritech': 'Q4 FY26’s 26% includes a ₹14.5cr GST refund under a tax incentive that ended in March 2026.',
                 'Sharda Cropchem': 'Screener’s operating profit includes currency gains and losses: a ₹73cr gain lifted Q1 FY26. Before currency the company’s margin was 14.4% in Q1 FY26 and 16.6% in Q1 FY27.',
@@ -101,8 +105,10 @@ export const agrochemicalFertilizers: SectorOverview = {
                 'Punjab Chem. & Corp': [32, 5, 15, 3, 8],
                 'Madhya Bharat Agro Products': [105, 62, 115, 33, 1],
                 'Meghmani Organics': [48, 6, -11, -14, -12],
+                'Kaveri Seed Company': [7, 60, 21, 19, -14],
             },
             cellNotes: {
+                'Kaveri Seed Company': "Q1 FY27 fell 14% after a 40% June rainfall deficit; maize seed sales fell 43%.",
                 'Insecticides (India)': 'The dashboard stores Q1 FY27 as revenue of ₹295cr, up 1.5%; the filed figure is ₹612cr, down 12% from ₹691cr.',
                 'Madhya Bharat Agro Products': 'The dashboard stores Q3 FY26 growth as 11%; the filed figure is 116% (₹612cr against ₹284cr), including about ₹280cr of traded imported fertiliser.',
                 'Chambal Fert & Chem': 'Consolidated. Q1 FY27 revenue fell 12% as two urea plants had maintenance shutdowns and complex-fertiliser sales fell 18%; consolidated profit fell 5%.',
@@ -134,6 +140,10 @@ export const agrochemicalFertilizers: SectorOverview = {
                 'Punjab Chem. & Corp': [45, 31, 22, 15, 19],
                 'Madhya Bharat Agro Products': [30, 38, 12, 18, 19],
                 'Meghmani Organics': [24, 16, -3, 3, 7],
+                'Kaveri Seed Company': [16, 17, 22, 20, 19],
+            },
+            cellNotes: {
+                'Kaveri Seed Company': "Flattered by a 1–5% tax rate, which the tax department disputes.",
             },
         },
         {
@@ -160,6 +170,10 @@ export const agrochemicalFertilizers: SectorOverview = {
                 'Punjab Chem. & Corp': [58, 69, 86, 110, 115],
                 'Madhya Bharat Agro Products': [210, 191, 178, 125, 144],
                 'Meghmani Organics': [96, 124, 109, 113, 110],
+                'Kaveri Seed Company': [403, 360, 347, 354, 396],
+            },
+            cellNotes: {
+                'Kaveri Seed Company': "Inventory days reached 608 in FY26 after it over-produced for a season that disappointed.",
             },
         },
         {
@@ -186,8 +200,10 @@ export const agrochemicalFertilizers: SectorOverview = {
                 'Punjab Chem. & Corp': [24, 47, 27, 25, 73, 39],
                 'Madhya Bharat Agro Products': [-67, -33, 154, 66, -56, -3],
                 'Meghmani Organics': [17, 60, null, 46, 125, 79],
+                'Kaveri Seed Company': [54, 118, 136, 68, -2, 72],
             },
             cellNotes: {
+                'Kaveri Seed Company': "FY26 operating cash was −₹6cr as unsold seed piled up.",
                 'Chambal Fert & Chem': 'FY26 operating cash fell to 5% of operating profit.',
             },
         },
@@ -215,6 +231,7 @@ export const agrochemicalFertilizers: SectorOverview = {
                 'Punjab Chem. & Corp': [0.1, 2.1, -0.3, -1.0, 3.9, 1.0],
                 'Madhya Bharat Agro Products': [-17.3, -14.3, 5.3, -1.1, -28.2, -13.8],
                 'Meghmani Organics': [-7.2, -10.2, -1.0, -1.1, 8.1, -2.8],
+                'Kaveri Seed Company': [6.5, 17.5, 25.2, 9.0, -11.1, 8.5],
             },
         },
         {
@@ -242,6 +259,7 @@ export const agrochemicalFertilizers: SectorOverview = {
                 'Punjab Chem. & Corp': [0.6, 0.7, 1.0, 1.5, 1.2],
                 'Madhya Bharat Agro Products': [1.5, 1.4, 2.9, 2.1, 3.7],
                 'Meghmani Organics': [1.3, 2.3, null, 5.5, 3.9],
+                'Kaveri Seed Company': [-2.6, -2.3, -1.7, -2.2, -1.3],
             },
             cellNotes: {
                 'Meghmani Organics': 'FY24 operating profit was negative.',
@@ -272,6 +290,7 @@ export const agrochemicalFertilizers: SectorOverview = {
                 'Punjab Chem. & Corp': [3.5, 3.7, 3.6, 3.7, 4.4, 3.8],
                 'Madhya Bharat Agro Products': [2.7, 7.1, 12.9, 10.2, 21.4, 13.3],
                 'Meghmani Organics': [9.8, 18.2, 17.0, 4.3, 2.1, 10.2],
+                'Kaveri Seed Company': [4.9, 10.3, 8.7, 7.4, 10.7, 8.6],
             },
         },
     ],
@@ -727,6 +746,12 @@ export const agrochemicalFertilizers: SectorOverview = {
             what: "Makes crop-protection technicals (mostly exported) and phthalocyanine pigments, a small nano-fertiliser line, and owns a titanium-dioxide plant (Kilburn Chemicals) shut since November 2025.",
             view: "**Recovering margins, stranded capital.** Crop protection earned 19.9% in Q1 and finance costs halved, but volume fell 17%, debt rose to ₹732cr despite repayments, the auditor flags Kilburn's eroded net worth while ₹666cr is carried unimpaired, and CRISIL's outlook is negative. The price needs about {need:Meghmani Organics|15–16}% a year against my ~10%. **13 Dec 2026:** the price now reads {label:Meghmani Organics|fits}, but price was never the objection: debt, the Kilburn write-down question and CRISIL's negative outlook are unchanged and no filing addresses them, so it stays pass.",
             watch: 'Debt falling by ₹130cr in FY27; the Kilburn merger and any impairment; crop-protection volumes returning.',
+        },
+        {
+            company: 'Kaveri Seed Company', rank: 15, stance: 'HARVEST', segment: SEEDS,
+            what: "A Secunderabad hybrid-seed company selling rice, maize, cotton, bajra and vegetable seed, with almost all its profit earned in April–June.",
+            view: "**High returns, no growth and a tax question.** It holds net cash and earns about 19% on capital, but profit has hovered around ₹300cr since FY15, Q1 revenue fell 14% as maize seed sales collapsed, and unsold stock turned FY26 operating cash negative. Its 1–5% tax rate depends on a farm-income exemption now before a tax tribunal. The price needs about {need:Kaveri Seed Company|11}% a year against my ~6%. **4 Nov 2026 (after the Q2 call):** H1 revenue fell about 10%, dragged by maize (volume −36%), while cotton held and new hybrids rose to 38% of cotton sales. Stock is about ₹1,200cr, roughly ₹150cr higher than a year ago, because yields were high and sales fell short; management has stopped maize seed production for this year and sees no write-off. Cash has fallen as a result.",
+            watch: 'The tribunal ruling on the farm-income exemption; stock falling from about ₹1,200cr now that maize production has stopped; a buyback once stock turns to cash.',
         },
     ],
 
