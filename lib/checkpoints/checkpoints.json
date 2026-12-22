@@ -14690,7 +14690,7 @@
   {
    "id": "hbl-engineering-q2fy27-1",
    "company": "HBL Engineering",
-   "sector": "Industrials",
+   "sector": "Industrial - Railway",
    "text": "Quarterly profit back above ₹200cr as the ₹1,714cr locomotive order ships",
    "metric": "pat",
    "op": ">=",
@@ -35221,7 +35221,7 @@
   {
    "id": "hbl-engineering-shift-1",
    "company": "HBL Engineering",
-   "sector": "Industrials",
+   "sector": "Industrial - Railway",
    "text": "FY27 revenue above FY26's ₹3,303cr, as management expects (‘significantly better’)",
    "due": "Q4 FY27",
    "createdOn": "2026-10-07",
@@ -35231,7 +35231,7 @@
   {
    "id": "hbl-engineering-shift-2",
    "company": "HBL Engineering",
-   "sector": "Industrials",
+   "sector": "Industrial - Railway",
    "text": "Industrial-battery segment revenue at least ₹1,500cr in FY27",
    "due": "Q4 FY27",
    "createdOn": "2026-10-07",
@@ -35241,7 +35241,7 @@
   {
    "id": "hbl-engineering-shift-3",
    "company": "HBL Engineering",
-   "sector": "Industrials",
+   "sector": "Industrial - Railway",
    "text": "Truck drive train certified by March 2027 and first pilot sales by September 2027",
    "due": "Q2 FY28",
    "createdOn": "2026-10-07",
@@ -35251,7 +35251,7 @@
   {
    "id": "hbl-engineering-shift-4",
    "company": "HBL Engineering",
-   "sector": "Industrials",
+   "sector": "Industrial - Railway",
    "text": "Army approval for grenade fuzes and approval of 155 mm artillery fuzes announced",
    "due": "Q3 FY28",
    "createdOn": "2026-10-07",
@@ -35261,7 +35261,7 @@
   {
    "id": "hbl-engineering-shift-5",
    "company": "HBL Engineering",
-   "sector": "Industrials",
+   "sector": "Industrial - Railway",
    "text": "Defence and aviation segment above ₹300cr in FY28, showing fuze sales",
    "due": "Q4 FY28",
    "createdOn": "2026-10-07",
@@ -35271,7 +35271,7 @@
   {
    "id": "hbl-engineering-shift-6",
    "company": "HBL Engineering",
-   "sector": "Industrials",
+   "sector": "Industrial - Railway",
    "text": "Electronics segment at or above ₹1,600cr in FY28, with new Kavach orders won during the year",
    "due": "Q4 FY28",
    "createdOn": "2026-10-07",

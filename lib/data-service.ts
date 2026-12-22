@@ -187,6 +187,7 @@ async function loadDashboardRows(): Promise<SectorData[]> {
             isSme: true,
             hidden: true,
             colorTag: true,
+            notes: true,
             conviction: true,
             marketCap: true,
             currentPrice: true,
@@ -367,6 +368,8 @@ async function loadDashboardRows(): Promise<SectorData[]> {
             displayName: co.aliases ? co.aliases.split(',').map(x => x.trim()).filter(Boolean).pop() : undefined,
             inPortfolio: co.inPortfolio,
             colorTag: co.colorTag || undefined,
+            // Shown on hover over the row's ticker badge, so notes can be read without opening the card.
+            notes: co.notes?.trim() ? co.notes : undefined,
             conviction: co.conviction || undefined,
             holding: lightHolding(co.id)
         };

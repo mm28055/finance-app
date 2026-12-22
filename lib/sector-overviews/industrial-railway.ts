@@ -33,10 +33,11 @@ export const industrialRailway: SectorOverview = {
             'Frontier Springs': 10,
             'Airfloa Rail Techno.': 15,
             'Neetu Yoshi': 22,
+            'HBL Engineering': 12,
         },
     },
     standfirst:
-        "Ten suppliers to Indian Railways, sitting at very different heights in the same value chain. Bending steel into wagons, or into the sections and doors that wagon builders assemble, is a business anyone with a shed and a licence can enter, and the buyer sets the price. Making the propulsion, the safety electronics, the springs and the wheels requires approvals that take three to ten years to earn, and those are the only places in this chain where a durable margin can exist. This year the wagon makers are between Railways orders, the electronics makers are winning orders faster than they collect cash, and the one spring maker's growth has stalled. The annual reports add an auditor's qualification at Texmaco, an internal-controls finding and a restated year at Titagarh, and related-party dealings at most of the eight, including an auditor's key audit matter on advances to a related party at Cosmic CRF; Frontier Springs, the highest earner here, spent three years rated ‘Issuer Not Cooperating’ by CRISIL. The question for each company is which layer it is climbing towards, and whether its profit is turning into cash. Every chart uses filed results and five years of history. Airfloa Rail (coach interiors and seating, from Industrials) and Neetu Yoshi (railway safety castings, from Forging) joined on 22 December 2026.",
+        "Eleven suppliers to Indian Railways, sitting at very different heights in the same value chain. Bending steel into wagons, or into the sections and doors that wagon builders assemble, is a business anyone with a shed and a licence can enter, and the buyer sets the price. Making the propulsion, the safety electronics, the springs and the wheels requires approvals that take three to ten years to earn, and those are the only places in this chain where a durable margin can exist. This year the wagon makers are between Railways orders, the electronics makers are winning orders faster than they collect cash, and the one spring maker's growth has stalled. The annual reports add an auditor's qualification at Texmaco, an internal-controls finding and a restated year at Titagarh, and related-party dealings at most of the eight, including an auditor's key audit matter on advances to a related party at Cosmic CRF; Frontier Springs, the highest earner here, spent three years rated ‘Issuer Not Cooperating’ by CRISIL. The question for each company is which layer it is climbing towards, and whether its profit is turning into cash. Every chart uses filed results and five years of history. Airfloa Rail (coach interiors and seating, from Industrials) and Neetu Yoshi (railway safety castings, from Forging) joined on 22 December 2026. HBL Engineering (Kavach train-safety systems, about half its revenue, plus industrial and defence batteries) joined from Industrials the same day, beside Concord Control.",
     lastUpdated: '2026-10-18',
     asOfQuarter: 'Q1 FY27',
 
@@ -60,8 +61,10 @@ export const industrialRailway: SectorOverview = {
                 'Frontier Springs': [27, 27, 25, 29, 24],
                 'Airfloa Rail Techno.': [null, 24, null, 18, null],
                 'Neetu Yoshi': [null, 32, null, 31, null],
+                'HBL Engineering': [32, 44, 35, 12, 23],
             },
             cellNotes: {
+                'HBL Engineering': 'Q2 FY26 was the peak of a large locomotive Kavach order; it closed at 76% delivered, so Q4 FY26 fell to 12%.',
                 'Hind Rectifiers': 'Standalone. The group margin was 3.0% in Q4 FY26 and 5.1% in Q1 FY27 because its French electronics unit, Elventive France (bought October 2025), loses money.',
                 'Jupiter Wagons': 'Q4 FY26–Q1 FY27: switching lines to new private wagon designs.',
                 'Cosmic CRF': 'Half-years. H2 FY26 fell to 10% as ₹67cr of springs sold to traders earned only about ₹1.5cr before the RDSO approval, and the group carried Amzen payroll and legal costs.',
@@ -87,6 +90,7 @@ export const industrialRailway: SectorOverview = {
                 'Frontier Springs': [47, 60, 40, 19, 4],
                 'Airfloa Rail Techno.': [null, 7, null, 114, null],
                 'Neetu Yoshi': [null, 26, null, 54, null],
+                'HBL Engineering': [16, 135, 94, 27, 6],
             },
             cellNotes: {
                 'Neetu Yoshi': 'Half-year growth. The dashboard stores trailing sales of ₹168cr; the filed figure is ₹98cr (FY26).',
@@ -113,6 +117,7 @@ export const industrialRailway: SectorOverview = {
                 'Frontier Springs': [15, 14, 21, 42, 51],
                 'Airfloa Rail Techno.': [null, 13, 29, 32, 26],
                 'Neetu Yoshi': [null, null, 64, 46, 32],
+                'HBL Engineering': [13, 14, 36, 27, 59],
             },
             cellNotes: {
                 'Neetu Yoshi': 'Earlier years not filed.',
@@ -139,6 +144,7 @@ export const industrialRailway: SectorOverview = {
                 'Frontier Springs': [139, 97, 111, 92, 119],
                 'Airfloa Rail Techno.': [172, 173, 232, 237, 264],
                 'Neetu Yoshi': [null, 76, 119, 142, 152],
+                'HBL Engineering': [193, 188, 154, 202, 171],
             },
             cellNotes: {
                 'Frontier Springs': 'Standalone. FY26 rose because payable days fell from 94 to 33 while receivables grew from ₹38cr to ₹61cr.',
@@ -163,6 +169,7 @@ export const industrialRailway: SectorOverview = {
                 'Frontier Springs': [83, 77, 57, 44, 36, 46],
                 'Airfloa Rail Techno.': [null, 59, 9, -8, -89, -30],
                 'Neetu Yoshi': [null, -200, 47, 52, 13, 31],
+                'HBL Engineering': [45, 81, 64, 63, 66, 65],
             },
             cellNotes: {
                 'Cosmic CRF': 'Group accounts start in FY25. The company reports FY26 operating cash of ₹3.6cr (after −₹89cr in FY25); Screener shows ₹24cr. Receivables doubled to ₹205cr.',
@@ -189,6 +196,7 @@ export const industrialRailway: SectorOverview = {
                 'Frontier Springs': [4.6, 1.4, 3.1, 3.1, 5.1, 3.8],
                 'Airfloa Rail Techno.': [null, 8.4, 1.8, -5.4, -23.2, -10.3],
                 'Neetu Yoshi': [null, -56.2, -14.9, -4.3, -50.0, -29.4],
+                'HBL Engineering': [-0.5, 4.2, 8.8, 4.8, 17.8, 9.2],
             },
             cellNotes: {
                 'Jupiter Wagons': 'FY25–FY26: wheel plant and battery-storage spending.',
@@ -216,6 +224,7 @@ export const industrialRailway: SectorOverview = {
                 'Frontier Springs': [-1.0, -0.9, -0.8, -0.5, -0.5],
                 'Airfloa Rail Techno.': [3.5, 3.3, 1.9, 1.2, 0.9],
                 'Neetu Yoshi': [null, 7.0, 0.9, 0.5, -0.3],
+                'HBL Engineering': [-0.4, -0.5, -0.7, -0.9, -0.8],
             },
             cellNotes: {
                 'Frontier Springs': 'Standalone. Counts ₹38.6cr of mutual funds as cash; borrowings were ₹10.8cr.',
@@ -241,6 +250,7 @@ export const industrialRailway: SectorOverview = {
                 'Frontier Springs': [7.3, 8.0, 5.8, 6.4, 4.5, 5.9],
                 'Airfloa Rail Techno.': [null, 2.2, 0.8, 3.3, 5.4, 3.7],
                 'Neetu Yoshi': [null, 43.8, 31.9, 21.4, 54.1, 39.0],
+                'HBL Engineering': [5.5, 4.7, 3.3, 7.8, 4.5, 5.0],
             },
         },
         {
@@ -263,6 +273,7 @@ export const industrialRailway: SectorOverview = {
                 'Frontier Springs': [2.3, 2.5, 3.0, 4.1, 4.9],
                 'Airfloa Rail Techno.': [3.7, 2.6, 3.5, 5.2, 6.5],
                 'Neetu Yoshi': [null, 4.0, 2.1, 2.2, 2.3],
+                'HBL Engineering': [4.7, 4.3, 6.3, 5.0, 7.5],
             },
         },
         {
@@ -691,6 +702,12 @@ export const industrialRailway: SectorOverview = {
             what: "Makes approved safety castings for Indian Railways' wagons, coaches and track (bogie parts, couplers, crossings) in Uttarakhand; SME-listed and reports half-yearly.",
             view: "**Fast growth, late plant, little cash.** A 31% margin and a 17.5% lifetime tax rate, with 15–20 new approvals in the pipeline. But its new plant started on 13 September instead of April, FY26 sales missed the ₹110cr promise, operating cash was ₹23cr against ₹54cr of profit over FY22–FY26 (43%) and only ₹4cr against ₹25cr in FY26, and the auditor flagged late statutory dues; ₹210–220cr of FY27 revenue now looks out of reach. The price needs about {need:Neetu Yoshi|19–20}% a year against my ~22%.",
             watch: 'H1 FY27 results and the new plant’s first sales; receivables and operating cash; RDSO bogie approval.',
+        },
+        {
+            company: 'HBL Engineering', rank: 11, stance: 'PRICED', segment: ELEC,
+            what: "Kavach train anti-collision systems and train management, industrial nickel-cadmium, lead and lithium batteries, defence batteries and electronic fuzes, and electric drive trains for trucks and boats.",
+            view: "**An excellent niche engineer at peak profit.** FY26 sales rose 68% to ₹3,303cr with a 34% margin, ₹594cr of free cash and ₹887cr of net cash, but Kavach was half of sales and management expects it to decline from FY29, while its FY30 scenario implies about 11% a year. It holds no calls and its new businesses are mostly FY28 onward. I cut my estimate from ~20% to ~12%; the price needs about {need:HBL Engineering|17}%, so it moves from own to follow.",
+            watch: 'Quarterly profit back above ₹200cr as the ₹1,714cr locomotive order ships; Army fuze approval in 2027; any disclosed order book or new Kavach tenders.',
         },
     ],
 

@@ -1384,6 +1384,163 @@ export const industrialRailwayCharts: Record<string, ProfileCharts> = {
             "payables5y": 1
         }
     },
+    "HBL Engineering": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 42
+                },
+                {
+                    "label": "Power and factory costs",
+                    "share": 8
+                },
+                {
+                    "label": "Staff",
+                    "share": 8
+                },
+                {
+                    "label": "Other costs",
+                    "share": 8
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 34
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Lead price",
+            "periods": [
+                "Q1 FY24",
+                "Q2 FY24",
+                "Q3 FY24",
+                "Q4 FY24",
+                "Q1 FY25",
+                "Q2 FY25",
+                "Q3 FY25",
+                "Q4 FY25",
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q3 FY26",
+                "Q4 FY26",
+                "Q1 FY27"
+            ],
+            "margin": [
+                16.7,
+                18.1,
+                18.9,
+                21.5,
+                21.2,
+                20.9,
+                20.8,
+                16.6,
+                31.9,
+                44.5,
+                34.6,
+                12.4,
+                23.0
+            ],
+            "index": [
+                100,
+                100,
+                101,
+                97,
+                100,
+                101,
+                100,
+                100,
+                104,
+                102,
+                102,
+                105,
+                109
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                139.0,
+                151.0,
+                423.0,
+                393.0,
+                1113.0
+            ],
+            "ocf": [
+                62.0,
+                122.0,
+                270.0,
+                247.0,
+                738.0
+            ],
+            "fcf": [
+                -6.0,
+                58.0,
+                196.0,
+                94.0,
+                588.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "26.7x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "19.2x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹887cr net cash",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "65%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "34%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                86,
+                71
+            ],
+            "inventoryDays": [
+                149,
+                148
+            ],
+            "payableDays": [
+                42,
+                49
+            ],
+            "cycleDays": [
+                193,
+                171
+            ],
+            "absorbed5y": -555,
+            "receivables5y": -458,
+            "inventory5y": -298,
+            "payables5y": 118
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
@@ -1447,5 +1604,11 @@ export const industrialRailwayValuationInputs: Record<string, ValuationInput> = 
         "ttmEbitda": 31.0,
         "mcapAtWriting": 859.0,
         "peAtWriting": 34.3
+    },
+    "HBL Engineering": {
+        "netDebt": -887,
+        "ttmEbitda": 1068.0,
+        "mcapAtWriting": 21365.0,
+        "peAtWriting": 26.7
     },
 };

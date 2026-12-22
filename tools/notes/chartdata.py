@@ -161,6 +161,7 @@ CONFIG = {
         'Sterlite Technologies': ('STLTECH', None, OFC, False),
     },
     'industrial-railway': {
+        'HBL Engineering': ('HBLENGINE', None, LEAD, True),
         'Neetu Yoshi': ('544434_s', None, SCRAP, True),
         'Airfloa Rail Techno.': ('544516_s', None, HR, False),
         'Hind Rectifiers': ('HIRECT_s', None, COPPER, False),
@@ -206,7 +207,6 @@ CONFIG = {
         'KRN Heat Exchan': ('KRN', None, COPPER, False),
         'Omnitech Engineering': ('OMNI', None, STEEL_FORGE, False),
         'Inox India': ('INOXINDIA', None, ALLOYSTEEL, True),
-        'HBL Engineering': ('HBLENGINE', None, LEAD, True),
         'Patil Automation': ('PATILAUTOM_s', None, HR, False),
         'Innomet Advanced Materials': ('INNOMET_s', None, ALLOYSTEEL, False),
     },
