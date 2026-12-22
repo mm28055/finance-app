@@ -1,96 +1,6 @@
 {
- "updated": "2026-12-21T22:31:34.128Z",
+ "updated": "2026-12-22T20:56:39.996Z",
  "events": [
-  {
-   "company": "Apsis Aerocom",
-   "sector": "Aerospace",
-   "kind": "results",
-   "date": "2026-11-07",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/APSIS2025_04112026183208_Board_meeting_intimation_Financial_results.pdf"
-  },
-  {
-   "company": "Azad Engineering",
-   "sector": "Aerospace",
-   "kind": "call",
-   "date": "2026-11-07",
-   "time": "12:00 Noon, IST",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/AZAD2356_04112026102912_Covering.pdf"
-  },
-  {
-   "company": "Bluspring Enterprises",
-   "sector": "Commercial Services",
-   "kind": "call",
-   "date": "2026-11-07",
-   "time": "10:30 am",
-   "url": "https://nsearchives.nseindia.com/corporate/BLUSPRING_30102026202532_BEL_Investor_call.pdf"
-  },
-  {
-   "company": "Finolex Cables",
-   "sector": "Cables",
-   "kind": "results",
-   "date": "2026-11-07",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1237_WebXMLFile_20261102_150534262.xml"
-  },
-  {
-   "company": "HBL Engineering",
-   "sector": "Industrial - Railway",
-   "kind": "results",
-   "date": "2026-11-07",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2495_WebXMLFile_20261022_111906577.xml"
-  },
-  {
-   "company": "Mamata Machinery",
-   "sector": "Industrial Machinery",
-   "kind": "results",
-   "date": "2026-11-07",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_23994_WebXMLFile_20261104_180419221.xml"
-  },
-  {
-   "company": "Prostarm Info Systems",
-   "sector": "Electrical Equipment",
-   "kind": "results",
-   "date": "2026-11-07",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_24625_WebXMLFile_20261030_173928634.xml"
-  },
-  {
-   "company": "Remsons Industries",
-   "sector": "Auto Related",
-   "kind": "results",
-   "date": "2026-11-07",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_1286_WebXMLFile_20261103_170445481.xml"
-  },
-  {
-   "company": "Suprajit Engineering",
-   "sector": "Auto Related",
-   "kind": "results",
-   "date": "2026-11-07",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2260_WebXMLFile_20261009_113010122.xml"
-  },
-  {
-   "company": "Tata Chemicals",
-   "sector": "Chemicals",
-   "kind": "call",
-   "date": "2026-11-07",
-   "time": "5:30 pm",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/TATACHEMYS_28102026175621_SEIntimation_signed.pdf"
-  },
-  {
-   "company": "Tata Chemicals",
-   "sector": "Chemicals",
-   "kind": "results",
-   "date": "2026-11-07",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_303_WebXMLFile_20261028_181242263.xml"
-  },
   {
    "company": "Anawil Wire",
    "sector": "Electrical Equipment",
@@ -2554,12 +2464,28 @@
    "url": "https://nsearchives.nseindia.in/corporate/TAC_20112026131314_30th_November_2026_analyst_meet.pdf"
   },
   {
+   "company": "Tata Technologies",
+   "sector": "Software",
+   "kind": "results",
+   "date": "2027-01-13",
+   "quarter": "Q3 FY27",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_21749_WebXMLFile_20261222_104836362.xml"
+  },
+  {
    "company": "HDFC Bank",
    "sector": "Finance",
    "kind": "results",
    "date": "2027-01-16",
    "quarter": "Q3 FY27",
    "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_797_WebXMLFile_20261221_170750763.xml"
+  },
+  {
+   "company": "ICICI Bank",
+   "sector": "Finance",
+   "kind": "results",
+   "date": "2027-01-16",
+   "quarter": "Q3 FY27",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_1606_WebXMLFile_20261222_163840030.xml"
   },
   {
    "company": "Mastek",
@@ -2576,6 +2502,14 @@
    "date": "2027-01-28",
    "quarter": "Q3 FY27",
    "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_20521_WebXMLFile_20261221_130925165.xml"
+  },
+  {
+   "company": "Mahindra Life. Dev",
+   "sector": "Realty",
+   "kind": "results",
+   "date": "2027-01-28",
+   "quarter": "Q3 FY27",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_1885_WebXMLFile_20261222_164318927.xml"
   }
  ]
 }
