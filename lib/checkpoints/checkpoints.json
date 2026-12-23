@@ -31733,7 +31733,13 @@
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
    "status": "pending",
-   "project": "man-industries-i-jammu"
+   "project": "man-industries-i-jammu",
+   "revisions": [
+    {
+     "on": "2026-11-12",
+     "text": "Now expected by April 2027 (Q2 FY27 results release)"
+    }
+   ]
   },
   {
    "id": "man-industries-i-dammam-m1",
@@ -31752,8 +31758,12 @@
    "text": "NPC revenue of ₹300–500cr a quarter",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
-   "project": "man-industries-i-npc"
+   "status": "met",
+   "project": "man-industries-i-npc",
+   "actual": "About ₹495cr: consolidated Q2 revenue ₹1,216cr less standalone ₹721cr, mostly NPC (Q2 release)",
+   "resolvedOn": "2026-12-23",
+   "resolvedBy": "review",
+   "outcome": "Inside the ₹300–500cr range in its first full quarter, despite ₹320cr of revenue held up by Hormuz shipping"
   },
   {
    "id": "man-industries-i-npc-m2",
@@ -44643,6 +44653,16 @@
    "text": "Capacity about 72,200 t after Phase 3",
    "due": "Q1 FY29",
    "project": "ksh-international-supa-3"
+  },
+  {
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "man-industries-i-jammu-m2",
+   "company": "Man Industries (I)",
+   "sector": "Iron and Steel",
+   "text": "Jammu plant in production (new date, by April 2027)",
+   "due": "Q1 FY28",
+   "project": "man-industries-i-jammu"
   }
  ]
 }

@@ -9439,14 +9439,20 @@
    "company": "Man Industries (I)",
    "sector": "Iron and Steel",
    "name": "Jammu stainless steel pipe plant",
-   "what": "Greenfield stainless-steel plant in Jammu (through its subsidiary MSPL), taking it into higher-margin stainless pipes",
+   "what": "Greenfield stainless-steel seamless pipe plant in Jammu (through its subsidiary MSPL), taking it into higher-margin stainless pipes",
    "cost": "about ₹600cr (₹350cr spent; ₹389cr from loans)",
    "expectedStart": "Q4 FY27",
    "adds": "₹200–300cr of sales in the first year; 35–40% use in FY28",
    "status": "building",
-   "source": "Q1 FY27 call (Aug 2026): construction on track, production by March 2027; CRISIL expects September 2027 and the annual report cites land delays",
-   "updatedOn": "2026-09-29",
-   "capacityAdd": "New stainless-pipe line: ₹200–300cr of first-year sales at 35–40% use in FY28"
+   "source": "Q2 FY27 results release 12 Nov 2026 (NSE): on track, production expected by April 2027; Q1 FY27 call (Aug 2026) had said by March 2027; CRISIL expects September 2027 and the annual report cites land delays",
+   "updatedOn": "2026-12-23",
+   "capacityAdd": "New stainless-pipe line: ₹200–300cr of first-year sales at 35–40% use in FY28",
+   "revisions": [
+    {
+     "on": "2026-11-12",
+     "text": "Production, put at March 2027 in the Q1 FY27 call, is now expected by April 2027 (Q2 FY27 results release)."
+    }
+   ]
   },
   {
    "id": "man-industries-i-dammam",
@@ -9458,8 +9464,8 @@
    "expectedStart": "Q4 FY27",
    "adds": "about 1x asset turn at a 25–35% operating margin",
    "status": "building",
-   "source": "Q1 FY27 call (Aug 2026): operations by March 2027 (May call said mid-2027)",
-   "updatedOn": "2026-09-29",
+   "source": "Q2 FY27 results release 12 Nov 2026 (NSE): operations targeted by March 2027; Q1 FY27 call (Aug 2026) said the same (May call said mid-2027)",
+   "updatedOn": "2026-12-23",
    "capacityAdd": "Coating of 4 lakh sq m a year per the Q1 call (the May call said 4 million), at about 1x asset turn"
   },
   {
@@ -17352,6 +17358,18 @@
    "status": "planned",
    "capacityAdd": "57,845 t to about 72,200 t (+14,355 t, +25%)",
    "source": "Board approval 4 Nov 2026 (NSE filing, Annexure A)"
+  },
+  {
+   "updatedOn": "2026-12-23",
+   "id": "man-industries-i-usa",
+   "company": "Man Industries (I)",
+   "sector": "Iron and Steel",
+   "name": "US spiral (HSAW) pipe plant",
+   "what": "A 350,000-tonne-a-year HSAW pipe plant in the USA through a wholly owned subsidiary, for US and international markets; subject to US approvals",
+   "cost": "about US$110m (about ₹920cr, roughly 22% of a year's sales); funding not stated",
+   "status": "planned",
+   "capacityAdd": "+350,000 t a year of HSAW pipe (about +22% on over 1.6 million t)",
+   "source": "Board approval 12 Nov 2026 (NSE outcome, Annexure B) and Q2 FY27 results release; no timetable given"
   }
  ]
 }

@@ -23600,8 +23600,8 @@
   },
   {
    "company": "Man Industries (I)",
-   "fingerprint": "2c62098327b7fee3",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "232f31a009b29010",
+   "checkedOn": "2026-12-23",
    "lines": {
     "heading": "How full the India mills are (Q1 FY27)",
     "items": [
@@ -23659,6 +23659,13 @@
       "right": "US$102m, including US$83m of cash on NPC's books",
       "status": "ramping",
       "projectId": "man-industries-i-npc"
+     },
+     {
+      "name": "US HSAW pipe plant",
+      "sub": "350,000 t a year through a wholly owned subsidiary, about +22% on over 1.6 million t; subject to US approvals; funding not stated",
+      "right": "about US$110m (about ₹920cr)",
+      "status": "planned",
+      "projectId": "man-industries-i-usa"
      }
     ]
    },
@@ -23670,11 +23677,17 @@
     },
     {
      "when": "Q2 FY27",
-     "tone": "next",
+     "tone": "done",
      "milestones": [
       "man-industries-i-npc-m1"
      ],
-     "sub": "Aug call: meaningful ramp-up from this quarter"
+     "sub": "About ₹495cr from subsidiaries, mostly NPC (consolidated ₹1,216cr less standalone ₹721cr); about ₹320cr of revenue held up by Hormuz shipping"
+    },
+    {
+     "when": "12 Nov 2026",
+     "tone": "done",
+     "text": "Board approved a 350,000 t US HSAW pipe plant, about US$110m, through a wholly owned subsidiary; no timetable given",
+     "sub": "Board outcome and Q2 results release"
     },
     {
      "when": "Q4 FY27",
@@ -23685,7 +23698,15 @@
       "man-industries-i-npc-m2"
      ],
      "text": "About ₹580cr of FY27 capex; debt peaks at about ₹1,600cr once both plants are done",
-     "sub": "Dammam: the May call had said mid-2027. Jammu: CRISIL expects September 2027 and the annual report cites land delays"
+     "sub": "Dammam: by March 2027 (the May call had said mid-2027). Jammu: CRISIL expects September 2027 and the annual report cites land delays"
+    },
+    {
+     "when": "Q1 FY28",
+     "tone": "next",
+     "milestones": [
+      "man-industries-i-jammu-m2"
+     ],
+     "sub": "Management changed this on 12 Nov 2026: Jammu production now by April 2027, from March"
     },
     {
      "when": "FY28",
@@ -23696,7 +23717,7 @@
    "notes": [
     "Coating plant: about 1x asset turn at a 25–35% operating margin"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note"
+   "source": "Q1 FY27 call (Aug 2026), Q2 results release and board outcome 12 Nov 2026 (NSE), Q4 FY26 call (May 2026) and sector note"
   },
   {
    "company": "Manaksia Coated Metals",
