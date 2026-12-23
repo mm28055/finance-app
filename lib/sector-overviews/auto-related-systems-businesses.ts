@@ -440,7 +440,7 @@ const profiles: BusinessProfile[] = [
         competitors: [{ name: 'Mahle, Sanden, Hanon, Valeo', note: 'Global thermal suppliers in Indian cars; none makes compressors in India the way Subros does.' }, { name: 'Denso', note: 'Its own technology partner and shareholder, also a supplier in its own right.' }, { name: 'Mahle, Sanden, Air International (trucks)', note: 'The main rivals in truck cabin AC, where Subros has 41%.' }],
         position: "**India's largest car air-conditioning maker**, with 41% of cars, 41% of trucks and 16% of buses, and the only integrated Indian maker with its own compressors.",
         money: "Net cash of **₹106cr** (Screener): ₹75cr of borrowings against ₹38cr of cash and ₹143cr of investments. The Kharkhoda and Gujarat plants will be funded with long-term loans already approved, and free cash flow was negative (−₹42cr) in FY26. Contingent liabilities rose from ₹47.8cr to ₹79.5cr, mostly customs and GST disputes. No equity has been raised. Promoters (the Suri family) hold **36.8%**, unchanged since 2023; Denso holds 20% and Suzuki 12%.",
-        watch: ["Whether customers pay for the state wage increases.", "Kharkhoda filling up after its October 2026 start.", "Electric-compressor start in November 2027 and how fast parts are made in India."],
+        watch: ["Whether customers pay for the state wage increases (margin 7% in Q2 FY27).", "Kharkhoda filling up after its October 2026 start.", "Electric-compressor start in November 2027 and how fast parts are made in India."],
         charts: autoRelatedCharts['Subros'],
     },
 ];

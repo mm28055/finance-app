@@ -283,7 +283,7 @@ const profiles: BusinessProfile[] = [
         competitors: [{ name: 'Waaree Energies, Premier Energies', note: 'Much larger integrated rivals already making cells.' }, { name: 'Solex Energy, Saatvik Green, Alpex Solar', note: 'Similar panel makers also racing into cells.' }],
         position: "**A mid-sized panel maker** with a strong dealer base, midway through a large, borrowed move into cells.",
         money: "Screener shows **₹367cr of net debt** at March 2026, with borrowings up from ₹108cr to ₹888cr in a year. A ₹1,134cr IREDA loan (about 9%) is sanctioned, with ₹340cr drawn; management expects peak debt of about ₹1,500cr in FY27 and positive free cash flow 6–8 months after the cell plant starts. The cell budget rose from ₹1,300cr (plant only) to ₹1,500cr with contingency and working capital. Receivables rose 156% to about ₹280cr; operating cash flow was −₹73cr in FY26 and five-year cash conversion is 14%. It moved to the main board in March 2026 and held no Q1 FY27 earnings call. The annual report shows about ₹33–35cr invested in two real-estate LLPs registered at the chairman's firm's address, a ₹15.2cr loan to promoter-controlled VM Portfolio, and ₹1,654cr of parent guarantees for its operating subsidiary's loans. Promoters hold **66.1%**, down from 70% in 2024. On 18 Dec 2026 the board approved ₹116cr of warrants at ₹83 (about 6% dilution) and appointed Pranshu Gupta CFO after Ravi Dusad resigned.",
-        watch: ["The cell plant starting in Q4 FY27 and ramping up.", "Debt and receivables as capex peaks.", "The margin recovering from Q1's 10%."],
+        watch: ["The cell plant starting in Q4 FY27 and ramping up.", "Debt and receivables as capex peaks.", "The margin recovering (7.5% in Q2 FY27, down from Q1's 10%)."],
         charts: solarCharts['Insolation Energy'],
     },
     {
@@ -480,7 +480,7 @@ const profiles: BusinessProfile[] = [
         competitors: [{ name: 'Sterling and Wilson', note: "The largest listed solar contractor, bidding for the same state-owned and battery tenders at far larger scale." }, { name: 'Road builders entering solar (H.G. Infra, Ceigall, Dilip Buildcon, GR Infraprojects)', note: "Bidding for government solar and battery jobs to fill their order books." }],
         position: "**A mid-sized solar contractor for state-owned clients**, with 1,405 MW (AC) of solar and 1,184 MWh of batteries under construction, small next to Sterling and Wilson; it claims to be among the top three solar contractors by profitability.",
         money: "Net cash of **₹317cr** (Screener) after a September 2025 IPO at ₹351 a share that raised ₹521.7cr net (including a pre-IPO round); even so, borrowings rose from ₹115cr to ₹255cr in FY26 and operating cash was −₹50cr. It spent about ₹750cr over FY25–FY26 on the module line, battery line and junction-box venture. CRISIL rates it A-/Stable; net worth is ₹844.8cr. Promoters hold **65.77%**.",
-        watch: ["The result of the 30 September 2026 AGM vote on moving IPO money into the cell venture (due within two working days).", "Q2 revenue above ₹400cr.", "Operating cash turning positive in H1 FY27."],
+        watch: ["The result of the 30 September 2026 AGM vote on moving IPO money into the cell venture (due within two working days).", "Quarterly revenue rising toward ₹400cr (₹244cr in Q2 FY27).", "Operating cash turning positive in H1 FY27."],
         charts: solarCharts['Solarworld Energy So'],
     },
     {

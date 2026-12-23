@@ -156,7 +156,7 @@ const profiles: BusinessProfile[] = [
         competitors: [{ name: 'Chinese and other Asian moulders', note: 'Supply the same global retailers; their share is what All Time wins as retailers look for a second source outside China.' }, { name: 'Cello, Milton and other Indian brands', note: 'Far larger in Indian shops, where its own All Time brand is small.' }],
         position: "**India's largest exporter of plastic houseware and plastic furniture**, selling to 29 countries, and a long-standing IKEA supplier.",
         money: "Screener shows net cash of **₹40cr**: borrowings fell to ₹86cr at March 2026 from ₹223cr after ₹143cr of listing money repaid debt. Of ₹113.7cr raised for new machines and a warehouse, only ₹23.3cr had been spent by March, and ₹90.4cr sits in deposits. Further capex is modest (+1,500 tonnes in Q4 FY27, bamboo ₹15cr). CRISIL rates it in the A category, with a downgrade trigger if the margin stays below 14%. Three promoter-directors and relatives drew about ₹7.3cr in FY26 against a profit of ₹35.6cr. Promoters hold **70.2%**, unchanged since the listing.",
-        watch: ["Plant use above 75% and a margin above 16% in H2 FY27.", "A signed large US programme.", "The ₹90cr of unspent listing money put to work."],
+        watch: ["Plant use above 75% and a margin above 16% in H2 FY27 (7.8% in Q2, below CRISIL's 14% downgrade trigger).", "A signed large US programme.", "The ₹90cr of unspent listing money put to work."],
         charts: consumerDurablesCharts['All Time Plastic'],
     },
     {

@@ -351,7 +351,7 @@ const profiles: BusinessProfile[] = [
         competitors: [{ name: 'Shakti, CRI', note: 'Rivals on state tenders.' }, { name: 'Tata Power Solar, Waaree and others', note: 'Much larger rivals in rooftop solar.' }],
         position: "**A strong player in Haryana and Maharashtra solar-pump schemes.**",
         money: "Net cash about ₹154cr at FY26 (Screener, after its share sale); the company reported net debt of ₹135cr in March and ₹266cr by June 2026, with ₹210cr of IPO money still unused at 8 October. On 10 October 2026 the board proposed a ₹456cr, 1.2 GW solar-cell plant at Karnal, funded by ₹296cr of new debt and ₹159.85cr of IPO money moved from the planned aluminium-frame unit and the last 500 MW of module and 300 MW of EVA-film capacity; shareholders must approve the change by postal ballot. ICRA moved its A+ rating outlook to negative in September 2026 and on 23 November 2026 cut the rating to A (Negative), and its short-term rating to A2+, citing a large build-up of receivables in H1 FY27 and lower profits. It bought ₹132cr of goods in FY26 from Walso Solar, an associate formed from two promoter-linked firms (₹64.5cr a year earlier), had to revise its bank drawing-power statements to match its books, and its CFO resigned in May 2026. Promoters hold **76%**.",
-        watch: ["Receivables coming down from 229 days in Q3 as promised.", "Q2 revenue +10–15% as guided.", "Related-party purchases in FY27."],
+        watch: ["Receivables coming down from 229 days in Q3 as promised.", "Revenue growth returning (down 6% in Q2 FY27 against the +10–15% guided).", "Related-party purchases in FY27."],
         charts: pumpsCompEngCharts['Oswal Pumps'],
     },
 ];

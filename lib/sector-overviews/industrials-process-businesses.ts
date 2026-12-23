@@ -139,7 +139,7 @@ const profiles: BusinessProfile[] = [
         ],
         position: "**One of India's leading heat-exchanger and pressure-vessel makers**, with ASME U, U2 and S stamps, nuclear work and approvals from process licensors.",
         money: "Net debt was ₹97cr at March 2026 (Screener) after a working-capital squeeze; the company says it was back to about ₹1cr of net cash by August (₹45cr of cash against ₹44cr of long-term debt). Capex should be ₹40–50cr a year (CARE). Operating cash was −₹7cr in FY25 and ₹2cr in FY26, and ₹197cr of March receivables was not yet billed. CARE rates it AA- but says a margin below 18% for long could lead to a downgrade, against FY27 guidance of about 15%. At a market value of about {mcap:The Anup Enginee|₹3,322cr} and a P/E of about {pe:The Anup Enginee|38.7}, the price needs about {need:The Anup Enginee|21}% a year against my ~18%, which is **{Label:The Anup Enginee|Full}**. Promoters hold **41%**, down from 43% in September 2023.",
-        watch: ["Whether second-half margins lift the year to the guided 15%, and whether CARE holds its AA- rating.", "Operating cash turning positive, after −₹7cr in FY25 and ₹2cr in FY26, with the ₹197cr of unbilled work being billed.", "Execution of the ₹985cr order book and the technical-services target."],
+        watch: ["Whether second-half margins lift the year to the guided 15% (9.6% in Q2 FY27), and whether CARE holds its AA- rating.", "Operating cash turning positive, after −₹7cr in FY25 and ₹2cr in FY26, with the ₹197cr of unbilled work being billed.", "Execution of the ₹985cr order book and the technical-services target."],
         charts: industrialsProcessCharts['The Anup Enginee'],
     },
     {

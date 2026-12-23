@@ -321,7 +321,7 @@ const profiles: BusinessProfile[] = [
         competitors: [{ name: 'LG and Samsung', note: 'The leaders in refrigerators and washing machines, with larger scale and more pricing power.' }, { name: 'Haier and Godrej', note: 'Strong rivals in refrigerators, including direct-cool models.' }, { name: 'IFB and Bosch', note: 'Rivals in front-load washers, where Whirlpool has only about 5%.' }, { name: 'Voltas, Blue Star and many AC brands', note: 'Whirlpool is a small AC player.' }],
         position: "**No.2 by volume in refrigerators and washing machines combined through multi-brand outlets**, No.1 in direct-cool refrigerators for several months, and a small player in front-load washers and ACs.",
         money: "Screener shows **₹2,194cr of net cash**; the company holds about ₹2,553cr of cash and bank deposits and no debt beyond leases, against a market value of {mcap:Whirlpool India|₹11,300cr}. FY26 operating cash halved to ₹298cr, and free cash was only ₹35cr (Screener) after capex on the four-door line. Dividend payout is 22% and there is no buyback. On 22 September 2026 the parent said it intends to sell its stake ‘as part of a control transaction’; a buyer would have to make an open offer. CRISIL rates it AA+/Stable. The promoter holds **39.76%**, down from 75% in September 2023.",
-        watch: ["Who buys control, and at what open-offer price.", "Margin back above 6%.", "The outcome of the challenge to the ₹139cr e-waste provision."],
+        watch: ["Who buys control, and at what open-offer price.", "Margin back above 6% (2.1% in Q2 FY27).", "The outcome of the challenge to the ₹139cr e-waste provision."],
         charts: consumerDurablesCharts['Whirlpool India'],
     },
     {

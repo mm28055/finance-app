@@ -279,7 +279,7 @@ const profiles: BusinessProfile[] = [
         competitors: [{"name": "Suzlon", "note": "The Indian market leader, with a larger order book."}, {"name": "Siemens Gamesa, Envision, Vestas", "note": "Global turbine makers active in India."}, {"name": "Adani Wind", "note": "Makes turbines mainly for its group’s projects."}],
         position: "One of India's main wind-turbine makers, with a 4.4 GW order book.",
         money: "Net debt excludes ₹550cr of investments, which may include group holdings. It has approval to raise equity again after earlier share issues; promoter holding fell from **65% to 44%** in three years. Free cash has been negative every year: about −43% of sales over five years. CRISIL withdrew its rating at the company's request in June 2026 (Acuité rates it AA−). Its auditor added an emphasis of matter on money invested in six group wind-project companies whose deadlines expired (₹55.8cr of bank guarantees invoked), and it guarantees ₹180.5cr of a bank loan to Inox Clean.",
-        watch: ["Receivables falling as it moves to equipment-only supply.", "Deliveries in H2 against a +75% revenue guide.", "How much of new orders come from group companies."],
+        watch: ["Receivables falling as it moves to equipment-only supply.", "Deliveries in H2 against a +75% revenue guide (Q2 FY27 revenue grew only 21%).", "How much of new orders come from group companies."],
         charts: electricalEquipmentCharts["Inox Wind"],
     },
     {

@@ -135,7 +135,7 @@ const profiles: BusinessProfile[] = [
         ],
         position: "**60–65% of non-captive construction-machine transmissions** and a leading supplier of non-captive tractor transmissions in India (company, citing Markets and Markets).",
         money: "Net debt of **₹65cr** on Screener's figures; borrowings were ₹155cr in March (₹216cr in March 2024), debt to equity 0.27. FY26 operating cash was ₹135cr and free cash about ₹102cr (Screener). The ₹130–140cr of FY27 capex is funded from internal cash. It paid a ₹6.75 dividend (about 30% of profit). The group took about ₹57.5cr in royalties, service charges and professional fees in FY26, and ₹210cr of income tax is in dispute. The December 2024 listing was a sale by the parent, so no new money was raised. Promoters hold **68.77%**, unchanged since listing.",
-        watch: ["A core margin back above 10% without one-offs.", "Exports recovering from Q2 FY27.", "Progress on the ₹210cr tax dispute and the next parent-fee renewal."],
+        watch: ["A core margin back above 10% without one-offs (8% in Q2 FY27).", "Exports recovering from Q2 FY27.", "Progress on the ₹210cr tax dispute and the next parent-fee renewal."],
         charts: autoRelatedCharts['Carraro India'],
     },
     {
