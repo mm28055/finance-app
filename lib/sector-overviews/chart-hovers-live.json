@@ -699,7 +699,20 @@
   "Virtuoso Optoelectro": "Q2 FY27",
   "PG Electroplast": "Q2 FY27",
   "Vardhman Textiles": "Q2 FY27",
-  "Tips Music": "Q2 FY27"
+  "Tips Music": "Q2 FY27",
+  "Tata Elxsi": "Q2 FY27",
+  "Runwal Enterprises": "Q2 FY27",
+  "Emami": "Q2 FY27",
+  "PI Industries": "Q2 FY27",
+  "Crystal Crop Protection": "Q2 FY27",
+  "Moneyview": "Q2 FY27",
+  "Escorts Kubota": "Q2 FY27",
+  "Paras Healthcare": "Q2 FY27",
+  "SFC Environmental Technologies": "Q2 FY27",
+  "Technocraft Ventures": "Q2 FY27",
+  "Garden Reach Shipbuilders": "Q2 FY27",
+  "HD Fire Protect": "Q2 FY27",
+  "Great Eastern Shipping": "Q2 FY27"
  },
  "pending": {
   "OBSC Perfection": {
@@ -887,6 +900,10 @@
    "since": "2026-12-23"
   },
   "Kitex Garments": {
+   "quarter": "Q2 FY27",
+   "since": "2026-12-23"
+  },
+  "BEML": {
    "quarter": "Q2 FY27",
    "since": "2026-12-23"
   }
@@ -4508,6 +4525,65 @@
   "Tips Music": {
    "opm": {
     "Q2 FY27": "Operating margin rebounded from the previous quarter as content spending eased after heavy front-loading in Q1. Content is fully expensed upon release, with ₹26.18 cr expensed this quarter."
+   }
+  },
+  "Tata Elxsi": {},
+  "Runwal Enterprises": {
+   "opm": {
+    "Q2 FY27": "Operating margin contracted because project handovers were concentrated in lower-margin affordable housing in Dombivli, compounded by a 51% quarter-on-quarter increase in construction costs."
+   }
+  },
+  "Emami": {
+   "growth": {
+    "Q2 FY27": "Sales surged against a low GST-disrupted base from last year, driven by broad domestic volume growth across core brands and 73% like-to-like expansion in digital-first acquisitions."
+   }
+  },
+  "PI Industries": {
+   "opm": {
+    "Q2 FY27": "Margins fell as export prices dropped 13–14%, unrecovered input inflation was absorbed, and new-business incubation added ₹79cr to quarterly overheads."
+   },
+   "opGrowth": {
+    "Q2 FY27": "Profits dropped as agrochemical export prices fell 13–14%, higher input costs were absorbed rather than passed on, and new-business incubation raised overheads by ₹79cr."
+   }
+  },
+  "Crystal Crop Protection": {},
+  "Moneyview": {},
+  "Escorts Kubota": {
+   "opm": {
+    "Q2 FY27": "Margins fell as inflation in steel, rubber, and contractual labour outpaced tractor price hikes, sharply squeezing profitability in agricultural machinery."
+   },
+   "opGrowth": {
+    "Q2 FY27": "Operating profit contracted as raw material and labour inflation outran tractor price increases, outweighing a 59% revenue surge in construction equipment."
+   }
+  },
+  "Paras Healthcare": {
+   "opGrowth": {
+    "Q2 FY27": "Group occupancy jumped nearly 14 percentage points to 76%, led by a turnaround at Kanpur, while procurement efficiencies lowered material costs by over 3% of sales."
+   }
+  },
+  "SFC Environmental Technologies": {
+   "opm": {
+    "Q2 FY27": "Margins remain subdued in the first half because fixed overheads are spread evenly, while 75% to 80% of annual billing typically takes place in the second half."
+   }
+  },
+  "Technocraft Ventures": {
+   "growth": {
+    "Q2 FY27": "Execution ramped up on higher-value turnkey water and wastewater EPC contracts from an expanding order book."
+   }
+  },
+  "Garden Reach Shipbuilders": {
+   "growth": {
+    "Q2 FY27": "Revenue growth slowed as legacy warship contracts near completion—with P-17 Alpha delivering its final ship—while the new ₹32,308cr Next-Generation Corvette order is still in early pre-production."
+   }
+  },
+  "HD Fire Protect": {
+   "opm": {
+    "Q2 FY27": "Spikes in bronze, steel, and freight costs squeezed gross margins before price revisions took effect, but tight overhead control defended operating profitability."
+   }
+  },
+  "Great Eastern Shipping": {
+   "opGrowth": {
+    "Q2 FY27": "Growth moderated from the previous quarter as crude and product tanker spot rates cooled sequentially, with Aframax realisations falling from around $85,000 to $50,000 per day."
    }
   }
  }
