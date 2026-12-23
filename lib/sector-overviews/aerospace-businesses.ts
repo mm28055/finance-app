@@ -196,7 +196,7 @@ const profiles: BusinessProfile[] = [
         competitors: [{ name: 'Large global harness makers', note: 'Much bigger suppliers, often with plants in Mexico, serving the same US customers.' }, { name: 'Cyient DLM, SFO Technologies, Centum Electronics', note: 'Indian build-to-print electronics and harness makers for aerospace and defence.' }],
         position: "**A small, fast-growing Indian exporter of harnesses to US defence primes**, recognised by Lockheed Martin as an outstanding supplier.",
         money: "Net debt of about ₹361cr at March 2026 (Screener); borrowings of ₹409cr are all short-term and about 2.6 times net worth, and interest took about 44% of Q1 FY27 operating profit. The loans are secured partly on the tea estates of Rossell India, the promoter's tea company, and the auditor added an emphasis of matter because some customer supplies are still routed through that company after the demerger. Inventory is about 7.7 months of needs (target 4), and operating cash flow is not yet positive. A share sale (QIP) of about ₹300cr, or 7-10% of the company, was expected by December 2025 and has still not happened. Promoters hold **74.8%**, unchanged.",
-        watch: ["The share sale actually closing.", "Margins moving towards the promised 17-22%.", "Positive operating cash flow."],
+        watch: ["The share sale actually closing.", "Margins moving towards the promised 17-22% (13.8% in Q2 FY27).", "Positive operating cash flow."],
         charts: aerospaceCharts['Rossell Techsys'],
     },
     {
