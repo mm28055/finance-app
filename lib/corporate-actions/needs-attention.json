@@ -8652,7 +8652,8 @@
     "sector": "Solar PV Cells EPC",
     "subject": "Projects: 9 GW TOPCon cell plant to make its first cell in December 2026 (14 Nov 2026)",
     "why": "Filing of 2026-11-14 (results release): the 9 GW TOPCon cell facility at Gangaikondan is to produce its first cell in December 2026, earlier than the stored Q4 FY27 start. Update the vikram-solar-cells project (status, source, a revision if the dates differ), its milestones, capacity and picture, and correct the note and card once; best handled with the company's next results-call entry. Raised by the 15 Nov 2026 weekly review (filings pass). Source: https://nsearchives.nseindia.in/corporate/VSLCS_14112026204208_PRESSRELEASE14112026_1.pdf",
-    "addedOn": "2026-11-15"
+    "addedOn": "2026-11-15",
+    "handled": "2026-12-23: Read the release: first cell due December 2026 (revision on the cell plant); battery-assembly commercial operation moved from March to April 2027 (revision, new milestone); capacity and picture updated. The first-cell milestone stays open until production is confirmed."
   },
   {
     "company": "Steelcast",

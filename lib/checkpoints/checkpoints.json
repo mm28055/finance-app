@@ -34516,7 +34516,13 @@
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
    "status": "pending",
-   "project": "vikram-solar-powerhive"
+   "project": "vikram-solar-powerhive",
+   "revisions": [
+    {
+     "on": "2026-11-14",
+     "text": "Commercial operation now expected from April 2027 (Q2 FY27 results release)"
+    }
+   ]
   },
   {
    "id": "vikram-solar-powerhive-m3",
@@ -44663,6 +44669,16 @@
    "text": "Jammu plant in production (new date, by April 2027)",
    "due": "Q1 FY28",
    "project": "man-industries-i-jammu"
+  },
+  {
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "vikram-solar-powerhive-m4",
+   "company": "Vikram Solar",
+   "sector": "Solar PV Cells EPC",
+   "text": "Battery-assembly plant in commercial operation (new date, from April 2027)",
+   "due": "Q1 FY28",
+   "project": "vikram-solar-powerhive"
   }
  ]
 }

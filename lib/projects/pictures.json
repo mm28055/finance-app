@@ -41135,8 +41135,8 @@
   },
   {
    "company": "Vikram Solar",
-   "fingerprint": "4b08758f812e9081",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "2c87e113614aa6af",
+   "checkedOn": "2026-12-23",
    "adds": [
     {
      "heading": "What the 6 GW Gangaikondan module plant adds (first module 29 June 2026, now filling)",
@@ -41157,7 +41157,7 @@
      ]
     },
     {
-     "heading": "What the 9 GW cell plant adds (first cells Q4 FY27; 3 GW more of newer technology in FY28)",
+     "heading": "What the 9 GW cell plant adds (first cell due December 2026, then phased; 3 GW more of newer technology in FY28)",
      "projectId": "vikram-solar-cells",
      "bars": [
       {
@@ -41190,7 +41190,7 @@
      ]
     },
     {
-     "heading": "What VSL Powerhive's phase 1 adds (assembly from March 2027; LFP cells Q4 FY29)",
+     "heading": "What VSL Powerhive's phase 1 adds (Oragadam assembly plant: opens January 2027, commercial operation from April 2027; LFP cells from 2028)",
      "projectId": "vikram-solar-powerhive",
      "bars": [
       {
@@ -41279,8 +41279,16 @@
       "vikram-solar-cells-m1",
       "vikram-solar-powerhive-m2"
      ],
-     "text": "Cells commissioned in stages through March 2027, taking it to about 70% in-house",
-     "sub": "Battery-assembly equipment due November 2026, installed January, commercial operation March 2027"
+     "text": "First cell due in December 2026 (14 Nov release), then the 9 GW is commissioned in phases, taking it to about 70% in-house",
+     "sub": "Battery-assembly equipment due November 2026, installed January; the August call said commercial operation in March 2027"
+    },
+    {
+     "when": "Q1 FY28",
+     "tone": "next",
+     "milestones": [
+      "vikram-solar-powerhive-m4"
+     ],
+     "sub": "Management changed this on 14 Nov 2026: battery-assembly commercial operation now from April 2027"
     },
     {
      "when": "Q2 FY28",
@@ -41312,7 +41320,7 @@
    "notes": [
     "No cells made yet. Q1 FY27 output of 1,085 MW is about 46% of the 9.5 GW running before Gangaikondan, annualised (our arithmetic)"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), Avaada cell agreement 15 Sep 2026 (NSE) and sector note"
+   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), Avaada cell agreement 15 Sep 2026 and Q2 results release 14 Nov 2026 (NSE) and sector note"
   },
   {
    "company": "Vilas Transcore",

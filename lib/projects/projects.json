@@ -13369,9 +13369,15 @@
    "expectedStart": "Q4 FY27",
    "adds": "About 70% of its cells made in-house; 40–50% utilisation in the first year",
    "status": "building",
-   "source": "Q1 FY27 call (Aug 2026)",
-   "updatedOn": "2026-09-29",
-   "capacityAdd": "9 GW of cells (plus 3 GW more in FY28); new step, about 70% of its cells made in-house"
+   "source": "Q2 FY27 results release 14 Nov 2026 (NSE): on schedule for the first cell in December 2026, full 9 GW commissioned in phases after; Q1 FY27 call (Aug 2026)",
+   "updatedOn": "2026-12-23",
+   "capacityAdd": "9 GW of cells (plus 3 GW more in FY28); new step, about 70% of its cells made in-house",
+   "revisions": [
+    {
+     "on": "2026-11-14",
+     "text": "First cell now due in December 2026, ahead of the stored Q4 FY27 start, with the full 9 GW commissioned in phases after (Q2 FY27 results release)."
+    }
+   ]
   },
   {
    "id": "vikram-solar-gkd-modules",
@@ -13404,13 +13410,19 @@
    "company": "Vikram Solar",
    "sector": "Solar PV Cells EPC",
    "name": "VSL Powerhive battery plants",
-   "what": "A 7.5 GWh battery-assembly plant in Chennai (utilities being installed) and a 7.5 GWh LFP battery-cell plant, land shortlisted in two states",
+   "what": "A 7.5 GWh battery-assembly plant at Oragadam near Chennai (about 1.65 lakh sq ft, scalable to 15 GWh) and a 7.5 GWh LFP battery-cell plant from 2028",
    "expectedStart": "Q4 FY27",
    "adds": "Part of a 15 GWh battery target by FY30",
    "status": "building",
-   "source": "Q1 FY27 call (Aug 2026)",
-   "updatedOn": "2026-10-23",
-   "capacityAdd": "7.5 GWh battery assembly and 7.5 GWh LFP battery cells: phase 1 of a 15 GWh plan in two 7.5 GWh phases (the second by FY30); new business"
+   "source": "Q2 FY27 results release 14 Nov 2026 (NSE): assembly plant inaugurated January 2027, commercial operations from April 2027; cells from 2028. Q1 FY27 call (Aug 2026) had said commercial operation in March 2027",
+   "updatedOn": "2026-12-23",
+   "capacityAdd": "7.5 GWh battery assembly and 7.5 GWh LFP battery cells: phase 1 of a 15 GWh plan in two 7.5 GWh phases (the second by FY30); new business",
+   "revisions": [
+    {
+     "on": "2026-11-14",
+     "text": "Battery-assembly commercial operation, put at March 2027 in the Q1 FY27 call, now expected from April 2027 (Q2 FY27 results release)."
+    }
+   ]
   },
   {
    "id": "insolation-energy-cells",
