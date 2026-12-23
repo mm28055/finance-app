@@ -7706,9 +7706,9 @@
    "what": "New 100-bed hospital in south-west Bengaluru",
    "expectedStart": "Q2 FY27",
    "adds": "100 beds",
-   "status": "building",
-   "source": "Note (Q1 FY27 call, Aug 2026)",
-   "updatedOn": "2026-09-29",
+   "status": "started",
+   "source": "Q2 FY27 results release 30 Oct 2026 (NSE): Banashankari hospital commissioned in the quarter; 110-bed KS-Narayana Hospital, Banashankari, began operations 5 Oct 2026 (NSE filing); Q1 FY27 call (Aug 2026)",
+   "updatedOn": "2026-12-23",
    "capacityAdd": "+100 beds (+2%)"
   },
   {

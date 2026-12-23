@@ -30562,8 +30562,12 @@
    "text": "South-west Bengaluru hospital opens",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
-   "project": "narayana-hrudayalaya-blr-100"
+   "status": "met",
+   "project": "narayana-hrudayalaya-blr-100",
+   "actual": "110-bed KS-Narayana Hospital in Banashankari began operations 5 Oct 2026 (filing); the Q2 release lists it as commissioned",
+   "resolvedOn": "2026-12-23",
+   "resolvedBy": "review",
+   "outcome": "Opened about on time; too small (about 2% of beds) to change the view"
   },
   {
    "id": "global-health-medanta-noida-m1",

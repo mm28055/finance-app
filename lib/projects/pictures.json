@@ -25130,8 +25130,8 @@
   },
   {
    "company": "Narayana Hrudayalaya",
-   "fingerprint": "2b80ddaf4f600a4f",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "8d372b950ff46b6b",
+   "checkedOn": "2026-12-23",
    "lines": {
     "heading": "How full the hospitals typically run (management, May 2026)",
     "items": [
@@ -25179,7 +25179,7 @@
       "name": "South-west Bengaluru hospital (100 beds)",
       "sub": "at the end stage of construction in August",
       "right": "cost not given",
-      "status": "building",
+      "status": "started",
       "projectId": "narayana-hrudayalaya-blr-100"
      },
      {
@@ -25205,18 +25205,13 @@
      "sub": "Management calls most delays minor; two partner-built projects are held up by the partners' licensing"
     },
     {
-     "when": "Q2 FY27",
-     "tone": "next",
-     "milestones": [
-      "narayana-hrudayalaya-blr-100-m1"
-     ],
-     "sub": "August call: 'hopeful to start it by the end of Q2'"
-    },
-    {
      "when": "5 Oct 2026",
      "tone": "done",
      "text": "110-bed KS-Narayana Hospital in Banashankari, Bengaluru, began operations; built by Kammavari Sangham, run by Narayana under an existing agreement",
-     "sub": "Probably the south-west Bengaluru project, but neither the filing nor the calls say so"
+     "sub": "Taken as the south-west Bengaluru project: the Q2 results release (30 Oct 2026) lists the Banashankari hospital as commissioned in the quarter. The August call had hoped to start it by the end of Q2",
+     "milestones": [
+      "narayana-hrudayalaya-blr-100-m1"
+     ]
     },
     {
      "when": "Q4 FY28",
@@ -25237,10 +25232,13 @@
      "text": "UK payer mix moves toward private patients"
     }
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), hospital start filing 5 Oct 2026 (NSE) and sector note",
+   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), hospital start filing 5 Oct 2026 and Q2 results release 30 Oct 2026 (NSE) and sector note",
    "recheck": {
     "changes": []
-   }
+   },
+   "notes": [
+    "A 120-bed hospital in Kolkata was signed in Q2 FY27, taking the bed pipeline to about 1,555 (results release, 30 Oct 2026)"
+   ]
   },
   {
    "company": "Navin Fluorine Intl",
@@ -26275,8 +26273,8 @@
   },
   {
    "company": "OBSC Perfection",
-   "fingerprint": "0dae87af62e3c66b",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "6ba9689bc545b247",
+   "checkedOn": "2026-12-23",
    "lines": {
     "heading": "How full each line is (Q4 FY26 call, May 2026)",
     "items": [
@@ -26323,7 +26321,7 @@
     {
      "when": "H1 FY27",
      "tone": "done",
-     "text": "Sanand plant set up for Tenneco; ramping up"
+     "text": "Sanand plant set up for Tenneco; ramping up. New stamping capacity commissioned (size not given) and 12,000 t a year of forging installed"
     },
     {
      "when": "Sep 2026",
@@ -26341,7 +26339,7 @@
     "Space runs short every 6–12 months as sales grow 40–50% a year",
     "FY27 capex guided at only ₹15–20cr (FY26 ₹50cr)"
    ],
-   "source": "Q4 FY26 call (May 2026, official transcript; no Q1 call), share allotment 11 Sep 2026 (NSE) and sector note",
+   "source": "Q4 FY26 call (May 2026, official transcript; no Q1 call), share allotment 11 Sep 2026 and H1 results release 31 Oct 2026 (NSE) and sector note",
    "recheck": {
     "changes": [
      "Restored the dropped plant-locations correction: the official transcript names Faridabad, Chennai and Pune",
