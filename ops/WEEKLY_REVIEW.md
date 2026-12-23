@@ -108,8 +108,9 @@ falls back to text), so redraw that company's picture in the same run, by `ops/C
 MD, CEO, CFO or whole-time director, update `people` (add a sourced bio for a newcomer; never invent), set `changes`
 ("CFO X resigned 12 Oct 2026; Y appointed"), `updatedOn`, and add the source link.
 
-**Needs a session** (`lib/session-todos/todos.json`, shown as a chip on the dashboard header) is for the owner's
-attention only. Never park there work you can do yourself later (a section to rewrite after a deal closes, after results,
+**Needs a session** (`lib/session-todos/todos.json`) is the to-do list for Claude's next session with the owner. It is
+not shown on the site (since 23 Dec 2026, at the owner's request: the dashboard chip now shows only broken or late
+scheduled jobs); Claude reads the list at the start of each session. Never park there work you can do yourself later (a section to rewrite after a deal closes, after results,
 after a listing): keep such work as an open needs-attention entry whose `subject` starts "Waiting: " and whose `why` says what you are waiting for, check it
 each run, and do it in the run where the condition is met. Add a Needs-a-session item only when something needs the
 owner or a full session and you cannot do it within this run's rules: a company to

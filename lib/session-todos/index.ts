@@ -1,6 +1,7 @@
-// "Needs a session": things only a session with Claude can do, shown on the dashboard.
-// Two sources: the hand-kept list in todos.json (added and cleared by Claude and the
-// weekly review), and warnings when a scheduled job has not run. (The per-sector
+// "Needs a session": the dashboard chip. Since 23 Dec 2026 (owner's request) it shows only
+// warnings when a scheduled job has not run. The hand-kept to-do list in todos.json (added and
+// cleared by Claude and the weekly review) is no longer shown on the site: Claude reads it at
+// the start of each session and raises the open items there. (The per-sector
 // "time for the season refresh" items were dropped on 20 Nov 2026: the sector page is
 // charts only now, so there is no write-up to refresh.)
 import { prisma } from '../prisma';
@@ -62,8 +63,13 @@ async function jobHealth(): Promise<SessionTodo[]> {
     return out;
 }
 
+/** What the dashboard chip shows: broken or late scheduled jobs only. */
 export async function sessionTodos(): Promise<SessionTodo[]> {
+    return jobHealth();
+}
+
+/** The to-do list for Claude's next session (todos.json), due today or earlier. Not shown on the site. */
+export function sessionWork(): SessionTodo[] {
     const today = new Date().toISOString().slice(0, 10);
-    const listed = (store as { items: SessionTodo[] }).items.filter(t => !t.notBefore || t.notBefore <= today);
-    return [...(await jobHealth()), ...listed];
+    return (store as { items: SessionTodo[] }).items.filter(t => !t.notBefore || t.notBefore <= today);
 }
