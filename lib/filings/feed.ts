@@ -82,23 +82,25 @@ export async function filingsFeed(opts: { calls?: 'all' | 'portfolio'; shown?: (
     const byKey = new Map(analyses.map(a => [`${a.companyId}|${a.quarterId}`, a]));
     const callsList = ts.flatMap(t => {
         const a = byKey.get(`${t.companyId}|${t.quarterId}`);
-        if (!a) return [];
-        const g = a.guidanceBasis && a.guidanceBasis !== 'NONE' && (a.guidanceGrowthMin !== null || a.guidanceGrowthMax !== null)
+        // An AGM or special call is read the night it is filed, before its analysis is in, so it shows on its read alone.
+        const read = t.quarter.q === 'GEN' ? (readsStore as unknown as CallReadsStore).reads[`${t.company.name}|${t.quarter.name}`] ?? null : null;
+        if (!a && !read) return [];
+        const g = a?.guidanceBasis && a.guidanceBasis !== 'NONE' && (a.guidanceGrowthMin !== null || a.guidanceGrowthMax !== null)
             ? { min: a.guidanceGrowthMin !== null ? Number(a.guidanceGrowthMin) : null, max: a.guidanceGrowthMax !== null ? Number(a.guidanceGrowthMax) : null, fy: a.guidanceFy || undefined }
             : null;
         return [withPortfolio({
             company: t.company.name, sector: t.company.sector, general: t.quarter.q === 'GEN',
             // "General 17 Sep 2026" reads as "Special call · 17 Sep 2026", as on the company card.
-            quarter: t.quarter.q === 'GEN' ? generalDocLabel(t.quarter.name, a.summary) : t.quarter.name,
+            quarter: t.quarter.q === 'GEN' ? generalDocLabel(t.quarter.name, a?.summary) : t.quarter.name,
             date: (t.sourceEventDate || t.createdAt).toISOString().slice(0, 10),
             // Results calls carry Gemini's score; AGMs and special calls a three-way read instead (lib/calls-read).
-            score: t.quarter.q === 'GEN' ? null : a.investibilityScore ?? null,
-            read: t.quarter.q === 'GEN' ? (readsStore as unknown as CallReadsStore).reads[`${t.company.name}|${t.quarter.name}`] ?? null : null,
+            score: t.quarter.q === 'GEN' ? null : a?.investibilityScore ?? null,
+            read,
             // The transcript: the exchange filing when the call came from it, else our stored PDF copy.
             source: t.filePath && /nseindia\.com|bseindia\.com/.test(t.filePath)
                 ? { url: t.filePath, label: /bseindia/.test(t.filePath) ? 'BSE filing' : 'NSE filing' }
                 : t.fileUrl && /^https?:/.test(t.fileUrl) ? { url: t.fileUrl, label: 'Transcript PDF' } : null,
-            guidance: g, points: takeaways(a.investorBrief && a.investorBrief.trim().length > 20 ? a.investorBrief : a.summary),
+            guidance: g, points: takeaways(a?.investorBrief && a.investorBrief.trim().length > 20 ? a.investorBrief : a?.summary ?? null),
         })];
     }).sort((x, y) => y.date.localeCompare(x.date) || x.company.localeCompare(y.company));
 

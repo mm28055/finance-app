@@ -22,6 +22,7 @@ const GUIDE: { title: string; items: [string, string][] }[] = [
             ['News', 'Business papers and 7%+ price moves. Claude finds the reason (Gemini as backup). Shown as "news".'],
             ['Calendar', 'New results and call dates. Claude reads call dates from the notices (Gemini as backup).'],
             ['Calls', 'New call transcripts fetched and analysed by Gemini Pro: score, highlights, guidance (which sets the name colour).'],
+            ['AGMs and special calls', 'Claude reads the transcript and marks it positive, neutral or concerning, with one line on what changed since the last results call (Gemini as backup). Shown in Filings.'],
             ['Results', 'Numbers from Screener; Gemini Pro writes the first view (ahead, in line, behind) in the calendar.'],
             ['What we were watching', 'For each new results call, Claude judges what was due from the transcript, tags targets management raised, cut, delayed or kept, and adds what to watch next quarter. A second Claude reading must agree (Gemini as backup); doubtful ones go to Claude’s review.'],
         ],

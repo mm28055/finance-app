@@ -246,7 +246,8 @@ jobs:
           GOOGLE_AI_KEYS: ${{ secrets.GOOGLE_AI_KEYS }}
 
       # A three-way read (positive / neutral / concerning) on each new AGM and special call, and one
-      # line on what changed since the last results call; shown only in the Filings panel. Never fails the job.
+      # line on what changed since the last results call; shown only in the Filings panel. Opus reads the
+      # transcript, so it need not wait for the morning's analysis (23 Dec 2026). Never fails the job.
       - name: Read AGMs and special calls
         if: ${{ !cancelled() }}
         continue-on-error: true
@@ -264,6 +265,7 @@ jobs:
           git pull --rebase
           git push
         env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           DIRECT_URL: ${{ secrets.DIRECT_URL }}
           GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}

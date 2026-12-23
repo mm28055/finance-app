@@ -2,7 +2,7 @@ name: Collect call analyses
 
 # The 8pm job sends the day's call analyses to Gemini's batch mode (half price). This job saves
 # Google's answers in the morning: the brief and guidance, then what the call added to the night's
-# results note and the read on AGMs and special calls. The profile refreshes those calls need go
+# results note. The profile refreshes those calls need go
 # out as a second batch, saved by the 8pm job, which also collects any call batch Google had not
 # finished by now.
 #
@@ -99,7 +99,7 @@ jobs:
           GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
           GOOGLE_AI_KEYS: ${{ secrets.GOOGLE_AI_KEYS }}
 
-      # The read on new AGMs and special calls, which needs their analysis. Never fails the job.
+      # A catch-up on Gemini for AGMs and special calls the 8pm job did not get to read. Never fails the job.
       - name: Read AGMs and special calls
         if: ${{ !cancelled() }}
         continue-on-error: true

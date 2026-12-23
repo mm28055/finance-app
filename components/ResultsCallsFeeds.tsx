@@ -146,7 +146,7 @@ export function CallsFeed({ calls, onCompany }: { calls: CallRow[]; onCompany?: 
                                     <Name r={c} onCompany={onCompany} />
                                     <span className="text-[11px] text-gray-500">{c.quarter}</span>
                                     {c.read && (
-                                        <span title="Gemini Pro's read of this call against the last results call" className={`px-1.5 rounded border text-[10px] font-semibold capitalize ${READ_TONE[c.read.read]}`}>{c.read.read}</span>
+                                        <span title="This call read against the last results call" className={`px-1.5 rounded border text-[10px] font-semibold capitalize ${READ_TONE[c.read.read]}`}>{c.read.read}</span>
                                     )}
                                     {c.score !== null && (
                                         <span title="Gemini Pro's score of the call (out of 100)" className={`px-1.5 rounded border text-[10px] font-semibold ${c.score >= 80 ? 'bg-emerald-50 text-emerald-700 border-emerald-200' : c.score >= 50 ? 'bg-amber-50 text-amber-700 border-amber-200' : 'bg-rose-50 text-rose-600 border-rose-200'}`}>{c.score}/100</span>
