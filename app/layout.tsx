@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
@@ -28,10 +28,19 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
+  // Computer: the notes sidebar can be hidden; the choice is remembered on this device.
+  const [isSidebarHidden, setIsSidebarHidden] = useState(false);
+  useEffect(() => {
+    try { setIsSidebarHidden(localStorage.getItem('sidebar-hidden') === '1'); } catch { }
+  }, []);
+  const setHidden = (hidden: boolean) => {
+    setIsSidebarHidden(hidden);
+    try { localStorage.setItem('sidebar-hidden', hidden ? '1' : '0'); } catch { }
+  };
 
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${inter.className} ${inter.variable} bg-[#FAFBFC] text-gray-800 min-h-screen antialiased`}>
+      <body className={`${inter.className} ${inter.variable} ${isSidebarHidden ? 'sidebar-hidden' : ''} bg-[#FAFBFC] text-gray-800 min-h-screen antialiased`}>
         <Providers>
           {/* Mobile Header */}
           <div className="md:hidden fixed top-0 left-0 right-0 h-14 bg-white border-b border-gray-200 z-40 flex items-center px-4 justify-between">
@@ -45,11 +54,15 @@ export default function RootLayout({
             </button>
           </div>
 
-          <Sidebar isOpen={isSidebarOpen} onClose={() => setIsSidebarOpen(false)} />
-          {/* iPad only (globals.css): the notes sidebar is tucked away; this opens it */}
+          <Sidebar
+            isOpen={isSidebarOpen}
+            onClose={() => setIsSidebarOpen(false)}
+            onHide={() => { setHidden(true); setIsSidebarOpen(false); }}
+          />
+          {/* iPad, or a computer with the sidebar hidden (globals.css): this brings the notes sidebar back */}
           <button
-            onClick={() => setIsSidebarOpen(true)}
-            title="Notes and sign-in"
+            onClick={() => { setHidden(false); setIsSidebarOpen(true); }}
+            title="Show notes"
             className="tablet-menu-btn"
           >
             <Menu className="w-5 h-5" />

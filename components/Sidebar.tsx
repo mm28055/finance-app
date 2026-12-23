@@ -1,7 +1,7 @@
 "use client";
 import React from 'react';
 import { cn } from "@/lib/utils";
-import { ShieldAlert } from 'lucide-react';
+import { ShieldAlert, PanelLeftClose } from 'lucide-react';
 import { useAdmin } from '@/context/AdminContext';
 import { GeneralNotesList } from './GeneralNotesList';
 import { ShowHiddenSwitch } from './ShowHiddenSwitch';
@@ -9,9 +9,10 @@ import { ShowHiddenSwitch } from './ShowHiddenSwitch';
 interface SidebarProps {
     isOpen?: boolean;
     onClose?: () => void;
+    onHide?: () => void;
 }
 
-export const Sidebar = ({ isOpen, onClose }: SidebarProps) => {
+export const Sidebar = ({ isOpen, onClose, onHide }: SidebarProps) => {
     const { isAdminMode, setAdminMode } = useAdmin();
 
     return (
@@ -38,6 +39,17 @@ export const Sidebar = ({ isOpen, onClose }: SidebarProps) => {
                         <ShieldAlert className="w-4 h-4 rotate-45" /> {/* Close-ish icon since I don't want to import X yet */}
                     </button>
                 </div>
+
+                {/* Hide the sidebar (computer and iPad); the round button at the bottom left brings it back */}
+                {onHide && (
+                    <button
+                        onClick={onHide}
+                        title="Hide this panel"
+                        className="hidden md:flex absolute top-2 right-2 z-10 p-1 rounded text-gray-400 hover:text-gray-700 hover:bg-gray-100"
+                    >
+                        <PanelLeftClose className="w-4 h-4" />
+                    </button>
+                )}
 
                 {/* Title, above the notes. Clicking it reloads the dashboard fresh (and drops any ?company= from a link). */}
                 <a href="/" title="Refresh the dashboard" className="flex items-center gap-3 px-5 py-3 md:h-[96px] flex-shrink-0 border-b border-gray-100 hover:opacity-80">
