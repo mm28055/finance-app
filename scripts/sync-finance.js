@@ -306,6 +306,17 @@ const latestQuarterTime = (html) => {
 };
 async function currentAccounts(company, url, html) {
     if (!/\/consolidated\/?$/.test(url)) return html;
+    // Since Dec 2026 a company without group accounts has a consolidated page that repeats its own
+    // figures with every column marked "(S)": read its standalone page, which is labelled normally.
+    if (/\(S\)/.test(parseQuarterTable(html)?.columns.at(-1) || '')) {
+        try {
+            const res = await screenerGet(url.replace(/consolidated\/?$/, ''));
+            // These are its only accounts, so they may correct the stored quarters: drop the link that marks a lesser page.
+            return res.ok ? (await res.text()).replace(/View Consolidated/g, '') : html;
+        } catch (e) {
+            return html;
+        }
+    }
     const latest = latestQuarterTime(html);
     if (latest === null || Date.now() - latest < 150 * 86400000) return html;
     try {
@@ -447,41 +458,45 @@ async function refreshStoredQuarters(company, table) {
 }
 
 function parseTtmSales(html) {
-    const start = html.indexOf('id="quarters"');
-    if (start === -1) return null;
-    const end = html.indexOf('</section>', start);
-    const section = html.substring(start, end === -1 ? start + 40000 : end);
-
-    const trs = section.match(/<tr[^>]*>[\s\S]*?<\/tr>/g) || [];
-    if (trs.length < 2) return null;
-
-    const cellsOf = (tr) => (tr.match(/<t[hd][^>]*>[\s\S]*?<\/t[hd]>/g) || []).map(stripTags);
-
-    let row = null;
-    for (const tr of trs.slice(1)) {
-        const cells = cellsOf(tr);
-        if (cells.length < 2) continue;
-        // Expandable rows render as "Sales +" — drop the toggle marker.
-        const label = cells[0].replace(/\s*\+$/, '').trim();
-        // Banks/NBFCs label the top line "Revenue" instead of "Sales".
-        if (label === 'Sales' || label === 'Revenue') {
-            row = cells.slice(1).map(parseQuarterCell);
-            break;
-        }
-    }
-    if (!row) return null;
-
-    // Take the last four columns that actually carry a number. A partial year
-    // would understate sales and so overstate P/S — return null instead.
-    // SME pages show half-years ("Mar 2026  Sep 2026"), where a year is two columns, not four.
     const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-    const heads = cellsOf(trs[0]).map(h => h.match(/^(\w{3})\s+(\d{4})$/)).filter(Boolean)
-        .map(m => Number(m[2]) * 12 + MONTHS.indexOf(m[1]));
-    const halfYearly = heads.length >= 2 && heads[heads.length - 1] - heads[heads.length - 2] === 6;
-    const perYear = halfYearly ? 2 : 4;
-    const values = row.filter(v => v !== null);
-    if (values.length < perYear) return null;
-    const ttm = values.slice(-perYear).reduce((a, b) => a + b, 0);
+    // Sales by month end (year*12 + month) from a section's table. "(S)" marks a standalone figure on a
+    // group page; a part year ("Mar 2023 (S) 10m") and the TTM column are left out.
+    const salesBy = (sectionId) => {
+        const out = new Map();
+        const start = html.indexOf(`id="${sectionId}"`);
+        if (start === -1) return out;
+        const end = html.indexOf('</section>', start);
+        const trs = html.substring(start, end === -1 ? start + 40000 : end).match(/<tr[^>]*>[\s\S]*?<\/tr>/g) || [];
+        const cellsOf = (tr) => (tr.match(/<t[hd][^>]*>[\s\S]*?<\/t[hd]>/g) || []).map(stripTags);
+        // Expandable rows render as "Sales +"; banks/NBFCs label the top line "Revenue".
+        const row = trs.slice(1).map(cellsOf).find(c => c.length > 1 && /^(Sales|Revenue)\s*\+?$/.test(c[0].trim()));
+        if (!row) return out;
+        cellsOf(trs[0]).forEach((h, i) => {
+            const m = h.trim().match(/^([A-Z][a-z]{2})\s+(\d{4})(\s*\(S\))?$/);
+            const v = i && m && row[i] !== undefined ? parseQuarterCell(row[i]) : null;
+            if (v !== null) out.set(Number(m[2]) * 12 + MONTHS.indexOf(m[1]), v);
+        });
+        return out;
+    };
+    const quarters = salesBy('quarters');
+    if (!quarters.size) return null;
+    const last = Math.max(...quarters.keys());
+    // SME pages show half-years ("Mar 2026  Sep 2026"), where a year is two columns, not four.
+    const step = [...quarters.keys()].filter(k => k > last - 24).every(k => (last - k) % 6 === 0) ? 6 : 3;
+    const sum = (ends) => (ends.every(k => quarters.has(k)) ? ends.reduce((s, k) => s + quarters.get(k), 0) : null);
+    const back = (n) => Array.from({ length: n }, (_, i) => last - i * step);
+    let ttm = sum(back(12 / step));
+    if (ttm === null) {
+        // A period is missing (a new listing never filed its December quarter): the last full
+        // year, plus this year so far, less the same months a year earlier. Never a guess: null otherwise.
+        const years = salesBy('profit-loss');
+        const yearEnd = [...years.keys()].filter(k => k <= last && last - k < 12).sort((x, y) => y - x)[0];
+        if (yearEnd === undefined || (last - yearEnd) % step) return null;
+        const since = back((last - yearEnd) / step);
+        const now = sum(since), then = sum(since.map(k => k - 12));
+        if (now === null || then === null) return null;
+        ttm = years.get(yearEnd) + now - then;
+    }
     return ttm > 0 ? Math.round(ttm * 100) / 100 : null;
 }
 

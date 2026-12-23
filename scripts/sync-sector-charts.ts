@@ -22,7 +22,7 @@ import { prisma } from '../lib/prisma';
 import { allSectorOverviews } from '../lib/sector-overviews';
 import { noteCompanies, type LiveFigures, type LiveStore } from '../lib/sector-overviews/live-metrics';
 import { resolveScreenerUrl } from '../lib/sync-service';
-import { screenerTable, screenerCompanyId } from '../lib/screener-page';
+import { screenerTable, screenerCompanyId, onlyStandalone } from '../lib/screener-page';
 
 const FILE = path.join(process.cwd(), 'lib', 'sector-overviews', 'live-metrics.json');
 const args = process.argv.slice(2);
@@ -134,6 +134,8 @@ async function choosePage(found: string): Promise<{ url: string; view: LiveFigur
     const latestQuarter = (h: string | null) => Date.parse(`1 ${(h && screenerTable(h, 'quarters')?.columns.at(-1)) || ''}`);
     if (/\/consolidated\/?$/.test(found)) {
         const html = await page(cons);
+        const own = onlyStandalone(html) ? await page(base) : null;
+        if (own) return { url: base, view: 'standalone', html: own };
         const pl = html ? screenerTable(html, 'profit-loss') : null;
         const filled = pl?.rows.some(r => r.values.filter(x => x !== null).length >= 2);
         if (html && filled) {

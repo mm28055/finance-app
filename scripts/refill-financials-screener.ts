@@ -42,8 +42,9 @@ async function screenerTable(isin: string | null, ticker: string, name: string) 
             const table = parseQuartersTable(await res.text());
             if (!table) continue;
             const sales = table.rows.get('Sales') || table.rows.get('Revenue');
-            // An empty consolidated page has columns but no numbers.
-            if (!sales || sales.every(v => v == null)) continue;
+            // An empty consolidated page has columns but no numbers; one that only repeats the standalone
+            // figures marks its columns "(S)".
+            if (!sales || sales.every(v => v == null) || /\(S\)/.test(table.columns.at(-1) || '')) continue;
             return { table, page, consolidated: page !== standalone };
         } catch {
             continue;

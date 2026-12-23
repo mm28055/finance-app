@@ -12,7 +12,7 @@ const YEARS = 5;
  * (J Kumar's consolidated pages jump from Mar 2017 to Mar 2023), and an old year left over from the
  * gap would otherwise fill the fifth column.
  */
-const yearOf = (label: string) => Number(label.match(/(\d{4})$/)?.[1] ?? NaN);
+const yearOf = (label: string) => Number(label.match(/ (\d{4})\b/)?.[1] ?? NaN);
 function recentYears<T>(items: T[], label: (x: T) => string): T[] {
     const last = items.slice(-YEARS);
     const newest = last.length ? yearOf(label(last[last.length - 1])) : NaN;
@@ -201,7 +201,7 @@ async function debtAndCashRatios(html: string, consolidated: boolean, key: strin
     const kept = rows.filter(([, v]) => v.some(c => c !== null));
     if (!kept.length) return null;
     return {
-        columns: years.map(c => c.replace(/^Mar /, 'FY').replace(/^FY20(\d\d)$/, 'FY$1')),
+        columns: years.map(c => c.replace(/^Mar /, 'FY').replace(/^FY20(\d\d)\b/, 'FY$1')),
         raw: years,
         rows: kept.map(([label, values]) => ({ label, src: label, expandable: false, values, ...(label === 'Cash conversion' && conversionParts ? { parts: conversionParts } : {}),
             // "Valuation" heads the returns and year-end multiples at the bottom of the table.
@@ -405,7 +405,7 @@ type Row = { label: string; src: string; expandable: boolean; values: (string | 
                 })
                 .filter((r): r is Row => !!r && r.values.some(v => v !== null));
             if (rows.length) tables[section] = {
-                columns: keep.map(k => k.c.replace(/^Mar /, 'FY').replace(/^FY20(\d\d)$/, 'FY$1')),
+                columns: keep.map(k => k.c.replace(/^Mar /, 'FY').replace(/^FY20(\d\d)\b/, 'FY$1')),
                 raw: keep.map(k => (k.c === 'TTM' ? null : k.c)),
                 rows: section === 'profit-loss' ? withNetMargin(rows, false) : rows,
             };
@@ -418,8 +418,10 @@ type Row = { label: string; src: string; expandable: boolean; values: (string | 
             const halfYearly = q.columns.slice(-3).every(c => /^(Mar|Sep) /.test(c));
             const show = Math.min(halfYearly ? 3 : 5, n);
             const qCols = [...Array(show).keys()].map(k => n - show + k);
-            const back = halfYearly ? 2 : 4;
-            const yearAgo = n > back ? n - 1 - back : -1;
+            // Found by its label: a new listing can have a quarter missing (no December 2025), and a standalone
+            // figure "(S)" is not compared with a group one.
+            const lastYear = q.columns[n - 1].replace(/\d{4}/, y => String(Number(y) - 1));
+            const yearAgo = q.columns.indexOf(lastYear);
             const num = (v: string | null | undefined) => (v === null || v === undefined || v === '' ? null : Number(v.replace(/,/g, '').replace('%', '')));
             const growthRows = new Set(['Sales', 'Revenue', 'Operating Profit', 'Financing Profit', 'Net Profit', 'EPS in Rs']);
             const rows = ROWS['profit-loss']
@@ -438,12 +440,12 @@ type Row = { label: string; src: string; expandable: boolean; values: (string | 
                 .filter((r): r is Row => !!r && r.values.some(v => v !== null));
             // "Jun 2026" → "Q1 FY27" (Indian financial year, April–March), as the rest of the site labels quarters.
             const fq = (c: string) => {
-                const m = c.match(/^(Mar|Jun|Sep|Dec) (\d{4})$/);
+                const m = c.match(/^(Mar|Jun|Sep|Dec) (\d{4})( \(S\))?$/);
                 if (!m) return c;
                 const y = Number(m[2]);
                 const [qn, fy] = m[1] === 'Jun' ? [1, y + 1] : m[1] === 'Sep' ? [2, y + 1] : m[1] === 'Dec' ? [3, y + 1] : [4, y];
                 const fyLabel = `FY${String(fy % 100).padStart(2, '0')}`;
-                return halfYearly ? `${qn === 2 ? 'H1' : 'H2'} ${fyLabel}` : `Q${qn} ${fyLabel}`;
+                return (halfYearly ? `${qn === 2 ? 'H1' : 'H2'} ${fyLabel}` : `Q${qn} ${fyLabel}`) + (m[3] || '');
             };
             if (rows.length) tables['quarters'] = { columns: [...qCols.map(i => fq(q.columns[i])), 'YoY'], raw: [...qCols.map(i => q.columns[i]), null], rows: withNetMargin(rows, true) };
         }

@@ -41,6 +41,7 @@ export async function screenerPageUrl(companyId: string, view?: ScreenerView): P
     // a stale one; unless consolidated was asked for, show its standalone figures instead.
     if (!view && v === 'consolidated') {
         const html = await fetchScreenerPage(consolidatedUrl, FILED, key);
+        if (onlyStandalone(html)) return { url: base, view: 'standalone', key };
         const pl = html ? screenerTable(html, 'profit-loss') : null;
         const filled = pl?.rows.some(r => r.values.filter(x => x !== null).length >= 2);
         if (html && !filled) return { url: base, view: 'standalone', key };
@@ -79,6 +80,13 @@ export function screenerTable(html: string, sectionId: string): ScreenerTable | 
     rows.forEach(r => { r.expandable = expandable.has(r.label); });
     return { columns, rows };
 }
+
+/**
+ * True when a consolidated page only repeats the company's own accounts. Since Dec 2026 Screener fills the
+ * consolidated page of a company without group accounts with its standalone figures, each column marked "(S)"
+ * ("Sep 2026 (S)"); that page used to be empty. The standalone page has the same figures, plus the trailing year.
+ */
+export const onlyStandalone = (html: string | null) => /\(S\)/.test((html && screenerTable(html, 'quarters')?.columns.at(-1)) || '');
 
 /** Screener's growth boxes under the P&L ("Compounded Sales Growth" → { '5 Years': '24%', … }). */
 export function screenerGrowth(html: string): Record<string, Record<string, string>> {
