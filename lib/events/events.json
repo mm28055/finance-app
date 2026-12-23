@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:56:39.996Z",
+ "updated": "2026-12-23T20:26:07.376Z",
  "events": [
   {
    "company": "Anawil Wire",
@@ -2510,6 +2510,22 @@
    "date": "2027-01-28",
    "quarter": "Q3 FY27",
    "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_1885_WebXMLFile_20261222_164318927.xml"
+  },
+  {
+   "company": "Navin Fluorine Intl",
+   "sector": "Chemicals",
+   "kind": "results",
+   "date": "2027-01-28",
+   "quarter": "Q3 FY27",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2606_WebXMLFile_20261223_170848433.xml"
+  },
+  {
+   "company": "TTK Prestige",
+   "sector": "Consumer Durables",
+   "kind": "results",
+   "date": "2027-01-28",
+   "quarter": "Q3 FY27",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_1328_WebXMLFile_20261223_170906819.xml"
   }
  ]
 }
