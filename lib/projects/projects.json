@@ -16908,6 +16908,86 @@
    "source": "Post-demerger business-update call (4 Dec 2026)",
    "updatedOn": "2026-12-16",
    "capacityAdd": "+15,000 t a year on 100,000 t"
+  },
+  {
+   "id": "garden-reach-shipbuilders-timber-pond",
+   "company": "Garden Reach Shipbuilders",
+   "sector": "Defence",
+   "name": "Timber Pond yard (leased from Kolkata Port)",
+   "what": "Refurbishing a leased Syama Prasad Mookerjee Port facility with a 130 m dry dock and a 120 m slipway; with the Howrah site and in-yard works it lifts concurrent capacity from 28 to 32 platforms",
+   "cost": "about ₹100cr",
+   "expectedStart": "Q3 FY27",
+   "adds": "part of the step from 28 to 32 concurrent platforms",
+   "status": "building",
+   "source": "Q2 FY27 call (Nov 2026): capacity 'next month' moves to 32; Q1 FY27 call had given ₹200cr for both leased sites within 18 months",
+   "updatedOn": "2026-12-23",
+   "capacityAdd": "With Howrah and in-yard works: 28 to 32 concurrent platforms (+4)"
+  },
+  {
+   "id": "garden-reach-shipbuilders-howrah",
+   "company": "Garden Reach Shipbuilders",
+   "sector": "Defence",
+   "name": "Howrah yard (leased from Kolkata Port)",
+   "what": "Small leased facility for medium and small vessels, mostly tugs and ferries",
+   "cost": "about ₹70cr",
+   "expectedStart": "Q3 FY27",
+   "adds": "part of the step from 28 to 32 concurrent platforms",
+   "status": "building",
+   "source": "Q2 FY27 call (Nov 2026)",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "garden-reach-shipbuilders-raichak",
+   "company": "Garden Reach Shipbuilders",
+   "sector": "Defence",
+   "name": "Raichak greenfield shipyard, West Bengal",
+   "what": "New yard nearer the sea on long-leased Kolkata Port land, avoiding the Hooghly's sharp bends and shallow draft; a 200 m dry dock with slipways and launch pads for commercial ships of about 60,000 DWT",
+   "cost": "about ₹2,900cr",
+   "expectedStart": "FY30–FY31",
+   "adds": "large commercial ships the Kolkata yards cannot build",
+   "status": "planned",
+   "source": "Q2 FY27 call (Nov 2026): ₹2,900cr, board approved, 3.5–4 years. Management changed this: the Q1 FY27 call (Aug 2026) had said about ₹2,200cr, DPR in final stages, approvals in 2026, building from 2027, 3–5 years",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "garden-reach-shipbuilders-west-coast",
+   "company": "Garden Reach Shipbuilders",
+   "sector": "Defence",
+   "name": "West Coast shipyard (Gujarat, partnership)",
+   "what": "A 'total ship solution' yard for shipbuilding, green ship recycling and repair, in partnership; mainly large ships, with spare room for warships",
+   "cost": "not given (Q1 FY27 call: about ₹2,000cr)",
+   "expectedStart": "FY30–FY31",
+   "adds": "large commercial ships and ship recycling",
+   "status": "planned",
+   "source": "Q2 FY27 call (Nov 2026): DPR and partnership 'in progress', board approved, 3.5–4 years, not part of government clusters. Management changed this: the Q1 FY27 call (Aug 2026) had said DPR complete, environmental clearance obtained, about ₹2,000cr, about 3 years",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "great-eastern-shipping-newbuild-suezmax",
+   "company": "Great Eastern Shipping",
+   "sector": "Logistics",
+   "name": "Newbuild Suezmax crude tanker",
+   "what": "A new 157,000 dwt Suezmax ordered from a shipyard, a departure from buying second-hand: management called it 'insurance' in case it cannot deploy all its cash into cheap second-hand ships, giving a modern ship with a reasonable break-even to keep long term",
+   "cost": "not disclosed",
+   "expectedStart": "H2 FY29",
+   "adds": "a sixth crude carrier (five today)",
+   "status": "building",
+   "source": "Q2 FY27 call (11 Nov 2026) and presentation; BSE filing of 18 Dec 2026 (delivery in the second half of FY2028–29)",
+   "updatedOn": "2026-12-23",
+   "capacityAdd": "+1 crude carrier on 5 (about +20%)"
+  },
+  {
+   "id": "great-eastern-shipping-mr-2013",
+   "company": "Great Eastern Shipping",
+   "sector": "Logistics",
+   "name": "Second-hand MR product tanker (2013-built)",
+   "what": "Contracted on 18 Dec 2026 to buy a 2013-built Medium Range tanker of about 49,999 dwt, paid from internal accruals, for 'expansion of the fleet'; on 21 Dec it contracted to sell the 2007-built MR Jag Pushpa (about 47,400 dwt), also for delivery in Q4 FY27",
+   "cost": "not disclosed",
+   "expectedStart": "Q4 FY27",
+   "adds": "a younger MR in place of a 2007 ship; product-carrier count stays at 16 once Jag Pushpa leaves",
+   "status": "building",
+   "source": "BSE filings of 18 and 21 Dec 2026",
+   "updatedOn": "2026-12-23"
   }
  ]
 }

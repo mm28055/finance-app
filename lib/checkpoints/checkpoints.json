@@ -43679,6 +43679,199 @@
    "id": "sunflag-iron-steel-q4fy27-1",
    "text": "Any step to unlock the Lloyds Metals stake (sale, distribution, buyback) or a higher dividend; FY26 dividend was ₹1 a share",
    "due": "Q4 FY27"
+  },
+  {
+   "company": "Garden Reach Shipbuilders",
+   "sector": "Defence",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "garden-reach-shipbuilders-q3fy27-1",
+   "text": "Last P-17A frigate delivered and the sixth anti-submarine shallow-water craft handed over in Q3 FY27, with quarterly revenue at or above Q3 FY26's ₹1,896cr",
+   "due": "Q3 FY27"
+  },
+  {
+   "company": "Garden Reach Shipbuilders",
+   "sector": "Defence",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "garden-reach-shipbuilders-q4fy27-1",
+   "text": "FY27 revenue above FY26's ₹7,002cr (H1 FY27 was ₹3,641cr), as management expects the execution tempo to hold",
+   "due": "Q4 FY27"
+  },
+  {
+   "company": "Garden Reach Shipbuilders",
+   "sector": "Defence",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "garden-reach-shipbuilders-q4fy27-2",
+   "text": "P-17 Bravo frigate L1 declared within FY27; GRSE as L1 means 4 ships worth ₹40,000cr+, as L2 three ships",
+   "due": "Q4 FY27"
+  },
+  {
+   "company": "Garden Reach Shipbuilders",
+   "sector": "Defence",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "garden-reach-shipbuilders-q4fy27-3",
+   "text": "Wins at least a quarter (about ₹6,000cr) of the ~₹25,000cr of closed Navy and Coast Guard bids; the 22 interceptor boats (₹1,029cr, L1 on 21 Dec 2026) are the first",
+   "due": "Q4 FY27"
+  },
+  {
+   "company": "Garden Reach Shipbuilders",
+   "sector": "Defence",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "garden-reach-shipbuilders-timber-pond-m1",
+   "text": "Concurrent capacity raised from 28 to 32 platforms in December 2026",
+   "due": "Q3 FY27",
+   "project": "garden-reach-shipbuilders-timber-pond"
+  },
+  {
+   "company": "Garden Reach Shipbuilders",
+   "sector": "Defence",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "garden-reach-shipbuilders-howrah-m1",
+   "text": "Howrah small-craft yard working",
+   "due": "Q4 FY27",
+   "project": "garden-reach-shipbuilders-howrah"
+  },
+  {
+   "company": "Garden Reach Shipbuilders",
+   "sector": "Defence",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "garden-reach-shipbuilders-raichak-m1",
+   "text": "Raichak yard construction started, with the funding plan for about ₹2,900cr stated",
+   "due": "Q4 FY28",
+   "project": "garden-reach-shipbuilders-raichak"
+  },
+  {
+   "company": "Garden Reach Shipbuilders",
+   "sector": "Defence",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "garden-reach-shipbuilders-west-coast-m1",
+   "text": "West Coast yard DPR, partner and cost finalised",
+   "due": "Q4 FY27",
+   "project": "garden-reach-shipbuilders-west-coast"
+  },
+  {
+   "company": "Tata Elxsi",
+   "sector": "Software",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "tata-elxsi-q3fy27-1",
+   "text": "EBITDA margin at or above Q2's 21.9% despite Q3 furloughs (management: a slightly upward margin trajectory for the rest of FY27)",
+   "due": "Q3 FY27"
+  },
+  {
+   "company": "Tata Elxsi",
+   "sector": "Software",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "tata-elxsi-q4fy27-1",
+   "text": "H2 FY27 revenue above H1's ₹2,077cr (₹1,021cr + ₹1,056cr), as management expects H2 to be better than H1",
+   "due": "Q4 FY27"
+  },
+  {
+   "company": "Tata Elxsi",
+   "sector": "Software",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "tata-elxsi-q4fy27-2",
+   "text": "Revenue from adjacencies (aerospace, defence, off-highway) disclosed, as promised on the Q1 FY27 call for the end of FY27",
+   "due": "Q4 FY27"
+  },
+  {
+   "company": "Tata Elxsi",
+   "sector": "Software",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "tata-elxsi-q4fy27-3",
+   "text": "Utilisation above 80% (Q2 FY27 about 78%) and headcount no longer falling (11,149 in Q2)",
+   "due": "Q4 FY27"
+  },
+  {
+   "id": "emami-q3fy27-1",
+   "company": "Emami",
+   "sector": "Consumer Durables",
+   "text": "Revenue growth of 18–20% in Q3 FY27 on the year, as guided for H2 (Q3 FY26 revenue ₹1,152cr)",
+   "metric": "revenueYoY",
+   "op": ">=",
+   "target": 18,
+   "due": "Q3 FY27",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "emami-q4fy27-1",
+   "company": "Emami",
+   "sector": "Consumer Durables",
+   "text": "Strategic investments (new-age brands) reaching ₹800–850cr of FY27 revenue, as guided on the Q2 call",
+   "due": "Q4 FY27",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "emami-q4fy27-2",
+   "company": "Emami",
+   "sector": "Consumer Durables",
+   "text": "Advertising held at or below 19% of FY27 sales, as guided ('18–19% max')",
+   "due": "Q4 FY27",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "emami-q1fy28-1",
+   "company": "Emami",
+   "sector": "Consumer Durables",
+   "text": "Gross margin recovering above 68% as input costs ease in FY28 (Q2 FY27: 65.8%, down 520 basis points)",
+   "due": "Q1 FY28",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "great-eastern-shipping-q3fy27-1",
+   "company": "Great Eastern Shipping",
+   "sector": "Logistics",
+   "text": "Q3 FY27 crude-carrier and product-carrier earnings a day above Q2's $73,322 and $32,114 (management: 'significantly higher', as September's spike reaches the accounts with a 45–60 day lag)",
+   "due": "Q3 FY27",
+   "ifMet": "The lag worked as described; Q3 profit stays near record levels",
+   "ifMissed": "The November fall in spot rates reached the fleet faster than management expected",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "great-eastern-shipping-q4fy27-2",
+   "company": "Great Eastern Shipping",
+   "sector": "Logistics",
+   "text": "Both rigs that won three-year Indian contracts back at work after their 60–90 day turnarounds, and the one rig still open contracted, by March 2027",
+   "due": "Q4 FY27",
+   "ifMet": "Offshore returns to its roughly ₹1,000cr-a-year operating-profit run rate after the dip management warned of",
+   "ifMissed": "Offshore downtime and lower rig rates (one renewal was $25,000–30,000 a day lower) last longer than guided",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "great-eastern-shipping-mr-2013-m1",
+   "company": "Great Eastern Shipping",
+   "sector": "Logistics",
+   "text": "The 2013-built MR tanker joins the fleet and Jag Pushpa is delivered to its buyer in Q4 FY27",
+   "due": "Q4 FY27",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "project": "great-eastern-shipping-mr-2013"
+  },
+  {
+   "id": "great-eastern-shipping-newbuild-suezmax-m1",
+   "company": "Great Eastern Shipping",
+   "sector": "Logistics",
+   "text": "Newbuild Suezmax delivered in the second half of FY2028–29, as stated in December 2026",
+   "due": "H2 FY29",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "project": "great-eastern-shipping-newbuild-suezmax"
   }
  ]
 }

@@ -2,6 +2,82 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const softwareCharts: Record<string, ProfileCharts> = {
+    "Tata Elxsi": {
+        "costSplit": {
+            "year": "FY15",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 3
+                },
+                {
+                    "label": "Staff",
+                    "share": 54
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 43
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY11",
+                "FY12",
+                "FY13",
+                "FY14",
+                "FY15"
+            ],
+            "ebitda": [
+                48,
+                75,
+                73,
+                137,
+                178
+            ],
+            "ocf": [
+                71,
+                62,
+                38,
+                129,
+                143
+            ],
+            "fcf": [
+                41.92,
+                33.269999999999996,
+                4.159999999999997,
+                104.96000000000001,
+                109.93
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "231.0x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "132.1x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹133cr net cash",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "87%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY15",
+                "value": "21%"
+            }
+        ],
+        "statsAsOf": "23 Dec 2026"
+    },
     "Inventurus Knowledge Solutions": {
         "costSplit": {
             "year": "FY26",
@@ -4809,6 +4885,12 @@ export const softwareCharts: Record<string, ProfileCharts> = {
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const softwareValuationInputs: Record<string, ValuationInput> = {
+    "Tata Elxsi": {
+        "netDebt": -133,
+        "ttmEbitda": 177,
+        "mcapAtWriting": 23521,
+        "peAtWriting": 231
+    },
     "Inventurus Knowledge Solutions": {
         "netDebt": -13,
         "ttmEbitda": 1134.0,

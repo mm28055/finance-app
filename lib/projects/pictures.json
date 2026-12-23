@@ -49371,6 +49371,134 @@
     }
    ],
    "source": "FY26 annual report and CARE rating report (Feb 2026)"
+  },
+  {
+   "company": "Tata Elxsi",
+   "lines": {
+    "heading": "How busy its engineers are (Q2 FY27)",
+    "items": [
+     {
+      "name": "Overall",
+      "size": "11,149 engineers and staff (Sep 2026)",
+      "usedPct": 78,
+      "usedLabel": "about 78% utilised (Q1 FY27: 74.7%)",
+      "marker": {
+       "pct": 82,
+       "label": "past peak about 81–82%"
+      },
+      "note": "Headcount fell from 11,951 a year earlier; fresher hiring only 100–150 a quarter, with a trained junior bench"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "Q1 FY27",
+     "tone": "done",
+     "text": "Utilisation 74.7%; onsite share up to 25.9% as US subcontractors filled visa gaps"
+    },
+    {
+     "when": "Q2 FY27",
+     "tone": "done",
+     "text": "Utilisation about 78%; RDK entertainment test lab opened at Thiruvananthapuram; company-wide wage rise done"
+    },
+    {
+     "when": "H2 FY27",
+     "tone": "next",
+     "text": "Management expects revenue and margin better than H1, with utilisation and a younger staff pyramid lifting the margin over 2–3 quarters"
+    }
+   ],
+   "notes": [
+    "Asset-light: no plants; 74% of revenue delivered offshore from Indian centres",
+    "Capex small: ₹70cr investing outflow in FY26, capital commitments ₹2.4cr at March 2026; a small stake in KAVIA AI and labs such as a cloud hardware-in-loop SDV centre"
+   ],
+   "source": "Q2 FY27 presentation and call (Oct 2026), Q1 FY27 call (Jul 2026), FY26 annual report, Screener",
+   "fingerprint": "4b1534a286390be8",
+   "checkedOn": "2026-12-23"
+  },
+  {
+   "company": "Great Eastern Shipping",
+   "adds": [
+    {
+     "heading": "What the newbuild Suezmax adds (delivery H2 FY2028–29)",
+     "projectId": "great-eastern-shipping-newbuild-suezmax",
+     "bars": [
+      {
+       "name": "Crude carriers",
+       "sub": "Owned Suezmaxes and Aframaxes; one more Suezmax is chartered in",
+       "base": 5,
+       "add": 1,
+       "baseLabel": "5 owned today",
+       "addLabel": "+1 newbuild Suezmax (157,000 dwt)",
+       "right": "about +20%"
+      }
+     ],
+     "caveat": "Management calls the newbuild 'insurance' in case cheap second-hand ships cannot be bought; growth otherwise waits for ship prices to fall"
+    }
+   ],
+   "money": {
+    "heading": "Money",
+    "items": [
+     {
+      "name": "Newbuild Suezmax crude tanker",
+      "sub": "Ordered from a shipyard; a departure from buying second-hand",
+      "right": "cost not disclosed",
+      "status": "building",
+      "projectId": "great-eastern-shipping-newbuild-suezmax"
+     },
+     {
+      "name": "Second-hand MR tanker (2013-built, about 49,999 dwt)",
+      "sub": "From internal accruals; replaces the 2007-built Jag Pushpa (about 47,400 dwt), sold for delivery in Q4 FY27, so the product fleet stays at 16",
+      "right": "cost not disclosed",
+      "status": "building",
+      "projectId": "great-eastern-shipping-mr-2013"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "FY26",
+     "tone": "done",
+     "text": "Six ships bought and four sold; gross capex ₹2,372cr (about ₹1,200cr net of sales)"
+    },
+    {
+     "when": "Q1–Q2 FY27",
+     "tone": "done",
+     "text": "Two older MRs and the 2009 LR2 Jag Lokesh sold; a younger MR, an eco LR2 (2015) and a Kamsarmax bought (₹300cr in Q1 and ₹250–300cr in July)"
+    },
+    {
+     "when": "Q3 FY27",
+     "tone": "done",
+     "text": "Kamsarmax Jag Amit (2015), VLGC Jag Vikrant (2015, on a fixed charter to about September 2029) and a 2019 Kamsarmax join: 43 ships, 3.46m dwt"
+    },
+    {
+     "when": "Q3 FY27",
+     "tone": "next",
+     "sub": "Two rigs start 60–90 day turnarounds before three-year Indian contracts; one rig and eight support vessels still to reprice (four bid into Indian tenders)"
+    },
+    {
+     "when": "Q4 FY27",
+     "tone": "next",
+     "milestones": [
+      "great-eastern-shipping-mr-2013-m1"
+     ]
+    },
+    {
+     "when": "H2 FY29",
+     "tone": "later",
+     "milestones": [
+      "great-eastern-shipping-newbuild-suezmax-m1"
+     ]
+    }
+   ],
+   "notes": [
+    "Fleet: 43 owned ships of 3.46m dwt (26 tankers: 5 crude, 16 product, 5 LPG; 17 dry bulk: 2 Capesize, 12 Kamsarmax, 1 Ultramax, 2 Supramax), average age about 14.4 years, plus chartered-in tonnage; offshore: 4 jack-up rigs and 19 support vessels (15 in India)",
+    "Utilisation 'close to 100%' (December 2026); about 75–80% of shipping capacity trades on the spot market",
+    "Q3 FY27 days already priced: crude 58%, product 60%, LPG 100%, dry bulk 61%; rigs 72%, support vessels 89–100%",
+    "No capex budget: purchases are ship by ship from cash; management says it may need to deploy over $1bn when ship prices fall"
+   ],
+   "source": "Q2 FY27 call (11 Nov 2026) and presentation; Q1 FY27 call (4 Aug 2026); FY26 annual report; BSE filings of 18 and 21 Dec 2026; CARE (June 2026)",
+   "fingerprint": "76a8a4898623acc7",
+   "checkedOn": "2026-12-23"
   }
  ]
 }

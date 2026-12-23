@@ -4,20 +4,16 @@
 // card is written, set `segment` on the card and remove it here.
 export const PLACEMENTS: Record<string, Record<string, string>> = {
     'Defence': {
-        'Garden Reach Shipbuilders': 'Warship builders — naval ships for the Indian Navy',
     },
     'Software': {
-        'Tata Elxsi': 'Industrial, aerospace, network and geospatial engineering',
     },
     'Consumer Durables': {
-        'Emami': 'Personal and home care brands',
     },
     'Agrochemical & Fertilizers': {
         'PI Industries': 'Crop-protection makers, registration holders and exporters',
         'Crystal Crop Protection': 'Crop-protection brands for Indian farmers',
     },
     'Logistics': {
-        'Great Eastern Shipping': 'Shipping — oil and gas tankers, dry-bulk ships and offshore rigs',
     },
     'Oil': {
         'SEAMEC': 'Oilfield and exploration services — rigs, compressors and crews',

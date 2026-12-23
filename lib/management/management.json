@@ -40248,6 +40248,263 @@
      "bio": "Paid ₹1.07cr in FY26."
     }
    ]
+  },
+  {
+   "company": "Garden Reach Shipbuilders",
+   "sector": "Defence",
+   "style": "Professional",
+   "styleNote": "A state-owned warship yard: the President of India (Ministry of Defence) owns 74.5%. There is no family promoter. The Government appoints the Chairman & MD, the functional directors (Shipbuilding, Finance, Corporate Planning & Personnel) and the independent directors, and a Joint Secretary of the Defence Ministry sits on the board as nominee. The top team are mostly retired Navy officers who joined the yard years before reaching the board; the CFO came from Indian Oil in October 2025. Directors hold no shares. The Government's slowness in naming independent directors left GRSE without a proper audit committee for part of 2025–26 and led to stock-exchange fines in November 2026.",
+   "people": [
+    {
+     "name": "Cmde P. R. Hari, IN (Retd.)",
+     "role": "Chairman & Managing Director",
+     "since": "10 Jun 2022 (joined GRSE 2016)",
+     "family": false,
+     "stake": "nil",
+     "bio": "A naval engineer with a bachelor's in mechanical engineering and a master's in defence and strategic studies; alumnus of the Defence Services Staff College, Army War College and Naval War College. Over 36 years of experience, including nine sea appointments, seven on frontline warships, and commissioning engineer officer of INS Shivalik, India's first home-built stealth frigate. Joined GRSE in 2016 as Chief General Manager (Production Planning & Control), was Director (Personnel) from October 2019 to June 2022, then CMD. Led the yard to Navratna status (June 2026). FY26 pay about ₹1.14cr."
+    },
+    {
+     "name": "Niranjan Mukund Bhalerao",
+     "role": "Director (Finance) & Chief Financial Officer",
+     "since": "6 Oct 2025",
+     "family": false,
+     "stake": "nil",
+     "bio": "Aged 54, a B.Com from Pune and Fellow chartered accountant. Spent 29 years at Indian Oil Corporation (from 1996) in refineries, pipelines and the corporate office, covering management accounting, banking, taxation, internal audit, contracts, city gas and joint ventures; nominee director of the Kochi Salem Pipeline joint venture in 2025. Replaced Ramesh Kumar Dash, who retired on 1 June 2025."
+    },
+    {
+     "name": "Cdr Shantanu Bose, IN (Retd.)",
+     "role": "Director (Shipbuilding)",
+     "since": "8 Jun 2022 (joined GRSE 2013)",
+     "family": false,
+     "stake": "nil",
+     "bio": "A naval architect (B.Tech, Cochin University of Science and Technology; PG diploma in management, Jamnalal Bajaj) who served 23 years in the Navy before joining GRSE in 2013. Has driven integrated construction methods, a virtual-reality design lab and product-lifecycle software, plus yard modernisation and indigenisation. FY26 pay about ₹92 lakh."
+    },
+    {
+     "name": "Capt P. Sunilkumar, IN (Retd.)",
+     "role": "Director (Corporate Planning & Personnel)",
+     "since": "14 Jul 2025 (joined GRSE Sep 2016)",
+     "family": false,
+     "stake": "nil",
+     "bio": "About 22 years in the Navy; B.Tech (mechanical) from JNU and master's degrees from IIT Bombay (systems and control) and Madras University (defence studies). At GRSE he worked in materials, cost estimation and corporate planning, and ran the fitting-out unit that outfitted all three P-17A frigates and a survey vessel with over 2,000 people. Certified project-management and supply-chain professional."
+    },
+    {
+     "name": "Dr Vijay Namdeorao Zade",
+     "role": "Government Nominee Director (Joint Secretary, Naval Systems, Ministry of Defence)",
+     "since": "2026",
+     "family": false,
+     "stake": "nil",
+     "bio": "A 2002-batch IAS officer (Punjab cadre) with a doctorate in horticulture from IARI and degrees from Sikkim Manipal University and the LSE. Joint Secretary (Naval Systems) in the Department of Defence Production since May 2026, overseeing the state-owned shipyards."
+    },
+    {
+     "name": "Sandeep Mahapatra",
+     "role": "Company Secretary & Compliance Officer",
+     "family": false,
+     "bio": "Company secretary and compliance officer (ICSI membership ACS 10992); signs GRSE's stock-exchange filings. The annual report gives no further background."
+    }
+   ],
+   "changes": "FY26: Director (Personnel) Subrato Ghosh retired 1 May 2025 and Director (Finance) Ramesh Kumar Dash 1 Jun 2025; Capt P. Sunilkumar became Director (Corporate Planning & Personnel) on 14 Jul 2025 and Niranjan Bhalerao Director (Finance) & CFO on 6 Oct 2025. Government nominee directors changed (Garima Bhagat and Rajeev Prakash in 2025; Vijay Zade by 2026). Two independent directors were appointed and the audit and nomination committees re-formed from 11 Nov 2026, after NSE and BSE fined the company ₹9.77 lakh each for the Sep 2026 quarter.",
+   "sources": [
+    "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c7976186-75fd-4281-9279-fcc63ecea1b0.pdf",
+    "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=622d9d8b-6ac4-46ad-8bb6-cffefffcca5c.pdf",
+    "https://www.bseindia.com/xml-data/corpfiling/AttachHis/1afb6bac-1e9a-4142-aa35-0c51553169f5.pdf"
+   ],
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "company": "Tata Elxsi",
+   "sector": "Software",
+   "style": "Promoter-owned, professionally run",
+   "styleNote": "A Tata group company: Tata Sons holds 43.89% and the Chairman and one other director are Tata Sons nominees, but the business is run by professional managers with no family involvement. The board had six directors at March 2026: three independent, two non-executive Tata nominees and one executive (the MD & CEO). The CFO changed in May 2026.",
+   "people": [
+    {
+     "name": "Manoj Raghavan",
+     "role": "Managing Director & CEO",
+     "since": "MD & CEO; the only executive director (FY26 annual report)",
+     "family": false,
+     "bio": "Runs the company and leads its results calls; named in the FY26 annual report as the person responsible for its business-responsibility policies."
+    },
+    {
+     "name": "N. Ganapathy Subramaniam",
+     "role": "Non-executive Chairman (non-independent)",
+     "since": "Chairman (FY26 annual report)",
+     "family": false,
+     "relation": "Tata group nominee",
+     "bio": "Former Chief Operating Officer of Tata Consultancy Services; signs the accounts as Chairman."
+    },
+    {
+     "name": "Ankur Verma",
+     "role": "Non-executive director (non-independent)",
+     "since": "On the board since 1 August 2018; re-appointment proposed at the 2026 AGM",
+     "family": false,
+     "relation": "Tata Sons nominee",
+     "bio": "Group Chief Strategy Officer at Tata Sons (strategy, corporate finance, M&A). B.E. (Mechanical) and PGDM from IIM Calcutta; earlier Managing Director in Bank of America Merrill Lynch's investment-banking division and at Infosys's corporate planning group. Aged 50; also on the boards of Tata AutoComp, Tata Communications, Tata Capital, Tata Electronics and others."
+    },
+    {
+     "name": "Nalin Rana",
+     "role": "Chief Financial Officer",
+     "since": "CFO from mid-2026, after Gaurav Bajaj resigned on 29 May 2026",
+     "family": false,
+     "bio": "Presented the margin bridges on the Q1 and Q2 FY27 calls."
+    },
+    {
+     "name": "Nitin Pai",
+     "role": "Chief Marketing Officer and Chief Strategy Officer",
+     "since": "Senior management; regular spokesman on results calls",
+     "family": false,
+     "bio": "Handles strategy, marketing and the AI, platforms and new-vertical questions on calls; gave a keynote at the RDK Global Summit 2026."
+    },
+    {
+     "name": "Sneha V",
+     "role": "Company Secretary & Compliance Officer",
+     "since": "Since 7 July 2025",
+     "family": false,
+     "bio": "Replaced Cauveri Sriram, who resigned on 4 July 2025."
+    }
+   ],
+   "changes": "CFO Gaurav Bajaj resigned with effect from 29 May 2026 and Nalin Rana took over; Company Secretary Cauveri Sriram left in July 2025 (Sneha V appointed). Independent director Prof. Anurag Kumar was re-appointed for a second term in FY26.",
+   "sources": [
+    "FY26 Integrated Annual Report (BSE): https://www.bseindia.com/xml-data/corpfiling/AttachHis/e9e33d3a-e315-45f6-9e6b-3ef91fb6ddee.pdf",
+    "Q1 and Q2 FY27 call transcripts (BSE, Jul and Oct 2026)",
+    "Screener shareholding (Sep 2026)"
+   ],
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "company": "Emami",
+   "sector": "Consumer Durables",
+   "style": "Promoter-run",
+   "styleNote": "Founded in 1974 by childhood friends R.S. Agarwal and R.S. Goenka, whose families still run it. The founders stepped back from executive roles in April 2022 and stay on the board (R.S. Goenka as non-executive Chairman, R.S. Agarwal as Chairman Emeritus). The second generation runs the business: Harsha V. Agarwal as Vice-Chairman and MD and Mohan Goenka as Vice-Chairman and Whole-time Director, with three more family whole-time directors. Professionals lead finance (N.H. Bhansali), international (Vivek Dhir) and the new-age brands (Dhruv Aggarwal, based in Gurgaon). Promoters own 54.8%, held mainly through Suraj Finvest and Diwakar Finvest; about 7.9% of the company's shares were pledged in December 2026.",
+   "people": [
+    {
+     "name": "Harsha Vardhan Agarwal",
+     "role": "Vice-Chairman & Managing Director",
+     "since": "On the board since January 2005; MD since April 2022, re-appointed for five years from 1 April 2027",
+     "family": true,
+     "relation": "Son of co-founder R.S. Agarwal; brother of Aditya V. Agarwal and Priti A. Sureka",
+     "stake": "2,29,074 shares in his own name (FY26 annual report); the promoter group holds 54.8%",
+     "bio": "Aged 49, a commerce graduate with over two decades in the business, covering strategy, marketing and brand development, acquisitions, HR and IT; he leads the company's digital transformation and its recent acquisitions. Last drawn pay ₹8.70cr (FY26 annual report)."
+    },
+    {
+     "name": "Mohan Goenka",
+     "role": "Vice-Chairman & Whole-time Director",
+     "since": "On the board since January 2005",
+     "family": true,
+     "relation": "Son of co-founder and Chairman R.S. Goenka",
+     "bio": "Second-generation promoter who fronts the results calls and gives the guidance; he oversees the domestic business, pricing and costs."
+    },
+    {
+     "name": "R.S. Goenka",
+     "role": "Non-executive Chairman",
+     "since": "Co-founder; on the board since May 1994",
+     "family": true,
+     "relation": "Co-founder; father of Mohan Goenka and brother of S.K. Goenka",
+     "bio": "Co-founded the group in 1974 with R.S. Agarwal; stepped down from an executive role in April 2022."
+    },
+    {
+     "name": "R.S. Agarwal",
+     "role": "Chairman Emeritus & Non-executive Director",
+     "since": "Co-founder; on the board since May 1994",
+     "family": true,
+     "relation": "Co-founder; father of Harsha V. Agarwal, Aditya V. Agarwal and Priti A. Sureka",
+     "bio": "Co-founded the group in 1974; stepped down from an executive role in April 2022."
+    },
+    {
+     "name": "Sushil Kumar Goenka, Priti A. Sureka and Prashant Goenka",
+     "role": "Whole-time Directors",
+     "since": "On the board since 1995, 2010 and 2014",
+     "family": true,
+     "relation": "S.K. Goenka is the brother of R.S. Goenka; Priti Sureka is the daughter of R.S. Agarwal; Prashant Goenka is the nephew of R.S. Goenka and S.K. Goenka",
+     "bio": "Family executives; Prashant Goenka (MBA, Cardiff University) has experience in international marketing and operations and drew ₹5.12cr in FY26."
+    },
+    {
+     "name": "N.H. Bhansali",
+     "role": "CEO – Finance, Strategy & Business Development and CFO",
+     "since": "Long-serving; signs the accounts as CFO",
+     "family": false,
+     "bio": "Heads finance, strategy and acquisitions; key managerial person under the Companies Act."
+    },
+    {
+     "name": "Vivek Dhir",
+     "role": "CEO – International Business",
+     "family": false,
+     "bio": "Runs the business in 70+ countries; explained the Gulf, Iraq and Nepal disruptions on the FY27 calls."
+    },
+    {
+     "name": "Dhruv Aggarwal",
+     "role": "Chief Growth Officer (strategic investments)",
+     "family": false,
+     "bio": "Runs the new-age brands (The Man Company, Brillare, Axiom, IncNut) from Gurgaon with 'almost a free hand', each brand with its own CEO. Not listed among promoter-group persons in the FY26 annual report."
+    }
+   ],
+   "sources": [
+    "FY26 annual report (board, corporate governance, AGM notice, related parties)",
+    "Q1 and Q2 FY27 call transcripts",
+    "CARE rating rationale, 17 Dec 2025",
+    "SAST pledge disclosures, Nov–Dec 2026"
+   ],
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "company": "Great Eastern Shipping",
+   "sector": "Logistics",
+   "style": "Promoter-owned, professionally run",
+   "styleNote": "Founded in 1948 by the Sheth and Bhiwandiwalla families; promoters hold about 31% (30.08% before the December 2026 buyback). Bharat K. Sheth is Chairman and Managing Director (Chairman since 9 November 2025, when his father K. M. Sheth became Chairman Emeritus); his brother Ravi K. Sheth runs the offshore subsidiary Greatship (India). A long-serving professional, CFO G. Shivakumar, presents the results. Nine of 13 directors are independent (CARE, June 2026).",
+   "people": [
+    {
+     "name": "Bharat K. Sheth",
+     "role": "Chairman and Managing Director",
+     "since": "Managing Director for many years; Chairman and Managing Director since 9 November 2025",
+     "family": true,
+     "relation": "Promoter; son of Chairman Emeritus K. M. Sheth, brother of Ravi K. Sheth",
+     "bio": "Heads the board and its risk-management committee. Also non-executive Chairman of Greatship (India), which paid him ₹81 lakh for FY25. His pay was about 121 times the median employee's in FY26."
+    },
+    {
+     "name": "K. M. Sheth",
+     "role": "Chairman Emeritus",
+     "since": "Chairman until 9 November 2025; Chairman Emeritus since",
+     "family": true,
+     "relation": "Promoter; father of Bharat K. Sheth and Ravi K. Sheth",
+     "bio": "Long-time Chairman of the company; stepped down from the board in November 2025."
+    },
+    {
+     "name": "Ravi K. Sheth",
+     "role": "Non-executive director; executive director of Greatship (India)",
+     "since": "Re-appointed as director at the August 2025 AGM",
+     "family": true,
+     "relation": "Promoter; son of K. M. Sheth, brother of Bharat K. Sheth",
+     "bio": "Runs the offshore business (four jack-up rigs and 19 support vessels); his entire pay comes from Greatship (India)."
+    },
+    {
+     "name": "G. Shivakumar",
+     "role": "Executive Director and Chief Financial Officer",
+     "since": "Joined as a management trainee in 1990; Executive Director and CFO, re-appointed at the August 2025 AGM",
+     "family": false,
+     "stake": "57 shares (FY26 annual report)",
+     "bio": "B.Com and IIM Ahmedabad postgraduate, aged 58. Runs finance and accounts, corporate communications, HR, IT and CSR; also CFO of Greatship (India). Leads the results calls."
+    },
+    {
+     "name": "Rahul R. Sheth",
+     "role": "General Manager, MD's office; non-executive director of Greatship (India)",
+     "since": "Office of profit from August 2023; on the Greatship (India) board since 26 July 2024",
+     "family": true,
+     "relation": "Son of Ravi K. Sheth",
+     "bio": "Third generation in the business; joined the August 2026 call to answer on markets and fleet. Paid ₹77 lakh in FY26."
+    },
+    {
+     "name": "Anand Punde",
+     "role": "Company Secretary",
+     "since": "Company Secretary",
+     "family": false,
+     "bio": "Signs the company's stock-exchange filings."
+    }
+   ],
+   "changes": "K. M. Sheth stepped down as Chairman on 9 November 2025 and Bharat K. Sheth became Chairman and Managing Director. Berjis Desai left the board on 24 April 2026. The head of internal audit resigned in FY26; Ernst & Young continues as sole internal auditor.",
+   "sources": [
+    "FY26 annual report (board's report, remuneration annexure, related-party note)",
+    "CARE rating rationale, 24 June 2026",
+    "Q1 FY27 and Q2 FY27 results calls (4 Aug and 11 Nov 2026)"
+   ],
+   "updatedOn": "2026-12-23"
   }
  ]
 }

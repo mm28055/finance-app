@@ -2,6 +2,78 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const logisticsCharts: Record<string, ProfileCharts> = {
+    "Great Eastern Shipping": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Staff",
+                    "share": 17
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 83
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                1540,
+                3128,
+                3022,
+                2677,
+                3148
+            ],
+            "ocf": [
+                1323,
+                2975,
+                2808,
+                2647,
+                2854
+            ],
+            "fcf": [
+                749,
+                2510,
+                1963,
+                1472,
+                482
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "5.1x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "3.7x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹6,816cr net cash",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "93%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "58%"
+            }
+        ],
+        "statsAsOf": "23 Dec 2026"
+    },
     "Delhivery": {
         "costSplit": {
             "year": "FY26",
@@ -1030,6 +1102,12 @@ export const logisticsCharts: Record<string, ProfileCharts> = {
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const logisticsValuationInputs: Record<string, ValuationInput> = {
+    "Great Eastern Shipping": {
+        "netDebt": -6816,
+        "ttmEbitda": 4272,
+        "mcapAtWriting": 22619,
+        "peAtWriting": 5.1
+    },
     "Delhivery": {
         "netDebt": -1742,
         "ttmEbitda": 630.0,

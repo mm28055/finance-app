@@ -2,6 +2,131 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const defenceCharts: Record<string, ProfileCharts> = {
+    "Garden Reach Shipbuilders": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 58
+                },
+                {
+                    "label": "Staff",
+                    "share": 6
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 36
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Hot-rolled steel price",
+            "periods": [
+                "Q2 FY24",
+                "Q3 FY24",
+                "Q4 FY24",
+                "Q1 FY25",
+                "Q2 FY25",
+                "Q3 FY25",
+                "Q4 FY25",
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q3 FY26",
+                "Q4 FY26",
+                "Q1 FY27",
+                "Q2 FY27"
+            ],
+            "margin": [
+                5.5,
+                5.3,
+                9,
+                5.5,
+                6,
+                5.9,
+                13.5,
+                8.5,
+                9.3,
+                9.1,
+                16.8,
+                8.2,
+                10.7
+            ],
+            "index": [
+                100,
+                99,
+                95,
+                95,
+                92,
+                88,
+                88,
+                91,
+                88,
+                86,
+                91,
+                96,
+                null
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                141,
+                149,
+                235,
+                422,
+                795
+            ],
+            "ocf": [
+                -356,
+                1450,
+                -707,
+                16,
+                -290
+            ],
+            "fcf": [
+                -411,
+                1408,
+                -755,
+                -51,
+                -367
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "30.7x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "25.0x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹3,351cr net cash",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "6%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "11%"
+            }
+        ],
+        "statsAsOf": "23 Dec 2026"
+    },
     "Krishna Defence & Allied Industries": {
         "costSplit": {
             "year": "FY26",
@@ -2307,6 +2432,12 @@ export const defenceCharts: Record<string, ProfileCharts> = {
 };
 
 export const defenceValuationInputs: Record<string, ValuationInput> = {
+    "Garden Reach Shipbuilders": {
+        "netDebt": -3351,
+        "ttmEbitda": 872,
+        "mcapAtWriting": 25153,
+        "peAtWriting": 30.7
+    },
     "Krishna Defence & Allied Industries": {
         "netDebt": -29,
         "ttmEbitda": 55.0,

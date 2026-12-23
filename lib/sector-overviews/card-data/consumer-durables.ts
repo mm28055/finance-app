@@ -2,6 +2,82 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const consumerDurablesCharts: Record<string, ProfileCharts> = {
+    "Emami": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 30
+                },
+                {
+                    "label": "Staff",
+                    "share": 13
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 57
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                938,
+                855,
+                946,
+                1014,
+                960
+            ],
+            "ocf": [
+                644,
+                749,
+                779,
+                896,
+                801
+            ],
+            "fcf": [
+                160,
+                709,
+                738,
+                851,
+                758
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "23.8x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "16.5x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹1,082cr net cash",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "82%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "25%"
+            }
+        ],
+        "statsAsOf": "23 Dec 2026"
+    },
     "Voltas": {
         "costSplit": {
             "year": "FY26",
@@ -4915,6 +4991,12 @@ export const consumerDurablesCharts: Record<string, ProfileCharts> = {
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const consumerDurablesValuationInputs: Record<string, ValuationInput> = {
+    "Emami": {
+        "netDebt": -1082,
+        "ttmEbitda": 1017,
+        "mcapAtWriting": 17896,
+        "peAtWriting": 23.8
+    },
     "Voltas": {
         "netDebt": -2551,
         "ttmEbitda": 592.0,
