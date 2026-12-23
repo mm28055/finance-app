@@ -1301,3 +1301,64 @@ No note changed on news alone.
 **Waiting entries:** no news on any of the six (Ganesh Benzoplast's sale, the UPI merchant fee, the NPPA cancer-drug caps for Beta Drugs and HCG, the APL Apollo stake for SG Finserve, the construction-equipment scheme for ACE).
 
 **Needs a session:** the Q2-call backlog item no longer applied (you closed those calls on 16 Dec). I replaced it with the real backlog: 131 checkpoint outcomes and 21 plant records.
+
+## 23 December 2026 (Wednesday)
+
+**Checks:** the notes check lists the same 134 problems it showed before I edited anything. They are mostly companies with no verdict, and live figures pointing at companies that moved sector in this week's re-sectoring (for example Shree Refrigerations, HBL Engineering, Elecon and Apar). They were already on master and are not from this run. The type check is clean. No capacity picture has an error, and the two I redrew (Godavari Power, Shyam Metalics) are current. 42 older pictures are out of date after the sector moves, none of them from this run. The two old branches (weekly-review/2026-09-30 and 2026-10-18) still show as unmerged only because master's history was rebuilt; their work is already in master. Pushed to master in one batch.
+
+**Follow-ups handled: 40 (the limit). Still open: 135:** 90 checkpoint outcomes, 21 plant and capex records, 6 waiting entries and 18 new-company entries. No verdict line changed. Your backlog session pushed outcomes for the 8 oldest checkpoints while this run was working on the same ones. I kept your outcomes, took the next 8 instead, and kept my watch-item rewrites for Sigachi, Nucleus and Aurionpro, which add the Q2 figure.
+
+**New companies (4 of 22 closed):** your session this morning added cards for **Garden Reach, Tata Elxsi, Emami and Great Eastern Shipping**, so I closed those four. I left the others alone so as not to clash with your own work on them. Your later commit added cards for PI Industries, Escorts Kubota, Paras Healthcare, HD Fire Protect and Technocraft Ventures. Their entries are still open only because this run had reached its 40, and the next run can close them. The 13 without a card are now a Needs-a-session item.
+
+**Special calls and AGMs (3):**
+- **HFCL** (demerger call, 14 Dec):
+  - FY27 revenue growth is now guided at 90–100%, up from "at least 80%", then 15–20% a year.
+  - Defence is about ₹500cr in FY27, but ₹1,000–1,500cr in FY28, against the ₹2,000cr analysts had expected, because licences are slow.
+  - Demerger terms: one share of HFCL Connectivity for every 10 HFCL shares, listed by March 2028. Management expects the unit's capital to fall from about ₹2,300cr to ₹1,700–1,800cr and its debt from ₹550cr to about ₹150cr.
+  - I added revisions to the two checkpoints on FY27 growth and defence.
+- **Vilas Transcore** (25 Sep): the ₹680cr guide and the copper plant were already on the card.
+- **Crizac** (AGM, 28 Sep): the flat FY27 guide is already on the card. The 20–25% FY28 growth mentioned at the AGM was withdrawn in the November call, which said it was "too early" for FY28 guidance, so I added nothing.
+
+**Checkpoint outcomes written (33, the oldest left after your session's 8):**
+- **Weaker cases; watch items rewritten with the figure:**
+  - **Sigachi, Nucleus Software and Aurionpro** (outcomes from your session; I added the Q2 figure to their watch items): revenue ₹130cr against the ₹175–185cr a quarter needed; margins of 7.0% against 15% and 17.1% against 19%.
+  - **Kansai Nerolac:** margin 9.7%, against the 13–14% expected.
+  - **Rossell Techsys:** margin 13.8%, against 16% (the promised 17–22% is further off).
+  - **IFB Industries:** margin 5.3%, against CRISIL's 7%.
+  - **Interarch:** revenue ₹505cr, against ₹570cr.
+- **Slightly weaker:** India Pesticides (13.5% against CARE's 14.5%), Dhoot Transmission (14.3% against 15–16%), NDR Auto (9.8% against 11–12%).
+- **Stronger:** Anlon (margin 23.6%), Divgi (26.6%), SMS Pharma (growth 30.6%), Apollo Pipes (growth 31.2%).
+- **No change:** Poly Medicure, TCPL, Stove Kraft, Cera, Milky Mist, Purple Style Labs, Seshaasai, Pace Digitek, Glass Wall, Om Power, Balaji Amines, Virtuoso, eMudhra, HCG, Pricol, NCC, SMS Pharma (margin), Websol, Karamtara, Sedemac, Indiqube (loss down to ₹6cr) and Somany.
+
+**Filings pass, 20–22 December** (cards corrected):
+- **Godawari Power:** the Ari Dongri ore-washing plant, raised from 0.72 to 6 million tonnes a year, got its consent to operate on 21 Dec. Trials have started, with full output by March 2027. Two checkpoints are met, the project is marked started and the picture is redrawn.
+- **Shyam Metalics:** ₹1,800cr for 1.2 million tonnes of welded pipe and a 0.7 million-tonne cold-rolling mill by FY30. I added it as a new project with a milestone and redrew the picture.
+- **Affle:** the rival bidder for Perion withdrew, and the vote is on 31 Dec (watch item rewritten).
+- **Skipper:** the order book passed ₹12,000cr after ₹1,520cr of new orders.
+- **Sterling and Wilson:** won ₹2,410cr and ₹110cr of orders, and lost a ₹467cr one.
+- **Azad:** GE Vernova extended its contract to 2032, adding about ₹1,481cr.
+- **Talbros:** will buy Marelli's 50% of the chassis venture for about ₹150cr. This settles the old watch item, so I rewrote it. The verdict still waits for the deal to close.
+- **BLS International:** a ₹975cr warrant and convertible issue at ₹242, about 9% dilution, while it holds about ₹1,556cr of net cash (watch item rewritten).
+- **SG Finserve:** seeks a ₹2,000cr, ten-year credit line from its promoter company, with the terms not stated.
+- **Laxmi Organic:** India Ratings cut it to AA-/Negative.
+- **Management records:**
+  - **TVS Electronics:** Rajat Kishore becomes CEO on 1 Jan.
+  - **Transformers & Rectifiers:** its Director – Finance resigned, and the exit was disclosed three weeks late.
+- **Logged only:**
+  - **Orders:** Garden Reach lowest bidder for ₹1,029cr of Coast Guard boats, Atlanta ₹297cr, ION Exchange ₹199cr, Arisinfra ₹350cr, Refex ₹194cr, E2E ₹81cr, BEML ₹284cr, GR Infra (NTPC revived a battery-storage contract).
+  - **Plants:** Pace Digitek commissioned 1.37 GWh of battery storage, and LMW's Machine Tool Unit III started.
+  - **Ratings:** Privi and Man Infra upgraded.
+  - **Deals and plans:** Zydus takes full ownership of its flood-shut oncology venture for $1 (about 1% of sales), Yatra's postal ballot on the ixigo sale (already on the card), Interarch's MD change (already in the records), Elevate Campuses' ₹476cr purchase, Horizon's buy-outs of minority partners, Jubilant Ingrevia's amended contract, Keystone's MoU and a project CEO leaving, and Supreme Power moving to the main board.
+  - **Small items:** Tata Technologies' ₹184cr tax demand, Ceigall's and Leap's GST searches, Black Box's COO retiring, SPML's COO leaving, small promoter buys and a pledge (HFCL, Vintage Coffee, Varmora, NCC), and Ratnaveer denying a raid rumour.
+
+**News pass, 20–22 December:** 8 entries had a clear reason, and none was very important:
+- Anti-dumping duty on Chinese R-125 refrigerant (Gujarat Fluorochemicals, Stallion).
+- The PM Surya Ghar portal pausing registrations (Vikram Solar).
+- SBI MF buying 2.3% of Syrma, and Kross's results.
+- Already covered by filings: Affle, Talbros and Belrise. Belrise's ₹898cr price is in the press only, so the card still says "price not given".
+
+**Results pass:** no unreviewed entries.
+
+**Waiting entries:** no confirmation of any of the six (Ganesh Benzoplast's sale, the UPI merchant fee, the NPPA cancer-drug caps for Beta Drugs and HCG, Tata Steel's APL Apollo stake for SG Finserve, the construction-equipment scheme for ACE). SG Finserve's new credit line is from the same promoter company and is now on its card.
+
+**Needs a session:** the backlog item is updated (90 checkpoint outcomes and 21 plant records). New item: write cards for the 13 new companies that still have none.

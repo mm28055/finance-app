@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-23",
  "companies": [
   {
    "company": "Krishna Defence & Allied Industries",
@@ -13922,22 +13922,23 @@
     },
     {
      "name": "Chanchal S. S. Rajora",
-     "role": "Director – Finance (senior management)",
+     "role": "Director – Finance (senior management) until 30 November 2026; resigned",
      "since": "Director Finance from November 2025; CFO until 5 March 2026",
      "family": false,
      "bio": "Dr. Chanchal Rajora is a chartered accountant with about 25 years of experience in corporate finance, fund raising, financial planning, mergers and acquisitions, and credit and risk management. He was the company's CFO and adviser to the board, and was made Director – Finance in November 2025. He stepped down as CFO in March 2026 in what the company called a strategic restructuring, and stays on as senior management."
     }
    ],
-   "changes": "Hired CEO Mukul Srivastava (joined July 2025) resigned on 7 January 2026 for personal reasons; Satyen Mamtora became MD & CEO. CFO Chanchal Rajora handed over to Mehul Shah on 5 March 2026 and stays as Director – Finance. The company website now lists Bhavin Vahia as HR head in place of Ajay Bamzai named in the annual report.",
+   "changes": "Director – Finance Chanchal Rajora resigned (letter of 5 Oct 2026, effective 30 Nov 2026, disclosed only on 21 Dec 2026); CFO Mehul Shah stays and no successor is named. Hired CEO Mukul Srivastava (joined July 2025) resigned on 7 January 2026 for personal reasons; Satyen Mamtora became MD & CEO. CFO Chanchal Rajora handed over to Mehul Shah on 5 March 2026 and stays as Director – Finance. The company website now lists Bhavin Vahia as HR head in place of Ajay Bamzai named in the annual report.",
    "sources": [
     "https://nsearchives.nseindia.com/annual_reports/AR_30827_TARIL_2025_2026_A_10034705_29082026164142.pdf",
     "https://transformerindia.com/team",
     "https://www.indiamart.com/transformers-rectifiers/our-promoters.html",
     "https://nsearchives.nseindia.com/corporate/TRIL_08012026164717_ResignationLetterCEO07012026.pdf",
     "https://nsearchives.nseindia.com/corporate/TRIL_05032026131619_KMPUpdateSEBILODR05032026.pdf",
-    "https://www.marketscreener.com/news/transformers-and-rectifiers-limited-appoints-chanchal-s-s-rajora-as-director-finance-effective-nove-ce7d5fd3df8cff22"
+    "https://www.marketscreener.com/news/transformers-and-rectifiers-limited-appoints-chanchal-s-s-rajora-as-director-finance-effective-nove-ce7d5fd3df8cff22",
+    "https://nsearchives.nseindia.in/corporate/TRIL_21122026171250_IntimationofResignationSMP21122026.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-23"
   },
   {
    "company": "Supreme Power",
@@ -16759,6 +16760,13 @@
      "bio": "A computer-science engineering graduate from IISc Bengaluru, aged 58. She joined the board in November 2011 and became MD in May 2018, leading efforts to lift profitability and grow new businesses. She has also been MD of Harita Techserv, a group design-engineering and staffing firm, since 2008 and holds both roles. She is a director of TVS Wealth and TVS-Alpha Finance and of several family charitable foundations. She was paid ₹1.21cr in FY26 and is up for re-appointment at the 2026 AGM."
     },
     {
+     "name": "Rajat Kishore",
+     "role": "Chief Executive Officer (from 1 January 2027)",
+     "since": "Appointed 22 December 2026, effective 1 January 2027",
+     "family": false,
+     "bio": "An industrial-automation and engineering executive with over three decades at Schneider Electric, Invensys, Alstom and Siemens. At Schneider Electric he was Managing Director and Vice President of Process Automation, leading its India automation and projects business and the integration of Invensys after Schneider bought it; earlier, as Invensys's MD for the Indian subcontinent, he led a turnaround to profit. At Alstom he ran sales, marketing and regional operations for India and the Middle East. The filing does not give his education."
+    },
+    {
      "name": "A. Kulandai Vadivelu",
      "role": "Chief Financial Officer",
      "since": "KMP as of the FY26 annual report",
@@ -16780,11 +16788,12 @@
      "bio": "Heads revenue for the FSS and IMS service businesses, in which the company provides after-sales and IT services for brands and enterprises. The annual report does not give his education or earlier career."
     }
    ],
-   "changes": "EMS business head Sathya Doraisamy resigned on 30 September 2025, and CHRO Nageshwar Rao on 24 April 2026. Independent directors M. Lakshminarayan and M. F. Farooqui retired in May 2025; Kamal Pant joined. TVS Investments merged into the company on 19 December 2025, so Gopal Srinivasan now holds his 59.71% directly; shareholders approved matching changes to the articles in April 2026.",
+   "changes": "Rajat Kishore appointed CEO from 1 January 2027 (board, 22 Dec 2026), the first CEO alongside MD Srilalitha Gopal; an ESOP of up to 10 lakh shares (about 5% dilution) goes to holders. EMS business head Sathya Doraisamy resigned on 30 September 2025, and CHRO Nageshwar Rao on 24 April 2026. Independent directors M. Lakshminarayan and M. F. Farooqui retired in May 2025; Kamal Pant joined. TVS Investments merged into the company on 19 December 2025, so Gopal Srinivasan now holds his 59.71% directly; shareholders approved matching changes to the articles in April 2026.",
    "sources": [
-    "https://nsearchives.nseindia.com/annual_reports/AR_29872_TVSELECT_2025_2026_A_23418735_17072026194342.pdf"
+    "https://nsearchives.nseindia.com/annual_reports/AR_29872_TVSELECT_2025_2026_A_23418735_17072026194342.pdf",
+    "https://nsearchives.nseindia.in/corporate/TVSELECT_22122026192037_TVSE__Board_Outcome__22nd_Dec_2026_sd.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-23"
   },
   {
    "company": "Anondita Medicare",
