@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-23",
  "checkpoints": [
   {
    "id": "krishna-defence-and-allied-industries-q3fy27-1",
@@ -15379,7 +15379,8 @@
    "status": "partly",
    "actual": "13.8%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 13.8% is just short of the guide, on 26% more volume, and management still aims for 14.5–16% as stainless grows."
   },
   {
    "id": "shyam-metalics-q2fy27-2",
@@ -18569,7 +18570,8 @@
    "status": "missed",
    "actual": "₹130cr",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is weaker: ₹130cr leaves the ₹650–675cr FY27 guide needing about ₹200cr a quarter in H2, which looks out of reach."
   },
   {
    "id": "marksans-pharma-q2fy27-1",
@@ -18667,7 +18669,8 @@
    "status": "partly",
    "actual": "23.9%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 23.9% is effectively on the 24% line and management kept its 24%-plus FY27 guide, though Q2 net profit fell 25%."
   },
   {
    "id": "zydus-lifesciences-q2fy27-2",
@@ -18875,7 +18878,8 @@
    "status": "met",
    "actual": "23.1%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is a little stronger: a second quarter above 23% suggests the margin gain is not just tender or currency help."
   },
   {
    "id": "ipca-laboratories-q2fy27-2",
@@ -19660,7 +19664,8 @@
    "status": "met",
    "actual": "12.2%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 12.2% sits in the 11–13% guide; steady volume growth is still what the card waits for."
   },
   {
    "id": "prince-pipes-q3fy27-1",
@@ -22694,7 +22699,8 @@
    "status": "missed",
    "actual": "17.1%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is weaker: the margin stayed at 17%, short of the 19% recovery, while cash from the order book is still awaited."
   },
   {
    "id": "unicomm-esolutions-q3fy27-1",
@@ -22828,7 +22834,8 @@
    "status": "missed",
    "actual": "7.0%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is weaker: 7% is better than Q1's 3.6% but far from 15%; revenue still has to follow the order book."
   },
   {
    "id": "nucleus-software-q2fy27-3",
@@ -22969,7 +22976,8 @@
    "status": "missed",
    "actual": "32.6%",
    "resolvedOn": "2026-11-09",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is a little weaker: 32.6% on Screener's basis is below the 35%-plus guided, and growth has not returned."
   },
   {
    "id": "network-people-services-q2fy27-1",
