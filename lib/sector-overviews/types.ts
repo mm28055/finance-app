@@ -195,8 +195,10 @@ export interface MetricSeries {
     scale: 'sequential' | 'diverging';
     /** Shown beside the legend so a reader knows which direction is good. */
     lowerIsBetter?: boolean;
-    /** Hide this tab behind the "More measures" button. */
+    /** Once hid this tab behind a "More measures" button; every tab is now shown. */
     more?: boolean;
+    /** The same measure by full year, offered by a Quarterly / Yearly switch above the grid. */
+    yearly?: { label: string; periods: string[]; values: Record<string, (number | null)[]>; source: string };
     /** Diverging scales: colour negatives blue and positives red (e.g. net debt, where below zero means net cash). */
     invert?: boolean;
     /** Diverging scales: words at the two ends of the legend, red end first. Defaults to Shrinking / Growing. */

@@ -430,11 +430,14 @@ export function MetricsGrid({ series, verdicts, labels }: {
     labels: Map<string, string>;
 }) {
     const [active, setActive] = React.useState(0);
-    const [showMore, setShowMore] = React.useState(false);
-    const moreCount = series.filter(m => m.more).length;
+    const [byYear, setByYear] = React.useState(false);
     const [hover, setHover] = React.useState<Hover | null>(null);
     const wrapRef = React.useRef<HTMLDivElement>(null);
-    const s = series[Math.min(active, series.length - 1)];
+    const base = series[Math.min(active, series.length - 1)];
+    // A quarterly measure with a full-year version shows that version when "Yearly" is picked.
+    const s: MetricSeries | undefined = React.useMemo(() => base && byYear && base.yearly
+        ? { ...base, ...base.yearly, periodNotes: undefined }
+        : base, [base, byYear]);
 
     // Rows follow the snapshot grouping: segment by segment, best-ranked first.
     const groups = React.useMemo(() => {
@@ -452,6 +455,7 @@ export function MetricsGrid({ series, verdicts, labels }: {
     // quarter, a 500-day cash cycle) does not flatten everyone else into one
     // shade. Values beyond the band take the end colour; the cell text is exact.
     const stats = React.useMemo(() => {
+        if (!s) return { min: 0, max: 0, maxAbs: 0 };
         const vals = Object.values(s.values).flat()
             .filter((x): x is number => x !== null && x !== undefined)
             .sort((a, b) => a - b);
@@ -468,6 +472,7 @@ export function MetricsGrid({ series, verdicts, labels }: {
     const gaps = React.useMemo(() => {
         const none: string[] = [];
         let count = 0;
+        if (!s) return { none, count };
         verdicts.forEach(v => {
             const row = s.values[v.company];
             if (!row || row.every(x => x === null || x === undefined)) none.push(labels.get(v.company) ?? v.company);
@@ -485,7 +490,7 @@ export function MetricsGrid({ series, verdicts, labels }: {
             left: r.left - w.left + r.width / 2,
             top: r.top - w.top,
             company, period, value,
-            note: [s.periodNotes?.[company]?.[period], s.cellNotes?.[company]].filter(Boolean).join(' ') || undefined,
+            note: [s!.periodNotes?.[company]?.[period], s!.cellNotes?.[company]].filter(Boolean).join(' ') || undefined,
         });
     };
 
@@ -495,7 +500,7 @@ export function MetricsGrid({ series, verdicts, labels }: {
         <div className="mt-3">
             {/* One row of metric switches above the grid */}
             <div className="flex flex-wrap gap-1.5 mb-2.5" role="tablist">
-                {series.map((m, i) => (m.more && !showMore) ? null : (
+                {series.map((m, i) => (
                     <button
                         key={m.key}
                         role="tab"
@@ -503,28 +508,27 @@ export function MetricsGrid({ series, verdicts, labels }: {
                         onClick={() => { setActive(i); setHover(null); }}
                         className={`text-[10.5px] px-2.5 py-1 rounded-md border transition-colors ${i === active
                             ? 'bg-[#4A7AAF] border-[#4A7AAF] text-white font-semibold'
-                            : m.more
-                                ? 'bg-[#F8FAFC] border-dashed border-gray-300 text-gray-600 hover:border-[#A5C4E2]'
-                                : 'bg-white border-gray-200 text-gray-600 hover:border-[#A5C4E2]'}`}
+                            : 'bg-white border-gray-200 text-gray-600 hover:border-[#A5C4E2]'}`}
                     >
-                        {m.label}
+                        {byYear && m.yearly ? m.yearly.label : m.label}
                     </button>
                 ))}
-                {moreCount > 0 && (
-                    <button
-                        type="button"
-                        aria-expanded={showMore}
-                        onClick={() => {
-                            if (showMore && series[active]?.more) setActive(series.findIndex(x => !x.more));
-                            setShowMore(v => !v);
-                            setHover(null);
-                        }}
-                        className="text-[10.5px] px-2.5 py-1 rounded-md text-[#4A7AAF] font-semibold hover:underline"
-                    >
-                        {showMore ? 'Fewer measures' : `More measures (${moreCount})`}
-                    </button>
-                )}
             </div>
+            {base?.yearly && (
+                <div className="inline-flex mb-2.5 rounded-md border border-gray-200 overflow-hidden text-[10.5px]" role="group" aria-label="Period">
+                    {[false, true].map(y => (
+                        <button
+                            key={String(y)}
+                            type="button"
+                            aria-pressed={byYear === y}
+                            onClick={() => { setByYear(y); setHover(null); }}
+                            className={`px-2.5 py-1 transition-colors ${byYear === y ? 'bg-[#EAF2FB] text-[#4A7AAF] font-semibold' : 'bg-white text-gray-500 hover:text-gray-700'}`}
+                        >
+                            {y ? 'Yearly' : 'Quarterly'}
+                        </button>
+                    ))}
+                </div>
+            )}
 
             <div ref={wrapRef} className="relative">
                 <div className="overflow-x-auto border border-gray-200 rounded-lg" onMouseLeave={() => setHover(null)}>

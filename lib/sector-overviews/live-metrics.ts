@@ -235,6 +235,13 @@ const YEARLY: Record<string, Calc> = {
 };
 YEARLY.turn = YEARLY.turnover;
 
+/** Full-year versions of the quarterly measures, for the grid's Quarterly / Yearly switch. */
+const YEARLY_ALT: Record<string, Calc> = {
+    opm: (b, p) => { const s = yv(b, 'sales', p), o = yv(b, 'op', p); return s === undefined || o === undefined || s <= 0 ? null : round((o / s) * 100); },
+    growth: (b, p) => { const now = yv(b, 'sales', p), then = yv(b, 'sales', prevY(p)); return now === undefined || then === undefined || then <= 0 ? null : round((now / then - 1) * 100); },
+};
+const yearlyLabel = (label: string) => label.replace(/\s+by quarter$/i, ' by year').replace(/,\s*year on year$/i, ' by year');
+
 /** "5 yrs": all five years' totals divided, for the cash measures. */
 const TOTALS: Record<string, (b: Built, years: string[]) => N> = {
     cash: (b, ys) => {
@@ -316,12 +323,23 @@ export function liveSeries(note: SectorOverview, store: LiveStore): { metrics: M
         // Hover notes stay only for companies whose note was about these same periods.
         const samePeriods = s.periods.filter(p => p !== '5 yrs').join('|') === periods.join('|');
         const what = quarterly ? 'Filed quarterly results' : s.key === 'roce' || s.key === 'ccc' ? 'Filed annual ratios' : 'Filed annual accounts';
+        const altCalc = quarterly ? YEARLY_ALT[s.key] : undefined;
+        let yearly: MetricSeries['yearly'];
+        if (altCalc && years.length) {
+            const yValues: MetricSeries['values'] = {};
+            for (const v of note.verdicts) {
+                const b = built.get(v.company);
+                yValues[v.company] = years.map(p => (b ? altCalc(b, p, lender) : null));
+            }
+            if (filled(yValues) > 0) yearly = { label: yearlyLabel(s.label), periods: years, values: yValues, source: `Filed annual accounts (Screener), ${basis}. ${refreshed}` };
+        }
         return {
             ...s,
             periods: withTotal ? [...periods, '5 yrs'] : periods,
             values,
             cellNotes: samePeriods ? s.cellNotes : undefined,
             source: `${what} (Screener), ${basis}. ${refreshed}${withTotal ? ' The last column divides the five years’ totals.' : ''}`,
+            ...(yearly ? { yearly } : {}),
         };
     });
     return { metrics, latestQuarter: latestQ };
