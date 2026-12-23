@@ -343,6 +343,8 @@ async function main() {
     const todo = [...newest.values()]
         .filter(c => (!quarter || c.quarter === quarter) && (!only || only.includes(key(c.company))) && c.sector !== 'Misc')
         .filter(c => only || dueRank(done[c.company] || '') < dueRank(c.quarter))
+        // An old call added late: its next quarter is already over, so its tests would be stale on arrival.
+        .filter(c => only || local || !c.callDate || Date.parse(c.callDate) > Date.now() - 75 * 86400000)
         .sort((a, b) => a.company.localeCompare(b.company)).slice(0, Number(arg('limit') || 1e9));
     console.log(`${todo.length} calls to read (${todo.filter(c => !tracked.has(key(c.company))).length} companies without expectations yet)`);
 
