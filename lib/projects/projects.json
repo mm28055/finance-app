@@ -2326,8 +2326,8 @@
    "expectedStart": "Q4 FY27",
    "adds": "Would make it India's second-largest winding-wire maker; peak use about 85% within two to three years",
    "status": "building",
-   "source": "Q1 FY27 call (Aug 2026)",
-   "updatedOn": "2026-09-29",
+   "source": "Q1 FY27 call (Aug 2026); board filing 4 Nov 2026: capacity already 57,845 t",
+   "updatedOn": "2026-12-23",
    "capacityAdd": "+15,600 t to about 59,045 t (+36%)"
   },
   {
@@ -17339,6 +17339,19 @@
    "cost": "about ₹500cr (about 30% of a year's sales)",
    "status": "planned",
    "source": "Board approval in the Q2 FY27 results release 5 Nov 2026 (NSE); no dates or capacity figures given"
+  },
+  {
+   "updatedOn": "2026-12-23",
+   "id": "ksh-international-supa-3",
+   "company": "KSH International",
+   "sector": "Cables",
+   "name": "Supa plant expansion, phase 3",
+   "what": "More specialised magnet winding wire at Supa, for a better product mix and rising customer demand",
+   "cost": "up to ₹185cr, from cash, debt or both",
+   "expectedStart": "Q1 FY29",
+   "status": "planned",
+   "capacityAdd": "57,845 t to about 72,200 t (+14,355 t, +25%)",
+   "source": "Board approval 4 Nov 2026 (NSE filing, Annexure A)"
   }
  ]
 }

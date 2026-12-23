@@ -22185,27 +22185,27 @@
   },
   {
    "company": "KSH International",
-   "fingerprint": "299bb017ee9b9d55",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "0338215721fbdb0f",
+   "checkedOn": "2026-12-23",
    "lines": {
-    "heading": "How full the plants are (Q1 FY27)",
+    "heading": "How full the plants are (4 Nov 2026)",
     "items": [
      {
       "name": "Winding wire, Supa and Chakan",
-      "size": "43,445 t a year",
-      "usedPct": 73.5,
-      "usedLabel": "about 73.5% used",
+      "size": "57,845 t a year (43,445 t in Q1 FY27)",
+      "usedPct": 75,
+      "usedLabel": "75% used",
       "marker": {
        "pct": 85,
        "label": "about 85% is treated as peak"
       },
-      "note": "Up from 70% in Q4 FY26; Q1 volume a little under 8,000 t"
+      "note": "About 73.5% in Q1 FY27 (on 43,445 t) and 70% in Q4 FY26; Q1 volume a little under 8,000 t"
      }
     ]
    },
    "adds": [
     {
-     "heading": "What Supa Phase 2 adds (next wave in Q2 FY27, complete by March 2027)",
+     "heading": "What Supa Phase 2 adds (most of it in by 4 Nov 2026, complete by March 2027)",
      "projectId": "ksh-international-supa-2",
      "bars": [
       {
@@ -22213,15 +22213,33 @@
        "sub": "to about 59,045 t a year",
        "base": 43445,
        "add": 15600,
-       "baseLabel": "today 43,445 t",
+       "baseLabel": "before 43,445 t",
        "addLabel": "+15,600 t",
        "right": "about +36%"
       }
      ],
      "notes": [
-      "14,400 t of the planned 30,000 t at Supa was done by Q1 and is already in today's 43,445 t",
+      "14,400 t of the planned 30,000 t at Supa was done by Q1 and is in the 43,445 t base; capacity had reached 57,845 t by 4 Nov 2026",
       "Would make it India's second-largest winding-wire maker. Peak use is about 85%, reached two to three years after new capacity starts",
       "At 85% use: about 37,000 t a year on today's capacity, about 50,000 t once 59,045 t is installed"
+     ]
+    },
+    {
+     "heading": "What Supa Phase 3 adds (by Q1 FY29)",
+     "projectId": "ksh-international-supa-3",
+     "bars": [
+      {
+       "name": "Winding wire",
+       "sub": "to about 72,200 t a year",
+       "base": 57845,
+       "add": 14355,
+       "baseLabel": "today 57,845 t",
+       "addLabel": "+14,355 t",
+       "right": "+25%"
+      }
+     ],
+     "notes": [
+      "Specialised magnet winding wire, for a better product mix; paid from cash, debt or both"
      ]
     }
    ],
@@ -22240,6 +22258,13 @@
       "right": "cost not given",
       "status": "started",
       "projectId": "ksh-international-chakan-upcast"
+     },
+     {
+      "name": "Supa Phase 3",
+      "total": 185,
+      "right": "up to ₹185cr, approved 4 Nov 2026",
+      "status": "planned",
+      "projectId": "ksh-international-supa-3"
      }
     ]
    },
@@ -22251,10 +22276,11 @@
     },
     {
      "when": "Q2 FY27",
-     "tone": "next",
+     "tone": "done",
      "milestones": [
       "ksh-international-supa-2-m1"
-     ]
+     ],
+     "sub": "By 4 Nov 2026 capacity stood at 57,845 t, running 75% full (board filing)"
     },
     {
      "when": "Q4 FY27",
@@ -22263,6 +22289,13 @@
       "ksh-international-supa-2-m2"
      ],
      "sub": "By March 2027"
+    },
+    {
+     "when": "Q1 FY29",
+     "tone": "later",
+     "milestones": [
+      "ksh-international-supa-3-m1"
+     ]
     },
     {
      "when": "Later",
@@ -22274,7 +22307,7 @@
     "4 MW of captive solar",
     "Supa got pollution-board consent to run 28,800 t a year (10 Sep 2026, valid to August 2027)"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), consent-to-operate filing 10 Sep 2026 (NSE) and sector note",
+   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), consent-to-operate filing 10 Sep 2026 and Phase 3 filing 4 Nov 2026 (NSE) and sector note",
    "recheck": {
     "changes": []
    }
