@@ -11,6 +11,7 @@ import {
     Stance,
     STANCE_CONFIG,
     liveValuation,
+    type MetricSeries,
 } from '@/lib/sector-overviews/shared';
 import { EnrichedCompany } from './SectorList';
 import { displayCase } from '@/lib/display-name';
@@ -20,7 +21,6 @@ import {
     type LiveTextResolver,
     StancePill,
     DataTableView,
-    LiveValuationTable,
     MetricsGrid,
 } from './SectorOverviewBlocks';
 
@@ -180,6 +180,36 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
         () => buildLabels(overview.verdicts.map(v => v.company)),
         [overview.verdicts]
     );
+
+    // The valuation table was dropped (23 Dec 2026); today's P/E and EV/EBITDA (price ÷ book for
+    // lenders) join the chart grid as one-column tabs instead, computed live as the page loads.
+    const gridSeries = React.useMemo<MetricSeries[]>(() => {
+        const base = overview.metrics || [];
+        if (!base.length) return base;
+        const block = overview.valuation;
+        const lender = !!block?.lender;
+        const pe: MetricSeries = { key: 'livePe', label: 'P/E today', unit: 'x', periods: ['Now'], scale: 'sequential', lowerIsBetter: true, values: {}, cellNotes: {},
+            source: 'Live share price ÷ earnings over the last four quarters, from the dashboard.' };
+        const ev: MetricSeries = lender
+            ? { key: 'livePb', label: 'Price ÷ book today', unit: 'x', periods: ['Now'], scale: 'sequential', lowerIsBetter: true, values: {},
+                source: 'Live market value ÷ net worth at the latest year end.' }
+            : { key: 'liveEv', label: 'EV/EBITDA today', unit: 'x', periods: ['Now'], scale: 'sequential', lowerIsBetter: true, values: {},
+                source: 'Live market value plus net debt, ÷ operating profit over the last four quarters (latest filed results).' };
+        overview.verdicts.forEach(v => {
+            const co = byName.get(v.company.trim().toLowerCase());
+            const lv = liveValuation(v.company, block, co);
+            const loss = (co?.peRatio !== null && co?.peRatio !== undefined && co.peRatio <= 0) || (lv && lv.pe === null && block?.inputs[v.company]?.lossMaking);
+            const p = loss ? null : (co?.peRatio && co.peRatio > 0 ? co.peRatio : lv?.pe ?? null);
+            pe.values[v.company] = [p === null ? null : Math.round(p * 10) / 10];
+            if (loss) pe.cellNotes![v.company] = 'Loss-making over the last four quarters, so no P/E.';
+            const e = lender ? lv?.pb ?? null : lv?.evEbitda ?? null;
+            ev.values[v.company] = [e === null ? null : Math.round(e * 10) / 10];
+        });
+        if (!Object.keys(pe.cellNotes!).length) delete pe.cellNotes;
+        const out = [...base, pe];
+        if (Object.values(ev.values).some(r => r[0] !== null)) out.push(ev);
+        return out;
+    }, [overview.metrics, overview.valuation, overview.verdicts, byName]);
 
     // The bar chart's margin: the company's latest filed quarter in the chart grid (rebuilt from
     // Screener nightly), else the dashboard's stored quarter.
@@ -450,11 +480,8 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
 
     const renderEmbed = (sec: typeof overview.sections[number]) => (
         <>
-            {sec.embed === 'metrics' && overview.metrics && overview.metrics.length > 0 && (
-                <MetricsGrid series={overview.metrics} verdicts={overview.verdicts} labels={labels} />
-            )}
-            {sec.embed === 'valuation' && overview.valuation && (
-                <LiveValuationTable verdicts={overview.verdicts} byName={byName} block={overview.valuation} labels={labels} />
+            {sec.embed === 'metrics' && gridSeries.length > 0 && (
+                <MetricsGrid series={gridSeries} verdicts={overview.verdicts} labels={labels} />
             )}
         </>
     );
@@ -500,7 +527,7 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
         </section>
     );
 
-    const renderSection = (sec: typeof overview.sections[number]) => sec.embed === 'valuation' ? renderFolded(sec, 'Notes behind the table')
+    const renderSection = (sec: typeof overview.sections[number]) => sec.embed === 'valuation' ? null
         : sec.embed === 'metrics' ? renderFolded(sec, 'Notes behind the charts') : (
         <section key={sec.heading}>
             <h3 className="text-xs font-semibold text-[#4A7AAF] uppercase tracking-wide mb-2">
@@ -538,7 +565,7 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
     // section. The written analysis and the company profiles are not shown (the profiles are on
     // each company's card).
     if (overview.format === 'ranked') {
-        const shown = overview.sections.filter(sec => sec.embed === 'metrics' || sec.embed === 'valuation');
+        const shown = overview.sections.filter(sec => sec.embed === 'metrics');
         return (
             <div className="ml-5 mb-3 bg-white border border-gray-200 rounded-xl shadow-sm overflow-hidden animate-in slide-in-from-top-1 duration-150">
                 {masthead}

@@ -486,8 +486,10 @@ export function MetricsGrid({ series, verdicts, labels }: {
         if (!wrap) return;
         const r = (e.currentTarget as HTMLElement).getBoundingClientRect();
         const w = wrap.getBoundingClientRect();
+        // Kept inside the grid, so a note on the first or last column is not squeezed against the edge.
+        const half = 125;
         setHover({
-            left: r.left - w.left + r.width / 2,
+            left: Math.min(Math.max(r.left - w.left + r.width / 2, half), Math.max(half, w.width - half)),
             top: r.top - w.top,
             company, period, value,
             note: [s!.periodNotes?.[company]?.[period], s!.cellNotes?.[company]].filter(Boolean).join(' ') || undefined,
@@ -532,7 +534,7 @@ export function MetricsGrid({ series, verdicts, labels }: {
 
             <div ref={wrapRef} className="relative">
                 <div className="overflow-x-auto border border-gray-200 rounded-lg" onMouseLeave={() => setHover(null)}>
-                    <table className="w-full text-[10.5px] border-separate" style={{ borderSpacing: 2 }}>
+                    <table className={`${s.periods.length > 2 ? 'w-full' : ''} text-[10.5px] border-separate`} style={{ borderSpacing: 2 }}>
                         <thead>
                             <tr>
                                 <th className="sticky left-0 bg-white text-left font-semibold text-gray-500 px-2 py-1 min-w-[132px]">Company</th>
@@ -590,7 +592,7 @@ export function MetricsGrid({ series, verdicts, labels }: {
 
                 {hover && (
                     <div
-                        className="absolute z-20 pointer-events-none bg-white border border-gray-200 rounded-lg shadow-md px-2.5 py-1.5 -translate-x-1/2 -translate-y-full max-w-[260px]"
+                        className="absolute z-20 pointer-events-none bg-white border border-gray-200 rounded-lg shadow-md px-2.5 py-1.5 -translate-x-1/2 -translate-y-full w-max max-w-[250px]"
                         style={{ left: hover.left, top: hover.top - 6 }}
                     >
                         <div className="text-[12px] font-semibold text-gray-900 tabular-nums">
