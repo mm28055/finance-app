@@ -43880,6 +43880,267 @@
    "createdOn": "2026-12-23",
    "status": "pending",
    "project": "great-eastern-shipping-newbuild-suezmax"
+  },
+  {
+   "company": "PI Industries",
+   "sector": "Agrochemical & Fertilizers",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "pi-industries-q3fy27-1",
+   "text": "Gross margin holds at 48–49% in Q3 FY27 as guided for the next 2–3 quarters (Q2 FY27: 49%, from 57% a year earlier)",
+   "due": "Q3 FY27"
+  },
+  {
+   "company": "PI Industries",
+   "sector": "Agrochemical & Fertilizers",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "pi-industries-q3fy27-2",
+   "text": "Order book stays at about $1.25bn and contract assets at about ₹700cr, as management expects",
+   "due": "Q3 FY27"
+  },
+  {
+   "company": "PI Industries",
+   "sector": "Agrochemical & Fertilizers",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "pi-industries-q4fy27-1",
+   "text": "FY27 revenue roughly flat on FY26's ₹6,714cr, as guided on the Q2 call ('flattish'; H1 FY27 was ₹3,404cr, down 10%)",
+   "due": "Q4 FY27"
+  },
+  {
+   "company": "PI Industries",
+   "sector": "Agrochemical & Fertilizers",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "pi-industries-q4fy27-2",
+   "text": "Global biologicals loses no more than about $10m in FY27 and PI Health Sciences' H2 pre-tax loss is below H1's ₹125cr",
+   "due": "Q4 FY27"
+  },
+  {
+   "company": "PI Industries",
+   "sector": "Agrochemical & Fertilizers",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "pi-industries-udaipur-kilo-lab-m1",
+   "text": "Udaipur electronic-chemicals kilo lab operational",
+   "due": "Q3 FY27",
+   "project": "pi-industries-udaipur-kilo-lab"
+  },
+  {
+   "company": "PI Industries",
+   "sector": "Agrochemical & Fertilizers",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "pi-industries-lodi-kilo-lab-m1",
+   "text": "Lodi pharma kilo lab completed",
+   "due": "Q3 FY27",
+   "project": "pi-industries-lodi-kilo-lab"
+  },
+  {
+   "company": "Escorts Kubota",
+   "sector": "Vehicles",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "escorts-kubota-q3fy27-1",
+   "text": "Construction-equipment EBIT margin held near Q2's 7.9% with served-industry growth of 15–16% in H2, as management guided",
+   "due": "Q3 FY27"
+  },
+  {
+   "company": "Escorts Kubota",
+   "sector": "Vehicles",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "escorts-kubota-q4fy27-1",
+   "text": "Standalone EBITDA margin back above Q2 FY27's 9.0% in Q4 FY27, as the 6–7% of cumulative tractor price rises take full effect",
+   "due": "Q4 FY27"
+  },
+  {
+   "company": "Escorts Kubota",
+   "sector": "Vehicles",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "escorts-kubota-q4fy27-2",
+   "text": "FY27 domestic tractor industry only marginally lower (H1 was +8%), with Escorts' domestic share above FY26's 10.9%",
+   "due": "Q4 FY27"
+  },
+  {
+   "company": "Escorts Kubota",
+   "sector": "Vehicles",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "escorts-kubota-q4fy27-3",
+   "text": "New Powertrac four-wheel-drive range launched in January 2027, and tractor exports roughly flat for FY27 (H1 −14.8%)",
+   "due": "Q4 FY27"
+  },
+  {
+   "company": "Escorts Kubota",
+   "sector": "Vehicles",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "escorts-kubota-up-greenfield-m1",
+   "text": "Construction of the Uttar Pradesh tractor plant under way, with its capacity and cost stated",
+   "due": "Q4 FY28",
+   "project": "escorts-kubota-up-greenfield"
+  },
+  {
+   "id": "paras-healthcare-q3fy27-1",
+   "company": "Paras Healthcare",
+   "sector": "Hospitals",
+   "text": "Receivables below 92 days of sales (₹518cr at September 2026) and government schemes below 44% of revenue",
+   "due": "Q3 FY27",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "paras-healthcare-q3fy27-2",
+   "company": "Paras Healthcare",
+   "sector": "Hospitals",
+   "text": "Operating margin (excluding other income) holds at 23% or more (H1 FY27: 23.0%, Q2 23.5%) with interest cost lower after the ₹375cr loan repayment (Q2 finance cost ₹33.8cr)",
+   "due": "Q3 FY27",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "paras-healthcare-q4fy27-1",
+   "company": "Paras Healthcare",
+   "sector": "Hospitals",
+   "text": "FY27 revenue of ₹1,900–2,000cr (CRISIL's estimate; FY26 ₹1,606cr, H1 FY27 ₹981cr)",
+   "due": "Q4 FY27",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "paras-healthcare-kanpur-ranchi-beds-m1",
+   "company": "Paras Healthcare",
+   "sector": "Hospitals",
+   "text": "Kanpur's two remaining wings open, taking open beds toward about 1,800",
+   "due": "Q4 FY27",
+   "project": "paras-healthcare-kanpur-ranchi-beds",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "paras-healthcare-gurugram-ii-m1",
+   "company": "Paras Healthcare",
+   "sector": "Hospitals",
+   "text": "Gurugram II (300 beds) commissioned by March 2027",
+   "due": "Q4 FY27",
+   "project": "paras-healthcare-gurugram-ii",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "paras-healthcare-ludhiana-m1",
+   "company": "Paras Healthcare",
+   "sector": "Hospitals",
+   "text": "Ludhiana (500 beds) opens in FY28",
+   "due": "Q4 FY28",
+   "project": "paras-healthcare-ludhiana",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "paras-healthcare-varanasi-m1",
+   "company": "Paras Healthcare",
+   "sector": "Hospitals",
+   "text": "Varanasi lease signed with RLDA and the project cost disclosed",
+   "due": "Q4 FY27",
+   "project": "paras-healthcare-varanasi",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "company": "HD Fire Protect",
+   "sector": "Industrials",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "hd-fire-protect-q3fy27-1",
+   "text": "Operating margin at about 30% or better (Q2 FY27: 29.5%) and gross margin above Q2's 46.4%, as management expects past margins with new price lists",
+   "due": "Q3 FY27"
+  },
+  {
+   "company": "HD Fire Protect",
+   "sector": "Industrials",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "hd-fire-protect-q4fy27-1",
+   "text": "FY27 revenue of about ₹580–590cr (H1 was ₹236cr, so H2 near ₹345–355cr), the path management agreed to on the Q2 FY27 call, at an operating margin near 30%",
+   "due": "Q4 FY27"
+  },
+  {
+   "company": "HD Fire Protect",
+   "sector": "Industrials",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "hd-fire-protect-thane-wagle-m1",
+   "text": "New Thane production facility and warehouse in operation (due end-November 2026)",
+   "due": "Q3 FY27",
+   "project": "hd-fire-protect-thane-wagle"
+  },
+  {
+   "company": "HD Fire Protect",
+   "sector": "Industrials",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "hd-fire-protect-jalgaon-sheds-m1",
+   "text": "Pollution-board consent to operate granted for at least one of the two new Jalgaon sheds (refused October 2026; fresh application filed)",
+   "due": "Q4 FY27",
+   "project": "hd-fire-protect-jalgaon-sheds"
+  },
+  {
+   "company": "HD Fire Protect",
+   "sector": "Industrials",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "hd-fire-protect-saudi-m1",
+   "text": "Leased land secured in Saudi Arabia for the assembly shed, and first trading sales by the Saudi subsidiary reported",
+   "due": "Q4 FY27",
+   "project": "hd-fire-protect-saudi"
+  },
+  {
+   "id": "technocraft-ventures-q3fy27-1",
+   "company": "Technocraft Ventures",
+   "sector": "Utilities",
+   "text": "Q3 FY27 revenue clearly above Q2's ₹100cr as the new jobs move to groundwork after the monsoon (management: execution will 'only pick up' in Q3 and Q4)",
+   "due": "Q3 FY27",
+   "ifMet": "The order book is converting; H2 can carry FY27 growth well above H1's 28%",
+   "ifMissed": "Execution or state approvals are slower than management says; the growth estimate is too high",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "technocraft-ventures-q3fy27-2",
+   "company": "Technocraft Ventures",
+   "sector": "Utilities",
+   "text": "The ₹95cr interest-free mobilisation advance from Bihar received, as promised on the Q2 call, with borrowings not above September's ₹87cr",
+   "due": "Q3 FY27",
+   "ifMet": "The Bihar jobs are funded without new debt",
+   "ifMissed": "Working capital is tighter than management says",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "technocraft-ventures-q4fy27-1",
+   "company": "Technocraft Ventures",
+   "sector": "Utilities",
+   "text": "About ₹300cr of legacy work, including Kota and Bikaner, completed within FY27, as stated on the Q2 call",
+   "due": "Q4 FY27",
+   "ifMet": "Rajasthan concentration falls and retention money is released",
+   "ifMissed": "The Rajasthan delays seen in the prospectus (Bikaner asked for time to September 2028) are continuing",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "technocraft-ventures-q4fy27-2",
+   "company": "Technocraft Ventures",
+   "sector": "Utilities",
+   "text": "FY27 operating cash flow positive and debtor days at or below FY26's 125",
+   "due": "Q4 FY27",
+   "ifMet": "Growth is turning into cash, which five-year conversion of 28% has not shown",
+   "ifMissed": "Profits are being tied up with state clients",
+   "createdOn": "2026-12-23",
+   "status": "pending"
   }
  ]
 }

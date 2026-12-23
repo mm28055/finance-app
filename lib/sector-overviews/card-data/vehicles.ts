@@ -2,6 +2,131 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const vehiclesCharts: Record<string, ProfileCharts> = {
+    "Escorts Kubota": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 70
+                },
+                {
+                    "label": "Staff",
+                    "share": 7
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 23
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Hot-rolled steel price",
+            "periods": [
+                "Q2 FY24",
+                "Q3 FY24",
+                "Q4 FY24",
+                "Q1 FY25",
+                "Q2 FY25",
+                "Q3 FY25",
+                "Q4 FY25",
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q3 FY26",
+                "Q4 FY26",
+                "Q1 FY27",
+                "Q2 FY27"
+            ],
+            "margin": [
+                10.7,
+                11.9,
+                12.4,
+                12.2,
+                10.1,
+                11.3,
+                11.7,
+                12.8,
+                12.9,
+                13.3,
+                12.8,
+                11,
+                8.9
+            ],
+            "index": [
+                100,
+                99,
+                95,
+                95,
+                92,
+                88,
+                88,
+                91,
+                88,
+                86,
+                91,
+                96,
+                null
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                966,
+                770,
+                1130,
+                1164,
+                1496
+            ],
+            "ocf": [
+                32,
+                224,
+                789,
+                1003,
+                1381
+            ],
+            "fcf": [
+                -154,
+                5,
+                506,
+                747,
+                1064
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "19.4x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "11.9x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹8,958cr net cash",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "62%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "13%"
+            }
+        ],
+        "statsAsOf": "23 Dec 2026"
+    },
     "Ather Energy": {
         "costSplit": {
             "year": "FY26",
@@ -1313,6 +1438,12 @@ export const vehiclesCharts: Record<string, ProfileCharts> = {
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 // TIL loses money after interest, so it is flagged loss-making (the dashboard shows a P/E).
 export const vehiclesValuationInputs: Record<string, ValuationInput> = {
+    "Escorts Kubota": {
+        "netDebt": -8958,
+        "ttmEbitda": 1458,
+        "mcapAtWriting": 26279,
+        "peAtWriting": 19.4
+    },
     "Ather Energy": {
         "netDebt": -711,
         "ttmEbitda": -307.0,

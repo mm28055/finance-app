@@ -16988,6 +16988,141 @@
    "status": "building",
    "source": "BSE filings of 18 and 21 Dec 2026",
    "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "pi-industries-udaipur-kilo-lab",
+   "company": "PI Industries",
+   "sector": "Agrochemical & Fertilizers",
+   "name": "Electronic and specialty chemicals kilo lab, Udaipur",
+   "what": "Dedicated kilo lab to develop and supply small batches of high-purity electronic and specialty chemicals, alongside a commercial plant already supplying customers; the business targets about $100m of revenue in 3–4 years",
+   "cost": "not disclosed",
+   "expectedStart": "Q3 FY27",
+   "status": "building",
+   "source": "Q2 FY27 presentation ('commercialization by Q3 FY27') and Q2 FY27 call (5 Nov 2026): 'operational by the end of the year'",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "pi-industries-lodi-kilo-lab",
+   "company": "PI Industries",
+   "sector": "Agrochemical & Fertilizers",
+   "name": "Pharma kilo lab, Lodi (Italy)",
+   "what": "Kilo-scale plant at the Archimica site in Lodi for PI Health Sciences' contract development and manufacturing; the Lodi QC lab is already commissioned and certified",
+   "cost": "not disclosed",
+   "expectedStart": "Q3 FY27",
+   "status": "building",
+   "source": "Q2 FY27 call (5 Nov 2026): 'the kilo lab is completing by the end of the year'",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "escorts-kubota-up-greenfield",
+   "company": "Escorts Kubota",
+   "sector": "Vehicles",
+   "name": "Greenfield plant at YEIDA, Uttar Pradesh",
+   "what": "New plant on about 154 acres for tractors and engines first, then construction equipment, then a spare-parts warehouse, built in phases over 3–4 years",
+   "cost": "about ₹2,000cr (Q2 FY27 call); the FY26 annual report says over ₹2,500cr",
+   "expectedStart": "Construction from FY28; phases over 3–4 years",
+   "adds": "tractor, engine and construction-equipment capacity (size not disclosed)",
+   "status": "planned",
+   "source": "Q2 FY27 call (Nov 2026): ₹400–450cr spent on land, construction next year, ₹2,000cr over a number of years. Q1 FY27 call (Aug 2026) had said ₹450–500cr for land in FY27 and groundbreaking in August 2026. FY26 annual report: land allotted 24 March 2026",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "paras-healthcare-kanpur-ranchi-beds",
+   "company": "Paras Healthcare",
+   "sector": "Hospitals",
+   "name": "Opening the remaining beds at Kanpur and Ranchi",
+   "what": "Two unopened wings at Kanpur (half of its 435 beds still to open) and more beds at Ranchi, inside existing buildings",
+   "expectedStart": "Q4 FY27",
+   "adds": "200–250 open beds, taking open beds from about 1,500 to about 1,800",
+   "status": "ramping",
+   "source": "Q2 FY27 call (6 Nov 2026): Kanpur beds to open by the end of this financial year",
+   "updatedOn": "2026-12-23",
+   "capacityAdd": "+200–250 open beds (about +15–17% on about 1,500 open)"
+  },
+  {
+   "id": "paras-healthcare-gurugram-ii",
+   "company": "Paras Healthcare",
+   "sector": "Hospitals",
+   "name": "Gurugram II, Golf Course Extension (300 beds)",
+   "what": "Second Gurugram hospital to relieve the full flagship, in a building being put up by the landlord; lease of 29 years 11 months from April 2024, ₹3cr deposit paid",
+   "cost": "part of about ₹300cr of fit-out capex for both new hospitals (CRISIL); ₹647cr of future lease payments (undiscounted)",
+   "expectedStart": "Q4 FY27",
+   "adds": "300 beds",
+   "status": "building",
+   "source": "Q2 FY27 call (Nov 2026): 'commissioned by the year end', 300 beds in the next 12–18 months; RHP: launch by FY27; presentation: 2027",
+   "updatedOn": "2026-12-23",
+   "capacityAdd": "+300 beds (+14% on 2,211)"
+  },
+  {
+   "id": "paras-healthcare-ludhiana",
+   "company": "Paras Healthcare",
+   "sector": "Hospitals",
+   "name": "Ludhiana hospital (500 beds)",
+   "what": "First hospital in Punjab, in a landlord-built building on a 30-year lease from November 2024 (₹2.8cr deposit, ₹0.5cr paid)",
+   "cost": "part of about ₹300cr of fit-out capex for both new hospitals (CRISIL); ₹408cr of future lease payments (undiscounted)",
+   "expectedStart": "FY28",
+   "adds": "500 beds",
+   "status": "building",
+   "source": "RHP (Oct 2026): launch in FY28, civil construction by the lessor; Q2 FY27 call: 500 beds 'next year'; presentation: 2028",
+   "updatedOn": "2026-12-23",
+   "capacityAdd": "+500 beds (+20% on 2,511 with Gurugram II)"
+  },
+  {
+   "id": "paras-healthcare-varanasi",
+   "company": "Paras Healthcare",
+   "sector": "Hospitals",
+   "name": "Varanasi hospital (500 beds)",
+   "what": "Super-specialty hospital on about 5.25 acres of railway land leased for 60 years from the Rail Land Development Authority (Letter of Acceptance 11 Dec 2026), built in three phases: 250, then 375, then 500 beds",
+   "cost": "not disclosed",
+   "expectedStart": "2031 (first 250 beds)",
+   "adds": "500 beds in three phases; planned network capacity over 3,500 beds",
+   "status": "planned",
+   "source": "Press release (12 Dec 2026, BSE)",
+   "updatedOn": "2026-12-23",
+   "capacityAdd": "+500 beds (+17% on 3,011)"
+  },
+  {
+   "id": "hd-fire-protect-jalgaon-sheds",
+   "company": "HD Fire Protect",
+   "sector": "Industrials",
+   "name": "Jalgaon expansion (two new sheds)",
+   "what": "Two sheds on about 2.5 acres at plots K-99 and Gat 298/1: one for manufacturing, one for a fire-test laboratory, industrial warehouse and R&D centre",
+   "cost": "not disclosed",
+   "adds": "more manufacturing space, a test lab and warehousing at Jalgaon; no capacity figure given",
+   "status": "on hold",
+   "source": "Q2 FY27 call (Nov 2026); RHP (Oct 2026); MPCB refusal filed 28 Oct 2026",
+   "updatedOn": "2026-12-23",
+   "revisions": [
+    {
+     "on": "2026-10-28",
+     "text": "Maharashtra Pollution Control Board refused consent to operate the two new sheds over procedural gaps (reported: environment-clearance documents not submitted). On the Q2 FY27 call management said a fresh application was filed for one shed and the second was in process, expecting approval in the coming months; existing production is unaffected"
+    }
+   ]
+  },
+  {
+   "id": "hd-fire-protect-thane-wagle",
+   "company": "HD Fire Protect",
+   "sector": "Industrials",
+   "name": "New Thane production facility and warehouse",
+   "what": "Production facility and warehouse at Wagle Estate, Thane (about 0.5 acre); adds capacity for water-spray nozzles and open sprinklers made at Thane",
+   "cost": "not disclosed",
+   "expectedStart": "Q3 FY27",
+   "adds": "more Thane capacity for water-spray nozzles (94% used in FY26) and open sprinklers; no figure given",
+   "status": "building",
+   "source": "Q2 FY27 call (Nov 2026): completion by end-November 2026, operational the next month; RHP (Oct 2026)",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "hd-fire-protect-saudi",
+   "company": "HD Fire Protect",
+   "sector": "Industrials",
+   "name": "Saudi Arabia localisation",
+   "what": "70:30 subsidiary HD Fire Protect Company (Dammam, formed July 2026): Phase 1 stocks and sells Indian-made products; Phase 2 assembles about five critical products in a shed on leased land",
+   "cost": "not disclosed",
+   "adds": "local supply in Saudi Arabia; management gave no revenue target",
+   "status": "planned",
+   "source": "Q2 FY27 call (Nov 2026): land lease could take a few months; RHP (Oct 2026)",
+   "updatedOn": "2026-12-23"
   }
  ]
 }

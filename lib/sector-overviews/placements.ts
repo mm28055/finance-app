@@ -10,7 +10,6 @@ export const PLACEMENTS: Record<string, Record<string, string>> = {
     'Consumer Durables': {
     },
     'Agrochemical & Fertilizers': {
-        'PI Industries': 'Crop-protection makers, registration holders and exporters',
         'Crystal Crop Protection': 'Crop-protection brands for Indian farmers',
     },
     'Logistics': {
@@ -19,17 +18,14 @@ export const PLACEMENTS: Record<string, Record<string, string>> = {
         'SEAMEC': 'Oilfield and exploration services — rigs, compressors and crews',
     },
     'Vehicles': {
-        'Escorts Kubota': 'Farm machinery — tillers and tractors',
         'BEML': 'Construction equipment — cranes and concrete mixers',
     },
     'Hospitals': {
-        'Paras Healthcare': 'Regional chains — a few big hospitals in one region',
     },
     'Finance': {
         'Moneyview': 'Non-bank lenders (NBFCs) — borrowed money, riskier borrowers',
     },
     'Industrials': {
-        'HD Fire Protect': 'Water, naval and cold-chain equipment',
     },
     'Commercial Services': {
         'Elevate Campuses': 'Student housing — campus beds owned or run for colleges',
@@ -42,7 +38,6 @@ export const PLACEMENTS: Record<string, Record<string, string>> = {
     },
     'Utilities': {
         'SFC Environmental Technologies': 'Water technology — design, equipment and chemicals',
-        'Technocraft Ventures': 'Civic contractors and operators — state and city clients',
     },
     'Realty': {
         'Runwal Enterprises': 'Mumbai suburbs and Navi Mumbai, mid-market',

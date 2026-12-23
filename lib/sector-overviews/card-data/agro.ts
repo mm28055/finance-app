@@ -2,6 +2,131 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const agroCharts: Record<string, ProfileCharts> = {
+    "PI Industries": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 42
+                },
+                {
+                    "label": "Staff",
+                    "share": 14
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 44
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Pesticides (technical and formulated) price",
+            "periods": [
+                "Q2 FY24",
+                "Q3 FY24",
+                "Q4 FY24",
+                "Q1 FY25",
+                "Q2 FY25",
+                "Q3 FY25",
+                "Q4 FY25",
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q3 FY26",
+                "Q4 FY26",
+                "Q1 FY27",
+                "Q2 FY27"
+            ],
+            "margin": [
+                26,
+                29.2,
+                25.4,
+                28.2,
+                28.3,
+                26.9,
+                25.5,
+                27.3,
+                28.9,
+                21.9,
+                21.5,
+                21.6,
+                13.7
+            ],
+            "index": [
+                100,
+                99,
+                96,
+                92,
+                94,
+                94,
+                92,
+                90,
+                90,
+                89,
+                88,
+                94,
+                null
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                1146,
+                1544,
+                2030,
+                2206,
+                1732
+            ],
+            "ocf": [
+                529,
+                1501,
+                2036,
+                1413,
+                474
+            ],
+            "fcf": [
+                192,
+                1175,
+                1416,
+                563,
+                -644
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "24.3x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "13.0x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹3,200cr net cash",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "69%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "26%"
+            }
+        ],
+        "statsAsOf": "23 Dec 2026"
+    },
     "Sumitomo Chemical India": {
         "costSplit": {
             "year": "FY26",
@@ -2383,6 +2508,12 @@ export const agroCharts: Record<string, ProfileCharts> = {
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const agroValuationInputs: Record<string, ValuationInput> = {
+    "PI Industries": {
+        "netDebt": -3200,
+        "ttmEbitda": 1239,
+        "mcapAtWriting": 19268,
+        "peAtWriting": 24.3
+    },
     "Sumitomo Chemical India": {
         "netDebt": -1211,
         "ttmEbitda": 685.0,

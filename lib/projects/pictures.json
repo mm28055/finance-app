@@ -49623,6 +49623,368 @@
    "source": "Q2 FY27 call (Nov 2026), Q1 FY27 call (Aug 2026), CARE rating (Jun 2026)",
    "fingerprint": "c40420e8e23de6b6",
    "checkedOn": "2026-12-23"
+  },
+  {
+   "company": "Escorts Kubota",
+   "lines": {
+    "heading": "How full each plant is (Q2 FY27)",
+    "items": [
+     {
+      "name": "Tractors",
+      "size": "1,70,000 a year",
+      "usedPct": 95,
+      "usedLabel": "about 95% used",
+      "tight": true,
+      "tightLabel": "festive stock build-up",
+      "note": "About 90% in H1 FY27; 77% for FY26"
+     },
+     {
+      "name": "Construction equipment",
+      "size": "about 10,000 machines a year (varies by product)",
+      "usedPct": 62,
+      "usedLabel": "about 62% used",
+      "note": "About 54% in H1 FY27; 47% for FY26"
+     }
+    ]
+   },
+   "money": {
+    "heading": "Spending: normal capex about ₹350cr in FY27 and about ₹300cr in FY28, plus the Uttar Pradesh plant, all from cash",
+    "items": [
+     {
+      "name": "Uttar Pradesh greenfield plant",
+      "sub": "154 acres at YEIDA; tractors and engines first, then construction equipment and a spare-parts warehouse. ₹400–450cr already spent on land. The FY26 annual report says over ₹2,500cr",
+      "total": 2000,
+      "right": "about ₹2,000cr over 3–4 years",
+      "status": "planned",
+      "projectId": "escorts-kubota-up-greenfield"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "Mar 2026",
+     "tone": "done",
+     "text": "YEIDA allots about 154 acres (24 March)"
+    },
+    {
+     "when": "Nov 2026",
+     "tone": "done",
+     "text": "Land paid for: ₹400–450cr spent by November 2026",
+     "sub": "Q1 FY27 call had planned ₹450–500cr for land and groundbreaking in August 2026"
+    },
+    {
+     "when": "Q4 FY28",
+     "tone": "later",
+     "milestones": [
+      "escorts-kubota-up-greenfield-m1"
+     ],
+     "sub": "Construction to start next year (FY28), tractor plant first"
+    },
+    {
+     "when": "FY30–FY31",
+     "tone": "later",
+     "text": "All phases complete, about 3–4 years from November 2026 (inferred from the Q2 FY27 call)"
+    }
+   ],
+   "notes": [
+    "No capacity figure has been given for the new plant",
+    "The FY26 annual report puts total capacity spending across tractors, construction equipment and components at about ₹3,000–3,500cr over four to five years"
+   ],
+   "source": "Q2 FY27 call and presentation (Nov 2026), Q1 FY27 call (Aug 2026), FY26 annual report",
+   "fingerprint": "4e28b13c942da9e0",
+   "checkedOn": "2026-12-23"
+  },
+  {
+   "company": "Paras Healthcare",
+   "lines": {
+    "heading": "How full the hospitals are (share of open beds filled, H1 FY27)",
+    "items": [
+     {
+      "name": "All eight hospitals",
+      "size": "about 1,500 beds open of 2,211",
+      "usedPct": 73,
+      "usedLabel": "73% occupied (H1 FY26: 59%; Q2 FY27: 76%)"
+     },
+     {
+      "name": "Mature: Gurugram, Patna, Panchkula, Darbhanga",
+      "size": "1,076 beds",
+      "usedPct": 77,
+      "usedLabel": "76.5% occupied",
+      "note": "Gurugram has little headroom, hence Gurugram II"
+     },
+     {
+      "name": "Emerging: Ranchi, Udaipur",
+      "size": "500 beds",
+      "usedPct": 69,
+      "usedLabel": "68.6% occupied (49.1% a year earlier)"
+     },
+     {
+      "name": "New: Srinagar, Kanpur",
+      "size": "635 beds",
+      "usedPct": 68,
+      "usedLabel": "68.4% occupied (27.8% a year earlier)"
+     },
+     {
+      "name": "Kanpur",
+      "size": "435 beds, about half open",
+      "usedPct": 78,
+      "usedLabel": "78.4% of open beds (22.7% a year earlier)"
+     },
+     {
+      "name": "Srinagar",
+      "size": "200 beds",
+      "usedPct": 60,
+      "usedLabel": "60.4% occupied"
+     }
+    ]
+   },
+   "adds": [
+    {
+     "heading": "What opening the unopened beds at Kanpur and Ranchi adds (Kanpur by March 2027)",
+     "projectId": "paras-healthcare-kanpur-ranchi-beds",
+     "bars": [
+      {
+       "name": "Open beds",
+       "sub": "to about 1,800, within the 2,211 capacity beds",
+       "base": 1500,
+       "add": 300,
+       "baseLabel": "about 1,500 open",
+       "addLabel": "+about 300",
+       "right": "about +20%"
+      }
+     ],
+     "caveat": "Management said 200–250 beds remain to open but also that open beds go from 1,500 'closer to 1,800'; the figures don't quite add up"
+    },
+    {
+     "heading": "What Gurugram II and Ludhiana add (300 beds by end-FY27, 500 beds in FY28)",
+     "projectId": "paras-healthcare-gurugram-ii",
+     "bars": [
+      {
+       "name": "Capacity beds",
+       "sub": "to about 3,011 by 2028",
+       "base": 2211,
+       "add": 800,
+       "baseLabel": "2,211 today",
+       "addLabel": "+800 (Gurugram II 300, Ludhiana 500)",
+       "right": "about +36%"
+      }
+     ],
+     "notes": [
+      "Both buildings are being put up by landlords on 30-year leases: ₹647cr (Gurugram II) and ₹408cr (Ludhiana) of future lease payments, undiscounted (RHP)"
+     ]
+    },
+    {
+     "heading": "What Varanasi adds (three phases; first 250 beds in 2031)",
+     "projectId": "paras-healthcare-varanasi",
+     "bars": [
+      {
+       "name": "Capacity beds",
+       "sub": "to over 3,500 (company)",
+       "base": 3011,
+       "add": 500,
+       "baseLabel": "about 3,011 by 2028",
+       "addLabel": "+500 (250, then 375, then 500)",
+       "right": "about +17%"
+      }
+     ],
+     "notes": [
+      "60-year lease of about 5.25 acres of railway land from the Rail Land Development Authority, Letter of Acceptance dated 11 Dec 2026"
+     ]
+    }
+   ],
+   "money": {
+    "heading": "About ₹300cr of fit-out capex for the two leased hospitals over three years (CRISIL), funded by cash and loans; Varanasi cost not given",
+    "items": [
+     {
+      "name": "Gurugram II and Ludhiana fit-out",
+      "sub": "800 beds in landlord-built buildings; ₹1,055cr of future lease payments on top",
+      "total": 300,
+      "right": "about ₹300cr over three years (CRISIL)",
+      "status": "building",
+      "projectId": "paras-healthcare-ludhiana"
+     },
+     {
+      "name": "Varanasi hospital",
+      "sub": "500 beds on 60-year leased railway land",
+      "right": "cost not disclosed",
+      "status": "planned",
+      "projectId": "paras-healthcare-varanasi"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "Jun 2023 – Apr 2024",
+     "tone": "done",
+     "text": "Srinagar opened (14 months late) and Kanpur started earning (12 months late), both waiting on approvals"
+    },
+    {
+     "when": "Oct 2026",
+     "tone": "done",
+     "text": "Listed on 28 Oct; ₹375cr of the ₹500cr fresh issue used to repay loans"
+    },
+    {
+     "when": "Dec 2026",
+     "tone": "done",
+     "text": "Varanasi Letter of Acceptance from the Rail Land Development Authority (11 Dec)"
+    },
+    {
+     "when": "Q4 FY27",
+     "tone": "next",
+     "milestones": [
+      "paras-healthcare-kanpur-ranchi-beds-m1",
+      "paras-healthcare-gurugram-ii-m1",
+      "paras-healthcare-varanasi-m1"
+     ],
+     "sub": "Nov call: Gurugram II 'by the year end'; Kanpur beds by the end of the financial year"
+    },
+    {
+     "when": "FY28",
+     "tone": "later",
+     "milestones": [
+      "paras-healthcare-ludhiana-m1"
+     ],
+     "sub": "RHP: launch in FY28; presentation: about 3,011 beds by 2028"
+    },
+    {
+     "when": "2031",
+     "tone": "later",
+     "text": "Varanasi first phase (250 beds), then 375 and 500 beds"
+    }
+   ],
+   "notes": [
+    "Land bought next to the Panchkula hospital for a later expansion (board approval July 2024); no size or date given",
+    "H1 FY27 capex ₹90cr across existing units and Gurugram II payments"
+   ],
+   "source": "Q2 FY27 call and presentation (6 Nov 2026), RHP (Oct 2026), CRISIL (19 Oct 2026), press release (12 Dec 2026)",
+   "fingerprint": "d651d1a365b0f449",
+   "checkedOn": "2026-12-23"
+  },
+  {
+   "company": "HD Fire Protect",
+   "lines": {
+    "heading": "How full each line was (FY26, from the prospectus)",
+    "items": [
+     {
+      "name": "Deluge valves, skids and pre-action (Jalgaon)",
+      "size": "16,800 units a year",
+      "usedPct": 81,
+      "usedLabel": "81% used",
+      "note": "Q1 FY27 (annualised): 71%"
+     },
+     {
+      "name": "Foam equipment (Jalgaon)",
+      "size": "48,420 units a year",
+      "usedPct": 63,
+      "usedLabel": "63% used",
+      "note": "85% in FY25; Q1 FY27: 47%"
+     },
+     {
+      "name": "Monitors and monitor nozzles (Jalgaon)",
+      "size": "4,128 a year",
+      "usedPct": 79,
+      "usedLabel": "79% used",
+      "note": "Q1 FY27: 70%"
+     },
+     {
+      "name": "Sprinklers and alarm valves, in-house (Jalgaon)",
+      "size": "59,800 units a year",
+      "usedPct": 70,
+      "usedLabel": "70% used",
+      "note": "Closed-bulb sprinklers and accessories are contract-made and not counted; Q1 FY27: 50%"
+     },
+     {
+      "name": "Custom-engineered systems (Jalgaon)",
+      "size": "240 a year",
+      "usedPct": 71,
+      "usedLabel": "71% used",
+      "note": "Q1 FY27: 25%"
+     },
+     {
+      "name": "Gas suppression (Jalgaon)",
+      "size": "1,550 a year",
+      "usedPct": 0,
+      "usedLabel": "0% used in FY26",
+      "note": "55% in FY25; no gas-suppression sales in FY26"
+     },
+     {
+      "name": "Water-spray nozzles (Thane)",
+      "size": "8,00,000 a year",
+      "usedPct": 94,
+      "usedLabel": "94% used",
+      "tight": true,
+      "tightLabel": "nearly full",
+      "note": "Q1 FY27: 66%; the new Thane facility adds room"
+     }
+    ]
+   },
+   "money": {
+    "heading": "Three projects, none with a disclosed cost; capital work in progress was ₹23cr at September 2026, paid from own cash",
+    "items": [
+     {
+      "name": "Jalgaon expansion (two new sheds)",
+      "sub": "about 2.5 acres: manufacturing, plus fire-test lab, warehouse and R&D; consent to operate refused 28 Oct 2026",
+      "right": "cost not disclosed",
+      "status": "on hold",
+      "projectId": "hd-fire-protect-jalgaon-sheds"
+     },
+     {
+      "name": "New Thane facility and warehouse",
+      "sub": "Wagle Estate, about 0.5 acre; water-spray nozzles and open sprinklers",
+      "right": "cost not disclosed",
+      "status": "building",
+      "projectId": "hd-fire-protect-thane-wagle"
+     },
+     {
+      "name": "Saudi Arabia localisation",
+      "sub": "70:30 subsidiary; trading first, then assembly of about five products on leased land",
+      "right": "cost not disclosed",
+      "status": "planned",
+      "projectId": "hd-fire-protect-saudi"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "Jul 2026",
+     "tone": "done",
+     "text": "Saudi subsidiary HD Fire Protect Company formed in Dammam (70%; Hulul Alduwaliyah 30%)"
+    },
+    {
+     "when": "Oct 2026",
+     "tone": "done",
+     "text": "Pollution board refuses consent to operate the two new Jalgaon sheds; fresh application filed for one, the second in process (Q2 FY27 call)"
+    },
+    {
+     "when": "Q3 FY27",
+     "tone": "next",
+     "milestones": [
+      "hd-fire-protect-thane-wagle-m1"
+     ]
+    },
+    {
+     "when": "Q4 FY27",
+     "tone": "next",
+     "milestones": [
+      "hd-fire-protect-jalgaon-sheds-m1",
+      "hd-fire-protect-saudi-m1"
+     ],
+     "sub": "Management: Saudi land lease could take a few months"
+    },
+    {
+     "when": "Later",
+     "tone": "maybe",
+     "text": "Saudi assembly shed for about five products, mainly assembly rather than full manufacturing; no date or cost given"
+    }
+   ],
+   "notes": [
+    "Q2 FY27 call: Jalgaon runs at 60–70% on mostly one shift (some departments two); management says this covers FY27 targets and a shift can be added",
+    "About 35% of revenue is contract-manufactured product sold under its brand and approvals",
+    "Two plants on 8.5 acres in Maharashtra; existing Jalgaon consent valid to March 2029"
+   ],
+   "source": "Red Herring Prospectus (Oct 2026), Q2 FY27 call and presentation (Nov 2026), MPCB filing (28 Oct 2026), Screener",
+   "fingerprint": "b1883703386869c3",
+   "checkedOn": "2026-12-23"
   }
  ]
 }

@@ -2,6 +2,107 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const utilitiesCharts: Record<string, ProfileCharts> = {
+    "Technocraft Ventures": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 29
+                },
+                {
+                    "label": "Staff",
+                    "share": 3
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 68
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Steel pipes and tubes price",
+            "periods": [
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q4 FY26",
+                "Q1 FY27",
+                "Q2 FY27"
+            ],
+            "margin": [
+                17.6,
+                16.7,
+                25,
+                19.4,
+                18
+            ],
+            "index": [
+                100,
+                100,
+                99,
+                102,
+                null
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                14,
+                22,
+                34,
+                49,
+                71
+            ],
+            "ocf": [
+                -8,
+                10,
+                1,
+                22,
+                29
+            ],
+            "fcf": [
+                null,
+                8.68,
+                -1.48,
+                17.85,
+                27.35
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "42.8x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "26.0x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹45cr",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "28%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "21%"
+            }
+        ],
+        "statsAsOf": "23 Dec 2026"
+    },
     "Va Tech Wabag": {
         "costSplit": {
             "year": "FY26",
@@ -1160,6 +1261,12 @@ export const utilitiesCharts: Record<string, ProfileCharts> = {
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const utilitiesValuationInputs: Record<string, ValuationInput> = {
+    "Technocraft Ventures": {
+        "netDebt": 45,
+        "ttmEbitda": 81,
+        "mcapAtWriting": 2057,
+        "peAtWriting": 42.8
+    },
     "Va Tech Wabag": {
         "netDebt": -903,
         "ttmEbitda": 446.0,

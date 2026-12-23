@@ -40505,6 +40505,349 @@
     "Q1 FY27 and Q2 FY27 results calls (4 Aug and 11 Nov 2026)"
    ],
    "updatedOn": "2026-12-23"
+  },
+  {
+   "company": "PI Industries",
+   "sector": "Agrochemical & Fertilizers",
+   "style": "Promoter-run",
+   "styleNote": "Run by the Singhal family, which founded it in 1946 and holds 46.1%. Mayank Singhal is Vice Chairperson and Managing Director (term to September 2030); his father Salil Singhal is Chairperson Emeritus. The board is chaired by a non-executive, non-independent director, Narayan K. Seshadri, and the CFO and business heads are hired professionals. Joint MD Rajnish Sarna stepped down to a non-executive role in May 2026.",
+   "people": [
+    {
+     "name": "Mayank Singhal",
+     "role": "Vice Chairperson & Managing Director",
+     "since": "MD; re-appointed for five years to 30 September 2030",
+     "family": true,
+     "relation": "Promoter; son of Chairperson Emeritus Salil Singhal",
+     "stake": "20.45% (3,10,28,510 shares, 31 Mar 2026, FY26 annual report); his mother Madhu Singhal holds 9.42%",
+     "bio": "Engineering and management graduate with three decades of leadership at PI. Led the move from crop-protection trading and CSM into R&D, pharma, biologicals and specialty chemicals. Paid ₹26cr in FY26 (salary ₹5.1cr, perquisites ₹5.1cr, commission ₹15cr), 294 times the median employee. Leads every results call."
+    },
+    {
+     "name": "Salil Singhal",
+     "role": "Chairperson Emeritus",
+     "since": "Long-time Chairman; now Chairperson Emeritus",
+     "family": true,
+     "relation": "Father of Mayank Singhal",
+     "bio": "Listed as Chairperson Emeritus in the FY26 annual report, above the board; he is not among the key managerial personnel."
+    },
+    {
+     "name": "Narayan K. Seshadri",
+     "role": "Non-executive Chairperson",
+     "since": "Chairperson of the board",
+     "family": false,
+     "bio": "Chartered accountant who began in consultancy at Arthur Andersen and rose to Managing Partner of KPMG's business advisory practice in India. Non-executive, non-independent."
+    },
+    {
+     "name": "Dr. Atul Kumar Gupta",
+     "role": "Executive Director; CEO, CSM AgChem",
+     "since": "Executive Director from 19 May 2026",
+     "family": false,
+     "bio": "Master's degree and PhD in chemistry; over 25 years at PI, running the custom synthesis and manufacturing business through process development. Gives the order-book figures on calls."
+    },
+    {
+     "name": "Sanjay Agarwal",
+     "role": "Group Chief Financial Officer and Head, Strategy",
+     "since": "26 August 2024",
+     "family": false,
+     "bio": "Chartered accountant with over 30 years in business development, strategy, finance, risk, legal contracting, investor relations and IT. Paid 69 times the median employee in FY26."
+    },
+    {
+     "name": "Jagresh Rana",
+     "role": "Global CEO, PI AgSciences",
+     "since": "Not disclosed",
+     "family": false,
+     "bio": "Runs the global biologicals business (formerly Plant Health Care) building the peptide nematicide in Brazil, Mexico and the US."
+    },
+    {
+     "name": "Rajnish Sarna",
+     "role": "Non-executive, non-independent director (Joint MD until 19 May 2026)",
+     "since": "Joint MD until May 2026",
+     "family": false,
+     "stake": "1,25,512 shares (31 Mar 2026, FY26 annual report)",
+     "bio": "Chartered accountant with a Lausanne IMD general-management programme; earlier at Nestlé and Voltas. Was paid ₹10cr in FY26 as Joint MD."
+    },
+    {
+     "name": "Arvind Singhal",
+     "role": "Non-executive, non-independent director",
+     "since": "Joint MD for 22 years until December 2001",
+     "family": true,
+     "relation": "Singhal family member (relationship not stated in the annual report)",
+     "bio": "Entrepreneur with 40 years in mining and mineral processing, agrochemicals, specialty chemicals and electronic metering."
+    }
+   ],
+   "changes": "Rajnish Sarna resigned as Joint MD on 19 May 2026 and stays as a non-executive director; Dr. Atul Gupta joined the board as Executive Director the same day. V.K. Viswanathan joined as an independent director in May 2025.",
+   "sources": [
+    "FY26 integrated annual report (BSE)",
+    "Q2 FY27 call (5 Nov 2026)",
+    "Q1 FY27 call (12 Aug 2026)",
+    "CRISIL rating rationale (16 Dec 2026)"
+   ],
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "company": "Escorts Kubota",
+   "sector": "Vehicles",
+   "style": "Promoter-owned, professionally run",
+   "styleNote": "Two promoters: Kubota Corporation of Japan owns 54.07% (it bought control in 2022) and the Nanda family about 14% through Har Parshad & Co and other holding companies. Nikhil Nanda, the third generation of the founding family, is Chairman & MD and also holds honorary executive posts at Kubota; Kubota names the Deputy MD and three nominee directors. Day-to-day business is run by professional division heads (tractors, Kubota brand, construction equipment) and a long-serving CFO who is a whole-time director.",
+   "people": [
+    {
+     "name": "Nikhil Nanda",
+     "role": "Chairman & Managing Director",
+     "since": "On the board since 1997; Chairman & MD since 2018",
+     "family": true,
+     "relation": "Promoter family (Nanda family); brother of Nitasha Nanda",
+     "stake": "1.08% directly (FY26 annual report); family companies hold about 13% more",
+     "bio": "Wharton School (BBA, 1995). Led the tie-up that made Kubota a joint promoter; Kubota gave him honorary posts of Senior Managing Executive Officer and General Manager, Value Innovative Farm and Industrial Machinery Strategy and Operations. Named a World Economic Forum Global Leader of Tomorrow (2001). FY26 pay about ₹12.6cr."
+    },
+    {
+     "name": "Akira Kato",
+     "role": "Deputy Managing Director",
+     "since": "4 Aug 2025",
+     "family": false,
+     "bio": "Aged about 52; economics graduate of Osaka University. Joined Kubota Corporation in 1996 and has nearly 30 years there in marketing, sales, finance, HR and business planning, including tractor sales in Thailand and farm machinery in India. Replaced Seiji Fukuoka."
+    },
+    {
+     "name": "Bharat Madan",
+     "role": "Whole-time Director & Chief Financial Officer",
+     "since": "Joined 2005",
+     "family": false,
+     "bio": "Fellow chartered accountant (1988) with over 38 years in finance. Runs finance, legal and secretarial, tax, IT and investor relations, and worked on the Kubota partnership and other restructurings. Earlier 14 years as Financial Controller at Electrolux Kelvinator, then Spectrum Paints. Leads the results calls."
+    },
+    {
+     "name": "Nitasha Nanda",
+     "role": "Whole-time Director",
+     "since": "Whole-time director",
+     "family": true,
+     "relation": "Sister of Nikhil Nanda",
+     "stake": "0.17% (FY26 annual report)",
+     "bio": "Commerce graduate (Honours) of Delhi University; worked at Price Waterhouse, ANZ Grindlays, Hewlett Packard and Escorts Finance. Heads the CSR committee and sits on the board and audit committee of Escorts Kubota Finance."
+    },
+    {
+     "name": "Neeraj Mehra",
+     "role": "Chief Officer, Tractor Business (Farmtrac and Powertrac)",
+     "family": false,
+     "bio": "Runs the two Escorts tractor brands; gives the industry and market-share guidance on the calls."
+    },
+    {
+     "name": "Rajan Chugh",
+     "role": "Chief Officer, Kubota-brand Tractors and Agri Solutions",
+     "family": false,
+     "bio": "Runs the Kubota tractor brand and the harvester, rice-transplanter and implements business, including localising Kubota products."
+    },
+    {
+     "name": "Sanjeev Bajaj",
+     "role": "Chief Officer, Construction Equipment",
+     "family": false,
+     "bio": "Runs the crane, backhoe-loader, excavator and compactor business at Ballabhgarh."
+    }
+   ],
+   "changes": "Akira Kato replaced Seiji Fukuoka as Deputy MD on 4 August 2025. Kubota nominees Hitoshi Sasaki and Satoshi Suzuki joined the board in February 2026, replacing Yasukazu Kamada and Shingo Hanada; Dai Watanabe left in October 2025. The company secretary changed from Arvind Kumar (August 2026 filings) to Vicky Chauhan (November 2026 filings).",
+   "sources": [
+    "FY26 integrated annual report (board profiles, remuneration table, promoter shareholding note)",
+    "Q1 and Q2 FY27 results-call transcripts (Aug and Nov 2026)"
+   ],
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "company": "Paras Healthcare",
+   "sector": "Hospitals",
+   "style": "Promoter-owned, professionally run",
+   "styleNote": "Founded and controlled by Dr Dharminder Kumar Nagar, a doctor-turned-hospital manager who took over the company in 2003–05 and is Managing Director; he held 72.8% before the October 2026 IPO and 63.95% after it. The board is chaired by a non-executive outsider (Saurabh Sood of GATX India), has a nominee of private-equity investor Commelina (Creador), which sold most of its stake in the IPO, and three independent directors. Day-to-day operations and finance are run by hired executives (Group CFO from Dr Lal PathLabs and Max, Group COO from SRL/Agilus). No family members hold executive roles; directors are not related to each other.",
+   "people": [
+    {
+     "name": "Dr Dharminder Kumar Nagar",
+     "role": "Managing Director",
+     "since": "With the company since 2003; re-appointed MD for five years from 1 April 2027",
+     "family": true,
+     "relation": "Promoter",
+     "stake": "72.80% before the IPO (RHP); promoter holding 63.95% after it (Oct 2026 shareholding)",
+     "bio": "Aged 56. MBBS from the University of Mysore, M.Phil in hospital and health systems management from BITS Pilani, and a Harvard Business School course on managing healthcare delivery. Bought into the company in 2003–05 (he is not its original promoter) and built it from one Gurugram hospital in 2006 to eight. Co-chair of FICCI's health services committee; FICCI Healthcare Personality of the Year 2024. Trustee of the Ch. Ved Ram Charitable Trust. Sold ₹300cr of shares in the IPO."
+    },
+    {
+     "name": "Saurabh Sood",
+     "role": "Chairman and Non-executive Director",
+     "family": false,
+     "bio": "Economics graduate from Shri Ram College of Commerce, chartered accountant (1996) and Harvard Business School advanced management programme. President and Managing Director of GATX India since 2011; earlier with Lazard India, GE Capital and PwC."
+    },
+    {
+     "name": "Dr Kapil Garg",
+     "role": "Whole-time Director; Director – Strategy and Business Intelligence",
+     "since": "With the company since 2012",
+     "family": false,
+     "bio": "MBBS from Punjabi University, Patiala, and hospital management diploma from IIHMR Jaipur; over 20 years in healthcare. Earlier with Escorts Hospital, Apollo (Indian Hospitals Corporation), Medsource Healthcare (COO), Fortis Healthworld, Indraprastha Medical Corporation and Columbia Asia."
+    },
+    {
+     "name": "Dilip Bidani",
+     "role": "Group Chief Financial Officer",
+     "since": "Joined January 2023; CFO from 3 March 2023",
+     "family": false,
+     "bio": "B.Com (University of Calcutta), IIM Ahmedabad, chartered accountant; over 38 years in finance. Earlier CFO of Dr Lal PathLabs, MobiKwik, Manpower Services India and Mother Dairy, director-finance at Avon India, and senior director at Max Healthcare. FY26 pay ₹1.07cr."
+    },
+    {
+     "name": "Vineet Aggarwal",
+     "role": "Group Chief Operating Officer",
+     "since": "Joined 27 September 2021",
+     "family": false,
+     "bio": "Computer-science engineer (Maharshi Dayanand University) with 22 years in IT; earlier senior GM-IT at Agilus Diagnostics (SRL), Indus Towers, PwC, Siemens IT and TCS. Runs hospital operations and presented the cohort results on the first call. FY26 pay ₹1.46cr."
+    },
+    {
+     "name": "Kabir Thakur",
+     "role": "Non-executive Director (nominee of Commelina Ltd)",
+     "family": false,
+     "bio": "Commerce and management studies from the University of Mumbai; 19 years in private equity, formerly a director at ChrysCapital; partner at Creador's Indian advisory firms. Commelina, a Creador affiliate, invested ₹260cr in 2017 and sold ₹650cr of shares in the IPO."
+    },
+    {
+     "name": "Dr Sonia Verma",
+     "role": "Group Head – Projects, Central Buying Unit and Services",
+     "since": "With the company since January 2006",
+     "family": false,
+     "bio": "Physiotherapy degree (Manipal) and M.Phil in hospital management (BITS Pilani); 20 years at Paras, running new-hospital projects and central purchasing."
+    },
+    {
+     "name": "Rahul Kumar",
+     "role": "Company Secretary and Compliance Officer",
+     "since": "Joined June 2022",
+     "family": false,
+     "bio": "Commerce and law graduate, company secretary with 19 years in secretarial and legal work at FUJIFILM India, Honda India Power Products, Morepen, Dalmia Cement and road concession companies."
+    }
+   ],
+   "changes": "Balkishan Sharma joined as Chief Human Resources and Business Transformation Officer on 10 February 2026. Independent directors Usha Rajeev (ex-PwC partner), Nakul Anand (ex-ITC) and Upendra Prasad Singh (retired IAS) joined the board in 2024 ahead of the IPO.",
+   "sources": [
+    "Red Herring Prospectus, October 2026 (Our Management, Our Promoter, Capital Structure)",
+    "Q2 FY27 investor presentation (6 Nov 2026)",
+    "Q2 FY27 earnings call (6 Nov 2026)"
+   ],
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "company": "HD Fire Protect",
+   "sector": "Industrials",
+   "style": "Promoter-run",
+   "styleNote": "Founder-led family business: Harish Dharamshi started the partnership in 1990 and is Chairman and MD at 72; his daughter Parika and son-in-law Miheer Ghotikar and fellow promoter Anik Dharamshi are whole-time directors and ran the first results call. The promoter group held 100% before the October 2026 IPO, which was entirely a sale of promoter shares, and 85% after it. The board has eight directors, four of them independent. The CFO, Hitesh Dedhia, ran the firm that was joint statutory auditor until it resigned in March 2025; he became CFO in May 2025.",
+   "people": [
+    {
+     "name": "Harish Narshi Dharamshi",
+     "role": "Chairman and Managing Director",
+     "since": "Founded M/s H.D. Fire Protect Company on 27 April 1990; the company took over the firm on 1 April 2005",
+     "family": true,
+     "relation": "Founder and promoter",
+     "bio": "Mechanical engineer (B.V.B. College of Engineering, Karnatak University); worked five years at Vijay Systems Engineers before founding the business. Member of the UL-260 standards technical committee. Aged 72. Held 56.13% before the IPO and sold shares in it (RHP); paid ₹8.0cr in FY26."
+    },
+    {
+     "name": "Kusum Harish Dharamshi",
+     "role": "Promoter (not on the board)",
+     "since": "Promoter",
+     "family": true,
+     "relation": "Wife of Harish Dharamshi",
+     "bio": "Master's in commerce (Shivaji University); vice principal and director of academics at Kum. U. R. Shah Women's College of Commerce, 1977–2014. Aged 70. Held 17.83% before the IPO and sold shares in it (RHP)."
+    },
+    {
+     "name": "Miheer Sadanand Ghotikar",
+     "role": "Whole-Time Director",
+     "since": "Whole-time director; with the company for over 16 years",
+     "family": true,
+     "relation": "Son-in-law of Harish Dharamshi; husband of Parika Ghotikar",
+     "bio": "Biomedical engineer (University of Mumbai; master's from the University of South Florida); earlier at Pilgrim Software and Baxter Healthcare in the US. Handles international business, product development and strategy; member of UL-162 and UL-2901 committees and an NFPA committee. Answered most questions on the Q2 FY27 call. Aged 44; held 10.49% before the IPO; paid ₹4.0cr in FY26."
+    },
+    {
+     "name": "Parika Miheer Ghotikar",
+     "role": "Whole-Time Director",
+     "since": "Whole-time director; with the company for over 16 years",
+     "family": true,
+     "relation": "Daughter of Harish Dharamshi",
+     "bio": "Mechanical engineer (University of Toledo) with a master's in engineering and management (Case Western Reserve); earlier at Deloitte & Touche Consulting in the US. Handles finance, treasury, administration and HR. Aged 43; held 6.62% before the IPO; paid ₹4.0cr in FY26."
+    },
+    {
+     "name": "Anik Narendra Dharamshi",
+     "role": "Whole-Time Director",
+     "since": "With the company for over 16 years",
+     "family": true,
+     "relation": "Promoter; son of Narendra Dharamshi, a former director (the RHP does not state his relation to Harish Dharamshi)",
+     "bio": "Mechanical engineer (University of Mumbai) with a master's in manufacturing engineering and management from the University of Birmingham. Runs operations, procurement, international supply chain and product strategy. Aged 42; held 4.26% before the IPO; paid ₹4.0cr in FY26."
+    },
+    {
+     "name": "Hitesh Dedhia",
+     "role": "Chief Financial Officer",
+     "since": "CFO since 2 May 2025",
+     "family": false,
+     "bio": "Chartered accountant with 22 years in accounting and audit. His firm, Hitesh Dedhia & Co, was the company's statutory auditor (joint auditor from April 2021) until it resigned on 27 March 2025 on closing its practice; the firm was not peer reviewed. Paid ₹0.8cr in FY26."
+    },
+    {
+     "name": "Sundaram Balasubramanian Iyer",
+     "role": "Company Secretary and Compliance Officer",
+     "since": "After Priyanka Mutha resigned on 6 May 2025",
+     "family": false,
+     "bio": "Member of the ICSI with five years in secretarial work; earlier at TPAC Packaging, Alchemie Finechem and Vyoman Infravest."
+    },
+    {
+     "name": "Sudhir Ekanathrao Patil",
+     "role": "General Manager, Plant Operations",
+     "since": "With the company since 1 December 1997",
+     "family": false,
+     "bio": "29 years in plant operations and management; runs manufacturing."
+    }
+   ],
+   "changes": "Joint statutory auditor Hitesh Dedhia & Co resigned on 27 March 2025, leaving KKC & Associates as sole auditor; Hitesh Dedhia became CFO on 2 May 2025. Company Secretary Priyanka Mutha resigned on 6 May 2025. The board now has four independent directors: Navin Muthu Ram, Sudha Ravi, Nagesh Pinge and Ramesh Chandak. Promoters sold up to 2.63 crore shares in the October 2026 IPO.",
+   "sources": [
+    "Red Herring Prospectus (5 Oct 2026): https://www.hdfire.com/wp-content/uploads/2026/10/RHP-Filing-Version.pdf",
+    "Q2 FY27 investor presentation and call (12 Nov 2026)",
+    "Screener shareholding (Oct 2026)"
+   ],
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "company": "Technocraft Ventures",
+   "sector": "Utilities",
+   "style": "Promoter-run",
+   "styleNote": "A family company run by the Tyagis. Sanjay Tyagi, a former Ghaziabad Development Authority engineer, has been Managing Director since 2007; his wife Rekha Tyagi has been a director since the company was formed in 1998; their son Kartikey Tyagi is Whole-Time Director and also CFO. The family holds most of its stake through the partnership firm Kartikey Constructions (57.10% after the IPO) and Sanjay Tyagi HUF (5.34%); promoters hold 70.01% in all (Sep 2026). The family also lends the company money on demand and earns interest on it. Three of six directors are independent; none is chairman since Sanjay Tyagi's 2025 chairman appointment was reversed as made in error.",
+   "people": [
+    {
+     "name": "Sanjay Tyagi",
+     "role": "Managing Director",
+     "since": "Managing Director since 10 May 2007 (re-appointed for five years from 10 May 2025)",
+     "family": true,
+     "relation": "Promoter; husband of Rekha Tyagi, father of Kartikey Tyagi",
+     "stake": "3.06% directly after the IPO (prospectus); promoters together 70.01%",
+     "bio": "B.Sc (Meerut University) and civil-engineering diploma (Aligarh Muslim University), over 35 years in infrastructure. Engineer at the Ghaziabad Development Authority from 1990 to 2007; UP state chairman of the Builders Association of India (2022–24, 2025–26). Runs procurement, planning, execution and quality. Paid ₹1.2cr in FY26. Named in three criminal cases in Jaunpur over sewer-site safety and road restoration (on bail; pending)."
+    },
+    {
+     "name": "Kartikey Tyagi",
+     "role": "Whole-Time Director and Chief Financial Officer",
+     "since": "Joined January 2021 as Head of Finance; director since 2023; Whole-Time Director from 21 April 2025",
+     "family": true,
+     "relation": "Promoter; son of Sanjay and Rekha Tyagi",
+     "stake": "1.51% after the IPO (prospectus)",
+     "bio": "BA, University of Pennsylvania; second generation, over five years in the business. Handles finance, tenders and operations, and presented the results on the first call (November 2026)."
+    },
+    {
+     "name": "Rekha Tyagi",
+     "role": "Executive Director",
+     "since": "Director since incorporation (21 October 1998)",
+     "family": true,
+     "relation": "Promoter; wife of Sanjay Tyagi, mother of Kartikey Tyagi",
+     "stake": "1.00% after the IPO (prospectus)",
+     "bio": "Over 26 years in administration, human resources and marketing; oversees HR and marketing. Paid ₹30 lakh in FY26; lent the company ₹9.1cr in FY26."
+    },
+    {
+     "name": "Mukesh Kumar Garg",
+     "role": "Independent Director",
+     "since": "Director since 10 June 2025",
+     "family": false,
+     "bio": "Civil engineer (Pantnagar) with an M.Tech in structural engineering from IIT Delhi; retired in 2019 as Chief Administrative Officer (Construction), North Central Railway, after 34 years in Indian Railways."
+    },
+    {
+     "name": "Shefali Kesarwani",
+     "role": "Company Secretary and Compliance Officer",
+     "family": false,
+     "bio": "Signs the company's stock-exchange filings."
+    }
+   ],
+   "changes": "Listed on 14 August 2026; the promoter firm Kartikey Constructions sold 23.76 lakh shares in the IPO. Sanjay Tyagi was appointed Chairman on 29 May 2025 in error and resigned that post on 12 June 2025.",
+   "sources": [
+    "Prospectus dated 12 August 2026 (Our Management, Our Promoters, Capital Structure, Risk Factors, Outstanding Litigations)",
+    "Q2 FY27 results call (19 November 2026)",
+    "Screener shareholding (September 2026)"
+   ],
+   "updatedOn": "2026-12-23"
   }
  ]
 }

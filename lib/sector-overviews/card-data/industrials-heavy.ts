@@ -4,6 +4,101 @@ import { ProfileCharts, ValuationInput } from '../types';
 // Industrials · heavy engineering and infrastructure equipment: copied unchanged from
 // card-data/industrial-manufacturing.ts. Isgec Heavy Engg. and United Heat Transfer have no chart data.
 export const industrialsHeavyCharts: Record<string, ProfileCharts> = {
+    "HD Fire Protect": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 51
+                },
+                {
+                    "label": "Staff",
+                    "share": 9
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 40
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Iron and steel castings price",
+            "periods": [
+                "Q2 FY26",
+                "Q1 FY27",
+                "Q2 FY27"
+            ],
+            "margin": [
+                29.3,
+                27.5,
+                29.9
+            ],
+            "index": [
+                100,
+                103,
+                null
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                65,
+                90,
+                107,
+                138,
+                150
+            ],
+            "ocf": [
+                28,
+                53,
+                64,
+                98,
+                92
+            ],
+            "fcf": [
+                24.8,
+                34.019999999999996,
+                56.76,
+                82.01,
+                87.85
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "44.5x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "34.1x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹19cr net cash",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "61%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "31%"
+            }
+        ],
+        "statsAsOf": "23 Dec 2026"
+    },
     "Jash Engineering": {
         "costSplit": {
             "year": "FY26",
@@ -943,6 +1038,12 @@ export const industrialsHeavyCharts: Record<string, ProfileCharts> = {
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 // Isgec Heavy Engg. and United Heat Transfer are left out: they joined the sector after these inputs were set.
 export const industrialsHeavyValuationInputs: Record<string, ValuationInput> = {
+    "HD Fire Protect": {
+        "netDebt": -19,
+        "ttmEbitda": 150,
+        "mcapAtWriting": 5129,
+        "peAtWriting": 44.5
+    },
     "Jash Engineering": {
         "netDebt": 9,
         "ttmEbitda": 114.0,

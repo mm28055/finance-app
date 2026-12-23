@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:27:26.835Z",
+ "updated": "2026-12-23T03:41:33.612Z",
  "reports": [
   {
    "company": "Aartech Solonics",
@@ -2201,6 +2201,23 @@
     "Management had to tie up cash in nine months of inventory due to expected raw material price spikes of 70% to 80%."
    ],
    "researchedOn": "2026-09-27"
+  },
+  {
+   "company": "Escorts Kubota",
+   "sector": "Vehicles",
+   "year": "FY26",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/aa4acd39-762b-4cf1-9948-7ad5537f6059.pdf",
+   "auditor": "The auditor's report is clean. The only key audit matter highlighted in the report is revenue recognition.",
+   "relatedParties": "In FY26, dealings with joint promoter Kubota totaled ₹930 crore. This included ₹883 crore in purchases, mainly for imported products like harvesters and parts, and a royalty of ₹5.27 crore at 0.5% of turnover. Shareholders were asked to approve up to ₹1,500 crore for FY27. Kubota Corporation owns 54.07% of the company, while the Nanda family holds about 14%.",
+   "contingent": "Contingent liabilities total ₹485.8 crore, comprising ₹83.8 crore in taxes and the remainder in litigation and claims. There is also an indeterminable tax matter regarding the Escorts Heart Institute, which is covered by an escrow. Capital commitments stood at ₹215.5 crore. Additionally, a Polish subsidiary gave a blank promissory note for a ₹46.3 crore bank line.",
+   "outlook": "The annual report outlines plans for a major greenfield expansion on roughly 154 acres allotted in Uttar Pradesh. This project involves a phased investment exceeding ₹2,500 crore for new tractor and engine lines. Total capacity investments are estimated at ₹3,000 to ₹3,500 crore over four to five years.",
+   "other": "Agri Machinery Products generated ₹9,779.6 crore in FY26, making up 85% of operating revenue. Construction Equipment contributed the remaining 15% with ₹1,685.9 crore. The Railway Equipment Division was sold to Sona BLW and closed on 1 June 2025. The captive finance subsidiary, Escorts Kubota Finance, reported a net loss of ₹9.75 crore. The company declared a FY26 dividend of ₹51 per share.",
+   "flags": [
+    "The captive finance subsidiary, Escorts Kubota Finance, reported a net loss of ₹9.75 crore in FY26.",
+    "A Polish subsidiary provided a blank promissory note to secure a ₹46.3 crore bank line.",
+    "The company faces an indeterminable tax matter related to the Escorts Heart Institute, though it is covered by an escrow."
+   ],
+   "researchedOn": "2026-12-23"
   },
   {
    "company": "Ester Industries",
@@ -5012,6 +5029,25 @@
    "researchedOn": "2026-09-27"
   },
   {
+   "company": "PI Industries",
+   "sector": "Agrochemical & Fertilizers",
+   "year": "FY26",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/5ab5760e-385f-4ee8-998d-d3aeafcaf998.pdf",
+   "auditor": "The auditor gave an unmodified opinion with no CARO remarks. The only key audit matter was the impairment of goodwill of ₹308 crore for PI Health Sciences and ₹212 crore for PI Industries Management Consultancies LLC, with no impairment taken. The report noted two subsidiaries audited by others had a combined FY26 loss of ₹162 crore.",
+   "relatedParties": "Related-party dealings included purchases of ₹102 crore and sales of ₹89 crore with the 50% joint venture, PI Kumiai. The Managing Director's pay was ₹26 crore in FY26, which included ₹15 crore in commission, making it 294 times the median employee pay.",
+   "contingent": "Contingent liabilities were small at ₹140 crore. This consisted of disputed claims for income tax (₹95 crore), customs (₹16 crore), sales tax (₹13 crore), excise (₹8 crore), and others (₹8 crore). The company also reported capital commitments of ₹210 crore.",
+   "outlook": "Management noted that current agrochemical capacity is sufficient for the next two to three years. Plans include three multi-product plants under construction at Jambusar and Panoli. An electronic-chemicals kilo lab in Udaipur and a pharma kilo lab in Lodi are due to complete by late 2026, while a Hyderabad discovery centre and Lodi lab are finished.",
+   "other": "Agrochemicals posted revenue of ₹6,417 crore and EBITDA of ₹1,848 crore. The pharma segment recorded revenue of ₹301 crore with a pre-tax loss of ₹204 crore. FY26 profit included a net exceptional gain of ₹103 crore, driven by a ₹126 crore write-back of contingent consideration. Working capital stretched as debtor days nearly doubled to 126.",
+   "flags": [
+    "The pharma segment posted a pre-tax loss of ₹204 crore in FY26 before exceptional items.",
+    "FY26 net profit was flattered by a ₹126 crore exceptional write-back of contingent consideration owed to former business sellers.",
+    "Two subsidiaries audited by other auditors reported a combined FY26 loss of ₹162 crore.",
+    "Receivables doubled in days to 126 during FY26 as the company extended credit support to distributors.",
+    "The Managing Director's pay of ₹26 crore was 294 times the median employee remuneration."
+   ],
+   "researchedOn": "2026-12-23"
+  },
+  {
    "company": "Piramal Pharma",
    "sector": "Pharma CDMO",
    "year": "FY26",
@@ -7816,6 +7852,21 @@
    "company": "Tonbo Imaging",
    "year": "NONE",
    "why": "the abridged prospectus, in place of an annual report (there is none as a listed company)"
+  },
+  {
+   "company": "Paras Healthcare",
+   "year": "NONE",
+   "why": "The IPO prospectus (RHP, Oct 2026) stands in for an annual report"
+  },
+  {
+   "company": "HD Fire Protect",
+   "year": "NONE",
+   "why": "Inputs read: Q2 FY27 call... Red Herring Prospectus... abridged prospectus... MPCB disclosure... Screener"
+  },
+  {
+   "company": "Technocraft Ventures",
+   "year": "NONE",
+   "why": "no FY26 annual report as a listed company; the prospectus dated 12 Aug 2026 stands in for it"
   }
  ]
 }

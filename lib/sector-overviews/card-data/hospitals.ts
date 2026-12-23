@@ -2,6 +2,82 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const hospitalsCharts: Record<string, ProfileCharts> = {
+    "Paras Healthcare": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 27
+                },
+                {
+                    "label": "Staff",
+                    "share": 11
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 62
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                76,
+                71,
+                135,
+                139,
+                316
+            ],
+            "ocf": [
+                83,
+                44,
+                92,
+                86,
+                164
+            ],
+            "fcf": [
+                null,
+                -69,
+                -106,
+                -51,
+                -5
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "136.0x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "34.2x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹1,091cr",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "64%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "20%"
+            }
+        ],
+        "statsAsOf": "23 Dec 2026"
+    },
     "Narayana Hrudayalaya": {
         "costSplit": {
             "year": "FY26",
@@ -1324,6 +1400,12 @@ export const hospitalsCharts: Record<string, ProfileCharts> = {
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const hospitalsValuationInputs: Record<string, ValuationInput> = {
+    "Paras Healthcare": {
+        "netDebt": 1091,
+        "ttmEbitda": 316,
+        "mcapAtWriting": 9722,
+        "peAtWriting": 136
+    },
     "Narayana Hrudayalaya": {
         "netDebt": 3156,
         "ttmEbitda": 1742.0,
