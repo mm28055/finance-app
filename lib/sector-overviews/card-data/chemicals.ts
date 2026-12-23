@@ -2,101 +2,6 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const chemicalsCharts: Record<string, ProfileCharts> = {
-    "BLS Polymers": {
-        "costSplit": {
-            "year": "FY26",
-            "parts": [
-                {
-                    "label": "Materials",
-                    "share": 78
-                },
-                {
-                    "label": "Staff",
-                    "share": 2
-                },
-                {
-                    "label": "Operating profit",
-                    "share": 20
-                }
-            ],
-            "note": "Filed expense split (Screener). Materials include changes in stock."
-        },
-        "marginVsInput": {
-            "input": "Polyethylene (HDPE) price",
-            "periods": [
-                "Q2 FY26",
-                "Q1 FY27",
-                "Q2 FY27"
-            ],
-            "margin": [
-                6.2,
-                14,
-                12.7
-            ],
-            "index": [
-                100,
-                146,
-                null
-            ],
-            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
-        },
-        "profitVsCash": {
-            "years": [
-                "FY22",
-                "FY23",
-                "FY24",
-                "FY25",
-                "FY26"
-            ],
-            "ebitda": [
-                10,
-                16,
-                16,
-                32,
-                42
-            ],
-            "ocf": [
-                -13,
-                -9,
-                3,
-                25,
-                35
-            ],
-            "fcf": [
-                -15.59,
-                -13.04,
-                0.1499999999999999,
-                22.25,
-                30.27
-            ]
-        },
-        "stats": [
-            {
-                "label": "P/E",
-                "value": "59.4x"
-            },
-            {
-                "label": "EV/EBITDA",
-                "value": "47.9x",
-                "note": "Market value plus net debt, ÷ operating profit over the last year."
-            },
-            {
-                "label": "Net debt",
-                "value": "₹51cr",
-                "note": "Borrowings including leases, minus cash, latest year end."
-            },
-            {
-                "label": "Cash conversion, 5 yrs",
-                "value": "35%",
-                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
-            },
-            {
-                "label": "Operating margin FY26",
-                "value": "12%"
-            }
-        ],
-        "statsAsOf": "23 Dec 2026"
-    },
     "Gujarat Fluorochemic": {
         "costSplit": {
             "year": "FY26",
@@ -5813,12 +5718,6 @@ export const chemicalsCharts: Record<string, ProfileCharts> = {
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const chemicalsValuationInputs: Record<string, ValuationInput> = {
-    "BLS Polymers": {
-        "netDebt": 51,
-        "ttmEbitda": 42,
-        "mcapAtWriting": 1960,
-        "peAtWriting": 59.4
-    },
     "Gujarat Fluorochemic": {
         "netDebt": 2094,
         "ttmEbitda": 1372.0,

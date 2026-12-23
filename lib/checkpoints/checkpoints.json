@@ -73901,7 +73901,7 @@
   {
    "id": "bls-polymers-q3fy27-1",
    "company": "BLS Polymers",
-   "sector": "Chemicals",
+   "sector": "Plastics",
    "text": "Quarterly production volumes and capacity use published with the Q3 FY27 results, as the CMD promised on the Q2 call (Q1 FY27: 6,451 t at 73%)",
    "due": "Q3 FY27",
    "ifMet": "The new lines' fill rate can be tracked against the 70–75%-in-12–18-months guidance",
@@ -73912,7 +73912,7 @@
   {
    "id": "bls-polymers-q3fy27-2",
    "company": "BLS Polymers",
-   "sector": "Chemicals",
+   "sector": "Plastics",
    "text": "Inventory back toward normal from about ₹100cr at September, as the CMD expected by December, and borrowings below September's ₹83cr now the IPO cash is in",
    "due": "Q3 FY27",
    "ifMet": "The Q2 stock build was seasonal, as management said",
@@ -73923,7 +73923,7 @@
   {
    "id": "bls-polymers-q4fy27-1",
    "company": "BLS Polymers",
-   "sector": "Chemicals",
+   "sector": "Plastics",
    "text": "FY27 revenue up 30–35% to about ₹455–470cr (FY26: ₹349cr) with the EBITDA margin at 13–13.5%, as guided on the Q2 call; H2 needs about ₹220–240cr after H1's ₹233cr",
    "due": "Q4 FY27",
    "ifMet": "The growth estimate of about 22% a year is on track",
@@ -73934,7 +73934,7 @@
   {
    "id": "bls-polymers-goa-expansion-m1",
    "company": "BLS Polymers",
-   "sector": "Chemicals",
+   "sector": "Plastics",
    "text": "Installed capacity at about 55,000 t by March 2027",
    "due": "Q4 FY27",
    "project": "bls-polymers-goa-expansion",
@@ -73944,7 +73944,7 @@
   {
    "id": "bls-polymers-goa-expansion-m2",
    "company": "BLS Polymers",
-   "sector": "Chemicals",
+   "sector": "Plastics",
    "text": "Full 87,301 t in commercial production by March 2028",
    "due": "Q4 FY28",
    "project": "bls-polymers-goa-expansion",

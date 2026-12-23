@@ -306,6 +306,7 @@ CONFIG = {
     },
     'plastics': {
         'DDev Plastiks': ('DDEVPLSTIK_s', None, None, True),
+        'BLS Polymers': ('BLSPOLY', None, None, False),
         'Garware Hi-Tech': ('GRWRHITECH', None, PETFILM, True),
         'Shaily Engg. Plastic': ('SHAILY', None, PP, False),
         'Finolex Inds': ('FINPIPE', None, PVCPIPE, True),

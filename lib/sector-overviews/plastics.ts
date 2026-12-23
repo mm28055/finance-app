@@ -28,6 +28,7 @@ export const plastics: SectorOverview = {
             'Prince Pipes': 15,
             'Apollo Pipes': null,
             'DDev Plastiks': 11,
+            'BLS Polymers': 22,
         },
     },
     standfirst:
