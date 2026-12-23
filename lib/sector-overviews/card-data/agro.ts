@@ -2,6 +2,101 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const agroCharts: Record<string, ProfileCharts> = {
+    "Crystal Crop Protection": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 62
+                },
+                {
+                    "label": "Staff",
+                    "share": 9
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 29
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Pesticides (technical and formulated) price",
+            "periods": [
+                "Q2 FY26",
+                "Q1 FY27",
+                "Q2 FY27"
+            ],
+            "margin": [
+                11.1,
+                18.8,
+                10.7
+            ],
+            "index": [
+                100,
+                104,
+                null
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                307,
+                190,
+                184,
+                284,
+                404
+            ],
+            "ocf": [
+                171,
+                -16,
+                276,
+                368,
+                244
+            ],
+            "fcf": [
+                -158,
+                -40,
+                147,
+                273,
+                91
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "28.2x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "9.6x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹522cr",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "76%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "13%"
+            }
+        ],
+        "statsAsOf": "23 Dec 2026"
+    },
     "PI Industries": {
         "costSplit": {
             "year": "FY26",
@@ -2508,6 +2603,12 @@ export const agroCharts: Record<string, ProfileCharts> = {
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const agroValuationInputs: Record<string, ValuationInput> = {
+    "Crystal Crop Protection": {
+        "netDebt": 522,
+        "ttmEbitda": 404,
+        "mcapAtWriting": 3368,
+        "peAtWriting": 28.2
+    },
     "PI Industries": {
         "netDebt": -3200,
         "ttmEbitda": 1239,

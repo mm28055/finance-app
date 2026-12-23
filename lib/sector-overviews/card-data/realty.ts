@@ -2,6 +2,82 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const realtyCharts: Record<string, ProfileCharts> = {
+    "Runwal Enterprises": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 67
+                },
+                {
+                    "label": "Staff",
+                    "share": 5
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 28
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                -65,
+                -4,
+                174,
+                138,
+                298
+            ],
+            "ocf": [
+                -40,
+                513,
+                -549,
+                -198,
+                -181
+            ],
+            "fcf": [
+                -67,
+                416,
+                -677,
+                -273,
+                -413
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "36.6x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "38.3x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹2,657cr",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "-84%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "17%"
+            }
+        ],
+        "statsAsOf": "23 Dec 2026"
+    },
     "Brigade Enterprises": {
         "costSplit": {
             "year": "FY26",
@@ -2419,6 +2495,12 @@ export const realtyCharts: Record<string, ProfileCharts> = {
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const realtyValuationInputs: Record<string, ValuationInput> = {
+    "Runwal Enterprises": {
+        "netDebt": 2657,
+        "ttmEbitda": 176.5,
+        "mcapAtWriting": 4109,
+        "peAtWriting": 36.6
+    },
     "Brigade Enterprises": {
         "netDebt": 3659,
         "ttmEbitda": 1464.0,

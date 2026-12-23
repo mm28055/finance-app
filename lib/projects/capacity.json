@@ -5989,6 +5989,49 @@
    "fullUse": "Limited by working capital and bank guarantees rather than plant: guarantees of ₹168cr were issued at March 2026, and the prospectus estimated FY27 working capital at ₹291cr",
    "capexStatus": "No capex plan; capex has been ₹0.5–1.5cr a year. ₹150cr of the August 2026 IPO money goes to FY27 working capital",
    "source": "Q2 FY27 call (19 Nov 2026); prospectus (12 Aug 2026); Screener"
+  },
+  {
+   "company": "Crystal Crop Protection",
+   "sector": "Agrochemical & Fertilizers",
+   "today": "Four formulation units (two in Jammu, one each in Haryana and Gujarat) with 75,962 MT a year; two technical-grade units (Dahej for herbicides, Nagpur for insecticides and fungicides) with 4,717 MT; three seed processing units (Hyderabad 48,214 MT, Bengaluru 1,722 MT); a pilot plant and R&D centre at Sonipat. From 21 Dec 2026 also FMC India's automated formulation plant and R&D farms at Savli, Vadodara (capacity not disclosed)",
+   "utilisation": "Not given on the call. The prospectus table shows most formulation and technical units below full use in FY26 and seed processing well under half used (figures vary by unit and season)",
+   "fullUse": "Not stated; the Jhagadia plant is being built for the growing formulation needs of Crystal, Saffire and FMC",
+   "capexStatus": "Jhagadia (Gujarat) formulation plant under construction on ~31 acres, Phase 1 commissioning Q3 FY28. The presentation puts Phase 1 at ~₹300cr with up to ~₹150cr spent by FY27; on the call the CMD said ~₹200cr for Phase 1 and ₹300–350cr for Phases 1 and 2. FMC India acquisition (₹2,268cr) completed 21 Dec 2026",
+   "source": "Q2 FY27 call (9 Dec 2026), Q2 FY27 presentation, FMC India acquisition presentation (22 Dec 2026), prospectus (Nov 2026)"
+  },
+  {
+   "company": "BEML",
+   "sector": "Vehicles",
+   "today": "Six manufacturing divisions in four complexes: Bengaluru (rail and metro, including the new Aditya high-speed rail plant), Kolar Gold Fields (earth movers, hydraulics), Mysuru (trucks, engines) and Palakkad (defence). Rail coach capacity was about 250 a year; Aditya adds about 100 metro coaches a year, or one high-speed train a month (12 a year)",
+   "utilisation": "Not disclosed as a percentage. The CMD put peak revenue on current plants at about ₹5,000cr (December 2026); trailing revenue is ₹4,889cr",
+   "fullUse": "Near the limit by management's own revenue estimate; new rail capacity at Bhopal (BRAHMA, 300–350 coaches a year) is two to three years away, so returns on the new capex are expected to show from FY28",
+   "capexStatus": "₹673cr spent over FY24–FY26 (₹379cr in FY26); about ₹600cr+ planned for FY27 and ₹1,700–1,800cr over this year and the next two to three years, with peak debt of ₹1,000–1,100cr. Aditya (about ₹250cr) is open; BRAHMA near Bhopal (about ₹900cr, debt-funded) was awaiting the civil contract in August 2026; a mining-equipment plant on about 80 acres at Mungeli, Chhattisgarh, has no capex figure yet",
+   "source": "Investor meet transcript and presentation (4 Dec 2026), Q1 FY27 call (13 Aug 2026), Q4 FY26 call (10 Jun 2026), FY26 annual report, CARE rationale (28 Jul 2026)"
+  },
+  {
+   "company": "Moneyview",
+   "sector": "Finance",
+   "today": "Asset-light digital lender, no plants or branches: the Moneyview app; managed loans ₹23,892cr at Sep 2026, about 75% on about 17 partner lenders' books and 25% (₹6,036cr) in its own NBFC, Whizdm Finance; NBFC capital adequacy 21.7% before ₹250cr of IPO money went in",
+   "capexStatus": "Lender: no plant capex; growth needs capital and partner funding, not capacity. The October 2026 IPO raised ₹750cr of new money (₹250cr put into the NBFC, ₹500cr held at the parent); 5% first-loss guarantees to partners (₹1,061cr at June 2026) also tie up capital",
+   "source": "Q2 FY27 call and presentation (Nov 2026), prospectus (Sep 2026)"
+  },
+  {
+   "company": "SFC Environmental Technologies",
+   "sector": "Utilities",
+   "today": "Asset-light technology supplier: no treatment plants of its own in sewage (740 C-Tech plants, 17,887 MLD, are owned by cities). In-house component plants make decanters (210 m a month), diffusers (10,000 a month), turbo blowers (30 a year), PLCs (5,500 a year) and C-MEM fibres (6,000 a year). It operates 425 TPD of municipal solid-waste plants in Goa (North Goa 250+50 TPD, South Goa 100+25 TPD) and is building 425 TPD of CBG plants for Oil India (Tinsukia 125 TPD, Bhubaneswar 300 TPD) that it will run for 10 years",
+   "utilisation": "Not disclosed for the component plants; the Goa waste plants run continuously (North Goa since 2016)",
+   "fullUse": "Capacity is engineers and the order book rather than plant: ₹1,656cr of orders at September 2026, about two years of FY26 revenue, against management's FY27 revenue of about ₹1,200cr",
+   "capexStatus": "Own capex is small (fixed assets ₹173cr, capital work in progress ₹11cr at September 2026). The big commitment is equity in 50:50 CBG joint ventures with oil companies: projects are 25% equity, so its share is about 12.5% of cost, perhaps ₹625–875cr on a ₹5,000–7,000cr pipeline over FY28–FY30, which management says supply margins will fund",
+   "source": "Q2 FY27 call and presentation (Nov 2026), Red Herring Prospectus (Oct 2026), Screener"
+  },
+  {
+   "company": "Runwal Enterprises",
+   "sector": "Realty",
+   "today": "Landbank of 88.37 msf (March 2026): 12.09 msf completed, 19.88 msf ongoing (28 projects) and 56.41 msf upcoming (33 projects); 74.58 msf residential (affordable Dombivli 30.38, mid-income 40.76 including two Alibaug sites, luxury South Mumbai 3.43) and 13.80 msf non-residential. About two-thirds of the area is in Mumbai and a third near Alibaug. Sold about 2.07 msf (₹2,354cr) in FY26",
+   "utilisation": "H1 FY27 pre-sales 0.77 msf (₹1,093cr, +6.5%); deliveries 1.90 msf in H1 against 0.86 msf a year earlier; 0.38 msf of ready unsold flats, mostly at MyCity, to be sold by end-FY27",
+   "fullUse": "Management says the existing land can support 20–25% a year pre-sales growth for about a decade; launches are limited by approvals and market timing, not land",
+   "capexStatus": "Spending goes into construction and two rent-earning assets (Nexus Runwal Garden City Mall, Dombivli, and Runwal BKC office), both due in about 2.5 years from October 2026. New land mainly by joint development and redevelopment; part of the IPO money is earmarked for future land. About 18 acres in Dombivli to be sold to data-centre operators to cut debt",
+   "source": "Q1 FY27 call (26 Oct 2026); Q2 FY27 call (16 Nov 2026); red herring prospectus (Sep 2026)"
   }
  ]
 }

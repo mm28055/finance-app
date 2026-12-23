@@ -2,6 +2,62 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Built from filed figures (Screener) and company calls. Lenders carry only key numbers and the income split.
 export const financeCharts: Record<string, ProfileCharts> = {
+    "Moneyview": {
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "15.7x"
+            },
+            {
+                "label": "P/B",
+                "value": "2.5x",
+                "note": "On net worth of ₹3,349cr at Sep 2026, after the ₹750cr IPO"
+            },
+            {
+                "label": "Return on equity",
+                "value": "12%",
+                "note": "FY26: net profit ÷ average net worth; 19% before the one-off ₹160cr CEO bonus and ₹47cr cyber-fraud loss; 27.9% annualised in Q2 FY27 (company, on post-IPO equity)"
+            },
+            {
+                "label": "Gross bad loans",
+                "value": "2.42%",
+                "note": "Q2 FY27, company: loans 90–180 days overdue as a share of all managed loans; 2.72% of its own NBFC's loans (over 90 days) at June 2026"
+            },
+            {
+                "label": "Assets ÷ net worth",
+                "value": "3.6x",
+                "note": "Mar 2026"
+            }
+        ],
+        "statsAsOf": "23 Dec 2026",
+        "costSplit": {
+            "year": "FY26",
+            "base": "income",
+            "parts": [
+                {
+                    "label": "Interest paid to depositors and lenders",
+                    "share": 19
+                },
+                {
+                    "label": "Staff, branches, other costs and bad-loan provisions",
+                    "share": 66
+                },
+                {
+                    "label": "One-off CEO bonus and cyber-fraud loss",
+                    "share": 6
+                },
+                {
+                    "label": "Tax",
+                    "share": 2
+                },
+                {
+                    "label": "Net profit",
+                    "share": 7
+                }
+            ],
+            "note": "Filed profit and loss (Screener and prospectus, consolidated), FY26. Income (₹3,404cr) includes fees from loans held by partner lenders. Costs include staff, marketing, collection, bad-loan losses and first-loss guarantee payments to partners."
+        }
+    },
     "HDFC Bank": {
         "stats": [
             {
@@ -471,6 +527,13 @@ export const financeCharts: Record<string, ProfileCharts> = {
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page. Book value is consolidated net worth
 // at March 2026 (OnEMI: after its May 2026 listing, as reported by the company).
 export const financeValuationInputs: Record<string, ValuationInput> = {
+    "Moneyview": {
+        "netDebt": null,
+        "ttmEbitda": null,
+        "mcapAtWriting": 8263,
+        "peAtWriting": 15.7,
+        "bookValue": 3349
+    },
     "Go Digit General Insurance": {
         "netDebt": null,
         "ttmEbitda": null,

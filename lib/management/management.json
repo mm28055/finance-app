@@ -40857,6 +40857,391 @@
     "Screener shareholding (September 2026)"
    ],
    "updatedOn": "2026-12-23"
+  },
+  {
+   "company": "Crystal Crop Protection",
+   "sector": "Agrochemical & Fertilizers",
+   "style": "Promoter-run",
+   "styleNote": "Run by the Aggarwal family, whose promoter group holds 75.85% after the November 2026 IPO. Ankur Aggarwal is Chairman and Managing Director and leads the calls; his father Nand Kishore Aggarwal, who started in the crop-protection trade in the 1980s, is Chairman Emeritus and is paid like an executive. Strategy, manufacturing, finance and the business units are led by hired professionals, several from Bayer and other MNCs.",
+   "people": [
+    {
+     "name": "Ankur Aggarwal",
+     "role": "Chairman & Managing Director",
+     "since": "With the company since 29 August 2011; re-appointed CMD on 2 September 2026",
+     "family": true,
+     "relation": "Promoter; son of Chairman Emeritus Nand Kishore Aggarwal",
+     "stake": "6.78% directly after the IPO (prospectus); he and his family are also beneficiaries of the Ankur Aggarwal KNK Family Trust (29.60%), and his wife Komal Aggarwal, also a promoter, holds 4.54%",
+     "bio": "Business administration diploma (Amity) and MSc in strategic marketing (De Montfort University, UK); Harvard Owner/President Management Program. Over 20 years in crop protection. Led the run of MNC brand buys and the FMC India deal. Paid ₹6.7cr in FY26; sold about 37 lakh shares in the IPO."
+    },
+    {
+     "name": "Nand Kishore Aggarwal",
+     "role": "Chairman Emeritus",
+     "since": "With the company since 29 August 2011",
+     "family": true,
+     "relation": "Promoter; father of Ankur Aggarwal; settlor and trustee of the Ankur Aggarwal KNK Family Trust",
+     "stake": "30.58% after the IPO (prospectus)",
+     "bio": "Science graduate (University of Delhi) with over 30 years in agriculture and crop protection; earlier with Jai Shree Agro Industries (from 1983), Aviral Chemicals and Redson group companies. Former Chairman of CropLife India; Co-Chair of the ASSOCHAM agri council for FY26. Paid ₹6.9cr in FY26 as Chairman Emeritus."
+    },
+    {
+     "name": "Anil Jain",
+     "role": "Executive Director – Strategy and Operations",
+     "since": "16 February 2018",
+     "family": false,
+     "bio": "Agriculture graduate (Haryana Agricultural University) and IIM Ahmedabad agri-management programme; over 42 years in the sector, earlier with CropLife India and Bayer CropScience. Paid ₹1.9cr in FY26."
+    },
+    {
+     "name": "Kavishwar Vitthalrao Kalambe",
+     "role": "Whole-time Director – Technical Manufacturing",
+     "since": "1 April 2025",
+     "family": false,
+     "bio": "Chemical engineer with over 23 years in manufacturing, earlier with Ion Exchange, Gujarat Insecticides, Bayer CropScience, BASF India, Thermax and Aarti Industries. Leads plants, scale-up and the Jhagadia project. Paid ₹1.5cr in FY26."
+    },
+    {
+     "name": "Nitin Agarwal",
+     "role": "Chief Financial Officer",
+     "since": "Joined 7 January 2013; CFO since 8 August 2022",
+     "family": false,
+     "bio": "Chartered accountant (ICAI associate) and commerce graduate; earlier with HT Media and Bharti group companies."
+    },
+    {
+     "name": "Vikram Singh",
+     "role": "Company Secretary & Compliance Officer",
+     "since": "Joined 22 April 2019; Company Secretary since 19 February 2021",
+     "family": false,
+     "bio": "Commerce and law graduate; handles secretarial and regulatory compliance."
+    },
+    {
+     "name": "Anil Nirwal",
+     "role": "Chief Business Officer (Institutional Business) and CEO, Saffire",
+     "since": "Not stated",
+     "family": false,
+     "bio": "Runs institutional (corporate) sales and the Saffire brand business."
+    }
+   ],
+   "changes": "Listed on 26 November 2026. Ankur Aggarwal was re-appointed CMD on 2 September 2026 ahead of the IPO; Kalambe joined the board as Whole-time Director from 1 April 2025. About 300 FMC India staff, including its leadership team, joined on 21 December 2026.",
+   "sources": [
+    "Prospectus (SEBI, November 2026)",
+    "Q2 FY27 investor presentation (BSE)",
+    "Q2 FY27 call (9 Dec 2026)",
+    "FMC India acquisition presentation (22 Dec 2026)"
+   ],
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "company": "BEML",
+   "sector": "Vehicles",
+   "style": "Professional",
+   "styleNote": "A Schedule 'A' public-sector company under the Ministry of Defence, which owns 54.03% through the President of India. The Ministry (through the Appointments Committee of the Cabinet) appoints the CMD, the functional directors and a government nominee director; there is no family promoter. The board has had no independent directors since 16 April 2026, and the exchanges fined the company for board and committee composition for the September 2026 quarter.",
+   "people": [
+    {
+     "name": "Shantanu Roy",
+     "role": "Chairman & Managing Director",
+     "since": "1 Aug 2023 (earlier Director, Mining & Construction)",
+     "family": false,
+     "bio": "Electrical engineer (NIT Raipur) with an MBA in financial management and over 34 years in capital goods, much of it at BHEL, where he worked on the $1.5bn Maitree power plant export order for Bangladesh and hydro projects in Bhutan and Nepal. At BEML he split the three divisions into 14 business units and pushed it into high-speed rail, aerospace and maritime products. Held the Director (Finance) post as additional charge until 9 December 2026. Leads the investor calls."
+    },
+    {
+     "name": "Akhilesh Kumar",
+     "role": "Director (Finance)",
+     "since": "9 Dec 2026",
+     "family": false,
+     "bio": "Cost accountant (FCMA) and IIM Indore alumnus with nearly 30 years in finance at BHEL, latest as head of finance for its international operations and earlier running its corporate receivables group."
+    },
+    {
+     "name": "Rajeev Kumar Gupta",
+     "role": "Director (Rail & Metro Business)",
+     "since": "11 Oct 2024",
+     "family": false,
+     "bio": "Earlier at SAIL and BHEL, with about two decades in international business, where he expanded BHEL's exports to Africa, Europe and South-East Asia. Leads the Vande Bharat sleeper and high-speed train projects; held the Mining & Construction post as additional charge in late 2026."
+    },
+    {
+     "name": "Sundaresan S.",
+     "role": "Director (Mining & Construction Business)",
+     "since": "9 Dec 2026",
+     "family": false,
+     "bio": "Mechanical engineer (NIT Tiruchirappalli, 1997) with an MBA in marketing; joined BEML as an assistant engineer in 1997 and spent 29 years there in mining and rail. Led delivery of the first Vande Bharat sleeper trains and, as head of mining sales, won the first orders for 190- and 150-tonne electric dump trucks and the 550 HP motor grader."
+    },
+    {
+     "name": "Sachin Dighde",
+     "role": "Director (Defence & Aerospace Business)",
+     "since": "18 Sep 2025",
+     "family": false,
+     "bio": "Indian Railways mechanical engineering officer (IRSME 1996) with over 30 years of experience; earlier Director at RDSO, CEO of BCL and Chief Rolling Stock Engineer at the Ministry of Railways."
+    },
+    {
+     "name": "Debi Prasad Satpathy",
+     "role": "Director (Human Resources)",
+     "family": false,
+     "bio": "Rose from executive trainee to HR director; over three decades in central and state government organisations and known as a labour-law expert. Leads hiring for the new projects (about 1,500 people recruited; staff of 5,041 in September 2026)."
+    },
+    {
+     "name": "Dinesh Mahur",
+     "role": "Government Nominee Director",
+     "since": "5 Jun 2026",
+     "family": false,
+     "bio": "Additional Secretary, Department of Defence Production, Ministry of Defence; Indian Telecom Service officer (1992 batch) who served in the Home Ministry, Prasar Bharati and the Ministry of Mines."
+    }
+   ],
+   "changes": "Anil Jerath (Director, Finance) and Sanjay Som (Director, Mining & Construction) spoke on the August 2026 call but had left their posts by December; the CMD held finance as an additional charge (extended for three months from 1 December 2026) until Akhilesh Kumar and Sundaresan S. were appointed on 9 December 2026. Independent directors Bipin Kumar Gupta left on 9 February 2026, and Vikas Kakatkar and Siva Makutam on 16 April 2026. Government nominee Meera Mohanty was replaced by Dinesh Mahur on 5 June 2026. The company secretary changed from Urmi Chaudhury (June 2026 call) to Savitri Yadav (FY26 annual report and filings from November 2026).",
+   "sources": [
+    "FY26 annual report (board profiles, directors' report, corporate governance report)",
+    "BSE/NSE filings of 30 Nov, 4 Dec, 9 Dec and 10 Dec 2026 (fines, finance charge, director appointments)",
+    "Investor meet transcript, 4 Dec 2026; Q1 FY27 and Q4 FY26 call transcripts"
+   ],
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "company": "Moneyview",
+   "sector": "Finance",
+   "style": "Promoter-run",
+   "styleNote": "Founded in 2014 by two IIT Delhi engineering graduates, Puneet Agarwal (MD and CEO) and Sanjay Aggarwal (Executive Director and CTO, also CEO of the NBFC subsidiary), who still run it; Sanjay Aggarwal's wife Sushma Abburi, Chief Product Officer, is also a promoter. Promoters and their group own only about 19% after the October 2026 IPO; venture investors (Accel, Tiger Global's Internet Fund III, Ribbit, Apis) own more, and Accel has a nominee director. Three independent directors joined in August–September 2025 ahead of the listing. In March 2026 the board and shareholders approved a one-time ₹160cr bonus to the CEO.",
+   "people": [
+    {
+     "name": "Puneet Agarwal",
+     "role": "Co-founder, Managing Director and CEO",
+     "since": "2014",
+     "family": true,
+     "relation": "Promoter, co-founder",
+     "stake": "8.66% before the IPO; 6.80% after it (prospectus, at the upper price band)",
+     "bio": "B.Tech in mechanical engineering from IIT Delhi and MS in management from Purdue University. Earlier with Capital One, Google, Bling Nation and McKinsey in the United States; over 23 years in management and fintech. Salary ₹4cr a year (including ₹1cr variable); paid a one-time ₹160cr performance incentive in March 2026. Sold shares in the IPO."
+    },
+    {
+     "name": "Sanjay Aggarwal",
+     "role": "Co-founder, Executive Director and CTO; Whole-time Director and CEO of Whizdm Finance",
+     "since": "2014",
+     "family": true,
+     "relation": "Promoter, co-founder; husband of Sushma Abburi",
+     "stake": "10.33% before the IPO; 8.26% after it (prospectus, at the upper price band)",
+     "bio": "B.Tech in mechanical engineering from IIT Delhi. Earlier with Yahoo Software Development India and Minglebox Communications; over 19 years in fintech and information technology. Salary ₹3cr a year from the NBFC subsidiary."
+    },
+    {
+     "name": "Sushma Abburi",
+     "role": "Chief Product Officer",
+     "since": "2017",
+     "family": true,
+     "relation": "Promoter; wife of Sanjay Aggarwal",
+     "stake": "0.56% before the IPO; 0.49% after it (prospectus)",
+     "bio": "Degree in manufacturing science and engineering from IIT Delhi; studied industrial engineering at Georgia Tech. Earlier with Hindustan Lever, Minglebox and i2 Technologies. Paid ₹1.44cr for FY26."
+    },
+    {
+     "name": "Saurav Goyal",
+     "role": "Chief Financial Officer (company and Whizdm Finance)",
+     "since": "With the company since 2018; CFO and key managerial person from 2 September 2025",
+     "family": false,
+     "bio": "Commerce graduate from Bangalore University and chartered accountant; earlier with S.R. Batliboi and Cloudnine Hospital. About 15 years in finance, audit and investor relations. Paid ₹1.51cr for FY26."
+    },
+    {
+     "name": "Rahul Patidar",
+     "role": "Chief Risk Officer, Whizdm Finance",
+     "since": "2019",
+     "family": false,
+     "bio": "Civil engineering graduate from IIT Roorkee; earlier with Deloitte Consulting and Capital One. Paid ₹1.54cr for FY26."
+    },
+    {
+     "name": "S V Prasanth Naidu",
+     "role": "Chief Marketing Officer",
+     "since": "2022",
+     "family": false,
+     "bio": "Mechanical engineering graduate from VIT and ISB post-graduate programme; earlier with Flipkart, Madura Fashion & Lifestyle (Aditya Birla) and ITC."
+    },
+    {
+     "name": "Ankit Kumar Jain",
+     "role": "Company Secretary and Chief Compliance Officer",
+     "since": "2023",
+     "family": false,
+     "bio": "Commerce and law graduate, associate of the Institute of Company Secretaries of India; earlier with SMFG India Credit, Edelweiss Housing Finance, Hiranandani Financial Services and Religare Housing. Over 17 years in compliance."
+    },
+    {
+     "name": "Subrata Mitra",
+     "role": "Non-executive Director (Accel nominee)",
+     "since": "2015",
+     "family": false,
+     "bio": "B.Tech in computer science from IIT Kanpur, master's from the University of Delaware and PhD from the University of Illinois. Partner at Accel India since 2008."
+    },
+    {
+     "name": "Sameer Kumar Baisiwala",
+     "role": "Independent Director",
+     "since": "2025",
+     "family": false,
+     "bio": "B.Tech in chemical engineering from IIT Delhi and CFA; designated partner at Sakman Capital Advisors, earlier with Morgan Stanley. Over 25 years as a financial analyst."
+    },
+    {
+     "name": "Alpana Parida",
+     "role": "Independent Director",
+     "since": "2025",
+     "family": false,
+     "bio": "Economics graduate from Delhi University and IIM Ahmedabad; independent director of Nestlé India, Hindware and Cosmo First. Earlier with Titan, DMA Branding and Nykaa (FSN E-Commerce)."
+    },
+    {
+     "name": "Anil Berera",
+     "role": "Independent Director",
+     "since": "2025",
+     "family": false,
+     "bio": "Commerce graduate from Delhi University and chartered accountant; director of Whirlpool of India, Vodafone Idea and Cashify. Earlier with TBO Tek, Gillette India, Becton Dickinson and Price Waterhouse; over 40 years in finance."
+    }
+   ],
+   "changes": [
+    "Aug–Sep 2025: three independent directors (Alpana Parida, Sameer Kumar Baisiwala, Anil Berera) appointed and Saurav Goyal named CFO ahead of the IPO.",
+    "Jan 2026: investor nominee directors Hossameldin Aboumoussa and Abhishek Chandra left the board.",
+    "Mar 2026: one-time ₹160cr performance incentive to MD and CEO Puneet Agarwal approved by board and shareholders.",
+    "Oct 2026: listed on NSE and BSE; promoters sold part of their holdings in the offer for sale."
+   ],
+   "sources": [
+    "Prospectus (SEBI, Sep 2026): https://www.sebi.gov.in/filings/public-issues/sep-2026/moneyview-limited-prospectus_104787.html",
+    "Q2 FY27 presentation: https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9e6ecd0b-f804-4dbf-82fa-763021afe950.pdf",
+    "Q2 FY27 call transcript: https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5d6954d9-7e23-4b56-a82d-1204e25bc0a0.pdf",
+    "Screener shareholding (Sep 2026)"
+   ],
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "company": "SFC Environmental Technologies",
+   "sector": "Utilities",
+   "style": "Founder-led",
+   "styleNote": "Founded in 2005 by Sandeep Asolkar, an environmental engineer who is Chairman and MD and leads the business and the calls. Promoters are the Asolkar family (Sandeep, Priya Asolkar, who holds shares jointly with him, and his daughter Prachiti, an executive director) and co-promoter Saketchandrasingh Dhandoriya, also an executive director; together they held about 43% before the October 2026 IPO and 38.4% after it. Several long-serving engineers were early shareholders and sold in the IPO. The board has four independent directors.",
+   "people": [
+    {
+     "name": "Sandeep Sudhakar Asolkar",
+     "role": "Chairman and Managing Director",
+     "since": "Founded the company in 2005",
+     "family": true,
+     "relation": "Founder and promoter",
+     "bio": "Civil engineer (Sardar Patel College of Engineering, University of Bombay); senior management programme at IIM Ahmedabad; 31+ years in environmental engineering, earlier at Ion Exchange (manager, wastewater), Hindustan Dorr-Oliver, Gherzi Eastern and Klean Environmental Consultants. Aged 57. Held 14.45% alone and 19.36% jointly with Priya Asolkar before the IPO (RHP), and sold 9.34 lakh shares in it."
+    },
+    {
+     "name": "Priya Sandeep Asolkar",
+     "role": "Promoter (not on the board)",
+     "since": "Promoter",
+     "family": true,
+     "relation": "Promoter; holds shares jointly with Sandeep Asolkar",
+     "bio": "Civil engineer (Sardar Patel College of Engineering); earlier a design engineer at Development Consultants, Sterling Engineering Consultancy and N. N. Purandare Consultants, and a consultant to the company. Director of Asolkar Tradecraft. Aged 57."
+    },
+    {
+     "name": "Prachiti Sandeep Asolkar",
+     "role": "Executive Director and Chief Risk Officer",
+     "since": "Executive director; earlier Chief Strategy Officer at the company",
+     "family": true,
+     "relation": "Daughter of Sandeep Asolkar",
+     "bio": "Bachelor's in media studies (Symbiosis), MSc in finance and MSc in international business (Hult International Business School). Aged 30; held no shares before the IPO."
+    },
+    {
+     "name": "Saketchandrasingh Pratapsingh Dhandoriya",
+     "role": "Executive Director",
+     "since": "Promoter and executive director",
+     "family": false,
+     "relation": "Co-promoter (not a family member)",
+     "bio": "Diploma in mechanical engineering; 25+ years' experience, earlier at Ion Exchange. Aged 52. Held 9.03% before the IPO and sold 37.36 lakh shares in it."
+    },
+    {
+     "name": "Sarvesh Kumar Garg",
+     "role": "Executive Director",
+     "since": "Executive director",
+     "family": false,
+     "bio": "Environmental engineer (Kolhapur Institute of Technology); 26+ years, earlier at Aquatech Industries (process), Ion Exchange (proposals) and Paryacon Engineers. Sold 35.65 lakh shares in the IPO."
+    },
+    {
+     "name": "Mandar Dinkar Desai",
+     "role": "Chief Executive Officer",
+     "since": "With the company since 15 January 2010",
+     "family": false,
+     "bio": "Civil engineer with bachelor's and master's degrees from the University of Mumbai; oversees all technical and operational functions; earlier general manager at Hindustan Dorr-Oliver for over 13 years. Paid ₹1.4cr in FY26."
+    },
+    {
+     "name": "Amit Anil Sawant",
+     "role": "Chief Financial Officer",
+     "since": "With the company since 11 November 2023",
+     "family": false,
+     "bio": "Fellow chartered accountant; earlier a partner at G B C A & Associates LLP. Director of subsidiaries including Hindustan Waste Treatment. Presented the numbers on the Q2 FY27 call. Paid ₹0.6cr in FY26."
+    },
+    {
+     "name": "Kumaraguru Madurakavi",
+     "role": "Head of Technology",
+     "since": "With the company since September 2004",
+     "family": false,
+     "bio": "Chemical engineer (Anna University; M.Tech, IIT Madras); about 33 years in water and wastewater, earlier at Biotech Consortium India and Ion Exchange. Oversees new technologies and guides sales, proposals and engineering. Sold 21.36 lakh shares in the IPO; paid ₹1.2cr in FY26."
+    },
+    {
+     "name": "Shweta Deshpande",
+     "role": "Company Secretary and Compliance Officer",
+     "since": "With the company since 9 March 2023",
+     "family": false,
+     "bio": "CS, B.Com and LLB; handles legal and compliance."
+    }
+   ],
+   "changes": "Independent directors are Mulesh Savla, Amruta Patankar, Divya Momaya and Neha Gada; Patankar and Momaya joined on 14 August 2026 for one-year terms. The company listed in November 2026 after a ₹150cr fresh issue and a 1.57 crore-share offer for sale by promoters and senior staff.",
+   "sources": [
+    "Red Herring Prospectus (19 Oct 2026): https://sfcenvironment.com/wp-content/uploads/2026/10/SFC-Environmental-Technologies-Ltd_RHP-1.pdf",
+    "Q2 FY27 investor presentation and call (25 Nov 2026)",
+    "Screener shareholding (Nov 2026)"
+   ],
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "company": "Runwal Enterprises",
+   "sector": "Realty",
+   "style": "Promoter-run",
+   "styleNote": "Controlled and run by Subodh Subhash Runwal, Chairman and Managing Director, who held 80.89% before the October 2026 IPO; his parents Subhash and Chanda Runwal held another 14.3% (promoter group 95.16% pre-IPO, 84.61% in October 2026). He has led the group as a separate entity since 2016, apart from the Runwal Realty group run by his elder brother Sandeep Runwal. Day-to-day finance and strategy are presented by non-executive director Pradumna Kanodia and CFO Shashi Bhushan. Three of six directors are independent; no director is related to another. The promoter has given ₹5,490cr of personal guarantees for group borrowing and holds stakes in other construction firms.",
+   "people": [
+    {
+     "name": "Subodh Subhash Runwal",
+     "role": "Chairman and Managing Director",
+     "since": "In real estate since 1995 (Wheelabrator Alloy Castings); leads the group since it became a separate entity in 2016",
+     "family": true,
+     "relation": "Promoter; son of founder Subhash Suganlal Runwal",
+     "stake": "80.89% before the IPO (RHP, September 2026); promoters together 84.61% in October 2026",
+     "bio": "Aged 51; B.Com (R.A. Podar College, Mumbai) and MBA (Northeastern University, Boston); Harvard Business School owner/president management programme. 31 years in real estate; sets long-term direction. Also a shareholder in Runwal Developers, Evie Commercial Plaza, Freeway Contractors and other construction-related companies (RHP)."
+    },
+    {
+     "name": "Pradumna Kanodia",
+     "role": "Non-executive Director (introduced on the calls as executive director)",
+     "since": "Director per RHP (September 2026)",
+     "family": false,
+     "bio": "Aged 62; chartered accountant and company secretary, B.Com (University of Rajasthan). 17 years in corporate management, finance and strategy, earlier with Welspun One Logistics Parks, Sobha Developers and Market City Resources. Speaks for strategy and debt on the results calls."
+    },
+    {
+     "name": "Shashi Bhushan",
+     "role": "Chief Financial Officer",
+     "since": "CFO since 22 March 2025 (with group entities 2015–2019 and 2024–2025)",
+     "family": false,
+     "stake": "0.08% (RHP)",
+     "bio": "B.Tech (mechanical) IIT Delhi and PGDM IIM Ahmedabad; 21 years in corporate finance and fund-raising, earlier at Indian Oil, Accenture, Kotak Mahindra Capital and Waaree ESS. Paid ₹1.46cr in FY26."
+    },
+    {
+     "name": "Saurabh Shankar Natu",
+     "role": "Chief Executive Officer – township and premium projects",
+     "since": "In the group since April 2023; CEO – projects from 1 August 2026",
+     "family": false,
+     "bio": "Sales and marketing background (Camlin, Parle Agro, Dabur, Puranik Builders); 14 years' experience. Paid ₹2.14cr in FY26."
+    },
+    {
+     "name": "Rakesh Dogra",
+     "role": "President – projects",
+     "since": "In the group since June 2021; President – projects of the company from 1 August 2026",
+     "family": false,
+     "bio": "Construction-technology diploma, IIM Calcutta senior management programme; 34 years in construction planning and project management, earlier with Kalpataru, Keystone Realtors and Kanakia. Paid ₹2.30cr in FY26."
+    },
+    {
+     "name": "Sidharth Runwal",
+     "role": "Promoter group member employed by the group",
+     "family": true,
+     "relation": "Member of the promoter group (RHP)",
+     "bio": "Paid ₹2.40cr in FY26 (RHP related-party table)."
+    },
+    {
+     "name": "Abhishek Kumar Jain",
+     "role": "Company Secretary and Compliance Officer",
+     "since": "Company Secretary from 21 April 2024; Compliance Officer from 2 September 2024",
+     "family": false,
+     "bio": "B.Sc and LL.B (University of Mumbai); 14 years in secretarial, legal and compliance work, earlier with Aamby Valley City and Sahara Hospitality."
+    }
+   ],
+   "changes": "Listed on 5 October 2026 after cutting the IPO from ₹1,000cr to ₹500cr (all new shares; the promoter sold none). Senior managers moved from subsidiaries to the company on 1 August 2026.",
+   "sources": [
+    "Red herring prospectus, September 2026 (Our Management, Capital Structure, Risk Factors)",
+    "Q1 FY27 and Q2 FY27 results calls (26 October and 16 November 2026)",
+    "Screener shareholding (October 2026)"
+   ],
+   "updatedOn": "2026-12-23"
   }
  ]
 }

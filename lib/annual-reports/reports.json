@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:41:33.612Z",
+ "updated": "2026-12-23T03:47:38.461Z",
  "reports": [
   {
    "company": "Aartech Solonics",
@@ -1041,6 +1041,22 @@
     "Governance saw some churn with the company secretary resigning in June 2026 and a merger scheme being withdrawn and refiled."
    ],
    "researchedOn": "2026-09-27"
+  },
+  {
+   "company": "BEML",
+   "sector": "Vehicles",
+   "year": "FY26",
+   "auditor": "The auditor identified three key audit matters related to fixed-price contracts: onerous-contract provisions charged at ₹232.6 crore in FY26 (with ₹250.2 crore held at year-end), liquidated damages expensed at ₹67.9 crore, and contingent liquidated damages of ₹22.4 crore. Additionally, the auditor included an emphasis of matter regarding the MAMC consortium outlay and a ₹6.2 crore advance to MAMC Industries.",
+   "relatedParties": "BEML transacts with a related party, BEML Land Assets Ltd, which is its demerged surplus-land company. BEML leases about 300 acres at Mysuru and 36 acres at Bengaluru from them on 99-year terms, which are reviewed every five years. In FY26, the lease rent paid was ₹0.98 crore, and BEML gave an inter-corporate loan of ₹11.9 crore to this company.",
+   "contingent": "The company reported contingent liabilities including disputed statutory demands of ₹224.6 crore and other claims of ₹242.1 crore, which grew from ₹138.1 crore previously. There is also a contingent liability of ₹22.4 crore for liquidated damages. Additionally, capital commitments not yet provided for increased to ₹164.6 crore from ₹89.0 crore.",
+   "outlook": "The report highlights the ₹900 crore debt-financed BRAHMA greenfield rail complex near Bhopal, expected to build 300 to 350 coaches a year once completed. It also mentions a planned mining and construction equipment plant on 80 acres at Mungeli in Chhattisgarh, though the capex is yet to be finalized. Additionally, BEML was named the nominated production agency for the Self-Propelled Mine Burier.",
+   "other": "BEML is exempt from segment reporting because it is a defence company. During the year, the company spent ₹213 crore on revenue research and development, and ₹38 crore on capital research and development. The report also notes that a 2016 in-principle government approval to sell a 26% stake with management control has seen no progress.",
+   "flags": [
+    "The auditor flagged fixed-price contract losses as key audit matters, citing ₹232.6 crore in onerous-contract provisions and ₹67.9 crore in expensed liquidated damages.",
+    "The auditor drew attention via an emphasis of matter to the MAMC consortium outlay and a ₹6.2 crore advance to MAMC Industries.",
+    "Contingent liabilities for other claims increased to ₹242.1 crore, alongside ₹224.6 crore in disputed statutory demands."
+   ],
+   "researchedOn": "2026-12-23"
   },
   {
    "company": "Beta Drugs",
@@ -7867,6 +7883,26 @@
    "company": "Technocraft Ventures",
    "year": "NONE",
    "why": "no FY26 annual report as a listed company; the prospectus dated 12 Aug 2026 stands in for it"
+  },
+  {
+   "company": "Crystal Crop Protection",
+   "year": "NONE",
+   "why": "No listed-company FY26 annual report exists; the prospectus (Nov 2026) stands in for it."
+  },
+  {
+   "company": "Moneyview",
+   "year": "NONE",
+   "why": "The prospectus (Sep 2026) stands in for an annual report"
+  },
+  {
+   "company": "SFC Environmental Technologies",
+   "year": "NONE",
+   "why": "The list of inputs read contains no annual report, only a Red Herring Prospectus and other sources."
+  },
+  {
+   "company": "Runwal Enterprises",
+   "year": "NONE",
+   "why": "No annual report as a listed company; the red herring prospectus (RHP, Sep 2026) stands in for it."
   }
  ]
 }

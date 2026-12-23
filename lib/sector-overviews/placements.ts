@@ -10,7 +10,6 @@ export const PLACEMENTS: Record<string, Record<string, string>> = {
     'Consumer Durables': {
     },
     'Agrochemical & Fertilizers': {
-        'Crystal Crop Protection': 'Crop-protection brands for Indian farmers',
     },
     'Logistics': {
     },
@@ -18,12 +17,10 @@ export const PLACEMENTS: Record<string, Record<string, string>> = {
         'SEAMEC': 'Oilfield and exploration services — rigs, compressors and crews',
     },
     'Vehicles': {
-        'BEML': 'Construction equipment — cranes and concrete mixers',
     },
     'Hospitals': {
     },
     'Finance': {
-        'Moneyview': 'Non-bank lenders (NBFCs) — borrowed money, riskier borrowers',
     },
     'Industrials': {
     },
@@ -37,10 +34,8 @@ export const PLACEMENTS: Record<string, Record<string, string>> = {
         'SS Retail': 'Electronics and cars',
     },
     'Utilities': {
-        'SFC Environmental Technologies': 'Water technology — design, equipment and chemicals',
     },
     'Realty': {
-        'Runwal Enterprises': 'Mumbai suburbs and Navi Mumbai, mid-market',
     },
     'Cables': {
         'Orient Cables': 'Optical fibre, fibre cable and telecom networks — sold to telcos, data centres and governments',

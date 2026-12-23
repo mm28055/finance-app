@@ -2,6 +2,104 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const utilitiesCharts: Record<string, ProfileCharts> = {
+    "SFC Environmental Technologies": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 41
+                },
+                {
+                    "label": "Staff",
+                    "share": 10
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 49
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Steel pipes and tubes price",
+            "periods": [
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q1 FY27",
+                "Q2 FY27"
+            ],
+            "margin": [
+                7.4,
+                5.4,
+                7.4,
+                6.2
+            ],
+            "index": [
+                100,
+                100,
+                102,
+                null
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                107,
+                125,
+                194,
+                208,
+                236
+            ],
+            "ocf": [
+                -4,
+                32,
+                -3,
+                66,
+                -26
+            ],
+            "fcf": [
+                -6.98,
+                20.82,
+                -30.61,
+                35.05,
+                -42.28
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "29.4x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "153.8x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹66cr",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "7%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "29%"
+            }
+        ],
+        "statsAsOf": "23 Dec 2026"
+    },
     "Technocraft Ventures": {
         "costSplit": {
             "year": "FY26",
@@ -1261,6 +1359,12 @@ export const utilitiesCharts: Record<string, ProfileCharts> = {
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const utilitiesValuationInputs: Record<string, ValuationInput> = {
+    "SFC Environmental Technologies": {
+        "netDebt": 66,
+        "ttmEbitda": 30.1,
+        "mcapAtWriting": 4568,
+        "peAtWriting": 29.4
+    },
     "Technocraft Ventures": {
         "netDebt": 45,
         "ttmEbitda": 81,

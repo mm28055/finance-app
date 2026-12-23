@@ -50007,6 +50007,331 @@
    "source": "Red Herring Prospectus (Oct 2026), Q2 FY27 call and presentation (Nov 2026), MPCB filing (28 Oct 2026), Screener",
    "fingerprint": "b1883703386869c3",
    "checkedOn": "2026-12-23"
+  },
+  {
+   "company": "Crystal Crop Protection",
+   "money": {
+    "heading": "Spending: the FMC India purchase and the Jhagadia plant, mostly with new debt",
+    "items": [
+     {
+      "name": "FMC India acquisition",
+      "sub": "₹2,002cr paid on completion (about ₹1,495cr term loans, ₹507cr internal accruals); ₹266cr due within 6–12 months",
+      "total": 2268,
+      "spent": 2002,
+      "right": "₹2,002cr of ₹2,268cr paid",
+      "status": "started",
+      "projectId": "crystal-crop-protection-fmc-india"
+     },
+     {
+      "name": "Jhagadia formulation plant, Phase 1",
+      "sub": "Presentation: ~₹300cr, up to ~₹150cr by FY27. Call: ~₹200cr for Phase 1, ₹300–350cr for Phases 1 and 2",
+      "total": 300,
+      "right": "about ₹300cr (figures differ)",
+      "status": "building",
+      "projectId": "crystal-crop-protection-jhagadia"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "May 2026",
+     "tone": "done",
+     "text": "FMC India deal signed (7 May)"
+    },
+    {
+     "when": "Sep 2026",
+     "tone": "done",
+     "text": "Competition Commission approval for FMC India"
+    },
+    {
+     "when": "Nov 2026",
+     "tone": "done",
+     "text": "IPO and listing (26 Nov); about ₹270cr of proceeds to repay debt"
+    },
+    {
+     "when": "Dec 2026",
+     "tone": "done",
+     "text": "FMC India acquisition completed (21 Dec)"
+    },
+    {
+     "when": "Q4 FY27",
+     "tone": "next",
+     "text": "FMC India starts contributing; deferred ₹266cr due within 6–12 months of completion"
+    },
+    {
+     "when": "Q3 FY28",
+     "tone": "later",
+     "milestones": [
+      "crystal-crop-protection-jhagadia-m1"
+     ],
+     "sub": "Jhagadia Phase 1 commissioning"
+    },
+    {
+     "when": "FY28",
+     "tone": "later",
+     "text": "First full year of FMC India; management targets double today's market share (below 4%) by end-FY28"
+    }
+   ],
+   "notes": [
+    "Today's capacity: formulation 75,962 MT, technical-grade 4,717 MT, seed processing 49,936 MT a year; FMC's Savli plant capacity not disclosed",
+    "No capacity figure has been given for the Jhagadia plant"
+   ],
+   "source": "Q2 FY27 call and presentation (Dec 2026), FMC India acquisition presentation (22 Dec 2026), CRISIL (3 Dec 2026), prospectus (Nov 2026)",
+   "fingerprint": "c29c51d4bed93b84",
+   "checkedOn": "2026-12-23"
+  },
+  {
+   "company": "BEML",
+   "adds": [
+    {
+     "heading": "Rail coach capacity, coaches a year",
+     "bars": [
+      {
+       "name": "Aditya, Bengaluru",
+       "sub": "Open; about 100 metro coaches a year, or 50–70 high-speed coaches",
+       "base": 250,
+       "add": 100,
+       "baseLabel": "about 250",
+       "addLabel": "+about 100",
+       "right": "+40%"
+      },
+      {
+       "name": "BRAHMA, near Bhopal",
+       "sub": "Planned; 300–350 coaches a year when complete",
+       "base": 350,
+       "add": 300,
+       "baseLabel": "about 350",
+       "addLabel": "+300–350",
+       "right": "+86–100%"
+      }
+     ],
+     "caveat": "Management's own figures; it has not given a combined total. In August 2026 an analyst's 350–400-coach target was confirmed without Bhopal, so the totals here are my sums. The BRAHMA bar uses the low end (300)",
+     "projectId": "beml-brahma-bhopal"
+    }
+   ],
+   "money": {
+    "heading": "Spending: ₹1,700–1,800cr over this year and the next two to three years, peak debt ₹1,000–1,100cr",
+    "items": [
+     {
+      "name": "Aditya high-speed rail complex",
+      "sub": "11 acres in Bengaluru; open",
+      "total": 250,
+      "spent": 250,
+      "right": "about ₹250cr, spent",
+      "status": "ramping",
+      "projectId": "beml-aditya-hsr"
+     },
+     {
+      "name": "BRAHMA rail complex, near Bhopal",
+      "sub": "148 acres; mostly debt-funded; construction not started in August 2026",
+      "total": 900,
+      "right": "about ₹900cr, mostly in FY28–FY29",
+      "status": "planned",
+      "projectId": "beml-brahma-bhopal"
+     },
+     {
+      "name": "Mungeli mining-equipment plant",
+      "sub": "About 80 acres in Chhattisgarh",
+      "right": "capex not yet set",
+      "status": "planned",
+      "projectId": "beml-mungeli-hemm"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "Jun 2026",
+     "tone": "done",
+     "text": "Aditya high-speed rail plant open in Bengaluru (about ₹250cr)"
+    },
+    {
+     "when": "Aug 2026",
+     "tone": "done",
+     "text": "BRAHMA foundation laid and boundary wall built; civil tender out",
+     "sub": "Construction not yet started; debt being arranged"
+    },
+    {
+     "when": "Q4 FY27",
+     "tone": "next",
+     "milestones": [
+      "beml-aditya-hsr-m1",
+      "beml-brahma-bhopal-m1",
+      "beml-mungeli-hemm-m1"
+     ],
+     "sub": "High-speed prototype due by February 2027"
+    },
+    {
+     "when": "FY28",
+     "tone": "later",
+     "text": "First 3–4 of the 16 high-speed trains delivered; most in FY29, some in FY30"
+    },
+    {
+     "when": "FY29–FY30",
+     "tone": "later",
+     "text": "BRAHMA producing; full 300–350 coaches a year about 2.5–3 years after August 2026"
+    }
+   ],
+   "notes": [
+    "Utilisation is not disclosed as a percentage; the CMD puts peak revenue on current plants at about ₹5,000cr against trailing revenue of ₹4,889cr",
+    "A Bilaspur spares hub-and-spoke warehouse is also being rolled out for mining customers"
+   ],
+   "source": "Investor meet transcript and presentation (4 Dec 2026), Q1 FY27 call (13 Aug 2026), Q4 FY26 call (10 Jun 2026), FY26 annual report, CARE rationale (28 Jul 2026)",
+   "fingerprint": "7fc306aa7e722aec",
+   "checkedOn": "2026-12-23"
+  },
+  {
+   "company": "SFC Environmental Technologies",
+   "adds": [
+    {
+     "heading": "Waste-to-biogas capacity it runs, once the Oil India plants start (March 2027)",
+     "projectId": "sfc-environmental-technologies-oil-india-cbg",
+     "bars": [
+      {
+       "name": "Municipal waste it processes",
+       "sub": "Goa today; Tinsukia 125 TPD and Bhubaneswar 300 TPD added",
+       "base": 425,
+       "add": 425,
+       "baseLabel": "425 TPD in Goa",
+       "addLabel": "+425 TPD",
+       "right": "850 TPD, about +100%"
+      }
+     ],
+     "notes": [
+      "Orders of about ₹500cr including 10 years of O&M; about ₹150cr left to bill from 1 October 2026; O&M about ₹20cr a year from FY28",
+      "North Goa concession ended August 2026 and was extended to 20 August 2027 or until a new operator takes over; the Goa corporation owes about ₹60cr"
+     ]
+    }
+   ],
+   "money": {
+    "heading": "Joint-venture plants are funded 25% equity, 75% debt; SFC's half of the equity is about 12.5% of project cost (perhaps ₹625–875cr on the ₹5,000–7,000cr pipeline), to come from its own supply margins",
+    "items": [
+     {
+      "name": "Oil India CBG plants",
+      "sub": "client-owned; SFC builds and runs them",
+      "right": "orders of about ₹500cr incl. 10 years of O&M",
+      "status": "building",
+      "projectId": "sfc-environmental-technologies-oil-india-cbg"
+     },
+     {
+      "name": "Deonar 1,000 TPD (MGL joint venture)",
+      "sub": "cost to be set in a DPR priced for a 15% IRR",
+      "right": "cost not disclosed",
+      "status": "planned",
+      "projectId": "sfc-environmental-technologies-deonar-cbg"
+     },
+     {
+      "name": "Haryana and Delhi plants (Oil India joint venture)",
+      "sub": "about 6,000 TPD; about ₹1,000cr a year of gas and power sales once running",
+      "right": "outlay more than ₹5,000cr (Oil India's figure)",
+      "status": "planned",
+      "projectId": "sfc-environmental-technologies-hind-oil-biofuels"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "Oct 2026",
+     "tone": "done",
+     "text": "Hind Oil Biofuels joint venture with Oil India formed (13 Oct); IPO raises ₹150cr of new money"
+    },
+    {
+     "when": "Q3 FY27",
+     "tone": "next",
+     "text": "Deonar land handover expected within about 15 days of the 25 Nov call; GAIL, ONGC and IGL joint ventures hoped for by year end"
+    },
+    {
+     "when": "Q4 FY27",
+     "tone": "next",
+     "milestones": [
+      "sfc-environmental-technologies-oil-india-cbg-m1",
+      "sfc-environmental-technologies-deonar-cbg-m1"
+     ]
+    },
+    {
+     "when": "FY28",
+     "tone": "later",
+     "milestones": [
+      "sfc-environmental-technologies-hind-oil-biofuels-m1"
+     ],
+     "text": "Oil India plants' O&M revenue starts; Deonar and Haryana/Delhi execution counted in FY28 turnover"
+    },
+    {
+     "when": "FY28–FY30",
+     "tone": "maybe",
+     "text": "About ₹7,000cr of CBG plants with oil companies, plus a ₹100cr Pune job where it is lowest bidder; none yet a firm order"
+    }
+   ],
+   "notes": [
+    "Sewage plants (740 C-Tech installations, 17,887 MLD) belong to cities; SFC supplies design and equipment only",
+    "Component plants: decanters 210 m a month, diffusers 10,000 a month, turbo blowers 30 a year, PLCs 5,500 a year, C-MEM fibres 6,000 a year; use not disclosed",
+    "Own capex small: fixed assets ₹173cr, capital work in progress ₹11cr at September 2026",
+    "Order book ₹1,656cr at September 2026, about two years of FY26 revenue"
+   ],
+   "source": "Q2 FY27 call and presentation (Nov 2026), Red Herring Prospectus (Oct 2026), Screener",
+   "fingerprint": "d8f6d7a75ff813cf",
+   "checkedOn": "2026-12-23"
+  },
+  {
+   "company": "Runwal Enterprises",
+   "money": {
+    "heading": "Rent-earning projects (costs not disclosed)",
+    "items": [
+     {
+      "name": "Nexus Runwal Garden City Mall, Dombivli",
+      "sub": "About 0.75 msf leasable (Q2 call: about 0.8 msf), with Nexus Select Trust; ₹106cr of construction finance drawn by September 2026; rent upwards of ₹100cr in the first stabilised year (management)",
+      "right": "cost not disclosed",
+      "status": "building",
+      "projectId": "runwal-enterprises-garden-city-mall"
+     },
+     {
+      "name": "Runwal BKC office",
+      "sub": "About 0.31 msf leasable, with a Japanese investor; no debt yet; rent expected 'above market', no figure; end-use customer still being chosen",
+      "right": "cost not disclosed",
+      "status": "building",
+      "projectId": "runwal-enterprises-bkc-office"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "FY26",
+     "tone": "done",
+     "text": "Pre-sales ₹2,354cr on 2.07 msf; launches 2.06 msf; deliveries 1.17 msf"
+    },
+    {
+     "when": "H1 FY27",
+     "tone": "done",
+     "text": "Pre-sales ₹1,093cr (+6.5%); deliveries 1.90 msf; Chembur (Runwal Woods) and Kanjurmarg Phase 3 already launched"
+    },
+    {
+     "when": "Q3 FY27",
+     "tone": "done",
+     "text": "IPO money received in early October: ₹325cr of loans repaid"
+    },
+    {
+     "when": "Q4 FY27",
+     "tone": "next",
+     "text": "7 Mahalaxmi Tower 3 launch likely; Mumbai mid-income tower's occupation certificate; ready Dombivli stock (0.38 msf) to be sold out",
+     "sub": "18-acre Dombivli land sale to data-centre operators being run by JLL (11–12 bidders)"
+    },
+    {
+     "when": "FY29",
+     "tone": "later",
+     "milestones": [
+      "runwal-enterprises-garden-city-mall-m1",
+      "runwal-enterprises-bkc-office-m1"
+     ]
+    }
+   ],
+   "notes": [
+    "Landbank 88.37 msf (March 2026): 12.09 msf completed, 19.88 msf ongoing (28 projects), 56.41 msf upcoming (33 projects); 74.58 msf residential and 13.80 msf non-residential",
+    "Residential: affordable Dombivli 30.38 msf, mid-income 40.76 msf (including two Alibaug sites), luxury South Mumbai 3.43 msf; about a third of all area is near Alibaug",
+    "Management says the existing land supports 20–25% a year pre-sales growth for about a decade; new land mainly through joint development and redevelopment",
+    "Rent income today is minor (small schools)"
+   ],
+   "source": "Q1 FY27 call (26 Oct 2026); Q2 FY27 call (16 Nov 2026); red herring prospectus (Sep 2026)",
+   "fingerprint": "961844ab0835c043",
+   "checkedOn": "2026-12-23"
   }
  ]
 }

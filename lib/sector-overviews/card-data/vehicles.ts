@@ -2,6 +2,131 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const vehiclesCharts: Record<string, ProfileCharts> = {
+    "BEML": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 52
+                },
+                {
+                    "label": "Staff",
+                    "share": 19
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 29
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Hot-rolled steel price",
+            "periods": [
+                "Q2 FY24",
+                "Q3 FY24",
+                "Q4 FY24",
+                "Q1 FY25",
+                "Q2 FY25",
+                "Q3 FY25",
+                "Q4 FY25",
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q3 FY26",
+                "Q4 FY26",
+                "Q1 FY27",
+                "Q2 FY27"
+            ],
+            "margin": [
+                6.4,
+                5.3,
+                24.4,
+                -7.9,
+                8.5,
+                6.8,
+                25.5,
+                -7.7,
+                8.7,
+                0.4,
+                15.2,
+                0.2,
+                6.6
+            ],
+            "index": [
+                100,
+                99,
+                95,
+                95,
+                92,
+                88,
+                88,
+                91,
+                88,
+                86,
+                91,
+                96,
+                null
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                325,
+                369,
+                445,
+                506,
+                299
+            ],
+            "ocf": [
+                51,
+                560,
+                458,
+                99,
+                118
+            ],
+            "fcf": [
+                12,
+                517,
+                357,
+                -94,
+                -263
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "125.0x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "57.8x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹272cr",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "66%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "7%"
+            }
+        ],
+        "statsAsOf": "23 Dec 2026"
+    },
     "Escorts Kubota": {
         "costSplit": {
             "year": "FY26",
@@ -1438,6 +1563,12 @@ export const vehiclesCharts: Record<string, ProfileCharts> = {
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 // TIL loses money after interest, so it is flagged loss-making (the dashboard shows a P/E).
 export const vehiclesValuationInputs: Record<string, ValuationInput> = {
+    "BEML": {
+        "netDebt": 272,
+        "ttmEbitda": 357,
+        "mcapAtWriting": 20347,
+        "peAtWriting": 125
+    },
     "Escorts Kubota": {
         "netDebt": -8958,
         "ttmEbitda": 1458,

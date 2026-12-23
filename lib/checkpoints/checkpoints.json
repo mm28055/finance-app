@@ -44204,6 +44204,275 @@
    "createdOn": "2026-12-23",
    "status": "pending",
    "project": "shyam-metalics-erw-pipes-crm"
+  },
+  {
+   "company": "Crystal Crop Protection",
+   "sector": "Agrochemical & Fertilizers",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "crystal-crop-protection-q3fy27-1",
+   "text": "Gross margin pressure in Q3 FY27 stays small, as guided ('some pressure … not significant'); H1 FY27 gross margin was 36.9% and Q2 35.3%",
+   "due": "Q3 FY27"
+  },
+  {
+   "company": "Crystal Crop Protection",
+   "sector": "Agrochemical & Fertilizers",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "crystal-crop-protection-q3fy27-2",
+   "text": "Company discloses FMC India's revenue and profit and the consolidated net debt after the deal (about ₹1,495cr of new term loans plus ₹266cr deferred payment)",
+   "due": "Q3 FY27"
+  },
+  {
+   "company": "Crystal Crop Protection",
+   "sector": "Agrochemical & Fertilizers",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "crystal-crop-protection-q4fy27-1",
+   "text": "FY27 revenue and EBITDA grow high-single to low-double digits, as guided (FY26 consolidated revenue ₹3,152cr; H1 FY27 revenue +10%, EBITDA +16%)",
+   "due": "Q4 FY27"
+  },
+  {
+   "company": "Crystal Crop Protection",
+   "sector": "Agrochemical & Fertilizers",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "crystal-crop-protection-q4fy27-2",
+   "text": "FY27 operating cash flow about equal to EBITDA (guided about 1.0x; at least 0.75x) and working capital within 120–130 days (127 days at Sep 2026)",
+   "due": "Q4 FY27"
+  },
+  {
+   "company": "Crystal Crop Protection",
+   "sector": "Agrochemical & Fertilizers",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "crystal-crop-protection-jhagadia-m1",
+   "text": "Jhagadia formulation plant Phase 1 commissioned",
+   "due": "Q3 FY28",
+   "project": "crystal-crop-protection-jhagadia"
+  },
+  {
+   "company": "BEML",
+   "sector": "Vehicles",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "beml-q3fy27-1",
+   "text": "Order book above ₹22,000cr held or raised by December 2026, with the large export mining order the CMD expected in Q3 FY27 won",
+   "due": "Q3 FY27"
+  },
+  {
+   "company": "BEML",
+   "sector": "Vehicles",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "beml-q4fy27-1",
+   "text": "FY27 EBITDA margin back to about 12% (the FY25 level the CMD now targets; H1 FY27 was 4.4%) with no new contract-loss provisions",
+   "due": "Q4 FY27"
+  },
+  {
+   "company": "BEML",
+   "sector": "Vehicles",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "beml-q4fy27-2",
+   "text": "FY27 order inflow at least about ₹17,700cr (₹8,800cr by December plus 80% of the remaining ₹11,000–11,200cr the CMD hopes for), and the expected large defence order received in Q4",
+   "due": "Q4 FY27"
+  },
+  {
+   "company": "BEML",
+   "sector": "Vehicles",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "beml-q4fy27-3",
+   "text": "FY27 revenue up in the high 20s per cent (about ₹5,500cr or more; FY26 ₹4,351cr), as guided in August 2026",
+   "due": "Q4 FY27"
+  },
+  {
+   "company": "BEML",
+   "sector": "Vehicles",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "beml-aditya-hsr-m1",
+   "text": "First 280 km/h high-speed prototype train dispatched from the Aditya plant by February 2027",
+   "due": "Q4 FY27",
+   "project": "beml-aditya-hsr"
+  },
+  {
+   "company": "BEML",
+   "sector": "Vehicles",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "beml-brahma-bhopal-m1",
+   "text": "Civil construction under way at the BRAHMA plant near Bhopal, with debt finance tied up",
+   "due": "Q4 FY27",
+   "project": "beml-brahma-bhopal"
+  },
+  {
+   "company": "BEML",
+   "sector": "Vehicles",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "beml-mungeli-hemm-m1",
+   "text": "Capex and timeline stated for the Mungeli mining-equipment plant",
+   "due": "Q4 FY27",
+   "project": "beml-mungeli-hemm"
+  },
+  {
+   "id": "moneyview-q3fy27-1",
+   "company": "Moneyview",
+   "sector": "Finance",
+   "text": "Credit cost (loan losses plus first-loss payouts) below 5% of average managed loans, as guided (4.94% in Q2 FY27)",
+   "due": "Q3 FY27",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "moneyview-q3fy27-2",
+   "company": "Moneyview",
+   "sector": "Finance",
+   "text": "Bad loans (90–180 days unpaid) at or below 2.42% of managed loans, and collection efficiency near 98.6%",
+   "due": "Q3 FY27",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "moneyview-q4fy27-1",
+   "company": "Moneyview",
+   "sector": "Finance",
+   "text": "FY27 profit above ₹800cr and income growth of at least about 40%, as guided (H1 profit ₹375cr)",
+   "due": "Q4 FY27",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "moneyview-q4fy27-2",
+   "company": "Moneyview",
+   "sector": "Finance",
+   "text": "Credit-rating upgrade for Whizdm Finance above A- after the IPO, and borrowing cost below 14.1%",
+   "due": "Q4 FY27",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "company": "SFC Environmental Technologies",
+   "sector": "Utilities",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "sfc-environmental-technologies-q3fy27-1",
+   "text": "Order book above ₹1,656cr at December 2026, with the ₹500cr of wastewater jobs where its contractor is lowest bidder formally booked, as management expects by year end",
+   "due": "Q3 FY27"
+  },
+  {
+   "company": "SFC Environmental Technologies",
+   "sector": "Utilities",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "sfc-environmental-technologies-q4fy27-1",
+   "text": "FY27 revenue of about ₹1,200cr (recycling about ₹300cr, solid waste ₹250–260cr) and profit at least 25% above FY26's ₹160cr, as agreed on the Q2 FY27 call",
+   "due": "Q4 FY27"
+  },
+  {
+   "company": "SFC Environmental Technologies",
+   "sector": "Utilities",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "sfc-environmental-technologies-q4fy27-2",
+   "text": "Operating cash flow positive for FY27 (FY26: −₹26cr) and receivable days below FY26's 276 on Screener",
+   "due": "Q4 FY27"
+  },
+  {
+   "company": "SFC Environmental Technologies",
+   "sector": "Utilities",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "sfc-environmental-technologies-oil-india-cbg-m1",
+   "text": "Tinsukia and Bhubaneswar CBG plants commissioned in March 2027",
+   "due": "Q4 FY27",
+   "project": "sfc-environmental-technologies-oil-india-cbg"
+  },
+  {
+   "company": "SFC Environmental Technologies",
+   "sector": "Utilities",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "sfc-environmental-technologies-deonar-cbg-m1",
+   "text": "Deonar land handed over and the DPR approved by the MGL joint venture's board, so the order can be booked",
+   "due": "Q4 FY27",
+   "project": "sfc-environmental-technologies-deonar-cbg"
+  },
+  {
+   "company": "SFC Environmental Technologies",
+   "sector": "Utilities",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "sfc-environmental-technologies-hind-oil-biofuels-m1",
+   "text": "First Haryana or Delhi plant DPR approved by the Oil India joint venture, with execution starting in FY28",
+   "due": "FY28",
+   "project": "sfc-environmental-technologies-hind-oil-biofuels"
+  },
+  {
+   "id": "runwal-enterprises-q3fy27-1",
+   "company": "Runwal Enterprises",
+   "sector": "Realty",
+   "text": "Q3 FY27 interest cost below Q2's ₹23cr and net debt below September's ₹2,365cr, as the October IPO repayment (₹325cr) and the promised ₹50–60cr a year interest saving show up",
+   "due": "Q3 FY27",
+   "ifMet": "Deleveraging is real, not just the debenture conversion",
+   "ifMissed": "Debt is being rebuilt for construction or land",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "runwal-enterprises-q4fy27-1",
+   "company": "Runwal Enterprises",
+   "sector": "Realty",
+   "text": "FY27 pre-sales of at least ₹2,500cr (guided ₹2,500–3,000cr on the Q2 call), which needs about ₹1,400cr in H2 after ₹1,093cr in H1",
+   "due": "Q4 FY27",
+   "ifMet": "The 20% a year plan has substance",
+   "ifMissed": "Growth is nearer H1's 6.5%; my 15% estimate is too high",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "runwal-enterprises-q4fy27-2",
+   "company": "Runwal Enterprises",
+   "sector": "Realty",
+   "text": "FY27 revenue about 10% above FY26's ₹1,799cr (about ₹1,980cr) with margins back to FY26 levels, after the Mumbai mid-income tower's occupation certificate in H2",
+   "due": "Q4 FY27",
+   "ifMet": "Reported profit recovers from Q2's ₹6cr",
+   "ifMissed": "Handovers slipped; profit stays low",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "runwal-enterprises-q4fy27-3",
+   "company": "Runwal Enterprises",
+   "sector": "Realty",
+   "text": "The 18-acre Dombivli land sale to a data-centre operator agreed, and 7 Mahalaxmi Tower 3 launched, both by March 2027",
+   "due": "Q4 FY27",
+   "ifMet": "Debt falls further and luxury sales get a lift",
+   "ifMissed": "Both were promised 'soon'; slippage weakens the deleveraging story",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "runwal-enterprises-garden-city-mall-m1",
+   "company": "Runwal Enterprises",
+   "sector": "Realty",
+   "text": "Nexus Runwal Garden City Mall completed and rent starting, about two and a half years from October 2026",
+   "due": "FY29",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "project": "runwal-enterprises-garden-city-mall"
+  },
+  {
+   "id": "runwal-enterprises-bkc-office-m1",
+   "company": "Runwal Enterprises",
+   "sector": "Realty",
+   "text": "Runwal BKC office completed and leased, about two and a half years from October 2026",
+   "due": "FY29",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "project": "runwal-enterprises-bkc-office"
   }
  ]
 }
