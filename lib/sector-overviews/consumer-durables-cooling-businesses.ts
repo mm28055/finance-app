@@ -162,7 +162,7 @@ const profiles: BusinessProfile[] = [
         competitors: [{ name: 'LG and Samsung', note: 'Korean giants that lead washing machines, refrigerators and microwaves in India, at far larger scale.' }, { name: 'Bosch, Whirlpool and Haier', note: 'Rivals in front- and top-load washers and dishwashers.' }, { name: 'Voltas, Blue Star and dozens of AC brands', note: 'IFB is a small AC player in a crowded market.' }],
         position: "**No.2 in front-load washing machines (about 23%)**, a small player in top-loaders (about 9%) and ACs (3–3.5%), and a leading Indian maker of fine-blanked auto parts.",
         money: "Screener shows **₹279cr of net cash**: borrowings of ₹156cr at March 2026 against ₹313cr of investments. Capex is about ₹110cr in FY27; the ₹400cr stamping plan waits for orders. No dividend has been paid in five years. CRISIL raised its ₹500cr debentures from AA-/Positive to AA/Stable on 23 Oct 2026. Related-party dealings are large: ₹235.7cr bought from associate IFB Refrigeration, ₹145.3cr of services from promoter company IFB Appliances and ₹61.8cr advanced to the associate. Promoters hold **74.96%**, unchanged.",
-        watch: ["Margin above 7% for two quarters.", "Purchases from and advances to the associate.", "A first dividend in five years."],
+        watch: ["Margin above 7% for two quarters (5.3% in Q2 FY27).", "Purchases from and advances to the associate.", "A first dividend in five years."],
         charts: consumerDurablesCharts['IFB Industries'],
     },
     {
