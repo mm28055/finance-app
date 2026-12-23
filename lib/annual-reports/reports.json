@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:54:21.625Z",
+ "updated": "2026-12-23T09:58:04.241Z",
  "reports": [
   {
    "company": "Aartech Solonics",
@@ -5949,6 +5949,25 @@
    "researchedOn": "2026-09-27"
   },
   {
+   "company": "SEAMEC",
+   "sector": "Oil",
+   "year": "FY26",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c2fa2299-5c9d-46c1-9965-55f60270aff1.pdf",
+   "auditor": "The auditor gave an unmodified opinion. Key audit matters included vessel useful lives, dry-dock costs, and credit-loss provisions. Other auditors reviewed nine subsidiaries holding ₹498 crore in assets. The auditor noted that a ₹3.9 crore loan to Seamec Nirman Infra is overdue and fully provided for. Additionally, loans of ₹161.8 crore to a subsidiary were converted into 6% preference shares during the year.",
+   "relatedParties": "The parent company, HAL Offshore, acts as both a customer and supplier. SEAMEC earned ₹132 crore in income from HAL, and total transactions reached ₹177 crore in FY26. Shareholders raised the annual charter cap with HAL to $65 million (about 65% of FY26 turnover) until 2030. The vessels Agastya and Anant were purchased from HAL and chartered back through them.",
+   "contingent": "Standalone contingent liabilities at March 2026 include a ₹10 crore FERA penalty case backed by a bank guarantee, ₹8.7 crore for service tax on free fuel, and a ₹12.5 crore GST notice for foreign repair services. There is also an old, unquantified customs case that was remanded, which originally carried a ₹119.7 crore demand.",
+   "outlook": "The annual report notes a new two-year operation and maintenance contract won in March 2026 to run ONGC's diving support vessels, Samudra Sevak and Samudra Prabha. The company also holds ₹361 crore in assets through Seamec UK Investments, which management stated it plans to partly liquidate to bring money back to India.",
+   "other": "The domestic segment generated ₹745 crore in revenue with a ₹226 crore profit. The overseas segment brought in ₹157 crore, returning to an ₹8 crore profit after a loss the prior year. Customer concentration is high, with four clients providing 73% of standalone revenue. Standalone receivables stand at ₹309 crore after a ₹146.5 crore allowance, mainly for old dues from Swiber Offshore. Taxes are low at 6% under the tonnage-tax scheme.",
+   "flags": [
+    "The parent company HAL Offshore is heavily involved as both a buyer and supplier, with annual related-party charter limits raised to $65 million.",
+    "Customer concentration is very high, with just four clients accounting for 73% of standalone revenue.",
+    "A ₹3.9 crore loan to subsidiary Seamec Nirman Infra is overdue and had to be fully provided for.",
+    "Top management has seen recent turnover, with the CEO leaving in August 2025 and the CFO replaced.",
+    "The secretarial audit flagged minor disclosure delays regarding a related-party charter filing."
+   ],
+   "researchedOn": "2026-12-23"
+  },
+  {
    "company": "Sedemac Mechatronics",
    "sector": "Auto Related",
    "year": "FY26",
@@ -7933,6 +7952,11 @@
    "company": "BLS Polymers",
    "year": "NONE",
    "why": "no FY26 annual report"
+  },
+  {
+   "company": "Hero Motors",
+   "year": "NONE",
+   "why": "No FY26 annual report has been published as a listed company."
   }
  ]
 }

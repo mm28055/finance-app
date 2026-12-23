@@ -2,6 +2,78 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const oilCharts: Record<string, ProfileCharts> = {
+    "SEAMEC": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Staff",
+                    "share": 14
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 86
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                130,
+                127,
+                243,
+                214,
+                400
+            ],
+            "ocf": [
+                94,
+                53,
+                150,
+                299,
+                321
+            ],
+            "fcf": [
+                -111,
+                -239,
+                -172,
+                245,
+                -58
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "12.0x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "8.0x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹165cr",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "82%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "42%"
+            }
+        ],
+        "statsAsOf": "23 Dec 2026"
+    },
     "Aegis Vopak Terminals": {
         "costSplit": {
             "year": "FY26",
@@ -1481,6 +1553,12 @@ export const oilCharts: Record<string, ProfileCharts> = {
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const oilValuationInputs: Record<string, ValuationInput> = {
+    "SEAMEC": {
+        "netDebt": 165,
+        "ttmEbitda": 457,
+        "mcapAtWriting": 3502,
+        "peAtWriting": 12
+    },
     "Aegis Vopak Terminals": {
         "netDebt": 3424,
         "ttmEbitda": 675.0,

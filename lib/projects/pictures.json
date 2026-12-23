@@ -51156,6 +51156,176 @@
    "source": "Red herring prospectus (October 2026, capacity certified by an independent engineer); Q2 FY27 call (19 Nov 2026) and presentation",
    "fingerprint": "bb09ac9a53344c12",
    "checkedOn": "2026-12-23"
+  },
+  {
+   "company": "SEAMEC",
+   "adds": [
+    {
+     "heading": "What Seamec Anant added (on hire from 21 October 2026)",
+     "projectId": "seamec-anant",
+     "bars": [
+      {
+       "name": "Diving support vessels",
+       "sub": "Owned DSVs; three of them were built in 1982–84",
+       "base": 6,
+       "add": 1,
+       "baseLabel": "6 before October 2026",
+       "addLabel": "+1 Seamec Anant ($70m, from the parent HAL Offshore)",
+       "right": "about +17%"
+      }
+     ],
+     "caveat": "Anant works on a charter of about 1,225 days worth about $55m excluding GST, through HAL for ONGC; management puts its open-market value at $80–90m and its payback at 5–6 years"
+    }
+   ],
+   "money": {
+    "heading": "Money",
+    "items": [
+     {
+      "name": "Seamec Anant diving support vessel",
+      "sub": "About half from cash and half from a ₹350cr loan; no dry-dock due",
+      "right": "$70m",
+      "status": "started",
+      "projectId": "seamec-anant"
+     },
+     {
+      "name": "Fleet expansion programme",
+      "sub": "Second-hand diving vessels if accretive, otherwise a newbuild ($110–150m each); 60–70% debt",
+      "right": "$200–250m over 2–2.5 years (about $150m in 12–18 months)",
+      "status": "planned",
+      "projectId": "seamec-fleet-expansion"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "Aug 2025",
+     "tone": "done",
+     "text": "Agastya (built 2010) taken over from the parent; its charter started in January 2026"
+    },
+    {
+     "when": "Mar 2026",
+     "tone": "done",
+     "text": "Two-year contract to run ONGC's Samudra Sevak and Samudra Prabha"
+    },
+    {
+     "when": "Oct 2026",
+     "tone": "done",
+     "text": "Anant taken over at Kakinada (14 Oct) and on hire (21 Oct); gross debt about ₹450–470cr after a ₹350cr loan"
+    },
+    {
+     "when": "Nov–Dec 2026",
+     "tone": "done",
+     "text": "Season starts: Seamec II with G R Infra (about $100,000 a day, to May 2027), Princess on L&T's PRP-X job, Seamec III with L&T from 7 December"
+    },
+    {
+     "when": "Q4 FY27",
+     "tone": "next",
+     "milestones": [
+      "seamec-anant-m1"
+     ],
+     "sub": "Seamec Diamond's charter ends in March 2027; management expects a higher rate"
+    },
+    {
+     "when": "FY28",
+     "tone": "later",
+     "text": "Swordfish dry-dock (the only one due); Sevak, Prabha and Swordfish contracts come up for renewal"
+    },
+    {
+     "when": "Q1 FY29",
+     "tone": "later",
+     "milestones": [
+      "seamec-fleet-expansion-m1"
+     ]
+    }
+   ],
+   "notes": [
+    "Fleet: 7 owned diving support vessels (Seamec II 1982, Seamec III 1983, Princess 1984, Swordfish 2007, Paladin 2008, Agastya 2010, Anant), supply vessel Seamec Diamond (2011), barge Seamec Glorious (2006) and bulk carrier Asian Pearl (2003, Dubai subsidiary); plus ONGC's Samudra Sevak and Samudra Prabha run under contract",
+    "No fleet utilisation % given; vessel-days on hire 1,859 in FY26 (1,454 in FY25); four vessels work only the November–mid-May season; management budgets 2–3 breakdown days a vessel a year",
+    "Fully deployed: growth, including in the Middle East, needs more vessels; about 60–65% of contracts are 3–5-year charters and 35–40% seasonal",
+    "Funding: the $200–250m plan is to be 60–70% debt; a ₹1,000cr two-year fleet MOU with DG Shipping; a newbuild takes 2–3 years",
+    "All due dry-docks are done in FY27"
+   ],
+   "source": "Q2 FY27 call (4 Nov 2026) and presentation; Q1 FY27 call (14 Aug 2026); FY26 annual report; BSE filings of 7–8 Dec 2026; CRISIL (13 Oct 2026)",
+   "fingerprint": "953681db2ac8d2d7",
+   "checkedOn": "2026-12-23"
+  },
+  {
+   "company": "Hero Motors",
+   "money": {
+    "heading": "About ₹350cr of growth capex over FY27–FY29, ₹200cr of it from the IPO",
+    "items": [
+     {
+      "name": "GB Nagar gear machines",
+      "sub": "26 grinding, shaping and hobbing machines for the powertrain lines; ₹66cr in FY27, ₹60cr in FY28, ₹74cr in FY29 from the IPO",
+      "total": 228,
+      "right": "about ₹228cr (₹200cr from IPO)",
+      "status": "planned",
+      "projectId": "hero-motors-gbn-machines"
+     },
+     {
+      "name": "Munjal STP forging plant",
+      "sub": "joint venture with STP group, stake rising from 51% to up to 74%; ₹45cr loan guarantee; spend ramps over 3–5 years",
+      "right": "about $10m to start",
+      "status": "building",
+      "projectId": "hero-motors-munjal-stp"
+     },
+     {
+      "name": "Bengaluru EV plant",
+      "sub": "leased 60,000 sq ft building; River Mobility anchor",
+      "right": "capex not given",
+      "status": "building",
+      "projectId": "hero-motors-bengaluru"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "Sep 2026",
+     "tone": "done",
+     "text": "IPO raised ₹600cr for the company; ₹190cr of loans repaid, debt to equity down from 0.89x to 0.21x"
+    },
+    {
+     "when": "Dec 2026",
+     "tone": "done",
+     "text": "Board approves ₹11.32cr more equity in Munjal STP (stake to up to 74%) and a ₹45cr guarantee for its bank loans"
+    },
+    {
+     "when": "Q4 FY27",
+     "tone": "next",
+     "milestones": [
+      "hero-motors-gbn-machines-m1"
+     ],
+     "sub": "Also due: Formula 2 transmissions from end-2026 and BMW Germany supplies from Thailand from January–February 2027"
+    },
+    {
+     "when": "Q1 FY28",
+     "tone": "next",
+     "milestones": [
+      "hero-motors-bengaluru-m1"
+     ]
+    },
+    {
+     "when": "Q3 FY28",
+     "tone": "later",
+     "milestones": [
+      "hero-motors-munjal-stp-m1"
+     ],
+     "sub": "Production in calendar 2027; management already flags a slight delay"
+    },
+    {
+     "when": "FY28–FY29",
+     "tone": "maybe",
+     "text": "₹4,076cr programme pipeline at full run-rate (₹550–650cr a year) and about ₹200cr from Bengaluru in FY29, if programmes launch on time"
+    }
+   ],
+   "notes": [
+    "Added capacity from the GB Nagar machines is not stated in the prospectus, so no before-and-after bars are shown",
+    "The Munjal STP cost is unclear: about $10m to start on the call, but also 'probably 50%' of the ₹350cr group capex",
+    "Utilisation figures differ by source: the prospectus gives 88% for GB Nagar powertrain in FY26, the call 70–75% for gears and transmissions"
+   ],
+   "source": "Prospectus (18 Sep 2026); Q2 FY27 call and presentation (16 Nov 2026); BSE filing (15 Dec 2026)",
+   "fingerprint": "d6e08f0f299ebfc7",
+   "checkedOn": "2026-12-23"
   }
  ]
 }

@@ -17605,6 +17605,72 @@
    "source": "RHP (October 2026): erection from March 2026 to September 2027, trial run February 2028, commercial production March 2028. Q2 FY27 call (19 Nov 2026): capacity already 44,339 t, about 55,000 t by end-FY27 and 87,000 t by end-FY28",
    "updatedOn": "2026-12-23",
    "capacityAdd": "+52,050 t a year (PE +29,192 t, XLPE +22,858 t) on 35,251 t, to 87,301 t"
+  },
+  {
+   "id": "seamec-anant",
+   "company": "SEAMEC",
+   "sector": "Oil",
+   "name": "Seamec Anant diving support vessel",
+   "what": "A diving support vessel bought from the parent HAL Offshore (agreement signed 21 July 2026, taken over at Kakinada on 14 October 2026) with no dry-dock due; on hire from 21 October 2026 under a charter with HAL for ONGC inspection, maintenance and repair work. Management puts its open-market value at $80–90m and its payback at 5–6 years: about three years on this charter, then bid directly to ONGC",
+   "cost": "$70m, about half from cash and half from a ₹350cr loan",
+   "expectedStart": "Q3 FY27",
+   "adds": "a seventh diving support vessel; charter of about 1,225 days worth about $55m excluding GST",
+   "status": "started",
+   "source": "Q2 FY27 presentation and call (3–4 Nov 2026); Q1 FY27 call (14 Aug 2026)",
+   "updatedOn": "2026-12-23",
+   "capacityAdd": "+1 diving support vessel on 6 (about +17%)"
+  },
+  {
+   "id": "seamec-fleet-expansion",
+   "company": "SEAMEC",
+   "sector": "Oil",
+   "name": "Fleet expansion programme",
+   "what": "More diving support vessels for India, the Middle East and South-East Asia: second-hand if 'accretive', otherwise a newbuild ordered from a yard; no vessel named or signed yet. Management also signed an MOU with DG Shipping for about ₹1,000cr of fleet investment over two years",
+   "cost": "$200–250m over 2–2.5 years (about $150m in the next 12–18 months), 60–70% debt-funded",
+   "expectedStart": "FY28–FY29",
+   "adds": "number of vessels not stated; a newbuild costs $110–150m",
+   "status": "planned",
+   "source": "Q2 FY27 call (4 Nov 2026); Q1 FY27 call (14 Aug 2026)",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "hero-motors-gbn-machines",
+   "company": "Hero Motors",
+   "sector": "Auto Related",
+   "name": "Gear machines for Gautam Buddha Nagar",
+   "what": "26 machines (gear grinding, gear shaping, hobbing and OD/ID grinding, quoted mainly by EMAG) to expand powertrain capacity at the GB Nagar plant, aimed at systems and e-mobility products; no orders had been placed when the prospectus was filed",
+   "cost": "₹228cr quoted, of which ₹200cr from the IPO (₹66cr in FY27, ₹60cr in FY28, ₹74cr in FY29) and the rest from internal cash",
+   "expectedStart": "FY27–FY29, in phases",
+   "adds": "added capacity not stated; the GB Nagar powertrain lines ran at 88% in FY26",
+   "status": "planned",
+   "source": "Prospectus, Objects of the Offer (18 Sep 2026); Q2 FY27 call (16 Nov 2026)",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "hero-motors-munjal-stp",
+   "company": "Hero Motors",
+   "sector": "Auto Related",
+   "name": "Munjal STP forging plant, Ludhiana",
+   "what": "A precision forging and machining joint venture with Germany's STP group, about 70% for export (BMW and other European customers are evaluating it). Hero Motors holds 51% and is raising this to up to 74% with ₹11.32cr more equity (approved 15 Dec 2026, subject to a JV amendment), and is guaranteeing ₹45cr of ICICI Bank loans. Machines are being ordered and the building constructed",
+   "cost": "About $10m to start, ramping over 3–5 years; management also said it could take up to about half of the ₹350cr group capex",
+   "expectedStart": "Calendar 2027, 'maybe slight delay' (earlier expected about Q1 FY28)",
+   "adds": "forgings at about 1.5x asset turns and 15–20% EBITDA margin, against about 7% in today's alloys and metallics business",
+   "status": "building",
+   "source": "Q2 FY27 call (16 Nov 2026); BSE filing (15 Dec 2026)",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "hero-motors-bengaluru",
+   "company": "Hero Motors",
+   "sector": "Auto Related",
+   "name": "Bengaluru EV plant (Narsapura)",
+   "what": "A newly built, leased plant of 60,000 sq ft near the Bengaluru–Chennai highway to make EV drivetrains, transmissions, frames and scooter chassis; River Mobility is the anchor customer (Hero Motors is its only transmission supplier) and talks are on with other makers",
+   "cost": "Not given (leased building)",
+   "expectedStart": "March–April 2027",
+   "adds": "₹60–80cr of revenue in FY28 and about ₹200cr (±10%) in FY29 from confirmed orders",
+   "status": "building",
+   "source": "Q2 FY27 presentation and call (16 Nov 2026)",
+   "updatedOn": "2026-12-23"
   }
  ]
 }

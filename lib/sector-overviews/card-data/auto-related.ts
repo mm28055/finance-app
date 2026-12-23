@@ -2,6 +2,107 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const autoRelatedCharts: Record<string, ProfileCharts> = {
+    "Hero Motors": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 58
+                },
+                {
+                    "label": "Staff",
+                    "share": 14
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 28
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Aluminium price",
+            "periods": [
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q4 FY26",
+                "Q1 FY27",
+                "Q2 FY27"
+            ],
+            "margin": [
+                7.4,
+                10.6,
+                11.5,
+                11.3,
+                11.5
+            ],
+            "index": [
+                100,
+                103,
+                120,
+                139,
+                null
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                94,
+                90,
+                68,
+                93,
+                123
+            ],
+            "ocf": [
+                60,
+                71,
+                132,
+                48,
+                144
+            ],
+            "fcf": [
+                null,
+                null,
+                -1,
+                -104,
+                52
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "91.6x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "34.9x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹429cr",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "97%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "10%"
+            }
+        ],
+        "statsAsOf": "23 Dec 2026"
+    },
     "Shriram Pistons": {
         "costSplit": {
             "year": "FY26",
@@ -7010,6 +7111,12 @@ export const autoRelatedCharts: Record<string, ProfileCharts> = {
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const autoRelatedValuationInputs: Record<string, ValuationInput> = {
+    "Hero Motors": {
+        "netDebt": 429,
+        "ttmEbitda": 147,
+        "mcapAtWriting": 4698,
+        "peAtWriting": 91.6
+    },
     "Sona BLW Precision": {
         "netDebt": -456,
         "ttmEbitda": 1169.0,

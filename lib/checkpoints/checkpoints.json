@@ -73950,6 +73950,89 @@
    "project": "bls-polymers-goa-expansion",
    "createdOn": "2026-12-23",
    "status": "pending"
+  },
+  {
+   "id": "seamec-q3fy27-2",
+   "company": "SEAMEC",
+   "sector": "Oil",
+   "text": "Q3 FY27 consolidated operating margin of 40% or more (Q3 FY26: 43%), the first full quarter with Anant, Princess and Seamec III all working",
+   "due": "Q3 FY27",
+   "ifMet": "The working season makes up for the 19% monsoon quarter, in line with the guided steady-state margin of about 40%",
+   "ifMissed": "Breakdowns (Swordfish, Princess) and higher crew and depreciation costs are eating into the season",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "seamec-q4fy27-3",
+   "company": "SEAMEC",
+   "sector": "Oil",
+   "text": "Seamec Diamond's charter, ending in March 2027, renewed at a higher day rate than today's (about $8,000–9,000 a day, per an analyst on the November call)",
+   "due": "Q4 FY27",
+   "ifMet": "Firm vessel markets are lifting rates on renewal, as management said",
+   "ifMissed": "Rates on smaller vessels are not rising; the DSV tightness does not spread to the rest of the fleet",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "seamec-anant-m1",
+   "company": "SEAMEC",
+   "sector": "Oil",
+   "text": "Seamec Anant on hire through Q3 and Q4 FY27 with 95–98% utilisation, as management expects for an IMR charter",
+   "due": "Q4 FY27",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "project": "seamec-anant"
+  },
+  {
+   "id": "seamec-fleet-expansion-m1",
+   "company": "SEAMEC",
+   "sector": "Oil",
+   "text": "About $150m of vessel purchases or newbuild orders signed within 12–18 months of November 2026, 60–70% debt-funded",
+   "due": "Q1 FY29",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "project": "seamec-fleet-expansion"
+  },
+  {
+   "id": "hero-motors-q4fy27-3",
+   "company": "Hero Motors",
+   "sector": "Auto Related",
+   "text": "FY27 consolidated revenue of at least ₹1,426cr (20% over FY26's ₹1,188cr; H1 was ₹684cr, so H2 needs ₹742cr) with EBITDA margin above FY26's 12.1% (company basis, on total income)",
+   "due": "Q4 FY27",
+   "ifMet": "The 20%-plus guide holds and the pipeline is starting to show up in sales",
+   "ifMissed": "Growth is closer to the 7% a year of FY22–FY26 and the pipeline is converting more slowly than promised",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "hero-motors-gbn-machines-m1",
+   "company": "Hero Motors",
+   "sector": "Auto Related",
+   "text": "About ₹66cr of IPO money spent on GB Nagar machines in FY27, as scheduled in the prospectus",
+   "due": "Q4 FY27",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "project": "hero-motors-gbn-machines"
+  },
+  {
+   "id": "hero-motors-bengaluru-m1",
+   "company": "Hero Motors",
+   "sector": "Auto Related",
+   "text": "Bengaluru EV plant starts production by April 2027, on track for ₹60–80cr of FY28 revenue",
+   "due": "Q1 FY28",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "project": "hero-motors-bengaluru"
+  },
+  {
+   "id": "hero-motors-munjal-stp-m1",
+   "company": "Hero Motors",
+   "sector": "Auto Related",
+   "text": "Munjal STP forging plant in commercial production by December 2027 (calendar 2027, as guided)",
+   "due": "Q3 FY28",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "project": "hero-motors-munjal-stp"
   }
  ]
 }

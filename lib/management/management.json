@@ -41729,6 +41729,141 @@
     "Q2 FY27 call (19 Nov 2026)"
    ],
    "updatedOn": "2026-12-23"
+  },
+  {
+   "company": "SEAMEC",
+   "sector": "Oil",
+   "style": "Promoter-owned, professionally run",
+   "styleNote": "HAL Offshore Limited, the oil-and-gas arm of the MMG group, bought SEAMEC from the Technip group in 2014 and holds 70.77%, with about 1.95% more held by other promoter-group holders (72.72% in all, September 2026). MMG co-founder Sanjeev Agrawal is non-executive Chairman; day-to-day the company is run by Whole-Time Director Naveen Mohta, a 25-year HAL veteran who also sits on HAL's board. There has been no CEO since Rakesh Ayri left in August 2025. HAL is also a major customer and supplier, so the Chairman, the WTD and director Rajeev Goel are treated as interested in the HAL contracts.",
+   "people": [
+    {
+     "name": "Sanjeev Agrawal",
+     "role": "Chairman (non-executive)",
+     "since": "Chairman; retired by rotation and re-appointed at the 2026 AGM",
+     "family": true,
+     "relation": "Promoter; a founder of the MMG group, which owns HAL Offshore",
+     "bio": "M.Com and MBA. Over 26 years he has built the MMG group's businesses in offshore vessels for subsea work, food and beverages, education, hospitality and real estate. His wife Deepti Agrawal leases office premises to SEAMEC (FY26 annual report)."
+    },
+    {
+     "name": "Naveen Mohta",
+     "role": "Whole-Time Director",
+     "since": "1 September 2021; re-appointed for five years from 1 September 2026",
+     "family": false,
+     "bio": "Chartered and cost accountant with about 26 years of experience, 25 of them at HAL Offshore; earlier at India Gypsum (a Birla–BPB joint venture). Runs the operations and commercial side of the fleet and business development for the overseas subsidiaries. Also a director of HAL Offshore, MMG Marine Engineering and Aarey Organic Industries. Basic salary ₹4.5 lakh a month."
+    },
+    {
+     "name": "Rajeev Goel",
+     "role": "Non-executive director",
+     "since": "Director since 11 February 2025",
+     "family": false,
+     "bio": "Chartered accountant; part of the MMG founder group for oil and gas since 1998 and key to HAL's purchase of SEAMEC in 2014. Director and CFO of Connaught Plaza Restaurants (McDonald's in north and east India) and financial adviser to HAL Offshore."
+    },
+    {
+     "name": "Ashok Verma",
+     "role": "Chief Financial Officer",
+     "since": "Introduced as the new CFO on the August 2026 results call",
+     "family": false,
+     "bio": "Chartered accountant with 26+ years in finance, treasury, tax, M&A and investor relations at listed and multinational companies; executive MBA from IIM Kolkata and an ACCA IFRS diploma. Replaced Vinay Kumar Agarwal, CFO through FY26."
+    },
+    {
+     "name": "S. N. Mohanty",
+     "role": "President – Corporate Affairs, Legal and Company Secretary",
+     "since": "Company Secretary",
+     "family": false,
+     "bio": "M.Com, company secretary, cost accountant and law graduate with over four decades in corporate affairs, compliance, legal, procurement and HR; also oversees the overseas subsidiaries."
+    },
+    {
+     "name": "Sunil Gupta",
+     "role": "Head, Strategy and Investor Relations",
+     "since": "Vice President, Strategy and IR on the August 2026 call; Head from November 2026",
+     "family": false,
+     "bio": "Presents strategy and guidance on the results calls (capex plan, growth and margin targets)."
+    }
+   ],
+   "changes": "CEO Rakesh Ayri left on 19 August 2025 and no successor has been named. Ashok Verma replaced Vinay Kumar Agarwal as CFO by August 2026. Dr Rajesh Kumar Yaduvanshi (former executive director of PNB and Dena Bank) joined as an independent director on 13 August 2026. Naveen Mohta was re-appointed WTD for 2026–2031.",
+   "sources": [
+    "FY26 annual report (directors' profiles, AGM notice, board's report, related-party note)",
+    "Q2 FY27 investor presentation (management team)",
+    "Q1 FY27 and Q2 FY27 results calls (14 Aug and 4 Nov 2026)"
+   ],
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "company": "Hero Motors",
+   "sector": "Auto Related",
+   "style": "Promoter-owned, professionally run",
+   "styleNote": "Part of the OP Munjal (Hero Cycles) group. Promoter Pankaj Munjal is non-executive Chairman and his son Abhishek Munjal is a whole-time director; day-to-day the company is run by MD & CEO Amit Gupta, a chartered accountant with the Hero group since 2004, and segment heads hired from ZF Hero, Bosch and Hero Cycles. Promoters (Pankaj, Charu and Abhishek Munjal and the firm O P Munjal Holdings) own 61.63% after the September 2026 IPO, down from about 85.6%; none of their shares are pledged.",
+   "people": [
+    {
+     "name": "Pankaj Munjal",
+     "role": "Chairman (non-executive)",
+     "since": "Director since 1998",
+     "family": true,
+     "relation": "Promoter; father of Abhishek Munjal; 80% partner in O P Munjal Holdings, the main promoter vehicle",
+     "stake": "O P Munjal Holdings, whose shares he holds on its behalf, owns 49.34% after the IPO (prospectus)",
+     "bio": "Aged 63, a science graduate from Panjab University who completed Harvard Business School's executive programme in strategic marketing management. He has over 45 years of experience, was earlier with Munjal Showa, and is a director of Hero Cycles, Munjal Kiriu Industries and ZF Hero Chassis Systems. He is a party to family disputes over the use of the HERO trademarks (Delhi and Patna High Courts) and is named in a 2018 UP Pollution Control Board complaint against the company."
+    },
+    {
+     "name": "Abhishek Munjal",
+     "role": "Whole-time Director",
+     "since": "Director since 2020; Whole-time Director for five years from 9 September 2022",
+     "family": true,
+     "relation": "Promoter; son of Chairman Pankaj Munjal",
+     "bio": "Aged 35, with a bachelor's degree in arts, communication and culture from Indiana University, USA, and over nine years of experience. He is also a director of ZF Hero Chassis Systems, Firefox Bikes and Hero Cycles, and of the subsidiaries Hero EDU Systems and Munjal STP Industries. His spouse Ruhani Munjal is employed by the company."
+    },
+    {
+     "name": "Amit Gupta",
+     "role": "Managing Director & CEO",
+     "since": "MD & CEO for five years from 9 September 2022; with Hero group companies since 2004",
+     "family": false,
+     "stake": "1.21% after the IPO (55,84,167 shares, prospectus); 10 lakh shares pledged to the lender of a ₹23.7cr loan taken to exercise his stock options",
+     "bio": "A chartered accountant with a post-graduate diploma in management from the Indian School of Business, who attended Harvard Business School's advanced management programme. He has over 22 years of experience in the Hero group, including this business when it was a division of Hero Cycles, and Munjal Kiriu Industries. He received ICAI's 'CA Business Leader' award for mid-sized manufacturing companies."
+    },
+    {
+     "name": "Utkarsh Sanghi",
+     "role": "Chief Financial Officer",
+     "since": "Joined 1 May 2025; CFO since 25 June 2025",
+     "family": false,
+     "bio": "A chartered accountant with over 21 years in finance, previously with Hero Cycles, Premium Transmission, Uniparts India, Goodyear India, Moser Baer, Sanofi Pasteur India and Ernst & Young."
+    },
+    {
+     "name": "Chandra Shekhar Mittal",
+     "role": "COO, Gears & Transmission",
+     "since": "Not stated",
+     "family": false,
+     "bio": "Holds a master's degree in engineering from the Technical University of Berlin and a post-graduate qualification from XLRI. He previously worked at ZF Hero Chassis Systems and Motor Industries Co. (Bosch group)."
+    },
+    {
+     "name": "Anil Rathi",
+     "role": "COO, Bike Powertrain",
+     "since": "With the company since 2008",
+     "family": false,
+     "bio": "A B.Tech from IIT Kanpur who also studied at UCLA's Anderson School of Management; runs the CVT, drive-unit and e-bike powertrain business."
+    },
+    {
+     "name": "Ajay Sood",
+     "role": "COO, Alloys & Metallics",
+     "since": "Not stated",
+     "family": false,
+     "bio": "Completed a management development programme at IIM Bangalore; previously with Hero Cycles, Bajaj Sons and GPP Longhu Precision Forgings."
+    },
+    {
+     "name": "Sakshi Dureja",
+     "role": "Company Secretary & Compliance Officer",
+     "since": "Joined 16 February 2023; Company Secretary since 29 July 2026",
+     "family": false,
+     "bio": "An associate of the Institute of Company Secretaries of India with a law degree from Chaudhary Charan Singh University, Meerut, and over five years in secretarial and compliance work; previously with Virohan."
+    }
+   ],
+   "changes": "Listed in September 2026 after a ₹1,000cr IPO in which O P Munjal Holdings and Hero Cycles sold ₹400cr of shares. Utkarsh Sanghi became CFO in June 2025 and Sakshi Dureja Company Secretary in July 2026. The five-year terms of MD & CEO Amit Gupta and Whole-time Director Abhishek Munjal run to September 2027. Independent directors include Andrew Palmer (former Aston Martin Lagonda CEO, since July 2024), whose firm Palmer Automotive has a consultancy agreement with the subsidiary Hewland, Ashok Kumar Taneja (ex-Shriram Pistons), former IAS officer Jyoti Arora (January 2025), Pratibha Goyal and Kulbir Singh; Sridhar Narayan is the nominee of investor South Asia Growth Invest (10.32%), and Keshav Misra (ex-Baring Private Equity) is a non-independent director.",
+   "sources": [
+    "Prospectus dated 18 September 2026 (Our Management, Our Promoters, Capital Structure, Outstanding Litigation)",
+    "Q2 FY27 investor presentation (16 November 2026: board and senior management)",
+    "Q2 FY27 results call (16 November 2026)",
+    "BSE filings of 1 and 15 December 2026",
+    "CRISIL rating rationale, 29 September 2026"
+   ],
+   "updatedOn": "2026-12-23"
   }
  ]
 }

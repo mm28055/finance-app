@@ -14,7 +14,6 @@ export const PLACEMENTS: Record<string, Record<string, string>> = {
     'Logistics': {
     },
     'Oil': {
-        'SEAMEC': 'Oilfield and exploration services — rigs, compressors and crews',
     },
     'Vehicles': {
     },
@@ -27,7 +26,6 @@ export const PLACEMENTS: Record<string, Record<string, string>> = {
     'Commercial Services': {
     },
     'Auto Related': {
-        'Hero Motors': 'Engine and powertrain parts',
     },
     'Retail': {
     },
