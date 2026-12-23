@@ -20,8 +20,8 @@ of problems: those were already on master and are not yours (see section 3).
 
 Two inputs: the open follow-ups in `lib/corporate-actions/needs-attention.json` (entries WITHOUT a `handled` field),
 and the week's material filings in `lib/filings/filings.json` and market news in `lib/news/news.json` (dated after the last
-entry in `ops/weekly-log.md`), and the quarter results in `lib/results/results.json` without a `reviewed` field.
-If all are empty, stop: change nothing, commit nothing.
+entry in `ops/weekly-log.md`).
+If both are empty, stop: change nothing, commit nothing.
 
 Order of work (at most 40 follow-ups per run; the rest wait for the next run — say how many are left in the log. After every
 10 handled, run the section-3 checks, commit and push, so a run that stops early loses nothing; end the subject of the
@@ -31,7 +31,6 @@ last commit of every push except the run's final one with ` [hold]`, so the site
 3. Shareholding, demergers, new AGMs / special calls.
 4. The filings pass (below).
 5. The news pass (below).
-6. The results pass (below).
 
 **Only edit what the site shows (owner, 16 Dec 2026).** The sector page shows only the charts and the company cards
 (since 12 Nov 2026), so leave each note's main-page text alone: the standfirst, the numbered sections, the `verdicts`
@@ -151,19 +150,10 @@ a testable expectation (e.g. "final commission caps notified by Q4 FY27"), and r
 if clearly warranted. A price move whose reason is a company filing is already covered by the filings pass. Ignore
 entries with `"dot": false` (no clear reason found). List what you did in the log.
 
-**Results pass.** `lib/results/results.json` (the evening job writes it) holds each quarter's figures read the night
-the results came out, with an overnight view (`take`, written by Gemini) and, once the call is analysed, `call`. For
-each entry without `reviewed`: check the figures against Screener, read the take and the call note, and decide whether
-the overnight verdict is right. If the result changes the case, it is handled with the company's new results call
-(item 2 above) — do not update the note twice. Then add `"reviewed": {"on": "<YYYY-MM-DD>", "text": "<one line: only
-what the points miss, and if you disagree with the overnight verdict, why>"}` — no "Figures match Screener" or
-restating the points. Correct a wrong figure, a wrong `take.verdict` or a wrong point in `take.points` in place (say so
-in `reviewed.text`). The page leads with `take.points`, then the table; the review sits folded at the bottom.
-If the entry has a `call` (the call has been analysed), also judge now that company's pending checkpoints due that
-quarter, by the Checkpoints rules below, from the call transcript (NSE/BSE filing, or Screener's "Concalls" list) and
-the results presentation. Do not wait for a "New results call" follow-up: that one is raised only by the weekday
-evening job, so a call heard on a Friday would otherwise sit unjudged for days. Segment figures that only the call or
-presentation gives (a segment's loss or margin) count. Only a checkpoint the call truly leaves open stays pending.
+**No results pass (owner, 23 Dec 2026).** Do not check the entries in `lib/results/results.json` or add `reviewed` to
+them, even if this run's prompt mentions results without a `reviewed` field. Opus now writes the overnight view in the
+8pm job, which also reads the figures again a few days later. Use the file only as a source while updating a company
+after its new results call; if you find a wrong figure or verdict there in passing, correct it in place and log it.
 
 Then mark the entry done: add `"handled": "<YYYY-MM-DD>: <one line: what you found and did>"`. Never delete entries.
 
