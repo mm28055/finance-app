@@ -73601,6 +73601,134 @@
    "source": "call",
    "createdOn": "2026-12-23",
    "status": "pending"
+  },
+  {
+   "company": "Orient Cables",
+   "sector": "Cables",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "orient-cables-q4fy27-1",
+   "text": "H2 FY27 broadly in line with H1's ₹1,018cr revenue and ₹119cr EBITDA, so FY27 revenue near ₹2,000cr, with profitability up year on year, as guided on the Q2 FY27 call",
+   "due": "Q4 FY27",
+   "promise": true
+  },
+  {
+   "company": "Orient Cables",
+   "sector": "Cables",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "orient-cables-q4fy27-2",
+   "text": "Operating cash flow positive for FY27 (FY26: −₹27cr; H1 FY27: ₹9cr) and the largest customer below the 38.5% of revenue it was in Q1 FY27",
+   "due": "Q4 FY27",
+   "promise": false
+  },
+  {
+   "company": "Orient Cables",
+   "sector": "Cables",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "orient-cables-corelink-jv-m1",
+   "text": "CoreLink joint venture starts commercial production",
+   "due": "Q4 FY27",
+   "project": "orient-cables-corelink-jv",
+   "promise": true
+  },
+  {
+   "company": "Orient Cables",
+   "sector": "Cables",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "orient-cables-ev-charging-m1",
+   "text": "EV charging-gun line running at full use",
+   "due": "Q4 FY27",
+   "project": "orient-cables-ev-charging",
+   "promise": true
+  },
+  {
+   "company": "Orient Cables",
+   "sector": "Cables",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "orient-cables-bhiwadi-unit-iv-m1",
+   "text": "New 11-acre Bhiwadi plant completed, with HV and MV cable lines installed",
+   "due": "Q2 FY28",
+   "project": "orient-cables-bhiwadi-unit-iv",
+   "promise": true
+  },
+  {
+   "company": "Orient Cables",
+   "sector": "Cables",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "orient-cables-ipo-machinery-m1",
+   "text": "IPO machinery money spent as planned (about ₹50cr in FY28) and the added 3,59,520 km of capacity reported",
+   "due": "Q4 FY28",
+   "project": "orient-cables-ipo-machinery",
+   "promise": true
+  },
+  {
+   "company": "Lumino Industries",
+   "sector": "Cables",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "lumino-industries-q4fy27-1",
+   "text": "H2 FY27 manufacturing revenue 30–35% above H1's ₹831cr (about ₹1,080–1,120cr), product share at least 70%, and the operating margin within 12–13.5%",
+   "due": "Q4 FY27",
+   "promise": true
+  },
+  {
+   "company": "Lumino Industries",
+   "sector": "Cables",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "lumino-industries-q4fy27-2",
+   "text": "Six EHV substations (five 220 kV, one 400 kV) handed over by March 2027, making it eligible for 765 kV tenders; trade acceptances below September's ₹521cr",
+   "due": "Q4 FY27",
+   "promise": true
+  },
+  {
+   "company": "Lumino Industries",
+   "sector": "Cables",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "lumino-industries-ranihati-m1",
+   "text": "Ranihati phase 1 (10,000 MT) in commercial production, making 3.3–33 kV cable",
+   "due": "Q4 FY27",
+   "project": "lumino-industries-ranihati",
+   "promise": true
+  },
+  {
+   "company": "Lumino Industries",
+   "sector": "Cables",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "lumino-industries-ranihati-m2",
+   "text": "Ranihati phase 2 adds another 10,000 MT",
+   "due": "Q3 FY28",
+   "project": "lumino-industries-ranihati",
+   "promise": true
+  },
+  {
+   "company": "Lumino Industries",
+   "sector": "Cables",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "lumino-industries-ranihati-m3",
+   "text": "Ranihati phase 3 (15,000 MT) completes the plant, total capacity 75,000 MT",
+   "due": "Q1 FY29",
+   "project": "lumino-industries-ranihati",
+   "promise": true
+  },
+  {
+   "company": "Lumino Industries",
+   "sector": "Cables",
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "lumino-industries-ipo-capex-m1",
+   "text": "₹15cr of IPO capex at the existing plant spent (₹7.5cr each in FY27 and FY28)",
+   "due": "Q4 FY28",
+   "project": "lumino-industries-ipo-capex",
+   "promise": true
   }
  ]
 }

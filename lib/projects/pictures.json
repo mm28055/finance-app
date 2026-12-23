@@ -50527,6 +50527,244 @@
    "source": "Q1 FY27 call (26 Oct 2026); Q2 FY27 call (16 Nov 2026); red herring prospectus (Sep 2026)",
    "fingerprint": "1e949f5fdee51c03",
    "checkedOn": "2026-12-23"
+  },
+  {
+   "company": "Orient Cables",
+   "lines": {
+    "heading": "How full the cable plants are (H1 FY27, annualised)",
+    "items": [
+     {
+      "name": "Overall",
+      "size": "9,63,096 km a year (Unit I 2,26,720, Unit II 6,27,056, Bengaluru 1,09,320)",
+      "usedPct": 72,
+      "usedLabel": "72.1% used",
+      "note": "69.9% in FY26, 80.7% in FY25; management expects it full by end-FY27 or early FY28"
+     },
+     {
+      "name": "Bengaluru (Unit III)",
+      "size": "1,09,320 km a year, started May 2026",
+      "usedPct": 60,
+      "usedLabel": "about 60.4% used"
+     }
+    ]
+   },
+   "adds": [
+    {
+     "heading": "What the IPO-funded machinery adds (money spent FY27–FY29)",
+     "projectId": "orient-cables-ipo-machinery",
+     "bars": [
+      {
+       "name": "Cable capacity",
+       "sub": "June 2026 base (prospectus); 9,63,096 km by September with Bengaluru",
+       "base": 895776,
+       "add": 359520,
+       "baseLabel": "8,95,776 km",
+       "addLabel": "+3,59,520 km",
+       "right": "12,55,296 km, about +40%"
+      }
+     ],
+     "notes": [
+      "Also +1.224 crore pieces a year of assemblies and parts (50.4 lakh to 1.728 crore)",
+      "Includes foundations for two 3.0 MeV e-beam reactors (₹6.9cr of the quotes)"
+     ]
+    }
+   ],
+   "money": {
+    "heading": "Capex is funded by IPO money and own cash; capital commitments were ₹137cr at June 2026",
+    "items": [
+     {
+      "name": "IPO-funded machinery and civil works",
+      "sub": "₹3cr FY27, ₹50cr FY28, ₹38.5cr FY29; quotes total ₹99.8cr, no orders placed at RHP date",
+      "total": 91.5,
+      "right": "₹91.5cr planned",
+      "status": "planned",
+      "projectId": "orient-cables-ipo-machinery"
+     },
+     {
+      "name": "New 11-acre Bhiwadi plant (Unit IV)",
+      "sub": "land bought for ₹40cr in FY26; adds HV and MV cable; plant cost not disclosed",
+      "right": "land ₹40cr; plant cost not disclosed",
+      "status": "building",
+      "projectId": "orient-cables-bhiwadi-unit-iv"
+     },
+     {
+      "name": "CoreLink JV with Aditya Infotech",
+      "sub": "LAN, CCTV and camera assemblies; 50:50",
+      "right": "cost not disclosed",
+      "status": "building",
+      "projectId": "orient-cables-corelink-jv"
+     },
+     {
+      "name": "EV charging guns (OCL Greentech, 51%)",
+      "sub": "first supplies to charger makers in Q2 FY27",
+      "right": "cost not disclosed",
+      "status": "ramping",
+      "projectId": "orient-cables-ev-charging"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "May 2026",
+     "tone": "done",
+     "text": "Bengaluru plant starts with 1,09,320 km a year"
+    },
+    {
+     "when": "Oct 2026",
+     "tone": "done",
+     "text": "IPO raises ₹320cr of new money; ₹155.5cr repays loans, gross debt ₹277cr to about ₹122cr"
+    },
+    {
+     "when": "Q4 FY27",
+     "tone": "next",
+     "milestones": [
+      "orient-cables-corelink-jv-m1",
+      "orient-cables-ev-charging-m1"
+     ],
+     "text": "Solar junction boxes also due to start"
+    },
+    {
+     "when": "End-FY27 / early FY28",
+     "tone": "next",
+     "text": "Today's plants expected to be full (peak revenue ₹2,800–2,900cr)"
+    },
+    {
+     "when": "H1 FY28",
+     "tone": "later",
+     "milestones": [
+      "orient-cables-bhiwadi-unit-iv-m1"
+     ]
+    },
+    {
+     "when": "FY28",
+     "tone": "later",
+     "milestones": [
+      "orient-cables-ipo-machinery-m1"
+     ]
+    },
+    {
+     "when": "From FY29",
+     "tone": "later",
+     "text": "Revenue potential ₹4,500cr-plus with the new plant, per management; last ₹38.5cr of IPO capex"
+    }
+   ],
+   "notes": [
+    "Earlier capacity: 5,39,661 km (Mar-24, 74.4% used), 5,60,938 km (Mar-25, 80.7%), 7,94,976 km (Mar-26, 69.9%)",
+    "Past capex: ₹17cr FY24, ₹81cr FY25 (Unit II), ₹72cr FY26, ₹15cr in Q1 FY27",
+    "Sizes of the CoreLink and EV charging lines are not disclosed"
+   ],
+   "source": "Q2 FY27 call and presentation (Nov 2026), Red Herring Prospectus (Sep 2026)",
+   "fingerprint": "36d2bb37b6de5d41",
+   "checkedOn": "2026-12-23"
+  },
+  {
+   "company": "Lumino Industries",
+   "lines": {
+    "heading": "How full each plant is (FY26)",
+    "items": [
+     {
+      "name": "Unit I, Jangalpur (conductors)",
+      "size": "31,000 MT a year",
+      "usedPct": 79,
+      "usedLabel": "79.1% used",
+      "note": "81.3% in FY25"
+     },
+     {
+      "name": "Unit II, Jangalpur (cables and wires)",
+      "size": "9,000 MT a year",
+      "usedPct": 78,
+      "usedLabel": "78.2% used",
+      "note": "84.6% in FY25"
+     }
+    ]
+   },
+   "adds": [
+    {
+     "heading": "What Ranihati adds (10,000 MT in Q4 FY27, 10,000 MT in Q3 FY28, 15,000 MT in Q1 FY29)",
+     "projectId": "lumino-industries-ranihati",
+     "bars": [
+      {
+       "name": "Aluminium products capacity",
+       "sub": "Howrah plants today; Ranihati adds LT and HT cable rated as high as 66 kV",
+       "base": 40000,
+       "add": 35000,
+       "baseLabel": "40,000 MT",
+       "addLabel": "+35,000 MT",
+       "right": "75,000 MT, about +88%"
+      }
+     ],
+     "notes": [
+      "Management expects 70–75% use of the first 10,000 MT in FY28, and 80–85% of 75,000 MT later (56,000–60,000 MT a year)",
+      "Already about ₹50–55cr of 11 kV and 33 kV cable orders before production starts"
+     ]
+    }
+   ],
+   "money": {
+    "heading": "Capex comes from internal cash after the IPO cleared most debt; capital work in progress was ₹117cr at September 2026",
+    "items": [
+     {
+      "name": "Ranihati cable plant",
+      "sub": "15 acres; the overview slide says ₹200cr and operations from H2 FY28",
+      "total": 180,
+      "right": "₹180cr planned (project slide)",
+      "status": "building",
+      "projectId": "lumino-industries-ranihati"
+     },
+     {
+      "name": "IPO-funded machinery, existing plant",
+      "sub": "₹7.5cr FY27, ₹7.5cr FY28",
+      "total": 15,
+      "right": "₹15cr planned",
+      "status": "planned",
+      "projectId": "lumino-industries-ipo-capex"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "Sep 2026",
+     "tone": "done",
+     "text": "IPO raises ₹500cr of new money; ₹264cr of debt repaid by 30 September, ₹75cr more due by 15 November"
+    },
+    {
+     "when": "Q4 FY27",
+     "tone": "next",
+     "milestones": [
+      "lumino-industries-ranihati-m1"
+     ],
+     "text": "MV cable production from about December 2026 or early January 2027; six EHV substations due to be handed over by March 2027"
+    },
+    {
+     "when": "Q3 FY28",
+     "tone": "later",
+     "milestones": [
+      "lumino-industries-ranihati-m2"
+     ]
+    },
+    {
+     "when": "FY28",
+     "tone": "later",
+     "milestones": [
+      "lumino-industries-ipo-capex-m1"
+     ],
+     "text": "Eligible for 765 kV substation tenders once the six substations are handed over"
+    },
+    {
+     "when": "Q1 FY29",
+     "tone": "later",
+     "milestones": [
+      "lumino-industries-ranihati-m3"
+     ]
+    }
+   ],
+   "notes": [
+    "H1 FY27 tonnage use about 60–62% (13,781 MT against 15,800 MT a year earlier), about 80% effective because AL-59 and HTLS take about 1.5 times the machine time",
+    "EPC has no plant capacity: ₹1,963cr of orders at September 2026, about three years of work",
+    "The presentation's overview slide says ₹200cr and a start in phases from H2 FY28; its project slide and the call say ₹180cr and Q4 FY27"
+   ],
+   "source": "Q2 FY27 call (5 Nov 2026), investor presentation (Nov 2026), prospectus (Sep 2026)",
+   "fingerprint": "d86c109728729aeb",
+   "checkedOn": "2026-12-23"
   }
  ]
 }

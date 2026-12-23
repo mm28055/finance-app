@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:47:38.461Z",
+ "updated": "2026-12-23T09:49:45.300Z",
  "reports": [
   {
    "company": "Aartech Solonics",
@@ -7903,6 +7903,16 @@
    "company": "Runwal Enterprises",
    "year": "NONE",
    "why": "No annual report as a listed company; the red herring prospectus (RHP, Sep 2026) stands in for it."
+  },
+  {
+   "company": "Orient Cables",
+   "year": "NONE",
+   "why": "the prospectus (RHP, Sep 2026) stands in for the annual report"
+  },
+  {
+   "company": "Lumino Industries",
+   "year": "NONE",
+   "why": "the prospectus (Sep 2026) stands in for the annual report"
   }
  ]
 }

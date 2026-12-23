@@ -2,6 +2,191 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const cablesCharts: Record<string, ProfileCharts> = {
+    "Lumino Industries": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 54
+                },
+                {
+                    "label": "Staff",
+                    "share": 4
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 42
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Aluminium price",
+            "periods": [
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q4 FY26",
+                "Q1 FY27",
+                "Q2 FY27"
+            ],
+            "margin": [
+                12.1,
+                12.4,
+                12.6,
+                13.6,
+                12.7
+            ],
+            "index": [
+                100,
+                103,
+                120,
+                139,
+                null
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                60,
+                51,
+                157,
+                233,
+                253
+            ],
+            "ocf": [
+                -35,
+                72,
+                -92,
+                -239,
+                156
+            ],
+            "fcf": [
+                -45,
+                53,
+                -114,
+                -289,
+                104
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "14.4x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "8.8x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹150cr",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "-18%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "12%"
+            }
+        ],
+        "statsAsOf": "23 Dec 2026"
+    },
+    "Orient Cables": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 80
+                },
+                {
+                    "label": "Staff",
+                    "share": 5
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 15
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Copper price",
+            "periods": [
+                "Q1 FY27",
+                "Q2 FY27"
+            ],
+            "margin": [
+                11.2,
+                11.9
+            ],
+            "index": [
+                100,
+                null
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                60,
+                86,
+                98
+            ],
+            "ocf": [
+                42,
+                -10,
+                -27
+            ],
+            "fcf": [
+                null,
+                null,
+                -100
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "73.0x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "42.3x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹222cr",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "n/m",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "8%"
+            }
+        ],
+        "statsAsOf": "23 Dec 2026"
+    },
     "RR Kabel Ltd.": {
         "costSplit": {
             "year": "FY26",
@@ -1705,6 +1890,18 @@ export const cablesCharts: Record<string, ProfileCharts> = {
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const cablesValuationInputs: Record<string, ValuationInput> = {
+    "Lumino Industries": {
+        "netDebt": 150,
+        "ttmEbitda": 308,
+        "mcapAtWriting": 2569,
+        "peAtWriting": 14.4
+    },
+    "Orient Cables": {
+        "netDebt": 222,
+        "ttmEbitda": 98,
+        "mcapAtWriting": 3927,
+        "peAtWriting": 73
+    },
     "RR Kabel Ltd.": {
         "netDebt": -9,
         "ttmEbitda": 925.0,

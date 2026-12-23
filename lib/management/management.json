@@ -41242,6 +41242,127 @@
     "Screener shareholding (October 2026)"
    ],
    "updatedOn": "2026-12-23"
+  },
+  {
+   "company": "Orient Cables",
+   "sector": "Cables",
+   "style": "Founder-led",
+   "styleNote": "Founded in 2005 by Vipul Nagpal, who is Chairman and MD and leads the calls with the CFO. His wife Garima Nagpal and son Vardaan Nagpal are whole-time directors; the family and two family trusts held 99.99% before the October 2026 IPO, sold ₹232cr of shares in it and hold 80.71% now. The board has three independent directors.",
+   "people": [
+    {
+     "name": "Vipul Nagpal",
+     "role": "Founder, Chairman and Managing Director",
+     "since": "Since incorporation, 15 September 2005",
+     "family": true,
+     "relation": "Founder and promoter",
+     "bio": "B.Com (Hons) from Shri Ram College of Commerce, Delhi University; MBA from the University of Illinois at Urbana-Champaign. 20+ years in wires and cables; responsible for strategy, new business, market share and new products. Held 24.23% before the IPO (RHP) and sold up to ₹67.2cr of shares in it; settlor of the Vipul Family Trust, which sold up to ₹52cr. Fixed pay ₹1.5cr a year from July 2025."
+    },
+    {
+     "name": "Garima Nagpal",
+     "role": "Whole-time Director",
+     "since": "Since incorporation, 15 September 2005",
+     "family": true,
+     "relation": "Promoter; wife of Vipul Nagpal",
+     "bio": "BA, Delhi University; 20+ years in wires and cables; oversees people and talent development. Held 5.67% before the IPO (RHP) and sold up to ₹15.7cr in it; settlor of the Garima Family Trust, which sold up to ₹97.1cr. Fixed pay ₹0.6cr a year."
+    },
+    {
+     "name": "Vardaan Nagpal",
+     "role": "Whole-time Director",
+     "since": "With the company since February 2020; whole-time director from March 2025",
+     "family": true,
+     "relation": "Son of Vipul and Garima Nagpal",
+     "bio": "BA (digital culture), King's College London; FIDE International Master in chess (2018). Leads strategic initiatives, joint ventures (such as CoreLink with Aditya Infotech), acquisitions and new product lines. Held 0.10% before the IPO. Fixed pay ₹0.4cr a year."
+    },
+    {
+     "name": "Rahul Sharma",
+     "role": "Chief Financial Officer",
+     "since": "14 November 2025",
+     "family": false,
+     "bio": "Chartered accountant who has passed all three CFA levels; B.Com (Delhi University). 14+ years in finance, earlier at Tata Chemicals, Jubilant FoodWorks, Johnson Matthey India and SIG Combibloc. Replaced Rakesh Khurmi, CFO from October 2024 to November 2025. Presented the numbers on the Q2 FY27 call."
+    },
+    {
+     "name": "Farogh Alam",
+     "role": "Executive Vice President – Operations",
+     "since": "Re-designated 1 April 2025",
+     "family": false,
+     "bio": "19+ years in wires and cables, earlier at Mandeep Cables and Ultratec Industries; runs manufacturing, plant operations and new product development. The prospectus notes his bachelor's degree certificate could not be traced. Paid ₹0.54cr in FY26."
+    },
+    {
+     "name": "Mona Kaushik",
+     "role": "Company Secretary and Compliance Officer",
+     "since": "Joined 3 June 2024; company secretary from 30 November 2024",
+     "family": false,
+     "bio": "LLB (Chaudhary Charan Singh University), associate member of the ICSI; 12+ years in secretarial work, earlier at Interarch Building Products and Rajasthan Antibiotics."
+    }
+   ],
+   "changes": "Independent directors are Anil Gupta (ex-CEO of NEC Technologies India, from March 2025), Rohit Himatsingka (ex-Black Box Network Services, from May 2025) and Manu Narang Wadhwa (ex-CHRO of Sony Pictures Networks, from August 2026). The company listed on 5 October 2026 after a ₹320cr fresh issue and a ₹232cr promoter offer for sale at ₹272 a share.",
+   "sources": [
+    "Red Herring Prospectus (Sep 2026): https://www.sebi.gov.in/sebi_data/attachdocs/sep-2026/1790144515401.pdf",
+    "Q2 FY27 investor presentation and call (13 Nov 2026)",
+    "Screener shareholding (Oct 2026)"
+   ],
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "company": "Lumino Industries",
+   "sector": "Cables",
+   "style": "Family-run",
+   "styleNote": "Three generations of the Goel family run it: Purushottam Dass Goel, in the power-equipment business since 1989, is non-executive chairperson; his son Devendra Goel is MD and leads the calls; grandson Jay Goel is whole-time director for operations. Before the September 2026 IPO Devendra held 49.03% and Jay 35.54%; they sold ₹150cr and ₹50cr of shares in it. Promoters hold 71.97% now and personally guarantee the working-capital loans. A promoter-linked MSME, P.S. Enterprise, supplies part of the aluminium. Three independent directors joined in December 2024.",
+   "people": [
+    {
+     "name": "Purushottam Dass Goel",
+     "role": "Chairperson and Non-Executive Director",
+     "since": "With the company since 30 March 2005; in the business since 1989",
+     "family": true,
+     "relation": "Founder; father of Devendra Goel",
+     "bio": "No formal education; built the business from a 1989 trading partnership into a conductor and cable maker. Awarded by the Federation of Small and Medium Industries, West Bengal. CRISIL calls him the key promoter, instrumental in expansion and client relationships."
+    },
+    {
+     "name": "Devendra Goel",
+     "role": "Managing Director",
+     "since": "4 April 2005",
+     "family": true,
+     "relation": "Promoter; son of Purushottam Dass Goel",
+     "bio": "B.Com, University of Calcutta. Heads marketing, finance and administration. Held 49.03% before the IPO (prospectus) and sold ₹150cr of shares in it, leaving about 33.2%."
+    },
+    {
+     "name": "Jay Goel",
+     "role": "Whole-time Director",
+     "since": "2 August 2018",
+     "family": true,
+     "relation": "Promoter; son of Devendra Goel",
+     "bio": "Bachelor's in science management, Bentley University, Massachusetts. Runs operations and business development and owns the ESG agenda. Held 35.54% before the IPO and sold ₹50cr in it, leaving about 26.4%."
+    },
+    {
+     "name": "Hemant Bhuwania",
+     "role": "Chief Financial Officer",
+     "since": "Joined April 2025; CFO since July 2025",
+     "family": false,
+     "bio": "Chartered accountant, B.Com (University of Calcutta). Oversees finance, accounts, treasury, planning and internal controls; presented the numbers on the Q2 FY27 call."
+    },
+    {
+     "name": "Ajay Kumar Luharuka",
+     "role": "Joint Chief Financial Officer",
+     "since": "With the company since 2013",
+     "family": false,
+     "bio": "Chartered accountant, B.Com (University of Calcutta). Handles treasury, financial planning, taxation and risk management."
+    },
+    {
+     "name": "Vivek Jain",
+     "role": "Company Secretary and Compliance Officer",
+     "since": "Joined December 2025; company secretary since January 2026",
+     "family": false,
+     "bio": "Company secretary with over a decade at NSE- and BSE-listed companies; handles listing compliance, governance and filings."
+    }
+   ],
+   "changes": "Independent directors since 20 December 2024: Hemant Sultania (CA and CS; ex-CFO of Dr. Lal PathLabs, Vaibhav Global and Aakash Educational Services), Amitabh Mathur (ex-director, BHEL) and Shalu Laxmanraj Bhandari (practising company secretary). The company listed on 3 September 2026 after a ₹500cr fresh issue and a ₹200cr promoter offer for sale at ₹82.",
+   "sources": [
+    "Prospectus (Sep 2026): https://www.sebi.gov.in/sebi_data/attachdocs/sep-2026/1788760904072.pdf",
+    "Investor presentation (Nov 2026) and Q2 FY27 call (5 Nov 2026)",
+    "CRISIL rating rationale (11 Sep 2026)",
+    "Screener shareholding (Sep 2026)"
+   ],
+   "updatedOn": "2026-12-23"
   }
  ]
 }

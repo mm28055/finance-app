@@ -38,8 +38,6 @@ export const PLACEMENTS: Record<string, Record<string, string>> = {
     'Realty': {
     },
     'Cables': {
-        'Orient Cables': 'Optical fibre, fibre cable and telecom networks — sold to telcos, data centres and governments',
-        'Lumino Industries': 'Utility cables, conductors and projects — sold by tender',
     },
     'Construction': {
         'LCC Projects': 'Multi-segment contractors for state governments — water, buildings, power lines',

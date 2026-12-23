@@ -17401,6 +17401,86 @@
    "status": "planned",
    "capacityAdd": "2.4 GW of cells (half owned), against its 1.552 GW module line",
    "source": "Q2 FY27 results release 13 Nov 2026 (NSE): board approved in September 2026; commercial production targeted by June 2027"
+  },
+  {
+   "id": "orient-cables-ipo-machinery",
+   "company": "Orient Cables",
+   "sector": "Cables",
+   "name": "IPO-funded machinery and civil works, Bhiwadi",
+   "what": "Machinery, testing equipment and civil works, mainly at Unit II Bhiwadi, including foundations for two 3.0 MeV e-beam reactors; vendor quotations total ₹99.8cr, no orders placed at the RHP date",
+   "cost": "₹91.5cr from IPO money (₹3cr FY27, ₹50cr FY28, ₹38.5cr FY29); any excess from internal cash or debt",
+   "expectedStart": "FY28–FY29",
+   "adds": "+3,59,520 km of cable a year (8,95,776 km at June 2026 to 12,55,296 km) and +1.224 crore pieces a year (50.4 lakh to 1.728 crore)",
+   "capacityAdd": "+3,59,520 km a year",
+   "status": "planned",
+   "source": "Red Herring Prospectus (Sep 2026), Objects of the Offer",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "orient-cables-bhiwadi-unit-iv",
+   "company": "Orient Cables",
+   "sector": "Cables",
+   "name": "New 11-acre Bhiwadi plant (Unit IV)",
+   "what": "Its largest plant, on 42,530 sq m at Chopanki, Bhiwadi, adding high- and medium-voltage power cable lines aimed at renewable energy as well as more cable capacity",
+   "cost": "land ₹40.0cr (bought FY26); plant cost not disclosed",
+   "expectedStart": "H1 FY28 (completion); revenue from FY29",
+   "adds": "lifts revenue potential from ₹2,800–2,900cr to ₹4,500cr-plus from FY29, per management",
+   "status": "building",
+   "source": "Q2 FY27 call (13 Nov 2026): civil construction progressing, completion expected in H1 FY28; RHP (land cost)",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "orient-cables-corelink-jv",
+   "company": "Orient Cables",
+   "sector": "Cables",
+   "name": "CoreLink Cable Technology (50:50 JV with Aditya Infotech)",
+   "what": "Plant making LAN and CCTV cable and terminated camera assemblies for Aditya Infotech (CP Plus) and its affiliates, and for Orient Cables to sell on",
+   "cost": "not disclosed",
+   "expectedStart": "Q4 FY27",
+   "adds": "a captive buyer for LAN and CCTV cable; size not disclosed",
+   "status": "building",
+   "source": "Q2 FY27 call and presentation (Nov 2026): machinery installation and commissioning under way, commercial production from Q4 FY27",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "orient-cables-ev-charging",
+   "company": "Orient Cables",
+   "sector": "Cables",
+   "name": "EV charging guns and cable assemblies (OCL Greentech, 51%)",
+   "what": "In-house EV charging guns and cable assemblies sold under OCL Greentech's brand to charger makers; TUV and ARAI approvals and supplier status with key carmakers received",
+   "cost": "not disclosed",
+   "expectedStart": "Q2 FY27 (first supplies)",
+   "adds": "size not disclosed; full use of the line targeted from Q4 FY27",
+   "status": "ramping",
+   "source": "Q2 FY27 call and presentation (Nov 2026)",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "lumino-industries-ranihati",
+   "company": "Lumino Industries",
+   "sector": "Cables",
+   "name": "Ranihati cable plant (Unit III), Howrah",
+   "what": "Greenfield plant on 15 acres with 2.5 lakh sq ft built, making LT and HT power cables up to 66 kV (concentric, quad, control, MV covered conductor, solar, instrumentation and railway-signalling cable), with room for 132 kV EHV cable later",
+   "cost": "₹180cr (presentation project slide; the overview slide says ₹200cr)",
+   "expectedStart": "Q4 FY27 (phase 1); complete Q1 FY29",
+   "adds": "+35,000 MT a year in phases: 10,000 MT Q4 FY27, 10,000 MT Q3 FY28, 15,000 MT Q1 FY29; total capacity 40,000 to 75,000 MT",
+   "capacityAdd": "+35,000 MT a year",
+   "status": "building",
+   "source": "Q2 FY27 call: MV production from about December 2026 or the first week of January 2027, 70–75% use of phase 1 in FY28; presentation slide 8 (₹180cr, Q4 FY27 start); slide 4 says ₹200cr and operations in phases from H2 FY28",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "lumino-industries-ipo-capex",
+   "company": "Lumino Industries",
+   "sector": "Cables",
+   "name": "IPO-funded machinery at an existing plant",
+   "what": "Equipment and machinery, civil works and interior development at an existing manufacturing facility; no orders placed at the prospectus date",
+   "cost": "₹15.0cr from IPO money (₹7.5cr FY27, ₹7.5cr FY28)",
+   "expectedStart": "FY27–FY28",
+   "adds": "not stated",
+   "status": "planned",
+   "source": "Prospectus (Sep 2026), Objects of the Offer",
+   "updatedOn": "2026-12-23"
   }
  ]
 }
