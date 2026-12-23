@@ -360,9 +360,14 @@ export const CompanyRow = ({ company, colorTheme = { bg: 'bg-[#D4E5F7]', text: '
     };
 
     // Determine effective colors
+    // A company with saved notes gets a light grey badge (unless a colour was picked for it),
+    // so the list shows at a glance which ones have notes.
+    const hasNotes = !!(detail ? localNotes : company.notes || '').trim();
     const effectiveTheme = customColorTag && COLOR_THEMES[customColorTag as ColorThemeKey]
         ? COLOR_THEMES[customColorTag as ColorThemeKey]
-        : colorTheme;
+        : hasNotes
+            ? { bg: 'bg-gray-200', text: 'text-gray-500' }
+            : colorTheme;
 
     return (
         <div className="border-b border-gray-100 last:border-0 relative">
