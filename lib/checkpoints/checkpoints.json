@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "checkpoints": [
   {
    "id": "krishna-defence-and-allied-industries-q3fy27-1",
@@ -28012,7 +28012,15 @@
    "text": "Operating cash back to 80–85% of profit by Q3, as promised (about 41% in Q1)",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "pending",
+   "promise": true,
+   "revisions": [
+    {
+     "on": "2026-11-02",
+     "kind": "changed",
+     "text": "Now aims for about 80% of profit for full-year FY27, not 80–85% by Q3; H1 was 64.9%."
+    }
+   ]
   },
   {
    "id": "affle-3i-q2fy27-1",
@@ -28027,7 +28035,9 @@
    "status": "met",
    "actual": "21.2%",
    "resolvedOn": "2026-12-23",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "promise": true,
+   "outcome": "Management credits broad-based growth: 18.2% more paid conversions at a better rate each, with developed markets up 22.3% and India and emerging markets up 20.8%."
   },
   {
    "id": "affle-3i-q4fy27-1",
@@ -28045,7 +28055,8 @@
    "text": "The larger acquisition completed by early 2027, at a sound margin; Bobble AI stake dealt with",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "pending",
+   "promise": true
   },
   {
    "id": "e2e-networks-q2fy27-1",
@@ -43594,7 +43605,8 @@
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
    "status": "pending",
-   "project": "affle-3i-bigdeal"
+   "project": "affle-3i-bigdeal",
+   "promise": true
   },
   {
    "id": "protean-egov-aadhaar-m1",
@@ -74033,6 +74045,46 @@
    "createdOn": "2026-12-23",
    "status": "pending",
    "project": "hero-motors-munjal-stp"
+  },
+  {
+   "id": "affle-3i-q4fy27-3",
+   "company": "Affle 3i",
+   "sector": "Software",
+   "text": "Operating cash at about 80% of profit for full-year FY27 (64.9% in H1)",
+   "due": "Q4 FY27",
+   "replaces": "affle-3i-q3fy27-1",
+   "promise": true,
+   "source": "call",
+   "createdOn": "2026-12-24",
+   "status": "pending"
+  },
+  {
+   "id": "affle-3i-q3fy27-2",
+   "company": "Affle 3i",
+   "sector": "Software",
+   "text": "Perion's shareholders approve Affle's $11.70 per share offer at the 31 December 2026 meeting (rival bidder withdrew on 20 December)",
+   "due": "Q3 FY27",
+   "ifMet": "Main shareholder hurdle cleared; regulatory clearances and closing remain.",
+   "ifMissed": "The roughly $420m deal stalls and early-2027 closing is in doubt.",
+   "promise": false,
+   "source": "call",
+   "evidence": "Q2 FY27 call: the announcement made for the execution of the definitive agreement with regards to the acquisition of Perion Network Ltd. by the Step down Subsidiary of the Company",
+   "createdOn": "2026-12-24",
+   "status": "pending"
+  },
+  {
+   "id": "affle-3i-q3fy27-3",
+   "company": "Affle 3i",
+   "sector": "Software",
+   "text": "India adjusted revenue growth reaches 20% or more year on year in Q3 FY27 (about 18.1% in Q2 FY27)",
+   "due": "Q3 FY27",
+   "ifMet": "The Q2 slowdown was largely festival timing, as management suggested.",
+   "ifMissed": "India is slowing for reasons beyond the timing of Diwali.",
+   "promise": false,
+   "source": "call",
+   "evidence": "Q2 FY27 call: Within India, adjusted revenue growth stood at approximately 18.1%. This was partly influenced by a stronger comparative base, as Diwali fell in early October last year",
+   "createdOn": "2026-12-24",
+   "status": "pending"
   }
  ]
 }
