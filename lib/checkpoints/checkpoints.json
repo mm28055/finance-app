@@ -306,7 +306,8 @@
    "status": "met",
    "actual": "37.7%",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 37.7% is above the 32–35% guide, but operating cash is still negative."
   },
   {
    "id": "unimech-aerospace-q2fy27-1",
@@ -1911,7 +1912,8 @@
    "status": "missed",
    "actual": "8.0%",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is weaker: the margin without other income fell to 8%, further from the 10% the card waits for."
   },
   {
    "id": "carraro-india-q2fy27-2",
@@ -2947,7 +2949,8 @@
    "status": "met",
    "actual": "12.2%",
    "resolvedOn": "2026-11-18",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 12.2% sits inside the 12–13.5% band."
   },
   {
    "id": "suprajit-engineering-q2fy27-3",
@@ -4669,7 +4672,8 @@
    "status": "met",
    "actual": "13.1%",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 13.1% is at the bottom of the 13–15% band."
   },
   {
    "id": "tatva-chintan-q2fy27-1",
@@ -4841,7 +4845,8 @@
    "status": "met",
    "actual": "23.2%",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 23.2% is inside the 22–24% guide; the debt-funded acquisitions remain the concern."
   },
   {
    "id": "anupam-rasayan-q2fy27-2",
@@ -5073,7 +5078,8 @@
    "status": "missed",
    "actual": "11.7%",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is weaker: 11.7% is well below the 16% floor guided even before R-32, so the wait for the new plant matters more."
   },
   {
    "id": "tanfac-industries-q3fy27-1",
@@ -6529,7 +6535,8 @@
    "status": "partly",
    "actual": "12.4%",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 12.4% is a little below the 13–14% guide; the pledge is still the issue."
   },
   {
    "id": "afcons-infra-q2fy27-1",
@@ -7278,7 +7285,8 @@
    "status": "met",
    "actual": "21.9%",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 21.9% stayed above the 20% red line through the pay revision."
   },
   {
    "id": "rites-q4fy27-1",
@@ -7482,7 +7490,8 @@
    "status": "met",
    "actual": "₹1,035cr",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is a little stronger: revenue is back above ₹1,000cr (₹1,035cr), one of the two conditions; Pune–Shirur financing is the other."
   },
   {
    "id": "welspun-enterp-q2fy27-2",
@@ -8301,7 +8310,8 @@
    "status": "missed",
    "actual": "7.8%",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is weaker: 7.8% is far below CRISIL's 14% downgrade trigger, so a rating downgrade is a real risk."
   },
   {
    "id": "all-time-plastic-q3fy27-1",
@@ -10122,7 +10132,8 @@
    "status": "met",
    "actual": "₹195cr",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is a little stronger: H1 revenue of ₹195cr beat the ₹140–150cr expected by about a third."
   },
   {
    "id": "yash-highvoltage-h1fy27-2",
@@ -10489,7 +10500,8 @@
    "status": "met",
    "actual": "13.4%",
    "resolvedOn": "2026-11-13",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 13.4% held inside the 13–14% band despite costlier chips; cash still has to catch up with profit."
   },
   {
    "id": "ikio-technologies-q4fy27-1",
@@ -10665,7 +10677,8 @@
    "status": "met",
    "actual": "₹225cr",
    "resolvedOn": "2026-11-13",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: H1 revenue of ₹225cr beat ₹200cr, but profit still has to turn into cash."
   },
   {
    "id": "aimtron-h1fy27-2",
@@ -10689,7 +10702,8 @@
    "status": "met",
    "actual": "21.8%",
    "resolvedOn": "2026-11-13",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 21.8% sits inside the 20–22% guide; cash is the open question."
   },
   {
    "id": "aimtron-h2fy27-1",
@@ -11418,7 +11432,8 @@
    "status": "met",
    "actual": "25.7%",
    "resolvedOn": "2026-11-18",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 25.7% sits inside the 25–27% guide; governance remains the issue."
   },
   {
    "id": "manorama-industries-q2fy27-2",
@@ -11697,7 +11712,8 @@
    "status": "met",
    "actual": "13.2%",
    "resolvedOn": "2026-11-13",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 13.2% held near 13%, but the 14% the card waits for has not arrived."
   },
   {
    "id": "mrs-bectors-food-q4fy27-1",
@@ -12027,7 +12043,8 @@
    "status": "met",
    "actual": "30.5%",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: the margin is back above 30% as the price rise came through; the price still asks for more growth than I expect."
   },
   {
    "id": "happy-forgings-q3fy27-1",
@@ -14050,7 +14067,8 @@
    "status": "partly",
    "actual": "₹182cr",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: ₹182cr is a little short of ₹200cr in a reset year."
   },
   {
    "id": "the-anup-enginee-q2fy27-2",
@@ -14065,7 +14083,8 @@
    "status": "missed",
    "actual": "9.6%",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is weaker: 9.6% is far below the 15% recovery, so the reset year is deeper than hoped and cash is still the main problem."
   },
   {
    "id": "the-anup-enginee-q2fy27-3",
@@ -14179,7 +14198,8 @@
    "status": "met",
    "actual": "17.4%",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 17.4% beat the 14–15% guide, but operating cash is still far behind profit."
   },
   {
    "id": "aditya-infotech-q4fy27-1",
@@ -14253,7 +14273,8 @@
    "status": "missed",
    "actual": "11.5%",
    "resolvedOn": "2026-11-13",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is weaker: the first full Molycop quarter ran at 11.5% on Screener's basis against the 15% guided, so the combined business earns less than promised while the debt is high."
   },
   {
    "id": "tega-industries-q4fy27-1",
@@ -14877,7 +14898,8 @@
    "status": "missed",
    "actual": "29.0%",
    "resolvedOn": "2026-11-13",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 29% is just under the '30% and above' guide; the problem is still that profit does not arrive as cash."
   },
   {
    "id": "omnitech-engineering-q4fy27-1",
@@ -15135,7 +15157,8 @@
    "status": "met",
    "actual": "93.9%",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: H1 revenue grew 94%, well above the 40–50% guide, but operating cash is negative."
   },
   {
    "id": "concord-control-h2fy27-1",
@@ -15159,7 +15182,8 @@
    "status": "met",
    "actual": "₹316cr",
    "resolvedOn": "2026-11-18",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: standalone revenue of ₹316cr beat ₹300cr."
   },
   {
    "id": "hind-rectifiers-q2fy27-2",
@@ -15175,7 +15199,8 @@
    "status": "missed",
    "actual": "₹795cr",
    "resolvedOn": "2026-11-18",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: the order book rose to ₹795cr from ₹740cr but is still well short of ₹1,000cr."
   },
   {
    "id": "hind-rectifiers-q4fy27-1",
@@ -15565,7 +15590,8 @@
    "status": "missed",
    "actual": "₹149cr",
    "resolvedOn": "2026-11-17",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is weaker: ₹149cr is well short of the ₹175cr a quarter the FY27 guide needs, another miss."
   },
   {
    "id": "scoda-tubes-q4fy27-1",
@@ -15614,7 +15640,8 @@
    "status": "missed",
    "actual": "14.4%",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 14.4% is well short of 17%, so the margin lift from fittings and spools is still unproven."
   },
   {
    "id": "venus-pipes-and-tubes-q3fy27-1",
@@ -16155,7 +16182,8 @@
    "status": "missed",
    "actual": "8.6%",
    "resolvedOn": "2026-11-18",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is a little weaker: 8.6% is below the ~10% guide and further from FY26's 13%."
   },
   {
    "id": "ardee-industries-q4fy27-1",
@@ -16258,7 +16286,8 @@
    "status": "missed",
    "actual": "14.1%",
    "resolvedOn": "2026-11-17",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is weaker: the margin fell to 14% from Q1's 17%, far from the normal 23%."
   },
   {
    "id": "cmr-green-tech-q4fy27-1",
@@ -16999,7 +17028,8 @@
    "status": "missed",
    "actual": "8.2%",
    "resolvedOn": "2026-11-13",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is a little weaker: 8.2% is short of the 10% guided as drum prices fell; the new plants still have to fill."
   },
   {
    "id": "pyramid-technoplast-q4fy27-1",
@@ -17407,7 +17437,8 @@
    "status": "missed",
    "actual": "21.8%",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is weaker: 21.8% fell further from Q1's 25%, far below the 32–35% guide, so the margin recovery the card waits for has not started."
   },
   {
    "id": "supriya-lifescience-q3fy27-1",
@@ -17491,7 +17522,8 @@
    "status": "met",
    "actual": "127.9%",
    "resolvedOn": "2026-11-13",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is stronger: revenue more than doubled on the year (+128%) after five weak quarters, the growth return the card waited for."
   },
   {
    "id": "blue-jet-healthcare-q3fy27-1",
@@ -19908,7 +19940,8 @@
    "status": "partly",
    "actual": "44.2%",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: growth of 44% is a touch below 45%; cash remains the problem."
   },
   {
    "id": "macfos-q2fy27-3",
@@ -20175,7 +20208,8 @@
    "status": "met",
    "actual": "₹674cr",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: ₹674cr beat ₹600cr; the newer businesses' losses are still what matters."
   },
   {
    "id": "shiprocket-q4fy27-1",
@@ -21346,7 +21380,8 @@
    "status": "met",
    "actual": "5.3%",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 5.3% holds the 5% target; operating cash is still the condition."
   },
   {
    "id": "entero-q4fy27-1",
@@ -22482,7 +22517,8 @@
    "status": "met",
    "actual": "42.6%",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: growth of 43% meets the 'rule of 50'; the promoter money flows remain the issue."
   },
   {
    "id": "mobavenue-ai-tech-q2fy27-3",
@@ -22497,7 +22533,8 @@
    "status": "met",
    "actual": "20.8%",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 20.8% meets the 20% half of the 'rule of 50'."
   },
   {
    "id": "mobavenue-ai-tech-q2fy27-4",
@@ -22939,7 +22976,8 @@
    "status": "missed",
    "actual": "26.9%",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is a little weaker: growth slowed to 27% from Q1's 32%, below the ~30% aspiration."
   },
   {
    "id": "amagi-media-labs-q4fy27-1",
@@ -23020,7 +23058,8 @@
    "status": "partly",
    "actual": "₹68cr",
    "resolvedOn": "2026-11-17",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: ₹68cr is up from ₹56cr but below ₹75cr; the growth story is still unproven."
   },
   {
    "id": "network-people-services-q3fy27-1",
@@ -24546,7 +24585,8 @@
    "status": "met",
    "actual": "15.1%",
    "resolvedOn": "2026-11-18",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 15.1% holds the 15–16% target despite steel."
   },
   {
    "id": "action-const-eq-q4fy27-1",
@@ -24843,7 +24883,8 @@
    "status": "missed",
    "actual": "-39.0%",
    "resolvedOn": "2026-11-18",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: revenue was still 39% below a year earlier, a sixth quarter of decline."
   },
   {
    "id": "ola-electric-q3fy27-1",
@@ -36611,7 +36652,8 @@
    "status": "met",
    "actual": "40.1%",
    "resolvedOn": "2026-11-18",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 40.1% held the 40–41% normalised margin while it spent on stores and marketing."
   },
   {
    "id": "rentomojo-q2fy27-3",
@@ -37054,7 +37096,8 @@
    "status": "partly",
    "actual": "17.1%",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is a little weaker: 17.1% is below the 18% floor management called sustainable, so price cuts or cheaper panels are eating into the margin."
   },
   {
    "id": "utlsolar-q2fy27-2",
@@ -38068,7 +38111,8 @@
    "status": "met",
    "actual": "₹1,272cr",
    "resolvedOn": "2026-11-16",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "The case is a little stronger: ₹1,272cr beat ₹1,150cr, so STEAG's contracts are converting on schedule."
   },
   {
    "id": "bluspring-q4fy27-1",
@@ -39122,7 +39166,8 @@
    "status": "partly",
    "actual": "23.8%",
    "resolvedOn": "2026-11-13",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "outcome": "No change to the view: 23.8% is close to the 24–25% target, up from 19.6%, so the OEM price increases are mostly coming through."
   },
   {
    "id": "htel-q4fy27-1",
