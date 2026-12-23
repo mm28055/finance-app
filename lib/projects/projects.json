@@ -13467,9 +13467,15 @@
    "expectedStart": "Q2 FY27",
    "adds": "About 200 MW of cells a month once running; 18–20% margins on DCR cells (management)",
    "status": "started",
-   "source": "Q1 FY27 call",
-   "updatedOn": "2026-09-29",
-   "capacityAdd": "+2.4 GW of cells (new) and +4 GW of modules (4.8 to 8.8 GW, +83%)"
+   "source": "NSE filing 2 Nov 2026: commercial module production began at Gopalpur under Phase I, about 1.3 GW of the 4 GW; Q1 FY27 call (Aug 2026)",
+   "updatedOn": "2026-12-23",
+   "capacityAdd": "+2.4 GW of cells (new) and +4 GW of modules (4.8 to 8.8 GW, +83%)",
+   "revisions": [
+    {
+     "on": "2026-11-02",
+     "text": "Commercial module production began on 2 Nov 2026 with about 1.3 GW of the 4 GW; the rest is to be commissioned in later phases, with no dates given (the Q1 FY27 call had described the whole module line as nearing ramp-up)."
+    }
+   ]
   },
   {
    "id": "saatvik-green-odisha-2",
@@ -17296,6 +17302,19 @@
    "capacityAdd": "85.5 to 155 million units a month (+81%)",
    "adds": "output ramps up from Q4 FY27",
    "source": "Q2 FY27 results release 1 Nov 2026 (NSE): expansion complete"
+  },
+  {
+   "updatedOn": "2026-12-23",
+   "id": "nelcast-ponneri",
+   "company": "Nelcast",
+   "sector": "Auto Related",
+   "name": "Ponneri furnace addition",
+   "what": "An extra furnace at the Ponneri foundry, which ran 100% full in Q1 FY27; installed, waiting for more sanctioned power",
+   "cost": "part of regular capex",
+   "expectedStart": "Q4 FY27",
+   "status": "building",
+   "capacityAdd": "Ponneri from 40,000 to 60,000 t a year (+50%; about +13% on the company's ~160,000 t)",
+   "source": "NSE filing 2 Nov 2026 (board noted the expansion): capacity available from January 2027"
   }
  ]
 }

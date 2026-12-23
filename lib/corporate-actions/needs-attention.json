@@ -4556,7 +4556,8 @@
     "sector": "Solar PV Cells EPC",
     "subject": "Projects: started commercial production of 1.3 GW of solar modules at Gopalpur (2 Nov 2026)",
     "why": "Filing of 2026-11-02: The company's wholly owned subsidiary has commenced commercial production of solar PV modules at its new facility in Gopalpur, Odisha. Phase I operations have begun with a capacity of approximately 1.3 GW out of the proposed 4 GW. The new capacity forms part of the company's IPO objects and will significantly enhance its production scale. Move the matching project's status on (or add the new project with 1–3 milestones), settle its due milestone, update capacity, redraw and stamp the picture, and correct the note and card once. Raised by the 4 Nov 2026 weekly review (filings pass), which had reached its 40-entry limit. Source: https://nsearchives.nseindia.com/corporate/SAATVIK_02112026201412_Reg30odishafacility.pdf",
-    "addedOn": "2026-11-04"
+    "addedOn": "2026-11-04",
+    "handled": "2026-12-23: Read the filing: only about 1.3 GW of the 4 GW module line started on 2 Nov 2026, the rest in later phases; revision added to Odisha phase 1, capacity and picture updated. The cell ALMM milestone stays open (no evidence yet)."
   },
   {
     "company": "Century Plyboards(I)",
@@ -4579,7 +4580,8 @@
     "sector": "Hospitals",
     "subject": "Projects: doubled KIMS Saveera hospital to 500 beds (1 Nov 2026)",
     "why": "Filing of 2026-11-01: The company's subsidiary has expanded the bed capacity at KIMS Saveera Hospital in Anantapur from 250 to 500 beds. The newly inaugurated facilities feature an advanced Oncology Block and a dedicated Mother and Child Block. Move the matching project's status on (or add the new project with 1–3 milestones), settle its due milestone, update capacity, redraw and stamp the picture, and correct the note and card once. Raised by the 4 Nov 2026 weekly review (filings pass), which had reached its 40-entry limit. Source: https://nsearchives.nseindia.com/corporate/KIMS_01112026152901_disclosure_Signed.pdf",
-    "addedOn": "2026-11-04"
+    "addedOn": "2026-11-04",
+    "handled": "2026-12-23: Read the filing: Anantapur (KIMS Saveera) 250 to 500 beds on 1 Nov 2026 added to capacity and the picture (already built, so no project record)."
   },
   {
     "company": "Sai Parenterals",
@@ -4594,7 +4596,8 @@
     "sector": "Auto Related",
     "subject": "Projects: Ponneri plant to expand from 40,000 to 60,000 tonnes a year by January 2027 (2 Nov 2026)",
     "why": "Filing of 2026-11-02: Nelcast has installed an additional furnace at its Ponneri Plant to increase production capacity from 40,000 to 60,000 tonnes per annum. The company is currently awaiting enhancement of its sanctioned power supply to commission the new furnace. The expanded capacity is expected to be available for production from January 2027. Move the matching project's status on (or add the new project with 1–3 milestones), settle its due milestone, update capacity, redraw and stamp the picture, and correct the note and card once. Raised by the 4 Nov 2026 weekly review (filings pass), which had reached its 40-entry limit. Source: https://nsearchives.nseindia.com/corporate/NELCAST_02112026170332_OutcomeBoardMeeting02112026.pdf",
-    "addedOn": "2026-11-04"
+    "addedOn": "2026-11-04",
+    "handled": "2026-12-23: Read the filing: added the Ponneri furnace project (40,000 to 60,000 t from January 2027, awaiting power) with a Q4 FY27 milestone; capacity and picture updated."
   },
   {
     "company": "HEG",

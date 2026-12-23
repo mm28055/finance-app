@@ -44609,6 +44609,16 @@
    "text": "Extra Unit III output ramping up, mostly for Australia and New Zealand",
    "due": "Q4 FY27",
    "project": "sai-parenterals-unit3"
+  },
+  {
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "nelcast-ponneri-m1",
+   "company": "Nelcast",
+   "sector": "Auto Related",
+   "text": "Ponneri at 60,000 t a year with the new furnace running (from January 2027)",
+   "due": "Q4 FY27",
+   "project": "nelcast-ponneri"
   }
  ]
 }
