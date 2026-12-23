@@ -16194,8 +16194,8 @@
   },
   {
    "company": "Happy Forgings",
-   "fingerprint": "c7a36255e36d6bd5",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "ddcbb40f6944a96d",
+   "checkedOn": "2026-12-23",
    "lines": {
     "heading": "How full each line is today (Q1 FY27)",
     "items": [
@@ -16269,6 +16269,14 @@
       "right": "up to ₹170cr; a large part already spent (Aug)",
       "status": "building",
       "projectId": "happy-forgings-solar"
+     },
+     {
+      "name": "₹500cr machining and forging expansion",
+      "sub": "approved 5 Nov 2026 as existing capacity use nears its peak; for passenger-vehicle, industrial and truck-export demand; no dates or capacity figures given",
+      "total": 500,
+      "right": "about ₹500cr approved",
+      "status": "planned",
+      "projectId": "happy-forgings-capex-500"
      }
     ]
    },
@@ -16290,6 +16298,12 @@
       "happy-forgings-heavy-line-m1"
      ],
      "sub": "An 18,000 t vertical upsetter line is under commissioning, trials from Q3 and output from Q4 (taken here to be the heavy line); the Q4 FY26 call had put heavy-line trials in early FY28"
+    },
+    {
+     "when": "5 Nov 2026",
+     "tone": "done",
+     "text": "Board approved about ₹500cr more for machining and extra forging; the ultra-heavy plant and solar plant are on track to contribute from FY28",
+     "sub": "Q2 FY27 results release"
     },
     {
      "when": "Q4 FY27",
@@ -16326,7 +16340,7 @@
      "text": "Heavy line contributes meaningfully; a large European industrial order starts"
     }
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), both official NSE transcripts, and sector note"
+   "source": "Q1 FY27 call (Aug 2026), Q2 FY27 results release 5 Nov 2026 (NSE), Q4 FY26 call (May 2026), both official NSE transcripts, and sector note"
   },
   {
    "company": "Harsha Engineers Int",
@@ -22994,8 +23008,8 @@
   },
   {
    "company": "M & B Engineer.",
-   "fingerprint": "af9976a67a49c03e",
-   "checkedOn": "2026-10-28",
+   "fingerprint": "025568f1461c6aa9",
+   "checkedOn": "2026-12-23",
    "lines": {
     "heading": "How full each plant is (Q1 FY27 call, with FY26)",
     "items": [
@@ -23146,7 +23160,7 @@
     "Output 72,000 t in FY26; 85,000–90,000 t targeted for FY27",
     "Proflex roofing: 21 lakh m² a year, from mobile units"
    ],
-   "source": "Filing of 26 Oct 2026, Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
+   "source": "Filing of 26 Oct 2026, Q2 FY27 results release 5 Nov 2026 (NSE), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
    "recheck": {
     "changes": [
      "Sanand bar redrawn from 100% ('full') to the official 75–80% (Aug: 'near full capacity. 75% to 80%'; May: about 75% is the peak for its product mix); correction to the stored utilisation added",
