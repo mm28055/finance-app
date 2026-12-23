@@ -458,14 +458,14 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Solarworld Energy So',
-        inShort: ["**A contractor that builds solar and battery-storage plants for state-owned power companies**, which has used its IPO money to add a solar-module line, a battery-pack line and a junction-box venture.", "**Good:** a ₹2,727.5cr order book, ₹317cr of net cash and a CRISIL A- rating. **Bad:** it missed its first-year promises, Q1 revenue fell to ₹168cr from ₹592cr in Q4, operating cash was −₹50cr in FY26, and its board wants to move IPO money into a 50:50 cell venture with another company.", "**Verdict:** A rough first year as a listed company, and a change of plan for the money shareholders put in."],
+        inShort: ["**A contractor that builds solar and battery-storage plants for state-owned power companies**, which has used its IPO money to add a solar-module line, a battery-pack line and a junction-box venture.", "**Good:** a ₹2,727.5cr order book, ₹317cr of net cash and a CRISIL A- rating. **Bad:** it missed its first-year promises, Q1 revenue fell to ₹168cr from ₹592cr in Q4, operating cash was −₹50cr in FY26, and IPO money is moving into a 50:50 cell venture with another company.", "**Verdict:** A rough first year as a listed company, and a change of plan for the money shareholders put in."],
         tagline: "Delhi-area solar and battery-storage contractor for state-owned power companies, now adding module, battery-pack and cell manufacturing.",
         revenue: '₹1,376cr (FY26, consolidated)',
         products: [
             { name: 'Solar EPC', text: "Designs and builds utility-scale ground-mounted solar plants, mostly paid for and owned by the state-owned client; 47 projects completed (264 MW AC) and 13 under way (1,405 MW AC), plus some maintenance." },
             { name: 'Battery-storage EPC', text: "582 MW / 1,184 MWh of battery projects under way. Management wants batteries to be 60% of revenue in time." },
             { name: 'Modules, battery packs and junction boxes', text: "A 1.552 GW module line at Roorkee (approved for government projects only in December 2025), a 3.4 GWh battery-pack line ready to start and a 5 GW junction-box joint venture now producing. None is yet a meaningful profit source." },
-            { name: 'Solar cells (planned)', text: "A 1.2 GW cell plant at Pandhurana was an IPO object; the board now wants to put the money instead into a 50:50 joint venture with Rays Power Infra for a 2.4 GW plant at Mohasa (MP), subject to a shareholder vote." },
+            { name: 'Solar cells (planned)', text: "A 1.2 GW cell plant at Pandhurana was an IPO object; the money now goes instead into a 50:50 joint venture with Rays Power Infra for a 2.4 GW plant at Narmadapuram (MP), costing about ₹1,000cr with Solarworld putting in up to ₹420cr, and production targeted by June 2027 (Q2 results release, 13 Nov 2026)." },
         ],
         revenueText: "FY26 revenue was **₹1,376cr, up from ₹545cr**, against about ₹1,500cr promised after the IPO. Revenue is very lumpy: ₹68cr in Q1 FY26, ₹578cr and ₹592cr in Q3 and Q4, then **₹168cr in Q1 FY27**. The company does not split revenue by business. The **order book** was **₹2,727.5cr** at June, about two years of revenue: solar ₹1,588.6cr and batteries ₹1,138.9cr. On the Q4 call management hoped to execute 70–75% of it in FY27, about ₹1,900–2,000cr; it held no Q1 call and gave no update.",
         mixes: [
@@ -480,7 +480,7 @@ const profiles: BusinessProfile[] = [
         competitors: [{ name: 'Sterling and Wilson', note: "The largest listed solar contractor, bidding for the same state-owned and battery tenders at far larger scale." }, { name: 'Road builders entering solar (H.G. Infra, Ceigall, Dilip Buildcon, GR Infraprojects)', note: "Bidding for government solar and battery jobs to fill their order books." }],
         position: "**A mid-sized solar contractor for state-owned clients**, with 1,405 MW (AC) of solar and 1,184 MWh of batteries under construction, small next to Sterling and Wilson; it claims to be among the top three solar contractors by profitability.",
         money: "Net cash of **₹317cr** (Screener) after a September 2025 IPO at ₹351 a share that raised ₹521.7cr net (including a pre-IPO round); even so, borrowings rose from ₹115cr to ₹255cr in FY26 and operating cash was −₹50cr. It spent about ₹750cr over FY25–FY26 on the module line, battery line and junction-box venture. CRISIL rates it A-/Stable; net worth is ₹844.8cr. Promoters hold **65.77%**.",
-        watch: ["The result of the 30 September 2026 AGM vote on moving IPO money into the cell venture (due within two working days).", "Quarterly revenue rising toward ₹400cr (₹244cr in Q2 FY27).", "Operating cash turning positive in H1 FY27."],
+        watch: ["The joint-venture cell plant starting by June 2027, and how much of Solarworld's up to ₹420cr it needs.", "Quarterly revenue rising toward ₹400cr (₹244cr in Q2 FY27).", "Operating cash turning positive in H1 FY27."],
         charts: solarCharts['Solarworld Energy So'],
     },
     {

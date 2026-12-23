@@ -8660,14 +8660,16 @@
     "sector": "Auto Related",
     "subject": "Projects: extra ₹31cr approved, taking the foundry expansion to 11,750 tonnes for ₹151cr (13 Nov 2026)",
     "why": "Filing of 2026-11-13: the board approved another ₹31cr of capex adding 3,250 tonnes, so the total expansion is now 11,750 tonnes for ₹151cr. The stored steelcast-new-foundry project is 8,500 tonnes: append a revision (never overwrite), add a milestone for the extra capacity if a date is given, update capacity and redraw and stamp the picture, and correct the note and card once. Raised by the 15 Nov 2026 weekly review (filings pass). Source: https://nsearchives.nseindia.com/corporate/STEELCAS_13112026182540_Q2FY27_Merged_Outcome.pdf",
-    "addedOn": "2026-11-15"
+    "addedOn": "2026-11-15",
+    "handled": "2026-12-23: Already in the records: the 22 Nov update added the 3,250 t (₹31cr) revision, taking the foundry to 11,750 t and ₹151cr by about 1 April 2028; checked against the 13 Nov filing; nothing to change."
   },
   {
     "company": "Solarworld Energy So",
     "sector": "Solar PV Cells EPC",
     "subject": "Projects: ₹420cr joint venture approved for a 2.4 GW solar-cell plant (13 Nov 2026)",
     "why": "Filing of 2026-11-13: the board approved a ₹420cr joint venture for a 2.4 GW solar-cell plant. The stored solarworld-energy-so-cell-plant project is 'on hold': check whether this revives it or is a new project, append a revision, add 1–3 milestones as the filing or call states them, update capacity and redraw and stamp the picture, and correct the note and card once. Raised by the 15 Nov 2026 weekly review (filings pass). Source: https://nsearchives.nseindia.com/corporate/SUNSHINE123_13112026162612_Pressrelease.pdf",
-    "addedOn": "2026-11-15"
+    "addedOn": "2026-11-15",
+    "handled": "2026-12-23: Read the release: the IPO cell plant is dropped (revision; its milestone missed) and replaced by a new joint-venture project (2.4 GW, about ₹1,000cr, Solarworld up to ₹420cr, June 2027) with a milestone; capacity, picture and card updated."
   },
   {
     "company": "Akums Drugs",

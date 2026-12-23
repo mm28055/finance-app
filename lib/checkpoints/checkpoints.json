@@ -28409,8 +28409,12 @@
    "text": "Original 1.2 GW cell plant in commercial operation (target before the change)",
    "due": "Q1 FY28",
    "createdOn": "2026-09-29",
-   "status": "pending",
-   "project": "solarworld-energy-so-cell-plant"
+   "status": "missed",
+   "project": "solarworld-energy-so-cell-plant",
+   "actual": "Plan replaced by a 2.4 GW joint venture with Rays Power Infra (results release, 13 Nov 2026)",
+   "resolvedOn": "2026-12-23",
+   "resolvedBy": "review",
+   "outcome": "The IPO plan was dropped for a joint venture; the new plant is tracked on its own milestone"
   },
   {
    "id": "transrail-lighting-conductor-m1",
@@ -44679,6 +44683,16 @@
    "text": "Battery-assembly plant in commercial operation (new date, from April 2027)",
    "due": "Q1 FY28",
    "project": "vikram-solar-powerhive"
+  },
+  {
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "solarworld-energy-so-cell-jv-m1",
+   "company": "Solarworld Energy So",
+   "sector": "Solar PV Cells EPC",
+   "text": "Joint-venture cell plant in commercial production (target June 2027)",
+   "due": "Q1 FY28",
+   "project": "solarworld-energy-so-cell-jv"
   }
  ]
 }

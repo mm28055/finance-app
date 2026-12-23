@@ -4484,10 +4484,16 @@
    "sector": "Solar PV Cells EPC",
    "name": "Solar cell plant",
    "what": "A 1.2 GW cell plant at Pandhurana was an IPO object; on 7 September the board proposed moving the money into a 50:50 venture with Rays Power Infra for a 2.4 GW plant at Mohasa (MP), subject to a shareholder vote",
-   "status": "on hold",
-   "source": "Q4 FY26 call (May 2026) for the original plan; sector note for the proposed change (no Q1 call held)",
-   "updatedOn": "2026-09-29",
-   "capacityAdd": "1.2 GW of cells (original plan), about 77% of its 1.55 GW module line; or a half share of a 2.4 GW joint venture if shareholders approve"
+   "status": "dropped",
+   "source": "Q2 FY27 results release 13 Nov 2026 (NSE): replaced by the joint venture; Q4 FY26 call (May 2026) for the original plan",
+   "updatedOn": "2026-12-23",
+   "capacityAdd": "1.2 GW of cells (original plan), about 77% of its 1.55 GW module line; or a half share of a 2.4 GW joint venture if shareholders approve",
+   "revisions": [
+    {
+     "on": "2026-11-13",
+     "text": "Replaced by a 50:50 joint venture with Rays Power Infra for a 2.4 GW cell plant at Narmadapuram, Madhya Pradesh (Q2 FY27 results release)."
+    }
+   ]
   },
   {
    "id": "solarworld-energy-so-bess-line",
@@ -17382,6 +17388,19 @@
    "status": "planned",
    "capacityAdd": "+350,000 t a year of HSAW pipe (about +22% on over 1.6 million t)",
    "source": "Board approval 12 Nov 2026 (NSE outcome, Annexure B) and Q2 FY27 results release; no timetable given"
+  },
+  {
+   "updatedOn": "2026-12-23",
+   "id": "solarworld-energy-so-cell-jv",
+   "company": "Solarworld Energy So",
+   "sector": "Solar PV Cells EPC",
+   "name": "2.4 GW cell plant joint venture",
+   "what": "A 50:50 joint venture with Rays Power Infra for a 2.4 GW solar-cell plant at Narmadapuram, Madhya Pradesh, replacing the IPO's 1.2 GW plan",
+   "cost": "about ₹1,000cr in all; Solarworld commits up to ₹420cr",
+   "expectedStart": "Q1 FY28",
+   "status": "planned",
+   "capacityAdd": "2.4 GW of cells (half owned), against its 1.552 GW module line",
+   "source": "Q2 FY27 results release 13 Nov 2026 (NSE): board approved in September 2026; commercial production targeted by June 2027"
   }
  ]
 }

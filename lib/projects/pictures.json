@@ -35150,8 +35150,8 @@
   },
   {
    "company": "Solarworld Energy So",
-   "fingerprint": "8297c5e955ef28db",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "66ce3dbeaa572b18",
+   "checkedOn": "2026-12-23",
    "lines": {
     "heading": "How full the module line is expected to run (FY27, Q4 FY26 call)",
     "items": [
@@ -35189,8 +35189,16 @@
       "name": "Solar cell plant",
       "sub": "1.2 GW at Pandhurana from IPO money (about 77% of the module line); now proposed as a half share of a 2.4 GW venture",
       "right": "IPO money; venture: up to ₹100cr for 50% (board, 7 Sep)",
-      "status": "on hold",
+      "status": "dropped",
       "projectId": "solarworld-energy-so-cell-plant"
+     },
+     {
+      "name": "2.4 GW cell plant joint venture (50:50 with Rays Power Infra)",
+      "sub": "at Narmadapuram, Madhya Pradesh; replaces the IPO's 1.2 GW plan",
+      "total": 1000,
+      "right": "about ₹1,000cr; Solarworld up to ₹420cr",
+      "status": "planned",
+      "projectId": "solarworld-energy-so-cell-jv"
      }
     ]
    },
@@ -35212,17 +35220,18 @@
     },
     {
      "when": "Q2 FY27",
-     "tone": "maybe",
-     "text": "Board proposed moving the cell-plant money into a 50:50 venture with Rays Power Infra for a 2.4 GW plant at Mohasa (MP)",
-     "sub": "7 Sep 2026; needs a shareholder vote. A 30 Sep update said up to ₹420cr committed"
+     "tone": "done",
+     "text": "Board approved moving the cell-plant money into a 50:50 venture with Rays Power Infra for a 2.4 GW plant at Narmadapuram (Mohasa), MP",
+     "sub": "Proposed 7 Sep 2026, up to ₹420cr committed (30 Sep update); confirmed in the 13 Nov results release"
     },
     {
      "when": "Q1 FY28",
-     "tone": "maybe",
+     "tone": "next",
      "milestones": [
-      "solarworld-energy-so-cell-plant-m1"
+      "solarworld-energy-so-cell-plant-m1",
+      "solarworld-energy-so-cell-jv-m1"
      ],
-     "sub": "June 2027 was the target for the original 1.2 GW plant (Q4 FY26 call; earlier December 2026–January 2027)"
+     "sub": "Joint-venture plant targeted by June 2027 (13 Nov release). June 2027 was also the target for the original 1.2 GW plant (Q4 FY26 call; earlier December 2026–January 2027)"
     }
    ],
    "notes": [
@@ -35231,7 +35240,7 @@
     "The module plant is not yet a meaningful profit source",
     "No Q1 FY27 call was held"
    ],
-   "source": "Q4 FY26 call (May 2026), Q3 FY26 call (Jan 2026), filings 7, 18 and 30 Sep 2026 (NSE) and sector note",
+   "source": "Q4 FY26 call (May 2026), Q3 FY26 call (Jan 2026), filings 7, 18 and 30 Sep 2026 and Q2 results release 13 Nov 2026 (NSE) and sector note",
    "recheck": {
     "changes": []
    }
