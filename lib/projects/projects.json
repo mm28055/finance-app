@@ -3342,8 +3342,8 @@
    "expectedStart": "Q1 FY27",
    "adds": "₹640–720cr of revenue at 80% use; 30–40% use planned in FY27, 60–70% next year",
    "status": "ramping",
-   "source": "Q4 FY26 call (May 2026; calls are half-yearly) and sector note: commissioned in Q1 FY27",
-   "updatedOn": "2026-09-29",
+   "source": "Q4 FY26 call (May 2026; calls are half-yearly) and sector note: commissioned in Q1 FY27; results press release 3 Nov 2026 again reported the plant commissioned",
+   "updatedOn": "2026-12-23",
    "capacityAdd": "1 lakh t of DME a year (about +34% on 2.93 lakh t); ₹640–720cr of sales at 80% use"
   },
   {
@@ -3376,9 +3376,10 @@
    "name": "Improved-process acetonitrile plant",
    "what": "New acetonitrile plant on an improved process, taking on Alkyl in pharma solvents",
    "expectedStart": "Q4 FY27",
-   "status": "building",
-   "source": "Sector note: moved from Q2 FY27 to end-FY27",
-   "updatedOn": "2026-09-29"
+   "status": "started",
+   "source": "Results press release 3 Nov 2026 (NSE): commercial production began at the expanded acetonitrile plant; sector note had moved it from Q2 FY27 to end-FY27",
+   "updatedOn": "2026-12-23",
+   "capacityAdd": "Installed acetonitrile capacity now 1,440 t a month (previous size not given)"
   },
   {
    "id": "balaji-amines-nmm",
@@ -6089,9 +6090,15 @@
    "what": "A large new plant for reactors and coils with a high-voltage test lab; machinery being installed, then about 60 customer audits",
    "expectedStart": "Q2 FY27",
    "adds": "use to ramp up over about 15 months; costs arrive before revenue, so a Q3 margin dip",
-   "status": "building",
-   "source": "Q1 FY27 call: trial production targeted this month, subject to approvals (was July–August)",
-   "updatedOn": "2026-09-29"
+   "status": "started",
+   "source": "Results press release 31 Oct 2026 (NSE): manufacturing began at the new Global Coil Factory in Sangli in October 2026; Q1 FY27 call had targeted trials in August, subject to approvals",
+   "updatedOn": "2026-12-23",
+   "revisions": [
+    {
+     "on": "2026-10-31",
+     "text": "Trial production, targeted for Q2 FY27 (August 2026), began in October 2026 (Q3 FY27)."
+    }
+   ]
   },
   {
    "id": "quality-power-el-magnet-wire",

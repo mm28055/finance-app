@@ -27569,8 +27569,12 @@
    "text": "Acetonitrile plant commissioned",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
-   "project": "balaji-amines-acn"
+   "status": "met",
+   "project": "balaji-amines-acn",
+   "actual": "Commercial production began at the expanded plant, 1,440 t a month (press release 3 Nov 2026)",
+   "resolvedOn": "2026-12-23",
+   "resolvedBy": "review",
+   "outcome": "Earlier than the end-FY27 date it had slipped to; one more product to sell while DME ramps up"
   },
   {
    "id": "balaji-amines-nmm-m1",
@@ -29494,8 +29498,12 @@
    "text": "Trial production starts at Sangli",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
-   "project": "quality-power-el-sangli"
+   "status": "missed",
+   "project": "quality-power-el-sangli",
+   "actual": "Manufacturing began in October 2026, one quarter late (press release 31 Oct 2026)",
+   "resolvedOn": "2026-12-23",
+   "resolvedBy": "review",
+   "outcome": "About two months late; no change to the view, as revenue was always expected to ramp over about 15 months"
   },
   {
    "id": "quality-power-el-sangli-m2",

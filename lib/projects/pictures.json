@@ -5906,8 +5906,8 @@
   },
   {
    "company": "Balaji Amines",
-   "fingerprint": "f58b52591aaaf233",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "52239a515efe553d",
+   "checkedOn": "2026-12-23",
    "lines": {
     "heading": "How full the plants are (Q4 FY26 call, May 2026, unless dated)",
     "items": [
@@ -5974,9 +5974,9 @@
      },
      {
       "name": "Improved-process acetonitrile plant",
-      "sub": "taking on Alkyl in pharma solvents; from own cash",
+      "sub": "taking on Alkyl in pharma solvents; from own cash; installed capacity now 1,440 t a month (previous size not given)",
       "right": "cost not given",
-      "status": "building",
+      "status": "started",
       "projectId": "balaji-amines-acn"
      },
      {
@@ -5995,16 +5995,23 @@
      "text": "DME plant commissioned (per the note; calls are half-yearly)"
     },
     {
+     "when": "3 Nov 2026",
+     "tone": "done",
+     "milestones": [
+      "balaji-amines-acn-m1"
+     ],
+     "sub": "Results press release; acetonitrile had been due in Q2 FY27, then end-FY27 per the note"
+    },
+    {
      "when": "Q4 FY27",
      "tone": "next",
      "milestones": [
       "balaji-amines-dme-m1",
       "balaji-amines-bscl-unit2-m1",
       "balaji-amines-bscl-unit1-m1",
-      "balaji-amines-acn-m1",
       "balaji-amines-nmm-m1"
      ],
-     "sub": "Unit 1 was due in H1 FY27 (Q4 FY26 call), now sometime in FY27 per the note; acetonitrile was due in Q2 FY27, now end-FY27 per the note"
+     "sub": "Unit 1 was due in H1 FY27 (Q4 FY26 call), now sometime in FY27 per the note"
     },
     {
      "when": "FY28",
@@ -6015,7 +6022,7 @@
    "notes": [
     "Today: amines, derivatives and specialty solvents; Balaji Speciality makes ethylenediamine (37,000 t)"
    ],
-   "source": "Q4 FY26 call (May 2026), Q2 FY26 call (Nov 2025) and sector note"
+   "source": "Results press release 3 Nov 2026 (NSE), Q4 FY26 call (May 2026), Q2 FY26 call (Nov 2025) and sector note"
   },
   {
    "company": "Basilic Fly Studio",
@@ -29128,8 +29135,8 @@
   },
   {
    "company": "Quality Power El",
-   "fingerprint": "273ffe5702b76049",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "60e828e481ca425c",
+   "checkedOn": "2026-12-23",
    "money": {
     "heading": "Projects and the purchase (₹ cost given only for Win-Win)",
     "items": [
@@ -29137,7 +29144,7 @@
       "name": "New Sangli coil and reactor plant",
       "sub": "large new plant with a high-voltage test lab; machinery being installed; good for about ₹1,500cr of sales at peak (₹1,500–1,800cr)",
       "right": "cost not given",
-      "status": "building",
+      "status": "started",
       "projectId": "quality-power-el-sangli"
      },
      {
@@ -29167,11 +29174,11 @@
    "timeline": [
     {
      "when": "Q2 FY27",
-     "tone": "next",
+     "tone": "done",
      "milestones": [
       "quality-power-el-sangli-m1"
      ],
-     "sub": "Targeted for August 2026, subject to the building completion certificate; not yet confirmed. Q4 FY26 call had said end-July to August"
+     "sub": "Targeted for August 2026, subject to the building completion certificate; manufacturing actually began in October 2026 (results press release, 31 Oct 2026). Q4 FY26 call had said end-July to August"
     },
     {
      "when": "Q3 FY27",
@@ -29207,7 +29214,7 @@
     "Mehru fully booked and expected at 100% use very soon, with only about 30–35% more output possible before the plant saturates; ₹17.2cr of Mehru test and GIS kit being added",
     "Studying a further plant in Turkey (for Europe) or on its Vizag land (for exports)"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), board approval 23 Sep 2026, EGM notice 26 Sep 2026 and plant start 17 Oct 2026 (NSE), and sector note",
+   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), board approval 23 Sep 2026, EGM notice 26 Sep 2026 and plant starts 17 and 31 Oct 2026 (NSE), and sector note",
    "recheck": {
     "changes": [
      "Win-Win: stored ₹700cr QIP corrected to a planned raise of less than ₹500cr (official Q1 FY27 transcript: \"less than INR500 crores\", raised partly to close the Win-Win purchase); money label updated to match"
