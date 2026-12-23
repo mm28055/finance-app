@@ -3,6 +3,8 @@ import { SectorOverview, ValuationBlock, MetricSeries, OverviewSection } from '.
 import { liveSeries, liveValuationBlock, chartRows, noteCompanies, type LiveStore } from './live-metrics';
 import liveStore from './live-metrics.json';
 import chartHovers from './chart-hovers.json';
+import chartHoversLive from './chart-hovers-live.json';
+import { combineHovers, type HoverNotes, type LiveHovers } from './live-hovers';
 import type { BusinessFound, NoteIndex } from './shared';
 import { PLACEMENTS } from './placements';
 import { pharmaCdmo } from './pharma-cdmo';
@@ -81,12 +83,12 @@ const LIVE = liveStore as unknown as LiveStore;
  * (scripts/sync-sector-charts.ts). The written analysis and the company profiles stay in the
  * note files but are not sent.
  */
-type Hovers = Record<string, Record<string, Record<string, string>>>;
-const HOVERS = chartHovers as unknown as Hovers;
+// Notes taken from the old write-ups, with the nightly ones (scripts/sync-chart-hovers.ts) over them.
+const HOVERS: HoverNotes = combineHovers(chartHovers as unknown as HoverNotes, (chartHoversLive as unknown as LiveHovers).notes || {});
 
 /**
  * The chart grid's notes: the paragraph under each chart is dropped, and the hover notes
- * (chart-hovers.json: company → chart → column, or * for every column) explain single figures.
+ * (company → chart → column, or * for every column) explain single figures.
  */
 function withHovers(metrics: MetricSeries[] | undefined): MetricSeries[] | undefined {
     return metrics?.map(m => {
