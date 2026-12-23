@@ -31,7 +31,7 @@ import path from 'path';
 import pdfParse from 'pdf-parse';
 import { prisma } from '../lib/prisma';
 import { geminiPro, geminiScreen, geminiLight } from '../lib/gemini';
-import { askClaude, claudeAvailable } from '../lib/claude-cli';
+import { askClaude, claudeAvailable, claudeFirst } from '../lib/claude-cli';
 import { classifyImpact } from '../lib/filings/impact';
 import { nseAnnouncements, nseInsiderFilings, nsePitDisclosure, parseNseDate, NSE_UA, type PitTrade } from '../lib/filings/nse';
 import { nseSymbolForIsin } from '../lib/corporate-actions/nse-lists';
@@ -333,6 +333,7 @@ function factsFor(e: PitEvent): string {
     ].filter(Boolean).join('\n');
 }
 
+const tradeWriter = claudeFirst(geminiLight);
 async function summariseTrade(e: PitEvent, headline: string): Promise<string> {
     const prompt = `You write for a private investor in Indian stocks. Company: ${e.company.name} (sector: ${e.company.sector}).
 An insider-trading disclosure (SEBI PIT Regulation 7(2)) shows:
@@ -340,7 +341,7 @@ ${factsFor(e)}
 Headline already written: "${headline}"
 Write ONE or TWO short plain-English sentences: who did what, the % of the company and value, the price versus today's price, and the holding before → after when given. Say "pledged" plainly (shares given to lenders as security) and, for an invocation, that lenders took or sold pledged shares. Use only the figures above; never invent any. Reply with the sentences only.`;
     try {
-        const res = await geminiLight.generateContent(prompt);
+        const res = await tradeWriter.generateContent(prompt);
         const s = res.response.text().trim().replace(/^["']|["']$/g, '');
         if (s && s.length < 600) return s;
     } catch { /* fall back below */ }

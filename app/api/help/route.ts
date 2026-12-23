@@ -19,8 +19,8 @@ const GUIDE: { title: string; items: [string, string][] }[] = [
         title: 'Every evening, Mon–Sat, 8pm',
         items: [
             ['Filings', 'New NSE filings. Gemini Flash sorts out the routine ones; Gemini Pro summarises the rest. Shown in Filings and on the row.'],
-            ['News', 'Business papers and 7%+ price moves. Gemini Pro finds the reason. Shown as "news".'],
-            ['Calendar', 'New results and call dates. Gemini Pro reads call dates from the notices.'],
+            ['News', 'Business papers and 7%+ price moves. Claude finds the reason (Gemini as backup). Shown as "news".'],
+            ['Calendar', 'New results and call dates. Claude reads call dates from the notices (Gemini as backup).'],
             ['Calls', 'New call transcripts fetched and analysed by Gemini Pro: score, highlights, guidance (which sets the name colour).'],
             ['Results', 'Numbers from Screener; Gemini Pro writes the first view (ahead, in line, behind) in the calendar.'],
         ],

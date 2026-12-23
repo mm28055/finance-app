@@ -83,7 +83,8 @@ jobs:
           NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
 
-      # Claude Code, so the filings are judged on the owner's Claude plan (8 Nov 2026). Without the
+      # Claude Code, so the filings are judged on the owner's Claude plan (8 Nov 2026), and
+      # the news, share moves, call notices and insider trades below too (23 Dec 2026). Without the
       # CLAUDE_CODE_OAUTH_TOKEN secret, or when the plan's limit is reached, the job uses Gemini.
       - name: Install Claude Code
         continue-on-error: true
@@ -128,6 +129,7 @@ jobs:
           done
           npx tsx scripts/sync-market-news.ts
         env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           DIRECT_URL: ${{ secrets.DIRECT_URL }}
           GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
@@ -141,6 +143,7 @@ jobs:
         timeout-minutes: 30
         run: npx tsx scripts/sync-events.ts
         env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           DIRECT_URL: ${{ secrets.DIRECT_URL }}
           GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}

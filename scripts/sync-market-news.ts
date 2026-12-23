@@ -17,13 +17,15 @@
  *    A mover still unexplained gets one web search for what news reports gave as the cause. With no
  *    clear cause the entry says so and is recorded quietly (no dot).
  *
- * Writes lib/news/news.json (kept a year) and lib/news/seen.json (links already screened). Screening and the judgements use Gemini Flash (Pro until 7 Nov 2026).
+ * Writes lib/news/news.json (kept a year) and lib/news/seen.json (links already screened). Claude (Opus, on the owner's plan)
+ * does the screening, the judgements and the web searches since 23 Dec 2026; Gemini Flash is the fallback.
  */
 import 'dotenv/config';
 import fs from 'fs';
 import path from 'path';
 import { prisma } from '../lib/prisma';
 import { geminiLight, geminiScreen, geminiSearch } from '../lib/gemini';
+import { claudeFirst, claudeTally } from '../lib/claude-cli';
 import { businessFor } from '../lib/sector-overviews';
 import { nseDay, nseDeals, dailyHeadlines, companyHeadlines, TRUSTED, type DayRow, type Headline } from '../lib/news/sources';
 import { MOVE_PCT, NEWS_KEEP_DAYS, type NewsItem } from '../lib/news/types';
@@ -34,6 +36,8 @@ const FILE = path.join(__dirname, '..', 'lib', 'news', 'news.json');
 const SEEN = path.join(__dirname, '..', 'lib', 'news', 'seen.json');
 const FILINGS = path.join(__dirname, '..', 'lib', 'filings', 'filings.json');
 const DEALS_URL = 'https://www.nseindia.com/report-detail/display-bulk-and-block-deals';
+
+const light = claudeFirst(geminiLight), screen = claudeFirst(geminiScreen), search = claudeFirst(geminiSearch, { search: true });
 
 interface Store { updated: string; movesDate: string; items: NewsItem[] }
 interface Co { name: string; sector: string; isin: string | null; marketCap: number | null }
@@ -85,18 +89,18 @@ async function policyNews(store: Store, cos: Co[], today: string): Promise<NewsI
     if (!fresh.length) return [];
     const holders = await holderNews(fresh, store, cos, today);
 
-    // First pass (Flash): which headlines are outside events at all.
+    // First pass: which headlines are outside events at all.
     const kept: Headline[] = [];
     for (let i = 0; i < fresh.length; i += 60) {
         const chunk = fresh.slice(i, i + 60);
-        const picked = await ask(geminiScreen, `${SCREEN}\n\n${chunk.map((h, j) => `${j}. ${h.title}${h.summary ? ` — ${h.summary.slice(0, 200)}` : ''}`).join('\n')}`);
+        const picked = await ask(screen, `${SCREEN}\n\n${chunk.map((h, j) => `${j}. ${h.title}${h.summary ? ` — ${h.summary.slice(0, 200)}` : ''}`).join('\n')}`);
         for (const j of picked) if (chunk[Number(j)]) kept.push(chunk[Number(j)]);
     }
     console.log(`News: ${kept.length} possible events after screening`);
     kept.forEach(h => console.log(`   · ${h.title} (${h.source})`));
     if (!kept.length) return holders;
 
-    // Second pass (Pro): which of our companies each event directly and meaningfully affects.
+    // Second pass: which of our companies each event directly and meaningfully affects.
     const recent = store.items.filter(n => n.kind === 'policy' && n.date >= dayBefore(today, 14));
     const already = [...new Set(recent.map(n => n.headline))];
     const list = cos.map(c => `${c.name} | ${c.sector} | ${businessFor(c.name)?.profile.tagline || ''}`).join('\n');
@@ -143,7 +147,7 @@ ${list}
 
 ALREADY RECORDED IN THE LAST TWO WEEKS
 ${already.join('\n') || '(none)'}`;
-    const events = await ask(geminiSearch, prompt);
+    const events = await ask(search, prompt);
     const byName = new Map(cos.map(c => [c.name.trim().toLowerCase(), c]));
     const out: NewsItem[] = [];
     for (const e of events) {
@@ -183,13 +187,13 @@ async function holderNews(fresh: Headline[], store: Store, cos: Co[], today: str
     const kept: Headline[] = [];
     for (let i = 0; i < fresh.length; i += 60) {
         const chunk = fresh.slice(i, i + 60);
-        const picked = await ask(geminiScreen, `${HOLDER_SCREEN}\n\n${chunk.map((h, j) => `${j}. ${h.title}${h.summary ? ` — ${h.summary.slice(0, 200)}` : ''}`).join('\n')}`);
+        const picked = await ask(screen, `${HOLDER_SCREEN}\n\n${chunk.map((h, j) => `${j}. ${h.title}${h.summary ? ` — ${h.summary.slice(0, 200)}` : ''}`).join('\n')}`);
         for (const j of picked) if (chunk[Number(j)]) kept.push(chunk[Number(j)]);
     }
     console.log(`Stakes: ${kept.length} possible stake-change stories`);
     if (!kept.length) return [];
 
-    const answers = await ask(geminiLight, `Below are news headlines about a fund, institution, large investor or promoter changing its stake in a listed
+    const answers = await ask(light, `Below are news headlines about a fund, institution, large investor or promoter changing its stake in a listed
 Indian company, and the list of companies an investor follows. For each headline about a company ON THE LIST, report it. Leave
 out headlines about other companies, and use the exact name from the list. Say only what the headline and its summary say; do
 not add figures. If two headlines are the same story, use one. Plain English for a non-technical reader, ₹ and crore.
@@ -257,7 +261,7 @@ Reply with JSON only:
 async function searchedCause(name: string, pct: number, date: string): Promise<{ cause: string; source: string } | null> {
     const day = new Date(date + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
     try {
-        const res = await geminiSearch.generateContent(`Search the news: why did the share price of ${name} (India) move ${pct > 0 ? '+' : ''}${pct}% on ${day}?
+        const res = await search.generateContent(`Search the news: why did the share price of ${name} (India) move ${pct > 0 ? '+' : ''}${pct}% on ${day}?
 Answer in exactly this form, nothing else:
 CAUSE: <the specific cause that news reports give, in at most 25 plain words> | or the single word NONE
 SOURCE: <the outlet that reported it>
@@ -344,14 +348,22 @@ async function bigMoves(store: Store, cos: Co[], policyToday: NewsItem[]): Promi
             return `COMPANY ${j}: ${m.co.name} (${m.co.sector}; ${businessFor(m.co.name)?.profile.tagline || 'no description'}). Moved ${m.r.pct > 0 ? '+' : ''}${m.r.pct}% on ${date}${m.why ? `, ${m.why}` : ''}.\n` +
                 (ev.length ? ev.map((e, k) => `  [${k}] ${e.text}`).join('\n') : '  (no evidence found)');
         }).join('\n\n');
-        const answers = await ask(geminiLight, `${MOVE_RULES}\n\nThe market that day: the typical share moved ${market > 0 ? '+' : ''}${market}%. A general market fall or rise is never a cause.\n\n${body}`);
+        const answers = await ask(light, `${MOVE_RULES}\n\nThe market that day: the typical share moved ${market > 0 ? '+' : ''}${market}%. A general market fall or rise is never a cause.\n\n${body}`);
+        const nameOf = (m: typeof movers[number]) => m.r.name.replace(/\b(LIMITED|LTD\.?)\b/gi, '').replace(/\s+/g, ' ').trim() || m.co.name;
+        const explained = (j: number) => {
+            const a = answers.find(x => Number(x.i) === j);
+            const ev = a && a.evidence !== null && a.evidence !== undefined ? evidence[i + j][Number(a.evidence)] : undefined;
+            return !!a && a.cause !== 'none' && !!ev && !!a.headline;
+        };
+        // The chunk's web searches run side by side: one at a time, a day with 30 movers could outlast the job's time cap.
+        const searched = await Promise.all(chunk.map((m, j) => explained(j) ? null : searchedCause(nameOf(m), m.r.pct, date)));
         for (const [j, m] of chunk.entries()) {
             const a = answers.find(x => Number(x.i) === j);
             const ev = a && a.evidence !== null && a.evidence !== undefined ? evidence[i + j][Number(a.evidence)] : undefined;
-            const found = !!a && a.cause !== 'none' && !!ev && !!a.headline;
+            const found = explained(j);
             const move = `${m.r.pct > 0 ? 'Up' : 'Down'} ${Math.abs(m.r.pct)}%`;
-            const name = m.r.name.replace(/\b(LIMITED|LTD\.?)\b/gi, '').replace(/\s+/g, ' ').trim() || m.co.name;
-            const web = found ? null : await searchedCause(name, m.r.pct, date);
+            const name = nameOf(m);
+            const web = searched[j];
             if (web) {
                 items.push({
                     id: `${date}|${m.co.name}|move`,
@@ -404,6 +416,7 @@ async function main() {
     store.updated = new Date().toISOString();
 
     console.log(`${add.length} entries (${add.filter(n => n.dot).length} with a dot); ${store.items.length} in the store`);
+    console.log(`Answers by Claude: ${claudeTally.claude}; by Gemini: ${claudeTally.gemini}.`);
     if (!flag('dry')) fs.writeFileSync(FILE, JSON.stringify(store, null, 2) + '\n');
     await prisma.$disconnect();
 }

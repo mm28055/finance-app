@@ -12,7 +12,8 @@
  *    kept only when it announces the earnings call for a quarter's results, with its date and time.
  *
  * Writes lib/events/events.json (past events kept 45 days) and lib/events/seen.json (notices read).
- * Companies listed only on BSE are not covered. Reading the notices uses Gemini Flash on short text.
+ * Companies listed only on BSE are not covered. Claude (Opus) reads the notices
+ * since 23 Dec 2026, with Gemini Flash as the fallback.
  */
 import 'dotenv/config';
 import fs from 'fs';
@@ -20,12 +21,14 @@ import path from 'path';
 import pdfParse from 'pdf-parse';
 import { prisma } from '../lib/prisma';
 import { geminiLight } from '../lib/gemini';
+import { claudeFirst, claudeTally } from '../lib/claude-cli';
 import { nseAnnouncements, nseBoardMeetings, NSE_UA } from '../lib/filings/nse';
 import { EVENTS_KEEP_DAYS, type CompanyEvent } from '../lib/events/types';
 
 const FILE = path.join(__dirname, '..', 'lib', 'events', 'events.json');
 const SEEN = path.join(__dirname, '..', 'lib', 'events', 'seen.json');
 const arg = (k: string) => process.argv.find(a => a.startsWith(`--${k}=`))?.split('=')[1];
+const reader = claudeFirst(geminiLight);
 const DRY = process.argv.includes('--dry');
 const sleep = (ms: number) => new Promise(r => setTimeout(r, ms));
 
@@ -123,7 +126,7 @@ Reply with JSON only: [{"i": <notice number>, "date": "YYYY-MM-DD", "time": "<st
 ${chunk.map((a, j) => `NOTICE ${j} — ${a.sm_name}, filed ${a.an_dt}\n${texts[j] || '(the notice could not be read)'}`).join('\n\n')}`;
         let found: any[] = [];
         try {
-            const raw: string = (await geminiLight.generateContent(prompt)).response.text();
+            const raw: string = (await reader.generateContent(prompt)).response.text();
             found = JSON.parse(raw.slice(raw.indexOf('['), raw.lastIndexOf(']') + 1));
         } catch (e: any) { console.warn(`  batch ${i / 8 + 1} failed: ${e.message}`); continue; } // left unread; tried again tomorrow
         for (const f of found) {
@@ -151,6 +154,7 @@ ${chunk.map((a, j) => `NOTICE ${j} — ${a.sm_name}, filed ${a.an_dt}\n${texts[j
 
     const ahead = store.events.filter(e => e.date >= today);
     console.log(`${store.events.length} events held: ${ahead.filter(e => e.kind === 'results').length} result dates and ${ahead.filter(e => e.kind === 'call').length} calls ahead`);
+    console.log(`Notices read by Claude: ${claudeTally.claude} batches; by Gemini: ${claudeTally.gemini}.`);
     if (!DRY) {
         fs.writeFileSync(FILE, JSON.stringify(store, null, 1) + '\n');
         fs.writeFileSync(SEEN, JSON.stringify(seen.slice(-3000)) + '\n');
