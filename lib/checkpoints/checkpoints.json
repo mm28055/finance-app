@@ -25471,8 +25471,12 @@
    "text": "Phase 1 of Facility V starts production (October 2026)",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
-   "project": "studds-accessories-facility-v-1"
+   "status": "met",
+   "project": "studds-accessories-facility-v-1",
+   "actual": "Commercial production began 30 Oct 2026 (NSE filing)",
+   "resolvedOn": "2026-12-23",
+   "resolvedBy": "review",
+   "outcome": "On the October date, a month after the Q2 FY27 first promised"
   },
   {
    "id": "studds-accessories-facility-v-2-m1",
@@ -29022,8 +29026,12 @@
    "text": "Hoshiarpur plant starts operations (October 2026)",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
-   "project": "century-plyboards-i-hoshiarpur"
+   "status": "met",
+   "project": "century-plyboards-i-hoshiarpur",
+   "actual": "Commercial production began 2 Nov 2026 (NSE filing)",
+   "resolvedOn": "2026-12-23",
+   "resolvedBy": "review",
+   "outcome": "Started within days of the October date"
   },
   {
    "id": "century-plyboards-i-chennai-ply-m1",

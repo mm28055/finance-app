@@ -8073,8 +8073,8 @@
   },
   {
    "company": "Century Plyboards(I)",
-   "fingerprint": "a6956a0eb9d67a0e",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "5ed304979252991d",
+   "checkedOn": "2026-12-23",
    "lines": {
     "heading": "How full each line is (Q4 FY26, before this year's additions)",
     "items": [
@@ -8097,7 +8097,7 @@
    },
    "adds": [
     {
-     "heading": "What Hoshiarpur adds to plywood (from Q3 FY27, October 2026)",
+     "heading": "What Hoshiarpur adds to plywood (in production from 2 November 2026)",
      "projectId": "century-plyboards-i-hoshiarpur",
      "bars": [
       {
@@ -8176,7 +8176,7 @@
       "name": "Hoshiarpur plywood plant",
       "sub": "most of FY27's capex",
       "right": "cost not given",
-      "status": "building",
+      "status": "started",
       "projectId": "century-plyboards-i-hoshiarpur"
      }
     ]
@@ -8193,10 +8193,17 @@
      "text": "Chennai plywood at 10,000 cubic metres a month; third laminate press running from end-July"
     },
     {
+     "when": "2 Nov 2026",
+     "tone": "done",
+     "milestones": [
+      "century-plyboards-i-hoshiarpur-m1"
+     ],
+     "sub": "Exchange filing: commercial production began"
+    },
+    {
      "when": "Q3 FY27",
      "tone": "next",
      "milestones": [
-      "century-plyboards-i-hoshiarpur-m1",
       "century-plyboards-i-chennai-ply-m1"
      ]
     },
@@ -8219,7 +8226,7 @@
     "Also has particle board and laminate plants",
     "No large capex in the short term; spare cash goes to repaying debt (Q1 FY27 call)"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
+   "source": "Q1 FY27 call (Aug 2026), Hoshiarpur filing 2 Nov 2026 (NSE), Q4 FY26 call (May 2026) and sector note",
    "recheck": {
     "changes": []
    }
@@ -36240,8 +36247,8 @@
   },
   {
    "company": "Studds Accessories",
-   "fingerprint": "a172d9e7002ea771",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "efb6376e291780b4",
+   "checkedOn": "2026-12-23",
    "lines": {
     "heading": "How full each line is (helmets Q1 FY27; others FY26)",
     "items": [
@@ -36269,7 +36276,7 @@
    },
    "adds": [
     {
-     "heading": "What Facility V phase 1 adds (now by end-October 2026)",
+     "heading": "What Facility V phase 1 adds (in production from 30 October 2026)",
      "projectId": "studds-accessories-facility-v-1",
      "bars": [
       {
@@ -36311,7 +36318,7 @@
       "total": 160,
       "spent": 76,
       "right": "₹76cr of ₹160cr spent by June 2026",
-      "status": "building",
+      "status": "started",
       "projectId": "studds-accessories-facility-v-1"
      },
      {
@@ -36332,11 +36339,12 @@
     },
     {
      "when": "Q3 FY27",
-     "tone": "next",
+     "tone": "done",
      "milestones": [
       "studds-accessories-facility-v-1-m1"
      ],
-     "sub": "Management changed this on 1 Oct 2026: commercial production, expected by the end of Q2 FY27, now by the end of October 2026 for 'operational and procedural matters'"
+     "sub": "Management changed this on 1 Oct 2026: commercial production, expected by the end of Q2 FY27, now by the end of October 2026 for 'operational and procedural matters'",
+     "text": "Commercial production began on 30 October 2026, after the Consent to Operate"
     },
     {
      "when": "Q2 FY28",
@@ -36356,7 +36364,7 @@
    "notes": [
     "About ₹740cr of sales at full use (about 9.5 million helmets at about ₹780 each; today's plants turn their cost into sales about 1.9 times)"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), filing 1 Oct 2026 (NSE) and sector note",
+   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), filings 1 and 30 Oct 2026 (NSE) and sector note",
    "recheck": {
     "changes": []
    }

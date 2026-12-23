@@ -4033,7 +4033,8 @@
     "sector": "Auto Related",
     "subject": "Projects: Faridabad facility began commercial production 30 Oct 2026",
     "why": "Filing of 2026-10-30: Studds Accessories has commenced commercial production at its Manufacturing Facility-V in Faridabad, Haryana, effective October 30, 2026. The company has received its Consent to Operate for the new plant, expanding its manufacturing footprint. Move the matching project's status on (or add the new project with 1–3 milestones), settle its due milestone, update capacity, redraw and stamp the picture, and correct the note and card once. Raised by the 1 Nov 2026 weekly review (filings pass), which had reached its 40-entry limit. Source: https://nsearchives.nseindia.com/corporate/Studds1983_30102026124650_Intimation_Commencement_of_Plant_V_final.pdf",
-    "addedOn": "2026-11-01"
+    "addedOn": "2026-11-01",
+    "handled": "2026-12-23: Facility V phase 1 marked started (30 Oct 2026), milestone met, capacity and picture updated."
   },
   {
     "company": "Narayana Hrudayalaya",
@@ -4557,14 +4558,16 @@
     "sector": "Consumer Durables",
     "subject": "Projects: began commercial production at its new Hoshiarpur plywood unit (2 Nov 2026)",
     "why": "Filing of 2026-11-02: Century Plyboards has successfully started commercial production at its newly set-up plywood manufacturing unit in Hoshiarpur, Punjab. Operations at the facility commenced on November 2, 2026. Move the matching project's status on (or add the new project with 1–3 milestones), settle its due milestone, update capacity, redraw and stamp the picture, and correct the note and card once. Raised by the 4 Nov 2026 weekly review (filings pass), which had reached its 40-entry limit. Source: https://nsearchives.nseindia.com/corporate/CENTURYPLY_02112026113824_Hoshiarpur_Plywood_commercial_production.pdf",
-    "addedOn": "2026-11-04"
+    "addedOn": "2026-11-04",
+    "handled": "2026-12-23: Hoshiarpur marked started (2 Nov 2026), milestone met, capacity and picture updated."
   },
   {
     "company": "Gopal Snacks",
     "sector": "Food Products",
     "subject": "Projects: commissioned a 19,642-tonne besan unit at Nagpur (2 Nov 2026)",
     "why": "Filing of 2026-11-02: The company commissioned a new Besan manufacturing unit at its existing Nagpur facility with an installed capacity of 19,642 MTPA to strengthen backward integration and reduce transportation costs. Additionally, it received a final insurance claim of ₹36.4 crore for the Rajkot fire incident, bringing its total aggregate recovery to ₹77.4 crore. For Q2 FY27, the company reported revenue of ₹461.5 crore, up 22.9% year-on-year. Move the matching project's status on (or add the new project with 1–3 milestones), settle its due milestone, update capacity, redraw and stamp the picture, and correct the note and card once. Raised by the 4 Nov 2026 weekly review (filings pass), which had reached its 40-entry limit. Source: https://nsearchives.nseindia.com/corporate/GOPALSNACKS_02112026181907_GSLPRQ2FY27.pdf",
-    "addedOn": "2026-11-04"
+    "addedOn": "2026-11-04",
+    "handled": "2026-12-23: Already in the records: the Nagpur besan unit (commissioned 10 Sep 2026) and the ₹36.4cr insurance claim are in capacity.json and the picture; nothing to change."
   },
   {
     "company": "Krishna Inst.Medi",
