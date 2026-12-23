@@ -2335,11 +2335,11 @@
    "sector": "Mining & Metals Recycle",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-11-13",
-   "readOn": "2026-11-14",
+   "readOn": "2026-12-23",
    "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -2347,63 +2347,63 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 519.45,
-     "yearAgo": 393.21,
+     "yearAgo": 228.86,
      "prev": 657.05,
-     "yoy": 32.1,
+     "yoy": 127,
      "qoq": -20.9
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 73.08,
-     "yearAgo": 95.1,
+     "yearAgo": 27.79,
      "prev": 110.37,
-     "yoy": -23.2,
+     "yoy": 163,
      "qoq": -33.8
     },
     {
      "label": "Operating margin",
      "unit": "%",
      "now": 14.07,
-     "yearAgo": 24.19,
+     "yearAgo": 12.14,
      "prev": 16.8,
-     "yoy": -10.1,
+     "yoy": 1.9,
      "qoq": -2.7
     },
     {
      "label": "Net profit",
      "unit": "cr",
      "now": -7.51,
-     "yearAgo": 37.94,
+     "yearAgo": -14.23,
      "prev": 29.76,
-     "yoy": -119.8,
+     "yoy": null,
      "qoq": -125.2
     }
    ],
    "take": {
-    "verdict": "behind",
+    "verdict": "mixed",
     "points": [
-     "Revenue grew 32% to ₹519cr, trailing the 45–50% guided FY27 growth band.",
-     "Operating profit dropped 23% to ₹73cr as margins collapsed to 14%.",
-     "Net profit plunged into a ₹8cr loss from ₹38cr profit last year."
+     "Revenue rose 127% to ₹519cr, well ahead of the guided 45–50% full-year growth.",
+     "Operating margin slipped to 14.1%, remaining far below the historical 23% target.",
+     "Bottom line swung back to a net loss of ₹8cr from ₹30cr profit in Q1."
     ],
-    "text": "Revenue grew 32% to ₹519cr, trailing the 45–50% guided FY27 growth band. Operating profit dropped 23% to ₹73cr as margins collapsed to 14%. Net profit plunged into a ₹8cr loss from ₹38cr profit last year.",
+    "text": "Revenue rose 127% to ₹519cr, well ahead of the guided 45–50% full-year growth. Operating margin slipped to 14.1%, remaining far below the historical 23% target. Bottom line swung back to a net loss of ₹8cr from ₹30cr profit in Q1.",
     "checks": [
      {
-      "text": "Operating margin back to the normal 23%",
+      "text": "Operating margin back to normal 23%",
       "status": "missed",
-      "why": "Contracted further to 14.1%"
+      "why": "came in at 14.07%"
      }
     ],
-    "on": "2026-11-14"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "The call clarified that the quarterly net loss was driven by typical monsoon seasonality and front-loaded capex depreciation rather than structural weakness, while management reaffirmed strong FY27 guidance (>45% revenue and >35% profit growth) after successfully negotiating a 100% retroactive fuel pass-through. This shifts the initial \"mixed\" verdict to decisively bullish, confirming that profitability is poised to rebound sharply with massive H2 volume targets.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-15",
     "text": "Nothing material the points miss; the overnight verdict stands."
-   },
-   "call": {
-    "text": "Management reaffirmed full-year guidance of over 45% revenue growth, explaining that the apparent weakness stemmed from front-loaded capex depreciation and monsoon seasonality, while margins were structurally protected by securing a 100% retroactive diesel price pass-through. This completely reverses the \"behind\" verdict to bullish, indicating the headline loss was an optical distortion ahead of an anticipated, high-volume operational rebound in H2.",
-    "on": "2026-11-17"
    }
   },
   {
@@ -4062,85 +4062,85 @@
    "sector": "Pharma Others",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-11-13",
-   "readOn": "2026-11-14",
-   "view": "standalone",
+   "readOn": "2026-12-23",
+   "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
     {
      "label": "Revenue",
      "unit": "cr",
-     "now": 34.71,
-     "yearAgo": 24.67,
+     "now": 34.66,
+     "yearAgo": 23.69,
      "prev": 32.32,
-     "yoy": 40.7,
-     "qoq": 7.4
+     "yoy": 46.3,
+     "qoq": 7.2
     },
     {
      "label": "Operating profit",
      "unit": "cr",
-     "now": 10.69,
-     "yearAgo": 6.21,
+     "now": 10.62,
+     "yearAgo": 6.73,
      "prev": 12.02,
-     "yoy": 72.1,
-     "qoq": -11.1
+     "yoy": 57.8,
+     "qoq": -11.6
     },
     {
      "label": "Operating margin",
      "unit": "%",
-     "now": 30.8,
-     "yearAgo": 25.17,
+     "now": 30.64,
+     "yearAgo": 28.41,
      "prev": 37.19,
-     "yoy": 5.6,
-     "qoq": -6.4
+     "yoy": 2.2,
+     "qoq": -6.5
     },
     {
      "label": "Net profit",
      "unit": "cr",
-     "now": 8.23,
-     "yearAgo": 4.05,
+     "now": 8.15,
+     "yearAgo": 4.17,
      "prev": 9.08,
-     "yoy": 103.2,
-     "qoq": -9.4
+     "yoy": 95.4,
+     "qoq": -10.2
     }
    ],
    "take": {
     "verdict": "mixed",
     "points": [
-     "Revenue grew 41% to ₹35cr, improving from Q1 but trailing the 50% target.",
-     "Operating profit rose 72% to ₹11cr as margins expanded 5.6 points to 30.8%.",
-     "Sequentially, operating profit fell 11% with margins contracting 6.4 points from Q1."
+     "Revenue grew 46% to ₹35cr, improving from Q1 but below the 50% guidance.",
+     "Operating profit rose 58% to ₹11cr as margins expanded 2.2 points to 31%.",
+     "Net profit surged 95% to ₹8cr, though down 10% sequentially."
     ],
-    "text": "Revenue grew 41% to ₹35cr, improving from Q1 but trailing the 50% target. Operating profit rose 72% to ₹11cr as margins expanded 5.6 points to 30.8%. Sequentially, operating profit fell 11% with margins contracting 6.4 points from Q1.",
+    "text": "Revenue grew 46% to ₹35cr, improving from Q1 but below the 50% guidance. Operating profit rose 58% to ₹11cr as margins expanded 2.2 points to 31%. Net profit surged 95% to ₹8cr, though down 10% sequentially.",
     "checks": [
      {
-      "text": "Delhi wellness centre operational and GIC cashless tie-up finalised",
+      "text": "Delhi wellness centre operating and GIC cashless tie-up finalised",
       "status": "unclear",
-      "why": "Not disclosed in financial results filing"
+      "why": "Not detailed in quarterly financial release"
      },
      {
-      "text": "New Sector-47 Gurugram hospital opens",
+      "text": "Sector-47 Gurugram hospital opens",
       "status": "unclear",
-      "why": "Awaiting management commentary or call updates"
+      "why": "Not detailed in quarterly financial release"
      },
      {
       "text": "25-bed luxury wellness centre in Delhi opens",
       "status": "unclear",
-      "why": "Awaiting earnings call updates"
+      "why": "Not detailed in quarterly financial release"
      }
     ],
-    "on": "2026-11-14"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "The call clarified that the sequential margin dip was caused by front-loaded rent and hiring costs for new hospital openings, while management dispelled growth concerns by guiding for roughly 50% revenue and PAT growth in FY28. This shifts the verdict from mixed to positive, assuring investors that the margin compression and operating cash-flow strain are temporary byproducts of rapid capacity expansion.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-15",
     "text": "Nothing material the points miss; the overnight verdict stands."
-   },
-   "call": {
-    "text": "The call reaffirmed a strong growth trajectory with confident guidance of roughly 50% revenue and PAT growth for FY28, explaining that sequential margin compression and cash flow drag were driven by front-loaded rental and payroll costs for new hospital expansions. This shifts the verdict from mixed to positive, affirming the core compounding thesis as capacity scale-up remains on track.",
-    "on": "2026-11-24"
    }
   },
   {
@@ -6311,7 +6311,7 @@
    "view": "standalone",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -6319,48 +6319,48 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 325,
-     "yearAgo": 251,
+     "yearAgo": 243,
      "prev": 339,
-     "yoy": 29.5,
+     "yoy": 33.7,
      "qoq": -4.1
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 28,
-     "yearAgo": 34,
+     "yearAgo": 47,
      "prev": 34,
-     "yoy": -17.6,
+     "yoy": -40.4,
      "qoq": -17.6
     },
     {
      "label": "Operating margin",
      "unit": "%",
      "now": 9,
-     "yearAgo": 13,
+     "yearAgo": 19,
      "prev": 10,
-     "yoy": -4,
+     "yoy": -10,
      "qoq": -1
     },
     {
      "label": "Net profit",
      "unit": "cr",
      "now": 18,
-     "yearAgo": 19,
+     "yearAgo": 29,
      "prev": 20,
-     "yoy": -5.3,
+     "yoy": -37.9,
      "qoq": -10
     }
    ],
    "take": {
-    "verdict": "mixed",
+    "verdict": "behind",
     "points": [
-     "Revenue grew 30% to ₹325cr, ahead of the 10–20% full-year volume guidance.",
-     "Operating margin slipped to 9%, missing the guided ~10% level.",
-     "Operating profit dropped 18% to ₹28cr as margin compression offset volume gains.",
-     "Net profit fell 5% to ₹18cr."
+     "Revenue grew 34% to ₹325cr, ahead of the 10–20% full-year volume guidance.",
+     "Operating margin slipped to 9% from 19% a year ago, missing the guided ~10% level.",
+     "Operating profit dropped 40% to ₹28cr as margin compression offset volume gains.",
+     "Net profit fell 38% to ₹18cr."
     ],
-    "text": "Revenue grew 30% to ₹325cr, ahead of the 10–20% full-year volume guidance. Operating margin slipped to 9%, missing the guided ~10% level. Operating profit dropped 18% to ₹28cr as margin compression offset volume gains. Net profit fell 5% to ₹18cr.",
+    "text": "Revenue grew 34% to ₹325cr, ahead of the 10–20% full-year volume guidance. Operating margin slipped to 9% from 19% a year ago, missing the guided ~10% level. Operating profit dropped 40% to ₹28cr as margin compression offset volume gains. Net profit fell 38% to ₹18cr.",
     "checks": [
      {
       "text": "Operating margin holds at ~10%, moving toward 13%",
@@ -6375,7 +6375,7 @@
     "text": "Nothing material the points miss; the overnight verdict stands."
    },
    "call": {
-    "text": "The call effectively lowered margin expectations by confirming profitability will remain depressed at around 8.9% through FY27 due to persistent freight and raw material inflation, prompting management to deliberately pivot to volume growth over margins. This leaves the initial mixed verdict unchanged, reinforcing a cautious wait-and-see stance.",
+    "text": "The call effectively lowered margin expectations by confirming profitability will remain depressed at around 8.9% through FY27 due to persistent freight and raw material inflation, prompting management to deliberately pivot to volume growth over margins. This leaves the cautious verdict unchanged, reinforcing a cautious wait-and-see stance.",
     "on": "2026-11-18"
    }
   },
@@ -10113,11 +10113,11 @@
    "sector": "Platform Cos",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-11-10",
-   "readOn": "2026-11-11",
+   "readOn": "2026-12-23",
    "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -10125,18 +10125,18 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 142,
-     "yearAgo": 84,
+     "yearAgo": 93,
      "prev": 126,
-     "yoy": 69,
+     "yoy": 52.7,
      "qoq": 12.7
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 57,
-     "yearAgo": 34,
+     "yearAgo": 38,
      "prev": 52,
-     "yoy": 67.6,
+     "yoy": 50,
      "qoq": 9.6
     },
     {
@@ -10152,46 +10152,46 @@
      "label": "Net profit",
      "unit": "cr",
      "now": 18,
-     "yearAgo": 13,
+     "yearAgo": 49,
      "prev": 8,
-     "yoy": 38.5,
+     "yoy": -63.3,
      "qoq": 125
     }
    ],
    "take": {
     "verdict": "ahead",
     "points": [
-     "Revenue grew 69% to ₹142cr, well ahead of the 40% expected pace.",
-     "Operating profit rose 68% to ₹57cr, keeping operating margin steady at 40%.",
-     "Net profit increased 38% to ₹18cr, rebounding 125% sequentially."
+     "Revenue grew 53% to ₹142cr, beating the expected 40% growth rate.",
+     "Operating profit rose 50% to ₹57cr, keeping operating margin steady at 40%.",
+     "Net profit dropped 63% to ₹18cr, though up 125% sequentially."
     ],
-    "text": "Revenue grew 69% to ₹142cr, well ahead of the 40% expected pace. Operating profit rose 68% to ₹57cr, keeping operating margin steady at 40%. Net profit increased 38% to ₹18cr, rebounding 125% sequentially.",
+    "text": "Revenue grew 53% to ₹142cr, beating the expected 40% growth rate. Operating profit rose 50% to ₹57cr, keeping operating margin steady at 40%. Net profit dropped 63% to ₹18cr, though up 125% sequentially.",
     "checks": [
      {
       "text": "Revenue growth of at least 40% year on year",
       "status": "met",
-      "why": "Up 69% to ₹142cr"
+      "why": "Revenue grew 53% to ₹142cr"
      },
      {
       "text": "Operating margin of at least 40%",
       "status": "met",
-      "why": "Held at 40%"
+      "why": "Operating margin held at 40%"
      },
      {
-      "text": "Net worth above ₹450cr and falling finance cost share",
+      "text": "Net worth above ₹450cr and falling finance costs",
       "status": "unclear",
-      "why": "Balance sheet details await disclosure"
+      "why": "Balance sheet details not reported"
      }
     ],
-    "on": "2026-11-11"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "The call introduced new FY PBT guidance of ₹90–95 crore and revealed an order book jump to ₹690 crore, while clarifying that the reported net profit drop was distorted by a one-off deferred tax charge and IPO expenses rather than operational weakness. This strongly reaffirms the \"ahead\" verdict.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-13",
     "text": "Pre-tax profit rose 85%, but net profit only 38% because the year-ago quarter paid no tax; the company reports revenue growth of 52.8% on its own year-ago figure, lower than Screener's 69%."
-   },
-   "call": {
-    "text": "The call introduced concrete full-year PBT guidance of ₹90–₹95 crore and revealed a surging ₹690 crore contractual order book, showing that hyper-growth is backed by multi-quarter visibility and aggressive, self-funded capex rather than a short-term spike. This firmly reinforces the \"ahead\" verdict.",
-    "on": "2026-11-18"
    }
   },
   {
@@ -15539,11 +15539,11 @@
    "sector": "Solar PV Cells EPC",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-11-05",
-   "readOn": "2026-11-07",
+   "readOn": "2026-12-23",
    "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -15551,18 +15551,18 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 1307,
-     "yearAgo": 597,
+     "yearAgo": 568,
      "prev": 1346,
-     "yoy": 118.9,
+     "yoy": 130.1,
      "qoq": -2.9
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 223,
-     "yearAgo": 106,
+     "yearAgo": 103,
      "prev": 255,
-     "yoy": 110.4,
+     "yoy": 116.5,
      "qoq": -12.5
     },
     {
@@ -15578,41 +15578,42 @@
      "label": "Net profit",
      "unit": "cr",
      "now": 133,
-     "yearAgo": 68,
+     "yearAgo": 63,
      "prev": 58,
-     "yoy": 95.6,
+     "yoy": 111.1,
      "qoq": 129.3
     }
    ],
    "take": {
     "verdict": "mixed",
     "points": [
-     "Revenue surged 119% YoY to ₹1,307cr, tracking well ahead of the 70% FY27 guidance.",
-     "Operating profit rose 110% YoY to ₹223cr, but the 17% margin missed expectations.",
-     "Net profit jumped 129% sequentially to ₹133cr despite falling operating profit, implying a one-off."
+     "Revenue surged 130% YoY to ₹1,307cr, well ahead of the 70% FY27 guidance.",
+     "Operating margin slipped to 17%, missing the guided 18–19% band.",
+     "Operating profit grew 117% YoY to ₹223cr, though down 13% sequentially.",
+     "Net profit jumped 111% YoY and 129% QoQ to ₹133cr."
     ],
-    "text": "Revenue surged 119% YoY to ₹1,307cr, tracking well ahead of the 70% FY27 guidance. Operating profit rose 110% YoY to ₹223cr, but the 17% margin missed expectations. Net profit jumped 129% sequentially to ₹133cr despite falling operating profit, implying a one-off.",
+    "text": "Revenue surged 130% YoY to ₹1,307cr, well ahead of the 70% FY27 guidance. Operating margin slipped to 17%, missing the guided 18–19% band. Operating profit grew 117% YoY to ₹223cr, though down 13% sequentially. Net profit jumped 111% YoY and 129% QoQ to ₹133cr.",
     "checks": [
      {
-      "text": "EBITDA margin of at least 18%",
+      "text": "EBITDA margin of at least 18% in Q2 FY27",
       "status": "missed",
-      "why": "Margin came in at 17%"
+      "why": "Operating margin slipped to 17%"
      },
      {
-      "text": "2 GWh Ratlam line commissioned",
+      "text": "2 GWh lithium-ion battery line at Ratlam commissioned in Q2 FY27",
       "status": "unclear",
-      "why": "Not disclosed in the financial figures"
+      "why": "Awaiting earnings call commentary"
      }
     ],
-    "on": "2026-11-07"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "The call revealed that management deferred updating its 70% full-year revenue guidance to Q3 and explained that margins contracted due to unabsorbed fixed costs at the new Ratlam plant, higher brand-building spend, and lower-margin outsourced batteries following the earlier Bawal fire. With inventory bloat pushing net debt to ₹800cr and prompting a potential QIP, the call tilts the outlook to a more cautious stance despite the blowout headline growth.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-08",
     "text": "Nothing material the points miss; the overnight verdict stands."
-   },
-   "call": {
-    "text": "The call clarified that the sequential net profit jump was due to the absence of Q1’s ₹143 crore fire loss rather than a Q2 one-off, while margins were squeezed by unabsorbed costs at the new Ratlam facility and expensive battery outsourcing. With management also deferring its full-year guidance update to Q3 amid surging debt and inventory bloat, the verdict tilts noticeably more cautious.",
-    "on": "2026-11-15"
    }
   },
   {
@@ -17205,11 +17206,11 @@
    "sector": "Construction - Power",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-11-05",
-   "readOn": "2026-11-06",
+   "readOn": "2026-12-23",
    "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -17217,18 +17218,18 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 1647,
-     "yearAgo": 918,
+     "yearAgo": 1017,
      "prev": 1581,
-     "yoy": 79.4,
+     "yoy": 61.9,
      "qoq": 4.2
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 196,
-     "yearAgo": 120,
+     "yearAgo": 134,
      "prev": 174,
-     "yoy": 63.3,
+     "yoy": 46.3,
      "qoq": 12.6
     },
     {
@@ -17244,41 +17245,41 @@
      "label": "Net profit",
      "unit": "cr",
      "now": 95,
-     "yearAgo": 60,
+     "yearAgo": 69,
      "prev": 87,
-     "yoy": 58.3,
+     "yoy": 37.7,
      "qoq": 9.2
     }
    ],
    "take": {
-    "verdict": "ahead",
+    "verdict": "in line",
     "points": [
-     "Revenue surged 79% YoY to ₹1,647cr, beating the 60–65% full-year guidance.",
-     "Operating profit rose 63% YoY to ₹196cr, with margins improving sequentially to 12%.",
-     "Net profit grew 58% YoY to ₹95cr."
+     "Revenue up 62% to ₹1,647cr, matching the guided 60–65% full-year growth band.",
+     "Operating profit rose 46% to ₹196cr, with margin improving to 12% from Q1's 11%.",
+     "Net profit grew 38% to ₹95cr, up 9% sequentially."
     ],
-    "text": "Revenue surged 79% YoY to ₹1,647cr, beating the 60–65% full-year guidance. Operating profit rose 63% YoY to ₹196cr, with margins improving sequentially to 12%. Net profit grew 58% YoY to ₹95cr.",
+    "text": "Revenue up 62% to ₹1,647cr, matching the guided 60–65% full-year growth band. Operating profit rose 46% to ₹196cr, with margin improving to 12% from Q1's 11%. Net profit grew 38% to ₹95cr, up 9% sequentially.",
     "checks": [
      {
-      "text": "Q2 operating margin clearly above Q1's 11%",
+      "text": "Q2 FY27 operating margin clearly above Q1's 11%",
       "status": "met",
-      "why": "Margin rose to 12%"
+      "why": "Margin rose to 12% from 11% in Q1"
      },
      {
-      "text": "Borrowings down after IPO repayment",
+      "text": "Borrowings down after IPO debt repayment",
       "status": "unclear",
-      "why": "Debt figures not provided"
+      "why": "Debt figures not reported in results summary"
      }
     ],
-    "on": "2026-11-06"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "Management maintained its 60–65% full-year revenue guidance—backed by a record ₹6,500 crore order book with ~₹4,000 crore slated for H2 execution—and clarified that margin expansion was driven by successfully passing elevated freight costs to clients. It also relieved working capital concerns by attributing higher debtor days strictly to Red Sea shipping delays rather than credit risk, turning an \"in line\" print into a strongly thesis-affirming outlook.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-06",
     "text": "Nothing material the points miss; the overnight verdict stands."
-   },
-   "call": {
-    "text": "Management kept its 60–65% full-year revenue growth guidance while projecting a seasonally stronger H2, explaining that margin recovery was driven by contractual pass-throughs of elevated shipping costs to international clients. Bolstered by a record ₹6,500 crore order book and confirmation that rising debtor days were merely Red Sea transit delays rather than customer defaults, the call firmly reinforces the \"ahead\" verdict.",
-    "on": "2026-11-11"
    }
   },
   {
@@ -17367,11 +17368,11 @@
    "sector": "Industrials",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-11-05",
-   "readOn": "2026-11-06",
+   "readOn": "2026-12-23",
    "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -17379,50 +17380,50 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 251,
-     "yearAgo": 122,
+     "yearAgo": 139,
      "prev": 247,
-     "yoy": 105.7,
+     "yoy": 80.6,
      "qoq": 1.6
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 67,
-     "yearAgo": 23,
+     "yearAgo": 29,
      "prev": 75,
-     "yoy": 191.3,
+     "yoy": 131,
      "qoq": -10.7
     },
     {
      "label": "Operating margin",
      "unit": "%",
      "now": 27,
-     "yearAgo": 19,
+     "yearAgo": 21,
      "prev": 30,
-     "yoy": 8,
+     "yoy": 6,
      "qoq": -3
     },
     {
      "label": "Net profit",
      "unit": "cr",
      "now": 41,
-     "yearAgo": 7,
+     "yearAgo": 11,
      "prev": 43,
-     "yoy": null,
+     "yoy": 272.7,
      "qoq": -4.7
     }
    ],
-   "oneOff": "The year-ago quarter's profit included other income of ₹4cr (44% of profit before tax), so net profit growth against it is not shown.",
    "take": {
-    "verdict": "in line",
+    "verdict": "ahead",
     "points": [
-     "Revenue jumped 106% to ₹251cr and operating profit surged 191% to ₹67cr.",
-     "Operating margin expanded 8 percentage points year-on-year to 27%.",
-     "Net profit was ₹41cr; year-ago profit of ₹7cr was flattered by other income."
+     "Revenue grew 81% year-on-year to ₹251cr, up 2% sequentially.",
+     "Operating profit rose 131% year-on-year to ₹67cr, but fell 11% quarter-on-quarter.",
+     "Operating margin expanded to 27% from 21% last year, down 3 pts sequentially.",
+     "Net profit surged 273% year-on-year to ₹41cr."
     ],
-    "text": "Revenue jumped 106% to ₹251cr and operating profit surged 191% to ₹67cr. Operating margin expanded 8 percentage points year-on-year to 27%. Net profit was ₹41cr; year-ago profit of ₹7cr was flattered by other income.",
+    "text": "Revenue grew 81% year-on-year to ₹251cr, up 2% sequentially. Operating profit rose 131% year-on-year to ₹67cr, but fell 11% quarter-on-quarter. Operating margin expanded to 27% from 21% last year, down 3 pts sequentially. Net profit surged 273% year-on-year to ₹41cr.",
     "checks": [],
-    "on": "2026-11-06"
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-06",
@@ -17768,11 +17769,11 @@
    "sector": "Healthcare",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-11-05",
-   "readOn": "2026-11-08",
+   "readOn": "2026-12-23",
    "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -17780,68 +17781,68 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 259.02,
-     "yearAgo": 99.71,
+     "yearAgo": 580.27,
      "prev": 408.38,
-     "yoy": 159.8,
+     "yoy": -55.4,
      "qoq": -36.6
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 43.95,
-     "yearAgo": -16.11,
+     "yearAgo": 167.44,
      "prev": 100.58,
-     "yoy": null,
+     "yoy": -73.8,
      "qoq": -56.3
     },
     {
      "label": "Operating margin",
      "unit": "%",
      "now": 16.97,
-     "yearAgo": -16.16,
+     "yearAgo": 28.86,
      "prev": 24.63,
-     "yoy": 33.1,
+     "yoy": -11.9,
      "qoq": -7.7
     },
     {
      "label": "Net profit",
      "unit": "cr",
      "now": 7.7,
-     "yearAgo": -23.94,
+     "yearAgo": 106.84,
      "prev": 52.75,
-     "yoy": null,
+     "yoy": -92.8,
      "qoq": -85.4
     }
    ],
    "take": {
-    "verdict": "mixed",
+    "verdict": "behind",
     "points": [
-     "Revenue rose 160% to ₹259cr, well ahead of the ~25% full-year guidance.",
-     "Operating margin reached 17%, missing the guided 24–25% target.",
-     "Operating profit recovered to ₹44cr from a ₹16cr loss last year."
+     "Revenue fell 55% to ₹259cr, severely missing guided ~25% annual growth",
+     "Operating profit fell 74% to ₹44cr, with margin sliding to 17% (guided 24–25%)",
+     "Net profit plunged 93% to ₹8cr from ₹107cr a year ago"
     ],
-    "text": "Revenue rose 160% to ₹259cr, well ahead of the ~25% full-year guidance. Operating margin reached 17%, missing the guided 24–25% target. Operating profit recovered to ₹44cr from a ₹16cr loss last year.",
+    "text": "Revenue fell 55% to ₹259cr, severely missing guided ~25% annual growth Operating profit fell 74% to ₹44cr, with margin sliding to 17% (guided 24–25%) Net profit plunged 93% to ₹8cr from ₹107cr a year ago",
     "checks": [
      {
       "text": "Commissions falling from 11.6% of revenue",
       "status": "unclear",
-      "why": "Detailed cost breakdown not in headline results"
+      "why": "Commission breakdown not provided in release"
      },
      {
-      "text": "Anti-corruption notice at Prognosys closed",
+      "text": "Anti-corruption notice at Prognosys subsidiary closed",
       "status": "unclear",
-      "why": "Requires earnings call or disclosure update"
+      "why": "Legal update not disclosed in figures"
      }
     ],
-    "on": "2026-11-08"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "Management maintained its full-year guidance of 25% revenue growth and 24–25% margins, explaining that the severe Q2 drop was merely a timing issue caused by a one-month administrative delay in renewing government TB rate contracts, which are now finalized with catch-up shipments underway. This softens the bleak standalone figures from a structural failure to a temporary deferral, keeping the verdict cautious rather than purely negative given the steep execution hurdle Molbio now faces in H2.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-08",
     "text": "Other income of ₹5.77cr was about 33% of pre-tax profit, so the operating business earned less than the profit line suggests. The tax rate was 56%, depressing net profit."
-   },
-   "call": {
-    "text": "Management maintained its full-year targets of 25% revenue growth and 24–25% margins, explaining that the margin compression and execution miss were driven by a temporary one-month delay in government TB contract renewals and integration losses from OptraScan. This leaves the \"mixed\" verdict unchanged, as resolving the administrative delay now leaves the company facing a steep execution hurdle in the second half to meet its reiterated targets.",
-    "on": "2026-11-12"
    }
   },
   {
@@ -19211,11 +19212,11 @@
    "sector": "Platform Cos",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-11-05",
-   "readOn": "2026-11-06",
+   "readOn": "2026-12-23",
    "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -19223,16 +19224,16 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 673.65,
-     "yearAgo": 442.5,
+     "yearAgo": 500.18,
      "prev": 592.09,
-     "yoy": 52.2,
+     "yoy": 34.7,
      "qoq": 13.8
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": -2.62,
-     "yearAgo": -17.61,
+     "yearAgo": -19.88,
      "prev": -10.87,
      "yoy": null,
      "qoq": null
@@ -19241,7 +19242,7 @@
      "label": "Operating margin",
      "unit": "%",
      "now": -0.39,
-     "yearAgo": -3.98,
+     "yearAgo": -3.97,
      "prev": -1.84,
      "yoy": 3.6,
      "qoq": 1.5
@@ -19250,7 +19251,7 @@
      "label": "Net profit",
      "unit": "cr",
      "now": 0.6,
-     "yearAgo": -18.03,
+     "yearAgo": -20.29,
      "prev": -13.71,
      "yoy": null,
      "qoq": null
@@ -19260,37 +19261,37 @@
    "take": {
     "verdict": "ahead",
     "points": [
-     "Revenue jumped 52% to ₹674cr, easily beating the ₹600cr expectation.",
-     "Operating loss shrank to ₹3cr, improving the margin by 3.6 points to -0.4%.",
-     "Net profit of ₹1cr was heavily flattered by ₹20cr in other income."
+     "Revenue grew 35% to ₹674cr, comfortably beating the ₹600cr expectation.",
+     "Operating loss narrowed sharply to ₹3cr from ₹20cr a year ago.",
+     "Net profit reached ₹1cr, but was heavily flattered by ₹20cr other income."
     ],
-    "text": "Revenue jumped 52% to ₹674cr, easily beating the ₹600cr expectation. Operating loss shrank to ₹3cr, improving the margin by 3.6 points to -0.4%. Net profit of ₹1cr was heavily flattered by ₹20cr in other income.",
+    "text": "Revenue grew 35% to ₹674cr, comfortably beating the ₹600cr expectation. Operating loss narrowed sharply to ₹3cr from ₹20cr a year ago. Net profit reached ₹1cr, but was heavily flattered by ₹20cr other income.",
     "checks": [
      {
-      "text": "Adjusted EBITDA positive, per transaction above ₹1.45",
+      "text": "Adjusted EBITDA positive and per transaction above ₹1.45",
       "status": "unclear",
-      "why": "Not in these figures"
+      "why": "Needs call or segment breakdown"
      },
      {
-      "text": "Contribution margin near 19%, newer loss stops growing",
+      "text": "Contribution margin holds around 19% and newer businesses' loss stops growing",
       "status": "unclear",
-      "why": "Segment details not provided"
+      "why": "Segment figures not in summary"
      },
      {
-      "text": "Revenue of at least ₹600cr",
+      "text": "Revenue of at least ₹600cr in Q2",
       "status": "met",
       "why": "Revenue reached ₹674cr"
      }
     ],
-    "on": "2026-11-06"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "The call provided no formal quantitative guidance, but clarified that outperformance was driven by a 61% surge in high-margin emerging businesses like MarTech and omnichannel replenishment, which provided the operating leverage needed to offset slight shipping yield compression. This reinforces the \"ahead\" verdict, confirming genuine operational turnaround beyond the IPO cash-boosted other income.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-06",
     "text": "Other income of ₹19.86cr was larger than the whole pre-tax profit (₹0.6cr), so the business itself lost money before it. The tax rate was 0%, flattering net profit."
-   },
-   "call": {
-    "text": "The call provided no quantitative guidance, but it clarified that growth was propelled by a 61% surge in high-margin emerging verticals like MarTech and quick commerce replenishment, which comfortably offset slight yield compression in core shipping. This reinforces the positive verdict, confirming that underlying operating leverage and cross-selling—rather than just IPO-driven other income—are driving the business toward sustainable profitability.",
-    "on": "2026-11-14"
    }
   },
   {
@@ -19532,11 +19533,11 @@
    "sector": "Pharma API",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-11-05",
-   "readOn": "2026-11-07",
+   "readOn": "2026-12-23",
    "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -19544,58 +19545,57 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 280,
-     "yearAgo": 203,
+     "yearAgo": 196,
      "prev": 218,
-     "yoy": 37.9,
+     "yoy": 42.9,
      "qoq": 28.4
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 92,
-     "yearAgo": 58,
+     "yearAgo": 50,
      "prev": 45,
-     "yoy": 58.6,
+     "yoy": 84,
      "qoq": 104.4
     },
     {
      "label": "Operating margin",
      "unit": "%",
      "now": 33,
-     "yearAgo": 29,
+     "yearAgo": 26,
      "prev": 21,
-     "yoy": 4,
+     "yoy": 7,
      "qoq": 12
     },
     {
      "label": "Net profit",
      "unit": "cr",
      "now": 52,
-     "yearAgo": 30,
+     "yearAgo": 19,
      "prev": 14,
-     "yoy": 73.3,
+     "yoy": 173.7,
      "qoq": 271.4
     }
    ],
    "take": {
     "verdict": "ahead",
     "points": [
-     "Revenue up 38% to ₹280cr, well ahead of the 20–25% guided growth.",
-     "Operating profit surged 59% to ₹92cr, also beating the 20–25% guidance.",
-     "Operating margin expanded by 4 points year-on-year to a strong 33%.",
-     "Net profit jumped 73% year-on-year to ₹52cr."
+     "Revenue up 43% to ₹280cr, well ahead of the 20–25% full-year guidance.",
+     "Operating profit jumped 84% to ₹92cr, with margin expanding 7 pts to 33%.",
+     "Net profit surged 174% to ₹52cr from ₹19cr last year."
     ],
-    "text": "Revenue up 38% to ₹280cr, well ahead of the 20–25% guided growth. Operating profit surged 59% to ₹92cr, also beating the 20–25% guidance. Operating margin expanded by 4 points year-on-year to a strong 33%. Net profit jumped 73% year-on-year to ₹52cr.",
+    "text": "Revenue up 43% to ₹280cr, well ahead of the 20–25% full-year guidance. Operating profit jumped 84% to ₹92cr, with margin expanding 7 pts to 33%. Net profit surged 174% to ₹52cr from ₹19cr last year.",
     "checks": [],
-    "on": "2026-11-07"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "The call clarified that the outsized beat was driven by an early recognition of ₹53 crore in milestone payments originally expected in H2, leading management to keep full-year guidance unchanged at ~20% revenue growth. While this confirms the surge was largely a timing pull-forward rather than an underlying acceleration, it does not change the positive verdict thanks to resilient base margins and a new 10-year European CDMO contract.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-08",
     "text": "Nothing material the points miss; the overnight verdict stands."
-   },
-   "call": {
-    "text": "The call clarified that the outperformance was largely driven by the early recognition of ₹53 crore in US partnership milestone payments originally expected in H2, supported by the signing of a major 10-year European CDMO take-or-pay contract. Management kept its full-year guidance unchanged at roughly 20% revenue and 25% EBITDA growth, keeping the \"ahead\" verdict intact.",
-    "on": "2026-11-14"
    }
   },
   {
@@ -22927,11 +22927,11 @@
    "sector": "Industrials",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-11-04",
-   "readOn": "2026-11-05",
+   "readOn": "2026-12-23",
    "view": "standalone",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -22939,63 +22939,63 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 60.88,
-     "yearAgo": 37.97,
+     "yearAgo": 49.82,
      "prev": 43.05,
-     "yoy": 60.3,
+     "yoy": 22.2,
      "qoq": 41.4
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 14.49,
-     "yearAgo": 8.17,
+     "yearAgo": 11.96,
      "prev": 8.44,
-     "yoy": 77.4,
+     "yoy": 21.2,
      "qoq": 71.7
     },
     {
      "label": "Operating margin",
      "unit": "%",
      "now": 23.8,
-     "yearAgo": 21.52,
+     "yearAgo": 24.01,
      "prev": 19.61,
-     "yoy": 2.3,
+     "yoy": -0.2,
      "qoq": 4.2
     },
     {
      "label": "Net profit",
      "unit": "cr",
      "now": 8.5,
-     "yearAgo": 4.15,
+     "yearAgo": 6.89,
      "prev": 4.6,
-     "yoy": 104.8,
+     "yoy": 23.4,
      "qoq": 84.8
     }
    ],
    "take": {
-    "verdict": "ahead",
+    "verdict": "in line",
     "points": [
-     "Revenue surged 60% to ₹61cr, well ahead of the minimum 20% guided.",
-     "Operating profit jumped 77% to ₹14cr as margin rebounded to 23.8%.",
-     "Net profit more than doubled, up 105% to ₹9cr."
+     "Revenue grew 22% to ₹61cr, meeting the guided minimum 20% full-year growth.",
+     "Operating profit rose 21% to ₹14cr as margin rebounded to 24%.",
+     "Net profit increased 23% to ₹8.5cr, up 85% sequentially."
     ],
-    "text": "Revenue surged 60% to ₹61cr, well ahead of the minimum 20% guided. Operating profit jumped 77% to ₹14cr as margin rebounded to 23.8%. Net profit more than doubled, up 105% to ₹9cr.",
+    "text": "Revenue grew 22% to ₹61cr, meeting the guided minimum 20% full-year growth. Operating profit rose 21% to ₹14cr as margin rebounded to 24%. Net profit increased 23% to ₹8.5cr, up 85% sequentially.",
     "checks": [
      {
-      "text": "EBITDA margin back to 24-25%",
+      "text": "EBITDA margin back to 24–25% in Q2 FY27",
       "status": "met",
-      "why": "Rebounded to 23.8%, practically hitting the target"
+      "why": "operating margin rebounded to 23.8% from 19.6% in Q1"
      }
     ],
-    "on": "2026-11-05"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "The call reaffirmed full-year guidance of 20–22% revenue growth and 24–25% margins, explaining that the margin rebound was driven by successfully passing on delayed raw material and conversion cost hikes to OEMs alongside launching higher-margin stainless steel fittings. This upgrades the \"in line\" verdict to thesis-affirming, demonstrating durable pricing power rather than a temporary operational bounce.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-08",
     "text": "Nothing material the points miss; the overnight verdict stands."
-   },
-   "call": {
-    "text": "The call revealed that the sharp margin rebound was driven by successfully passing through delayed raw-material and conversion-cost price hikes to OEMs, aided by new higher-margin stainless steel products and strong domestic excavator demand. With management reaffirming full-year revenue growth of 20–22% and H2 margins of 24–25%, the positive verdict remains unchanged.",
-    "on": "2026-11-14"
    }
   },
   {
@@ -23947,11 +23947,11 @@
    "sector": "Industrial Machinery",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-11-04",
-   "readOn": "2026-11-06",
+   "readOn": "2026-12-23",
    "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -23959,68 +23959,68 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 594,
-     "yearAgo": 315,
+     "yearAgo": 418,
      "prev": 503,
-     "yoy": 88.6,
+     "yoy": 42.1,
      "qoq": 18.1
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 115,
-     "yearAgo": 36,
+     "yearAgo": 87,
      "prev": 100,
-     "yoy": 219.4,
+     "yoy": 32.2,
      "qoq": 15
     },
     {
      "label": "Operating margin",
      "unit": "%",
      "now": 19,
-     "yearAgo": 11,
+     "yearAgo": 21,
      "prev": 20,
-     "yoy": 8,
+     "yoy": -2,
      "qoq": -1
     },
     {
      "label": "Net profit",
      "unit": "cr",
      "now": 78,
-     "yearAgo": 17,
+     "yearAgo": 52,
      "prev": 66,
-     "yoy": 358.8,
+     "yoy": 50,
      "qoq": 18.2
     }
    ],
    "take": {
-    "verdict": "mixed",
+    "verdict": "ahead",
     "points": [
-     "Revenue surged 89% YoY to ₹594cr, well ahead of the 20-25% guided.",
-     "Operating profit jumped 219% YoY to ₹115cr, but the 19% margin missed expectations.",
-     "Net profit soared 359% YoY to ₹78cr, up 18% from the previous quarter."
+     "Revenue grew 42% to ₹594cr, well ahead of the guided 20–25% full-year pace.",
+     "Operating profit rose 32% to ₹115cr; net profit jumped 50% to ₹78cr.",
+     "Operating margin slipped to 19% from 21% last year, near the ~20% target."
     ],
-    "text": "Revenue surged 89% YoY to ₹594cr, well ahead of the 20-25% guided. Operating profit jumped 219% YoY to ₹115cr, but the 19% margin missed expectations. Net profit soared 359% YoY to ₹78cr, up 18% from the previous quarter.",
+    "text": "Revenue grew 42% to ₹594cr, well ahead of the guided 20–25% full-year pace. Operating profit rose 32% to ₹115cr; net profit jumped 50% to ₹78cr. Operating margin slipped to 19% from 21% last year, near the ~20% target.",
     "checks": [
      {
       "text": "Operating margin of about 20%",
-      "status": "missed",
-      "why": "Margin came in at 19%"
+      "status": "met",
+      "why": "Margin came in at 19%, close to the 20% target"
      },
      {
-      "text": "Order book at or above ₹1,778cr",
+      "text": "Order book at or above June's ₹1,778cr",
       "status": "unclear",
-      "why": "Not disclosed in these figures"
+      "why": "Order book figures not disclosed in results filing"
      }
     ],
-    "on": "2026-11-06"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "The call upgraded full-year FY27 revenue growth guidance to 30–35% (up from 20–25%) backed by a record ₹2,000 crore order book, while explaining that strong operating leverage cushioned raw material inflation to keep operating margins near target. This reinforces the \"ahead\" verdict, though management tempered medium-term expectations by guiding FY28 growth down to 10–15% as operations approach peak capacity limits.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-06",
     "text": "Nothing material the points miss; the overnight verdict stands."
-   },
-   "call": {
-    "text": "The call upgraded the \"mixed\" verdict to solidly positive by clarifying that the margin dip stemmed from raw material inflation that operating leverage successfully defended, while maintaining a 19–21% target. Management also provided high visibility by revealing a record ₹2,000 crore order book and guiding for 30–35% growth in FY27, though growth is set to moderate to 10–15% in FY28 due to capacity constraints.",
-    "on": "2026-11-10"
    }
   },
   {
@@ -25890,11 +25890,11 @@
    "sector": "Consumer Durables",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-11-04",
-   "readOn": "2026-11-06",
+   "readOn": "2026-12-23",
    "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Dec 2020",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -25902,73 +25902,73 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 582,
-     "yearAgo": 295,
+     "yearAgo": 471,
      "prev": 479,
-     "yoy": 97.3,
+     "yoy": 23.6,
      "qoq": 21.5
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 72,
-     "yearAgo": 43,
+     "yearAgo": 53,
      "prev": 52,
-     "yoy": 67.4,
+     "yoy": 35.8,
      "qoq": 38.5
     },
     {
      "label": "Operating margin",
      "unit": "%",
      "now": 12,
-     "yearAgo": 15,
+     "yearAgo": 11,
      "prev": 11,
-     "yoy": -3,
+     "yoy": 1,
      "qoq": 1
     },
     {
      "label": "Net profit",
      "unit": "cr",
      "now": 29,
-     "yearAgo": 33,
+     "yearAgo": 21,
      "prev": 17,
-     "yoy": -12.1,
+     "yoy": 38.1,
      "qoq": 70.6
     }
    ],
    "take": {
-    "verdict": "mixed",
+    "verdict": "ahead",
     "points": [
-     "Revenue surged 97% to ₹582cr, massively beating the 15–20% guidance.",
-     "Operating profit grew 67% to ₹72cr, and the 12% margin beat expectations.",
-     "However, net profit fell 12% to ₹29cr, missing the 18% growth expectation."
+     "Revenue grew 24% to ₹582cr, beating the 15–20% guided growth range.",
+     "Operating margin expanded to 12%, lifting operating profit 36% to ₹72cr.",
+     "Net profit rose 38% to ₹29cr, well ahead of the 18% base case."
     ],
-    "text": "Revenue surged 97% to ₹582cr, massively beating the 15–20% guidance. Operating profit grew 67% to ₹72cr, and the 12% margin beat expectations. However, net profit fell 12% to ₹29cr, missing the 18% growth expectation.",
+    "text": "Revenue grew 24% to ₹582cr, beating the 15–20% guided growth range. Operating margin expanded to 12%, lifting operating profit 36% to ₹72cr. Net profit rose 38% to ₹29cr, well ahead of the 18% base case.",
     "checks": [
      {
       "text": "H1 FY27 margin above 11%",
       "status": "met",
-      "why": "Q2 margin was 12%"
+      "why": "Q2 margin rose to 12%, lifting H1 margin above 11%"
      },
      {
-      "text": "Working capital under 30 days",
+      "text": "Working capital back under 30 days",
       "status": "unclear",
-      "why": "Not in these figures"
+      "why": "Balance sheet details await full filings or the call"
      },
      {
       "text": "IKEA billing visibly from Q2",
       "status": "unclear",
-      "why": "Awaits the earnings call"
+      "why": "Revenue breakdown not detailed in headline results"
      }
     ],
-    "on": "2026-11-06"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "The call reinforced the \"ahead\" verdict by lifting near-term revenue growth guidance to ~30%, explaining that outperformance was driven by a 108% surge in induction cooktops and a favorable mix shift toward stainless steel. However, it also revealed that the net-debt-zero target has been delayed to fund ~₹100 crore in capability-focused capex, including a China joint venture and land acquisitions.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-06",
     "text": "Nothing material the points miss; the overnight verdict stands."
-   },
-   "call": {
-    "text": "The call reaffirmed confident ~30% revenue growth and 11–12% margin guidance, explaining that margin gains were structurally driven by a favorable product mix shift toward stainless steel and induction, while the net-debt-zero target was intentionally delayed for strategic capability investments like a ₹30 Cr China joint venture. This upgrades the initial \"mixed\" verdict to decisively positive, reassuring investors that working capital discipline and operating leverage remain firmly on track.",
-    "on": "2026-11-14"
    }
   },
   {
@@ -27894,11 +27894,11 @@
    "sector": "Auto Related",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-11-03",
-   "readOn": "2026-11-04",
+   "readOn": "2026-12-23",
    "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -27906,18 +27906,18 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 1827,
-     "yearAgo": 966,
+     "yearAgo": 1137,
      "prev": 1446,
-     "yoy": 89.1,
+     "yoy": 60.7,
      "qoq": 26.3
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 262,
-     "yearAgo": 169,
+     "yearAgo": 200,
      "prev": 218,
-     "yoy": 55,
+     "yoy": 31,
      "qoq": 20.2
     },
     {
@@ -27933,41 +27933,41 @@
      "label": "Net profit",
      "unit": "cr",
      "now": 118,
-     "yearAgo": 96,
+     "yearAgo": 118,
      "prev": 133,
-     "yoy": 22.9,
+     "yoy": 0,
      "qoq": -11.3
     }
    ],
    "take": {
     "verdict": "mixed",
     "points": [
-     "Revenue surged 89% to ₹1,827cr, smashing the 25–30% full-year guidance.",
-     "Operating profit rose 55% to ₹262cr, but margin fell to 14%, missing expectations.",
-     "Net profit grew 23% to ₹118cr, matching the 22% base-case growth expectation."
+     "Revenue rose 61% to ₹1,827cr, well ahead of the 25–30% full-year guidance.",
+     "Operating margin slipped to 14%, missing the expected 15–16% range.",
+     "Operating profit grew 31% to ₹262cr, but net profit was flat at ₹118cr."
     ],
-    "text": "Revenue surged 89% to ₹1,827cr, smashing the 25–30% full-year guidance. Operating profit rose 55% to ₹262cr, but margin fell to 14%, missing expectations. Net profit grew 23% to ₹118cr, matching the 22% base-case growth expectation.",
+    "text": "Revenue rose 61% to ₹1,827cr, well ahead of the 25–30% full-year guidance. Operating margin slipped to 14%, missing the expected 15–16% range. Operating profit grew 31% to ₹262cr, but net profit was flat at ₹118cr.",
     "checks": [
      {
-      "text": "Margin holds at 15–16%",
+      "text": "Operating margin holds at 15–16%",
       "status": "missed",
       "why": "margin fell to 14%"
      },
      {
-      "text": "Promoter pledge released",
+      "text": "Promoter-level share pledge released",
       "status": "unclear",
-      "why": "not in these figures"
+      "why": "not detailed in headline results"
      }
     ],
-    "on": "2026-11-04"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "Management aggressively raised full-year revenue growth guidance to 40–45% and explained that margin pressure and flat net profit were driven by one-off ESOP and IPO-related charges alongside temporary acquisition math. This flips the \"mixed\" verdict to decisively bullish, confirming resilient organic margins (15.2%) and backing hyper-growth with a ₹750 crore CapEx plan to meet surging EV demand.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-04",
     "text": "Other income was negative (−₹40cr), which pulled profit down; the operating result is better than the profit line."
-   },
-   "call": {
-    "text": "The call upgraded full-year revenue guidance to 40–45% and clarified that the margin dip was driven by temporary one-off ESOP charges and acquisition consolidation math rather than core weakness, backed by a ₹750 crore capex plan to address maxed-out capacity. This decisively transforms the initial \"mixed\" verdict into an overwhelmingly bullish, thesis-affirming blowout.",
-    "on": "2026-11-11"
    }
   },
   {
@@ -28203,11 +28203,11 @@
    "sector": "Construction",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-11-03",
-   "readOn": "2026-11-04",
+   "readOn": "2026-12-23",
    "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -28215,63 +28215,63 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 131,
-     "yearAgo": 79,
+     "yearAgo": 127,
      "prev": 107,
-     "yoy": 65.8,
+     "yoy": 3.1,
      "qoq": 22.4
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 38,
-     "yearAgo": 21,
+     "yearAgo": 28,
      "prev": 23,
-     "yoy": 81,
+     "yoy": 35.7,
      "qoq": 65.2
     },
     {
      "label": "Operating margin",
      "unit": "%",
      "now": 29,
-     "yearAgo": 27,
+     "yearAgo": 22,
      "prev": 21,
-     "yoy": 2,
+     "yoy": 7,
      "qoq": 8
     },
     {
      "label": "Net profit",
      "unit": "cr",
      "now": 29,
-     "yearAgo": 19,
+     "yearAgo": 22,
      "prev": 17,
-     "yoy": 52.6,
+     "yoy": 31.8,
      "qoq": 70.6
     }
    ],
    "take": {
     "verdict": "mixed",
     "points": [
-     "Revenue surged 66% YoY to ₹131cr, well above the 25% FY27 guidance.",
-     "Operating profit jumped 81% YoY to ₹38cr, with margins expanding 2 points to 29%.",
-     "Net profit grew 53% YoY to ₹29cr."
+     "Revenue grew just 3% to ₹131cr, falling well short of ~25% guided growth.",
+     "Operating profit jumped 36% to ₹38cr as margins widened 7 points to 29%.",
+     "Net profit rose 32% to ₹29cr, driven by sharp operating margin expansion."
     ],
-    "text": "Revenue surged 66% YoY to ₹131cr, well above the 25% FY27 guidance. Operating profit jumped 81% YoY to ₹38cr, with margins expanding 2 points to 29%. Net profit grew 53% YoY to ₹29cr.",
+    "text": "Revenue grew just 3% to ₹131cr, falling well short of ~25% guided growth. Operating profit jumped 36% to ₹38cr as margins widened 7 points to 29%. Net profit rose 32% to ₹29cr, driven by sharp operating margin expansion.",
     "checks": [
      {
-      "text": "New orders arriving",
-      "status": "missed",
-      "why": "no order of substance came in"
+      "text": "New orders arriving and order book staying near ₹982cr",
+      "status": "unclear",
+      "why": "Order book details not disclosed in the quarterly financial release"
      }
     ],
-    "on": "2026-11-04"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "The call revealed that full-year FY27 revenue guidance was trimmed to 20%–22% (from ~25%) due to election-related project delays in the US, while the sharp margin expansion was partly aided by a one-off ₹6 crore material cost escalation recovery. This leaves the \"Solid Compounder\" verdict intact, as robust domestic growth and negative working capital show strong underlying execution despite the export headwinds.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-04",
     "text": "Nothing material the points miss; the overnight verdict stands. Guidance and checkpoints wait for the call."
-   },
-   "call": {
-    "text": "The call revealed that full-year revenue guidance was trimmed to 20%–22% (down from ~25%) due to US project delays, while the outsized margins were aided by a one-off ₹6 crore raw material escalation recovery. This tempers the blowout quarterly headline figures, confirming the \"mixed\" judgment but sustaining a solid compounder verdict on strong domestic demand and disciplined execution.",
-    "on": "2026-11-09"
    }
   },
   {
@@ -29457,67 +29457,71 @@
    "sector": "Commercial Services",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-11-03",
-   "readOn": "2026-11-04",
-   "view": "standalone",
+   "readOn": "2026-12-23",
+   "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
     {
      "label": "Revenue",
      "unit": "cr",
-     "now": 414,
-     "yearAgo": 284,
-     "prev": 409,
-     "yoy": 45.8,
-     "qoq": 1.2
+     "now": 430,
+     "yearAgo": 322,
+     "prev": 419,
+     "yoy": 33.5,
+     "qoq": 2.6
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 131,
-     "yearAgo": 86,
-     "prev": 120,
-     "yoy": 52.3,
-     "qoq": 9.2
+     "yearAgo": 112,
+     "prev": 124,
+     "yoy": 17,
+     "qoq": 5.6
     },
     {
      "label": "Operating margin",
      "unit": "%",
-     "now": 32,
-     "yearAgo": 30,
-     "prev": 29,
-     "yoy": 2,
-     "qoq": 3
+     "now": 30,
+     "yearAgo": 35,
+     "prev": 30,
+     "yoy": -5,
+     "qoq": 0
     },
     {
      "label": "Net profit",
      "unit": "cr",
-     "now": 82,
-     "yearAgo": 34,
-     "prev": 76,
-     "yoy": 141.2,
-     "qoq": 7.9
+     "now": 81,
+     "yearAgo": 75,
+     "prev": 78,
+     "yoy": 8,
+     "qoq": 3.8
     }
    ],
    "take": {
-    "verdict": "ahead",
+    "verdict": "in line",
     "points": [
-     "Revenue grew 46% to ₹414cr, well ahead of the 30–35% full-year guidance.",
-     "Operating profit jumped 52% to ₹131cr, with margins at 32%, beating the 29% expected.",
-     "Net profit surged 141% to ₹82cr compared to the same quarter last year."
+     "Revenue grew 34% to ₹430cr, matching the guided 30–35% growth range.",
+     "Operating margin held steady at 30%, meeting the CFO's 29% expectation.",
+     "Operating profit rose 17% to ₹131cr, while net profit grew 8% to ₹81cr."
     ],
-    "text": "Revenue grew 46% to ₹414cr, well ahead of the 30–35% full-year guidance. Operating profit jumped 52% to ₹131cr, with margins at 32%, beating the 29% expected. Net profit surged 141% to ₹82cr compared to the same quarter last year.",
+    "text": "Revenue grew 34% to ₹430cr, matching the guided 30–35% growth range. Operating margin held steady at 30%, meeting the CFO's 29% expectation. Operating profit rose 17% to ₹131cr, while net profit grew 8% to ₹81cr.",
     "checks": [
      {
-      "text": "Operating margin of at least 29%",
+      "text": "Operating margin of at least 29% in Q2 FY27",
       "status": "met",
-      "why": "Margin came in at 32%"
+      "why": "Operating margin came in at 30%"
      }
     ],
-    "on": "2026-11-04"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "Management reiterated its FY27 guidance of 30–35% revenue growth with ~30% margins, explaining that the lag in net profit growth was driven by ₹8.7 crore in upfront international seeding costs and higher lease-related depreciation from launching bureaus in the UK and Nigeria. This confirms the \"in line\" verdict, reassuring that the profit deceleration reflects planned strategic investments rather than operational weakness.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-08",
@@ -31077,84 +31081,88 @@
   {
    "company": "Transrail Lighting",
    "sector": "Construction - Power",
-   "quarter": "H1 FY27",
+   "quarter": "Q2 FY27",
    "resultsDate": "2026-11-03",
-   "readOn": "2026-11-04",
+   "readOn": "2026-12-23",
    "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Sep 2024",
-    "prev": null
+    "yearAgo": "Sep 2025",
+    "prev": "Jun 2026"
    },
    "rows": [
     {
      "label": "Revenue",
      "unit": "cr",
-     "now": 3792,
-     "yearAgo": 2004,
-     "prev": 3221,
-     "yoy": 89.2,
-     "qoq": null
+     "now": 2056,
+     "yearAgo": 1561,
+     "prev": 1736,
+     "yoy": 31.7,
+     "qoq": 18.4
     },
     {
      "label": "Operating profit",
      "unit": "cr",
-     "now": 439,
-     "yearAgo": 258,
-     "prev": 383,
-     "yoy": 70.2,
-     "qoq": null
+     "now": 237,
+     "yearAgo": 184,
+     "prev": 202,
+     "yoy": 28.8,
+     "qoq": 17.3
     },
     {
      "label": "Operating margin",
      "unit": "%",
      "now": 12,
-     "yearAgo": 13,
+     "yearAgo": 12,
      "prev": 12,
-     "yoy": -1,
-     "qoq": null
+     "yoy": 0,
+     "qoq": 0
     },
     {
      "label": "Net profit",
      "unit": "cr",
-     "now": 212,
-     "yearAgo": 107,
-     "prev": 198,
-     "yoy": 98.1,
-     "qoq": null
+     "now": 104,
+     "yearAgo": 92,
+     "prev": 108,
+     "yoy": 13,
+     "qoq": -3.7
     }
    ],
    "take": {
     "verdict": "ahead",
     "points": [
-     "Revenue surged 89% to ₹3,792cr, far ahead of the 20% full-year guidance.",
-     "Operating profit grew 70% to ₹439cr, with the margin dipping slightly to 12%.",
-     "Net profit jumped 98% to ₹212cr, driven by the massive revenue beat."
+     "Revenue up 32% to ₹2,056cr, comfortably ahead of the 20% annual guidance.",
+     "Operating profit rose 29% to ₹237cr with operating margin steady at 12%.",
+     "Net profit up 13% to ₹104cr, though down 4% sequentially."
     ],
-    "text": "Revenue surged 89% to ₹3,792cr, far ahead of the 20% full-year guidance. Operating profit grew 70% to ₹439cr, with the margin dipping slightly to 12%. Net profit jumped 98% to ₹212cr, driven by the massive revenue beat.",
+    "text": "Revenue up 32% to ₹2,056cr, comfortably ahead of the 20% annual guidance. Operating profit rose 29% to ₹237cr with operating margin steady at 12%. Net profit up 13% to ₹104cr, though down 4% sequentially.",
     "checks": [
      {
-      "text": "Burberry Infra loan and interest repaid",
+      "text": "₹79cr Burberry loan and ₹25cr interest repaid by 30 Sept 2026",
       "status": "unclear",
-      "why": "Needs full accounts or call"
+      "why": "Not disclosed in headline results"
      },
      {
-      "text": "Tax search ends without demand",
+      "text": "March 2026 income-tax search ends without demand",
       "status": "unclear",
-      "why": "Needs full accounts or call"
+      "why": "Awaiting earnings call update"
      },
      {
-      "text": "Doubled conductor capacity starts",
+      "text": "Doubled conductor capacity starts production",
       "status": "unclear",
-      "why": "Awaits earnings call"
+      "why": "Awaiting earnings call update"
      },
      {
-      "text": "IPO Phase 1 capex finished",
+      "text": "IPO Phase 1 capex finished, tower capacity ~1,96,000 tonnes",
       "status": "unclear",
-      "why": "Awaits earnings call"
+      "why": "Awaiting earnings call update"
      }
     ],
-    "on": "2026-11-04"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "The call reinforced the \"ahead\" verdict by clarifying that net profit lagged revenue solely due to a one-time tax provision, while reaffirming robust multi-year guidance of 20–25% revenue growth and 11%+ EBITDA margins. It also highlighted a dramatic cash flow rebound that slashed net debt to ₹143 crore, offset slightly by a new ₹500 crore capital commitment to enter the solar IPP space.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-04",
@@ -32483,11 +32491,11 @@
    "sector": "Software",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-11-02",
-   "readOn": "2026-11-03",
+   "readOn": "2026-12-23",
    "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -32495,57 +32503,57 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 138,
-     "yearAgo": 125,
+     "yearAgo": 94,
      "prev": 134,
-     "yoy": 10.4,
+     "yoy": 46.8,
      "qoq": 3
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 58,
-     "yearAgo": 52,
+     "yearAgo": 49,
      "prev": 56,
-     "yoy": 11.5,
+     "yoy": 18.4,
      "qoq": 3.6
     },
     {
      "label": "Operating margin",
      "unit": "%",
      "now": 42,
-     "yearAgo": 42,
+     "yearAgo": 52,
      "prev": 42,
-     "yoy": 0,
+     "yoy": -10,
      "qoq": 0
     },
     {
      "label": "Net profit",
      "unit": "cr",
      "now": 31,
-     "yearAgo": 26,
+     "yearAgo": 22,
      "prev": 29,
-     "yoy": 19.2,
+     "yoy": 40.9,
      "qoq": 6.9
     }
    ],
    "take": {
     "verdict": "in line",
     "points": [
-     "Revenue grew 10% year-on-year to ₹138cr.",
-     "Operating profit rose 12% to ₹58cr, with margins holding steady at 42%.",
-     "Net profit increased 19% year-on-year to ₹31cr."
+     "Revenue rose 47% year-on-year to ₹138cr, up 3% from the previous quarter.",
+     "Operating margin held steady quarter-on-quarter at 42%, down 10 points from a year ago.",
+     "Operating profit rose 18% to ₹58cr, while net profit grew 41% to ₹31cr."
     ],
-    "text": "Revenue grew 10% year-on-year to ₹138cr. Operating profit rose 12% to ₹58cr, with margins holding steady at 42%. Net profit increased 19% year-on-year to ₹31cr.",
+    "text": "Revenue rose 47% year-on-year to ₹138cr, up 3% from the previous quarter. Operating margin held steady quarter-on-quarter at 42%, down 10 points from a year ago. Operating profit rose 18% to ₹58cr, while net profit grew 41% to ₹31cr.",
     "checks": [],
-    "on": "2026-11-03"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "The call revealed a massive upcoming growth inflection from a $1.25 billion Sharon AI contract set to go live in December 2026, which management guided will generate an unprecedented ~₹288 crore in monthly revenue and ₹50–60 crore in monthly profit. This shifts the view from a modest \"in line\" quarter to an aggressively bullish, transformative growth thesis, provided the company executes on its mega-cluster rollout.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-04",
     "text": "Nothing material the points miss; the overnight verdict stands. Guidance and checkpoints wait for the call."
-   },
-   "call": {
-    "text": "The call revealed an imminent, massive growth inflection that shifts the verdict from merely \"in line\" to a transformational high-upside play, disclosing that its locked $1.25 billion Sharon AI contract goes live in mid-December. This single project is guided to generate ~₹288 crore per month in revenue and ₹50–60 crore in monthly profit, dwarfing the company's current quarterly figures.",
-    "on": "2026-11-08"
    }
   },
   {
@@ -33355,11 +33363,11 @@
    "sector": "Electrical Transformers",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-11-02",
-   "readOn": "2026-11-04",
+   "readOn": "2026-12-23",
    "view": "standalone",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -33367,57 +33375,57 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 209,
-     "yearAgo": 67,
+     "yearAgo": 98,
      "prev": 137,
-     "yoy": 211.9,
+     "yoy": 113.3,
      "qoq": 52.6
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 73,
-     "yearAgo": 15,
+     "yearAgo": 27,
      "prev": 39,
-     "yoy": 386.7,
+     "yoy": 170.4,
      "qoq": 87.2
     },
     {
      "label": "Operating margin",
      "unit": "%",
      "now": 35,
-     "yearAgo": 23,
+     "yearAgo": 28,
      "prev": 28,
-     "yoy": 12,
+     "yoy": 7,
      "qoq": 7
     },
     {
      "label": "Net profit",
      "unit": "cr",
      "now": 54,
-     "yearAgo": 11,
+     "yearAgo": 19,
      "prev": 27,
-     "yoy": 390.9,
+     "yoy": 184.2,
      "qoq": 100
     }
    ],
    "take": {
     "verdict": "ahead",
     "points": [
-     "Revenue surged 212% to ₹209cr, and operating profit jumped 387% to ₹73cr.",
-     "Operating margin expanded to 35%, well above the 25% expected to hold.",
-     "Net profit soared 391% to ₹54cr, easily beating the 24% base-case growth."
+     "Revenue up 113% to ₹209cr, more than doubling from last year.",
+     "Operating profit surged 170% to ₹73cr, with margins expanding to 35%.",
+     "Net profit jumped 184% to ₹54cr, far ahead of base-case growth."
     ],
-    "text": "Revenue surged 212% to ₹209cr, and operating profit jumped 387% to ₹73cr. Operating margin expanded to 35%, well above the 25% expected to hold. Net profit soared 391% to ₹54cr, easily beating the 24% base-case growth.",
+    "text": "Revenue up 113% to ₹209cr, more than doubling from last year. Operating profit surged 170% to ₹73cr, with margins expanding to 35%. Net profit jumped 184% to ₹54cr, far ahead of base-case growth.",
     "checks": [],
-    "on": "2026-11-04"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "The call revealed that the margin blowout was driven by a premium product mix of 400 kV equipment and an unexpected surge in high-margin shunt reactors, backed by a 34% sequential jump in the order backlog to ₹2,711 crore. Management conservatively kept its full-year guidance unchanged at ~₹950 crore revenue and a 28% EBITDA margin, firmly reinforcing the \"ahead\" verdict.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-04",
     "text": "Nothing material the points miss; the overnight verdict stands. Guidance and checkpoints wait for the call."
-   },
-   "call": {
-    "text": "The call revealed that management conservatively kept full-year guidance unchanged at ~₹950 crore revenue and ~28% EBITDA margin, attributing the margin blowout to an elevated mix of premium 400 kV units and shunt reactors rather than one-offs. Coupled with a 34% surge in the order book to ₹2,711 crore extending revenue visibility to 24–30 months, these details reinforce the strong performance and leave the \"ahead\" verdict unchanged.",
-    "on": "2026-11-09"
    }
   },
   {
@@ -34092,11 +34100,11 @@
    "sector": "Chemicals",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-11-02",
-   "readOn": "2026-11-04",
+   "readOn": "2026-12-23",
    "view": "standalone",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -34104,58 +34112,58 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 413,
-     "yearAgo": 320,
+     "yearAgo": 298,
      "prev": 434,
-     "yoy": 29.1,
+     "yoy": 38.6,
      "qoq": -4.8
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 58,
-     "yearAgo": 41,
+     "yearAgo": 31,
      "prev": 90,
-     "yoy": 41.5,
+     "yoy": 87.1,
      "qoq": -35.6
     },
     {
      "label": "Operating margin",
      "unit": "%",
      "now": 14,
-     "yearAgo": 13,
+     "yearAgo": 10,
      "prev": 21,
-     "yoy": 1,
+     "yoy": 4,
      "qoq": -7
     },
     {
      "label": "Net profit",
      "unit": "cr",
      "now": 38,
-     "yearAgo": 24,
+     "yearAgo": 17,
      "prev": 61,
-     "yoy": 58.3,
+     "yoy": 123.5,
      "qoq": -37.7
     }
    ],
    "take": {
     "verdict": "in line",
     "points": [
-     "Revenue up 29% YoY to ₹413cr, though down 5% sequentially.",
-     "Operating profit rose 42% YoY to ₹58cr.",
-     "Margin normalized to 14% from Q1's 21% windfall, up 1 point YoY.",
-     "Net profit jumped 58% YoY to ₹38cr."
+     "Revenue grew 39% year-on-year to ₹413cr, though down 5% sequentially.",
+     "Operating profit jumped 87% to ₹58cr, with margins expanding 400 bps to 14%.",
+     "Margins normalized to 14% as expected following Q1's 21% windfall level.",
+     "Net profit rose 124% year-on-year to ₹38cr."
     ],
-    "text": "Revenue up 29% YoY to ₹413cr, though down 5% sequentially. Operating profit rose 42% YoY to ₹58cr. Margin normalized to 14% from Q1's 21% windfall, up 1 point YoY. Net profit jumped 58% YoY to ₹38cr.",
+    "text": "Revenue grew 39% year-on-year to ₹413cr, though down 5% sequentially. Operating profit jumped 87% to ₹58cr, with margins expanding 400 bps to 14%. Margins normalized to 14% as expected following Q1's 21% windfall level. Net profit rose 124% year-on-year to ₹38cr.",
     "checks": [],
-    "on": "2026-11-04"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "Management maintained its full-year guidance for revenue and EBITDA, noting that near-term momentum is strong following record October sales, an agrochemical demand turnaround, and phosphorus derivatives being fully sold out for over two months. This reinforces the \"in line\" verdict and confirms that the normalized growth thesis remains firmly on track.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-04",
     "text": "Nothing material the points miss; the overnight verdict stands. Guidance and checkpoints wait for the call."
-   },
-   "call": {
-    "text": "Management maintained its FY27 guidance and highlighted strengthening demand visibility, led by record October sales from a 150% rebound in agrochemicals and fully sold-out phosphorus capacity for the next 2.5 months. This reinforces the \"in line\" verdict, confirming that normalized margins and growth are structurally sustainable without relying on earlier one-off windfalls.",
-    "on": "2026-11-08"
    }
   },
   {
@@ -34976,11 +34984,11 @@
    "sector": "Software",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-11-02",
-   "readOn": "2026-11-04",
+   "readOn": "2026-12-23",
    "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -34988,68 +34996,68 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 110,
-     "yearAgo": 46,
+     "yearAgo": 67,
      "prev": 50,
-     "yoy": 139.1,
+     "yoy": 64.2,
      "qoq": 120
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 22,
-     "yearAgo": 6,
+     "yearAgo": 9,
      "prev": 10,
-     "yoy": 266.7,
+     "yoy": 144.4,
      "qoq": 120
     },
     {
      "label": "Operating margin",
      "unit": "%",
      "now": 20,
-     "yearAgo": 12,
+     "yearAgo": 14,
      "prev": 21,
-     "yoy": 8,
+     "yoy": 6,
      "qoq": -1
     },
     {
      "label": "Net profit",
      "unit": "cr",
      "now": 14,
-     "yearAgo": 3,
+     "yearAgo": 7,
      "prev": 6,
-     "yoy": 366.7,
+     "yoy": 100,
      "qoq": 133.3
     }
    ],
    "take": {
     "verdict": "mixed",
     "points": [
-     "Revenue up 139% to ₹110cr, well above the 35–40% full-year guidance.",
-     "Operating profit jumped 267% to ₹22cr, easily beating the 15% base-case expectation.",
-     "Operating margin expanded 8 points year-on-year to 20%, though down 1 point sequentially."
+     "Revenue surged 64% to ₹110cr, well ahead of the 35–40% full-year target.",
+     "Operating profit rose 144% to ₹22cr as margin expanded 6 points to 20%.",
+     "First-half revenue reached ₹160cr, trailing the ₹200cr run-rate expectation."
     ],
-    "text": "Revenue up 139% to ₹110cr, well above the 35–40% full-year guidance. Operating profit jumped 267% to ₹22cr, easily beating the 15% base-case expectation. Operating margin expanded 8 points year-on-year to 20%, though down 1 point sequentially.",
+    "text": "Revenue surged 64% to ₹110cr, well ahead of the 35–40% full-year target. Operating profit rose 144% to ₹22cr as margin expanded 6 points to 20%. First-half revenue reached ₹160cr, trailing the ₹200cr run-rate expectation.",
     "checks": [
      {
-      "text": "H1 revenue of at least ₹200cr",
+      "text": "First-half revenue of at least ₹200cr",
       "status": "missed",
-      "why": "Q1 and Q2 total ₹160cr"
+      "why": "H1 revenue reached ₹160cr"
      },
      {
-      "text": "Old receivables collected or provided for",
+      "text": "₹33.6cr old receivables collected or provided for",
       "status": "unclear",
-      "why": "Not in the provided figures"
+      "why": "Details await balance sheet or call"
      }
     ],
-    "on": "2026-11-04"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "The call shifted the verdict from mixed to distinctly positive as management committed to surpassing its ₹500+ crore full-year revenue target, backed by a bid pipeline that swelled to over ₹2,000 crore and margin expansion driven by a shift toward higher-margin proprietary platforms and enterprise clients. It also clarified that negative operating cash flows were a temporary result of strategic hardware stockpiling to hedge against inflation rather than operational deterioration.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-04",
     "text": "Nothing material the points miss; the overnight verdict stands. Guidance and checkpoints wait for the call."
-   },
-   "call": {
-    "text": "Management effectively raised outlook by stating they will surpass their ₹500+ crore FY27 target, attributing margin and revenue strength to a mix shift toward proprietary platforms and higher-margin private enterprise contracts over government deals. This upgrades the verdict from mixed to decidedly positive, as visibility from an expanding >₹2,000 crore pipeline heavily outweighs temporary working-capital strain and negative operating cash flows from inventory stockpiling.",
-    "on": "2026-11-08"
    }
   },
   {
@@ -37810,11 +37818,11 @@
    "sector": "Agrochemical & Fertilizers",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-10-30",
-   "readOn": "2026-10-31",
+   "readOn": "2026-12-23",
    "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Dec 2024",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -37822,69 +37830,68 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 658,
-     "yearAgo": 445,
+     "yearAgo": 598,
      "prev": 462,
-     "yoy": 47.9,
+     "yoy": 10,
      "qoq": 42.4
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 153,
-     "yearAgo": 76,
+     "yearAgo": 137,
      "prev": 55,
-     "yoy": 101.3,
+     "yoy": 11.7,
      "qoq": 178.2
     },
     {
      "label": "Operating margin",
      "unit": "%",
      "now": 23,
-     "yearAgo": 17,
+     "yearAgo": 23,
      "prev": 12,
-     "yoy": 6,
+     "yoy": 0,
      "qoq": 11
     },
     {
      "label": "Net profit",
      "unit": "cr",
      "now": 109,
-     "yearAgo": 55,
+     "yearAgo": 94,
      "prev": 36,
-     "yoy": 98.2,
+     "yoy": 16,
      "qoq": 202.8
     }
    ],
    "take": {
     "verdict": "ahead",
     "points": [
-     "Revenue surged 48% to ₹658cr, crushing the low single-digit full-year guidance.",
-     "Operating profit doubled to ₹153cr, up 101% year-on-year.",
-     "Operating margin expanded 6 points to 23%, well above the 18% expectation.",
-     "Net profit jumped 98% to ₹109cr on the back of strong sales."
+     "Revenue grew 10% to ₹658cr, rebounding from Q1 and topping the 1–9% guide.",
+     "Operating profit rose 12% to ₹153cr with operating margin holding steady at 23%.",
+     "Net profit increased 16% to ₹109cr, up sharply from ₹36cr in Q1."
     ],
-    "text": "Revenue surged 48% to ₹658cr, crushing the low single-digit full-year guidance. Operating profit doubled to ₹153cr, up 101% year-on-year. Operating margin expanded 6 points to 23%, well above the 18% expectation. Net profit jumped 98% to ₹109cr on the back of strong sales.",
+    "text": "Revenue grew 10% to ₹658cr, rebounding from Q1 and topping the 1–9% guide. Operating profit rose 12% to ₹153cr with operating margin holding steady at 23%. Net profit increased 16% to ₹109cr, up sharply from ₹36cr in Q1.",
     "checks": [
      {
-      "text": "Sales growth returning in Q2",
+      "text": "Sales growth returning in Q2 after the 12.6% Q1 fall",
       "status": "met",
-      "why": "Revenue surged 48% year-on-year"
+      "why": "Revenue grew 10% to ₹658cr"
      },
      {
       "text": "Dahej losses narrowing",
       "status": "unclear",
-      "why": "Not in the headline figures"
+      "why": "Segment details await the earnings call"
      }
     ],
-    "on": "2026-10-31"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "Despite the strong beat, management kept full-year revenue guidance at low single digits and warned of a ~100 bps margin contraction, clarifying that Q2's growth was driven by a tactical shift to insecticides in irrigated regions rather than a broad recovery. This tempers the initial \"ahead\" verdict to a more cautious, mixed outlook as weak pricing power and industry-wide headwinds are expected to weigh on the second half.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-01",
     "text": "Agree."
-   },
-   "call": {
-    "text": "The call tempered the strong quarter by maintaining full-year guidance at low single-digit growth with an expected 100 bps margin contraction, explaining that the beat stemmed from strict cost controls and a tactical shift toward high-margin insecticides and irrigated regions rather than a structural demand recovery. Consequently, this lowers the initial \"ahead\" verdict to a cautious, mixed outlook as persistent industry-wide pricing pressures and toxic macro conditions are expected to weigh on the second half.",
-    "on": "2026-11-08"
    }
   },
   {
@@ -38545,11 +38552,11 @@
    "sector": "Utilities",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-10-30",
-   "readOn": "2026-10-31",
+   "readOn": "2026-12-23",
    "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -38557,64 +38564,64 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 345,
-     "yearAgo": 161,
+     "yearAgo": 146,
      "prev": 291,
-     "yoy": 114.3,
+     "yoy": 136.3,
      "qoq": 18.6
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 313,
-     "yearAgo": 138,
+     "yearAgo": 116,
      "prev": 261,
-     "yoy": 126.8,
+     "yoy": 169.8,
      "qoq": 19.9
     },
     {
      "label": "Operating margin",
      "unit": "%",
      "now": 91,
-     "yearAgo": 86,
+     "yearAgo": 79,
      "prev": 90,
-     "yoy": 5,
+     "yoy": 12,
      "qoq": 1
     },
     {
      "label": "Net profit",
      "unit": "cr",
      "now": 31,
-     "yearAgo": 22,
+     "yearAgo": -18,
      "prev": 33,
      "yoy": null,
      "qoq": -6.1
     }
    ],
-   "oneOff": "Other income of ₹27cr is 69% of profit before tax this quarter, so profit may not reflect the business. The year-ago quarter's profit included other income of ₹21cr (72% of profit before tax), so net profit growth against it is not shown.",
+   "oneOff": "Other income of ₹27cr is 69% of profit before tax this quarter, so profit may not reflect the business.",
    "take": {
-    "verdict": "in line",
+    "verdict": "mixed",
     "points": [
-     "Revenue surged 114% to ₹345cr and operating profit jumped 127% to ₹313cr.",
-     "Operating margin expanded 5 points year-on-year to a strong 91%.",
-     "Net profit of ₹31cr was heavily flattered by ₹27cr of other income."
+     "Revenue surged 136% to ₹345cr, with operating profit up 170% to ₹313cr.",
+     "Operating margin remained strong at 91%, expanding 12 percentage points year-on-year.",
+     "Other income of ₹27cr accounted for 69% of profit before tax, flattering earnings."
     ],
-    "text": "Revenue surged 114% to ₹345cr and operating profit jumped 127% to ₹313cr. Operating margin expanded 5 points year-on-year to a strong 91%. Net profit of ₹31cr was heavily flattered by ₹27cr of other income.",
+    "text": "Revenue surged 136% to ₹345cr, with operating profit up 170% to ₹313cr. Operating margin remained strong at 91%, expanding 12 percentage points year-on-year. Other income of ₹27cr accounted for 69% of profit before tax, flattering earnings.",
     "checks": [
      {
-      "text": "250–300 MW of renewable capacity commissioned",
+      "text": "250–300 MW of renewable capacity commissioned in Q2 FY27",
       "status": "unclear",
-      "why": "not in financial figures"
+      "why": "Capacity commissioning data not disclosed in financial results"
      }
     ],
-    "on": "2026-10-31"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "The call overturned the initial \"mixed\" verdict to decisively positive, clarifying that operational growth was powered by exceptional 50% wind capacity utilization, falling battery storage costs, and commissioning that beat quarterly guidance. Management also raised full-year capex guidance to ₹24,000 crore, demonstrating that disciplined core execution and lower debt costs from an ICRA upgrade—rather than flattering other income—are driving the company's outperformance.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-01",
     "text": "Agree. ICRA raised it to AA- on 31 October."
-   },
-   "call": {
-    "text": "The call revealed that Juniper beat quarterly commissioning targets, raised full-year capex guidance to ₹24,000 crore, and achieved exceptional margins through high wind yields (50% CUF) and reduced borrowing costs, while one-off IPO and refinancing charges actually masked stronger underlying earnings. This front-loaded execution and clear capacity runway shift the initial \"in line\" verdict to decisively bullish.",
-    "on": "2026-11-08"
    }
   },
   {
@@ -39505,11 +39512,11 @@
    "sector": "Industrials",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-10-30",
-   "readOn": "2026-10-31",
+   "readOn": "2026-12-23",
    "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -39517,63 +39524,63 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 136,
-     "yearAgo": 89,
+     "yearAgo": 102,
      "prev": 119,
-     "yoy": 52.8,
+     "yoy": 33.3,
      "qoq": 14.3
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 25,
-     "yearAgo": 21,
+     "yearAgo": 22,
      "prev": 24,
-     "yoy": 19,
+     "yoy": 13.6,
      "qoq": 4.2
     },
     {
      "label": "Operating margin",
      "unit": "%",
      "now": 18,
-     "yearAgo": 23,
+     "yearAgo": 22,
      "prev": 20,
-     "yoy": -5,
+     "yoy": -4,
      "qoq": -2
     },
     {
      "label": "Net profit",
      "unit": "cr",
      "now": 19,
-     "yearAgo": 14,
+     "yearAgo": 16,
      "prev": 16,
-     "yoy": 35.7,
+     "yoy": 18.8,
      "qoq": 18.8
     }
    ],
    "take": {
     "verdict": "mixed",
     "points": [
-     "Revenue up 53% to ₹136cr, well ahead of the 27% guided growth.",
-     "Operating profit grew 19% to ₹25cr, but the margin fell 5 points to 18%.",
-     "Net profit rose 36% to ₹19cr, beating the 18% base-case profit growth."
+     "Revenue grew 33% to ₹136cr, ahead of the ~27% guided full-year growth.",
+     "Operating margin slipped 4 pts to 18%, limiting operating profit growth to 14%.",
+     "Net profit rose 19% to ₹19cr, in line with base-case profit expectations."
     ],
-    "text": "Revenue up 53% to ₹136cr, well ahead of the 27% guided growth. Operating profit grew 19% to ₹25cr, but the margin fell 5 points to 18%. Net profit rose 36% to ₹19cr, beating the 18% base-case profit growth.",
+    "text": "Revenue grew 33% to ₹136cr, ahead of the ~27% guided full-year growth. Operating margin slipped 4 pts to 18%, limiting operating profit growth to 14%. Net profit rose 19% to ₹19cr, in line with base-case profit expectations.",
     "checks": [
      {
-      "text": "Inventory days falling",
+      "text": "Inventory days falling from 170",
       "status": "unclear",
-      "why": "Not in headline figures"
+      "why": "Working capital details not provided in the quarterly release"
      }
     ],
-    "on": "2026-10-31"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "Management clarified that the margin contraction was a transitory result of front-loaded hiring, ESOP charges, and European integration costs to support secured OEM contracts, while guiding for margins to normalize back to historical ~25% levels in H2 alongside reaffirmed ~27% full-year revenue growth. This shifts the initial \"mixed\" verdict to decidedly positive, reassuring investors that the profit squeeze reflects deliberate capacity investment rather than operational weakness.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-11-01",
     "text": "Agree."
-   },
-   "call": {
-    "text": "The call clarified that the margin drop was temporary—driven by upfront hiring and capacity expansion to fulfill newly secured OEM contracts—while management maintained full-year revenue growth targets around 27% and guided margins to rebound toward 25% in H2. This shifts the verdict from mixed to positive, assuring investors that the profitability squeeze is an intentional, front-loaded investment rather than operational weakness.",
-    "on": "2026-11-14"
    }
   },
   {
@@ -40827,11 +40834,11 @@
    "sector": "Realty",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-10-29",
-   "readOn": "2026-10-30",
+   "readOn": "2026-12-23",
    "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -40839,34 +40846,34 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 215,
-     "yearAgo": 129,
+     "yearAgo": 166,
      "prev": 201,
-     "yoy": 66.7,
+     "yoy": 29.5,
      "qoq": 7
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 173,
-     "yearAgo": 93,
+     "yearAgo": 130,
      "prev": 161,
-     "yoy": 86,
+     "yoy": 33.1,
      "qoq": 7.5
     },
     {
      "label": "Operating margin",
      "unit": "%",
      "now": 81,
-     "yearAgo": 72,
+     "yearAgo": 78,
      "prev": 80,
-     "yoy": 9,
+     "yoy": 3,
      "qoq": 1
     },
     {
      "label": "Net profit",
      "unit": "cr",
      "now": 14,
-     "yearAgo": -58,
+     "yearAgo": -76,
      "prev": -12,
      "yoy": null,
      "qoq": null
@@ -40874,25 +40881,25 @@
    ],
    "oneOff": "Other income of ₹39cr is 355% of profit before tax this quarter, so profit may not reflect the business.",
    "take": {
-    "verdict": "ahead",
+    "verdict": "mixed",
     "points": [
-     "Revenue grew 67% to ₹215cr and operating profit jumped 86% to ₹173cr, lacking guidance.",
-     "Operating margin expanded to 81%, up 9 points from last year.",
-     "Net profit turned positive early at ₹14cr, but ₹39cr other income flattered it."
+     "Revenue grew 30% to ₹215cr, with operating profit up 33% to ₹173cr.",
+     "Operating margin expanded 3 percentage points year-on-year to 81%.",
+     "Net profit turned positive at ₹14cr, but ₹39cr other income flattered earnings."
     ],
-    "text": "Revenue grew 67% to ₹215cr and operating profit jumped 86% to ₹173cr, lacking guidance. Operating margin expanded to 81%, up 9 points from last year. Net profit turned positive early at ₹14cr, but ₹39cr other income flattered it.",
+    "text": "Revenue grew 30% to ₹215cr, with operating profit up 33% to ₹173cr. Operating margin expanded 3 percentage points year-on-year to 81%. Net profit turned positive at ₹14cr, but ₹39cr other income flattered earnings.",
     "checks": [
      {
-      "text": "Finance cost below Q1's ₹131cr",
+      "text": "Finance cost in Q2 clearly below Q1's ₹131cr",
       "status": "unclear",
-      "why": "Finance cost not reported here"
+      "why": "Finance cost breakdown not provided in summary"
      }
     ],
-    "on": "2026-10-30"
+    "on": "2026-12-23"
    },
    "call": {
-    "text": "The call revealed that the strong growth and margin expansion were driven by a highly profitable shift toward industrial tenants and 12% re-leasing spreads, while operational guidance of 6.5 million square feet in leasing was kept intact. This underlying pricing power and a post-IPO reduction in borrowing costs firmly support the initial positive verdict.",
-    "on": "2026-10-30"
+    "text": "The call reaffirmed full-year operational targets—noting 68% of the annual leasing goal was already achieved in the first half—and explained that margins were driven by 12% re-leasing spreads and a shift toward higher-yielding industrial tenants. This upgrades the verdict from mixed to solidly positive, showing that strong underlying cash generation and operational execution outweigh concerns about the optically flattered net profit.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-10-30",
@@ -41358,11 +41365,11 @@
    "sector": "Food Products",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-10-29",
-   "readOn": "2026-10-30",
+   "readOn": "2026-12-23",
    "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -41370,68 +41377,68 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 1089,
-     "yearAgo": 678,
+     "yearAgo": 769,
      "prev": 973,
-     "yoy": 60.6,
+     "yoy": 41.6,
      "qoq": 11.9
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 157,
-     "yearAgo": 81,
+     "yearAgo": 105,
      "prev": 144,
-     "yoy": 93.8,
+     "yoy": 49.5,
      "qoq": 9
     },
     {
      "label": "Operating margin",
      "unit": "%",
      "now": 14,
-     "yearAgo": 12,
+     "yearAgo": 14,
      "prev": 15,
-     "yoy": 2,
+     "yoy": 0,
      "qoq": -1
     },
     {
      "label": "Net profit",
      "unit": "cr",
      "now": 78,
-     "yearAgo": 7,
+     "yearAgo": 28,
      "prev": 65,
-     "yoy": 1014.3,
+     "yoy": 178.6,
      "qoq": 20
     }
    ],
    "take": {
-    "verdict": "ahead",
+    "verdict": "mixed",
     "points": [
-     "Revenue surged 61% to ₹1,089cr, easily beating the 30% growth expectation.",
-     "Operating profit jumped 94% to ₹157cr, though margin dipped to 14% from Q1's 15%.",
-     "Net profit soared 1014% to ₹78cr from a low base of ₹7cr last year."
+     "Revenue grew 42% to ₹1,089cr, well ahead of the 30% growth target.",
+     "Operating profit rose 50% to ₹157cr, but margin slipped to 14%.",
+     "Net profit jumped 179% to ₹78cr, up 20% sequentially."
     ],
-    "text": "Revenue surged 61% to ₹1,089cr, easily beating the 30% growth expectation. Operating profit jumped 94% to ₹157cr, though margin dipped to 14% from Q1's 15%. Net profit soared 1014% to ₹78cr from a low base of ₹7cr last year.",
+    "text": "Revenue grew 42% to ₹1,089cr, well ahead of the 30% growth target. Operating profit rose 50% to ₹157cr, but margin slipped to 14%. Net profit jumped 179% to ₹78cr, up 20% sequentially.",
     "checks": [
      {
-      "text": "Revenue growth of 30% or more",
+      "text": "Revenue growth of about 30% or more in Q2 FY27",
       "status": "met",
-      "why": "Revenue grew 61% year-on-year"
+      "why": "Grew 42% to ₹1,089cr"
      },
      {
       "text": "EBITDA margin held near Q1's 14.9%",
       "status": "missed",
-      "why": "Margin fell to 14%"
+      "why": "Margin dipped to 14%"
      }
     ],
-    "on": "2026-10-30"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "The call turns the \"mixed\" verdict decisively positive by clarifying that strong pricing power (11.5% price hikes) and a shift toward high-margin protein products actually drove EBITDA margins up to 15.2% despite milk inflation, while noting PAT was partly boosted by a deferred tax offset. Crucially, management raised visibility by explicitly guiding to sustained ~40% revenue growth and ~15% EBITDA margins through the second half of FY27.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-10-30",
     "text": "Agree. A 14% tax rate helped net profit; the margin slipped from Q1."
-   },
-   "call": {
-    "text": "The call provided confident forward guidance to sustain ~40% revenue growth and ~15% EBITDA margins in H2, explaining that double-digit price hikes and a growing mix of high-margin protein products effectively neutralized severe raw milk inflation. It also highlighted that post-IPO debt repayment virtually cleared the balance sheet, firmly reinforcing the initial \"ahead\" verdict.",
-    "on": "2026-11-08"
    }
   },
   {
@@ -42533,11 +42540,11 @@
    "sector": "Utilities",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-10-29",
-   "readOn": "2026-10-30",
+   "readOn": "2026-12-23",
    "view": "standalone",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -42545,57 +42552,57 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 128,
-     "yearAgo": 113.48,
+     "yearAgo": 124.94,
      "prev": 128.62,
-     "yoy": 12.8,
+     "yoy": 2.4,
      "qoq": -0.5
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 24.69,
-     "yearAgo": 19.31,
+     "yearAgo": 14.21,
      "prev": 30.93,
-     "yoy": 27.9,
+     "yoy": 73.8,
      "qoq": -20.2
     },
     {
      "label": "Operating margin",
      "unit": "%",
      "now": 19.29,
-     "yearAgo": 17.02,
+     "yearAgo": 11.37,
      "prev": 24.05,
-     "yoy": 2.3,
+     "yoy": 7.9,
      "qoq": -4.8
     },
     {
      "label": "Net profit",
      "unit": "cr",
      "now": 7.77,
-     "yearAgo": 10.17,
+     "yearAgo": 2.88,
      "prev": 18.34,
-     "yoy": -23.6,
+     "yoy": 169.8,
      "qoq": -57.6
     }
    ],
    "take": {
     "verdict": "mixed",
     "points": [
-     "Revenue up 13% YoY to ₹128cr, missing the 20–25% full-year growth guidance.",
-     "Operating profit rose 28% YoY to ₹24.69cr, beating the 22% base-case growth.",
-     "Margin rose 2.3 points YoY to 19.29%, but net profit fell 24% to ₹7.77cr."
+     "Revenue rose 2% to ₹128cr, lagging well behind the 20–25% full-year guidance.",
+     "Operating profit surged 74% to ₹25cr as operating margin expanded to 19.3%.",
+     "Performance cooled sequentially from Q1 due to monsoon seasonality and cost pressures."
     ],
-    "text": "Revenue up 13% YoY to ₹128cr, missing the 20–25% full-year growth guidance. Operating profit rose 28% YoY to ₹24.69cr, beating the 22% base-case growth. Margin rose 2.3 points YoY to 19.29%, but net profit fell 24% to ₹7.77cr.",
+    "text": "Revenue rose 2% to ₹128cr, lagging well behind the 20–25% full-year guidance. Operating profit surged 74% to ₹25cr as operating margin expanded to 19.3%. Performance cooled sequentially from Q1 due to monsoon seasonality and cost pressures.",
     "checks": [],
-    "on": "2026-10-30"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "Management maintained its full-year volume growth target of 25%—relying on a 35% H2 rebound driven by four upcoming plant commissionings—and explained that sequential margin compression was caused by the temporary thermal inefficiency of burning wet coal during the monsoon. This leaves the positive long-term thesis intact, clarifying that the \"mixed\" result was expected seasonality rather than structural weakness, especially with post-IPO debt reduction drastically lowering future interest burdens.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-10-30",
     "text": "Agree. Interest doubled to ₹9.6cr year on year as it borrowed for new plants, which is why net profit fell while operating profit rose."
-   },
-   "call": {
-    "text": "The call clarified that the net profit decline and sequential margin compression were caused by temporary monsoon inefficiencies with wet coal and one-off pre-IPO finance costs that have since been retired. Management maintained their 25% full-year volume growth guidance, keeping the positive long-term investment thesis intact.",
-    "on": "2026-11-05"
    }
   },
   {
@@ -43012,68 +43019,68 @@
    "sector": "Oil",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-10-29",
-   "readOn": "2026-10-30",
-   "view": "standalone",
+   "readOn": "2026-12-23",
+   "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
     {
      "label": "Revenue",
      "unit": "cr",
-     "now": 1433,
-     "yearAgo": 1399,
-     "prev": 1447,
-     "yoy": 2.4,
-     "qoq": -1
+     "now": 2488,
+     "yearAgo": 2342,
+     "prev": 2507,
+     "yoy": 6.2,
+     "qoq": -0.8
     },
     {
      "label": "Operating profit",
      "unit": "cr",
-     "now": 737,
-     "yearAgo": 47,
-     "prev": 265,
-     "yoy": 1468.1,
-     "qoq": 178.1
+     "now": 1351,
+     "yearAgo": 749,
+     "prev": 814,
+     "yoy": 80.4,
+     "qoq": 66
     },
     {
      "label": "Operating margin",
      "unit": "%",
-     "now": 51,
-     "yearAgo": 3.4,
-     "prev": 18,
-     "yoy": 47.6,
-     "qoq": 33
+     "now": 54,
+     "yearAgo": 32,
+     "prev": 32,
+     "yoy": 22,
+     "qoq": 22
     },
     {
      "label": "Net profit",
      "unit": "cr",
-     "now": 515,
-     "yearAgo": -332,
-     "prev": 695,
+     "now": 746,
+     "yearAgo": -92,
+     "prev": 945,
      "yoy": null,
-     "qoq": -25.9
+     "qoq": -21.1
     }
    ],
+   "oneOff": "The year-ago quarter's profit included other income of ₹118cr (407% of profit before tax), so net profit growth against it is not shown.",
    "take": {
-    "verdict": "mixed",
+    "verdict": "ahead",
     "points": [
-     "Revenue rose 2% YoY to ₹1,433cr; operating profit surged 1468% to ₹737cr.",
-     "Operating margin expanded massively to 51%, up 48 points YoY and 33 points QoQ.",
-     "Net profit swung to ₹515cr from a year-ago loss, but fell 26% sequentially.",
-     "Without volume data, it is unclear if flat sequential revenue met inventory sell-off expectations."
+     "Operating profit jumped 80% to ₹1,351cr as operating margin expanded 22 points to 54%.",
+     "Revenue rose 6% year-on-year to ₹2,488cr, down 1% from the previous quarter.",
+     "Net profit recovered to ₹746cr from a ₹92cr loss in the year-ago quarter."
     ],
-    "text": "Revenue rose 2% YoY to ₹1,433cr; operating profit surged 1468% to ₹737cr. Operating margin expanded massively to 51%, up 48 points YoY and 33 points QoQ. Net profit swung to ₹515cr from a year-ago loss, but fell 26% sequentially. Without volume data, it is unclear if flat sequential revenue met inventory sell-off expectations.",
+    "text": "Operating profit jumped 80% to ₹1,351cr as operating margin expanded 22 points to 54%. Revenue rose 6% year-on-year to ₹2,488cr, down 1% from the previous quarter. Net profit recovered to ₹746cr from a ₹92cr loss in the year-ago quarter.",
     "checks": [
      {
-      "text": "Q1 inventory sold off, sales outpace production",
+      "text": "Oil held back in Q1 sold off post-monsoon with sales ahead of production",
       "status": "unclear",
-      "why": "needs volume data from the call"
+      "why": "Volume data awaits the earnings call"
      }
     ],
-    "on": "2026-10-30"
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-10-30",
@@ -43085,67 +43092,67 @@
    "sector": "Utilities",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-10-29",
-   "readOn": "2026-10-30",
-   "view": "standalone",
+   "readOn": "2026-12-23",
+   "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
     {
      "label": "Revenue",
      "unit": "cr",
-     "now": 2066,
-     "yearAgo": 1725,
-     "prev": 1836,
-     "yoy": 19.8,
-     "qoq": 12.5
+     "now": 2908,
+     "yearAgo": 2104,
+     "prev": 2607,
+     "yoy": 38.2,
+     "qoq": 11.5
     },
     {
      "label": "Operating profit",
      "unit": "cr",
-     "now": 320,
-     "yearAgo": 380,
-     "prev": 179,
-     "yoy": -15.8,
-     "qoq": 78.8
+     "now": 421,
+     "yearAgo": 190,
+     "prev": 291,
+     "yoy": 121.6,
+     "qoq": 44.7
     },
     {
      "label": "Operating margin",
      "unit": "%",
-     "now": 15,
-     "yearAgo": 22,
-     "prev": 10,
-     "yoy": -7,
-     "qoq": 5
+     "now": 14,
+     "yearAgo": 9,
+     "prev": 11,
+     "yoy": 5,
+     "qoq": 3
     },
     {
      "label": "Net profit",
      "unit": "cr",
-     "now": 51,
-     "yearAgo": 75,
-     "prev": -449,
-     "yoy": -32,
+     "now": 83,
+     "yearAgo": -1689,
+     "prev": -423,
+     "yoy": null,
      "qoq": null
     }
    ],
    "take": {
-    "verdict": "mixed",
+    "verdict": "ahead",
     "points": [
-     "Revenue grew 20% to ₹2,066cr, but operating profit fell 16% to ₹320cr.",
-     "Operating margin shrank 7 points year-on-year to 15%, but improved 5 points sequentially.",
-     "Net profit fell 32% year-on-year to ₹51cr, recovering from last quarter's ₹449cr loss."
+     "Revenue grew 38% to ₹2,908cr with no prior financial guidance provided.",
+     "Operating profit rose 122% to ₹421cr as operating margin expanded 5 points to 14%.",
+     "Swung to a net profit of ₹83cr from a ₹1,689cr loss last year."
     ],
-    "text": "Revenue grew 20% to ₹2,066cr, but operating profit fell 16% to ₹320cr. Operating margin shrank 7 points year-on-year to 15%, but improved 5 points sequentially. Net profit fell 32% year-on-year to ₹51cr, recovering from last quarter's ₹449cr loss.",
+    "text": "Revenue grew 38% to ₹2,908cr with no prior financial guidance provided. Operating profit rose 122% to ₹421cr as operating margin expanded 5 points to 14%. Swung to a net profit of ₹83cr from a ₹1,689cr loss last year.",
     "checks": [
      {
-      "text": "Sakti Unit 1 back in operation by end of Q2 FY27",
+      "text": "Sakti Unit 1 restart by end of Q2 FY27",
       "status": "unclear",
-      "why": "Not stated in financial figures"
+      "why": "Not disclosed in headline financial results; awaiting earnings call"
      }
     ],
-    "on": "2026-10-30"
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-10-30",
@@ -46954,11 +46961,11 @@
    "sector": "Packaging",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-10-27",
-   "readOn": "2026-10-28",
+   "readOn": "2026-12-23",
    "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -46966,27 +46973,27 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 295,
-     "yearAgo": 186,
+     "yearAgo": 193,
      "prev": 262,
-     "yoy": 58.6,
+     "yoy": 52.8,
      "qoq": 12.6
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 37,
-     "yearAgo": 38,
+     "yearAgo": 32,
      "prev": 53,
-     "yoy": -2.6,
+     "yoy": 15.6,
      "qoq": -30.2
     },
     {
      "label": "Operating margin",
      "unit": "%",
      "now": 13,
-     "yearAgo": 20,
+     "yearAgo": 16,
      "prev": 20,
-     "yoy": -7,
+     "yoy": -3,
      "qoq": -7
     },
     {
@@ -47002,32 +47009,33 @@
    "take": {
     "verdict": "mixed",
     "points": [
-     "Revenue surged 59% to ₹295cr, beating expectations that sales would hold at Q1 levels.",
-     "Operating margin collapsed to 13%, missing the 18% expectation and dragging operating profit down 3%.",
-     "Net profit grew 19% to ₹25cr despite the 3% drop in operating profit."
+     "Revenue rose 53% to ₹295cr, up 13% sequentially.",
+     "Operating profit grew 16% to ₹37cr but fell 30% quarter-on-quarter.",
+     "Operating margin fell to 13%, missing the 18% expectation.",
+     "Net profit rose 19% to ₹25cr, down 19% sequentially."
     ],
-    "text": "Revenue surged 59% to ₹295cr, beating expectations that sales would hold at Q1 levels. Operating margin collapsed to 13%, missing the 18% expectation and dragging operating profit down 3%. Net profit grew 19% to ₹25cr despite the 3% drop in operating profit.",
+    "text": "Revenue rose 53% to ₹295cr, up 13% sequentially. Operating profit grew 16% to ₹37cr but fell 30% quarter-on-quarter. Operating margin fell to 13%, missing the 18% expectation. Net profit rose 19% to ₹25cr, down 19% sequentially.",
     "checks": [
      {
-      "text": "Operating margin holding above 18%",
+      "text": "Operating margin holding above 18% as polymer prices swing",
       "status": "missed",
-      "why": "Margin fell to 13%"
+      "why": "Margin dropped to 13%, down 7 pts QoQ"
      },
      {
-      "text": "Sales held at Q1 FY27 level",
-      "status": "missed",
-      "why": "Revenue actually grew 13% QoQ"
+      "text": "Quarterly sales held at the Q1 FY27 level until new plant starts",
+      "status": "met",
+      "why": "Revenue rose 13% QoQ to ₹295cr"
      }
     ],
-    "on": "2026-10-28"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "Management clarified that the margin drop was caused by a temporary 1-to-1.5-month lag in passing on a 26% raw-material spike and Red Sea freight costs, alongside scaling losses from its Mexico JV, with margins guided to begin recovering in Q3 supported by a 3-year, ₹150 crore/year contract renewal. This reassures investors that the profitability miss is transitory rather than structural, leaving the solid long-term thesis intact despite the mixed headline numbers.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-10-28",
     "text": "Agree."
-   },
-   "call": {
-    "text": "The call revealed that the margin collapse was a temporary lag in passing on spiked raw material and freight costs, while also highlighting a ₹150cr annual contract renewal and a ₹2.62cr loss from a new Mexico joint venture. Because margins are expected to recover in Q3 and customer demand remains strong, the initially mixed verdict improves to a solid, intact growth thesis.",
-    "on": "2026-11-03"
    }
   },
   {
@@ -48236,73 +48244,72 @@
    "sector": "Iron and Steel",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-10-27",
-   "readOn": "2026-10-28",
-   "view": "standalone",
+   "readOn": "2026-12-23",
+   "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
     {
      "label": "Revenue",
      "unit": "cr",
-     "now": 1069,
-     "yearAgo": 1305,
-     "prev": 1512,
-     "yoy": -18.1,
-     "qoq": -29.3
+     "now": 2788,
+     "yearAgo": 2858,
+     "prev": 3662,
+     "yoy": -2.4,
+     "qoq": -23.9
     },
     {
      "label": "Operating profit",
      "unit": "cr",
-     "now": 100,
-     "yearAgo": 199,
-     "prev": 281,
-     "yoy": -49.7,
-     "qoq": -64.4
+     "now": 48,
+     "yearAgo": 35,
+     "prev": 508,
+     "yoy": 37.1,
+     "qoq": -90.6
     },
     {
      "label": "Operating margin",
      "unit": "%",
-     "now": 9.35,
-     "yearAgo": 15.25,
-     "prev": 18.58,
-     "yoy": -5.9,
-     "qoq": -9.2
+     "now": 1.7,
+     "yearAgo": 1.2,
+     "prev": 14,
+     "yoy": 0.5,
+     "qoq": -12.3
     },
     {
      "label": "Net profit",
      "unit": "cr",
-     "now": -3,
-     "yearAgo": 225,
-     "prev": 185,
+     "now": -324,
+     "yearAgo": -477,
+     "prev": 121,
      "yoy": null,
-     "qoq": -101.6
+     "qoq": -367.8
     }
    ],
-   "oneOff": "The year-ago quarter's profit included other income of ₹257cr (84% of profit before tax), so net profit growth against it is not shown.",
    "take": {
     "verdict": "behind",
     "points": [
-     "Revenue fell 18% to ₹1,069cr, and operating profit dropped 50% to ₹100cr.",
-     "Operating margin shrank 6 points year-on-year to 9.35%.",
-     "Net profit swung to a ₹3cr loss; last year's profit included ₹257cr other income."
+     "Revenue fell 2% to ₹2,788cr, dropping 24% quarter-on-quarter.",
+     "Operating profit rose 37% to ₹48cr, but operating margin remained weak at 2%.",
+     "Net loss was ₹324cr, narrowing from ₹477cr a year ago."
     ],
-    "text": "Revenue fell 18% to ₹1,069cr, and operating profit dropped 50% to ₹100cr. Operating margin shrank 6 points year-on-year to 9.35%. Net profit swung to a ₹3cr loss; last year's profit included ₹257cr other income.",
+    "text": "Revenue fell 2% to ₹2,788cr, dropping 24% quarter-on-quarter. Operating profit rose 37% to ₹48cr, but operating margin remained weak at 2%. Net loss was ₹324cr, narrowing from ₹477cr a year ago.",
     "checks": [
      {
-      "text": "Stage II forest clearance for Bokaro expansion",
+      "text": "Stage II forest clearance for ESL Bokaro expansion received by end of Q2 FY27",
       "status": "unclear",
-      "why": "Awaits the earnings call"
+      "why": "Awaiting earnings call details"
      },
      {
-      "text": "Net debt at or below ₹2,733cr",
+      "text": "Monsoon stock released with net debt at or below ₹2,733cr",
       "status": "unclear",
-      "why": "Not in this earnings release"
+      "why": "Debt figures not provided in results"
      }
     ],
-    "on": "2026-10-28"
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-10-28",
@@ -48863,11 +48870,11 @@
    "sector": "Logistics",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-10-26",
-   "readOn": "2026-10-27",
+   "readOn": "2026-12-23",
    "view": "consolidated",
    "periods": {
     "now": "Sep 2026",
-    "yearAgo": "Jun 2025",
+    "yearAgo": "Sep 2025",
     "prev": "Jun 2026"
    },
    "rows": [
@@ -48875,64 +48882,63 @@
      "label": "Revenue",
      "unit": "cr",
      "now": 211,
-     "yearAgo": 171,
+     "yearAgo": 179,
      "prev": 203,
-     "yoy": 23.4,
+     "yoy": 17.9,
      "qoq": 3.9
     },
     {
      "label": "Operating profit",
      "unit": "cr",
      "now": 105,
-     "yearAgo": 85,
+     "yearAgo": 90,
      "prev": 104,
-     "yoy": 23.5,
+     "yoy": 16.7,
      "qoq": 1
     },
     {
      "label": "Operating margin",
      "unit": "%",
      "now": 50,
-     "yearAgo": 50,
+     "yearAgo": 51,
      "prev": 51,
-     "yoy": 0,
+     "yoy": -1,
      "qoq": -1
     },
     {
      "label": "Net profit",
      "unit": "cr",
      "now": 18,
-     "yearAgo": 19,
+     "yearAgo": 11,
      "prev": 25,
-     "yoy": null,
+     "yoy": 63.6,
      "qoq": -28
     }
    ],
-   "oneOff": "The year-ago quarter's profit included other income of ₹9cr (36% of profit before tax), so net profit growth against it is not shown.",
    "take": {
-    "verdict": "in line",
+    "verdict": "behind",
     "points": [
-     "Revenue grew 23% to ₹211cr, meeting the 20%-plus growth expected.",
-     "Operating profit rose 24% to ₹105cr, keeping the margin flat at 50%.",
-     "Net profit was ₹18cr; year-ago profit of ₹19cr was flattered by other income."
+     "Revenue rose 18% to ₹211cr, falling short of the guided 20%+ growth.",
+     "Operating profit rose 17% to ₹105cr; operating margin slipped 1 pt to 50%.",
+     "Net profit rose 64% YoY to ₹18cr, but dropped 28% sequentially."
     ],
-    "text": "Revenue grew 23% to ₹211cr, meeting the 20%-plus growth expected. Operating profit rose 24% to ₹105cr, keeping the margin flat at 50%. Net profit was ₹18cr; year-ago profit of ₹19cr was flattered by other income.",
+    "text": "Revenue rose 18% to ₹211cr, falling short of the guided 20%+ growth. Operating profit rose 17% to ₹105cr; operating margin slipped 1 pt to 50%. Net profit rose 64% YoY to ₹18cr, but dropped 28% sequentially.",
     "checks": [
      {
-      "text": "Revenue up at least 20% year on year",
-      "status": "met",
-      "why": "Revenue grew 23% year on year"
+      "text": "Q2 FY27 revenue up at least 20% on a year earlier",
+      "status": "missed",
+      "why": "grew 18% to ₹211cr"
      }
     ],
-    "on": "2026-10-27"
+    "on": "2026-12-23"
+   },
+   "call": {
+    "text": "The call clarified that Q2 is a seasonally weak quarter impacted by surging plastic granule costs, while net profit was artificially suppressed by a one-time ₹6.5 crore debt-prepayment fee. By reaffirming strong full-year guidance of ~26% revenue growth ahead of peak H2 seasonality, the call reverses the \"behind\" verdict to strongly thesis-affirming.",
+    "on": "2026-12-23"
    },
    "reviewed": {
     "on": "2026-10-28",
     "text": "Not yet in its note. It is buying two packaging businesses for ₹142cr and India Ratings upgraded a subsidiary to IND A+."
-   },
-   "call": {
-    "text": "The call revealed that flat margins were a successful defense against severe plastic inflation achieved by shifting the product mix, while the flat net profit was explained by a ₹6.5 crore one-off debt repayment fee. With management providing strong full-year guidance for both revenue and profit, the call upgrades the initial \"in line\" verdict to a highly positive affirmation of the company's growth and deleveraging strategy.",
-    "on": "2026-11-01"
    }
   },
   {

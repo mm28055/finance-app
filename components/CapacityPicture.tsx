@@ -3,6 +3,7 @@ import React from 'react';
 import { type Checkpoint } from '@/lib/checkpoints/types';
 import { type CapacityPictureData, PROJECT_STATUS_LABEL } from '@/lib/projects/types';
 import { STATUS_STYLE } from './checkpoint-status';
+import { RevisionTag } from './Revisions';
 
 // The capacity and projects block drawn as muted bars and a timeline, from the company's entry in
 // lib/projects/pictures.json. Milestones stay live from the checkpoints so their ticks still settle.
@@ -91,12 +92,13 @@ const Note = ({ children, faint }: { children: React.ReactNode; faint?: boolean 
 );
 
 function Milestone({ c }: { c: Checkpoint }) {
+    const last = c.revisions?.at(-1);
     const s = STATUS_STYLE[c.status];
     const Icon = s.icon;
     return (
         <li className="flex items-start gap-1.5">
             <Icon className={`w-3.5 h-3.5 mt-px shrink-0 ${s.cls}`} />
-            <span className="text-[11px] text-gray-600 leading-snug">{c.text}{c.status !== 'pending' && <span className={`ml-1 font-semibold ${s.cls}`}>{s.label}</span>}</span>
+            <span className="text-[11px] text-gray-600 leading-snug">{c.text}{c.status !== 'pending' && <span className={`ml-1 font-semibold ${s.cls}`}>{s.label}</span>}{c.status === 'pending' && last && last.kind !== 'note' && <span className="ml-1" title={last.text}><RevisionTag kind={last.kind} /></span>}</span>
         </li>
     );
 }

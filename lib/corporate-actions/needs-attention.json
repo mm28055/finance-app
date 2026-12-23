@@ -11851,5 +11851,173 @@
     "why": "Special call 14 Dec 2026 (held after the note was written). Add any new guidance, targets or plans to this company's section.",
     "addedOn": "2026-12-22",
     "handled": "2026-12-23: FY27 growth guide now 90–100% (then 15–20% a year), FY28 defence cut to ₹1,000–1,500cr, demerger terms (1 for 10, listing by March 2028) added to the card; revisions on two checkpoints"
+  },
+  {
+    "company": "JTEKT India",
+    "sector": "Auto Related",
+    "subject": "Checkpoint missed: jtekt-india-q2fy27-1",
+    "why": "Operating margin 8% or more in Q2 FY27 (first of two quarters) — actual 6.9% (missed).  Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "Laser Power & Infra",
+    "sector": "Cables",
+    "subject": "Checkpoint missed: laser-power-and-infra-q2fy27-2",
+    "why": "Revenue growth back in the mid-teens (guide +15–16% a year) — actual 2.1% (missed).  Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "Alkyl Amines",
+    "sector": "Chemicals",
+    "subject": "Checkpoint missed: alkyl-amines-q2fy27-1",
+    "why": "Operating margin above 21% as ammonia normalises (the note expects a fall back to about 18%) — actual 20.0% (missed).  Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "Tatva Chintan",
+    "sector": "Chemicals",
+    "subject": "Checkpoint missed: tatva-chintan-q2fy27-1",
+    "why": "Operating margin back inside the 20–22% band — actual 18.9% (missed). No change to the view Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "BASF India",
+    "sector": "Chemicals",
+    "subject": "Checkpoint missed: basf-india-q2fy27-1",
+    "why": "Operating margin above 6% once the war windfall fades — actual 1.9% (missed).  Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "Pennar Industries",
+    "sector": "Construction",
+    "subject": "Checkpoint met: pennar-industries-q2fy27-2",
+    "why": "Double-digit revenue growth from Q2 FY27 as guided — actual 12.0% (met).  Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "Sirca Paints",
+    "sector": "Consumer Durables",
+    "subject": "Checkpoint met: sirca-paints-q2fy27-1",
+    "why": "Revenue growth back above 20% in Q2 FY27 (13.8% in Q1) — actual 22.1% (met).  Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "Everest Kanto Cylind",
+    "sector": "Industrials",
+    "subject": "Checkpoint met: everest-kanto-cylind-q2fy27-1",
+    "why": "Group revenue growing again as Mundra and Egypt ramp up (Q1 fell 10%) — actual 10.8% (met).  Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "HBL Engineering",
+    "sector": "Industrial - Railway",
+    "subject": "Checkpoint partly: hbl-engineering-q2fy27-1",
+    "why": "Quarterly profit back above ₹200cr as the ₹1,714cr locomotive order ships — actual ₹193cr (partly).  Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "AGI Greenpac",
+    "sector": "Packaging",
+    "subject": "Checkpoint partly: agi-greenpac-q2fy27-1",
+    "why": "Operating margin holding at 22–24% as HNG's supply returns — actual 21.7% (partly).  Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "Tanla Platforms",
+    "sector": "Software",
+    "subject": "Checkpoint partly: tanla-platforms-q2fy27-2",
+    "why": "Operating margin holding at 16% as WhatsApp prices change — actual 15.8% (partly). No change to the view Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "Tanla Platforms",
+    "sector": "Software",
+    "subject": "Checkpoint met: tanla-platforms-q2fy27-4",
+    "why": "Revenue growth 'definitely more than 10%', as promised (17.8% in Q1) — actual 25.4% (met).  Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "Affle 3i",
+    "sector": "Software",
+    "subject": "Checkpoint met: affle-3i-q2fy27-1",
+    "why": "About 20% organic revenue growth maintained — actual 21.2% (met).  Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "HealthCare Global (HCG)",
+    "sector": "Hospitals",
+    "subject": "Checkpoint met: healthcare-global-hcg-q2fy27-2",
+    "why": "Revenue growth at least 12% (the 'mid-teens' guide less about 2.5 points for the sold Milann business) — actual 13.1% (met). Growth is holding near the guide after pruning low-margin work Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "Arisinfra Solutions",
+    "sector": "Platform Cos",
+    "subject": "Checkpoint missed: aris-q2fy27-1",
+    "why": "Q2 FY27 revenue up at least 35% year on year (₹325cr or more against ₹241cr), in line with the 35–40% growth guided on 6 August — actual 27.8% (missed). Growth is slowing even before the busy second half Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "Rentomojo",
+    "sector": "Platform Cos",
+    "subject": "Checkpoint met: rentomojo-q2fy27-1",
+    "why": "Revenue growth of at least 40% year on year in Q2 FY27 (Q1 was 51%). Not formal guidance: management declined to guide, but said on 6 October it is 'fairly hopeful' of the historical trend (40% a year to FY26) and that a month's year-on-year growth tends to hold — actual 52.7% (met). The 40%-plus growth record carries into listed life Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "Milky Mist Dairy",
+    "sector": "Food Products",
+    "subject": "Checkpoint met: milkymist-q2fy27-1",
+    "why": "Revenue growth of about 30% or more in Q2 FY27: management said on 1 September that the 30–44% growth across categories would continue and that H2 adds a further ₹150–200cr over H1. — actual 41.6% (met). Growth is broad-based, not just a hot-summer ice-cream quarter Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "Shankara Buildpro",
+    "sector": "Retail",
+    "subject": "Checkpoint met: buildpro-q2fy27-1",
+    "why": "Q2 FY27 revenue up at least 20% (₹1,914cr or more against ₹1,595cr), as management said on 7 Aug that demand had rebounded in June–July and a 'substantial jump' would show this quarter, on the way to 20% growth for the year — actual 42.9% (met). The soft April–May was a blip; the 1.2 million-tonne year is on track Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "Safe Enterprises Retail Fixtures",
+    "sector": "Retail",
+    "subject": "Checkpoint missed: safeentp-h1fy27-1",
+    "why": "H1 FY27 revenue up about 30% (about ₹146cr or more against ₹112cr), in line with the roughly 30% FY27 growth the CFO said existing plants can deliver before the new plant (19 May) — actual -30.4% (missed). Growth slowed from FY26's 57%; the main customer may be rolling out fewer stores Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "Jyoti Resins",
+    "sector": "Chemicals",
+    "subject": "Checkpoint met: jyotires-q2fy27-2",
+    "why": "Revenue up at least 15% year on year in Q2 FY27 (₹85cr or more against ₹74cr), from the 15–20% volume growth management aims for plus the price rise it expects to stay in Q2 — actual 32.4% (met). The new-state push and dealer meets are producing volume Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "GSP Crop Science",
+    "sector": "Agrochemical & Fertilizers",
+    "subject": "Checkpoint met: gspcrop-q2fy27-1",
+    "why": "Q2 FY27 revenue up at least 15% on Q2 FY26 (₹537cr or more against ₹467cr, consolidated); management said in August that the season was on track and Q2 usually brings about 60% of the year's profit — actual 19.5% (met). The weak Q1 (revenue up 2%) was only timing Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "Euro Pratik Sales",
+    "sector": "Consumer Durables",
+    "subject": "Checkpoint missed: europratik-q2fy27-1",
+    "why": "Q2 FY27 revenue up at least 35% on Q2 FY26 (₹96.6cr), in line with the 35–40% FY27 growth the CMD gave on 24 September — actual 19.6% (missed). Growth is slowing even with the acquired units added Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "Parth Electricals",
+    "sector": "Electrical Equipment",
+    "subject": "Checkpoint met: parth-h1fy27-1",
+    "why": "H1 FY27 revenue up at least 20% on H1 FY26 (₹80cr), the low end of the 20–30% yearly growth the MD gave on 21 May, helped by the delayed US order shipped in April–May — actual 42.5% (met). The ₹272cr order book is converting on time Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
+  },
+  {
+    "company": "Orkla India",
+    "sector": "Food Products",
+    "subject": "Checkpoint met: orklaindia-q2fy27-1",
+    "why": "Q2 FY27 revenue up at least 10% year on year (Q2 FY26: ₹650cr), keeping up the double-digit growth the CEO called the company's ambition on 4 August. This is a stated ambition, not formal guidance; the company gives none — actual 19.4% (met). Growth is back after eight single-digit quarters, helped by price rises Weigh it in the call and write the outcome on the checkpoint.",
+    "addedOn": "2026-12-23"
   }
 ]

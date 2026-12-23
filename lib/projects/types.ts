@@ -17,7 +17,7 @@ export interface Project {
     source: string;          // where the latest facts come from, "Q1 FY27 call (Aug 2026)"
     updatedOn: string;       // yyyy-mm-dd
     /** Later changes by management (delay, cost overrun, cut). The original plan stays as written. */
-    revisions?: { on: string; text: string }[];
+    revisions?: import('../checkpoints/types').Revision[];
 }
 
 /** What the company can make today and how full it runs; the base each project adds to. */

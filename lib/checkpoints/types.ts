@@ -4,6 +4,11 @@ export type CheckpointMetric =
     | 'fyRevenueGrowth' | 'fyEbitdaMargin';
 export type CheckpointStatus = 'pending' | 'met' | 'partly' | 'missed';
 
+/** How management's own number or date moved. 'kept' = repeated on a later call; 'note' = our own correction or
+ *  a progress remark, not a change of guidance. */
+export type RevisionKind = 'raised' | 'cut' | 'delayed' | 'earlier' | 'kept' | 'dropped' | 'changed' | 'note';
+export interface Revision { on: string; text: string; kind?: RevisionKind }
+
 export interface Checkpoint {
     id: string;
     company: string;          // the company's key in its note (its stored name)
@@ -19,11 +24,27 @@ export interface Checkpoint {
     status: CheckpointStatus;
     actual?: string;          // "15.2%", "₹412cr", or a short phrase for judged ones
     resolvedOn?: string;
-    resolvedBy?: 'auto' | 'review';
+    /** auto: the evening job, from filed figures; call: the morning job, from the call transcript and filings;
+     *  review / session: Claude. */
+    resolvedBy?: 'auto' | 'call' | 'review' | 'session';
+    /** The words (from the call or a filing) a 'call' judgement rests on. Not shown; kept so it can be checked. */
+    evidence?: string;
     outcome?: string;         // one line: what followed (e.g. "Moved to own")
     /** Management changed the expectation later (newest last). Nothing is ever dropped: the original target
      *  stays and is still judged; a new target becomes a new checkpoint. */
-    revisions?: { on: string; text: string }[];
+    revisions?: Revision[];
+    /** The checkpoint whose target this one replaces (management raised, cut or delayed it). */
+    replaces?: string;
+    /** True when management itself guided or committed to this; false for our own test. Counts in the
+     *  management record on the card. */
+    promise?: boolean;
+    /** Due, but the call for this quarter said nothing that settles it. */
+    silentOn?: string;
+    /** 'pace': worked out from full-year guidance and the quarters already reported (see lib/checkpoints/pace.ts).
+     *  'call': written from the latest call. 'business-shift': from the three-year mix study. */
+    source?: string;
+    /** For source 'pace': what the quarter is being held against, so the outcome can say what is left to do. */
+    pace?: { fy: string; measure: 'revenue' | 'margin'; target: number; guide: string };
     /** Set when this is a milestone of a capital project (lib/projects), e.g. "plant starts by Q3 FY27". */
     project?: string;
     /** True when it was already true (or false) before we started watching, e.g. a note that was out of
@@ -62,6 +83,13 @@ export function judge(actual: number, op: NonNullable<Checkpoint['op']>, target:
     const t = Array.isArray(target) ? target[0] : (target as number);
     if (op === '>=') return actual >= t ? 'met' : actual >= t - slack(t) ? 'partly' : 'missed';
     return actual <= t ? 'met' : actual <= t + slack(t) ? 'partly' : 'missed';
+}
+
+/** Management's record at a company: its own guidance and commitments that have come due. */
+export function promiseRecord(list: Checkpoint[]) {
+    const due = list.filter(c => c.promise && !c.correction && c.status !== 'pending');
+    const n = (s: CheckpointStatus) => due.filter(c => c.status === s).length;
+    return { total: due.length, met: n('met'), partly: n('partly'), missed: n('missed') };
 }
 
 export const PERCENT_METRICS = new Set<CheckpointMetric>(['revenueYoY', 'ebitdaMargin', 'patYoY', 'fyRevenueGrowth', 'fyEbitdaMargin']);

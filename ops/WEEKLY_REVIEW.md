@@ -75,17 +75,25 @@ For each entry, by its `subject`/`why`:
   milestones each, and 2–4 checkpoints in `checkpoints.json` from the latest call's guidance (metric and target
   where the daily job can settle them). Never invent; leave a field out when no source gives it.
 
+**Checkpoints to judge: <ids>** follow-ups: the morning job (`scripts/judge-checkpoints.ts`) reads each new results
+call and settles what was due, tags moved targets, tracks the new ones and adds next quarter's tests. Two readers must
+agree; where they did not, it leaves this entry with both answers. Read the passage in the transcript and settle each
+one yourself (rules in (a) below), or leave it pending with `silentOn` set to the quarter if the call truly does not say.
+Do not redo what the job has already settled (`resolvedBy: "call"`); correct it only if you find it wrong.
+
 **Checkpoints** (`lib/checkpoints/checkpoints.json`, shown on the company card and the /scorecard page). Whenever
 you update a company (a new results call, drift, a filing): (a) judge its pending checkpoints that the new results or
 news settle and that have no `metric` (or a metric the daily job cannot compute): set `status` (met / partly /
 missed), `actual` (a short phrase or figure), `resolvedOn`, `resolvedBy: "review"` and `outcome`; if the event had already happened before the checkpoint's `createdOn` (the note was out of date), also set `correction: true` so it is left out of the hit rate; (b) if the latest
 call changes an expectation (guidance raised, cut or delayed), never drop or rewrite the old checkpoint: append to
-its `revisions` `{ "on": "<YYYY-MM-DD>", "text": "<what management now says, e.g. cut FY27 revenue guide to ₹1,250cr in
-the Q2 FY27 call>" }`, keep judging it on its original target, and add the new target as a new checkpoint; (c) when you write a new
+its `revisions` `{ "on": "<YYYY-MM-DD>", "kind": "raised" | "cut" | "delayed" | "earlier" | "kept" | "dropped" | "changed" | "note", "text": "<what management now says, e.g. cut FY27 revenue guide to ₹1,250cr in
+the Q2 FY27 call>" }`, keep judging it on its original target, and add the new target as a new checkpoint with `replaces` set to the old one's id; (c) when you write a new
 concrete watch item or guidance, add it as a checkpoint: `id` = "<company-slug>-<due, e.g. q3fy27>-<n>", `company`
 (the note's key), `sector`, `text`, `due` ("Q3 FY27", "H2 FY27", "Q4 FY27" for the full year), `createdOn`, `status:
 "pending"`, and `metric`/`op`/`target` only for figures computed from Screener's quarterly results (`revenueYoY`,
-`ebitdaMargin` = operating profit ÷ sales, `patYoY`, `revenue`, `ebitda`, `pat`, `orderBook` in ₹ crore). At most 4
+`ebitdaMargin` = operating profit ÷ sales, `patYoY`, `revenue`, `ebitda`, `pat`, `orderBook` in ₹ crore). Set `promise: true` when management
+itself guided or committed to it (the card shows how many of these it has met). Items with `source: "pace"` are worked out
+by the job from full-year guidance and settle themselves; leave them alone. At most 6
 pending per company. Never delete checkpoints (the daily job removes them three years after their quarter ends).
 
 **Projects and capex** (`lib/projects/projects.json`, shown on the company card under "What we were watching"). Each

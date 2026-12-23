@@ -1,10 +1,13 @@
 /**
  * Daily, after the price sync: settles numeric checkpoints (lib/checkpoints/checkpoints.json)
  * whose quarter's results are now filed — margin, sales or profit growth, amounts, order book —
- * from the Financials table (filed figures refilled from Screener). Each settled checkpoint
+ * from Screener's quarterly figures (lib/checkpoints/figures.ts) and, for the order book, the Financials table.
+ * A quarter counts as soon as its results are read, whether or not its call has been processed. Each settled checkpoint
  * is recorded with its actual figure and also added to needs-attention.json, so the weekly
- * review weighs it in the call. Checkpoints are kept three years after their quarter ends. Checkpoints without a metric (events, company-defined
- * figures) and full-year ones are left for the weekly review to judge.
+ * review weighs it in the call. Checkpoints are kept three years after their quarter ends. Full-year growth
+ * and margin are settled once all four quarters are in. Checkpoints without a metric (events, company-defined figures)
+ * are judged from the call by scripts/judge-checkpoints.ts. Pace items (what full-year guidance needs) write their own
+ * outcome and raise no follow-up.
  *
  *   npx tsx scripts/check-checkpoints.ts            (writes)
  *   npx tsx scripts/check-checkpoints.ts --dry-run
@@ -13,15 +16,16 @@ import 'dotenv/config';
 import fs from 'fs';
 import path from 'path';
 import { prisma } from '../lib/prisma';
+import { figuresFor, isHalfYearly, yearBefore, type Figures } from '../lib/checkpoints/figures';
+import { paceOutcome } from '../lib/checkpoints/pace';
 import { type Checkpoint, judge, PERCENT_METRICS, formatTarget, dueEnd, KEEP_YEARS } from '../lib/checkpoints';
 
 const FILE = path.join(process.cwd(), 'lib', 'checkpoints', 'checkpoints.json');
 const ATTENTION = path.join(process.cwd(), 'lib', 'corporate-actions', 'needs-attention.json');
-const AUTO = new Set(['revenueYoY', 'ebitdaMargin', 'patYoY', 'revenue', 'ebitda', 'pat', 'orderBook']);
+const AUTO = new Set(['revenueYoY', 'ebitdaMargin', 'patYoY', 'revenue', 'ebitda', 'pat', 'orderBook', 'fyRevenueGrowth', 'fyEbitdaMargin']);
 
 /** "H1 FY27" is stored as the Q2 FY27 row, "H2 FY27" as Q4 FY27 (half-yearly reporters). */
 const storedQuarter = (due: string) => due.replace(/^H1 /, 'Q2 ').replace(/^H2 /, 'Q4 ');
-const lastYear = (q: string) => q.replace(/FY(\d{2})$/, (_, y) => `FY${String(Number(y) - 1).padStart(2, '0')}`);
 
 async function main() {
     const dryRun = process.argv.includes('--dry-run');
@@ -56,19 +60,27 @@ async function main() {
         const co = byName.get(c.company.trim().toLowerCase());
         if (!co) continue;
         const q = storedQuarter(c.due);
-        const row = co.financials.find(f => f.quarter.name === q);
-        const prev = co.financials.find(f => f.quarter.name === lastYear(q));
-        const rev = num(row?.revenue);
+        const fig = figuresFor(c.company, new Map<string, Figures>(co.financials.map(f => [f.quarter.name, { revenue: num(f.revenue), ebitda: num(f.ebitda), pat: num(f.pat) }])));
+        const row = fig(q), prev = fig(yearBefore(q));
+        const rev = row?.revenue ?? null;
         if (rev === null) continue; // results not in yet
+        // A full year: four quarters, or two halves, of both years.
+        const year = (which: 'revenue' | 'ebitda', name: (k: number) => string) => {
+            const v = (isHalfYearly(c.company) ? [2, 4] : [1, 2, 3, 4]).map(k => fig(name(k))?.[which] ?? null);
+            return v.some(x => x === null) ? null : (v as number[]).reduce((a, b) => a + b, 0);
+        };
+        const inYear = (k: number) => q.replace(/^Q\d/, `Q${k}`);
         let actual: number | null = null;
         switch (c.metric) {
             case 'revenue': actual = rev; break;
-            case 'ebitda': actual = num(row!.ebitda); break;
-            case 'pat': actual = num(row!.pat); break;
-            case 'orderBook': actual = num(row!.orderBook); break;
-            case 'ebitdaMargin': { const e = num(row!.ebitda); actual = e === null || !rev ? null : (e / rev) * 100; break; }
-            case 'revenueYoY': { const p = num(prev?.revenue); actual = p && p > 0 ? ((rev - p) / p) * 100 : null; break; }
-            case 'patYoY': { const n = num(row!.pat), p = num(prev?.pat); actual = n !== null && p && p > 0 ? ((n - p) / p) * 100 : null; break; }
+            case 'ebitda': actual = row!.ebitda; break;
+            case 'pat': actual = row!.pat; break;
+            case 'orderBook': actual = num(co.financials.find(f => f.quarter.name === q)?.orderBook); break;
+            case 'ebitdaMargin': { const e = row!.ebitda; actual = e === null || !rev ? null : (e / rev) * 100; break; }
+            case 'revenueYoY': { const p = prev?.revenue ?? null; actual = p && p > 0 ? ((rev - p) / p) * 100 : null; break; }
+            case 'patYoY': { const n = row!.pat, p = prev?.pat ?? null; actual = n !== null && p && p > 0 ? ((n - p) / p) * 100 : null; break; }
+            case 'fyRevenueGrowth': { const n = year('revenue', inYear), p = year('revenue', k => yearBefore(inYear(k))); actual = /^(Q4|H2)/.test(c.due) && n !== null && p ? (n / p - 1) * 100 : null; break; }
+            case 'fyEbitdaMargin': { const n = year('ebitda', inYear), r = year('revenue', inYear); actual = /^(Q4|H2)/.test(c.due) && n !== null && r ? (n / r) * 100 : null; break; }
         }
         if (actual === null || !c.op || c.target === undefined) continue;
         const pct = PERCENT_METRICS.has(c.metric!);
@@ -76,6 +88,8 @@ async function main() {
         c.actual = pct ? `${actual.toFixed(1)}%` : `₹${Math.round(actual).toLocaleString('en-IN')}cr`;
         c.resolvedOn = today;
         c.resolvedBy = 'auto';
+        delete c.silentOn;
+        if (c.pace) c.outcome = paceOutcome(q, c.pace, c.status === 'met', fig);
         settled.push(c);
     }
 
@@ -85,7 +99,7 @@ async function main() {
 
     save();
     const attention = fs.existsSync(ATTENTION) ? JSON.parse(fs.readFileSync(ATTENTION, 'utf8')) : [];
-    for (const c of settled) {
+    for (const c of settled.filter(c => !c.pace)) {
         const subject = `Checkpoint ${c.status}: ${c.id}`;
         if (attention.some((e: any) => e.company === c.company && e.subject === subject)) continue;
         attention.push({

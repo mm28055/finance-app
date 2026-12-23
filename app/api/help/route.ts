@@ -12,7 +12,7 @@ const GUIDE: { title: string; items: [string, string][] }[] = [
         items: [
             ['Prices (no AI)', 'NSE closing prices; market cap, P/E, P/B and P/S worked out from them.'],
             ['Financials (no AI)', 'Each company’s figures re-read from Screener once a week, on its own day.'],
-            ['What we were watching (no AI)', 'Number-based expectations (a margin, growth, order book) are marked met or missed once that quarter’s results are filed.'],
+            ['What we were watching (no AI)', 'Number-based expectations (a margin, growth, order book) are marked met or missed once that quarter’s results are filed, including the pace a full-year guide needs.'],
         ],
     },
     {
@@ -26,10 +26,16 @@ const GUIDE: { title: string; items: [string, string][] }[] = [
         ],
     },
     {
+        title: 'Every morning, 7am',
+        items: [
+            ['What we were watching', 'For each new results call, Gemini judges what was due from the transcript, tags targets management raised, cut, delayed or kept, and adds what to watch next quarter. A second reading must agree; doubtful ones go to Claude’s review.'],
+        ],
+    },
+    {
         title: 'Sunday and Wednesday, 9am',
         items: [
             ['Claude’s review', 'Goes through everything since the last review: calls, filings, news, results. Updates the notes, the expectations and management; checks and corrects Gemini’s result views.'],
-            ['What we were watching', 'Claude settles the expectations that need judgement (a plant start, an order, a promise), weighs the settled ones in the company’s view, and adds new ones from new calls.'],
+            ['What we were watching', 'Claude settles the ones the morning reading was unsure of, weighs the settled ones in the company’s view, and adds new ones from new calls.'],
         ],
     },
     {

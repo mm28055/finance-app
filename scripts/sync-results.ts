@@ -76,8 +76,9 @@ async function readFigures(companyId: string, quarter: string) {
     const i = col ? q.columns.indexOf(col) : -1;
     if (i < 0) return null;
     const halfYearly = q.columns.slice(-3).every(c => /^(Mar|Sep) /.test(c));
-    const back = halfYearly ? 2 : 4;
-    const yi = i - back >= 0 ? i - back : -1, pi = i - 1 >= 0 ? i - 1 : -1;
+    // By the column's name, not by counting back: a newly listed company's table skips quarters.
+    const monthsBack = (n: number) => { const d = new Date(`1 ${col} UTC`); d.setUTCMonth(d.getUTCMonth() - n); return q.columns.indexOf(`${d.toLocaleString('en-US', { month: 'short', timeZone: 'UTC' })} ${d.getUTCFullYear()}`); };
+    const yi = monthsBack(12), pi = monthsBack(halfYearly ? 6 : 3);
     const row = (...labels: string[]) => q.rows.find(r => labels.includes(r.label)) ?? null;
     const at = (r: ReturnType<typeof row>, k: number) => (r && k >= 0 ? num(r.values[k]) : null);
     const lender = !row('Sales');

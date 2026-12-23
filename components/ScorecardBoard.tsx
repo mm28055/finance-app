@@ -3,6 +3,7 @@ import React from 'react';
 import { Search } from 'lucide-react';
 import { dueRank, formatTarget, type Checkpoint } from '@/lib/checkpoints/types';
 import { STATUS_STYLE } from './checkpoint-status';
+import { Revisions } from './Revisions';
 
 export type ScoreRow = Checkpoint & { inPortfolio?: boolean };
 
@@ -35,12 +36,11 @@ function Row({ c }: { c: ScoreRow }) {
                     {c.project ? 'Project milestone · ' : ''}{c.sector}
                     {c.actual ? ` · actual ${c.actual}` : ''}
                     {target ? ` · expected ${target}` : ''}
-                    {c.resolvedBy ? ` · judged ${c.resolvedBy === 'auto' ? 'from filed results' : 'in review'}` : ''}
+                    {c.resolvedBy ? ` · judged ${c.resolvedBy === 'auto' ? 'from filed results' : c.resolvedBy === 'call' ? 'from the call' : 'in review'}` : ''}
                     {c.outcome ? ` · ${c.outcome}` : ''}
                 </p>
-                {c.revisions?.map(r => (
-                    <p key={r.on + r.text} className="text-[10px] text-violet-500 mt-0.5">Management changed this ({r.on}): {r.text}</p>
-                ))}
+                {c.status === 'pending' && c.silentOn && <p className="text-[10px] text-amber-700 mt-0.5">Not answered in the {c.silentOn} results or call</p>}
+                <Revisions list={c.revisions} small />
             </div>
         </li>
     );
@@ -111,7 +111,7 @@ export function ScorecardBoard({ rows }: { rows: ScoreRow[] }) {
                     </div>
                 ))}
                 <p className="basis-full text-[11px] text-gray-400">
-                    Numbers are checked automatically each evening once a quarter&apos;s results are filed; the rest are judged in the weekly review. Partly counts as half.
+                    Numbers are checked each evening once a quarter&apos;s results are filed; the rest are judged the morning after the call, from its transcript. The weekly review settles what is unclear. Partly counts as half.
                     {filtered ? ' The figures above are for the filtered list.' : ''}
                 </p>
             </div>

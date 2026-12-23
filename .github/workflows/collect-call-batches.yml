@@ -24,7 +24,7 @@ jobs:
   collect:
     name: Save batched call analyses
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 170
 
     steps:
       - name: Checkout code
@@ -66,6 +66,31 @@ jobs:
           git add lib/results/results.json
           git commit -m "Add call notes to the results (morning)"
           git pull --rebase
+          git push
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DIRECT_URL: ${{ secrets.DIRECT_URL }}
+          GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
+          GOOGLE_AI_KEYS: ${{ secrets.GOOGLE_AI_KEYS }}
+
+      # "What we were watching": what was due is judged from the call transcript, moved targets are
+      # tagged and tracked, and next quarter's tests are added. Once per call; a call that fails, or
+      # a save that is refused, is simply read again the next morning. Never fails the job.
+      - name: Judge expectations from the new calls
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        timeout-minutes: 45
+        run: |
+          npx tsx scripts/judge-checkpoints.ts --parallel=8
+          if git diff --quiet lib/checkpoints lib/corporate-actions; then
+            echo "No expectations changed."
+            exit 0
+          fi
+          git config user.name "filings-bot"
+          git config user.email "filings-bot@users.noreply.github.com"
+          git add lib/checkpoints/checkpoints.json lib/checkpoints/calls-judged.json lib/corporate-actions/needs-attention.json
+          git commit -m "Judge expectations from the new calls (morning)"
+          git pull --rebase || { git rebase --abort; git reset --hard origin/master; exit 1; }
           git push
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}

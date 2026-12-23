@@ -541,7 +541,7 @@ export async function getCompanyDetail(id: string): Promise<EnrichedCompany | nu
         trend,
         holding,
         filings: getCompanyFilings(co.name),
-        checkpoints: checkpointsFor(co.name),
+        checkpoints: checkpointsFor(co.name).map(({ evidence: _evidence, pace: _pace, ...c }) => c),
         projects: projectsFor(co.name),
         capacity: capacityFor(co.name),
         picture: pictureFor(co.name),

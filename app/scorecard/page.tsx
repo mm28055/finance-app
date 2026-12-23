@@ -13,7 +13,7 @@ export const metadata = { title: "Scorecard · Manish Dashboard" };
 export default async function Scorecard() {
     const portfolio = new Set((await prisma.company.findMany({ where: { inPortfolio: true }, select: { name: true } })).map(c => c.name));
     const shown = await shownFilter();
-    const rows = CHECKPOINTS.filter(c => shown(c.company)).map(c => ({ ...c, inPortfolio: portfolio.has(c.company) }));
+    const rows = CHECKPOINTS.filter(c => shown(c.company)).map(({ evidence: _e, pace: _p, ...c }) => ({ ...c, inPortfolio: portfolio.has(c.company) }));
     return (
         <main className="min-h-screen bg-[#FAFBFC] p-6">
             <header className="flex justify-between items-center mb-6 pb-4 border-b border-gray-200">

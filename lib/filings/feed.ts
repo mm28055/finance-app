@@ -108,12 +108,13 @@ export async function filingsFeed(opts: { calls?: 'all' | 'portfolio'; shown?: (
     const in30 = new Date(Date.now() + (5.5 + 30 * 24) * 3600000).toISOString().slice(0, 10);
     const ago90 = new Date(Date.now() - 90 * 86400000).toISOString().slice(0, 10);
     const events = getAllEvents().events;
-    type Cp = { company: string; text: string; due: string; status: string; actual?: string; resolvedOn?: string };
+    type Cp = { company: string; text: string; due: string; status: string; actual?: string; resolvedOn?: string; silentOn?: string };
     const cps = (checkpointsStore as unknown as { checkpoints: Cp[] }).checkpoints;
     const quarterKey = (q: string) => { const m = q.match(/^([QH])([1-4]) FY(\d{2})$/); return m ? Number(m[3]) * 10 + Number(m[2]) * (m[1] === 'H' ? 2 : 1) : 999; };
     const holdings = (await prisma.company.findMany({ where: { inPortfolio: true }, select: { name: true, sector: true } }))
         .map(c => {
-            const pending = cps.filter(x => x.company === c.name && x.status === 'pending');
+            // Ones the due quarter's call left unanswered would otherwise crowd out what comes next.
+            const pending = cps.filter(x => x.company === c.name && x.status === 'pending' && !x.silentOn);
             const next = pending.length ? Math.min(...pending.map(x => quarterKey(x.due))) : null;
             return {
                 company: c.name, sector: c.sector,

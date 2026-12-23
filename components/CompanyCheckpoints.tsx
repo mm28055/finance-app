@@ -1,10 +1,11 @@
 "use client";
 import React from 'react';
 import { Eye, Factory } from 'lucide-react';
-import { type Checkpoint, dueRank, formatTarget } from '@/lib/checkpoints/types';
+import { type Checkpoint, dueRank, formatTarget, promiseRecord } from '@/lib/checkpoints/types';
 import { type Project, type Capacity, PROJECT_STATUS_LABEL } from '@/lib/projects/types';
 import { STATUS_STYLE } from './checkpoint-status';
 import { CapacityPicture } from './CapacityPicture';
+import { Revisions } from './Revisions';
 import type { CapacityPictureData } from '@/lib/projects/types';
 
 // Settled ones first (latest on top), then pending ones soonest first.
@@ -64,11 +65,20 @@ function SectionTitle({ icon: Icon, children, right }: { icon: React.ElementType
     );
 }
 
-function Revisions({ list }: { list?: { on: string; text: string }[] }) {
-    if (!list?.length) return null;
-    return <>{list.map(r => (
-        <p key={r.on + r.text} className="text-[11px] text-violet-600 mt-1">Management changed this ({r.on}): {r.text}</p>
-    ))}</>;
+/** How often management has delivered what it said, from the commitments that have come due. */
+function Record({ list }: { list: Checkpoint[] }) {
+    const r = promiseRecord(list);
+    if (!r.total) return null;
+    const score = (r.met + r.partly / 2) / r.total;
+    // One or two results say little; no colour until there are three.
+    const tone = r.total < 3 ? 'bg-gray-100 text-gray-600' : score >= 0.7 ? 'bg-emerald-50 text-emerald-700' : score >= 0.4 ? 'bg-amber-50 text-amber-700' : 'bg-rose-50 text-rose-700';
+    return (
+        <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-gray-500 mb-3"
+            title="Management's own guidance and dated commitments that have come due, including plant milestones. Our own tests are not counted.">
+            <span className={`px-1.5 py-px rounded text-[11px] font-semibold ${tone}`}>Management met {r.met} of {r.total} commitments</span>
+            {(r.partly > 0 || r.missed > 0) && <span>{[r.partly && `${r.partly} partly`, r.missed && `${r.missed} missed`].filter(Boolean).join(', ')}</span>}
+        </p>
+    );
 }
 
 /** One expectation: status icon, the text, then small tags for the target and the result. */
@@ -76,19 +86,22 @@ function CheckpointItem({ c, compact }: { c: Checkpoint; compact?: boolean }) {
     const s = STATUS_STYLE[c.status];
     const Icon = s.icon;
     const target = formatTarget(c);
+    // A long worded result only repeats the sentence under it; short ones (a figure, a date) stay as a tag.
+    const actual = c.actual && (c.actual.length <= 40 || !c.outcome) ? c.actual : undefined;
     return (
         <li className="flex items-start gap-2.5">
             <Icon className={`w-4 h-4 mt-px shrink-0 ${s.cls}`} />
             <div className="flex-1 min-w-0">
                 <p className={`${compact ? 'text-xs' : 'text-[13px]'} text-gray-800 leading-snug`}>{c.text}</p>
-                {(target || c.actual || c.status !== 'pending') && (
+                {(target || actual || c.status !== 'pending') && (
                     <div className="flex flex-wrap gap-1.5 mt-1">
                         {c.status !== 'pending' && <span className={`text-[10px] font-semibold ${s.cls}`}>{s.label}</span>}
                         {target && <span className="px-1.5 rounded bg-gray-100 text-[10px] text-gray-600">target {target}</span>}
-                        {c.actual && <span className="px-1.5 rounded bg-gray-100 text-[10px] text-gray-600">actual {c.actual}</span>}
+                        {actual && <span className="px-1.5 rounded bg-gray-100 text-[10px] text-gray-600">actual {actual}</span>}
                     </div>
                 )}
                 {c.status === 'pending' && c.ifMet && <p className="text-[11px] text-gray-400 mt-1">If met: {c.ifMet}</p>}
+                {c.status === 'pending' && c.silentOn && <p className="text-[11px] text-amber-700 mt-1">Not answered in the {c.silentOn} results or call</p>}
                 {c.outcome && <p className="text-[11px] text-gray-500 mt-1">{c.outcome}</p>}
                 {c.correction && <p className="text-[10px] text-gray-400 mt-0.5">Already true when we started watching; not counted in the scorecard.</p>}
                 <Revisions list={c.revisions} />
@@ -125,6 +138,7 @@ export function CompanyCheckpoints({ checkpoints, projects, capacity, picture }:
                     <SectionTitle icon={Eye} right={<a href="/scorecard" className="text-[10px] text-gray-400 hover:text-[#4A7AAF]">scorecard</a>}>
                         What we were watching
                     </SectionTitle>
+                    <Record list={checkpoints} />
                     <div className="flex flex-col gap-4">
                         {settled.length > 0 && (
                             <div>
@@ -134,7 +148,7 @@ export function CompanyCheckpoints({ checkpoints, projects, capacity, picture }:
                         )}
                         {[...byDue.entries()].map(([due, list]) => (
                             <div key={due}>
-                                <p className="inline-block text-[10px] font-semibold text-[#4A7AAF] bg-[#EAF2FB] rounded px-1.5 py-px mb-2">Due {due}</p>
+                                <p className="inline-block text-[10px] font-semibold text-[#4A7AAF] bg-[#EAF2FB] rounded px-1.5 py-px mb-2">Due {due}{list.every(c => c.silentOn) ? ', still unanswered' : ''}</p>
                                 <ul className="flex flex-col gap-2.5">{list.map(c => <CheckpointItem key={c.id} c={c} />)}</ul>
                             </div>
                         ))}
