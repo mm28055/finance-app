@@ -1,7 +1,8 @@
 // Every note's full text (~13 MB): server code only. Browser components import from './shared'.
-import { SectorOverview, ValuationBlock } from './types';
+import { SectorOverview, ValuationBlock, MetricSeries, OverviewSection } from './types';
 import { liveSeries, liveValuationBlock, chartRows, noteCompanies, type LiveStore } from './live-metrics';
 import liveStore from './live-metrics.json';
+import chartHovers from './chart-hovers.json';
 import type { BusinessFound, NoteIndex } from './shared';
 import { PLACEMENTS } from './placements';
 import { pharmaCdmo } from './pharma-cdmo';
@@ -80,6 +81,29 @@ const LIVE = liveStore as unknown as LiveStore;
  * (scripts/sync-sector-charts.ts). The written analysis and the company profiles stay in the
  * note files but are not sent.
  */
+type Hovers = Record<string, Record<string, Record<string, string>>>;
+const HOVERS = chartHovers as unknown as Hovers;
+
+/**
+ * The chart grid's notes: the paragraph under each chart is dropped, and the hover notes
+ * (chart-hovers.json: company → chart → column, or * for every column) explain single figures.
+ */
+function withHovers(metrics: MetricSeries[] | undefined): MetricSeries[] | undefined {
+    return metrics?.map(m => {
+        const cellNotes: Record<string, string> = {};
+        const periodNotes: Record<string, Record<string, string>> = {};
+        for (const company of Object.keys(m.values)) {
+            const h = HOVERS[company]?.[m.key];
+            if (!h) continue;
+            for (const [period, text] of Object.entries(h)) {
+                if (period === '*') cellNotes[company] = text;
+                else if (m.periods.includes(period)) (periodNotes[company] ||= {})[period] = text;
+            }
+        }
+        return { ...m, note: undefined, cellNotes, periodNotes };
+    });
+}
+
 function chartsView(note: SectorOverview): SectorOverview {
     // Companies with a card but no ranking (added after the note) join the charts too.
     const o = { ...note, verdicts: chartRows(note) };
@@ -90,17 +114,117 @@ function chartsView(note: SectorOverview): SectorOverview {
         moat: undefined,
         businesses: undefined,
         closing: undefined,
-        metrics: live?.metrics ?? o.metrics,
+        metrics: withHovers(live?.metrics ?? o.metrics),
         chartsAsOf: live?.latestQuarter ?? undefined,
         valuation: liveValuationBlock(o.valuation, LIVE),
-        sections: o.sections.filter(s => s.embed === 'metrics' || s.embed === 'valuation'),
+        // The chart write-up is not shown: what explains one company's figure is on hover instead.
+        sections: o.sections
+            .filter(s => s.embed === 'metrics' || s.embed === 'valuation')
+            .map(s => s.embed === 'metrics' ? { ...s, body: [], points: undefined, tables: undefined } : s),
         buckets: o.buckets?.map(b => ({ ...b, note: chartsView(b.note) })),
     };
 }
 
 export function getSectorCharts(sector: string): SectorOverview | undefined {
     const o = BY_SECTOR.get(sector.toLowerCase());
-    return o && chartsView(o);
+    if (!o) return undefined;
+    const view = chartsView(o);
+    return view.buckets?.length ? mergeBuckets(view) : view;
+}
+
+/** Column order for merged chart grids: quarters and years in time order, anything else ("5 yrs") last. */
+function periodKey(p: string, seen: number): number {
+    const q = /^Q([1-4])\s*FY(\d{2})$/i.exec(p.trim());
+    if (q) return Number(q[2]) * 100 + Number(q[1]) * 10;
+    const h = /^H([12])\s*FY(\d{2})$/i.exec(p.trim());
+    if (h) return Number(h[2]) * 100 + Number(h[1]) * 20;
+    const y = /^FY(\d{2})$/i.exec(p.trim());
+    if (y) return Number(y[1]) * 100 + 50;
+    return 1e6 + seen;
+}
+
+function mergeMetrics(lists: MetricSeries[][]): MetricSeries[] {
+    const out: MetricSeries[] = [];
+    for (const list of lists) {
+        for (const s of list) {
+            const have = out.find(x => x.key === s.key);
+            if (!have) { out.push({ ...s, values: { ...s.values }, cellNotes: s.cellNotes && { ...s.cellNotes } }); continue; }
+            if (have.unit !== s.unit) continue;
+            // Union of the columns, each company's values moved to the merged columns.
+            const all = [...have.periods];
+            for (const p of s.periods) if (!all.includes(p)) all.push(p);
+            const periods = all.map((p, i) => ({ p, k: periodKey(p, i) })).sort((a, b) => a.k - b.k).map(x => x.p);
+            const remap = (vals: (number | null)[], from: string[]) =>
+                periods.map(p => { const i = from.indexOf(p); return i >= 0 ? vals[i] ?? null : null; });
+            const values: Record<string, (number | null)[]> = {};
+            for (const [c, v] of Object.entries(have.values)) values[c] = remap(v, have.periods);
+            for (const [c, v] of Object.entries(s.values)) if (!values[c]) values[c] = remap(v, s.periods);
+            have.periods = periods;
+            have.values = values;
+            if (s.cellNotes) have.cellNotes = { ...(have.cellNotes || {}), ...s.cellNotes };
+            if (s.periodNotes) have.periodNotes = { ...(have.periodNotes || {}), ...s.periodNotes };
+            have.more = have.more && s.more;
+        }
+    }
+    return out;
+}
+
+/**
+ * A large sector's groups shown as one page, like the dashboard's list: every company on the
+ * same charts and one valuation table, rows grouped by business. Each group's valuation
+ * write-up goes under the table's closed toggle, headed by the group's name.
+ */
+function mergeBuckets(o: SectorOverview): SectorOverview {
+    const notes = (o.buckets || []).map(b => b.note);
+    if (new Set(notes.map(n => !!n.valuation?.lender)).size > 1) return o;
+    const seen = new Set<string>();
+    const verdicts = notes.flatMap(n => n.verdicts).filter(v => {
+        const k = v.company.trim().toLowerCase();
+        if (seen.has(k)) return false;
+        seen.add(k);
+        return true;
+    });
+    const blocks = notes.map(n => n.valuation).filter((b): b is ValuationBlock => !!b);
+    const valuation: ValuationBlock | undefined = blocks.length ? {
+        ...blocks[0],
+        inputs: Object.assign({}, ...blocks.map(b => b.inputs)),
+        myGrowth: Object.assign({}, ...blocks.map(b => b.myGrowth)),
+    } : undefined;
+    const quarters = notes.map(n => n.chartsAsOf).filter((q): q is string => !!q);
+    const chartsAsOf = quarters.sort((a, b) => quarters.filter(x => x === b).length - quarters.filter(x => x === a).length)[0];
+    const metricsSec = notes.flatMap(n => n.sections).find(s => s.embed === 'metrics');
+    const valSecs = (o.buckets || []).map(b => ({ label: b.label, sec: b.note.sections.find(s => s.embed === 'valuation') }))
+        .filter((x): x is { label: string; sec: OverviewSection } => !!x.sec);
+    // Paragraphs every group shares (the yardstick explanation) once; the rest under their group's name.
+    const shared = (valSecs[0]?.sec.body || []).filter(p => valSecs.every(x => x.sec.body.includes(p)));
+    const body: string[] = [...shared];
+    for (const { label, sec } of valSecs) {
+        for (const p of sec.body) if (!shared.includes(p)) body.push(`**${label}.** ${p}`);
+    }
+    const sections: OverviewSection[] = [];
+    if (metricsSec) sections.push({ ...metricsSec, body: [], points: undefined, tables: undefined });
+    if (valSecs.length) sections.push({
+        heading: valSecs[0].sec.heading,
+        body,
+        points: valSecs.flatMap(({ label, sec }) => (sec.points || []).map(pt => ({ ...pt, label: `${label} — ${pt.label}` }))),
+        tables: valSecs.flatMap(({ sec }) => sec.tables || []),
+        embed: 'valuation',
+    });
+    return {
+        ...notes[0],
+        sector: o.sector,
+        title: o.title,
+        standfirst: o.standfirst,
+        lastUpdated: o.lastUpdated,
+        asOfQuarter: notes[0]?.asOfQuarter ?? o.asOfQuarter,
+        format: 'ranked',
+        verdicts,
+        metrics: mergeMetrics(notes.map(n => n.metrics || [])),
+        chartsAsOf,
+        valuation,
+        sections,
+        buckets: undefined,
+    };
 }
 
 /** Every written note, for features that look across all sectors. */

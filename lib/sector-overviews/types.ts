@@ -64,7 +64,7 @@ export const STANCE_CONFIG: Record<Stance, { label: string; blurb: string; pill:
         hex: '#0D9488',
     },
     AVOID: {
-        label: 'Avoid',
+        label: 'Weak record',
         blurb: 'The record is the record. Needs a different company, not a better quarter.',
         pill: 'bg-rose-100 text-rose-600',
         dot: 'bg-rose-400',
@@ -209,6 +209,8 @@ export interface MetricSeries {
     values: Record<string, (number | null)[]>;
     /** Company name → why a gap or odd value exists, shown on hover. */
     cellNotes?: Record<string, string>;
+    /** Company name → column label → why that one figure looks as it does, shown on hover over the cell. */
+    periodNotes?: Record<string, Record<string, string>>;
 }
 
 export type MoatGrade = 'A' | 'B' | 'C' | 'D' | '-';

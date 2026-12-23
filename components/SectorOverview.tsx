@@ -70,22 +70,50 @@ interface Row {
     ttmSales: number | null;
     /** Scatter only: draw the label under the bubble to dodge a neighbour. */
     labelBelow?: boolean;
+    /** Crowded charts: no name drawn (shown on hover). */
+    noLabel?: boolean;
 }
+
+/** Tallest a chart card gets; a longer bar list scrolls inside it. */
+const CARD_MAX = 440;
 
 function ChartCard({ title, subtitle, children, height }: {
     title: string; subtitle: string; children: React.ReactNode; height: number;
 }) {
+    const visible = Math.min(height, CARD_MAX);
     return (
         <div className="flex-1 min-w-0 bg-[#FAFBFC] border border-gray-200 rounded-lg p-3">
             <div className="text-[10px] font-semibold text-gray-600 uppercase tracking-wide">{title}</div>
             <div className="text-[10px] text-gray-400 mb-2">{subtitle}</div>
-            <div style={{ height }}>{children}</div>
+            <div style={{ height: visible, overflowY: height > visible ? 'auto' : undefined, overflowX: 'hidden' }}>
+                <div style={{ height }}>{children}</div>
+            </div>
         </div>
     );
 }
 
 const NUMBER_WORDS = ['none', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
 const capitalise = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+
+/**
+ * Puts the note's companies in the dashboard's order: groups in the order the dashboard's
+ * "By business" view shows them, and inside each group the order of the company list below
+ * (score or market cap, whichever sort is on). The charts and tables then list the same
+ * companies in the same places as the list.
+ */
+function useDashboardOrder(overview: SectorOverviewData, companies: EnrichedCompany[]): SectorOverviewData {
+    return React.useMemo(() => {
+        const pos = new Map((companies || []).map((c, i) => [c.name.trim().toLowerCase(), i]));
+        const seg = (v: SectorOverviewData['verdicts'][number]) => v.segment ?? 'Other';
+        const segs: string[] = [];
+        overview.verdicts.forEach(v => { if (!segs.includes(seg(v))) segs.push(seg(v)); });
+        const at = (v: SectorOverviewData['verdicts'][number]) => pos.get(v.company.trim().toLowerCase()) ?? 1e6 + (v.rank ?? 999);
+        const verdicts = [...overview.verdicts]
+            .sort((a, b) => segs.indexOf(seg(a)) - segs.indexOf(seg(b)) || at(a) - at(b))
+            .map((v, i) => ({ ...v, rank: i + 1 }));
+        return { ...overview, verdicts };
+    }, [overview, companies]);
+}
 
 /**
  * Supplies today's figures to the note's text ({pe:Company|38.7} and friends,
@@ -97,6 +125,7 @@ function SingleSectorOverview({ overview, companies, lookup }: {
     /** Every company on the dashboard, so a company moved to another sector keeps its live figures here. */
     lookup?: EnrichedCompany[];
 }) {
+    overview = useDashboardOrder(overview, companies);
     const resolve = React.useMemo<LiveTextResolver>(() => {
         const byName = new Map<string, EnrichedCompany>();
         (lookup || companies || []).forEach(c => byName.set(c.name.trim().toLowerCase(), c));
@@ -181,9 +210,18 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
         };
     }), [overview.verdicts, byName, labels, latestMargin]);
 
-    const marginData = rows
-        .filter(r => r.margin !== null)
-        .sort((a, b) => (b.margin! - a.margin!));
+    // A loss-maker's deep negative margin (e.g. -132%) would stretch the scale and
+    // squash every other bar into a sliver, so negative bars are drawn as a short
+    // stub; the label and hover still show the true figure.
+    const marginData = React.useMemo(() => {
+        const list = rows
+            .filter(r => r.margin !== null)
+            .sort((a, b) => (b.margin! - a.margin!));
+        const top = Math.max(10, ...list.map(r => r.margin!));
+        const floor = -top * 0.3;
+        return list.map(r => ({ ...r, shown: Math.max(r.margin!, floor) }));
+    }, [rows]);
+    const marginMin = Math.min(0, ...marginData.map(r => r.shown));
 
     // Several names sit almost on top of each other around 15% ROCE / 40x, so
     // labels are flipped below the bubble when a near neighbour already took the
@@ -192,8 +230,13 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
         const pts = rows
             .filter(r => r.verdict.stance !== 'DELISTED' && r.roce !== null && r.pe !== null && r.pe > 0)
             .sort((a, b) => a.roce! - b.roce!);
+        // A crowded chart names only its largest companies; the rest show on hover.
+        const named = pts.length > 20
+            ? new Set([...pts].sort((a, b) => (b.marketCap ?? 0) - (a.marketCap ?? 0)).slice(0, 15).map(p => p.verdict.company))
+            : null;
         const placed: Row[] = [];
         return pts.map(p => {
+            if (named && !named.has(p.verdict.company)) return { ...p, labelBelow: false, noLabel: true };
             const crowded = placed.some(q =>
                 !q.labelBelow &&
                 Math.abs(q.roce! - p.roce!) < 3.2 &&
@@ -235,7 +278,7 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
 
     const usedStances = Array.from(new Set(overview.verdicts.map(v => v.stance)));
 
-    const scatterHeight = Math.max(220, marginData.length * 24 + 30);
+    const scatterHeight = Math.min(CARD_MAX, Math.max(220, marginData.length * 24 + 30));
     const scatterCard = (
     <ChartCard
         title="Quality vs price"
@@ -299,6 +342,7 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
                         content={(props: any) => {
                             const { x, y, value, index } = props;
                             if (x === undefined || y === undefined) return null;
+                            if (scatterData[index]?.noLabel) return null;
                             const below = scatterData[index]?.labelBelow;
                             return (
                                 <text
@@ -349,7 +393,6 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
                 <div key={s} className="flex items-center gap-1.5">
                     <span className={`w-2 h-2 rounded-full ${STANCE_CONFIG[s].dot}`} />
                     <span className="text-[10px] font-semibold text-gray-600">{STANCE_CONFIG[s].label}</span>
-                    <span className="text-[10px] text-gray-400">{STANCE_CONFIG[s].blurb}</span>
                 </div>
             ))}
         </div>
@@ -365,7 +408,7 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
         >
             <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={marginData} layout="vertical" margin={{ top: 0, right: 34, left: 0, bottom: 0 }}>
-                    <XAxis type="number" hide domain={[0, 'dataMax + 8']} />
+                    <XAxis type="number" hide domain={[marginMin, 'dataMax + 8']} />
                     <YAxis
                         type="category"
                         dataKey="label"
@@ -377,17 +420,27 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
                     <Tooltip
                         cursor={{ fill: '#F3F4F6' }}
                         contentStyle={{ fontSize: 11, borderRadius: 8, border: '1px solid #E5E7EB' }}
-                        formatter={(v: any) => [`${Number(v).toFixed(1)}%`, 'EBITDA margin']}
+                        formatter={(_v: any, _n: any, item: any) => [`${Number(item?.payload?.margin).toFixed(1)}%`, 'EBITDA margin']}
                     />
-                    <Bar dataKey="margin" radius={[0, 3, 3, 0]} barSize={13} isAnimationActive={false}>
+                    <ReferenceLine x={0} stroke="#E5E7EB" />
+                    <Bar dataKey="shown" radius={[0, 3, 3, 0]} barSize={13} isAnimationActive={false}>
                         {marginData.map((r, i) => (
                             <Cell key={i} fill={STANCE_CONFIG[r.verdict.stance].hex} fillOpacity={0.85} />
                         ))}
                         <LabelList
                             dataKey="margin"
-                            position="right"
-                            formatter={(v: any) => `${Number(v).toFixed(0)}%`}
-                            style={{ fontSize: 9, fill: '#9CA3AF' }}
+                            content={(p: any) => {
+                                // Always just right of the zero line or the bar's end,
+                                // so a negative label never sits on top of the name.
+                                const x = Number(p.x), w = Number(p.width);
+                                const right = Math.max(x, x + w);
+                                return (
+                                    <text x={right + 4} y={Number(p.y) + Number(p.height) / 2} dy={3} fontSize={9}
+                                        fill={Number(p.value) < 0 ? '#DC2626' : '#9CA3AF'}>
+                                        {`${Number(p.value).toFixed(0)}%`}
+                                    </text>
+                                );
+                            }}
                         />
                     </Bar>
                 </BarChart>
@@ -406,7 +459,49 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
         </>
     );
 
-    const renderSection = (sec: typeof overview.sections[number]) => (
+    // The chart grid and the valuation table lead; the written explanation and the per-company
+    // caveats sit behind one closed toggle under them.
+    const renderFolded = (sec: typeof overview.sections[number], toggle: string) => (
+        <section key={sec.heading}>
+            <h3 className="text-xs font-semibold text-[#4A7AAF] uppercase tracking-wide mb-2">
+                {sec.heading.replace(/^\d+\.\s*/, '')}
+            </h3>
+            {renderEmbed(sec)}
+            {(sec.body.length > 0 || (sec.points?.length ?? 0) > 0) && (
+                <details className="mt-3 max-w-3xl">
+                    <summary className="cursor-pointer select-none text-[11.5px] text-[#4A7AAF] hover:underline">
+                        {toggle}
+                    </summary>
+                    <div className="mt-2 space-y-2.5">
+                        {sec.body.map((p, i) => (
+                            <p key={i} className="text-[12.5px] text-gray-600 leading-relaxed">
+                                <RichText text={p} />
+                            </p>
+                        ))}
+                    </div>
+                    {sec.points && (
+                        <ul className="mt-3 space-y-2">
+                            {sec.points.map(pt => (
+                                <li key={pt.label} className="flex gap-2.5">
+                                    <span className="mt-[7px] w-1 h-1 rounded-full bg-[#A5C4E2] flex-shrink-0" />
+                                    <p className="text-[12.5px] text-gray-600 leading-relaxed">
+                                        <span className="font-semibold text-gray-800">
+                                            {/^.*[.?!:]$/.test(pt.label) ? pt.label : `${pt.label}.`}
+                                        </span>{' '}
+                                        <RichText text={pt.text} />
+                                    </p>
+                                </li>
+                            ))}
+                        </ul>
+                    )}
+                    {sec.tables?.map((t, i) => <DataTableView key={i} table={t} />)}
+                </details>
+            )}
+        </section>
+    );
+
+    const renderSection = (sec: typeof overview.sections[number]) => sec.embed === 'valuation' ? renderFolded(sec, 'Notes behind the table')
+        : sec.embed === 'metrics' ? renderFolded(sec, 'Notes behind the charts') : (
         <section key={sec.heading}>
             <h3 className="text-xs font-semibold text-[#4A7AAF] uppercase tracking-wide mb-2">
                 {sec.heading.replace(/^\d+\.\s*/, '')}

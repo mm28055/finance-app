@@ -223,7 +223,14 @@ export function LiveValuationTable({ verdicts, byName, block, labels }: {
         v,
         lv: liveValuation(v.company, block, byName.get(v.company.trim().toLowerCase())),
     })).filter(r => r.lv);
-    const flagged = rows.filter(r => r.lv!.moved !== null && Math.abs(r.lv!.moved) > MOVE_FLAG);
+    // Same grouping as the charts and the metric grid: segment by segment, in rank order.
+    const groups: { segment: string; rows: typeof rows }[] = [];
+    rows.forEach(r => {
+        const seg = r.v.segment ?? 'Other';
+        let g = groups.find(x => x.segment === seg);
+        if (!g) { g = { segment: seg, rows: [] }; groups.push(g); }
+        g.rows.push(r);
+    });
     const lender = !!block.lender;
     // The owner's holding period: 2–5 years, 3 by default, remembered in this browser.
     const [years, setYears] = React.useState<number>(3);
@@ -260,7 +267,16 @@ export function LiveValuationTable({ verdicts, byName, block, labels }: {
                         </tr>
                     </thead>
                     <tbody>
-                        {rows.map(({ v, lv }, ri) => {
+                        {groups.map(g => (
+                            <React.Fragment key={g.segment}>
+                            {groups.length > 1 && (
+                                <tr className="border-b border-gray-100">
+                                    <td colSpan={cols.length} className="sticky left-0 bg-white pt-2.5 pb-1 px-2.5 text-[9.5px] font-semibold uppercase tracking-wide text-[#6B9FCC]">
+                                        {g.segment}
+                                    </td>
+                                </tr>
+                            )}
+                            {g.rows.map(({ v, lv }, ri) => {
                             const zebra = ri % 2 === 1 ? 'bg-[#FAFBFC]' : 'bg-white';
                             const moved = lv!.moved;
                             const big = moved !== null && Math.abs(moved) > MOVE_FLAG;
@@ -284,19 +300,19 @@ export function LiveValuationTable({ verdicts, byName, block, labels }: {
                                 </tr>
                             );
                         })}
+                            </React.Fragment>
+                        ))}
                     </tbody>
                 </table>
             </div>
-            {flagged.length > 0 && (
-                <p className="text-[11px] text-[#9A5B00] mt-1.5">
-                    Price has moved more than 15% since this note was written ({block.writtenOn}) for {flagged.map(r => labels.get(r.v.company) ?? r.v.company).join(', ')}. The written verdict may need a fresh look.
-                </p>
-            )}
-            <p className="text-[10px] text-gray-400 mt-1.5 leading-relaxed">
+            <details className="mt-1.5">
+                <summary className="cursor-pointer select-none text-[10.5px] text-gray-400 hover:text-[#4A7AAF]">How the table works</summary>
+            <p className="text-[10px] text-gray-400 mt-1 leading-relaxed">
                 {lender
                     ? <>P/E and market value are live. Price ÷ book = live market value ÷ net worth (share capital plus reserves) at the latest year end, as of {block.writtenOn}; refreshed each year. Lenders are not shown on EV/EBITDA because borrowing is their raw material, not a choice of financing.</>
                     : <>P/E and market value are live. EV/EBITDA = live market value plus net debt, ÷ operating profit over the last four quarters. Net debt and operating profit are from the latest filed results as of {block.writtenOn} and are refreshed each quarter.</>} Growth the price needs: earnings growth a year for the price to earn about 12% a year while the P/E drifts to 18x over ten years. Fair P/E: the P/E at which the price would need exactly my growth estimate. Return a year if held: profit grows at my estimate for the years chosen, and when you sell the market pays a fair price for the growth still to come (fair P/E drifting toward 18x as the fast-growth years are used up). A stock at its fair P/E earns about 12% a year over any period; a gap between today’s P/E and fair P/E closes while you hold, so a short hold gains most from a cheap price and loses most from a dear one. Dividends are left out. Green at 12% a year or more, amber 0–12%, red below zero. Price check judges the price only (cash and governance are in the text): green when my estimate is within two points of what the price needs or above it, amber up to six points short, red beyond. Loss-making companies get no P/E or check.
             </p>
+            </details>
         </div>
     );
 }
@@ -469,7 +485,7 @@ export function MetricsGrid({ series, verdicts, labels }: {
             left: r.left - w.left + r.width / 2,
             top: r.top - w.top,
             company, period, value,
-            note: s.cellNotes?.[company],
+            note: [s.periodNotes?.[company]?.[period], s.cellNotes?.[company]].filter(Boolean).join(' ') || undefined,
         });
     };
 
@@ -549,12 +565,13 @@ export function MetricsGrid({ series, verdicts, labels }: {
                                                             onMouseEnter={e => show(e, v.company, p, missing ? null : val)}
                                                             onFocus={e => show(e, v.company, p, missing ? null : val)}
                                                             onBlur={() => setHover(null)}
-                                                            className="text-center py-1 rounded-[3px] tabular-nums outline-none focus:ring-2 focus:ring-[#4A7AAF] hover:brightness-95 cursor-default"
+                                                            className="relative text-center py-1 rounded-[3px] tabular-nums outline-none focus:ring-2 focus:ring-[#4A7AAF] hover:brightness-95 cursor-default"
                                                             style={missing
                                                                 ? { backgroundImage: GAP_BG, color: '#D1D5DB' }
                                                                 : { background: c!.bg, color: c!.dark ? '#FFFFFF' : '#1F2937' }}
                                                         >
                                                             {missing ? '—' : fmtMetric(val, s.unit)}
+                                                            {s.periodNotes?.[v.company]?.[p] && <span aria-hidden className="absolute top-[3px] right-[3px] w-[5px] h-[5px] rounded-full" style={{ background: !missing && c!.dark ? '#FFFFFF' : '#4A7AAF', opacity: 0.85 }} />}
                                                         </td>
                                                     );
                                                 })}
@@ -609,6 +626,7 @@ export function MetricsGrid({ series, verdicts, labels }: {
             <p className="text-[10px] text-gray-400 mt-1 leading-relaxed">
                 <span className="text-gray-500">Source:</span> {s.source}
                 {s.note ? ` ${s.note}` : ''}
+                {(s.periodNotes && Object.keys(s.periodNotes).length > 0) || (s.cellNotes && Object.keys(s.cellNotes).length > 0) ? ' A dot in a square, or a star by a name, means there is a note: hover to read it.' : ''}
                 {gaps.none.length > 0 && ` No figures for: ${gaps.none.join(', ')}.`}
                 {gaps.count > 0 && ` ${gaps.count} further cell${gaps.count === 1 ? '' : 's'} not stated.`}
             </p>

@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getSectorCharts, businessFor } from '@/lib/sector-overviews';
 
-// GET /api/sector-notes?sector=Auto Related   → that sector's charts and valuation (all its group tabs)
+// GET /api/sector-notes?sector=Auto Related   → that sector's charts and valuation (a grouped sector comes as one page)
 // GET /api/sector-notes?company=Sona BLW ...  → the company's "what the company does" card
 //
 // The notes are part of the code, so they change only with a new release. The browser asks with
