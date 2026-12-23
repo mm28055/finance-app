@@ -23,19 +23,20 @@ const GUIDE: { title: string; items: [string, string][] }[] = [
             ['Calendar', 'New results and call dates. Claude reads call dates from the notices (Gemini as backup).'],
             ['Calls', 'New call transcripts fetched and analysed by Gemini Pro: score, highlights, guidance (which sets the name colour).'],
             ['Results', 'Numbers from Screener; Gemini Pro writes the first view (ahead, in line, behind) in the calendar.'],
+            ['What we were watching', 'For each new results call, Claude judges what was due from the transcript, tags targets management raised, cut, delayed or kept, and adds what to watch next quarter. A second Claude reading must agree (Gemini as backup); doubtful ones go to Claude’s review.'],
         ],
     },
     {
         title: 'Every morning, 7am',
         items: [
-            ['What we were watching', 'For each new results call, Gemini judges what was due from the transcript, tags targets management raised, cut, delayed or kept, and adds what to watch next quarter. A second reading must agree; doubtful ones go to Claude’s review.'],
+            ['Call analyses', 'The analyses of calls sent off the night before are saved, with what each call added to the results view.'],
         ],
     },
     {
         title: 'Sunday and Wednesday, 9am',
         items: [
             ['Claude’s review', 'Goes through everything since the last review: calls, filings, news, results. Updates the notes, the expectations and management; checks and corrects Gemini’s result views.'],
-            ['What we were watching', 'Claude settles the ones the morning reading was unsure of, weighs the settled ones in the company’s view, and adds new ones from new calls.'],
+            ['What we were watching', 'Claude settles the ones the nightly reading was unsure of, weighs the settled ones in the company’s view, and adds new ones from new calls.'],
         ],
     },
     {

@@ -75,7 +75,7 @@ For each entry, by its `subject`/`why`:
   milestones each, and 2–4 checkpoints in `checkpoints.json` from the latest call's guidance (metric and target
   where the daily job can settle them). Never invent; leave a field out when no source gives it.
 
-**Checkpoints to judge: <ids>** follow-ups: the morning job (`scripts/judge-checkpoints.ts`) reads each new results
+**Checkpoints to judge: <ids>** follow-ups: the 8pm job (`scripts/judge-checkpoints.ts`) reads each new results
 call and settles what was due, tags moved targets, tracks the new ones and adds next quarter's tests. Two readers must
 agree; where they did not, it leaves this entry with both answers. Read the passage in the transcript and settle each
 one yourself (rules in (a) below), or leave it pending with `silentOn` set to the quarter if the call truly does not say.

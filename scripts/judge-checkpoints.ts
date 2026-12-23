@@ -1,6 +1,7 @@
 /**
  * After a results call: brings "What we were watching" up to date for that company, from the call
- * transcript, the quarter's figures and the filings since. Runs in the morning job, once per call.
+ * transcript, the quarter's figures and the filings since. Runs near the end of the 8pm job, once per call;
+ * the 7am job runs it again for any call the night missed.
  *
  *   1. Settles the expectations that were due (met, partly, missed) or marks that management said nothing.
  *   2. Notes where management raised, cut, delayed or repeated a later target, and tracks the new target too.
@@ -8,8 +9,9 @@
  *      AI in the sums) and the one event or figure the call makes decisive.
  *   4. Marks which expectations are management's own commitments (the record on the card).
  *
- * Gemini Flash reads. Nothing is stored unless the words it rests on are found in the transcript or filing, and
- * Gemini Pro, shown only those passages, reaches the same answer; the rest go to the weekly review.
+ * Claude (Opus) reads. Nothing is stored unless the words it rests on are found in the transcript or filing, and
+ * a second, separate Opus reading, shown only those passages, reaches the same answer; the rest go to the weekly
+ * review. Where Claude cannot be reached (no token, or the plan's limit), Gemini Flash reads and Gemini Pro checks.
  * Calls already done are listed in lib/checkpoints/calls-judged.json, saved with the checkpoints.
  *
  *   npx tsx scripts/judge-checkpoints.ts                           (new calls of the last 45 days)
@@ -24,6 +26,7 @@ import fs from 'fs';
 import path from 'path';
 import { prisma } from '../lib/prisma';
 import { geminiLight, geminiPro } from '../lib/gemini';
+import { claudeFirst, claudeTally } from '../lib/claude-cli';
 import { businessFor } from '../lib/sector-overviews';
 import { readLocalTranscripts } from '../lib/local-transcripts';
 import { type Checkpoint, type CheckpointMetric, type RevisionKind, dueRank, formatTarget } from '../lib/checkpoints';
@@ -131,11 +134,17 @@ metric, only when the target is a whole-company figure from the filed results: "
 Plain English, short, ₹ and cr, no jargon. JSON only.`;
 }
 
-async function ask<T = Answer>(p: string, model = geminiLight): Promise<T> {
+const gemini = (model: typeof geminiLight) => ({
+    generateContent: (p: string) => model.generateContent({ contents: [{ role: 'user', parts: [{ text: p }] }], generationConfig: { temperature: 0.1, responseMimeType: 'application/json' } }),
+});
+/** Opus on the owner's Claude plan, with Gemini as backup. */
+const reader = claudeFirst(gemini(geminiLight)), checker = claudeFirst(gemini(geminiPro));
+
+async function ask<T = Answer>(p: string, model = reader): Promise<T> {
     let last: unknown;
     for (let i = 0; i < 3; i++) {
         try {
-            const res = await model.generateContent({ contents: [{ role: 'user', parts: [{ text: p }] }], generationConfig: { temperature: 0.1, responseMimeType: 'application/json' } });
+            const res = await model.generateContent(p);
             const t: string = res.response.text();
             return JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1));
         } catch (e) { last = e; await new Promise(r => setTimeout(r, 4000 * (i + 1))); }
@@ -155,7 +164,7 @@ function around(text: string, quote: string | undefined): string {
 
 interface Check { judged?: { n: number; status: string; why?: string }[]; next?: { n: number; keep: boolean; text?: string; why?: string }[] }
 
-/** Gemini Pro judges the same expectations from the passages alone; anything it sees differently is set aside. */
+/** A second reader judges the same expectations from the passages alone; anything it sees differently is set aside. */
 async function secondRead(call: Call, list: Checkpoint[], a: Answer, figures: string, filings: string): Promise<{ differs: string[] }> {
     const judged = (a.items || []).filter(i => ['met', 'partly', 'missed'].includes(i.status) && list[i.n - 1]?.status === 'pending');
     const next = a.next || [];
@@ -176,7 +185,7 @@ B. PROPOSED THINGS TO WATCH IN ${nextQuarter(call.quarter)}. Keep one only if it
 ${next.map((it, k) => `${k + 1}. ${it.text}\n   Passage: ${passage(it)}`).join('\n') || 'None.'}
 
 JSON only: {"judged": [{"n", "status", "why": at most 15 words}], "next": [{"n", "keep": true or false, "text": only if reworded, "why": at most 12 words}]}`;
-    const c = await ask<Check>(p, geminiPro);
+    const c = await ask<Check>(p, checker);
     const differs: string[] = [];
     judged.forEach((it, k) => {
         const v = c.judged?.find(x => Number(x.n) === k + 1);
@@ -404,7 +413,7 @@ async function main() {
         fs.writeFileSync(f, JSON.stringify(attention, null, 2) + '\n');
         console.log(`${unsure.length} expectations left for the review.`);
     }
-    console.log(`${n - failed} calls read, ${failed} failed (tried again next time).`);
+    console.log(`${n - failed} calls read, ${failed} failed (tried again next time). Answers by Claude: ${claudeTally.claude}; by Gemini: ${claudeTally.gemini}.`);
     await prisma.$disconnect();
 }
 

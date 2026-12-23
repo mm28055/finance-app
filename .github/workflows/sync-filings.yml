@@ -218,6 +218,33 @@ jobs:
           git pull --rebase
           git push
 
+      # "What we were watching": what was due is judged from the new call transcripts, moved targets are
+      # tagged and tracked, and next quarter's tests are added. Opus reads and checks on the owner's Claude
+      # plan, at night so it does not use up his daytime allowance (23 Dec 2026); Gemini is the backup.
+      # Once per call; a call that fails is read again by the 7am job. Never fails the job.
+      - name: Judge expectations from the new calls
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        timeout-minutes: 45
+        run: |
+          npx tsx scripts/judge-checkpoints.ts --parallel=6
+          if git diff --quiet lib/checkpoints lib/corporate-actions; then
+            echo "No expectations changed."
+            exit 0
+          fi
+          git config user.name "filings-bot"
+          git config user.email "filings-bot@users.noreply.github.com"
+          git add lib/checkpoints/checkpoints.json lib/checkpoints/calls-judged.json lib/corporate-actions/needs-attention.json
+          git commit -m "Judge expectations from the new calls"
+          git pull --rebase || { git rebase --abort; git reset --hard origin/master; exit 1; }
+          git push
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DIRECT_URL: ${{ secrets.DIRECT_URL }}
+          GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
+          GOOGLE_AI_KEYS: ${{ secrets.GOOGLE_AI_KEYS }}
+
       # A three-way read (positive / neutral / concerning) on each new AGM and special call, and one
       # line on what changed since the last results call; shown only in the Filings panel. Never fails the job.
       - name: Read AGMs and special calls

@@ -73,6 +73,7 @@ jobs:
           GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
           GOOGLE_AI_KEYS: ${{ secrets.GOOGLE_AI_KEYS }}
 
+      # A catch-up on Gemini for calls the 8pm job did not get to judge; normally there are none.
       # "What we were watching": what was due is judged from the call transcript, moved targets are
       # tagged and tracked, and next quarter's tests are added. Once per call; a call that fails, or
       # a save that is refused, is simply read again the next morning. Never fails the job.
