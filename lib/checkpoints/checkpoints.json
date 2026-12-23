@@ -44619,6 +44619,16 @@
    "text": "Ponneri at 60,000 t a year with the new furnace running (from January 2027)",
    "due": "Q4 FY27",
    "project": "nelcast-ponneri"
+  },
+  {
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "global-health-medanta-ghaziabad-m1",
+   "company": "Global Health (Medanta)",
+   "sector": "Hospitals",
+   "text": "Ghaziabad hospital open, at least its first phase (3–4 years from November 2026)",
+   "due": "Q4 FY30",
+   "project": "global-health-medanta-ghaziabad"
   }
  ]
 }

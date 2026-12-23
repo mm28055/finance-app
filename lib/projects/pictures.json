@@ -12866,15 +12866,15 @@
   },
   {
    "company": "Exide Industries",
-   "fingerprint": "4b686a2f4d9302b9",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "b6f74fbec559e1f8",
+   "checkedOn": "2026-12-23",
    "money": {
     "items": [
      {
       "name": "Bengaluru lithium cell plant, phase 1 (6 GWh)",
       "sub": "3 GWh cylindrical for two-wheelers, 3 GWh LFP prismatic for three-wheelers, telecom and storage; licensed from SVOLT, built without incentives",
       "total": 5600,
-      "right": "about ₹5,600cr (up from ₹5,200cr); ₹4,902cr equity in by 31 July, which includes ₹100cr of the ₹1,400cr approved for FY27, so about ₹1,300cr more to come this year",
+      "right": "about ₹5,600cr (up from ₹5,200cr); ₹4,902cr equity in by 31 July (including ₹100cr of the ₹1,400cr approved for FY27) and ₹5,352cr by October after ₹550cr in April–October",
       "status": "ramping",
       "projectId": "exide-industries-bengaluru-cells"
      },
@@ -12897,7 +12897,7 @@
      "when": "23 Sep 2026",
      "tone": "done",
      "text": "6 GWh phase 1 commissioned",
-     "sub": "Exchange filing, 23 Sep 2026"
+     "sub": "Exchange filing, 23 Sep 2026; the Q2 results release (4 Nov) says the focus now is stabilising lines, improving yields and completing customer qualifications"
     },
     {
      "when": "Q4 FY27",
@@ -12918,7 +12918,7 @@
     "Lead-acid batteries across several plants (no unit capacity disclosed) plus Chloride Metals recycling; lithium packs at Prantij",
     "Car and bike (SLI) battery lines run 'very healthy', with headroom still in two-wheeler batteries"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), commissioning filing 23 Sep 2026 (NSE) and sector note",
+   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), commissioning filing 23 Sep 2026 and Q2 results release 4 Nov 2026 (NSE) and sector note",
    "recheck": {
     "changes": []
    }
@@ -14369,8 +14369,8 @@
   },
   {
    "company": "Global Health (Medanta)",
-   "fingerprint": "bf8d0e937dba1641",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "b203bec11b3677c3",
+   "checkedOn": "2026-12-23",
    "lines": {
     "heading": "How full the hospitals are (Q1 FY27)",
     "items": [
@@ -14482,6 +14482,14 @@
       "right": "₹1,770cr of future Pitampura lease payments, off the balance sheet",
       "status": "planned",
       "projectId": "global-health-medanta-pitampura-varanasi"
+     },
+     {
+      "name": "Ghaziabad hospital (500 beds)",
+      "sub": "including ₹165.82cr of land bought from own cash; the rest from cash and debt; first assessed at 350 beds",
+      "total": 997,
+      "right": "₹997cr approved 3 Nov 2026",
+      "status": "planned",
+      "projectId": "global-health-medanta-ghaziabad"
      }
     ]
    },
@@ -14502,6 +14510,12 @@
      "text": "Ghaziabad land bought for ₹165.82cr for a 350-plus bed hospital; project plan being drawn up"
     },
     {
+     "when": "3 Nov 2026",
+     "tone": "done",
+     "text": "Board approved the Ghaziabad hospital at 500 beds, up from the 350-plus first assessed; 3,811 beds in use at 30 September",
+     "sub": "Board outcome (NSE)"
+    },
+    {
      "when": "Q4 FY27",
      "tone": "next",
      "milestones": [
@@ -14514,12 +14528,21 @@
      "tone": "later",
      "text": "First greenfields (South Delhi, Mumbai) could open; revenue mostly from FY30",
      "sub": "Noida took about three years to build"
+    },
+    {
+     "when": "FY30",
+     "tone": "later",
+     "milestones": [
+      "global-health-medanta-ghaziabad-m1"
+     ],
+     "sub": "Beds to be added in phases over 3–4 years"
     }
    ],
    "notes": [
-    "Six hospitals: Gurugram, Lucknow, Patna, Ranchi, Indore, Noida"
+    "Six hospitals: Gurugram, Lucknow, Patna, Ranchi, Indore, Noida",
+    "Ghaziabad (500 beds) comes on top of the roughly 3,350 beds in the five-year plan shown above"
    ],
-   "source": "Q1 FY27 call (July 2026), Q4 FY26 call (May 2026), land allotment filings 28–29 Sep 2026 (NSE) and sector note",
+   "source": "Q1 FY27 call (July 2026), Q4 FY26 call (May 2026), land allotment filings 28–29 Sep 2026 and board outcome 3 Nov 2026 (NSE) and sector note",
    "recheck": {
     "changes": []
    }

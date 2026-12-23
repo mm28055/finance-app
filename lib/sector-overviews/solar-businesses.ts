@@ -293,7 +293,7 @@ const profiles: BusinessProfile[] = [
         revenue: '₹4,548cr (FY26, consolidated)',
         products: [
             { name: 'Solar modules', text: "4.8 GW of panel lines. It sold 334 MW in Q1 FY27, against 1,050 MW in Q4 FY26 and 579 MW a year earlier. Retail sales, about 20% of monthly sales, are not in the order book." },
-            { name: 'Odisha integrated plant', text: "Phase 1: 2.4 GW of cells and 4 GW of panels (about ₹1,850cr), ALMM inspection in September 2026 and about 80% cell utilisation targeted by Q4 FY27. Phase 2: 3.6 GW more cells (₹1,600–1,700cr) by the end of FY28. Phase 3: 6 GW of ingots and wafers by FY29." },
+            { name: 'Odisha integrated plant', text: "Phase 1: 2.4 GW of cells and 4 GW of panels (about ₹1,850cr); about 1.3 GW of the panels began commercial production on 2 Nov 2026, the rest in later phases; ALMM inspection in September 2026 and about 80% cell utilisation targeted by Q4 FY27. Phase 2: 3.6 GW more cells (₹1,600–1,700cr) by the end of FY28. Phase 3: 6 GW of ingots and wafers by FY29." },
             { name: 'Encapsulant', text: "2 GW of in-house encapsulant (the film that seals cells inside a panel), to rise to 5 GW." },
             { name: 'Transformers, inverters and kits', text: "Bought transformer maker Melcon in Q1 FY27, aiming for ₹1,000–1,500cr of transformer sales in 3–4 years, plus hybrid inverters and Surya Connect home kits. Non-panel sales are 4–5% of revenue, targeted at 15% by FY28." },
         ],

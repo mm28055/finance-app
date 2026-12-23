@@ -756,12 +756,12 @@
    "sector": "Auto Related",
    "name": "Bengaluru lithium cell plant, phase 1 (6 GWh)",
    "what": "6 GWh cell plant (3 GWh cylindrical for two-wheelers, 3 GWh LFP prismatic for three-wheelers, telecom and storage), licensed from SVOLT, built without incentives; land and utilities for 12 GWh",
-   "cost": "about ₹5,600cr (up from ₹5,200cr); ₹4,902cr equity in by July, which includes ₹100cr of the ₹1,400cr approved for FY27 (about ₹1,300cr still to come)",
+   "cost": "about ₹5,600cr (up from ₹5,200cr); ₹4,902cr equity in by July, which includes ₹100cr of the ₹1,400cr approved for FY27 (about ₹1,300cr still to come); ₹5,352cr of equity in by October 2026 after ₹550cr in April–October (Q2 results release)",
    "expectedStart": "Q2 FY27",
    "adds": "first-year use only 25–30%; target 85% use at 90% yield",
    "status": "ramping",
-   "source": "Q1 FY27 call (Aug 2026) plus commissioning on 23 Sep 2026 (note)",
-   "updatedOn": "2026-10-23",
+   "source": "Q2 FY27 results release 4 Nov 2026 (NSE): commissioning of 6 GWh completed 23 Sep 2026, now stabilising lines, improving yields and completing customer qualifications; plant scalable to 12 GWh for LFP and NMC; Q1 FY27 call (Aug 2026)",
+   "updatedOn": "2026-12-23",
    "capacityAdd": "6 GWh of lithium cells (3 GWh cylindrical, 3 GWh prismatic); land and utilities for 12 GWh (new business)"
   },
   {
@@ -17315,6 +17315,19 @@
    "status": "building",
    "capacityAdd": "Ponneri from 40,000 to 60,000 t a year (+50%; about +13% on the company's ~160,000 t)",
    "source": "NSE filing 2 Nov 2026 (board noted the expansion): capacity available from January 2027"
+  },
+  {
+   "updatedOn": "2026-12-23",
+   "id": "global-health-medanta-ghaziabad",
+   "company": "Global Health (Medanta)",
+   "sector": "Hospitals",
+   "name": "Ghaziabad hospital (500 beds)",
+   "what": "500-bed multi-speciality hospital on a 10,560 sq m plot at Siddharth Vihar, Ghaziabad (first assessed at 350 beds); built in phases",
+   "cost": "₹997cr including ₹165.82cr of land; land from own cash, the rest from cash and debt",
+   "status": "planned",
+   "capacityAdd": "+500 beds (+13% on 3,811 at September 2026)",
+   "adds": "beds added over 3–4 years in phases",
+   "source": "Board approval 3 Nov 2026 (NSE outcome, Annexure A)"
   }
  ]
 }
