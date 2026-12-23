@@ -33301,7 +33301,13 @@
    "due": "Q1 FY28",
    "createdOn": "2026-09-29",
    "status": "pending",
-   "project": "sai-parenterals-saicriti"
+   "project": "sai-parenterals-saicriti",
+   "revisions": [
+    {
+     "on": "2026-11-01",
+     "text": "Now targeted for July 2027 (Q2 FY27 results release)"
+    }
+   ]
   },
   {
    "id": "orchid-pharma-7aca-m1",
@@ -44583,6 +44589,26 @@
    "createdOn": "2026-12-23",
    "status": "pending",
    "project": "runwal-enterprises-bkc-office"
+  },
+  {
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "sai-parenterals-saicriti-m2",
+   "company": "Sai Parenterals",
+   "sector": "Pharma",
+   "text": "Saicriti plant complete (new target, July 2027)",
+   "due": "Q2 FY28",
+   "project": "sai-parenterals-saicriti"
+  },
+  {
+   "createdOn": "2026-12-23",
+   "status": "pending",
+   "id": "sai-parenterals-unit3-m1",
+   "company": "Sai Parenterals",
+   "sector": "Pharma",
+   "text": "Extra Unit III output ramping up, mostly for Australia and New Zealand",
+   "due": "Q4 FY27",
+   "project": "sai-parenterals-unit3"
   }
  ]
 }

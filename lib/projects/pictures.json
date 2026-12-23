@@ -31395,11 +31395,29 @@
   },
   {
    "company": "Sai Parenterals",
-   "fingerprint": "ada9ec90426bcbac",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "0ba604e615049a14",
+   "checkedOn": "2026-12-23",
    "adds": [
     {
-     "heading": "What the Saicriti injectables plant adds (complete about April 2027)",
+     "heading": "What the Unit III expansion at Bhongir added (complete by November 2026; output ramps up from Q4 FY27)",
+     "projectId": "sai-parenterals-unit3",
+     "bars": [
+      {
+       "name": "Unit III, Bhongir",
+       "sub": "to 155 million units a month",
+       "base": 85.5,
+       "add": 69.5,
+       "baseLabel": "before 85.5 million a month",
+       "addLabel": "+69.5 million",
+       "right": "+81%"
+      }
+     ],
+     "notes": [
+      "Adds an ointment tank with automated tube filling, a capsule blending and high-speed filling suite, and new liquid oral lines, mostly for Australia and New Zealand"
+     ]
+    },
+    {
+     "heading": "What the Saicriti injectables plant adds (now targeted for July 2027; about April 2027 in the August call)",
      "projectId": "sai-parenterals-saicriti",
      "bars": [
       {
@@ -31415,7 +31433,8 @@
      "notes": [
       "Replaces the planned upgrade of its two Jeedimetla plants (105m units), which Hyderabad's new policy blocks inside the outer ring road",
       "Built to EU and US FDA standards: complex injectables, freeze-drying and general injectables; Saicriti's own ₹52cr critical-care brands will move there too",
-      "Completion only about a month later than the original upgrade plan"
+      "The August call put completion only about a month after the original upgrade plan; the Q2 results release moved it to July 2027",
+      "Jeedimetla Units I and II close once it runs"
      ]
     }
    ],
@@ -31448,6 +31467,12 @@
      "text": "Board approved moving ₹83.83cr of IPO money to Saicriti (civil work already under way there); last of the AUD 53m Adelaide funding put in"
     },
     {
+     "when": "1 Nov 2026",
+     "tone": "done",
+     "text": "Unit III expansion complete; 60% of Saicriti bought for ₹83.83cr of IPO money, with orders placed for all four process lines",
+     "sub": "Q2 FY27 results release"
+    },
+    {
      "when": "Q3 FY27",
      "tone": "next",
      "text": "Adelaide: first packing lines started and validated through December–January",
@@ -31458,7 +31483,8 @@
      "tone": "next",
      "milestones": [
       "sai-parenterals-adelaide-m1",
-      "sai-parenterals-adelaide-m2"
+      "sai-parenterals-adelaide-m2",
+      "sai-parenterals-unit3-m1"
      ],
      "sub": "Physical completion end-January 2027; validation done February; TGA licence inspection by 31 March 2027"
     },
@@ -31469,7 +31495,15 @@
       "sai-parenterals-adelaide-m3",
       "sai-parenterals-saicriti-m1"
      ],
-     "sub": "Both from about April 2027"
+     "sub": "Both from about April 2027 (August call); Adelaide operations begin January 2027 with commercial supply from around April (Q2 results release)"
+    },
+    {
+     "when": "Q2 FY28",
+     "tone": "next",
+     "milestones": [
+      "sai-parenterals-saicriti-m2"
+     ],
+     "sub": "Management changed this on 1 Nov 2026: Saicriti completion now targeted for July 2027"
     },
     {
      "when": "FY28–FY29",
@@ -31481,7 +31515,7 @@
     "Today: two small Hyderabad plants at Jeedimetla (injectables, tablets, cephalosporins); Noumed in Australia uses contract makers",
     "No utilisation % given"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), Prathyak acquisition 5 Oct 2026 (NSE) and sector note",
+   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), Prathyak acquisition 5 Oct 2026 and Q2 FY27 results release 1 Nov 2026 (NSE) and sector note",
    "recheck": {
     "changes": []
    }

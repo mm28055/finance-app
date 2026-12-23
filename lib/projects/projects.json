@@ -11780,22 +11780,28 @@
    "expectedStart": "Q1 FY28",
    "adds": "own-made supply for the EBOS contract; stock cut from 9–10 months to 5–6 and more margin kept",
    "status": "building",
-   "source": "Q1 FY27 call (Aug 2026)",
-   "updatedOn": "2026-09-29"
+   "source": "Q2 FY27 results release 1 Nov 2026 (NSE): operations begin January 2027, commercial supply from around April 2027; Q1 FY27 call (Aug 2026)",
+   "updatedOn": "2026-12-23"
   },
   {
    "id": "sai-parenterals-saicriti",
    "company": "Sai Parenterals",
    "sector": "Pharma",
    "name": "Saicriti critical-care injectables plant",
-   "what": "60% stake in a plant being built at Gummadidala, outside Hyderabad's ring road, to EU and US FDA standards; replaces the planned upgrade of its city plants, which new rules block",
+   "what": "60% stake in a plant being built at Gummadidala, outside Hyderabad's ring road, to EU and US FDA standards; replaces the planned upgrade of its city plants, which new rules block; Jeedimetla Units I and II close once it runs",
    "cost": "₹83.83cr of IPO money (needs shareholder approval)",
    "expectedStart": "Q1 FY28",
    "adds": "about 155m units of injectable capacity, 47% more than the original plan",
    "status": "building",
-   "source": "Q1 FY27 call (Aug 2026): completion about April 2027",
-   "updatedOn": "2026-09-29",
-   "capacityAdd": "About 155m injectable units a year, 47% more than the 105m of the original upgrade plan"
+   "source": "Q2 FY27 results release 1 Nov 2026 (NSE): 60% stake bought for ₹83.83cr of IPO money, foundations under way, orders placed for all four process lines, completion targeted for July 2027; Q1 FY27 call (Aug 2026) had said about April 2027",
+   "updatedOn": "2026-12-23",
+   "capacityAdd": "About 155m injectable units a year, 47% more than the 105m of the original upgrade plan",
+   "revisions": [
+    {
+     "on": "2026-11-01",
+     "text": "Completion, put at about April 2027 in the Q1 FY27 call, is now targeted for July 2027 (Q2 FY27 results release)."
+    }
+   ]
   },
   {
    "id": "orchid-pharma-7aca",
@@ -17277,6 +17283,19 @@
    "source": "Q1 FY27 call (26 Oct 2026); Q2 FY27 call (16 Nov 2026)",
    "updatedOn": "2026-12-23",
    "capacityAdd": "+0.31 msf of offices to lease"
+  },
+  {
+   "updatedOn": "2026-12-23",
+   "id": "sai-parenterals-unit3",
+   "company": "Sai Parenterals",
+   "sector": "Pharma",
+   "name": "Unit III expansion, Bhongir",
+   "what": "Ointment tank with automated tube filling, a capsule blending and high-speed filling suite, and new liquid oral lines, mostly for Australia and New Zealand",
+   "expectedStart": "Q3 FY27",
+   "status": "started",
+   "capacityAdd": "85.5 to 155 million units a month (+81%)",
+   "adds": "output ramps up from Q4 FY27",
+   "source": "Q2 FY27 results release 1 Nov 2026 (NSE): expansion complete"
   }
  ]
 }
