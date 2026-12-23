@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:00:05.810Z",
+ "updated": "2026-12-23T03:27:26.835Z",
  "reports": [
   {
    "company": "Aartech Solonics",
@@ -2064,6 +2064,23 @@
    "researchedOn": "2026-09-27"
   },
   {
+   "company": "Emami",
+   "sector": "Consumer Durables",
+   "year": "FY26",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/7d60205d-e7f9-4408-86e5-e30e3967b68a.pdf",
+   "auditor": "The auditor gave a clean, unqualified opinion. Key audit matters highlighted included the recoverability of ₹618 crore in MAT credit, revenue recognition, and the potential impairment of investments in subsidiaries and associates.",
+   "relatedParties": "Family directors were each paid between ₹2.4 crore and ₹4.6 crore during the year. The company also spent ₹11.8 crore on advertising with Nayee Deesha Communications, a family-linked entity. The analyst noted these amounts are modest relative to the company's size.",
+   "contingent": "Contingent liabilities were small at about ₹5 crore. Capital commitments stood at ₹60 crore at March 2026, which included a ₹57 crore commitment to an alternative investment fund. Corporate guarantees provided for subsidiaries rose from ₹88 crore to ₹202 crore.",
+   "outlook": "Management stated that while the product mix relies on summer and winter seasonality, non-seasonal products now account for a larger share of the business. Navratna maintained its leadership position in the cool oil category. The report showed growth spending is focused on acquisitions, such as stakes in Axiom and IncNut, funded from cash rather than plant expansions.",
+   "other": "The directors' report showed that new businesses lost money during the year. Brillare lost ₹39 crore on ₹80 crore in revenue, Helios (The Man Company) lost ₹30 crore on ₹161 crore, Fur Ball Story lost ₹10 crore, and Tru Native lost ₹4.5 crore. The company operates five captive plants in India and one in Bangladesh, with a total annual capacity of 1,30,698 tonnes.",
+   "flags": [
+    "New direct-to-consumer businesses, including Brillare and The Man Company, reported financial losses for the year.",
+    "Corporate guarantees for subsidiaries more than doubled to ₹202 crore.",
+    "The auditor highlighted the recoverability of a large ₹618 crore MAT credit and potential impairment of subsidiary investments as key audit matters."
+   ],
+   "researchedOn": "2026-12-23"
+  },
+  {
    "company": "Emcure Pharma",
    "sector": "Pharma",
    "year": "FY26",
@@ -2572,6 +2589,23 @@
    "researchedOn": "2026-09-27"
   },
   {
+   "company": "Garden Reach Shipbuilders",
+   "sector": "Defence",
+   "year": "FY26",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/c7976186-75fd-4281-9279-fcc63ecea1b0.pdf",
+   "auditor": "The auditor highlighted an emphasis of matter regarding a change in estimates for three vessel projects. This single accounting revision increased reported revenue by ₹520 crore, cost-to-complete by ₹457 crore, and net profit by ₹62.6 crore.",
+   "relatedParties": "Related-party dealings were limited strictly to the government and key management personnel. There were no promoter-group conflicts, as the President of India is the company's promoter.",
+   "contingent": "The company provided bank guarantees of ₹6,321 crore against customer advances. Other contingent liabilities are small, including claims not acknowledged as debt at ₹93 crore, income tax at ₹17.9 crore, customs at ₹8.7 crore, and GST at ₹8.4 crore. It also faced liquidated damages for a delayed naval gun delivery.",
+   "other": "The company is exempt from segment reporting as a defence producer, but shipbuilding contributed ₹5,773 crore to the ₹7,002 crore operating revenue. Export contracts generated ₹271 crore, primarily from German cargo ships and a Bangladesh dredger. Year-end inventory of project materials stood at ₹3,402 crore. There are no pledged shares.",
+   "flags": [
+    "The auditor raised an emphasis of matter because an accounting estimate revision artificially boosted net profit by ₹62.6 crore.",
+    "The corporate governance report stated that the company failed to reconstitute its audit committee during the financial year.",
+    "The auditor's key audit matters and notes highlighted risks on fixed-price contracts, with one delayed delivery already incurring liquidated damages.",
+    "The company has a massive ₹6,321 crore in bank guarantees given against customer advances."
+   ],
+   "researchedOn": "2026-12-23"
+  },
+  {
    "company": "GE Power",
    "sector": "Electrical Equipment",
    "year": "FY26",
@@ -2779,6 +2813,23 @@
     "The Chairman and Managing Director's pay was ₹28.4 cr, which takes up roughly 5% of the company's total net profit."
    ],
    "researchedOn": "2026-09-27"
+  },
+  {
+   "company": "Great Eastern Shipping",
+   "sector": "Logistics",
+   "year": "FY26",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/596cc389-0bd6-4dc7-8f37-a540b06aa948.pdf",
+   "auditor": "The auditor issued a clean opinion with no key audit matters. There was one modification: the company's payroll accounting system lacked a database-level audit trail from April to September 2025 before being replaced.",
+   "relatedParties": "Related-party dealings are minor. They include ₹0.01 crore in professional fees paid to IRClass Systems and store purchases from SHM Shipcare. The Sheth family runs the company, with Bharat K. Sheth as CMD, and Ravi K. Sheth and Rahul R. Sheth involved in the offshore subsidiary, GIL.",
+   "contingent": "Contingent liabilities are small relative to the company's size. They include ₹136 crore for service tax related to high-seas drilling and reverse charges on rig bareboat charters, ₹89 crore for sales tax, ₹64 crore for income tax, ₹24 crore for customs, and a ₹26 crore disputed dividend-and-interest claim.",
+   "other": "In FY26, shipping contributed ₹4,832 crore to revenue and ₹2,463 crore to net profit, while offshore brought in ₹1,522 crore revenue and ₹479 crore profit. The offshore subsidiary, GIL, achieved a ₹439 crore net profit. About 57% of revenue (₹3,080 crore) came from international customers. Two major customers provided ₹597 crore and ₹742 crore, making up roughly a quarter of total revenue. FY26 gross capex was ₹2,372 crore, with the company receiving six ships and selling four.",
+   "flags": [
+    "The auditor noted the payroll accounting system lacked a database-level audit trail from April to September 2025.",
+    "Two major customers accounted for about a quarter of the total revenue in FY26.",
+    "The company faces contingent liabilities of ₹136 crore for service tax, ₹89 crore for sales tax, and ₹64 crore for income tax.",
+    "Rupee movements can impact reported profits due to the company's dollar cash and swap holdings."
+   ],
+   "researchedOn": "2026-12-23"
   },
   {
    "company": "Greaves Cotton",
@@ -6818,6 +6869,23 @@
     "Management noted that massive Chinese capacity expansions are threatening to eliminate the cost advantage of the company's natural soda ash."
    ],
    "researchedOn": "2026-09-27"
+  },
+  {
+   "company": "Tata Elxsi",
+   "sector": "Software",
+   "year": "FY26",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/e9e33d3a-e315-45f6-9e6b-3ef91fb6ddee.pdf",
+   "auditor": "The auditor's report is unqualified. The only key audit matter noted was the recognition of revenue on fixed-price contracts using the percentage of completion method, which the auditor stated is normal for the industry.",
+   "relatedParties": "The company sold ₹845.85 crore of services to Jaguar Land Rover, a Tata Motors subsidiary and promoter group company. This made up about 22.5% of total FY26 revenue. Shareholders are being asked to approve up to ₹1,200 crore in transactions with them for FY27.",
+   "contingent": "Contingent liabilities were very small as of March 2026. Claims stood at just ₹0.67 crore and disputed income tax was ₹7.01 crore. Capital commitments were also minimal at ₹2.4 crore.",
+   "outlook": "The management discussion does not provide forward-looking financial guidance, but notes that spending is focused on labs and platforms. This includes an RDK entertainment test lab, a cloud hardware-in-loop centre, and dedicated centres for clients like Bayer and Terumo.",
+   "other": "The annual report shows the company has no subsidiary, associate, or joint venture. The main Software Development & Services segment generated ₹3,648.7 crore in revenue and a segment result of ₹1,149 crore, down from ₹1,278 crore in FY25. Over 90% of this revenue comes from existing clients. At March 2026, cash and bank deposits totalled roughly ₹1,669 crore. The company declared a dividend of ₹75 per share, totalling about ₹467 crore.",
+   "flags": [
+    "Revenue is highly concentrated, with just two customers accounting for ₹1,381 crore, or 36.8% of total FY26 sales.",
+    "A single related party, Jaguar Land Rover, provided about 22.5% of the company's annual revenue.",
+    "The company plans to sell up to ₹1,200 crore to Jaguar Land Rover next year, despite the client making a massive ₹3,042 crore consolidated loss in FY26 and cutting jobs."
+   ],
+   "researchedOn": "2026-12-23"
   },
   {
    "company": "Tata Technologies",

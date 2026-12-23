@@ -49499,6 +49499,130 @@
    "source": "Q2 FY27 call (11 Nov 2026) and presentation; Q1 FY27 call (4 Aug 2026); FY26 annual report; BSE filings of 18 and 21 Dec 2026; CARE (June 2026)",
    "fingerprint": "76a8a4898623acc7",
    "checkedOn": "2026-12-23"
+  },
+  {
+   "company": "Garden Reach Shipbuilders",
+   "adds": [
+    {
+     "heading": "What the two leased Kolkata Port sites and in-yard works add (December 2026)",
+     "projectId": "garden-reach-shipbuilders-timber-pond",
+     "bars": [
+      {
+       "name": "Ships it can build at once",
+       "base": 28,
+       "add": 4,
+       "baseLabel": "28 today",
+       "addLabel": "+4",
+       "right": "32, about +14%",
+       "sub": "dry docks, berths, launch pads and jetties"
+      }
+     ],
+     "notes": [
+      "Timber Pond (130 m dry dock, 120 m slipway) about ₹100cr; Howrah (tugs, ferries, small craft) about ₹70cr. The Q1 FY27 call had given about ₹200cr for both, within 18 months",
+      "16 dry docks, slipways, berths and launch pads: the most of any Indian yard, by GRSE's account. Partner yards build some ships so no order is lost for want of capacity",
+      "Counts dry docks, berths, launch pads and jetties; ships up to about 10,000 t and 200 m"
+     ]
+    },
+    {
+     "heading": "With both greenfield yards (Raichak and West Coast, about 3.5–4 years)",
+     "projectId": "garden-reach-shipbuilders-raichak",
+     "bars": [
+      {
+       "name": "Ships it can build at once",
+       "base": 32,
+       "add": 11,
+       "baseLabel": "32 from Dec 2026",
+       "addLabel": "+11",
+       "right": "43, about +34%",
+       "sub": "with the Raichak and West Coast yards"
+      }
+     ],
+     "caveat": "The 43-platform figure is from the Q1 FY27 call (Aug 2026); the Q2 FY27 call did not repeat it",
+     "notes": [
+      "The 11 extra platforms would include Aframax- and VLGC-size ships, up to about 60,000 DWT at Raichak"
+     ]
+    }
+   ],
+   "money": {
+    "heading": "About ₹3,070cr announced, plus a West Coast yard with no cost yet. Funding not explained; CARE (Jun 2026) assumed only ₹500–600cr over two years from internal cash",
+    "items": [
+     {
+      "name": "Timber Pond yard",
+      "sub": "leased from Kolkata Port; 130 m dry dock and 120 m slipway",
+      "total": 100,
+      "right": "about ₹100cr",
+      "status": "building",
+      "projectId": "garden-reach-shipbuilders-timber-pond"
+     },
+     {
+      "name": "Howrah yard",
+      "sub": "leased; tugs, ferries and small craft",
+      "total": 70,
+      "right": "about ₹70cr",
+      "status": "building",
+      "projectId": "garden-reach-shipbuilders-howrah"
+     },
+     {
+      "name": "Raichak greenfield yard",
+      "sub": "200 m dry dock, commercial ships of about 60,000 DWT; was about ₹2,200cr on the Q1 FY27 call",
+      "total": 2900,
+      "right": "about ₹2,900cr",
+      "status": "planned",
+      "projectId": "garden-reach-shipbuilders-raichak"
+     },
+     {
+      "name": "West Coast yard",
+      "sub": "shipbuilding, green ship recycling and repair, with a partner; was about ₹2,000cr with DPR complete on the Q1 FY27 call",
+      "right": "cost not given",
+      "status": "planned",
+      "projectId": "garden-reach-shipbuilders-west-coast"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "Jun 2026",
+     "tone": "done",
+     "text": "Navratna status (19 June), giving more freedom to invest"
+    },
+    {
+     "when": "Q3 FY27",
+     "tone": "next",
+     "milestones": [
+      "garden-reach-shipbuilders-timber-pond-m1"
+     ],
+     "text": "Last P-17A frigate due this quarter"
+    },
+    {
+     "when": "Q4 FY27",
+     "tone": "next",
+     "milestones": [
+      "garden-reach-shipbuilders-howrah-m1",
+      "garden-reach-shipbuilders-west-coast-m1"
+     ]
+    },
+    {
+     "when": "Q4 FY28",
+     "tone": "later",
+     "milestones": [
+      "garden-reach-shipbuilders-raichak-m1"
+     ],
+     "sub": "Q1 FY27 call: Raichak building from 2027"
+    },
+    {
+     "when": "FY30–FY31",
+     "tone": "later",
+     "text": "Raichak and West Coast yards complete, about 3.5–4 years from Nov 2026 (Q2 FY27 call)",
+     "sub": "Q1 FY27 call had said 3–5 years for Raichak and about 3 years for the Gujarat yard"
+    }
+   ],
+   "notes": [
+    "Both big yards are board-approved and outside the government's shipbuilding clusters; management links them to the ₹69,000cr Shipbuilding Revitalisation Plan (financial assistance and interest support)",
+    "Utilisation is not disclosed: 13 projects with 50 platforms in hand at Nov 2026, about 13–15 of them very small craft"
+   ],
+   "source": "Q2 FY27 call (Nov 2026), Q1 FY27 call (Aug 2026), CARE rating (Jun 2026)",
+   "fingerprint": "c40420e8e23de6b6",
+   "checkedOn": "2026-12-23"
   }
  ]
 }
