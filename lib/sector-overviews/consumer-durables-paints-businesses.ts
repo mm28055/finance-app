@@ -114,7 +114,7 @@ const profiles: BusinessProfile[] = [
         ],
         position: "**Leader in car and powder coatings and third in house paints** in India, where its brand ranks second on top-of-mind awareness.",
         money: "**₹2,288cr of net cash** on Screener; the company counts more than ₹2,500cr of cash and liquid investments against ₹303cr of borrowings, mostly leases. Rated CRISIL AAA/Stable (August 2026). The ₹601cr expansion plus ₹150–200cr a year of normal spending (about ₹400–450cr a year for two to two-and-a-half years) comes from its own cash; FY26 free cash was ₹681cr and the dividend ₹2.50 a share, about half of profit. It guarantees the Bangladesh subsidiary's bank loan. Promoters (Kansai Paint, Japan) hold **75.0%**, unchanged over three years, with no pledges.",
-        watch: ["House-paint volume against the leader's.", "Margin holding 13–14% as dearer stock flows through in Q2.", "Any plan for the cash pile beyond the ₹601cr expansion."],
+        watch: ["House-paint volume against the leader's.", "The margin recovering towards 13–14% (it fell to 9.7% in Q2 FY27 as dearer stock flowed through).", "Any plan for the cash pile beyond the ₹601cr expansion."],
         charts: consumerDurablesCharts['Kansai Nerolac'],
     },
     {
