@@ -377,6 +377,7 @@ async function main() {
     };
     const queue = [...todo];
     const save = () => {
+        if (!todo.length) return;
         if (dry) { fs.writeFileSync(dry, JSON.stringify(answers, null, 1)); fs.writeFileSync(dry + '.log', logs.join('\n')); return; }
         store.updated = today;
         fs.writeFileSync(FILE, JSON.stringify(store, null, 1) + '\n');
