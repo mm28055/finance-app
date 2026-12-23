@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-23",
  "projects": [
   {
    "id": "azad-engineering-dedicated-plants-ramp",
@@ -9955,14 +9955,14 @@
    "company": "Godavari Power",
    "sector": "Iron and Steel",
    "name": "Ari Dongri ore beneficiation plant",
-   "what": "A 5.4-million-tonne iron-ore upgrading plant at the Ari Dongri mine, whose permit rose from 2.35 to 6 million tonnes",
+   "what": "An iron-ore crushing and upgrading (beneficiation) plant at the Ari Dongri mine, raised from 0.72 to 6 million tonnes a year to match the mine permit (raised from 2.35 to 6 Mt); the Q1 FY27 call called it a 5.4 Mt addition",
    "cost": "about ₹325cr (₹218cr spent by June 2026)",
    "expectedStart": "Q3 FY27",
    "adds": "own ore for the pellet plants; market ore buying to fall to zero in FY28",
-   "status": "building",
-   "source": "Q1 FY27 call (Aug 2026); mine output held back until tree-cutting approval for waste-dump land",
-   "updatedOn": "2026-09-29",
-   "capacityAdd": "Ore upgrading raised tenfold to 6 Mt a year, matching the 6 Mt Ari Dongri mine permit"
+   "status": "started",
+   "source": "Consent-to-operate filing, 22 Dec 2026 (NSE): plant completed, consent received 21 Dec 2026, trial production starting, full 6 Mt by March 2027 and full cost benefit from mid-FY28; Q1 FY27 call (Aug 2026) for cost and spend",
+   "updatedOn": "2026-12-23",
+   "capacityAdd": "Ore crushing and upgrading from 0.72 to 6 Mt a year (about eightfold), matching the 6 Mt Ari Dongri mine permit"
   },
   {
    "id": "godavari-power-solar",
@@ -17123,6 +17123,20 @@
    "status": "planned",
    "source": "Q2 FY27 call (Nov 2026): land lease could take a few months; RHP (Oct 2026)",
    "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "shyam-metalics-erw-pipes-crm",
+   "company": "Shyam Metalics",
+   "sector": "Iron and Steel",
+   "name": "ERW pipe plants and Nellore cold-rolling mill",
+   "what": "1.2 million t a year of welded (ERW) steel pipe, 0.6 million t brownfield at Durgapur and 0.6 million t at Nellore, plus a 0.7 million t cold-rolling mill complex at Nellore, using its own hot-rolled coil",
+   "cost": "₹1,800cr for both",
+   "expectedStart": "Q4 FY30",
+   "adds": "a move into pipes and tubes for construction, water, oil and gas and energy, and cold-rolled steel for southern India",
+   "status": "planned",
+   "source": "Press release, 21 Dec 2026 (NSE): cold-rolling mill to be commissioned by FY30; no date, funding or revenue target given for the pipe plants",
+   "updatedOn": "2026-12-23",
+   "capacityAdd": "+1.2 million t of ERW pipe and +0.7 million t of cold rolling a year"
   }
  ]
 }

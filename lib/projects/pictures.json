@@ -14674,8 +14674,8 @@
   },
   {
    "company": "Godavari Power",
-   "fingerprint": "f82ed092e5fddc9c",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "3b233155a43d3d65",
+   "checkedOn": "2026-12-23",
    "lines": {
     "heading": "How full each line is (Q1 FY27)",
     "items": [
@@ -14719,23 +14719,24 @@
      ]
     },
     {
-     "heading": "What the Ari Dongri beneficiation plant adds (due Q3 FY27)",
+     "heading": "What the Ari Dongri beneficiation plant adds (cleared to run 21 Dec 2026; full 6 Mt by March 2027)",
      "projectId": "godavari-power-beneficiation",
      "bars": [
       {
-       "name": "Ore upgrading at Ari Dongri",
+       "name": "Ore crushing and upgrading at Ari Dongri",
        "sub": "to 6 Mt a year, matching the mine permit (raised from 2.35 Mt)",
-       "base": 0.6,
-       "add": 5.4,
-       "baseLabel": "today 0.6 Mt",
-       "addLabel": "+5.4 Mt",
-       "right": "tenfold"
+       "base": 0.72,
+       "add": 5.28,
+       "baseLabel": "before 0.72 Mt",
+       "addLabel": "+5.28 Mt",
+       "right": "about eightfold"
       }
      ],
      "notes": [
-      "Own ore for the pellet plants: market ore buying about 25–30% in Q3, below 10% from Q4 and zero in FY28"
+      "Own ore for the pellet plants: market ore buying about 25–30% in Q3, below 10% from Q4 and zero in FY28; full cost benefit from mid-FY28 (Dec 2026 filing)",
+      "The Q1 FY27 call called it a 5.4 Mt addition from 0.6 Mt; the Dec 2026 filing puts the old consent at 0.72 Mt"
      ],
-     "caveat": "Mine output is held back until tree-cutting approval for the waste-dump land"
+     "caveat": "Mine output was held back until tree-cutting approval for the waste-dump land (granted 18 Nov 2026)"
     }
    ],
    "money": {
@@ -14761,11 +14762,11 @@
      },
      {
       "name": "Ari Dongri beneficiation plant",
-      "sub": "5.4 Mt iron-ore upgrading",
+      "sub": "0.72 to 6 Mt iron-ore crushing and upgrading; trials from December 2026",
       "total": 325,
       "spent": 218,
       "right": "₹218cr of about ₹325cr spent by June 2026",
-      "status": "building",
+      "status": "started",
       "projectId": "godavari-power-beneficiation"
      },
      {
@@ -14799,7 +14800,7 @@
       "godavari-power-beneficiation-m1",
       "godavari-power-crm-m2"
      ],
-     "sub": "Mine ramp-up from October"
+     "sub": "Beneficiation plant completed and cleared to run on 21 Dec 2026; trial production started, full 6 Mt by March 2027. Mine ramp-up was planned from October"
     },
     {
      "when": "Q1 FY28",
@@ -14829,7 +14830,7 @@
     "Today: pellets 4.7 Mt a year (three plants); Ari Dongri mine permit 6 Mt and Boria Tibbu 0.7 Mt; sponge iron cleared to 0.65 Mt and HB wire to 0.115 Mt; 190 MW captive solar and 49 MW waste-heat power",
     "Capex left of about ₹2,000cr: about ₹1,000cr on the cold-rolling mill and ₹700–800cr on the battery factory, plus the beneficiation plant and solar"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), environmental clearance filing 6 Oct 2026 (NSE) and sector note"
+   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), environmental clearance filing 6 Oct 2026 (NSE) consent-to-operate filing 22 Dec 2026 (NSE) and sector note"
   },
   {
    "company": "Godrej Agrovet",
@@ -33979,8 +33980,8 @@
   },
   {
    "company": "Shyam Metalics",
-   "fingerprint": "b6ff01e6e3305528",
-   "checkedOn": "2026-12-09",
+   "fingerprint": "93236c54f7b9ec82",
+   "checkedOn": "2026-12-23",
    "adds": [
     {
      "heading": "What the colour-coating line added (commissioned April 2026)",
@@ -34065,6 +34066,14 @@
       "right": "₹183.6cr (51% of ₹360cr)",
       "status": "planned",
       "projectId": "shyam-metalics-phutamura-coal"
+     },
+     {
+      "name": "ERW pipes (Durgapur, Nellore) and Nellore cold-rolling mill",
+      "sub": "1.2 million t a year of welded pipe (0.6 million t each site) and a 0.7 million t cold-rolling mill, using its own hot-rolled coil; announced 21 Dec 2026, not in the Q2 call's capex total; no pipe-plant date or funding given",
+      "total": 1800,
+      "right": "₹1,800cr, just announced",
+      "status": "planned",
+      "projectId": "shyam-metalics-erw-pipes-crm"
      }
     ]
    },
@@ -34095,6 +34104,11 @@
      "text": "Won the Phutamura coal block (13 Oct); board approved buying 51% of Alom Solar and ₹360cr of initial capex (31 Oct)"
     },
     {
+     "when": "Dec 2026",
+     "tone": "done",
+     "text": "Announced ₹1,800cr for 1.2 million t of ERW pipe and a 0.7 million t cold-rolling mill (21 Dec)"
+    },
+    {
      "when": "Q2 FY28",
      "tone": "later",
      "milestones": [
@@ -34113,6 +34127,14 @@
      "sub": "Q1 FY27 call: all projects on track, most commissioning in FY28–FY29. That call also spoke of the SBQ mill at Ramsarup being commissioned \"by end of next year\". Q2 FY27 call: the 1.6 million t HR mill at Jamuria by 2028; stainless and SBQ by March 2029"
     },
     {
+     "when": "FY30",
+     "tone": "later",
+     "milestones": [
+      "shyam-metalics-erw-pipes-crm-m1"
+     ],
+     "sub": "Press release, 21 Dec 2026"
+    },
+    {
      "when": "FY31",
      "tone": "later",
      "text": "Coal block to add about ₹400cr of EBITDA a year; Vision 2031 revenue about ₹42,500cr"
@@ -34124,7 +34146,7 @@
     "Stainless cost: the May 2026 call gave ₹1,800cr for the Sambalpur expansion (0.5 to 0.6 million t) and downstream lines, to commission by March 2029; the June 2026 investor presentation lists all stainless projects at ₹2,940cr, of which the new downstream lines, with nothing yet spent, are part",
     "Not a project yet: a non-binding MoU with Maharashtra for a 9 million t, ₹50,000cr greenfield steel plant at Chandrapur (filing 2 Oct 2026)"
    ],
-   "source": "Q2 FY27 call (2 Nov 2026), Q2 FY27 results press release and board outcome (31 Oct 2026), Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026), June 2026 investor presentation, filings 7 Sep, 2 Oct and 13 Oct 2026 (NSE), and sector note"
+   "source": "Q2 FY27 call (2 Nov 2026), Q2 FY27 results press release and board outcome (31 Oct 2026), Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026), June 2026 investor presentation, filings 7 Sep, 2 Oct and 13 Oct 2026 and press release 21 Dec 2026 (NSE), and sector note"
   },
   {
    "company": "Sigachi Industries",
