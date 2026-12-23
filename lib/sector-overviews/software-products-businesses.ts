@@ -182,7 +182,7 @@ const profiles: BusinessProfile[] = [
         competitors: [{ name: 'Temenos, Finastra, FIS', note: 'Larger global transaction-banking vendors competing for the same bank technology budgets.' }, { name: 'Global data-centre design and engineering firms', note: 'Compete for hyperscaler programme-management work as Aurionpro builds out this newer business.' }],
         position: "**One of India's larger independent transaction-banking software vendors**, and, through its transit unit, a supplier of fare-collection and screen-door systems to some of India's largest metro projects.",
         money: "Screener shows borrowings of ₹61cr against unencumbered cash of about ₹146cr (CRISIL); free cash flow was −₹114cr in FY26 as working capital absorbed cash. CRISIL upgraded the rating to A/Stable in April 2026. Promoters hold **26.86%**, down 4.3 points in three years; no pledge, but the secretarial audit flagged a late AGM filing and contra-trades by a designated employee, whose profits were disgorged.",
-        watch: ["The ₹350cr data-centre mandate showing up in Q2–Q3 revenue.", "Operating cash flow turning positive in H2.", "The margin back above 19%."],
+        watch: ["The ₹350cr data-centre mandate showing up in Q2–Q3 revenue.", "Operating cash flow turning positive in H2.", "The margin back above 19% (17.1% in Q2 FY27, no better than Q1)."],
         charts: softwareCharts['Aurionpro Solutions'],
     },
     {
@@ -278,7 +278,7 @@ const profiles: BusinessProfile[] = [
         competitors: [{ name: 'Temenos, FIS, Oracle', note: 'Global lending and core-banking vendors competing for the same bank mandates.' }, { name: 'The rival that won Bajaj Finance', note: 'A competitor Bajaj Finance itself had invested in, illustrating that switching does happen at the largest accounts.' }],
         position: "**One of the longest-established Indian lending-software vendors**, serving 200+ institutions, with relationships at some banks running 20–30 years.",
         money: "Cash and investments were **₹978cr** at June 2026, against a market value of {mcap:Nucleus Software|₹1,720cr}, and Nucleus has no debt. It paid out 28% of FY26 profit as dividends. An employee trust is buying back up to 1,14,187 shares from the market for staff stock. Promoters hold **73.59%**, broadly stable; forward currency cover is only $2M against roughly 42% of revenue earned overseas.",
-        watch: ["Sequential revenue growth from Q2.", "The operating margin back above 15%.", "Days sales outstanding falling back towards 45 from 63."],
+        watch: ["Sequential revenue growth from Q2.", "The operating margin back above 15% (3.6% in Q1, 7.0% in Q2 FY27).", "Days sales outstanding falling back towards 45 from 63."],
         charts: softwareCharts['Nucleus Software'],
     },
     {
