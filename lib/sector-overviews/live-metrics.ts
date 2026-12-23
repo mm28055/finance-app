@@ -212,6 +212,7 @@ const avg = (b: Built, row: string, p: string) => {
 const QUARTERLY: Record<string, Calc> = {
     opm: (b, p) => { const s = qv(b, 'sales', p), o = qv(b, 'op', p); return s === undefined || o === undefined || s <= 0 ? null : round((o / s) * 100); },
     growth: (b, p) => { const now = qv(b, 'sales', p), then = qv(b, 'sales', prevQuarter(p, 4)); return now === undefined || then === undefined || then <= 0 ? null : round((now / then - 1) * 100); },
+    opGrowth: (b, p) => { const now = qv(b, 'op', p), then = qv(b, 'op', prevQuarter(p, 4)); return now === undefined || then === undefined || then <= 0 ? null : round((now / then - 1) * 100); },
     gnpa: (b, p) => { const v = qv(b, 'gnpa', p); return v === undefined ? null : round(v, 2); },
     nnpa: (b, p) => { const v = qv(b, 'nnpa', p); return v === undefined ? null : round(v, 2); },
 };
@@ -229,6 +230,7 @@ const YEARLY: Record<string, Calc> = {
         return op === undefined || nd === undefined || op <= 0 ? null : round(nd / op, 1);
     },
     roe: (b, p) => ratio(yv(b, 'np', p), avg(b, 'equity', p)) ?? yv(b, 'roe', p) ?? null,
+    npm: (b, p) => ratio(yv(b, 'np', p), yv(b, 'sales', p), 100, 1),
     roa: (b, p) => ratio(yv(b, 'np', p), avg(b, 'assets', p), 100, 2),
     // Lending margin needs interest paid: an insurer in a lenders' note pays none, and its premiums are not a margin.
     margin: (b, p) => { const s = yv(b, 'sales', p), i = yv(b, 'interest', p); return s === undefined || i === undefined || i <= 0 ? null : ratio(s - i, avg(b, 'assets', p), 100, 1); },
@@ -239,7 +241,19 @@ YEARLY.turn = YEARLY.turnover;
 const YEARLY_ALT: Record<string, Calc> = {
     opm: (b, p) => { const s = yv(b, 'sales', p), o = yv(b, 'op', p); return s === undefined || o === undefined || s <= 0 ? null : round((o / s) * 100); },
     growth: (b, p) => { const now = yv(b, 'sales', p), then = yv(b, 'sales', prevY(p)); return now === undefined || then === undefined || then <= 0 ? null : round((now / then - 1) * 100); },
+    opGrowth: (b, p) => { const now = yv(b, 'op', p), then = yv(b, 'op', prevY(p)); return now === undefined || then === undefined || then <= 0 ? null : round((now / then - 1) * 100); },
 };
+
+/**
+ * Measures every non-lender sector gets from the filed figures, whether or not its note has them.
+ * Each note's grids are built the same way, so a sector made of several groups has them for every company.
+ */
+const EXTRAS: MetricSeries[] = [
+    { key: 'opGrowth', label: 'Operating profit growth, year on year', unit: '%', periods: ['Q1'], scale: 'diverging', source: '', values: {} },
+    { key: 'npm', label: 'Net profit margin by year', unit: '%', periods: ['FY'], scale: 'sequential', source: '', values: {} },
+    { key: 'roe', label: 'Return on equity by year', unit: '%', periods: ['FY'], scale: 'sequential', source: '', values: {} },
+    { key: 'turnover', label: 'Sales per ₹1 of fixed assets', unit: 'x', periods: ['FY'], scale: 'sequential', source: '', values: {} },
+];
 const yearlyLabel = (label: string) => label.replace(/\s+by quarter$/i, ' by year').replace(/,\s*year on year$/i, ' by year');
 
 /** "5 yrs": all five years' totals divided, for the cash measures. */
@@ -300,11 +314,22 @@ export function liveSeries(note: SectorOverview, store: LiveStore): { metrics: M
     const basis = views.standalone === 0 ? 'consolidated' : views.consolidated === 0 ? 'standalone' : 'consolidated where the company files group accounts, otherwise standalone';
     const refreshed = `Updated automatically after each company's results (last read ${fmtDay(dates[0])}${dates.at(-1) !== dates[0] ? ` to ${fmtDay(dates.at(-1)!)}` : ''}).`;
 
-    const metrics = series.map((s): MetricSeries => {
+    // The extra measures go in after revenue growth (operating profit growth) or at the end.
+    const defs = [...series];
+    if (!lender) {
+        for (const e of EXTRAS) {
+            if (defs.some(s => s.key === e.key || (e.key === 'turnover' && s.key === 'turn'))) continue;
+            const at = e.key === 'opGrowth' ? defs.findIndex(s => s.key === 'growth') + 1 : 0;
+            if (at > 0) defs.splice(at, 0, e); else defs.push(e);
+        }
+    }
+    const extraKeys = new Set(EXTRAS.map(e => e.key));
+
+    const metrics = defs.map((s): MetricSeries => {
         const qCalc = QUARTERLY[s.key], yCalc = YEARLY[s.key];
         // Lenders: "growth" is income growth, "leverage" assets ÷ net worth; the rest by the same rules.
         if ((!qCalc && !yCalc) || (lender && !['growth', 'gnpa', 'nnpa', 'roe', 'roa', 'leverage', 'margin'].includes(s.key))) return s;
-        const quarterly = !!qCalc && (s.periods.some(p => /^Q[1-4] /.test(p)) || !yCalc);
+        const quarterly = !!qCalc && (s.periods.some(p => /^Q[1-4]( |$)/.test(p)) || !yCalc);
         const periods = quarterly ? quarters : years;
         if (!periods.length) return s;
         const withTotal = !quarterly && TOTALS[s.key] && s.periods.includes('5 yrs');
@@ -342,7 +367,8 @@ export function liveSeries(note: SectorOverview, store: LiveStore): { metrics: M
             ...(yearly ? { yearly } : {}),
         };
     });
-    return { metrics, latestQuarter: latestQ };
+    // An extra measure with no figures at all (nothing read yet) is left out.
+    return { metrics: metrics.filter(m => !(extraKeys.has(m.key) && !series.includes(m) && !Object.values(m.values).some(r => r.some(x => x !== null && x !== undefined)))), latestQuarter: latestQ };
 }
 
 /** The valuation block with net debt and trailing operating profit from the filed figures, where read. */

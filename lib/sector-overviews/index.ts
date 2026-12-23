@@ -143,24 +143,34 @@ function periodKey(p: string, seen: number): number {
     return 1e6 + seen;
 }
 
+type Grid = { periods: string[]; values: Record<string, (number | null)[]> };
+
+/** Union of two grids' columns, each company's values moved to the merged columns. */
+function mergeGrid(a: Grid, b: Grid): Grid {
+    const all = [...a.periods];
+    for (const p of b.periods) if (!all.includes(p)) all.push(p);
+    const periods = all.map((p, i) => ({ p, k: periodKey(p, i) })).sort((x, y) => x.k - y.k).map(x => x.p);
+    const remap = (vals: (number | null)[], from: string[]) =>
+        periods.map(p => { const i = from.indexOf(p); return i >= 0 ? vals[i] ?? null : null; });
+    const values: Grid['values'] = {};
+    for (const [c, v] of Object.entries(a.values)) values[c] = remap(v, a.periods);
+    for (const [c, v] of Object.entries(b.values)) if (!values[c]) values[c] = remap(v, b.periods);
+    return { periods, values };
+}
+
 function mergeMetrics(lists: MetricSeries[][]): MetricSeries[] {
     const out: MetricSeries[] = [];
     for (const list of lists) {
         for (const s of list) {
             const have = out.find(x => x.key === s.key);
-            if (!have) { out.push({ ...s, values: { ...s.values }, cellNotes: s.cellNotes && { ...s.cellNotes } }); continue; }
+            if (!have) { out.push({ ...s, values: { ...s.values }, cellNotes: s.cellNotes && { ...s.cellNotes }, yearly: s.yearly && { ...s.yearly, values: { ...s.yearly.values } } }); continue; }
             if (have.unit !== s.unit) continue;
-            // Union of the columns, each company's values moved to the merged columns.
-            const all = [...have.periods];
-            for (const p of s.periods) if (!all.includes(p)) all.push(p);
-            const periods = all.map((p, i) => ({ p, k: periodKey(p, i) })).sort((a, b) => a.k - b.k).map(x => x.p);
-            const remap = (vals: (number | null)[], from: string[]) =>
-                periods.map(p => { const i = from.indexOf(p); return i >= 0 ? vals[i] ?? null : null; });
-            const values: Record<string, (number | null)[]> = {};
-            for (const [c, v] of Object.entries(have.values)) values[c] = remap(v, have.periods);
-            for (const [c, v] of Object.entries(s.values)) if (!values[c]) values[c] = remap(v, s.periods);
-            have.periods = periods;
-            have.values = values;
+            const merged = mergeGrid(have, s);
+            have.periods = merged.periods;
+            have.values = merged.values;
+            // The full-year version too, so every group's companies appear under "Yearly".
+            if (have.yearly && s.yearly) have.yearly = { ...have.yearly, ...mergeGrid(have.yearly, s.yearly) };
+            else if (s.yearly) have.yearly = { ...s.yearly, values: { ...s.yearly.values } };
             if (s.cellNotes) have.cellNotes = { ...(have.cellNotes || {}), ...s.cellNotes };
             if (s.periodNotes) have.periodNotes = { ...(have.periodNotes || {}), ...s.periodNotes };
             have.more = have.more && s.more;
