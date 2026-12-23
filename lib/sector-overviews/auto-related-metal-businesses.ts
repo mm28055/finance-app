@@ -94,7 +94,7 @@ const profiles: BusinessProfile[] = [
         products: [
             { name: 'Gaskets and heat shields', text: "The seals between engine parts (cylinder-head, exhaust and other gaskets) and the metal shields that keep engine heat away from other parts. ₹595cr of sales in FY26 plus ₹58cr of heat shields; it has about half the Indian gasket market." },
             { name: 'Forgings', text: "Hot-forged parts from 750–2,500 tonne presses, about 56% exported to JCB, Dana, Carraro, GKN, Musashi, JLR and BMW. Sales were ₹295cr in FY26, barely changed from ₹277cr in FY24." },
-            { name: 'Marelli Talbros Chassis Systems (50% JV)', text: "Control arms, axles and other chassis parts, over 90% for cars (Maruti, Tata, JLR). Revenue ₹346cr in FY26 (not in Talbros' sales), now carrying a Stellantis order worth about ₹1,000cr over its life." },
+            { name: 'Marelli Talbros Chassis Systems (50% JV)', text: "Control arms, axles and other chassis parts, over 90% for cars (Maruti, Tata, JLR). Revenue ₹346cr in FY26 (not in Talbros' sales), now carrying a Stellantis order worth about ₹1,000cr over its life. On 22 Dec 2026 Talbros agreed to buy Marelli's half for €15.22m (about ₹150cr, in cash), which would make it a full subsidiary." },
             { name: 'Talbros Marugo Rubber (50% JV)', text: "Anti-vibration rubber parts, about 90% for Maruti; revenue ₹147cr in FY26. A new 49% joint venture with Lohum will make recycled carbon black and rubber." },
         ],
         revenueText: "Screener's sales include only Talbros itself; the two joint ventures' revenue is left out and only their profit share is counted. **Gaskets and heat shields were about two-thirds of the company's own FY26 revenue** and forgings one-third. **Exports are about 25%**, 80% of them to Europe and the UK. Maruti is about 19–20% of the group's business and Tata Motors about 9%. Management's 'group turnover' of ₹1,383cr adds all of the joint ventures' revenue.",
@@ -114,7 +114,7 @@ const profiles: BusinessProfile[] = [
         ],
         position: "**About 50% of India's engine-gasket market, three times its nearest rival**, and single source to five vehicle makers and to Cummins on one engine.",
         money: "Net cash of **₹277cr** on Screener, but that counts about ₹247cr of joint-venture stakes as investments; on cash alone (₹36cr against ₹84cr of borrowings in March) it has small net debt. Capex of ₹103cr is paid from its own cash; the dividend payout is only 4%. It sold ₹75.4cr of goods to QH Talbros, a promoter-family company, in FY26 and seeks approval for up to ₹125cr in FY27. Rated CARE A+. Promoters hold **58.4%**, unchanged over three years.",
-        watch: ["The outcome of Marelli's stake sale in the chassis joint venture (promised by 30 September; no filing seen by then).", "Forging growth once the October order starts.", "Sales to QH Talbros staying within the approved ₹125cr.", "Working-capital days (Screener's measure) coming back down from 71."],
+        watch: ["Closing the purchase of Marelli's 50% of the chassis joint venture (agreed in principle on 22 Dec 2026), and how the business does once Marelli's technical support ends after four years.", "Forging growth once the October order starts.", "Sales to QH Talbros staying within the approved ₹125cr.", "Working-capital days (Screener's measure) coming back down from 71."],
         charts: autoRelatedCharts['Talbros Auto Compont'],
     },
     {
