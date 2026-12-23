@@ -3,6 +3,7 @@ import { SectorOverview, ValuationBlock } from './types';
 import { liveSeries, liveValuationBlock, chartRows, noteCompanies, type LiveStore } from './live-metrics';
 import liveStore from './live-metrics.json';
 import type { BusinessFound, NoteIndex } from './shared';
+import { PLACEMENTS } from './placements';
 import { pharmaCdmo } from './pharma-cdmo';
 import { software } from './software';
 import { chemicals } from './chemicals';
@@ -118,6 +119,14 @@ export function noteIndex(): NoteIndex {
             if (seen.has(key)) continue;
             seen.add(key);
             const label = v.segment || 'Other';
+            let g = list.find(x => x.label === label);
+            if (!g) { g = { label, companies: [] }; list.push(g); }
+            g.companies.push(key);
+        }
+        for (const [company, label] of Object.entries(PLACEMENTS[o.sector] || {})) {
+            const key = company.trim().toLowerCase();
+            if (seen.has(key)) continue;
+            seen.add(key);
             let g = list.find(x => x.label === label);
             if (!g) { g = { label, companies: [] }; list.push(g); }
             g.companies.push(key);
