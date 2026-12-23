@@ -25,13 +25,11 @@ export const PLACEMENTS: Record<string, Record<string, string>> = {
     'Industrials': {
     },
     'Commercial Services': {
-        'Elevate Campuses': 'Student housing — campus beds owned or run for colleges',
     },
     'Auto Related': {
         'Hero Motors': 'Engine and powertrain parts',
     },
     'Retail': {
-        'SS Retail': 'Electronics and cars',
     },
     'Utilities': {
     },
@@ -40,9 +38,7 @@ export const PLACEMENTS: Record<string, Record<string, string>> = {
     'Cables': {
     },
     'Construction': {
-        'LCC Projects': 'Multi-segment contractors for state governments — water, buildings, power lines',
     },
     'Chemicals': {
-        'BLS Polymers': 'Adhesives and other specialty chemicals',
     },
 };

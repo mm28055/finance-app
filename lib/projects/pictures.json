@@ -50765,6 +50765,397 @@
    "source": "Q2 FY27 call (5 Nov 2026), investor presentation (Nov 2026), prospectus (Sep 2026)",
    "fingerprint": "d86c109728729aeb",
    "checkedOn": "2026-12-23"
+  },
+  {
+   "company": "Elevate Campuses",
+   "lines": {
+    "heading": "How full the owned beds are (Sep 2026)",
+    "items": [
+     {
+      "name": "Owned student beds",
+      "size": "20,427 beds in 7 universities",
+      "usedPct": 95,
+      "usedLabel": "95% occupied",
+      "marker": {
+       "pct": 88,
+       "label": "88% minimum guarantee (excl. Woodstock)"
+      },
+      "tight": true,
+      "tightLabel": "the empty ~5% is Woodstock, Karnataka",
+      "note": "Manipal Jaipur has been 100% full for three years (CARE)"
+     }
+    ]
+   },
+   "adds": [
+    {
+     "heading": "What the JGU purchase adds (on completion; paid over nine years)",
+     "projectId": "elevate-campuses-jgu-2450",
+     "bars": [
+      {
+       "name": "Owned beds",
+       "sub": "to 22,877 (JGU alone about 10,500 beds)",
+       "base": 20427,
+       "add": 2450,
+       "baseLabel": "20,427 today",
+       "addLabel": "+2,450 at JGU",
+       "right": "about +12%"
+      }
+     ],
+     "notes": [
+      "50-year contract, 6% same-store growth, take-or-pay guarantees, ~9.3% stabilised yield on cost (NPV basis)"
+     ]
+    },
+    {
+     "heading": "What IIT Madras and UPES add (FY28–FY30)",
+     "projectId": "elevate-campuses-iit-madras",
+     "bars": [
+      {
+       "name": "Owned beds",
+       "sub": "IIT Madras 1,878 under PPP plus UPES 248",
+       "base": 22877,
+       "add": 2126,
+       "baseLabel": "22,877 with JGU",
+       "addLabel": "+2,126",
+       "right": "about +9%"
+      }
+     ],
+     "notes": [
+      "UPES land has about 750 beds of development potential in all; the first tranche is 248"
+     ]
+    }
+   ],
+   "money": {
+    "heading": "About ₹646cr for six development projects (about ₹350cr still to spend), plus two purchases",
+    "items": [
+     {
+      "name": "Six development projects",
+      "sub": "IIT Madras, UPES and four school expansions; 10–12% yield on cost",
+      "total": 646,
+      "spent": 296,
+      "right": "about ₹296cr spent of ₹646cr",
+      "status": "started",
+      "projectId": "elevate-campuses-iit-madras"
+     },
+     {
+      "name": "UPES first 248 beds",
+      "sub": "part of the six-project pipeline",
+      "right": "within ₹646cr",
+      "status": "building",
+      "projectId": "elevate-campuses-upes"
+     },
+     {
+      "name": "School expansions, 3.83 lakh sq ft",
+      "sub": "St. Andrews Keesara and Suchitra, Billabong",
+      "right": "within ₹646cr",
+      "status": "building",
+      "projectId": "elevate-campuses-k12-expansions"
+     },
+     {
+      "name": "JGU 2,450 beds",
+      "sub": "10 instalments over nine years; ₹150cr upfront",
+      "total": 1350,
+      "right": "₹1,350cr over nine years",
+      "status": "planned",
+      "projectId": "elevate-campuses-jgu-2450"
+     },
+     {
+      "name": "Kanakia school property firms (75%)",
+      "sub": "Mumbai region; option on the other 25%",
+      "total": 476,
+      "right": "about ₹476cr",
+      "status": "planned",
+      "projectId": "elevate-campuses-kanakia"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "Sep 2025",
+     "tone": "done",
+     "text": "Two Dubai school campuses bought (Hartland, North London Collegiate School)"
+    },
+    {
+     "when": "Sep 2026",
+     "tone": "done",
+     "text": "Listed on 30 Sep; ₹2,100cr IPO; 16 Indian school campuses bought for ₹1,100cr and ₹750cr of debt repaid"
+    },
+    {
+     "when": "Nov–Dec 2026",
+     "tone": "done",
+     "text": "JGU agreements signed; IIT Madras viability-gap funding approved; Kanakia approved by the board (22 Dec)"
+    },
+    {
+     "when": "Q4 FY27",
+     "tone": "next",
+     "milestones": [
+      "elevate-campuses-jgu-2450-m1",
+      "elevate-campuses-kanakia-m1",
+      "elevate-campuses-iit-madras-m1"
+     ],
+     "sub": "Four deals in diligence were to close within six months of the Nov call"
+    },
+    {
+     "when": "FY28–FY30",
+     "tone": "later",
+     "milestones": [
+      "elevate-campuses-upes-m1",
+      "elevate-campuses-k12-expansions-m1"
+     ],
+     "sub": "Six projects delivered in phases"
+    }
+   ],
+   "notes": [
+    "58,785 managed beds in 16 universities (ScholarZ) earn fees and are not owned",
+    "Kanakia: FY26 EBITDA of the four targets ₹15.5cr combined; leases to be revised after the deal"
+   ],
+   "source": "Q2 FY27 call (16 Nov 2026) and presentation (12 Nov 2026), Q1 FY27 presentation, CARE (Dec 2025), BSE filing 22 Dec 2026",
+   "fingerprint": "7b22a47f7511e51b",
+   "checkedOn": "2026-12-23"
+  },
+  {
+   "company": "SS Retail",
+   "lines": {
+    "heading": "How many stores carry the pre-owned counter (Sep 2026)",
+    "items": [
+     {
+      "name": "Mobile Exchange Wala shop-in-shops",
+      "size": "108 of 574 stores",
+      "usedPct": 19,
+      "usedLabel": "19% of stores",
+      "marker": {
+       "pct": 30,
+       "label": "30% target by FY29"
+      },
+      "note": "Pre-owned phones were 7.3% of H1 FY27 revenue (6.5% a year earlier)"
+     }
+    ]
+   },
+   "adds": [
+    {
+     "heading": "What the rollout adds by FY28",
+     "projectId": "ss-retail-stores-750",
+     "bars": [
+      {
+       "name": "Stores",
+       "sub": "to 750 by FY28 (about 120 a year)",
+       "base": 574,
+       "add": 176,
+       "baseLabel": "574 today",
+       "addLabel": "+176",
+       "right": "about +31%"
+      }
+     ],
+     "notes": [
+      "Management also targets revenue double the FY26 base (₹2,351cr) by FY28"
+     ]
+    },
+    {
+     "heading": "The next phase (FY29–FY30)",
+     "projectId": "ss-retail-stores-fy29-30",
+     "bars": [
+      {
+       "name": "Stores",
+       "sub": "to 1,000 by FY30; 80–90% of new ones outside Maharashtra",
+       "base": 750,
+       "add": 250,
+       "baseLabel": "750 by FY28",
+       "addLabel": "+250",
+       "right": "about +33%"
+      }
+     ]
+    }
+   ],
+   "money": {
+    "heading": "About ₹254cr of IPO money set aside for new stores in FY27–28",
+    "items": [
+     {
+      "name": "Working capital for new stores",
+      "sub": "about ₹1.2cr of stock per store; over ₹200cr still in escrow in November",
+      "total": 241,
+      "right": "₹241cr (IPO)",
+      "status": "started",
+      "projectId": "ss-retail-stores-750"
+     },
+     {
+      "name": "Store fit-outs",
+      "sub": "about ₹15 lakh a store",
+      "total": 12,
+      "right": "₹12cr (IPO)",
+      "status": "started",
+      "projectId": "ss-retail-stores-750"
+     },
+     {
+      "name": "250 more stores in FY29–30",
+      "sub": "cost not disclosed",
+      "right": "not disclosed",
+      "status": "planned",
+      "projectId": "ss-retail-stores-fy29-30"
+     },
+     {
+      "name": "Mobile Exchange Wala counters",
+      "sub": "inside existing stores, no extra rent",
+      "right": "cost not disclosed",
+      "status": "ramping",
+      "projectId": "ss-retail-mobile-exchange-wala"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "FY26",
+     "tone": "done",
+     "text": "Crossed 500 stores (503 in March 2026), bought a majority of Olineo (34 stores) and Gizmore"
+    },
+    {
+     "when": "Sep 2026",
+     "tone": "done",
+     "text": "Listed after a ₹500cr IPO (₹360cr fresh); entered Gujarat; 574 stores"
+    },
+    {
+     "when": "Q4 FY27",
+     "tone": "next",
+     "milestones": [
+      "ss-retail-stores-750-m1"
+     ],
+     "sub": "Chhattisgarh entry in Q3 FY27"
+    },
+    {
+     "when": "FY28",
+     "tone": "later",
+     "milestones": [
+      "ss-retail-stores-750-m2"
+     ]
+    },
+    {
+     "when": "FY29–FY30",
+     "tone": "later",
+     "milestones": [
+      "ss-retail-mobile-exchange-wala-m1",
+      "ss-retail-stores-fy29-30-m1"
+     ]
+    }
+   ],
+   "notes": [
+    "Stores are the capacity; SS Retail owns the stock in all formats, including franchise stores"
+   ],
+   "source": "Q2 FY27 call (16 Nov 2026) and presentation (15 Nov 2026); SEBI abridged prospectus (RHP 8 Sep 2026)",
+   "fingerprint": "a11f133f4dd18c1b",
+   "checkedOn": "2026-12-23"
+  },
+  {
+   "company": "BLS Polymers",
+   "lines": {
+    "heading": "How full each line was (FY26)",
+    "items": [
+     {
+      "name": "PE compounds (HDPE, MDPE, LLDPE, HFFR, cable filling)",
+      "size": "24,511 t a year",
+      "usedPct": 75,
+      "usedLabel": "75% used",
+      "note": "18,448 t produced"
+     },
+     {
+      "name": "XLPE compounds",
+      "size": "5,783 t a year",
+      "usedPct": 73,
+      "usedLabel": "73% used",
+      "note": "4,233 t produced"
+     },
+     {
+      "name": "PVC compounds",
+      "size": "4,957 t a year",
+      "usedPct": 12,
+      "usedLabel": "12% used",
+      "note": "584 t; being phased out (0.3% used in Q1 FY27)"
+     }
+    ]
+   },
+   "adds": [
+    {
+     "heading": "What the IPO expansion adds (lines coming in stages: 44,339 t at Q2 FY27, about 55,000 t by March 2027, all by March 2028)",
+     "projectId": "bls-polymers-goa-expansion",
+     "bars": [
+      {
+       "name": "PE compounds",
+       "sub": "new compounding lines at Goa",
+       "base": 24511,
+       "add": 29192,
+       "baseLabel": "FY26 24,511 t",
+       "addLabel": "+29,192 t",
+       "right": "about +119%"
+      },
+      {
+       "name": "XLPE compounds",
+       "sub": "for power-cable insulation",
+       "base": 5783,
+       "add": 22858,
+       "baseLabel": "FY26 5,783 t",
+       "addLabel": "+22,858 t",
+       "right": "about +395% (about five times)"
+      },
+      {
+       "name": "Whole plant",
+       "sub": "PVC stays at 4,957 t",
+       "base": 35251,
+       "add": 52050,
+       "baseLabel": "FY26 35,251 t",
+       "addLabel": "+52,050 t",
+       "right": "about +148% (to 87,301 t)"
+      }
+     ],
+     "notes": [
+      "New lines take 12–18 months to reach 70–75% use (Q2 FY27 call); management expects 8–10 times asset turns at peak",
+      "The consent to operate covers 38,400 t today; the consent to establish allows 87,600 t"
+     ]
+    }
+   ],
+   "money": {
+    "items": [
+     {
+      "name": "Goa expansion",
+      "sub": "civil works ₹42.9cr, plant and machinery ₹34.6cr; from IPO money, ₹35cr in FY27 and ₹30.8cr in FY28",
+      "total": 77.6,
+      "spent": 11.8,
+      "right": "₹11.8cr of ₹77.6cr (by 31 Aug 2026)",
+      "status": "building",
+      "projectId": "bls-polymers-goa-expansion"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "when": "FY24–FY26",
+     "tone": "done",
+     "text": "35,251 t, production flat at about 23,300–23,900 t a year"
+    },
+    {
+     "when": "Q2 FY27",
+     "tone": "done",
+     "text": "About 9,000 t added early: 44,339 t installed"
+    },
+    {
+     "when": "Q4 FY27",
+     "tone": "next",
+     "milestones": [
+      "bls-polymers-goa-expansion-m1"
+     ]
+    },
+    {
+     "when": "Q4 FY28",
+     "tone": "later",
+     "milestones": [
+      "bls-polymers-goa-expansion-m2"
+     ],
+     "sub": "RHP schedule: equipment installed by September 2027, trial run February 2028, commercial production March 2028"
+    }
+   ],
+   "notes": [
+    "Q1 FY27: 6,451 t produced, 73% of quarterly capacity; Q2 FY27 volumes not disclosed (the CMD said production was up about 25% on the year)",
+    "₹89.5cr of IPO money also goes to working capital in FY27–FY28"
+   ],
+   "source": "Red herring prospectus (October 2026, capacity certified by an independent engineer); Q2 FY27 call (19 Nov 2026) and presentation",
+   "fingerprint": "bb09ac9a53344c12",
+   "checkedOn": "2026-12-23"
   }
  ]
 }

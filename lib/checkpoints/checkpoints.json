@@ -73729,6 +73729,227 @@
    "due": "Q4 FY28",
    "project": "lumino-industries-ipo-capex",
    "promise": true
+  },
+  {
+   "id": "elevate-campuses-q3fy27-2",
+   "company": "Elevate Campuses",
+   "sector": "Commercial Services",
+   "text": "Jain trust rent arrears (₹38.2cr plus ₹2.7cr interest at 30 Nov 2026) recovered, settled or provided for, and disclosed",
+   "due": "Q3 FY27",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "elevate-campuses-q4fy27-1",
+   "company": "Elevate Campuses",
+   "sector": "Commercial Services",
+   "text": "Net debt stays at or below 4.5 times operating profit (3.5 times at Sep 2026, net debt ₹2,405cr) after paying for JGU and Kanakia",
+   "due": "Q4 FY27",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "elevate-campuses-jgu-2450-m1",
+   "company": "Elevate Campuses",
+   "sector": "Commercial Services",
+   "text": "JGU 2,450-bed purchase completed and the ₹150cr upfront instalment paid",
+   "due": "Q4 FY27",
+   "project": "elevate-campuses-jgu-2450",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "elevate-campuses-kanakia-m1",
+   "company": "Elevate Campuses",
+   "sector": "Commercial Services",
+   "text": "Kanakia acquisition (75%, about ₹476cr) completed by 8 February 2027",
+   "due": "Q4 FY27",
+   "project": "elevate-campuses-kanakia",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "elevate-campuses-iit-madras-m1",
+   "company": "Elevate Campuses",
+   "sector": "Commercial Services",
+   "text": "Construction of the 1,878 IIT Madras beds under way",
+   "due": "Q4 FY27",
+   "project": "elevate-campuses-iit-madras",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "elevate-campuses-upes-m1",
+   "company": "Elevate Campuses",
+   "sector": "Commercial Services",
+   "text": "UPES 248 beds delivered within the FY28–FY30 window",
+   "due": "Q4 FY30",
+   "project": "elevate-campuses-upes",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "elevate-campuses-k12-expansions-m1",
+   "company": "Elevate Campuses",
+   "sector": "Commercial Services",
+   "text": "School expansions (3.83 lakh sq ft at St. Andrews and Billabong) delivered and leased by FY30",
+   "due": "Q4 FY30",
+   "project": "elevate-campuses-k12-expansions",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "ss-retail-q4fy27-1",
+   "company": "SS Retail",
+   "sector": "Retail",
+   "text": "FY27 same-store sales growth about 35% as guided (35–40%; H1 was 38%)",
+   "due": "Q4 FY27",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "ss-retail-q4fy27-2",
+   "company": "SS Retail",
+   "sector": "Retail",
+   "text": "Inventory back to 46–50 days in the March 2027 balance sheet (54 days, ₹583cr at September 2026) and operating cash flow positive for H2 FY27",
+   "due": "Q4 FY27",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "ss-retail-q4fy28-1",
+   "company": "SS Retail",
+   "sector": "Retail",
+   "text": "Gross margin above 13% through direct buying from phone makers, as guided within 12–24 months (12.7% in H1 FY27)",
+   "due": "Q4 FY28",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "ss-retail-stores-750-m1",
+   "company": "SS Retail",
+   "sector": "Retail",
+   "text": "First Chhattisgarh stores open and the count reaches about 620 by March 2027 (120 a year from 503 in March 2026)",
+   "due": "Q4 FY27",
+   "project": "ss-retail-stores-750",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "ss-retail-stores-750-m2",
+   "company": "SS Retail",
+   "sector": "Retail",
+   "text": "750 stores and FY28 revenue about double FY26's ₹2,351cr",
+   "due": "Q4 FY28",
+   "project": "ss-retail-stores-750",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "ss-retail-mobile-exchange-wala-m1",
+   "company": "SS Retail",
+   "sector": "Retail",
+   "text": "Mobile Exchange Wala counters in about 30% of stores",
+   "due": "Q4 FY29",
+   "project": "ss-retail-mobile-exchange-wala",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "ss-retail-stores-fy29-30-m1",
+   "company": "SS Retail",
+   "sector": "Retail",
+   "text": "About 1,000 stores, with 80–90% of the FY29–30 additions outside Maharashtra",
+   "due": "Q4 FY30",
+   "project": "ss-retail-stores-fy29-30",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "lcc-projects-q3fy27-2",
+   "company": "LCC Projects",
+   "sector": "Construction",
+   "text": "Order book at or above ₹9,000cr at 31 Dec 2026, from ₹8,154cr at September, with the ₹1,583cr of lowest-bidder jobs signed and the ₹565cr Adani Cement and Ambuja Cements orders added",
+   "due": "Q3 FY27",
+   "ifMet": "The ₹6,000cr FY27 order target and a ₹10,000cr March book are within reach",
+   "ifMissed": "Wins are lagging the target; growth beyond FY27 rests on fewer orders",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "lcc-projects-q4fy27-1",
+   "company": "LCC Projects",
+   "sector": "Construction",
+   "text": "FY27 revenue of ₹4,300–4,400cr at an operating margin of 14–15%, as guided on the Q2 FY27 call",
+   "due": "Q4 FY27",
+   "ifMet": "Management delivers its first full-year guide as a listed company",
+   "ifMissed": "Guidance is less reliable than it looks; cut the growth estimate",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "lcc-projects-q4fy27-2",
+   "company": "LCC Projects",
+   "sector": "Construction",
+   "text": "FY27 operating cash flow positive (H1 was −₹116cr) and working capital back to the 90–100 days management targets, from 123 days at September",
+   "due": "Q4 FY27",
+   "ifMet": "Growth is turning into cash, which five-year cash conversion of 16% has not shown",
+   "ifMissed": "Profits are being tied up with state clients, and growth will need more borrowing",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "bls-polymers-q3fy27-1",
+   "company": "BLS Polymers",
+   "sector": "Chemicals",
+   "text": "Quarterly production volumes and capacity use published with the Q3 FY27 results, as the CMD promised on the Q2 call (Q1 FY27: 6,451 t at 73%)",
+   "due": "Q3 FY27",
+   "ifMet": "The new lines' fill rate can be tracked against the 70–75%-in-12–18-months guidance",
+   "ifMissed": "Disclosure stays thin and growth cannot be split between volume and resin prices or trading",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "bls-polymers-q3fy27-2",
+   "company": "BLS Polymers",
+   "sector": "Chemicals",
+   "text": "Inventory back toward normal from about ₹100cr at September, as the CMD expected by December, and borrowings below September's ₹83cr now the IPO cash is in",
+   "due": "Q3 FY27",
+   "ifMet": "The Q2 stock build was seasonal, as management said",
+   "ifMissed": "Working capital is absorbing the growth, as five-year cash conversion of 35% warns",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "bls-polymers-q4fy27-1",
+   "company": "BLS Polymers",
+   "sector": "Chemicals",
+   "text": "FY27 revenue up 30–35% to about ₹455–470cr (FY26: ₹349cr) with the EBITDA margin at 13–13.5%, as guided on the Q2 call; H2 needs about ₹220–240cr after H1's ₹233cr",
+   "due": "Q4 FY27",
+   "ifMet": "The growth estimate of about 22% a year is on track",
+   "ifMissed": "Growth relies more on resin prices and trading than on new volume",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "bls-polymers-goa-expansion-m1",
+   "company": "BLS Polymers",
+   "sector": "Chemicals",
+   "text": "Installed capacity at about 55,000 t by March 2027",
+   "due": "Q4 FY27",
+   "project": "bls-polymers-goa-expansion",
+   "createdOn": "2026-12-23",
+   "status": "pending"
+  },
+  {
+   "id": "bls-polymers-goa-expansion-m2",
+   "company": "BLS Polymers",
+   "sector": "Chemicals",
+   "text": "Full 87,301 t in commercial production by March 2028",
+   "due": "Q4 FY28",
+   "project": "bls-polymers-goa-expansion",
+   "createdOn": "2026-12-23",
+   "status": "pending"
   }
  ]
 }

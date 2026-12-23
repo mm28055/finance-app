@@ -2,6 +2,74 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const commercialCharts: Record<string, ProfileCharts> = {
+    "Elevate Campuses": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Staff",
+                    "share": 8
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 92
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                60,
+                215,
+                243,
+                405
+            ],
+            "ocf": [
+                154,
+                264,
+                219,
+                297
+            ],
+            "fcf": [
+                151,
+                254,
+                212,
+                -2128
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "83.0x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "13.9x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹3,699cr",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "n/m",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "71%"
+            }
+        ],
+        "statsAsOf": "23 Dec 2026"
+    },
     "WeWork India": {
         "costSplit": {
             "year": "FY26",
@@ -1629,6 +1697,12 @@ export const commercialCharts: Record<string, ProfileCharts> = {
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const commercialValuationInputs: Record<string, ValuationInput> = {
+    "Elevate Campuses": {
+        "netDebt": 3699,
+        "ttmEbitda": 619,
+        "mcapAtWriting": 4924,
+        "peAtWriting": 83
+    },
     "WeWork India": {
         "netDebt": 5215,
         "ttmEbitda": 1676.0,

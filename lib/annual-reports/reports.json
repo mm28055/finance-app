@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:49:45.300Z",
+ "updated": "2026-12-23T09:54:21.625Z",
  "reports": [
   {
    "company": "Aartech Solonics",
@@ -7913,6 +7913,26 @@
    "company": "Lumino Industries",
    "year": "NONE",
    "why": "the prospectus (Sep 2026) stands in for the annual report"
+  },
+  {
+   "company": "Elevate Campuses",
+   "year": "NONE",
+   "why": "No FY26 annual report was published"
+  },
+  {
+   "company": "SS Retail",
+   "year": "NONE",
+   "why": "prospectus stands in for the annual report"
+  },
+  {
+   "company": "LCC Projects",
+   "year": "NONE",
+   "why": "Sources read: Screener consolidated page (saved copy); Q2 FY27 call transcript"
+  },
+  {
+   "company": "BLS Polymers",
+   "year": "NONE",
+   "why": "no FY26 annual report"
   }
  ]
 }

@@ -2,6 +2,78 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const retailCharts: Record<string, ProfileCharts> = {
+    "SS Retail": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 89
+                },
+                {
+                    "label": "Staff",
+                    "share": 2
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 9
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                30,
+                56,
+                80,
+                125
+            ],
+            "ocf": [
+                10,
+                -7,
+                1,
+                33
+            ],
+            "fcf": [
+                null,
+                null,
+                null,
+                4.010000000000002
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "58.7x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "29.3x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹211cr",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "n/m",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "5%"
+            }
+        ],
+        "statsAsOf": "23 Dec 2026"
+    },
     "Vedant Fashions (Manyavar)": {
         "costSplit": {
             "year": "FY26",
@@ -2476,6 +2548,12 @@ export const retailCharts: Record<string, ProfileCharts> = {
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const retailValuationInputs: Record<string, ValuationInput> = {
+    "SS Retail": {
+        "netDebt": 211,
+        "ttmEbitda": 159,
+        "mcapAtWriting": 4455,
+        "peAtWriting": 58.7
+    },
     "Vedant Fashions (Manyavar)": {
         "netDebt": -767,
         "ttmEbitda": 639.0,

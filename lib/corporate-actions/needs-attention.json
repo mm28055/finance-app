@@ -11703,7 +11703,8 @@
     "sector": "Retail",
     "subject": "Not in the Retail note",
     "why": "Add a company section to the Retail note (or write the note if the sector has none).",
-    "addedOn": "2026-12-22"
+    "addedOn": "2026-12-22",
+    "handled": "2026-12-23: business card, chart data, management, capacity, projects and checkpoints written in a session with Manish (no Tab 1, as agreed 7 Nov)"
   },
   {
     "company": "PI Industries",
@@ -11782,7 +11783,8 @@
     "sector": "Chemicals",
     "subject": "Not in the Chemicals note",
     "why": "Add a company section to the Chemicals note (or write the note if the sector has none).",
-    "addedOn": "2026-12-22"
+    "addedOn": "2026-12-22",
+    "handled": "2026-12-23: business card, chart data, management, capacity, projects and checkpoints written in a session with Manish (no Tab 1, as agreed 7 Nov)"
   },
   {
     "company": "Tata Elxsi",
@@ -11821,14 +11823,16 @@
     "sector": "Construction",
     "subject": "Not in the Construction note",
     "why": "Add a company section to the Construction note (or write the note if the sector has none).",
-    "addedOn": "2026-12-22"
+    "addedOn": "2026-12-22",
+    "handled": "2026-12-23: business card, chart data, management, capacity, projects and checkpoints written in a session with Manish (no Tab 1, as agreed 7 Nov)"
   },
   {
     "company": "Elevate Campuses",
     "sector": "Commercial Services",
     "subject": "Not in the Commercial Services note",
     "why": "Add a company section to the Commercial Services note (or write the note if the sector has none).",
-    "addedOn": "2026-12-22"
+    "addedOn": "2026-12-22",
+    "handled": "2026-12-23: business card, chart data, management, capacity, projects and checkpoints written in a session with Manish (no Tab 1, as agreed 7 Nov)"
   },
   {
     "company": "Vilas Transcore",
