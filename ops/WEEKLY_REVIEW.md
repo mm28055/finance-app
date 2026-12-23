@@ -42,7 +42,8 @@ price check reads it. Wherever a step below says "the company's section", "view"
 
 For each entry, by its `subject`/`why`:
 
-- **Checkpoint met / partly / missed: <id>** (settled automatically from filed results): the expectation, its
+- **Checkpoint met / partly / missed: <id>** (settled automatically from filed results; since 23 Dec 2026 only clear
+  misses and big beats are listed, and a settled checkpoint not listed here needs no comment): the expectation, its
   actual figure and what the note said follows (`ifMet` / `ifMissed`) are in the entry. Weigh it in the company's
   verdict, add one dated sentence to the company's card if it matters, and write one line on the checkpoint's `outcome`
   in `lib/checkpoints/checkpoints.json` (e.g. "No change to the view", "The case to buy is stronger: debt halved").

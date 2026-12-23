@@ -3,8 +3,8 @@
  * whose quarter's results are now filed — margin, sales or profit growth, amounts, order book —
  * from Screener's quarterly figures (lib/checkpoints/figures.ts) and, for the order book, the Financials table.
  * A quarter counts as soon as its results are read, whether or not its call has been processed. Each settled checkpoint
- * is recorded with its actual figure and also added to needs-attention.json, so the weekly
- * review weighs it in the call. Checkpoints are kept three years after their quarter ends. Full-year growth
+ * is recorded with its actual figure; only a clear miss or a big beat (clearGap) is also added to
+ * needs-attention.json, for the weekly review to weigh. Checkpoints are kept three years after their quarter ends. Full-year growth
  * and margin are settled once all four quarters are in. Checkpoints without a metric (events, company-defined figures)
  * are judged from the call by scripts/judge-checkpoints.ts. Pace items (what full-year guidance needs) write their own
  * outcome and raise no follow-up.
@@ -18,7 +18,7 @@ import path from 'path';
 import { prisma } from '../lib/prisma';
 import { figuresFor, isHalfYearly, yearBefore, type Figures } from '../lib/checkpoints/figures';
 import { paceOutcome } from '../lib/checkpoints/pace';
-import { type Checkpoint, judge, PERCENT_METRICS, formatTarget, dueEnd, KEEP_YEARS } from '../lib/checkpoints';
+import { type Checkpoint, judge, clearGap, PERCENT_METRICS, formatTarget, dueEnd, KEEP_YEARS } from '../lib/checkpoints';
 
 const FILE = path.join(process.cwd(), 'lib', 'checkpoints', 'checkpoints.json');
 const ATTENTION = path.join(process.cwd(), 'lib', 'corporate-actions', 'needs-attention.json');
@@ -54,7 +54,7 @@ async function main() {
     });
     const byName = new Map(companies.map(c => [c.name.trim().toLowerCase(), c]));
     const num = (v: unknown) => (v === null || v === undefined ? null : Number(v));
-    const settled: Checkpoint[] = [];
+    const settled: Checkpoint[] = [], clear = new Set<string>();
 
     for (const c of open) {
         const co = byName.get(c.company.trim().toLowerCase());
@@ -86,6 +86,7 @@ async function main() {
         const pct = PERCENT_METRICS.has(c.metric!);
         c.status = judge(actual, c.op, c.target, pct);
         c.actual = pct ? `${actual.toFixed(1)}%` : `₹${Math.round(actual).toLocaleString('en-IN')}cr`;
+        if (clearGap(actual, c.op, c.target, c.metric!)) clear.add(c.id);
         c.resolvedOn = today;
         c.resolvedBy = 'auto';
         delete c.silentOn;
@@ -94,12 +95,12 @@ async function main() {
     }
 
     for (const c of settled) console.log(`  ${c.company} | ${c.due} | ${c.text} → ${c.status} (${c.actual}, expected ${formatTarget(c)})`);
-    console.log(`${settled.length} checkpoints settled from filed results.`);
+    console.log(`${settled.length} checkpoints settled from filed results, ${settled.filter(c => !c.pace && clear.has(c.id)).length} clear misses or big beats for the review.`);
     if (dryRun || (!settled.length && !pruned)) { await prisma.$disconnect(); return; }
 
     save();
     const attention = fs.existsSync(ATTENTION) ? JSON.parse(fs.readFileSync(ATTENTION, 'utf8')) : [];
-    for (const c of settled.filter(c => !c.pace)) {
+    for (const c of settled.filter(c => !c.pace && clear.has(c.id))) {
         const subject = `Checkpoint ${c.status}: ${c.id}`;
         if (attention.some((e: any) => e.company === c.company && e.subject === subject)) continue;
         attention.push({
