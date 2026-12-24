@@ -9,7 +9,7 @@
  */
 import 'dotenv/config';
 import fs from 'fs';
-import { askClaude, claudeAvailable } from '../../lib/claude-cli';
+import { OPUS, askClaude, claudeAvailable } from '../../lib/claude-cli';
 import { PICTURES, projectsFor, capacityFor, pictureFingerprint, type CapacityPictureData } from '../../lib/projects';
 import { checkpointsFor } from '../../lib/checkpoints';
 import { strayNumbers } from '../../lib/quote-check';
@@ -71,7 +71,7 @@ ${rules}
 Change only what the new facts change, and keep the rest of the picture as it was drawn. Never keep a figure from the old picture that the facts now contradict. "source" names the facts' newest source. Leave out "fingerprint" and "checkedOn". Return the whole picture as JSON only.`;
         let ask = base, problems: string[] = [];
         for (let i = 0; i < 3; i++) {
-            const t = await askClaude(ask, 'opus', 420000);
+            const t = await askClaude(ask, OPUS, 420000);
             let p: CapacityPictureData;
             try { p = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)); } catch { problems = ['the answer was not valid JSON']; continue; }
             p = { ...p, company: old.company, fingerprint: print(old.company), checkedOn: today };

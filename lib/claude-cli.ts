@@ -12,13 +12,16 @@ import { spawn } from 'child_process';
 import fs from 'fs';
 import path from 'path';
 
+/** Named in full: plain "opus" gave Opus 5.5 on an older command line (24 Dec 2026). Change it here for every job. */
+export const OPUS = 'claude-opus-5-6';
+
 const SYSTEM = 'You answer exactly as the user message asks. When it asks for JSON, reply with the JSON only.';
 
 /** True when this machine can reach Claude: a plan token is set (CI), or CLAUDE_FILINGS=1 locally. */
 export const claudeAvailable = () => !!process.env.CLAUDE_CODE_OAUTH_TOKEN || process.env.CLAUDE_FILINGS === '1';
 
 /** `search` lets Claude look things up on the web (nothing else: no files, no commands). */
-export function askClaude(prompt: string, model = 'opus', timeoutMs = 180000, search = false): Promise<string> {
+export function askClaude(prompt: string, model = OPUS, timeoutMs = 180000, search = false): Promise<string> {
     return new Promise((resolve, reject) => {
         const args = ['-p', '--model', model, '--output-format', 'json', '--tools', search ? 'WebSearch' : '',
             ...(search ? ['--allowedTools', 'WebSearch'] : []), '--system-prompt', SYSTEM,
@@ -67,7 +70,7 @@ export function claudeFirst(fallback: TextModel, opts: { search?: boolean } = {}
         async generateContent(prompt: string) {
             if (on) {
                 try {
-                    const text = await askClaude(prompt, 'opus', opts.search ? 420000 : 180000, opts.search);
+                    const text = await askClaude(prompt, OPUS, opts.search ? 420000 : 180000, opts.search);
                     if (!text.trim()) throw new Error('empty answer');
                     failsInRow = 0; claudeTally.claude++;
                     return { response: { text: () => text }, by: 'claude' as const };

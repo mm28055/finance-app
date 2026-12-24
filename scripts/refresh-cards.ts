@@ -27,7 +27,7 @@ import 'dotenv/config';
 import fs from 'fs';
 import path from 'path';
 import { prisma } from '../lib/prisma';
-import { askClaude, claudeAvailable } from '../lib/claude-cli';
+import { OPUS, askClaude, claudeAvailable } from '../lib/claude-cli';
 import { businessFor } from '../lib/sector-overviews';
 import { cardSource, writeCard } from '../lib/card-source';
 import { strayNumbers, passageOf } from '../lib/quote-check';
@@ -80,7 +80,7 @@ async function ask<T>(p: string): Promise<T> {
     for (let i = 0; i < 2; i++) {
         if (failsInRow >= 4) throw new LimitReached('Claude is not answering (the plan\'s limit?)');
         let t: string;
-        try { t = await askClaude(p, 'opus', 420000); failsInRow = 0; answers++; }
+        try { t = await askClaude(p, OPUS, 420000); failsInRow = 0; answers++; }
         catch (e) { last = e; failsInRow++; if (/limit/i.test((e as Error).message)) { failsInRow = 99; throw new LimitReached((e as Error).message); } await new Promise(r => setTimeout(r, 5000)); continue; }
         try { return JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)) as T; } catch (e) { last = e; }
     }
