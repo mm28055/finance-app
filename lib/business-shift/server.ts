@@ -14,7 +14,7 @@ export function allShifts(): BusinessShift[] {
     return ALL;
 }
 
-/** The line whose share grows most between the last full year and FY29, for the row's marker. */
+/** The line whose share grows most between the last full year and FY29, for the Shifts list. */
 export function shiftChipFor(company: string): ShiftChip | undefined {
     const s = BY_COMPANY.get(company);
     if (!s || s.shift === 'modest') return undefined;

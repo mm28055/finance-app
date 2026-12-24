@@ -5,7 +5,7 @@ import { getCompanyFilings, getCompanyFilingHeadlines } from './filings/server';
 import { getCompanyNews, getCompanyNewsFlag } from './news/server';
 import { getCompanyEventChips } from './events/server';
 import { annualReportFor } from './annual-reports/server';
-import { shiftFor, shiftChipFor } from './business-shift/server';
+import { shiftFor } from './business-shift/server';
 import { checkpointsFor } from './checkpoints';
 import { projectsFor, capacityFor, pictureFor } from './projects';
 import { managementFor } from './management';
@@ -141,7 +141,6 @@ export async function getDashboardDataLight(): Promise<SectorData[]> {
             c.filingHeadlines = h.length ? h : undefined;
             c.newsFlag = getCompanyNewsFlag(c.name);
             c.events = getCompanyEventChips(c.name);
-            c.shiftChip = shiftChipFor(c.name);
         }
     }
 
@@ -342,7 +341,7 @@ async function loadDashboardRows(): Promise<SectorData[]> {
             // user expands a company row. `history` is included but only with
             // the bare {quarter, pdfUrl} needed to render the PDF icons.
             history: lightHistory.length > 0 ? lightHistory : undefined,
-            // filingHeadlines, newsFlag, events, shiftChip: added per request in getDashboardDataLight.
+            // filingHeadlines, newsFlag, events: added per request in getDashboardDataLight.
             marketCap: co.marketCap ? Number(co.marketCap) : undefined,
             currentPrice: co.currentPrice ? Number(co.currentPrice) : undefined,
             bookValue: co.bookValue ? Number(co.bookValue) : undefined,
@@ -552,7 +551,6 @@ export async function getCompanyDetail(id: string): Promise<EnrichedCompany | nu
         news: getCompanyNews(co.name),
         annualReport: annualReportFor(co.name),
         shift: shiftFor(co.name),
-        shiftChip: shiftChipFor(co.name),
         price: 0,
         priceChange: 0,
         financials: createSafeFinancials(latestF, latestPrevF, co.financials),

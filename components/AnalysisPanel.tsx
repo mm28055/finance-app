@@ -23,7 +23,6 @@ export function AnalysisPanel({
     annualReport,
     annualReportLabel = 'AR',
     shift,
-    openShift = 0,
     news,
     newsUnseen = false,
     onNewsOpen,
@@ -46,8 +45,6 @@ export function AnalysisPanel({
     annualReportLabel?: string,
     /** What the business could look like in three years; adds an IN 3 YRS tab when given. */
     shift?: React.ReactNode,
-    /** Goes up by one each time the row's shift marker is clicked: show the IN 3 YRS tab. */
-    openShift?: number,
     /** The NEWS tab: sharp price moves and market or policy events for this company. */
     news?: React.ReactNode,
     /** Shows the dot on the NEWS tab until it is opened. */
@@ -96,9 +93,6 @@ export function AnalysisPanel({
     useEffect(() => {
         if (openNews > 0) { setViewMode("NEWS"); setActiveQuarter("NEWS"); }
     }, [openNews]);
-    useEffect(() => {
-        if (openShift > 0) { setViewMode("SHIFT"); setActiveQuarter("SHIFT"); }
-    }, [openShift]);
 
     const handleTabClick = (q: string, idx: number) => {
         setViewMode("ANALYSIS");
