@@ -195,9 +195,11 @@ export function valuationFigures(f: LiveFigures, company: string): { netDebt: N;
 
 // ── Series ───────────────────────────────────────────────────────────────────
 
-/** Which periods a grid shows: the five quarters (or years) ending at the latest any company has filed. */
-const lastFive = (latest: string | null, step: (l: string, back: number) => string) =>
-    latest ? [4, 3, 2, 1, 0].map(b => step(latest, b)) : [];
+/** How far back a grid goes: two full years of quarters, so each sits beside the same quarter a year earlier; five years. */
+const QUARTERS_SHOWN = 8, YEARS_SHOWN = 5;
+/** Which periods a grid shows: the last `n` ending at the latest most companies have filed. */
+const lastPeriods = (latest: string | null, step: (l: string, back: number) => string, n: number) =>
+    latest ? Array.from({ length: n }, (_, i) => step(latest, n - 1 - i)) : [];
 const prevYear = (label: string, back: number) => `FY${two(yOrder(label) - back)}`;
 
 type Calc = (b: Built, period: string, lender: boolean) => N;
@@ -308,8 +310,8 @@ export function liveSeries(note: SectorOverview, store: LiveStore): { metrics: M
     };
     const latestQ = latest(b => b.latestQ, qOrder);
     const latestY = latest(b => b.latestY, yOrder);
-    const quarters = lastFive(latestQ, prevQuarter);
-    const years = lastFive(latestY, prevYear);
+    const quarters = lastPeriods(latestQ, prevQuarter, QUARTERS_SHOWN);
+    const years = lastPeriods(latestY, prevYear, YEARS_SHOWN);
     dates.sort();
     const basis = views.standalone === 0 ? 'consolidated' : views.consolidated === 0 ? 'standalone' : 'consolidated where the company files group accounts, otherwise standalone';
     const refreshed = `Updated automatically after each company's results (last read ${fmtDay(dates[0])}${dates.at(-1) !== dates[0] ? ` to ${fmtDay(dates.at(-1)!)}` : ''}).`;
@@ -346,7 +348,9 @@ export function liveSeries(note: SectorOverview, store: LiveStore): { metrics: M
         const filled = (vals: MetricSeries['values']) => [...built.keys()].filter(c => vals[c]?.some(x => x !== null && x !== undefined)).length;
         if (filled(values) < filled(s.values) / 2) return s;
         // Hover notes stay only for companies whose note was about these same periods.
-        const samePeriods = s.periods.filter(p => p !== '5 yrs').join('|') === periods.join('|');
+        // (the notes were typed for five quarters, so they are matched to the grid's newest ones).
+        const typed = s.periods.filter(p => p !== '5 yrs');
+        const samePeriods = typed.join('|') === periods.slice(-typed.length).join('|');
         const what = quarterly ? 'Filed quarterly results' : s.key === 'roce' || s.key === 'ccc' ? 'Filed annual ratios' : 'Filed annual accounts';
         const altCalc = quarterly ? YEARLY_ALT[s.key] : undefined;
         let yearly: MetricSeries['yearly'];

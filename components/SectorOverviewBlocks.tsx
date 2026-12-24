@@ -496,6 +496,13 @@ export function MetricsGrid({ series, verdicts, labels }: {
         });
     };
 
+    // On a narrow screen the grid scrolls sideways: open it at the newest period.
+    const scrollRef = React.useRef<HTMLDivElement>(null);
+    React.useEffect(() => {
+        const el = scrollRef.current;
+        if (el) el.scrollLeft = el.scrollWidth;
+    }, [s]);
+
     if (!s) return null;
 
     return (
@@ -533,11 +540,11 @@ export function MetricsGrid({ series, verdicts, labels }: {
             )}
 
             <div ref={wrapRef} className="relative">
-                <div className="overflow-x-auto border border-gray-200 rounded-lg" onMouseLeave={() => setHover(null)}>
+                <div ref={scrollRef} className="overflow-x-auto border border-gray-200 rounded-lg" onMouseLeave={() => setHover(null)}>
                     <table className={`${s.periods.length > 2 ? 'w-full' : ''} text-[10.5px] border-separate`} style={{ borderSpacing: 2 }}>
                         <thead>
                             <tr>
-                                <th className="sticky left-0 bg-white text-left font-semibold text-gray-500 px-2 py-1 min-w-[132px]">Company</th>
+                                <th className="sticky left-0 z-10 bg-white text-left font-semibold text-gray-500 px-2 py-1 min-w-[132px]">Company</th>
                                 {s.periods.map(p => (
                                     <th key={p} className="font-semibold text-gray-500 px-1 py-1 text-center min-w-[58px] whitespace-nowrap">{p}</th>
                                 ))}
@@ -547,15 +554,15 @@ export function MetricsGrid({ series, verdicts, labels }: {
                             {groups.map(g => (
                                 <React.Fragment key={g.segment}>
                                     <tr>
-                                        <td colSpan={s.periods.length + 1} className="sticky left-0 bg-white pt-2 pb-0.5 px-2 text-[9.5px] font-semibold uppercase tracking-wide text-[#6B9FCC]">
-                                            {g.segment}
+                                        <td colSpan={s.periods.length + 1} className="bg-white pt-2 pb-0.5 px-2 text-[9.5px] font-semibold uppercase tracking-wide text-[#6B9FCC]">
+                                            <span className="sticky left-2 inline-block">{g.segment}</span>
                                         </td>
                                     </tr>
                                     {g.rows.map(v => {
                                         const row = s.values[v.company] ?? [];
                                         return (
                                             <tr key={v.company}>
-                                                <td className="sticky left-0 bg-white px-2 py-0.5 text-gray-700 whitespace-nowrap">
+                                                <td className="sticky left-0 z-10 bg-white px-2 py-0.5 text-gray-700 whitespace-nowrap">
                                                     {labels.get(v.company) ?? displayCase(v.company)}
                                                     {s.cellNotes?.[v.company] && <span className="text-gray-400" title={s.cellNotes[v.company]}> *</span>}
                                                 </td>
