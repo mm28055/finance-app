@@ -28,7 +28,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
-  // Computer: the notes sidebar can be hidden; the choice is remembered on this device.
+  // Computer: the notes in the sidebar can be hidden (its title stays); the choice is remembered on this device.
   const [isSidebarHidden, setIsSidebarHidden] = useState(false);
   useEffect(() => {
     try { setIsSidebarHidden(localStorage.getItem('sidebar-hidden') === '1'); } catch { }
@@ -57,9 +57,10 @@ export default function RootLayout({
           <Sidebar
             isOpen={isSidebarOpen}
             onClose={() => setIsSidebarOpen(false)}
-            onHide={() => { setHidden(true); setIsSidebarOpen(false); }}
+            isHidden={isSidebarHidden}
+            onToggleHidden={() => { setHidden(!isSidebarHidden); setIsSidebarOpen(false); }}
           />
-          {/* iPad, or a computer with the sidebar hidden (globals.css): this brings the notes sidebar back */}
+          {/* iPad only (globals.css): this brings the notes sidebar back */}
           <button
             onClick={() => { setHidden(false); setIsSidebarOpen(true); }}
             title="Show notes"

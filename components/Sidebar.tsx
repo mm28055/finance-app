@@ -1,7 +1,7 @@
 "use client";
 import React from 'react';
 import { cn } from "@/lib/utils";
-import { ShieldAlert, PanelLeftClose } from 'lucide-react';
+import { ShieldAlert, PanelLeftClose, PanelLeftOpen } from 'lucide-react';
 import { useAdmin } from '@/context/AdminContext';
 import { GeneralNotesList } from './GeneralNotesList';
 import { ShowHiddenSwitch } from './ShowHiddenSwitch';
@@ -9,10 +9,11 @@ import { ShowHiddenSwitch } from './ShowHiddenSwitch';
 interface SidebarProps {
     isOpen?: boolean;
     onClose?: () => void;
-    onHide?: () => void;
+    isHidden?: boolean;
+    onToggleHidden?: () => void;
 }
 
-export const Sidebar = ({ isOpen, onClose, onHide }: SidebarProps) => {
+export const Sidebar = ({ isOpen, onClose, isHidden, onToggleHidden }: SidebarProps) => {
     const { isAdminMode, setAdminMode } = useAdmin();
 
     return (
@@ -40,14 +41,15 @@ export const Sidebar = ({ isOpen, onClose, onHide }: SidebarProps) => {
                     </button>
                 </div>
 
-                {/* Hide the sidebar (computer and iPad); the round button at the bottom left brings it back */}
-                {onHide && (
+                {/* Computer: blanks the notes, and brings them back. iPad: slides the panel away; the round
+                    button at the bottom left brings it back. */}
+                {onToggleHidden && (
                     <button
-                        onClick={onHide}
-                        title="Hide this panel"
+                        onClick={onToggleHidden}
+                        title={isHidden ? 'Show notes' : 'Hide notes'}
                         className="hidden md:flex absolute top-2 right-2 z-10 p-1 rounded text-gray-400 hover:text-gray-700 hover:bg-gray-100"
                     >
-                        <PanelLeftClose className="w-4 h-4" />
+                        {isHidden ? <PanelLeftOpen className="w-4 h-4" /> : <PanelLeftClose className="w-4 h-4" />}
                     </button>
                 )}
 
@@ -62,14 +64,14 @@ export const Sidebar = ({ isOpen, onClose, onHide }: SidebarProps) => {
                 </a>
 
                 {/* Navigation */}
-                <div className="flex-1 overflow-y-auto py-4 custom-scrollbar">
+                <div className="sidebar-body flex-1 overflow-y-auto py-4 custom-scrollbar">
                     <GeneralNotesList onNavigate={onClose} />
                 </div>
 
                 {/* Admin Toggle — clicking when off triggers next-auth sign-in;
                     clicking when on signs out. Anyone sees the toggle, but only
                     valid credentials unlock edit mode. */}
-                <div className="p-4 border-t border-gray-100 bg-gray-50/50">
+                <div className="sidebar-body p-4 border-t border-gray-100 bg-gray-50/50">
                     <ShowHiddenSwitch />
                     <div className="flex items-center justify-between mb-3">
                         <span className="text-[10px] font-medium text-gray-500 flex items-center gap-1.5">
