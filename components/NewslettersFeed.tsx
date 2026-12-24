@@ -44,7 +44,7 @@ export function NewslettersFeed({ active }: { /** False while the panel holding 
     const find = q.trim().toLowerCase();
     const named = (x: { company: string; site?: string }) => `${x.company} ${x.site || ''}`.toLowerCase().includes(find);
     const week = digests.find(d => d.to === picked) || digests[0];
-    const hits = find ? digests.map(d => ({ d, deeper: d.deeper.filter(named), mentions: d.mentions.filter(named) })).filter(h => h.deeper.length || h.mentions.length) : [];
+    const hits = find ? digests.map(d => ({ d, deeper: d.deeper.filter(named), favourites: (d.favourites?.items ?? []).filter(named), mentions: d.mentions.filter(named) })).filter(h => h.deeper.length || h.favourites.length || h.mentions.length) : [];
 
     return (
         <div className="flex flex-col gap-4">
@@ -58,10 +58,11 @@ export function NewslettersFeed({ active }: { /** False while the panel holding 
             </div>
             {find ? (
                 <>
-                    {hits.map(({ d, deeper, mentions }) => (
+                    {hits.map(({ d, deeper, favourites, mentions }) => (
                         <section key={d.to} className="flex flex-col gap-2">
                             <p className={`${heading} !mb-0`}>{span(d)}</p>
-                            {deeper.length > 0 && <Deeper items={deeper} />}
+                            {deeper.length > 0 && <Deeper items={deeper} open />}
+                            {favourites.length > 0 && <Favourites writer={d.favourites!.writer} items={favourites} />}
                             {mentions.length > 0 && <Mentions items={mentions} />}
                         </section>
                     ))}
@@ -82,6 +83,13 @@ function Week({ d }: { d: Digest }) {
                     <Deeper items={d.deeper} />
                 </section>
             )}
+            {d.favourites && (
+                <section>
+                    <p className={heading}>{d.favourites.writer}&rsquo;s favourites</p>
+                    <p className="text-[11px] text-gray-500 -mt-1 mb-1.5">{d.favourites.note}</p>
+                    <Favourites items={d.favourites.items} />
+                </section>
+            )}
             {d.themes.length > 0 && (
                 <section>
                     <p className={heading}>What they are talking about</p>
@@ -95,10 +103,12 @@ function Week({ d }: { d: Digest }) {
                     </ul>
                 </section>
             )}
-            <section>
-                <p className={heading}>Companies covered</p>
-                <Mentions items={d.mentions} />
-            </section>
+            {d.mentions.length > 0 && (
+                <section>
+                    <p className={heading}>Other companies covered in detail</p>
+                    <Mentions items={d.mentions} />
+                </section>
+            )}
             <section>
                 <p className={heading}>Who wrote what</p>
                 <div className="flex flex-col gap-2">
@@ -130,16 +140,45 @@ function Week({ d }: { d: Digest }) {
     );
 }
 
-function Deeper({ items }: { items: Digest['deeper'] }) {
+// The reason shows; what was said opens underneath, so the page stays short.
+function Deeper({ items, open }: { items: Digest['deeper']; open?: boolean }) {
     return (
         <ul className={`${card} divide-y divide-gray-100 border-l-4 border-l-[#6B9FCC]`}>
             {items.map(x => (
-                <li key={x.company} className="px-3 py-2">
-                    <Company x={x} /> <span className="text-[11px] text-gray-400">· {x.writers.join(', ')}</span>
-                    <p className="text-[11px] text-gray-600 leading-snug mt-0.5">{x.why}</p>
+                <li key={x.company} className="px-3 py-2.5">
+                    <Company x={x} />
+                    <div className="flex flex-wrap gap-x-3 gap-y-1 mt-1">{x.sources.map((s, k) => <span key={k}><Byline m={s} /></span>)}</div>
+                    <p className="text-[12px] text-gray-700 leading-snug mt-1">{x.why}</p>
+                    <details open={open} className="mt-1">
+                        <summary className="text-[11px] text-[#4A7AAF] cursor-pointer select-none">What was said</summary>
+                        {x.points.map(p => (
+                            <p key={p.label} className="text-[11px] text-gray-600 leading-relaxed mt-1"><span className="font-semibold text-gray-700">{p.label}:</span> {p.text}</p>
+                        ))}
+                    </details>
                 </li>
             ))}
         </ul>
+    );
+}
+
+function Favourites({ writer, items }: { /** Named when the list stands without its heading. */ writer?: string; items: NonNullable<Digest['favourites']>['items'] }) {
+    return (
+        <ul className={`${card} divide-y divide-gray-100`}>
+            {items.map(x => (
+                <li key={x.company} className="px-3 py-1.5 text-[11px] text-gray-600 leading-snug">
+                    <Company x={x} /> {writer && <span className="text-gray-400">· a favourite of {writer} </span>}<span className="ml-1">{x.text}</span>
+                </li>
+            ))}
+        </ul>
+    );
+}
+
+function Byline({ m }: { m: { writer: string; stance: Stance; date: string; url?: string } }) {
+    return (
+        <>
+            <span className={`px-1.5 rounded border text-[10px] font-semibold ${STANCE_TONE[m.stance]}`}>{m.stance}</span>
+            <span className="text-[11px] text-gray-500"> {m.writer} · {day(m.date)}</span><Source url={m.url} />
+        </>
     );
 }
 
@@ -155,8 +194,7 @@ function Mentions({ items }: { items: Mention[] }) {
                         <Company x={own[0]} />
                         {own.map((m, k) => (
                             <div key={k} className="mt-1">
-                                <span className={`px-1.5 rounded border text-[10px] font-semibold ${STANCE_TONE[m.stance]}`}>{m.stance}</span>
-                                <span className="text-[11px] text-gray-500"> {m.writer} · {day(m.date)}</span><Source url={m.url} />
+                                <Byline m={m} />
                                 <p className="text-[11px] text-gray-600 leading-snug mt-0.5">{m.view}</p>
                                 {m.watch && <p className="text-[11px] text-gray-500 leading-snug mt-0.5"><span className="font-semibold">To watch:</span> {m.watch}</p>}
                             </div>
