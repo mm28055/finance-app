@@ -528,90 +528,84 @@ function ProfileCard({ p, verdict, lv, writtenOn }: { p: BusinessProfile; verdic
                 </div>
             )}
 
-            {/* Layer 3: everything else, folded away */}
-            <details className="mt-3 group">
-                <summary className="cursor-pointer select-none text-[11px] font-semibold text-[#4A7AAF] hover:underline list-none flex items-center gap-1">
-                    <span className="inline-block transition-transform group-open:rotate-90">▸</span>
-                    More detail: customers, sales drivers, costs, competitors, ownership
-                </summary>
-                <div className="space-y-3 mt-2.5">
-                    <div className="space-y-3">
+            {/* Layer 3: everything else, always open */}
+            <div className="space-y-3 mt-3">
+                <div className="space-y-3">
+                    <section>
+                        <Label>Who buys, and how</Label>
+                        <Bullets items={p.customers} />
+                    </section>
+                    {p.salesDrivers && (
                         <section>
-                            <Label>Who buys, and how</Label>
-                            <Bullets items={p.customers} />
+                            <Label>What drives its sales</Label>
+                            <Bullets items={p.salesDrivers} />
                         </section>
-                        {p.salesDrivers && (
-                            <section>
-                                <Label>What drives its sales</Label>
-                                <Bullets items={p.salesDrivers} />
-                            </section>
-                        )}
-                        {p.inputs && (
-                            <section>
-                                <Label>What goes into it</Label>
-                                <p className="text-[12px] text-gray-600 leading-relaxed"><RichText text={p.inputs} /></p>
-                            </section>
-                        )}
-                        {p.costEffect && (
-                            <section>
-                                <Label>How input prices hit its margin</Label>
-                                <p className="text-[12px] text-gray-600 leading-relaxed"><RichText text={p.costEffect} /></p>
-                            </section>
-                        )}
-                        {p.charts?.workingCapital && (
-                            <section>
-                                <Label>Where its cash is tied up</Label>
-                                <WorkingCapital wc={p.charts.workingCapital} />
-                            </section>
-                        )}
+                    )}
+                    {p.inputs && (
                         <section>
-                            <Label>How hard it is to make</Label>
-                            <p className="text-[12px] text-gray-600 leading-relaxed">
-                                <span className={`inline-block mr-1.5 px-1.5 py-0.5 rounded text-[9.5px] font-semibold uppercase tracking-wide align-[1px] ${LEVEL_STYLE[p.difficulty.level]}`}>
-                                    {p.difficulty.level}
-                                </span>
-                                <RichText text={p.difficulty.text} />
-                            </p>
+                            <Label>What goes into it</Label>
+                            <p className="text-[12px] text-gray-600 leading-relaxed"><RichText text={p.inputs} /></p>
                         </section>
-                    </div>
-                    <div className="space-y-3">
+                    )}
+                    {p.costEffect && (
                         <section>
-                            <Label>Why customers stay</Label>
-                            <p className="text-[12px] text-gray-600 leading-relaxed"><RichText text={p.moat} /></p>
+                            <Label>How input prices hit its margin</Label>
+                            <p className="text-[12px] text-gray-600 leading-relaxed"><RichText text={p.costEffect} /></p>
                         </section>
-                        {p.competitors && (
-                            <section>
-                                <Label>Competitors</Label>
-                                <ul className="space-y-1">
-                                    {p.competitors.map(c => (
-                                        <li key={c.name} className="text-[12px] text-gray-600 leading-relaxed">
-                                            <span className="font-semibold text-gray-800">{c.name}.</span> <RichText text={c.note} />
-                                        </li>
-                                    ))}
-                                </ul>
-                            </section>
-                        )}
-                        {p.position && (
-                            <section>
-                                <Label>Market position</Label>
-                                <p className="text-[12px] text-gray-600 leading-relaxed"><RichText text={p.position} /></p>
-                            </section>
-                        )}
-                        {p.money && (
-                            <section>
-                                <Label>Money and ownership</Label>
-                                <p className="text-[12px] text-gray-600 leading-relaxed"><RichText text={p.money} /></p>
-                            </section>
-                        )}
-                        {p.watch && (
-                            <section>
-                                <Label>What to watch</Label>
-                                <Bullets items={p.watch} />
-                            </section>
-                        )}
-                    </div>
+                    )}
+                    {p.charts?.workingCapital && (
+                        <section>
+                            <Label>Where its cash is tied up</Label>
+                            <WorkingCapital wc={p.charts.workingCapital} />
+                        </section>
+                    )}
+                    <section>
+                        <Label>How hard it is to make</Label>
+                        <p className="text-[12px] text-gray-600 leading-relaxed">
+                            <span className={`inline-block mr-1.5 px-1.5 py-0.5 rounded text-[9.5px] font-semibold uppercase tracking-wide align-[1px] ${LEVEL_STYLE[p.difficulty.level]}`}>
+                                {p.difficulty.level}
+                            </span>
+                            <RichText text={p.difficulty.text} />
+                        </p>
+                    </section>
                 </div>
-            </details>
+                <div className="space-y-3">
+                    <section>
+                        <Label>Why customers stay</Label>
+                        <p className="text-[12px] text-gray-600 leading-relaxed"><RichText text={p.moat} /></p>
+                    </section>
+                    {p.competitors && (
+                        <section>
+                            <Label>Competitors</Label>
+                            <ul className="space-y-1">
+                                {p.competitors.map(c => (
+                                    <li key={c.name} className="text-[12px] text-gray-600 leading-relaxed">
+                                        <span className="font-semibold text-gray-800">{c.name}.</span> <RichText text={c.note} />
+                                    </li>
+                                ))}
+                            </ul>
+                        </section>
+                    )}
+                    {p.position && (
+                        <section>
+                            <Label>Market position</Label>
+                            <p className="text-[12px] text-gray-600 leading-relaxed"><RichText text={p.position} /></p>
+                        </section>
+                    )}
+                    {p.money && (
+                        <section>
+                            <Label>Money and ownership</Label>
+                            <p className="text-[12px] text-gray-600 leading-relaxed"><RichText text={p.money} /></p>
+                        </section>
+                    )}
+                    {p.watch && (
+                        <section>
+                            <Label>What to watch</Label>
+                            <Bullets items={p.watch} />
+                        </section>
+                    )}
+                </div>
+            </div>
         </article>
     );
 }
