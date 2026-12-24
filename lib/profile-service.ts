@@ -34,13 +34,11 @@ import { numbersIn } from './quote-check';
 const NEW_OPENING_FROM = 'Q3 FY27';
 
 /** What the first paragraph must be, for both the revise and the create prompt. */
-const OPENING_RULES = `It answers one question: what really decides whether this company does well from here? One paragraph of 4 to 6 plain sentences, 80 to 120 words, in this order:
-  1. What the company does, in everyday words a reader new to the industry understands, and in the same sentence or the next the one thing that stands out about it, with its number where there is one: for example a share of its customers' purchases, a rank, a cost or margin gap to rivals, a client that is most of its sales, a licence few others hold. It must be a fact from the sources below. If nothing truly stands out, leave it out; never dress up something ordinary.
-  2. Where growth can come from, and where it is running out.
-  3. What is holding profits or returns back.
-  4. The one thing to watch that would prove the story right or wrong, with the date or figure management gave, if it gave one.
-  Write it as someone explaining the company to a friend, so that no two companies read alike: no stock openers such as "Growth can come from", "Profits are held back by" or "The thing to watch is".
-  Leave out 2 or 3 where the sources do not support it. Use only facts from the sources; where they differ, the newest call wins. Copy each figure as a source gives it; do not work one out. Put what management said no more strongly than it did: a hope is not a promise, and "steady or better" is not "better". Do not add a growth estimate of your own, or a view on whether to buy.
+const OPENING_RULES = `It is a short introduction to the company for someone who has never heard of it: 2 or 3 plain sentences, 35 to 65 words, and nothing more.
+  - What the company does and who it sells to, in everyday words; explain any product a newcomer would not know.
+  - The one thing that stands out about it, with its number where there is one: for example a share of its customers' purchases, a rank, a licence few others hold, a client that is most of its sales. It must be a fact from the sources below. If nothing truly stands out, leave it out; never dress up something ordinary.
+  Nothing about growth, margins, profits, the quarter, plans, risks or what to watch: the rest of the profile covers those. No view on whether to buy.
+  Use only facts from the sources; where they differ, the newest call wins. Copy each figure as a source gives it; do not work one out. Put what management said no more strongly than it did.
   Never write that the company "exists to" do something, never say what "problem it solves", and never label it a category leader, challenger or commodity player anywhere in the Executive Summary. No "definitive", "entrenched", "structural", "robust" or similar filler in this paragraph, and no bold.`;
 
 const TEMP_DATA_DIR = path.join(process.cwd(), 'temp', 'investor-data');
@@ -135,11 +133,10 @@ function cardFactsFor(name: string): string | undefined {
     if (!p) return undefined;
     return [
         `What it does: ${p.tagline}`,
-        ...(p.inShort || []).filter(s => !/^\**verdict/i.test(s)),
+        p.inShort?.[0],
+        p.customers?.length && `Customers: ${p.customers.join(' ')}`,
         p.position && `Position: ${p.position}`,
         p.moat && `Strengths and weaknesses: ${p.moat}`,
-        p.salesDrivers?.length && `What drives sales: ${p.salesDrivers.join(' ')}`,
-        p.watch?.length && `What to watch: ${p.watch.join(' ')}`,
     ].filter(Boolean).join('\n');
 }
 
@@ -180,7 +177,7 @@ THE FIRST PARAGRAPH (the one exception to the rules above):
 - Throw away the first paragraph of the Executive Summary and write a new one. ${OPENING_RULES}
 - The rest of the Executive Summary stays, as its second paragraph, updated for the quarter as usual. Take out of it only what the new first paragraph already says, and any category leader / challenger / commodity player label. If the summary was a single paragraph, put what is still worth keeping from it, and is not in the new paragraph, into a short second one.
 ` : opts.opening === 'keep' ? `
-THE FIRST PARAGRAPH of the Executive Summary: update its facts where the quarter changes them, and if what decides the company's future has changed, say so there. ${OPENING_RULES}
+THE FIRST PARAGRAPH of the Executive Summary: change it only where a fact in it is out of date. ${OPENING_RULES}
 ` : ''}
 EXISTING PROFILE${opts.fromQuarter ? ` (last updated for ${opts.fromQuarter})` : ''}:
 ${opts.existingProfile}
@@ -218,7 +215,7 @@ export function profileProblem(existing: string, revised: string, prompt?: strin
     if (prompt) {
         const opening = openingOf(revised), n = wordCount(opening);
         if (/\bexists to\b|category (leader|creator)|commodity player/i.test(opening)) return 'kept the old kind of first paragraph';
-        if (n < 40 || n > 160) return `had a first paragraph of ${n} words`;
+        if (n < 20 || n > 90) return `had a first paragraph of ${n} words`;
         const given = numbersIn(prompt); // a source's figure may be rounded
         const stray = numbersIn(opening).filter(x => !given.some(g => g === x || Number(g.toFixed(String(x).split('.')[1]?.length || 0)) === x));
         if (stray.length) return `had figures in its first paragraph that no source gives (${stray.join(', ')})`;
