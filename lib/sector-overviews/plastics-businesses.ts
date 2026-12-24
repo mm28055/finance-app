@@ -58,7 +58,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Garware Hi-Tech',
-        inShort: ["**Garware Hi-Tech Films makes specialty polyester films**: heat-blocking window films for cars and buildings, clear paint-protection film for cars, and industrial films. Most of it is exported.", "**Good:** record quarters in Q1 and Q2 FY27 (Q2 revenue +22%, operating profit +42%) from a richer product mix, a margin guide raised to 27% ±2, ₹933cr of cash and no debt. **Watch:** the US is about 45% of sales (its extra tariff has fallen from 50% to 10%) and its largest US paint-protection customer has talked of making its own film, promoter pay takes about 12% of profit, shipping delays from the Middle East war, and whether new lines sell at the same margins.", "**Verdict:** A strong business, but the price needs a little more growth than I expect."],
+        inShort: ["**Garware Hi-Tech Films makes specialty polyester films**: heat-blocking window films for cars and buildings, clear paint-protection film for cars, and industrial films. Most of it is exported.", "**Good:** record quarters in Q1 and Q2 FY27 (Q2 revenue +22%, operating profit +42%) from a richer product mix, a margin guide raised to 27% ±2, ₹933cr of cash and no debt. **Watch:** the US is about 45% of sales (its extra tariff has fallen from 50% to 10%) and its largest US paint-protection customer has talked of making its own film, promoter pay takes about 12% of profit, shipping delays from the Middle East war, and whether new lines sell at the same margins.", "**Verdict:** A strong business, but the price already asks for a lot."],
         tagline: "India's leading maker of specialty polyester films, making its own polyester chips and turning them into window films, paint-protection film and industrial films.",
         revenue: '₹2,120cr (FY26, consolidated)',
         products: [
@@ -137,7 +137,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Prince Pipes',
-        inShort: ["**One of India's top six plastic-pipe makers**, selling PVC, CPVC and other pipes for plumbing, drainage and farms through dealers.", "**Good:** the margin rose to 13% in Q1 FY27 on a better mix and new plants are built. **Bad:** volumes fell 7%, stock rose to 100 days, and the bathware business still loses money.", "**Verdict:** Promising, and after a small fall the price is on the edge of fitting (the check reads {label:Prince Pipes|fits} on 28 September), but it needs to show steady volume growth first."],
+        inShort: ["**One of India's top six plastic-pipe makers**, selling PVC, CPVC and other pipes for plumbing, drainage and farms through dealers.", "**Good:** the margin rose to 13% in Q1 FY27 on a better mix and new plants are built. **Bad:** volumes fell 7%, stock rose to 100 days, and the bathware business still loses money.", "**Verdict:** Promising, and after a small fall the price needs about {need:Prince Pipes|13}% growth a year, which looks reasonable for this business, but it needs to show steady volume growth first."],
         tagline: "A maker of plastic pipes and fittings for plumbing, drainage and agriculture, with a small bathware business.",
         revenue: '₹2,598cr (FY26, standalone)',
         products: [
@@ -191,7 +191,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'DDev Plastiks',
-        inShort: ["**India's leading maker of the plastic compounds that insulate and sheathe power cables**, with about a third of the market, six plants and exports to 55+ countries.", "**Good:** it earns 31% on capital because its plants are cheap, and it prices at cost plus a fixed spread per kilo. **Bad:** first-half FY27 volume grew only 1–2% against a 15% target, debtors rose to about ₹650cr by September as resin prices lifted every invoice, and only 47% of operating profit has turned into cash over five years.", "**Verdict:** The price asks for less growth than I expect, and the core business keeps compounding."],
+        inShort: ["**India's leading maker of the plastic compounds that insulate and sheathe power cables**, with about a third of the market, six plants and exports to 55+ countries.", "**Good:** it earns 31% on capital because its plants are cheap, and it prices at cost plus a fixed spread per kilo. **Bad:** first-half FY27 volume grew only 1–2% against a 15% target, debtors rose to about ₹650cr by September as resin prices lifted every invoice, and only 47% of operating profit has turned into cash over five years.", "**Verdict:** The price does not ask for much, and the core business keeps compounding."],
         tagline: "A cable-compound maker: it blends plastic resin with additives into the insulation and outer skin of power cables, and is starting a battery-storage assembly business.",
         revenue: '₹2,948cr (FY26, standalone)',
         products: [
@@ -221,7 +221,7 @@ const profiles: BusinessProfile[] = [
     {
         company: 'BLS Polymers',
         segment: 'Engineered plastics and films — products with a specification',
-        inShort: ["**A Goa maker of the plastic compounds that insulate power and telecom cables and coat oil, gas and water pipelines**, part of Delhi's BLS group, listed in November 2026 after a ₹255cr IPO.", "**Good:** manufacturing sales rose about 56% in H1 FY27 after three flat years, the operating margin has climbed from 4.5% (FY22) to 12–14%, and ₹78cr of IPO money takes capacity from 35,000 t to 87,000 t by FY28. **Bad:** about a third of FY26 revenue was low-margin resin resale (trading) and one customer took 32% of revenue, one supplier provides about 72% of its raw material, it is a small player next to DDev Plastiks, and its first results gave no volumes.", "**Verdict:** If the new lines fill as guided, I expect about 22% a year earnings growth; the price needs about {need:BLS Polymers|26}% a year, so it is {label:BLS Polymers|full}."],
+        inShort: ["**A Goa maker of the plastic compounds that insulate power and telecom cables and coat oil, gas and water pipelines**, part of Delhi's BLS group, listed in November 2026 after a ₹255cr IPO.", "**Good:** manufacturing sales rose about 56% in H1 FY27 after three flat years, the operating margin has climbed from 4.5% (FY22) to 12–14%, and ₹78cr of IPO money takes capacity from 35,000 t to 87,000 t by FY28. **Bad:** about a third of FY26 revenue was low-margin resin resale (trading) and one customer took 32% of revenue, one supplier provides about 72% of its raw material, it is a small player next to DDev Plastiks, and its first results gave no volumes.", "**Verdict:** The price needs about {need:BLS Polymers|26}% a year, so it depends on the new lines filling as guided."],
         tagline: "A cable- and pipe-coating compound maker: it blends polyethylene and PVC resin with additives at one plant near Mormugao port, and also resells resin.",
         revenue: '₹349cr (FY26, standalone)',
         products: [

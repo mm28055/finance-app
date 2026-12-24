@@ -54,7 +54,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Tips Music',
-        inShort: ["**A music label that owns 38,000-plus songs**, strongest in 1990s Hindi film music, and licenses them to YouTube, streaming apps, broadcasters, brands and venues.", "**Good:** a 73% margin, 118% return on capital and ₹345cr of cash, with nearly all profit paid out. Q2 FY27 revenue grew 35% and profit 23%. **Watch:** content spending is rising (₹71cr in H1 against ₹90–100cr for the year) and Q1 FY27 profit fell 4%, the CEO left in April and has not been replaced, the YouTube Shorts renewal was still unsigned in October, and more music comes from the promoters' own film company.", "**Verdict:** A superb business, but the price needs more growth than I expect."],
+        inShort: ["**A music label that owns 38,000-plus songs**, strongest in 1990s Hindi film music, and licenses them to YouTube, streaming apps, broadcasters, brands and venues.", "**Good:** a 73% margin, 118% return on capital and ₹345cr of cash, with nearly all profit paid out. Q2 FY27 revenue grew 35% and profit 23%. **Watch:** content spending is rising (₹71cr in H1 against ₹90–100cr for the year) and Q1 FY27 profit fell 4%, the CEO left in April and has not been replaced, the YouTube Shorts renewal was still unsigned in October, and more music comes from the promoters' own film company.", "**Verdict:** A superb business, but the price already asks for a lot."],
         tagline: "A catalogue-led music label (founded 1988, Taurani family) earning royalties and licence fees on 38,000-plus songs in 25-plus languages.",
         revenue: '₹376cr (FY26, standalone)',
         products: [
@@ -82,7 +82,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Saregama India',
-        inShort: ["**India's oldest music label and second-largest by revenue**, owning 1.8 lakh songs, and now also managing artists, staging live events and making short videos (RPSG group).", "**Good:** music revenue up 39% in Q1 FY27, first in new music across several languages, and exclusive rights to Bhansali films' music. **Bad:** ₹1,000cr of music buying has kept profit flat for three years, free cash flow was negative in FY26, and the auditors made the ₹325cr Bhansali stake a key audit matter.", "**Verdict:** A strong label, but the price needs faster profit growth than I expect."],
+        inShort: ["**India's oldest music label and second-largest by revenue**, owning 1.8 lakh songs, and now also managing artists, staging live events and making short videos (RPSG group).", "**Good:** music revenue up 39% in Q1 FY27, first in new music across several languages, and exclusive rights to Bhansali films' music. **Bad:** ₹1,000cr of music buying has kept profit flat for three years, free cash flow was negative in FY26, and the auditors made the ₹325cr Bhansali stake a key audit matter.", "**Verdict:** A strong label, but the price already asks for a lot."],
         tagline: "A music label with India's largest archive of old film songs, a fast-growing new-music business, and artist, events and video arms around it.",
         revenue: '₹985cr (FY26, consolidated)',
         products: [

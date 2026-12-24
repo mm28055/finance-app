@@ -3,7 +3,7 @@ import { peerSet, companyFigures } from '@/lib/peers';
 
 // GET /api/companies/[id]/peers
 // The company and its closest rivals with the figures that compare them (growth, margins,
-// returns, cash, debt, valuation, the note's growth estimate and call), for the card's
+// returns, cash, debt, valuation), for the card's
 // "Price assumes" and "Peers" tabs. Read from Screener pages cached for a day; nothing is stored.
 
 export const maxDuration = 60;

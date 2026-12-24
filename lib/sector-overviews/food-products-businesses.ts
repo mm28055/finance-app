@@ -63,7 +63,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'LT Foods',
-        inShort: ["**A global basmati-rice company**: Daawat is India's second-largest basmati brand, Royal takes more than 60% of US basmati imports and Golden Star leads US jasmine rice; North America is half of revenue.", "**Good:** basmati volume rose 11% in Q1 FY27 at a steady 13% segment margin despite 20–25% dearer paddy, FY26 free cash was ₹554cr and CRISIL upgraded it to AA. **Bad:** organic foods earn little (6% in H1 FY27), ready-to-heat meals lose money and the second US plant is late, the Q2 margin slipped to 11.0% on freight and advertising (company figure), and a ₹134cr insurance claim is still in court.", "**Verdict:** The best-placed rice company, at a price that fits my estimate."],
+        inShort: ["**A global basmati-rice company**: Daawat is India's second-largest basmati brand, Royal takes more than 60% of US basmati imports and Golden Star leads US jasmine rice; North America is half of revenue.", "**Good:** basmati volume rose 11% in Q1 FY27 at a steady 13% segment margin despite 20–25% dearer paddy, FY26 free cash was ₹554cr and CRISIL upgraded it to AA. **Bad:** organic foods earn little (6% in H1 FY27), ready-to-heat meals lose money and the second US plant is late, the Q2 margin slipped to 11.0% on freight and advertising (company figure), and a ₹134cr insurance claim is still in court.", "**Verdict:** The best-placed rice company, at a price that needs about {need:LT Foods|14}% growth a year, which looks reasonable for this business."],
         tagline: "A branded basmati and specialty-rice company that buys, ages, mills and packs rice in India and sells it in 85+ countries, with organic foods and ready meals on the side.",
         revenue: '₹10,946cr (FY26, consolidated)',
         products: [
@@ -118,7 +118,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Godrej Agrovet',
-        inShort: ["**A Godrej group agri-business**: India's largest organised animal-feed maker and largest domestic crude-palm-oil producer, plus crop protection (with 67% of Astec LifeSciences), Godrej Jersey dairy and Yummiez frozen foods.", "**Good:** working capital cut from 84 days to 10 (partly through supplier financing), return on capital near 19%, and it pays out about half its profit. **Bad:** Q1 FY27 profit before tax fell 8% as the driest June in about a century hit crop protection and milk costs squeezed dairy, and ‘mid-teens’ profit growth became ‘double-digit’ within three months.", "**Verdict:** A better-run portfolio having a bad-weather year; the price needs more growth than I expect."],
+        inShort: ["**A Godrej group agri-business**: India's largest organised animal-feed maker and largest domestic crude-palm-oil producer, plus crop protection (with 67% of Astec LifeSciences), Godrej Jersey dairy and Yummiez frozen foods.", "**Good:** working capital cut from 84 days to 10 (partly through supplier financing), return on capital near 19%, and it pays out about half its profit. **Bad:** Q1 FY27 profit before tax fell 8% as the driest June in about a century hit crop protection and milk costs squeezed dairy, and ‘mid-teens’ profit growth became ‘double-digit’ within three months.", "**Verdict:** A better-run portfolio having a bad-weather year; the price needs about {need:Godrej Agrovet|15}% growth a year, which looks demanding for this business."],
         tagline: "A diversified farm business selling cattle and fish feed, crude palm oil, crop chemicals, milk and frozen foods, mostly to Indian farmers and households.",
         revenue: '₹10,233cr (FY26, consolidated)',
         products: [
@@ -829,7 +829,7 @@ const profiles: BusinessProfile[] = [
             }
         ],
         "position": "**The largest private branded paneer maker in India** with 19% of organised packaged paneer, about 12% of cheese in the South and about 13% of yogurt among private players (RHP, CRISIL).",
-        "money": "Screener shows **₹1,677cr of borrowings at March 2026**; the IPO added ₹1,428cr of new money in August, of which ₹497cr goes to repay loans and ₹625cr to plant expansion and coolers, so net debt after the IPO is roughly ₹250cr on my estimate (March borrowings less the new money). **Free cash was negative in each of FY23–FY26 (−₹765cr in total)** because it spent heavily on the plant, though operating cash was 81% of operating profit. Promoters hold **79.51%**.",
+        "money": "Screener shows **₹1,677cr of borrowings at March 2026**; the IPO added ₹1,428cr of new money in August, of which ₹497cr goes to repay loans and ₹625cr to plant expansion and coolers, so estimated net debt after the IPO is roughly ₹250cr (March borrowings less the new money). **Free cash was negative in each of FY23–FY26 (−₹765cr in total)** because it spent heavily on the plant, though operating cash was 81% of operating profit. Promoters hold **79.51%**.",
         "watch": [
             "Margin holding near 15% as Tamil Nadu milk prices rise.",
             "Growth outside the South, now about 31% of sales.",

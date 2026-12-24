@@ -63,7 +63,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'V2 Retail',
-        inShort: ["**A fast-growing value-fashion chain**, selling cheap clothes (₹308 a piece on average) to lower-middle-income families from 400+ large stores in smaller towns.", "**Good:** revenue up 63% in FY26 and 42% in H1 FY27, 106 stores opened in H1, and new stores make an operating profit from their first month. **Bad:** operating cash was −₹103cr in FY26; in Q2 FY27 same-store sales fell 14.9% (+0.5% after the festive shift into Q3), stock rose to ₹1,448cr and bank borrowing doubled to ₹528cr; the auditor flagged a ₹12.88cr advance outstanding since 2019.", "**Verdict:** The fastest grower here, at a price that fits my estimate."],
+        inShort: ["**A fast-growing value-fashion chain**, selling cheap clothes (₹308 a piece on average) to lower-middle-income families from 400+ large stores in smaller towns.", "**Good:** revenue up 63% in FY26 and 42% in H1 FY27, 106 stores opened in H1, and new stores make an operating profit from their first month. **Bad:** operating cash was −₹103cr in FY26; in Q2 FY27 same-store sales fell 14.9% (+0.5% after the festive shift into Q3), stock rose to ₹1,448cr and bank borrowing doubled to ₹528cr; the auditor flagged a ₹12.88cr advance outstanding since 2019.", "**Verdict:** The fastest grower here, at a price that needs about {need:V2 Retail|17}% growth a year, which looks reasonable for this business."],
         tagline: "A value-fashion chain of large stand-alone stores in tier-2 and tier-3 towns, selling family clothing at low prices.",
         revenue: '₹3,067cr (FY26, consolidated)',
         products: [
@@ -89,7 +89,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Aditya Birla Lifesty',
-        inShort: ["**India's biggest branded menswear company**, owning Louis Philippe, Van Heusen, Allen Solly and Peter England, with Reebok, Van Heusen Innerwear and American Eagle as younger businesses; it was demerged from ABFRL in 2025.", "**Good:** revenue up 10% or more for four quarters (Q2 FY27 +11% to ₹2,266cr, profit more than doubled to ₹53cr), same-store growth of 5–8% and a slowly rising margin. **Bad:** leases, depreciation and interest leave net profit near 2% of revenue, net debt before leases fell only ₹55cr in FY26, inventory days are 252, and it may owe ABFRL ₹272cr for an old GST demand.", "**Verdict:** A healthy brand business that keeps little of its profit; the price needs slightly more growth than I expect."],
+        inShort: ["**India's biggest branded menswear company**, owning Louis Philippe, Van Heusen, Allen Solly and Peter England, with Reebok, Van Heusen Innerwear and American Eagle as younger businesses; it was demerged from ABFRL in 2025.", "**Good:** revenue up 10% or more for four quarters (Q2 FY27 +11% to ₹2,266cr, profit more than doubled to ₹53cr), same-store growth of 5–8% and a slowly rising margin. **Bad:** leases, depreciation and interest leave net profit near 2% of revenue, net debt before leases fell only ₹55cr in FY26, inventory days are 252, and it may owe ABFRL ₹272cr for an old GST demand.", "**Verdict:** A healthy brand business that keeps little of its profit; the price needs about {need:Aditya Birla Lifesty|20}% growth a year, which looks a little demanding for this business."],
         tagline: "India's largest branded menswear business, with four national brands sold through 3,362 stores, department stores, multi-brand shops and online.",
         revenue: '₹8,396cr (FY26, consolidated)',
         products: [
@@ -117,7 +117,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'V-Mart Retail',
-        inShort: ["**A value-fashion chain for small-town India**, with about 600 stores under the V-Mart name in the north and east and Unlimited in the south, plus the LimeRoad website.", "**Good:** best-ever profit (₹124cr) in FY26, same-store sales +9% in Q1 with footfall up 39%, and bank debt near nil. **Bad:** the margin after rent is 7.6%, net profit is only 3–4% of sales, and raw materials are up about 10% with only 3–5% of price room.", "**Verdict:** Repaired and improving; the price needs slightly more growth than I expect."],
+        inShort: ["**A value-fashion chain for small-town India**, with about 600 stores under the V-Mart name in the north and east and Unlimited in the south, plus the LimeRoad website.", "**Good:** best-ever profit (₹124cr) in FY26, same-store sales +9% in Q1 with footfall up 39%, and bank debt near nil. **Bad:** the margin after rent is 7.6%, net profit is only 3–4% of sales, and raw materials are up about 10% with only 3–5% of price room.", "**Verdict:** Repaired and improving; the price already asks for a lot."],
         tagline: "A value-fashion and general-goods chain for families in tier-2 to tier-4 towns, with a southern chain and a small online marketplace.",
         revenue: '₹3,789cr (FY26, standalone)',
         products: [
@@ -144,7 +144,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Aditya Vision',
-        inShort: ["**The leading electronics and appliance chain in Bihar**, with 210 stores in Bihar, Jharkhand, Uttar Pradesh and Chhattisgarh selling ACs, fridges, TVs and phones of the big brands.", "**Good:** revenue has grown about 31% a year since FY22, same-store sales rose 18% in each of the last two quarters, and it has never closed a store. **Bad:** stock ties up cash (inventory days up from 108 to 136, operating cash negative in FY24 and FY25), results depend on the summer, and promoters sold down from 53% to 47%.", "**Verdict:** A fine local franchise, but stock has eaten the cash: operating cash was ₹78cr against ₹399cr of profit over FY22–FY26 (20%), though FY26 converted 64%; the price also needs slightly more growth than I expect."],
+        inShort: ["**The leading electronics and appliance chain in Bihar**, with 210 stores in Bihar, Jharkhand, Uttar Pradesh and Chhattisgarh selling ACs, fridges, TVs and phones of the big brands.", "**Good:** revenue has grown about 31% a year since FY22, same-store sales rose 18% in each of the last two quarters, and it has never closed a store. **Bad:** stock ties up cash (inventory days up from 108 to 136, operating cash negative in FY24 and FY25), results depend on the summer, and promoters sold down from 53% to 47%.", "**Verdict:** A fine local franchise, but stock has eaten the cash: operating cash was ₹78cr against ₹399cr of profit over FY22–FY26 (20%), though FY26 converted 64%; the price also already asks for a lot."],
         tagline: "A regional chain of consumer-electronics and appliance stores in the Hindi heartland, led by Bihar.",
         revenue: '₹2,672cr (FY26, standalone)',
         products: [
@@ -170,7 +170,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Arvind Fashions',
-        inShort: ["**A house of licensed and owned clothing brands**: U.S. Polo Assn., Tommy Hilfiger and Calvin Klein (the last two through a 50:50 venture with PVH), Arrow and Flying Machine, sold through 1,030 brand stores, 9,000+ multi-brand shops and online.", "**Good:** same-store growth up to 11.6%, gross margin 56.7% with less discounting, and CARE turned its outlook positive. **Bad:** inventory days rose from 163 to 211 in two years, profit to Arvind's shareholders was only ₹10cr in Q1, and its biggest brands are licensed, not owned; no extension of the Tommy Hilfiger licence beyond December 2026 has been disclosed. Stock rose again in Q2 FY27, to about ₹1,828cr.", "**Verdict:** Improving brands, swelling stock: the price now roughly matches the growth I expect, but I want stock falling before owning it."],
+        inShort: ["**A house of licensed and owned clothing brands**: U.S. Polo Assn., Tommy Hilfiger and Calvin Klein (the last two through a 50:50 venture with PVH), Arrow and Flying Machine, sold through 1,030 brand stores, 9,000+ multi-brand shops and online.", "**Good:** same-store growth up to 11.6%, gross margin 56.7% with less discounting, and CARE turned its outlook positive. **Bad:** inventory days rose from 163 to 211 in two years, profit to Arvind's shareholders was only ₹10cr in Q1, and its biggest brands are licensed, not owned; no extension of the Tommy Hilfiger licence beyond December 2026 has been disclosed. Stock rose again in Q2 FY27, to about ₹1,828cr.", "**Verdict:** Improving brands, swelling stock: the price now needs about {need:Arvind Fashions|17}% growth a year, which looks reasonable for this business, but I want stock falling before owning it."],
         tagline: "A branded-apparel company selling mostly licensed international brands through its own and franchised stores, multi-brand shops, department stores and online.",
         revenue: '₹5,266cr (FY26, consolidated)',
         products: [
@@ -249,7 +249,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Electronics Mart Ind',
-        inShort: ["**India's fourth-largest electronics and appliance chain** (company claim), with 227 large Bajaj Electronics stores, mainly in Hyderabad, Andhra Pradesh and Telangana, plus Delhi NCR.", "**Good:** a record Q1 (revenue +39%, profit ₹121cr, more than all of FY26), younger stores' margins up to 8.1%, and ₹560cr of stock loans repaid. **Bad:** it rode a hot summer after a cool one, FY26 profit had fallen 33%, and promoters personally guarantee its bank lines.", "**Verdict:** A record summer, not a new normal; the price needs more growth than I expect."],
+        inShort: ["**India's fourth-largest electronics and appliance chain** (company claim), with 227 large Bajaj Electronics stores, mainly in Hyderabad, Andhra Pradesh and Telangana, plus Delhi NCR.", "**Good:** a record Q1 (revenue +39%, profit ₹121cr, more than all of FY26), younger stores' margins up to 8.1%, and ₹560cr of stock loans repaid. **Bad:** it rode a hot summer after a cool one, FY26 profit had fallen 33%, and promoters personally guarantee its bank lines.", "**Verdict:** A record summer, not a new normal; the price needs about {need:Electronics Mart Ind|14}% growth a year, which looks demanding for this business."],
         tagline: "A regional chain of large consumer-electronics and appliance stores, the market leader in Hyderabad, now expanding into Delhi NCR and Kolkata.",
         revenue: '₹7,183cr (FY26, consolidated)',
         products: [
@@ -304,7 +304,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Vedant Fashions (Manyavar)',
-        inShort: ["**India's biggest wedding and celebration-wear brand**, selling Manyavar menswear, Mohey bridal wear and three smaller labels through about 500 stores that franchisees run.", "**Good:** a 44% operating margin, full-price selling, no bank debt and about ₹1,200cr of investments. **Bad:** revenue has been flat for three years, profit has fallen for two, since September 2025 its dearer clothes carry 18% GST, and ₹64.9cr of sales went to franchises run by promoter relatives.", "**Verdict:** A superb model that has stopped growing; the price needs far more growth than I expect."],
+        inShort: ["**India's biggest wedding and celebration-wear brand**, selling Manyavar menswear, Mohey bridal wear and three smaller labels through about 500 stores that franchisees run.", "**Good:** a 44% operating margin, full-price selling, no bank debt and about ₹1,200cr of investments. **Bad:** revenue has been flat for three years, profit has fallen for two, since September 2025 its dearer clothes carry 18% GST, and ₹64.9cr of sales went to franchises run by promoter relatives.", "**Verdict:** A superb model that has stopped growing; the price already asks for a great deal."],
         tagline: "India's leading branded celebration-wear company, selling wedding and festive clothes through franchisee-run Manyavar and Mohey stores.",
         revenue: '₹1,435cr (FY26, standalone)',
         products: [
@@ -386,7 +386,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'SG Mart',
-        inShort: ["**A steel processing and distribution company** in the APL Apollo group: it buys steel from mills, cuts and shapes it in service centres, makes solar-panel mounting frames and steel profiles, and sells to about 2,500 mostly small businesses.", "**Good:** the margin rose from 1% to 4.5% as low-margin trading shrank, ₹687cr of net cash, and CRISIL upgraded it to AA-. **Bad:** solar runs at about 11,000 tonnes a quarter, well under May's promise, promised per-tonne margins were cut, and capex of about ₹1,500cr more is planned over 2–3 years; H1 FY27 operating cash covered ₹250cr of capex.", "**Verdict:** Real progress, but the promises run ahead of delivery and the price needs more growth than I expect."],
+        inShort: ["**A steel processing and distribution company** in the APL Apollo group: it buys steel from mills, cuts and shapes it in service centres, makes solar-panel mounting frames and steel profiles, and sells to about 2,500 mostly small businesses.", "**Good:** the margin rose from 1% to 4.5% as low-margin trading shrank, ₹687cr of net cash, and CRISIL upgraded it to AA-. **Bad:** solar runs at about 11,000 tonnes a quarter, well under May's promise, promised per-tonne margins were cut, and capex of about ₹1,500cr more is planned over 2–3 years; H1 FY27 operating cash covered ₹250cr of capex.", "**Verdict:** Real progress, but the promises run ahead of delivery and the price already asks for a lot."],
         tagline: "A steel service-centre and processed-steel company linked to APL Apollo, moving from thin-margin trading to cutting, shaping and coating steel.",
         revenue: '₹6,315cr (FY26, consolidated)',
         products: [
@@ -413,7 +413,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Landmark Cars',
-        inShort: ["**A multi-brand car dealer**: 141 showrooms and workshops in 12 states selling and servicing Mercedes-Benz, Honda, Volkswagen, MG, BYD, Mahindra, Kia and other brands.", "**Good:** Q1 revenue up 22%, profit roughly doubled, costs falling as a share of sales, and about 95% of operating profit turned into cash. **Bad:** net profit is about 1% of revenue, return on capital is about 9%, net debt is ₹581cr, carmakers set its margins, and some insurance and advertising business goes through promoter-linked firms.", "**Verdict:** Recovering from a low base, on thin margins; the price needs more growth than I expect."],
+        inShort: ["**A multi-brand car dealer**: 141 showrooms and workshops in 12 states selling and servicing Mercedes-Benz, Honda, Volkswagen, MG, BYD, Mahindra, Kia and other brands.", "**Good:** Q1 revenue up 22%, profit roughly doubled, costs falling as a share of sales, and about 95% of operating profit turned into cash. **Bad:** net profit is about 1% of revenue, return on capital is about 9%, net debt is ₹581cr, carmakers set its margins, and some insurance and advertising business goes through promoter-linked firms.", "**Verdict:** Recovering from a low base, on thin margins; the price needs about {need:Landmark Cars|17}% growth a year, which looks demanding for this business."],
         tagline: "A multi-brand car dealership group, from Mercedes-Benz to BYD, whose workshops earn most of its profit.",
         revenue: '₹4,896cr (FY26, consolidated)',
         products: [
@@ -994,7 +994,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Bata India',
-        inShort: ["**India's largest footwear retailer**: Bata, Hush Puppies, Power, North Star and Floatz sold through 2,000+ stores and 17,000 multi-brand outlets; 50.16% owned by the Swiss-based Bata group.", "**Good:** full-price sales rose from 73% to 88%, stock fell 37%, and it made ₹530cr of free cash in FY26 with no bank debt. **Bad:** revenue has been flat for four years, payments to Bata group companies rose to about ₹92cr, and a new chief executive arrives just as a new range reaches shops.", "**Verdict:** A cleaner business that still does not grow; the price needs more growth than I expect."],
+        inShort: ["**India's largest footwear retailer**: Bata, Hush Puppies, Power, North Star and Floatz sold through 2,000+ stores and 17,000 multi-brand outlets; 50.16% owned by the Swiss-based Bata group.", "**Good:** full-price sales rose from 73% to 88%, stock fell 37%, and it made ₹530cr of free cash in FY26 with no bank debt. **Bad:** revenue has been flat for four years, payments to Bata group companies rose to about ₹92cr, and a new chief executive arrives just as a new range reaches shops.", "**Verdict:** A cleaner business that still does not grow; the price already asks for a lot."],
         tagline: "India's largest footwear retailer and best-known shoe brand, selling its own and licensed brands through company stores, franchisees, dealers and online.",
         revenue: '₹3,516cr (FY26, consolidated)',
         products: [
@@ -1022,7 +1022,7 @@ const profiles: BusinessProfile[] = [
     {
         company: 'SS Retail',
         segment: 'Electronics and cars',
-        inShort: ["**Western India's largest mobile-phone store chain (SS Mobile)**: 574 stores in 228 towns across Maharashtra, Goa, Karnataka, Madhya Pradesh and Gujarat, mostly small stores in tier II/III towns run by local partners; listed in September 2026.", "**Good:** revenue grew about 40% a year over FY24–FY26 and 87% in Q2 FY27, profit 160%; gross margin rose to 12.7% as pre-owned phones and accessories grew, and CRISIL upgraded it to A. **Bad:** it keeps only about 5–6 paise of operating profit per rupee; almost all growth this year is higher phone prices, not more phones; phones are 86% of sales and Maharashtra about 90%; and stock ate the cash: operating cash was −₹211cr in H1 FY27 as inventory jumped from ₹322cr to ₹583cr.", "**Verdict:** A fast, well-run regional chain whose plan (750 stores and revenue doubled by FY28) is believable, but which has yet to turn profit into cash: operating cash over FY23–FY26 was ₹37cr against ₹138cr of profit. I expect about 25% a year earnings growth over three to five years, and the price needs about {need:SS Retail|26}% a year, so it {label:SS Retail|fits}."],
+        inShort: ["**Western India's largest mobile-phone store chain (SS Mobile)**: 574 stores in 228 towns across Maharashtra, Goa, Karnataka, Madhya Pradesh and Gujarat, mostly small stores in tier II/III towns run by local partners; listed in September 2026.", "**Good:** revenue grew about 40% a year over FY24–FY26 and 87% in Q2 FY27, profit 160%; gross margin rose to 12.7% as pre-owned phones and accessories grew, and CRISIL upgraded it to A. **Bad:** it keeps only about 5–6 paise of operating profit per rupee; almost all growth this year is higher phone prices, not more phones; phones are 86% of sales and Maharashtra about 90%; and stock ate the cash: operating cash was −₹211cr in H1 FY27 as inventory jumped from ₹322cr to ₹583cr.", "**Verdict:** A fast, well-run regional chain whose plan (750 stores and revenue doubled by FY28) is believable, but which has yet to turn profit into cash: operating cash over FY23–FY26 was ₹37cr against ₹138cr of profit. The price needs about {need:SS Retail|26}% a year of earnings growth."],
         tagline: 'A mobile-phone retailer selling new and pre-owned phones, accessories and some electronics through company-owned and partner-run stores in western and central India.',
         revenue: '₹2,351cr (FY26, consolidated)',
         products: [

@@ -55,7 +55,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Jyothy Labs',
-        inShort: ["**A home and personal care company** behind Ujala fabric whitener, Henko and Mr White detergents, Exo dishwash, Maxo mosquito repellents and Margo soap, sold through about 4 million shops.", "**Good:** debt-free with about ₹850cr of cash (company, August; ₹764cr on Screener), a 29% return on capital and strong cash generation. **Bad:** the Q1 FY27 operating margin halved to 8% as crude-linked chemicals and plastics soared, and it lost Pril and Fa, about 7–8% of sales, when Henkel's licences ended on 31 May, after telling investors on 4 May it would invest behind Pril. In Q2 the margin fell further, to 2.5%.", "**Verdict:** Margins have recovered after past crude spikes, but the price already asks for more growth than I expect."],
+        inShort: ["**A home and personal care company** behind Ujala fabric whitener, Henko and Mr White detergents, Exo dishwash, Maxo mosquito repellents and Margo soap, sold through about 4 million shops.", "**Good:** debt-free with about ₹850cr of cash (company, August; ₹764cr on Screener), a 29% return on capital and strong cash generation. **Bad:** the Q1 FY27 operating margin halved to 8% as crude-linked chemicals and plastics soared, and it lost Pril and Fa, about 7–8% of sales, when Henkel's licences ended on 31 May, after telling investors on 4 May it would invest behind Pril. In Q2 the margin fell further, to 2.5%.", "**Verdict:** Margins have recovered after past crude spikes, but the price already asks for a lot."],
         tagline: "An Indian household-goods company, strongest in fabric whiteners, detergents and dishwash bars, with smaller personal-care and mosquito-repellent businesses.",
         revenue: '₹2,944cr (FY26, standalone)',
         products: [
@@ -138,7 +138,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Campus Activewear',
-        inShort: ["**India's largest sports and athleisure shoe brand**, selling about 26 million pairs a year at about ₹680 a pair through 31,000 retailers, its own stores and online.", "**Good:** it grew 12% in FY26 against an industry at 7–8%, and kept an 8% price rise while Q1 FY27 volume rose 11.7%. **Watch:** free cash fell to ₹46cr, stock rose to ₹500cr, the CFO resigned in June and the auditor said its FY26 audit trail was not preserved.", "**Verdict:** It is taking share, but the price needs more growth than I expect."],
+        inShort: ["**India's largest sports and athleisure shoe brand**, selling about 26 million pairs a year at about ₹680 a pair through 31,000 retailers, its own stores and online.", "**Good:** it grew 12% in FY26 against an industry at 7–8%, and kept an 8% price rise while Q1 FY27 volume rose 11.7%. **Watch:** free cash fell to ₹46cr, stock rose to ₹500cr, the CFO resigned in June and the auditor said its FY26 audit trail was not preserved.", "**Verdict:** It is taking share, but the price already asks for a lot."],
         tagline: "A mass-market sports-shoe brand that assembles all its shoes in its own plants and sells through dealers, marketplaces and its own stores.",
         revenue: '₹1,774cr (FY26, standalone)',
         products: [
@@ -166,7 +166,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Wakefit Innovations',
-        inShort: ["**A direct-to-consumer home brand**: mattresses (about two-thirds of sales), furniture and furnishings, made in its own plants and sold online and through 165 of its own stores; listed in December 2025.", "**Good:** revenue grew 17% in Q1 FY27, FY26 was its first profitable year, and new stores pay back in 10–11 months. **Bad:** its margin after rent was only 7.5% in FY26, trailing profit includes a ₹98cr one-time tax credit, 43% of Q1 pre-tax profit was interest on IPO cash, and it has had three CFOs since 2023.", "**Verdict:** Improving fast, but on underlying profit the price needs more growth than I expect."],
+        inShort: ["**A direct-to-consumer home brand**: mattresses (about two-thirds of sales), furniture and furnishings, made in its own plants and sold online and through 165 of its own stores; listed in December 2025.", "**Good:** revenue grew 17% in Q1 FY27, FY26 was its first profitable year, and new stores pay back in 10–11 months. **Bad:** its margin after rent was only 7.5% in FY26, trailing profit includes a ₹98cr one-time tax credit, 43% of Q1 pre-tax profit was interest on IPO cash, and it has had three CFOs since 2023.", "**Verdict:** Improving fast, but on underlying profit the price needs about {need:Wakefit Innovations|16}% growth a year, which looks demanding for this business."],
         tagline: "An online-born mattress and furniture brand that makes its own foam, mattresses and furniture and now sells almost as much through stores and dealers as online.",
         revenue: '₹1,489cr (FY26, standalone)',
         products: [
@@ -250,7 +250,7 @@ const profiles: BusinessProfile[] = [
     {
         company: 'Emami',
         segment: 'Personal and home care brands',
-        inShort: ["**A Kolkata maker of Ayurvedic and herbal personal care and healthcare brands**: Navratna cool oil, BoroPlus antiseptic cream, Zandu balm, Kesh King, 7 Oils in One and Smart & Handsome, plus four bought-in online brands (The Man Company, Brillare, AloFrut, Vedix).", "**Good:** sales jumped 36% in Q2 FY27 (24% like-for-like) as the old brands revived, it returns 28% on capital and it handed back ₹496cr in a buyback and dividend. **Bad:** the operating margin fell from 27% in FY25 to 20% in Q2 as input costs and lower-margin new brands bit, the tax rate rose to about 25%, so Q2 profit fell 3%, and promoters have about 8% of the company pledged.", "**Verdict:** Growth is back, but margins and tax hold earnings growth to about 11% a year, against about {need:Emami|15}% the price needs ({label:Emami|full})."],
+        inShort: ["**A Kolkata maker of Ayurvedic and herbal personal care and healthcare brands**: Navratna cool oil, BoroPlus antiseptic cream, Zandu balm, Kesh King, 7 Oils in One and Smart & Handsome, plus four bought-in online brands (The Man Company, Brillare, AloFrut, Vedix).", "**Good:** sales jumped 36% in Q2 FY27 (24% like-for-like) as the old brands revived, it returns 28% on capital and it handed back ₹496cr in a buyback and dividend. **Bad:** the operating margin fell from 27% in FY25 to 20% in Q2 as input costs and lower-margin new brands bit, the tax rate rose to about 25%, so Q2 profit fell 3%, and promoters have about 8% of the company pledged.", "**Verdict:** Growth is back, but margins and tax hold back earnings growth, and the price needs about {need:Emami|15}% a year."],
         tagline: "An Indian personal-care and OTC-healthcare company built on niche Ayurvedic brands, now adding fast-growing online-first brands.",
         revenue: '₹3,780cr (FY26, consolidated)',
         products: [

@@ -103,7 +103,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Triveni Turbine',
-        inShort: ["**One of the world's leading makers of industrial steam turbines** up to 100 MW, plus a growing spares and service business.", "**Good:** high returns, net cash, and customers pay in advance. **Bad:** it prices orders a year ahead, so cost rises hit margins (down to 12% in Q1).", "**Verdict:** The price needs far more growth than the 14% a year I expect, now that management has lowered its margin target."],
+        inShort: ["**One of the world's leading makers of industrial steam turbines** up to 100 MW, plus a growing spares and service business.", "**Good:** high returns, net cash, and customers pay in advance. **Bad:** it prices orders a year ahead, so cost rises hit margins (down to 12% in Q1).", "**Verdict:** The price already asks for a lot, now that management has lowered its margin target."],
         tagline: "One of the world's leading makers of industrial steam turbines up to 100 MW, with 6,000+ installed in 80+ countries.",
         revenue: '₹2,181cr (FY26, consolidated)',
         products: [
@@ -194,7 +194,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Salzer Electronics',
-        inShort: ["**Makes industrial switches, wires and cables**, much of it for other brands.", "**Good:** steady revenue growth. **Bad:** low returns, copper price rises hit margins with a lag, and net debt is about 4 years of operating profit.", "**Verdict:** The price fits my estimate, but margin guidance has been cut twice and it is more indebted than its P/E suggests."],
+        inShort: ["**Makes industrial switches, wires and cables**, much of it for other brands.", "**Good:** steady revenue growth. **Bad:** low returns, copper price rises hit margins with a lag, and net debt is about 4 years of operating profit.", "**Verdict:** The price needs about {need:Salzer Electronics|13}% growth a year, which looks reasonable for this business, but margin guidance has been cut twice and it is more indebted than its P/E suggests."],
         tagline: "Coimbatore-based maker of industrial switchgear, wires and cables, and building electrical products, with a large white-label business.",
         revenue: '₹1,758cr (FY26, consolidated)',
         products: [
@@ -254,7 +254,7 @@ const profiles: BusinessProfile[] = [
     // ── Wind and structures ──────────────────────────────────────────────────
     {
         company: 'Inox Wind',
-        inShort: ["**Wind-turbine maker** from the Inox GFL group, with a 4.4 GW order book.", "**Good:** big order book and margins around 20%. **Bad:** it has used far more cash than it earned, missed guidance three quarters running, relies on group orders, keeps issuing shares, and its auditor flags ₹55.8cr of invoked guarantees on group wind projects.", "**Verdict:** The price needs about {need:Inox Wind|21}% growth a year; after repeated misses and dilution I expect about 14%."],
+        inShort: ["**Wind-turbine maker** from the Inox GFL group, with a 4.4 GW order book.", "**Good:** big order book and margins around 20%. **Bad:** it has used far more cash than it earned, missed guidance three quarters running, relies on group orders, keeps issuing shares, and its auditor flags ₹55.8cr of invoked guarantees on group wind projects.", "**Verdict:** The price needs about {need:Inox Wind|21}% growth a year, after repeated misses and dilution."],
         tagline: "Wind-turbine maker from the Inox GFL group, with a 4.4 GW order book; group companies service the turbines and are major buyers.",
         revenue: '₹4,397cr (FY26, consolidated)',
         products: [
@@ -510,7 +510,7 @@ const profiles: BusinessProfile[] = [
     {
         company: 'Vivid Electromech',
         segment: "Conductors, cables, meters and switchgear — grid spending",
-        inShort: ["**A Navi Mumbai maker of low- and medium-voltage electrical panels** and power distribution units (PDUs) for data centres, metros, factories and solar plants. About half its sales are to data centres such as STT, CtrlS and AdaniConneX.", "**Good:** sales tripled in three years to ₹200cr, the operating margin rose from 3% to 23%, it holds a ₹307cr order book, and a new plant at Ambernath triples capacity from December 2026. **Bad:** profit barely turns into cash (customers took 213 days to pay in FY26, and H1 FY27 operating cash was −₹55cr), the plant is four months late, one customer is about a third of sales, and it trades with the promoters' own firms.", "**Verdict:** I expect about 22% a year of earnings growth, more than the {need:Vivid Electromech|17}% the price needs, but I want to see cash collected before trusting it."],
+        inShort: ["**A Navi Mumbai maker of low- and medium-voltage electrical panels** and power distribution units (PDUs) for data centres, metros, factories and solar plants. About half its sales are to data centres such as STT, CtrlS and AdaniConneX.", "**Good:** sales tripled in three years to ₹200cr, the operating margin rose from 3% to 23%, it holds a ₹307cr order book, and a new plant at Ambernath triples capacity from December 2026. **Bad:** profit barely turns into cash (customers took 213 days to pay in FY26, and H1 FY27 operating cash was −₹55cr), the plant is four months late, one customer is about a third of sales, and it trades with the promoters' own firms.", "**Verdict:** The price needs only about {need:Vivid Electromech|17}% a year, which looks reasonable for this business, but I want to see cash collected first."],
         tagline: "A family-run electrical panel maker and system integrator founded in 1990 and run by Sameer Attavar; ABB's licensee for ArTu K switchboards; listed on NSE's SME platform in April 2026 at ₹555 a share.",
         revenue: '₹200cr (FY26, standalone)',
         products: [

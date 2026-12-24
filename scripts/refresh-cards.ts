@@ -12,9 +12,8 @@
  *      scripts/pictures/redraw.ts then redraws the capacity pictures.
  *
  * Claude only, no Gemini: when the plan's limit is reached the run stops, and the calls left are read the next night.
- * What needs a person's judgement (a verdict the two readings disagree on, a growth estimate the call puts in
- * doubt) goes to the weekly review. Calls done are listed in lib/sector-overviews/cards-refreshed.json, which
- * check-note-coverage.ts reads so that the review is not asked to do them again.
+ * A verdict line the two readings disagree on, and only that, gets a third reading; unless it plainly backs a change,
+ * the old line stays. Nothing is passed to the weekly review. Calls done: lib/sector-overviews/cards-refreshed.json.
  *
  *   npx tsx scripts/refresh-cards.ts --parallel=5 --minutes=60          (starts no new call after an hour)
  *   npx tsx scripts/refresh-cards.ts --company="Nocil,CEAT" --local     (transcripts from .local-transcripts/)
@@ -56,7 +55,7 @@ interface Edit { path: string; old: string; new: string; quote: string; source?:
 interface CapEdit { field: typeof CAP_FIELDS[number]; new: string; quote: string }
 interface ProjEdit { id: string; status?: string; revision?: string; cost?: string; adds?: string; quote: string }
 interface NewProject { name: string; what: string; cost?: string; expectedStart?: string; adds?: string; capacityAdd?: string; status: string; quote: string; milestones?: { text: string; due: string }[] }
-interface Answer { card?: Edit[]; capacity?: CapEdit[]; projects?: ProjEdit[]; newProjects?: NewProject[]; growth?: { why: string; quote: string } | null }
+interface Answer { card?: Edit[]; capacity?: CapEdit[]; projects?: ProjEdit[]; newProjects?: NewProject[] }
 interface Verdicts { checks?: { n: number; keep: boolean; new?: string; why?: string }[] }
 
 class LimitReached extends Error { }
@@ -76,7 +75,7 @@ async function ask<T>(p: string): Promise<T> {
 
 const YEARS = 'Indian financial years end in March: FY27 is April 2026 to March 2027, so Q1 = Apr–Jun, Q2 = Jul–Sep, Q3 = Oct–Dec, Q4 = Jan–Mar.';
 
-function prompt(c: Call, text: string, card: { path: string; text: string }[], cap: Capacity | undefined, projects: Project[], stones: Checkpoint[], figures: string, filings: string, growth: number | null | undefined): string {
+function prompt(c: Call, text: string, card: { path: string; text: string }[], cap: Capacity | undefined, projects: Project[], stones: Checkpoint[], figures: string, filings: string): string {
     return `You keep the business card of ${c.company} (India) up to date for a long-term investor who is not a finance professional. Its ${c.quarter} results call was held on ${c.callDate || 'a date not given'}. Today is ${today}. ${YEARS}
 
 THE CARD NOW (each line is a field path, then its text)
@@ -87,8 +86,6 @@ ${cap ? CAP_FIELDS.map(f => `${f}: ${cap[f] || '(empty)'}`).join('\n') + `\nsour
 
 PLANTS AND PROJECTS TRACKED
 ${projects.map(p => `id ${p.id} | ${p.name} | ${p.what} | cost ${p.cost || '?'} | start ${p.expectedStart || '?'} | adds ${p.adds || '?'} | capacity ${p.capacityAdd || '?'} | status ${p.status}${(p.revisions || []).map(r => ` | changed ${r.on}: ${r.text}`).join('')}\n   milestones: ${stones.filter(s => s.project === p.id).map(s => `[${s.due}, ${s.status}] ${s.text}`).join('; ') || 'none'}`).join('\n') || 'None.'}
-
-OUR GROWTH ESTIMATE (profit a year, for ten years): ${growth ?? 'none'}${growth ? '%' : ''}
 
 FIGURES FILED (₹ crore, whole company; operating margin leaves out other income)
 ${figures || 'None on file.'}
@@ -109,7 +106,7 @@ Update only what this call has made out of date, wrong or clearly incomplete. Le
   Replace the older figure; do not add a second one beside it unless the comparison is the point ("up from 21% a year ago"). Keep "new" about as long as "old" (at most 25 words longer). Do not repeat one fact in several fields unless the old fact stood in each.
   Yearly figures (FY26 sales, five-year cash, costs as a share of sales) stay until the next annual results.
   "inShort[...]" that starts "**Verdict:**": change it only when this call has plainly changed the investment case, and keep it one short plain reason. Never write own, follow, wait, pass, avoid, buy or sell as a label.
-  Keep any {word:KEY|text} placeholder exactly as it is. Never write a P/E, a price or a market value.
+  Keep any {word:KEY|text} placeholder exactly as it is. Never write a P/E, a price or a market value, nor any growth estimate of our own ("I expect 15% a year"): only what management guided to, named as theirs.
   "quote": the exact words from the transcript or filing it rests on, 8–50 words, one continuous passage. "source": "call", "filing" or "figures" (then leave quote empty).
 
 "capacity": [{"field": ${CAP_FIELDS.map(f => `"${f}"`).join(', ')}, "new": the whole new text of that field, "quote"}]. Only for a field whose facts changed: installed capacity, how full the plants run (name the quarter), what today's capacity can sell at full use, where the spending cycle stands. Keep every fact in the old text that still holds. ${cap ? '' : 'Return an empty list: no record is kept.'}
@@ -118,15 +115,13 @@ Update only what this call has made out of date, wrong or clearly incomplete. Le
 
 "newProjects": [{"name", "what", "cost", "expectedStart", "adds", "capacityAdd", "status", "quote", "milestones": [{"text", "due"}]}] for a material plant, expansion or other capital project that management committed to and that is not tracked under any name above. Not ideas under study, maintenance spending, or a yearly budget. 1–3 milestones, dated as management dated them, due written like "Q3 FY28" or "H1 FY28"; none if it gave no date.
 
-"growth": null, unless this call makes our growth estimate plainly too high or too low (guidance cut, a big plant cancelled, a business sold, a step change in orders): then {"why": one sentence, "quote"}.
-
 In every "new" text: plain English, short sentences, British spelling, ₹ and cr, no jargon without a word of explanation, no praise, no "management is confident". Say who claims it when it is only a claim ("management expects"). Date a statement that will age ("Q2 FY27", "November 2026"). Never invent or estimate a figure: every number must be in the transcript, the filings or the figures above, or be simple arithmetic on them. Mind the units (million, lakh, crore) and whether a figure is for the quarter, the half or the year, and for the whole company or one part. Transcripts mishear words: if a number looks wrong against the others, leave it out. An analyst's number that management did not accept is not a fact. JSON only.`;
 }
 
 /** The card, capacity and project changes as one numbered list for the second reader. */
 interface Item { kind: 'card' | 'capacity' | 'project' | 'new'; label: string; before: string; after: string; passage: string; stray: number[]; apply: (text: string) => void }
 
-async function secondRead(c: Call, items: Item[], figures: string, projects: Project[]): Promise<Map<number, string | null>> {
+async function secondRead(c: Call, items: Item[], figures: string, projects: Project[]): Promise<{ keep: Map<number, string | null>; why: Map<number, string> }> {
     const p = `You check a colleague's updates to an investor's notes on ${c.company} (India) after its ${c.quarter} results call (${c.callDate || 'date not given'}). Today is ${today}. ${YEARS}
 
 FILED FIGURES (₹ crore, whole company; operating margin leaves out other income)
@@ -143,9 +138,32 @@ ${items.map((it, i) => `\n${i + 1}. ${it.label}\n   Before: ${it.before || '(emp
 
 JSON only: {"checks": [{"n", "keep", "new": only if reworded, "why": at most 15 words}]}`;
     const v = await ask<Verdicts>(p);
-    const out = new Map<number, string | null>();
-    for (const x of v.checks || []) out.set(Number(x.n) - 1, x.keep ? (x.new?.trim() || '') : null);
-    return out;
+    const keep = new Map<number, string | null>(), why = new Map<number, string>();
+    for (const x of v.checks || []) { keep.set(Number(x.n) - 1, x.keep ? (x.new?.trim() || '') : null); why.set(Number(x.n) - 1, x.why || ''); }
+    return { keep, why };
+}
+
+/** Only for a verdict line the two readings disagree on. Returns the wording to use, or null to keep the old line. */
+async function thirdRead(c: Call, it: Item, objection: string, text: string, figures: string): Promise<string | null> {
+    const p = `The one-line verdict on ${c.company} (India) in an investor's notes may need to change after its ${c.quarter} results call (${c.callDate || 'date not given'}). One reader proposed a new line, a second objected. You decide. Today is ${today}. ${YEARS}
+
+FILED FIGURES (₹ crore, whole company; operating margin leaves out other income)
+${figures || 'None.'}
+
+CALL TRANSCRIPT
+${text.slice(0, 170000)}
+
+END OF TRANSCRIPT
+
+THE LINE NOW: ${it.before}
+PROPOSED: ${it.after}
+THE OBJECTION: ${objection || 'none given'}
+
+Change the line only if this call has plainly changed the investment case or made the line untrue. If it is a matter of taste or degree, keep the old one. If you change it, write one short plain reason that rests on facts from this call; every number must be in the call or the figures. Keep any {word:KEY|text} placeholder exactly as it is. Never write own, follow, wait, pass, avoid, buy or sell as a label, nor a growth estimate of our own.
+
+JSON only: {"change": true or false, "new": the text that replaces THE LINE NOW, only if change is true}`;
+    const v = await ask<{ change?: boolean; new?: string }>(p);
+    return v.change && v.new?.trim() ? v.new.trim() : null;
 }
 
 async function main() {
@@ -180,8 +198,7 @@ async function main() {
     console.log(`${todo.length} calls to work into cards`);
 
     // Everything below is written company by company, one at a time, so a run cut short keeps what it did.
-    const attention: { company: string; sector: string; subject: string; why: string }[] = [];
-    let ok = 0, failed = 0, stop = false;
+    let ok = 0, failed = 0, stop = false, third = 0;
     const until = Date.now() + Number(arg('minutes') || 600) * 60000;
     const tally = { card: 0, capacity: 0, project: 0, new: 0, dropped: 0 };
 
@@ -202,7 +219,7 @@ async function main() {
         const filings = mine(filingsAll).filter(f => f.date >= from).slice(0, 25).map(f => `${f.date}: ${f.headline}. ${f.summary}`).join('\n');
         const everything = `${text}\n${figures}\n${filings}\n${c.quarter} ${today}`;
 
-        const a = await ask<Answer>(prompt(c, text, src.texts, cap, projects, stones, figures, filings, biz.valuation?.myGrowth[biz.profile.company]));
+        const a = await ask<Answer>(prompt(c, text, src.texts, cap, projects, stones, figures, filings));
 
         const log: string[] = [], items: Item[] = [];
         const drop = (what: string, why: string) => { tally.dropped++; log.push(`   dropped ${what}: ${why}`); };
@@ -282,12 +299,17 @@ async function main() {
         }
 
         if (items.length) {
-            const verdict = await secondRead(c, items, figures, projects);
+            const { keep, why } = await secondRead(c, items, figures, projects);
+            for (const [i, it] of items.entries()) if (/\*\*Verdict:\*\*/.test(it.before + it.after) && (keep.get(i) ?? null) === null) {
+                third++;
+                const settled = await thirdRead(c, it, why.get(i) || '', text, figures);
+                log.push(`   third reading on the verdict: ${settled ? 'changed' : 'old line kept'}`);
+                keep.set(i, settled);
+            }
             items.forEach((it, i) => {
-                const v = verdict.get(i);
+                const v = keep.get(i);
                 if (v === null || v === undefined) {
                     drop(`${it.label} "${it.after.slice(0, 90)}"`, 'the second reading did not agree');
-                    if (/\*\*Verdict:\*\*/.test(it.after)) attention.push({ company: c.company, sector: c.sector, subject: `Card verdict to decide: ${c.quarter}`, why: `The two automatic readings of the ${c.quarter} call did not agree on the verdict line. Now: ${it.before} Proposed: ${it.after}` });
                     return;
                 }
                 const final = v && it.kind !== 'new' ? v : it.after;
@@ -297,7 +319,6 @@ async function main() {
                 it.apply(final);
             });
         }
-        if (a.growth?.why && passage(a.growth.quote)) attention.push({ company: c.company, sector: c.sector, subject: `Growth estimate to check: ${c.quarter}`, why: `The ${c.quarter} call may change our growth estimate (${biz.valuation?.myGrowth[biz.profile.company] ?? 'none'}%): ${a.growth.why} Words: "${a.growth.quote}"` });
 
         // Written in one go, on fresh copies: other companies may have been saved meanwhile. No awaits from here on.
         const changed = new Map([...texts].filter(([p, t]) => src.texts.find(x => x.path === p)!.text !== t));
@@ -328,17 +349,16 @@ async function main() {
         }
     }));
 
-    // The review is told only what needs it, and the "New results call" items done here are closed.
+    // Older "New results call" items done here are closed (none are raised since 24 Dec 2026).
     const list = read<{ company: string; sector: string; subject: string; why: string; addedOn: string; handled?: string }[]>(F.attention);
     let closed = 0;
     for (const e of list) {
         const q = e.subject.match(/^New results call: (Q[1-4] FY\d{2})$/)?.[1];
         if (q && !e.handled && dueRank(done[e.company.trim()] || '') >= dueRank(q)) { e.handled = `${today}: Worked into the card by the night job`; closed++; }
     }
-    for (const x of attention) if (!list.some(e => e.company === x.company && e.subject === x.subject)) list.push({ ...x, addedOn: today });
-    if (closed || attention.length) write(F.attention, list);
+    if (closed) write(F.attention, list);
 
-    console.log(`\n${ok} calls worked in, ${failed} failed, ${todo.length - ok - failed} left for the next night or skipped. Edits: ${tally.card} card, ${tally.capacity} capacity, ${tally.project} project, ${tally.new} new projects; ${tally.dropped} dropped. ${attention.length} for the review. Opus answers: ${answers}.`);
+    console.log(`\n${ok} calls worked in, ${failed} failed, ${todo.length - ok - failed} left for the next night or skipped. Edits: ${tally.card} card, ${tally.capacity} capacity, ${tally.project} project, ${tally.new} new projects; ${tally.dropped} dropped. Third readings: ${third}. Opus answers: ${answers}.`);
     await prisma.$disconnect();
 }
 

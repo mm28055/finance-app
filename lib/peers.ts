@@ -1,6 +1,5 @@
 import { prisma } from '@/lib/prisma';
 import { allSectorOverviews } from '@/lib/sector-overviews';
-import { companyNoteInfo } from '@/lib/sector-overviews/note-info';
 import type { SectorOverview } from '@/lib/sector-overviews/types';
 import { screenerPageUrl, fetchScreenerPage, screenerTable, screenerGrowth, screenerCompanyId, cachedFetch, keyed, FILED, type ScreenerTable } from '@/lib/screener-page';
 
@@ -39,7 +38,6 @@ export interface CompanyFigures {
     debtToEquity: number | null;
     lender: boolean;
     /** The note's base-case earnings growth, % a year over 3–5 years. */
-    noteGrowth: number | null;
     stance: string | null;
     /** Screener could not be read this time (figures blank). */
     unread?: boolean;
@@ -131,15 +129,9 @@ export async function companyFigures(companyId: string, isSelf: boolean): Promis
         ps: co.marketCap && co.ttmSales && Number(co.ttmSales) > 0 ? Number(co.marketCap) / Number(co.ttmSales) : null,
         salesGrowth3: null, salesGrowth5: null, profitGrowth3: null, profitGrowth5: null, profitGrowth10: null,
         margin: null, roce: co.roce ? Number(co.roce) : null, roe: null, cashConversion: null, debtToEquity: null,
-        lender: false, noteGrowth: null, stance: null,
+        lender: false, stance: null,
     };
 
-    // The note's base-case growth and stance.
-    const info = companyNoteInfo(allSectorOverviews()).get(co.name.trim().toLowerCase());
-    if (info) {
-        const g = info.valuation?.myGrowth?.[info.key];
-        base.noteGrowth = typeof g === 'number' ? g : null;
-    }
     base.stance = noteFor(co.name)?.note.verdicts.find(v => v.company.trim().toLowerCase() === co.name.trim().toLowerCase())?.stance ?? null;
 
     try {

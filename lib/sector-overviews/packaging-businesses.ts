@@ -88,7 +88,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'TCPL Packaging',
-        inShort: ["**One of India's largest folding-carton makers**, printing cartons for FMCG, food, tobacco and pharma brands, with a growing flexible-packaging arm.", "**Good:** a local, service-driven moat, margins near 16–18% and a full flexible-packaging plant that is expanding. **Watch:** FY26 profit fell 32% on interest, a euro-loan loss, a labour-code charge and a 31% tax rate; about ₹614cr of net debt at March (Screener; ₹555cr on the company's figure); and a new battery-separator venture being built without a technology partner.", "**Verdict:** A steady local winner, but the price already asks for more growth than I expect."],
+        inShort: ["**One of India's largest folding-carton makers**, printing cartons for FMCG, food, tobacco and pharma brands, with a growing flexible-packaging arm.", "**Good:** a local, service-driven moat, margins near 16–18% and a full flexible-packaging plant that is expanding. **Watch:** FY26 profit fell 32% on interest, a euro-loan loss, a labour-code charge and a 31% tax rate; about ₹614cr of net debt at March (Screener; ₹555cr on the company's figure); and a new battery-separator venture being built without a technology partner.", "**Verdict:** A steady local winner, but the price already needs about {need:TCPL Packaging|18}% growth a year, which looks demanding for this business."],
         tagline: "One of India's largest folding-carton makers, with flexible packaging, exports and a planned lithium-ion battery separator film plant.",
         revenue: '₹1,810cr (FY26, consolidated)',
         products: [
@@ -333,7 +333,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Time Technoplast',
-        inShort: ["**A big maker of plastic industrial packaging** (drums, jerry cans and bulk containers) in India and 10 other countries, also making composite gas cylinders and plastic pipes.", "**Good:** steady 13–15% margins as costs are passed on monthly, record Q2 FY27 profit (+27%), composite products heading for ₹800–900cr this year, and a small net cash position at September. **Watch:** working capital is still high (free cash flow was negative in FY26), other firms audit about half the group, and composites are only a quarter of sales.", "**Verdict:** The price asks for less growth than I expect."],
+        inShort: ["**A big maker of plastic industrial packaging** (drums, jerry cans and bulk containers) in India and 10 other countries, also making composite gas cylinders and plastic pipes.", "**Good:** steady 13–15% margins as costs are passed on monthly, record Q2 FY27 profit (+27%), composite products heading for ₹800–900cr this year, and a small net cash position at September. **Watch:** working capital is still high (free cash flow was negative in FY26), other firms audit about half the group, and composites are only a quarter of sales.", "**Verdict:** The price needs about {need:Time Technoplast|13}% growth a year, which looks reasonable for this business."],
         tagline: "A maker of polymer industrial packaging and composite gas cylinders, with plants in India and 10 other countries.",
         revenue: '₹6,105cr (FY26, consolidated)',
         products: [

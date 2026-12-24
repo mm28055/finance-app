@@ -52,7 +52,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Studds Accessories',
-        inShort: ["**India's largest two-wheeler helmet maker**, with about a quarter of the market, a mass brand (Studds), a premium brand (SMK) and exports to more than 70 countries.", "**Good:** debt-free, a 23% return on capital, and a new plant adding a third to capacity from October, paid for from its own cash. **Bad:** a plastics price spike cut the Q1 FY27 margin from 20% to 11.5% (company figure), weeks after management promised similar margins, and stock days have risen to 107, with the auditor flagging inventory valuation.", "**Verdict:** The price fits my growth estimate if the margin recovers as promised; I want to see Q2 first, and stock days starting to fall."],
+        inShort: ["**India's largest two-wheeler helmet maker**, with about a quarter of the market, a mass brand (Studds), a premium brand (SMK) and exports to more than 70 countries.", "**Good:** debt-free, a 23% return on capital, and a new plant adding a third to capacity from October, paid for from its own cash. **Bad:** a plastics price spike cut the Q1 FY27 margin from 20% to 11.5% (company figure), weeks after management promised similar margins, and stock days have risen to 107, with the auditor flagging inventory valuation.", "**Verdict:** The price could hold up if the margin recovers as promised; I want to see Q2 first, and stock days starting to fall."],
         tagline: "India's biggest helmet maker, selling Studds and SMK helmets through dealers, to bike makers and abroad.",
         revenue: '₹634cr (FY26, consolidated)',
         products: [
@@ -84,7 +84,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Amara Raja Energy',
-        inShort: ["**India's second-largest lead-acid battery maker (Amaron)**, selling batteries for cars, bikes, inverters, telecom towers and industry, and building a lithium pack, storage and cell business.", "**Good:** Q2 FY27 revenue rose 19% (Q1 24%) on strong demand from vehicle makers, replacement buyers and homes. **Bad:** the margin has slid from 14% for FY24 to about 9% in Q2 FY27, free cash turned negative in FY26, the lithium arm loses money without a technology partner, borrowings rose to ₹406cr from ₹157cr, and promoter-group firms sold it about ₹890cr of goods and services in FY26, with some land still in one's name.", "**Verdict:** The price asks for about what I expect, with no cushion; I want to see the margin back above 11% and the storage plant winning orders first."],
+        inShort: ["**India's second-largest lead-acid battery maker (Amaron)**, selling batteries for cars, bikes, inverters, telecom towers and industry, and building a lithium pack, storage and cell business.", "**Good:** Q2 FY27 revenue rose 19% (Q1 24%) on strong demand from vehicle makers, replacement buyers and homes. **Bad:** the margin has slid from 14% for FY24 to about 9% in Q2 FY27, free cash turned negative in FY26, the lithium arm loses money without a technology partner, borrowings rose to ₹406cr from ₹157cr, and promoter-group firms sold it about ₹890cr of goods and services in FY26, with some land still in one's name.", "**Verdict:** The price leaves no cushion; I want to see the margin back above 11% and the storage plant winning orders first."],
         tagline: "Amaron batteries for vehicles, homes and industry, plus a young lithium pack, storage and cell business.",
         revenue: '₹13,814cr (FY26, consolidated)',
         products: [

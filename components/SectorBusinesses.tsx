@@ -6,7 +6,7 @@
  */
 import React from 'react';
 import { BusinessProfile, CompanyVerdict, LiveValuation, MixPart, MOVE_FLAG, ProfileCharts, STANCE_CONFIG, ValuationBlock, liveValuation } from '@/lib/sector-overviews/shared';
-import { PriceCheckBadge, RichText, StancePill, byRank } from './SectorOverviewBlocks';
+import { RichText, StancePill, byRank } from './SectorOverviewBlocks';
 import type { EnrichedCompany } from './SectorList';
 import { displayCase } from '@/lib/display-name';
 
@@ -239,21 +239,12 @@ function KeyNumbers({ p, lv }: { p: BusinessProfile; lv?: LiveValuation | null }
     };
     const price = stats.filter(s => PRICE_STATS.includes(s.label)).map(live);
     const business = stats.filter(s => !PRICE_STATS.includes(s.label));
-    const needs = lv && lv.needed !== null;
-    if (!price.length && !business.length && !needs) return null;
+    if (!price.length && !business.length) return null;
     return (
         <div className="mt-2.5 space-y-1.5" aria-label="Key numbers">
-            {(price.length > 0 || needs) && (
+            {price.length > 0 && (
                 <Row title="Price">
                     {price.map(s => <StatTile key={s.label} label={s.label} value={s.value} note={s.note} />)}
-                    {needs && (
-                        <StatTile
-                            label="Price needs / I expect"
-                            note="Earnings growth a year the live price needs, against my own estimate"
-                            value={`${Math.round(lv!.needed!)}% / ${lv!.mine === null ? '—' : `${Math.round(lv!.mine)}%`}`}
-                            extra={<PriceCheckBadge check={lv!.check} />}
-                        />
-                    )}
                 </Row>
             )}
             {business.length > 0 && (
@@ -475,15 +466,6 @@ function ProfileCard({ p, verdict, lv, writtenOn }: { p: BusinessProfile; verdic
                             <div className="text-[13px] font-semibold text-gray-800 tabular-nums leading-snug">{s.value}</div>
                         </div>
                     ))}
-                    {lv && lv.needed !== null && (
-                        <div title="Earnings growth a year the live price needs, against my own estimate" className="border border-gray-200 rounded-md px-2 py-1 bg-white min-w-[92px]">
-                            <div className="text-[9.5px] text-gray-400 uppercase tracking-wide leading-tight">Price needs / I expect</div>
-                            <div className="text-[13px] font-semibold text-gray-800 tabular-nums leading-snug flex items-center gap-1.5">
-                                {Math.round(lv.needed)}% / {lv.mine === null ? '—' : `${Math.round(lv.mine)}%`}
-                                <PriceCheckBadge check={lv.check} />
-                            </div>
-                        </div>
-                    )}
                     {p.charts?.statsAsOf && <div className="self-end text-[9.5px] text-gray-400 pb-1">other figures as of {p.charts.statsAsOf}</div>}
                 </div>
             )}

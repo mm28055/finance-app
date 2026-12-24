@@ -10,8 +10,9 @@
  *   4. Marks which expectations are management's own commitments (the record on the card).
  *
  * Claude (Opus) reads. Nothing is stored unless the words it rests on are found in the transcript or filing, and
- * a second, separate Opus reading, shown only those passages, reaches the same answer; the rest go to the weekly
- * review. Where Claude cannot be reached (no token, or the plan's limit), Gemini Helium reads and checks.
+ * a second, separate Opus reading, shown only those passages, reaches the same answer; only where they differ on
+ * something that was due does a third reading, of the whole call, decide. Where Claude cannot be reached (no token,
+ * or the plan's limit), Gemini Helium reads and checks.
  * Calls already done are listed in lib/checkpoints/calls-judged.json, saved with the checkpoints.
  *
  *   npx tsx scripts/judge-checkpoints.ts                           (new calls of the last 45 days)
@@ -165,10 +166,10 @@ function around(text: string, quote: string | undefined): string {
 interface Check { judged?: { n: number; status: string; why?: string }[]; next?: { n: number; keep: boolean; text?: string; why?: string }[] }
 
 /** A second reader judges the same expectations from the passages alone; anything it sees differently is set aside. */
-async function secondRead(call: Call, list: Checkpoint[], a: Answer, figures: string, filings: string): Promise<{ differs: string[] }> {
+async function secondRead(call: Call, list: Checkpoint[], a: Answer, figures: string, filings: string): Promise<{ differs: string[]; doubts: Doubt[] }> {
     const judged = (a.items || []).filter(i => ['met', 'partly', 'missed'].includes(i.status) && list[i.n - 1]?.status === 'pending');
     const next = a.next || [];
-    if (!judged.length && !next.length) return { differs: [] };
+    if (!judged.length && !next.length) return { differs: [], doubts: [] };
     const passage = (it: { quote?: string; source?: string }) => it.source === 'figures' ? 'Rests on the filed figures above.' : `<<<${around(call.text, it.quote) || around(filings, it.quote) || `(only this) ${it.quote || ''}`}>>>`;
     const p = `You check a colleague's scorecard on ${call.company} (India) after its ${call.quarter} results call (${call.callDate || 'date not given'}). Today is ${today}. Indian financial years end in March: FY27 is April 2026 to March 2027; Q2 FY27 is July to September 2026.
 
@@ -186,7 +187,7 @@ ${next.map((it, k) => `${k + 1}. ${it.text}\n   Passage: ${passage(it)}`).join('
 
 JSON only: {"judged": [{"n", "status", "why": at most 15 words}], "next": [{"n", "keep": true or false, "text": only if reworded, "why": at most 12 words}]}`;
     const c = await ask<Check>(p, checker);
-    const differs: string[] = [];
+    const differs: string[] = [], doubts: Doubt[] = [];
     judged.forEach((it, k) => {
         const v = c.judged?.find(x => Number(x.n) === k + 1);
         if (v?.status === it.status) return;
@@ -196,6 +197,7 @@ JSON only: {"judged": [{"n", "status", "why": at most 15 words}], "next": [{"n",
         // Not due yet: nothing to settle, it is judged again on the next call.
         if (dueRank(cp.due) > dueRank(call.quarter)) { it.status = 'differs'; return; }
         differs.push(`${cp.id} | ${cp.text} | first read: ${it.status} (${it.actual}: ${it.outcome}) | second read: ${v?.status ?? 'no answer'} (${v?.why ?? ''}) | "${(it.quote || it.source || '').slice(0, 400)}"`);
+        doubts.push({ it, cp, first: `${it.status} (${it.actual || ''}: ${it.outcome || ''})`, second: `${v?.status ?? 'no answer'} (${v?.why ?? ''})` });
         it.status = 'differs';
     });
     a.next = next.filter((it, k) => {
@@ -203,7 +205,43 @@ JSON only: {"judged": [{"n", "status", "why": at most 15 words}], "next": [{"n",
         if (v?.keep && v.text) it.text = v.text;
         return !!v?.keep;
     });
-    return { differs };
+    return { differs, doubts };
+}
+
+interface Doubt { it: NonNullable<Answer['items']>[number]; cp: Checkpoint; first: string; second: string }
+
+/**
+ * Only for what was due and the two readings saw differently, or whose quote was not in the call: a third reading of the
+ * whole transcript decides (24 Dec 2026; the weekly review did this before). What the call does not settle stays open.
+ */
+async function thirdRead(call: Call, doubts: Doubt[], figures: string, filings: string): Promise<void> {
+    if (!doubts.length) return;
+    const p = `Two colleagues disagree on whether expectations for ${call.company} (India) were met by its ${call.quarter} results call (${call.callDate || 'date not given'}). You decide. Today is ${today}. Indian financial years end in March: FY27 is April 2026 to March 2027; Q2 FY27 is July to September 2026.
+
+FILED FIGURES (₹ crore, whole company; operating margin leaves out other income)
+${figures || 'None.'}
+
+FILINGS SINCE
+${filings.slice(0, 8000) || 'None.'}
+
+CALL TRANSCRIPT
+${call.text.slice(0, 170000)}
+
+END OF TRANSCRIPT
+
+THE EXPECTATIONS
+${doubts.map((d, k) => `${k + 1}. [due ${d.cp.due}] ${d.cp.text}${formatTarget(d.cp) ? ` (target ${formatTarget(d.cp)})` : ''}\n   First colleague: ${d.first}\n   Second colleague: ${d.second}`).join('\n')}
+
+For each, find what the call, the filings or the figures say and give "status": "met", "partly" (close: within about 1 point or 10%, or one of two parts done), "missed" (date passed and not done, fell short, or pushed back) or "open" (nothing settles this exact expectation: wrong period, wrong part of the business, another measure, or only implied). When in real doubt, "open": it is looked at again on the next call.
+"actual": what happened, a short phrase or figure. "outcome": one plain sentence for an investor on what it means or why. "quote": the exact words it rests on, 8–50 words, one continuous passage. "source": "call", "filing" or "figures" (then leave quote empty).
+
+JSON only: {"items": [{"n", "status", "actual", "outcome", "quote", "source"}]}`;
+    const v = await ask<{ items?: { n: number; status: string; actual?: string; outcome?: string; quote?: string; source?: string }[] }>(p, checker);
+    doubts.forEach((d, k) => {
+        const x = v.items?.find(i => Number(i.n) === k + 1);
+        if (x && ['met', 'partly', 'missed'].includes(x.status)) Object.assign(d.it, { status: x.status, actual: x.actual, outcome: x.outcome, quote: x.quote, source: x.source });
+        else d.it.status = 'silent';
+    });
 }
 
 interface ResultLike { company: string; quarter: string; resultsDate: string; rows: { label: string; now: number | null; yearAgo: number | null; prev: number | null }[] }
@@ -359,8 +397,7 @@ async function main() {
 
     const answers: Record<string, unknown> = {};
     const logs: string[] = [];
-    const unsure: { company: string; sector: string; line: string }[] = [];
-    let n = 0, failed = 0;
+    let n = 0, failed = 0, judgedItems = 0, thirdItems = 0, thirdCalls = 0;
     const work = async (c: Omit<Call, 'text'>) => {
         const call: Call = { ...c, text: await textOf(c) };
         if (call.text.length < 3000) { console.log(`   ${c.company}: transcript too short, skipped`); return; }
@@ -380,10 +417,18 @@ async function main() {
         const a = await ask(prompt(call, list, figures, fl, card));
         const raw = JSON.parse(JSON.stringify(a));
         const second = await secondRead(call, list, a, figures, fl);
-        answers[c.company] = { ...raw, differs: second.differs };
+        // A finding whose quote is not in the call is as doubtful as one the readers disagree on.
+        const words = sourceOf(call.text + ' \n ' + fl);
+        const loose = (a.items || []).filter(i => ['met', 'partly', 'missed'].includes(i.status) && i.source !== 'figures' && list[i.n - 1]?.status === 'pending'
+            && dueRank(list[i.n - 1].due) <= dueRank(call.quarter) && !quoted(i.quote, words))
+            .map(it => ({ it, cp: list[it.n - 1], first: `${it.status} (${it.actual || ''}: ${it.outcome || ''})`, second: 'the words quoted for it are not in the call' }));
+        // Figures the evening job settles by itself need no reading at all.
+        const doubts = [...second.doubts, ...loose].filter(d => !(d.cp.metric && d.cp.metric !== 'orderBook' && d.cp.op));
+        judgedItems += (a.items || []).filter(i => ['met', 'partly', 'missed', 'differs'].includes(i.status)).length;
+        if (doubts.length) { thirdCalls++; thirdItems += doubts.length; await thirdRead(call, doubts, figures, fl); }
+        answers[c.company] = { ...raw, differs: second.differs, third: doubts.map(d => ({ id: d.cp.id, first: d.first, second: d.second, now: d.it })) };
         const log = applyAnswer(store.checkpoints, call, list, a, fig, fl);
-        logs.push(`## ${c.company} (${c.quarter})`, ...log, ...second.differs.map(d => `DIFFERS ${d}`));
-        unsure.push(...second.differs.map(d => ({ company: c.company, sector: list[0]?.sector ?? c.sector, line: d })), ...log.filter(l => /^UNPROVEN (?!change|next)/.test(l) && dueRank(list.find(x => x.id === l.split(' ')[1])?.due || '') <= dueRank(c.quarter)).map(l => ({ company: c.company, sector: list[0]?.sector ?? c.sector, line: l.slice(9) })));
+        logs.push(`## ${c.company} (${c.quarter})`, ...log, ...second.differs.map(d => `DIFFERS ${d}`), ...doubts.map(d => `THIRD READING ${d.cp.id} → ${d.it.status}: ${d.it.outcome || ''}`));
         done[c.company] = c.quarter;
     };
     const queue = [...todo];
@@ -402,17 +447,7 @@ async function main() {
         }
     }));
     save();
-    // What the two reads could not agree on: one follow-up per company for the weekly review.
-    if (!dry && unsure.length) {
-        const f = path.join(process.cwd(), 'lib', 'corporate-actions', 'needs-attention.json');
-        const attention = JSON.parse(fs.readFileSync(f, 'utf8'));
-        for (const co of new Set(unsure.map(u => u.company))) {
-            const mine = unsure.filter(u => u.company === co);
-            attention.push({ company: co, sector: mine[0].sector, subject: `Checkpoints to judge: ${mine.map(u => u.line.split(' ')[0]).join(', ')}`, why: `The two automatic reads of the call did not agree. Judge from the transcript. ${mine.map(u => u.line).join(' || ')}`.slice(0, 3000), addedOn: today });
-        }
-        fs.writeFileSync(f, JSON.stringify(attention, null, 2) + '\n');
-        console.log(`${unsure.length} expectations left for the review.`);
-    }
+    console.log(`A third reading was needed on ${thirdCalls} of ${n} calls (${thirdItems} of ${judgedItems} expectations judged).`);
     console.log(`${n - failed} calls read, ${failed} failed (tried again next time). Answers by Claude: ${claudeTally.claude}; by Gemini: ${claudeTally.gemini}.`);
     await prisma.$disconnect();
 }

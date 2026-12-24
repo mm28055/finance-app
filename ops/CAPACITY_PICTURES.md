@@ -9,7 +9,7 @@ the text version until the picture is redrawn.
 ## Keeping them current
 
 Since 24 Dec 2026 the 8pm job redraws out-of-date pictures by itself (`scripts/pictures/redraw.ts`, Opus, saved only when
-every check passes). The steps below are for the weekly review: after its own edits, and for a picture the job gave up on.
+every check passes). The steps below are for the weekly review: after its own edits. A picture the job fails on is tried again on later nights.
 
 After editing a company's capacity, projects or project milestones, redraw its picture in the same run:
 1. Edit its entry in `lib/projects/pictures.json` by the rules below (every changed fact, every new milestone placed).

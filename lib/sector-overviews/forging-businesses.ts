@@ -54,7 +54,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Steelcast',
-        inShort: ["**A Gujarat steel foundry making tough, complex castings for the makers of mining, earthmoving and construction machines**, sold directly to equipment makers in India, the US, Germany and 14 other countries.", "**Good:** 26–29% margins, returns on capital of 32–42% over the last four years, no debt and ₹96cr of net cash; FY27 revenue growth of about 30% is guided. **Watch:** H1 tonnes grew only about 20% against the 25–30% volume guide, Q2 profit was flat, the FY27 margin aim was cut to 26–27%, three customer groups take 75–88% of sales, the chairman's 1.48% pledge was disclosed inconsistently, and gas is 50–55% dearer than in February.", "**Verdict:** The price roughly matches the growth I expect."],
+        inShort: ["**A Gujarat steel foundry making tough, complex castings for the makers of mining, earthmoving and construction machines**, sold directly to equipment makers in India, the US, Germany and 14 other countries.", "**Good:** 26–29% margins, returns on capital of 32–42% over the last four years, no debt and ₹96cr of net cash; FY27 revenue growth of about 30% is guided. **Watch:** H1 tonnes grew only about 20% against the 25–30% volume guide, Q2 profit was flat, the FY27 margin aim was cut to 26–27%, three customer groups take 75–88% of sales, the chairman's 1.48% pledge was disclosed inconsistently, and gas is 50–55% dearer than in February.", "**Verdict:** The price needs about {need:Steelcast|21}% growth a year, which looks reasonable for this business."],
         tagline: "A Gujarat maker of steel and alloy-steel castings (metal parts poured into moulds) for mining, earthmoving and construction equipment makers, with roughly half its sales exported.",
         revenue: '₹423cr (FY26, standalone)',
         products: [
@@ -82,7 +82,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'AIA Engineering',
-        inShort: ["**A leading global maker of high-chrome grinding media** (the hard alloy balls that crush ore inside the mills of copper, gold and iron-ore mines and cement plants) and of mill liners.", "**Good:** 26–29% margins, ₹4,516cr of net cash and a first large mine order in Chile. **Bad:** volumes are stuck at 60,000–65,000 tonnes a quarter while mine trials drag on, and FY27 capex has jumped to ₹350–400cr, including more than ₹170cr for a corporate house, and about 30% of pre-tax profit is other income.", "**Verdict:** The price needs more growth than I expect."],
+        inShort: ["**A leading global maker of high-chrome grinding media** (the hard alloy balls that crush ore inside the mills of copper, gold and iron-ore mines and cement plants) and of mill liners.", "**Good:** 26–29% margins, ₹4,516cr of net cash and a first large mine order in Chile. **Bad:** volumes are stuck at 60,000–65,000 tonnes a quarter while mine trials drag on, and FY27 capex has jumped to ₹350–400cr, including more than ₹170cr for a corporate house, and about 30% of pre-tax profit is other income.", "**Verdict:** The price needs about {need:AIA Engineering|15}% growth a year, which looks demanding for this business."],
         tagline: "A specialist in high-chrome alloy wear parts (grinding media and mill liners) for mining and cement mills, selling worldwide and pitching a full 'grinding solution' to convert mines from cheaper forged steel balls.",
         revenue: '₹4,420cr (FY26, consolidated)',
         products: [

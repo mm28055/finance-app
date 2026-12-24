@@ -353,7 +353,7 @@ const profiles: BusinessProfile[] = [
     {
         company: 'Elecon Engg.Co',
         segment: 'Gearboxes and drives',
-        inShort: ["**India's biggest industrial gearbox maker**, selling to steel, cement, power and sugar plants in India and abroad.", "**Good:** high returns, strong cash generation and ₹683cr of net cash on Screener (about ₹700cr by the company's count). **Watch:** the margin slipped from 24% to 21% in FY26 and recovered to 23.1% in Q2 FY27 on price rises and exports, but domestic demand is flat.", "**Verdict:** Close to buyable. The price needs a little more than the 15% a year I expect, but trailing profit is cut by a one-off write-off; on underlying profit it fits."],
+        inShort: ["**India's biggest industrial gearbox maker**, selling to steel, cement, power and sugar plants in India and abroad.", "**Good:** high returns, strong cash generation and ₹683cr of net cash on Screener (about ₹700cr by the company's count). **Watch:** the margin slipped from 24% to 21% in FY26 and recovered to 23.1% in Q2 FY27 on price rises and exports, but domestic demand is flat.", "**Verdict:** Close to buyable. The price needs about {need:Elecon Engg.Co|18}% growth a year, which looks a little demanding for this business, but trailing profit is cut by a one-off write-off, which makes the price look dearer than it is on underlying profit."],
         tagline: "India's leading industrial gearbox maker, with a material-handling equipment business and assembly and sales companies abroad.",
         revenue: '₹2,366cr (FY26, consolidated)',
         products: [

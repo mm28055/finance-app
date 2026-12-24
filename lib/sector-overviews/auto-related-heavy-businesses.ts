@@ -140,7 +140,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'ZF Comm Vehic Contr',
-        inShort: ["**India's dominant maker of truck and bus air brakes** (formerly WABCO India), with about 80% of the market, plus stability control, compressors, gearbox-automation parts, and engineering services for its German parent ZF.", "**Good:** about ₹2,175cr of net cash, and nominations at most truck makers for the stability control that becomes compulsory on trucks over 6 tonnes from October 2027. **Bad:** the Q1 FY27 margin fell to 13% on aluminium, about a quarter of pre-tax profit is interest on cash, and ZF has cut its stake from 75% to 60%.", "**Verdict:** The best business in the group, but the price needs far more growth than I expect; it would need to fall by about half to fit."],
+        inShort: ["**India's dominant maker of truck and bus air brakes** (formerly WABCO India), with about 80% of the market, plus stability control, compressors, gearbox-automation parts, and engineering services for its German parent ZF.", "**Good:** about ₹2,175cr of net cash, and nominations at most truck makers for the stability control that becomes compulsory on trucks over 6 tonnes from October 2027. **Bad:** the Q1 FY27 margin fell to 13% on aluminium, about a quarter of pre-tax profit is interest on cash, and ZF has cut its stake from 75% to 60%.", "**Verdict:** The best business in the group, but the price already asks for a lot."],
         tagline: "India's leading maker of air-braking and vehicle-control systems for trucks, buses, tractors and construction machines, and an export and engineering centre for the ZF group.",
         revenue: '₹4,119cr (FY26, consolidated)',
         products: [

@@ -18,7 +18,7 @@ export type Stance =
     | 'HARVEST'      // high returns, no growth; own for the cash, not the compounding
     | 'AVOID'        // structural problem, not a timing problem
     | 'DELISTED'     // no longer trades (merged or acquired); kept only while the dashboard still lists it
-    | 'ADDED';       // sector page only: has a company card but joined after the note was ranked
+    | 'ADDED';       // sector page only: has a company card but no type yet in added-types.json
 
 export const STANCE_CONFIG: Record<Stance, { label: string; blurb: string; pill: string; dot: string; hex: string }> = {
     COMPOUNDER: {
@@ -79,7 +79,7 @@ export const STANCE_CONFIG: Record<Stance, { label: string; blurb: string; pill:
     },
     ADDED: {
         label: 'Added later',
-        blurb: 'Joined after the note was written. Its call is on its company card.',
+        blurb: 'New here, not yet sorted into a type.',
         pill: 'bg-slate-100 text-slate-600',
         dot: 'bg-slate-500',
         hex: '#64748B',

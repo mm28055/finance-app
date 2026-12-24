@@ -55,7 +55,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Galaxy Surfactants',
-        inShort: ["**India's largest maker of surfactants and specialty care ingredients**, the cleansing and foaming agents in shampoos, soaps and body washes, sold to global and regional FMCG firms in 95+ countries.", "**Good:** four decades with global brands, cost-plus pricing, net cash of ₹514cr and a record Q1 FY27. **Bad:** the record is a war windfall, filed profit fell from ₹301cr (FY24) to ₹267cr (FY26), and a ₹445.7cr Mexico guarantee sits off the balance sheet.", "**Verdict:** A quality franchise, but on normal earnings the price asks for more than the ~10% growth I expect."],
+        inShort: ["**India's largest maker of surfactants and specialty care ingredients**, the cleansing and foaming agents in shampoos, soaps and body washes, sold to global and regional FMCG firms in 95+ countries.", "**Good:** four decades with global brands, cost-plus pricing, net cash of ₹514cr and a record Q1 FY27. **Bad:** the record is a war windfall, filed profit fell from ₹301cr (FY24) to ₹267cr (FY26), and a ₹445.7cr Mexico guarantee sits off the balance sheet.", "**Verdict:** A quality franchise, but on normal earnings the price needs about {need:Galaxy Surfactants|12}% growth a year, which looks demanding for this business."],
         tagline: "A Navi Mumbai maker of oleochemical surfactants and specialty personal-care ingredients, with plants in India, Egypt and the US.",
         revenue: '₹5,245cr (FY26, consolidated)',
         products: [
@@ -83,7 +83,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Rossari Biotech',
-        inShort: ["**A formulator of surfactants, textile chemicals and animal-nutrition products**, with 4,250+ products sold to thousands of Indian and export customers.", "**Good:** record Q2 FY27 revenue of ₹698cr (+19%), margin back up to 12.5% from 11.6%, net debt down to ₹221cr on ₹131cr of H1 cash flow, exports 31% of the quarter's revenue, and no customer above 2% of sales. **Bad:** the core margin is still below last year's on freight, it missed its own guide twice before, borrowings doubled in FY26, free cash was negative three years running before this half, and the consumer arm only broke even.", "**Verdict:** The price fits the ~11% growth I expect, but only if margins stop falling."],
+        inShort: ["**A formulator of surfactants, textile chemicals and animal-nutrition products**, with 4,250+ products sold to thousands of Indian and export customers.", "**Good:** record Q2 FY27 revenue of ₹698cr (+19%), margin back up to 12.5% from 11.6%, net debt down to ₹221cr on ₹131cr of H1 cash flow, exports 31% of the quarter's revenue, and no customer above 2% of sales. **Bad:** the core margin is still below last year's on freight, it missed its own guide twice before, borrowings doubled in FY26, free cash was negative three years running before this half, and the consumer arm only broke even.", "**Verdict:** The price does not ask for much, but only if margins stop falling."],
         tagline: "A Mumbai-based specialty-chemicals formulator and ethoxylate maker, which also owns Unitop and Tristar and a small consumer-products arm.",
         revenue: '₹2,396cr (FY26, consolidated)',
         products: [
@@ -111,7 +111,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Chembond Chemicals',
-        inShort: ["**An asset-light industrial water-treatment business**, running chemical programmes and on-site teams for fertiliser, refinery and chemical plants, with smaller construction-chemical, distribution and hygiene arms.", "**Good:** debt-free, a 24% return on capital, no customer above 5–6% of revenue, and Q1 FY27 revenue up 32%. **Bad:** FY26 operating cash was only ₹8cr against ₹35cr of profit, debtor days were 128, and ₹26cr of goods came from a supplier the promoter family influences.", "**Verdict:** Operating cash was −₹46cr against ₹135cr of profit over FY22–FY26, and only ₹8cr against ₹35cr in FY26 (23%); the two years since the demerger turned ₹18cr of ₹66cr of profit into cash. The price fits the ~12% growth I expect, but I'd look again only when a full year's operating cash covers most of its profit and receivables grow slower than sales."],
+        inShort: ["**An asset-light industrial water-treatment business**, running chemical programmes and on-site teams for fertiliser, refinery and chemical plants, with smaller construction-chemical, distribution and hygiene arms.", "**Good:** debt-free, a 24% return on capital, no customer above 5–6% of revenue, and Q1 FY27 revenue up 32%. **Bad:** FY26 operating cash was only ₹8cr against ₹35cr of profit, debtor days were 128, and ₹26cr of goods came from a supplier the promoter family influences.", "**Verdict:** Operating cash was −₹46cr against ₹135cr of profit over FY22–FY26, and only ₹8cr against ₹35cr in FY26 (23%); the two years since the demerger turned ₹18cr of ₹66cr of profit into cash. The price needs about {need:Chembond Chemicals|12}% growth a year, which looks reasonable for this business, but I'd look again only when a full year's operating cash covers most of its profit and receivables grow slower than sales."],
         tagline: "The water-treatment, construction-chemical and distribution business demerged from the old Chembond on 1 April 2024 and listed in 2025.",
         revenue: '₹326cr (FY26, consolidated)',
         products: [
@@ -165,7 +165,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Ellen. Indl. Gas',
-        inShort: ["**Ellenbarrie Industrial Gases makes oxygen, nitrogen and argon** in eastern and southern India, supplied through plants at customers' sites, tankers and cylinders; listed in July 2025.", "**Good:** 15–20-year take-or-pay contracts, 31–38% margins, full legacy plants and ₹285cr of net cash. **Bad:** about two-fifths of pre-tax profit is treasury income that capex will use up, with write-downs on those investments in Q4 and Q1, its East India plant, promised in May for ‘next month’, started only on 25 September, and new merchant plants take 6–7 years to pay back.", "**Verdict:** A sound gas business, but the price asks for far more growth than I expect."],
+        inShort: ["**Ellenbarrie Industrial Gases makes oxygen, nitrogen and argon** in eastern and southern India, supplied through plants at customers' sites, tankers and cylinders; listed in July 2025.", "**Good:** 15–20-year take-or-pay contracts, 31–38% margins, full legacy plants and ₹285cr of net cash. **Bad:** about two-fifths of pre-tax profit is treasury income that capex will use up, with write-downs on those investments in Q4 and Q1, its East India plant, promised in May for ‘next month’, started only on 25 September, and new merchant plants take 6–7 years to pay back.", "**Verdict:** A sound gas business, but the price needs about {need:Ellen. Indl. Gas|17}% growth a year, which looks demanding for this business."],
         tagline: "A Kolkata-based industrial-gas company leading in West Bengal, Andhra Pradesh and Telangana, which designs and builds its own air-separation plants.",
         revenue: '₹342cr (FY26, standalone)',
         products: [
@@ -220,7 +220,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Fineotex Chemical',
-        inShort: ["**A textile and cleaning-chemicals maker that has become mainly a US oilfield-chemicals business** after buying 53.33% of CrudeChem, a Texas group, in December 2025; oil and gas is now about 65% of revenue.", "**Good:** CrudeChem went from about $65M to a ~$100M run-rate in six months, Texas capacity doubled for about $7M, and it holds over ₹300cr of cash. **Bad:** group margin fell from the mid-20s to about 16%, textiles are flat, FY26 operating cash was −₹24cr, its auditor did not audit 12 subsidiaries that hold most of the US business, and up to ₹400cr of loans to the subsidiary were sought.", "**Verdict:** Fast growth, but the price needs more than the ~18% a year I expect, and cash and governance are unproven."],
+        inShort: ["**A textile and cleaning-chemicals maker that has become mainly a US oilfield-chemicals business** after buying 53.33% of CrudeChem, a Texas group, in December 2025; oil and gas is now about 65% of revenue.", "**Good:** CrudeChem went from about $65M to a ~$100M run-rate in six months, Texas capacity doubled for about $7M, and it holds over ₹300cr of cash. **Bad:** group margin fell from the mid-20s to about 16%, textiles are flat, FY26 operating cash was −₹24cr, its auditor did not audit 12 subsidiaries that hold most of the US business, and up to ₹400cr of loans to the subsidiary were sought.", "**Verdict:** Fast growth, but the price already asks for a lot, and cash and governance are unproven."],
         tagline: "A Mumbai specialty-chemicals formulator for textiles and hygiene that now owns a majority of CrudeChem Technologies, a Texas oilfield-chemicals group.",
         revenue: '₹772cr (FY26, consolidated)',
         products: [
@@ -275,7 +275,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Oriental Aromatics',
-        inShort: ["**India's first synthetic-camphor maker**, which also sells aroma chemicals to global fragrance houses and compounds fragrances and flavours; a new Mahad subsidiary makes one specialty ingredient.", "**Good:** volume up 22% in Q1 FY27, a 60-year camphor franchise and approvals with Givaudan, IFF and Symrise. **Bad:** profit fell from ₹53cr (FY22) to ₹3cr (FY26), borrowings rose to ₹403cr, the cash cycle is 247 days, ICRA's outlook is Negative, and promoter directors were paid ₹8.5cr, more than group profit.", "**Verdict:** Growing volume but earning almost nothing, and the price is far ahead of any recovery I expect."],
+        inShort: ["**India's first synthetic-camphor maker**, which also sells aroma chemicals to global fragrance houses and compounds fragrances and flavours; a new Mahad subsidiary makes one specialty ingredient.", "**Good:** volume up 22% in Q1 FY27, a 60-year camphor franchise and approvals with Givaudan, IFF and Symrise. **Bad:** profit fell from ₹53cr (FY22) to ₹3cr (FY26), borrowings rose to ₹403cr, the cash cycle is 247 days, ICRA's outlook is Negative, and promoter directors were paid ₹8.5cr, more than group profit.", "**Verdict:** Growing volume but earning almost nothing, and the price already asks for a lot."],
         tagline: "A Mumbai camphor, aroma-chemical and fragrance company with plants at Bareilly, Vadodara, Ambernath and Mahad.",
         revenue: '₹1,031cr (FY26, consolidated)',
         products: [

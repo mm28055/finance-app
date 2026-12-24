@@ -1,4 +1,4 @@
-# Weekly review (run by a scheduled Claude session every Sunday and Wednesday, 9am India time; also Fridays in the results season, until 15 Nov 2026)
+# Weekly review (run by a scheduled Claude session every Sunday and Wednesday, 9am India time)
 
 You are keeping the sector notes of this investment dashboard (Next.js; notes in `lib/sector-overviews/`) current
 for the owner, a non-technical long-term investor in Indian listed companies. Daily GitHub jobs already update prices,
@@ -27,44 +27,28 @@ Order of work (at most 40 follow-ups per run; the rest wait for the next run —
 10 handled, run the section-3 checks, commit and push, so a run that stops early loses nothing; end the subject of the
 last commit of every push except the run's final one with ` [hold]`, so the site is rebuilt only once per run):
 1. Renames and sector moves (quick).
-2. New results calls — your holdings first, then the rest, oldest first.
-3. Shareholding, demergers, new AGMs / special calls.
-4. The filings pass (below).
-5. The news pass (below).
+2. Shareholding, demergers, new AGMs / special calls.
+3. The filings pass (below).
+4. The news pass (below).
 
 **Only edit what the site shows (owner, 16 Dec 2026).** The sector page shows only the charts and the company cards
 (since 12 Nov 2026), so leave each note's main-page text alone: the standfirst, the numbered sections, the `verdicts`
 view/watch, the closing and the sources. Make every change in the company's Tab 2 card (`<note>-businesses.ts`: its
 facts, Good/Bad and `**Verdict:**` line), and in the shared records (checkpoints, projects, capacity, management).
-Data still counts: change `myGrowth` or a valuation input in the note file when the evidence moves it, since the card's
-price check reads it. Wherever a step below says "the company's section", "view", "note" or "sector sections", read
+**No growth estimates of our own (owner, 24 Dec 2026).** They were taken off the site: never write one ("I expect 15% a year"),
+never compare the price with one, and leave `myGrowth` and the `{mine:}` / `{label:}` placeholders alone. What management
+guided to, named as theirs, and what the price needs (`{need:}`) are fine. Wherever a step below says "the company's section", "view", "note" or "sector sections", read
 "the company's card".
 
 For each entry, by its `subject`/`why`:
 
-- **Checkpoint met / partly / missed: <id>** (settled automatically from filed results; since 23 Dec 2026 only clear
-  misses and big beats are listed, and a settled checkpoint not listed here needs no comment): the expectation, its
-  actual figure and what the note said follows (`ifMet` / `ifMissed`) are in the entry. Weigh it in the company's
-  verdict, add one dated sentence to the company's card if it matters, and write one line on the checkpoint's `outcome`
-  in `lib/checkpoints/checkpoints.json` (e.g. "No change to the view", "The case to buy is stronger: debt halved").
 - **Renamed: <new name>**: in the company's card, refer to it as "<new name> (formerly <old
   name>)" the first time and by the new name after that. Keep the stored name as the key everywhere it is used as a
   key (verdict `company`, profile `company`, valuation inputs, chart keys, live placeholders) — only prose changes.
-- **Results calls are worked into the cards at night (owner, 24 Dec 2026).** `scripts/refresh-cards.ts` in the 8pm job
-  updates the card, the capacity record, the projects and the capacity picture from each new results call and lists it in
-  `lib/sector-overviews/cards-refreshed.json`. Do not redo those; correct one only if you find it wrong. A "New results
-  call" entry appears here only when the night job has not managed it for a day or more: do those as below, and set the
-  company's quarter in `cards-refreshed.json` so the job does not do it again.
-- **Card verdict to decide: <quarter>**: the job's two readings did not agree on the verdict line. Read the call and settle it.
-- **Growth estimate to check: <quarter>**: the call puts `myGrowth` in doubt. Weigh it and change it only if the evidence is clear.
-- **Capacity picture to redraw**: the job failed the checks twice; redraw it by `ops/CAPACITY_PICTURES.md`.
-- **New results call: <quarter>**: an incremental update of that one company, not a rewrite. Read the new call's
-  transcript (NSE/BSE filing, or the company's Screener "Concalls" list), its results filing and presentation; take
-  figures from Screener. Update only what is new: guidance and whether the last guidance was met, margins, order book,
-  capex, debt, management changes, surprises. The latest call wins; older statements only as dated history. Update
-  the Tab 2 card's facts and Good/Bad, its `myGrowth` if the evidence clearly moves it, and the verdict line if
-  warranted. Bump nothing else. When a company's newer results call is in, an open item for its older quarter is
-  superseded: mark it handled ("Superseded by the <quarter> call") and do only the newer one.
+- **Results calls are the night job's work, not yours (owner, 24 Dec 2026).** It updates the card, capacity, projects,
+  pictures and "What we were watching" from each new results call, retries what it missed on later nights, and settles its own
+  doubts with a third reading. Skip any open "New results call", "Checkpoint met/missed", "Checkpoints to judge", "Card verdict" or
+  "Capacity picture to redraw" entry left from before. Correct the job's work only where you find it wrong.
 - **New AGM / special call**: add any new guidance, targets or plans to the company's section (dated).
 - **Call drift: …** (old entries only; the check was retired on 16 Dec 2026): mark handled with `"handled": "Calls removed"`, nothing else.
 - **Shareholding** (promoter holding fell 5+ points, or pledges jumped 20+ points): find out why from NSE filings
@@ -83,14 +67,8 @@ For each entry, by its `subject`/`why`:
   milestones each, and 2–4 checkpoints in `checkpoints.json` from the latest call's guidance (metric and target
   where the daily job can settle them). Never invent; leave a field out when no source gives it.
 
-**Checkpoints to judge: <ids>** follow-ups: the 8pm job (`scripts/judge-checkpoints.ts`) reads each new results
-call and settles what was due, tags moved targets, tracks the new ones and adds next quarter's tests. Two readers must
-agree; where they did not, it leaves this entry with both answers. Read the passage in the transcript and settle each
-one yourself (rules in (a) below), or leave it pending with `silentOn` set to the quarter if the call truly does not say.
-Do not redo what the job has already settled (`resolvedBy: "call"`); correct it only if you find it wrong.
-
 **Checkpoints** (`lib/checkpoints/checkpoints.json`, shown on the company card and the /scorecard page). Whenever
-you update a company (a new results call, drift, a filing): (a) judge its pending checkpoints that the new results or
+you update a company (a filing, news, an AGM): (a) judge its pending checkpoints that the new results or
 news settle and that have no `metric` (or a metric the daily job cannot compute): set `status` (met / partly /
 missed), `actual` (a short phrase or figure), `resolvedOn`, `resolvedBy: "review"` and `outcome`; if the event had already happened before the checkpoint's `createdOn` (the note was out of date), also set `correction: true` so it is left out of the hit rate; (b) if the latest
 call changes an expectation (guidance raised, cut or delayed), never drop or rewrite the old checkpoint: append to
@@ -176,8 +154,6 @@ Then mark the entry done: add `"handled": "<YYYY-MM-DD>: <one line: what you fou
 - No own / follow / wait / pass / avoid calls (the owner removed them on 16 Dec 2026). Never write one, in a note, a
   card's `**Verdict:**` line, a checkpoint or the log. The verdict line is a plain reason ("Not a buy until …",
   "Worth owning in small size …"). Rank by how good the case is; `stance` says what kind of business it is.
-- Price check: growth needed = (P/E × 0.1726)^0.1 − 1 (P/E from companies.json); Fits if my growth − needed ≥ −2,
-  Full if ≥ −6, else Stretched. Loss-makers get myGrowth null and no label.
 - Cash test (owner, 3 Oct 2026): judge cash on five years of operating cash against net profit (Screener, the years it
   shows), not one year. A buy needs at least half of profit arriving as cash. Under 25% over five years and still under
   25% last year, or under 50% with last year near zero or negative, makes it not a buy — unless the note states a

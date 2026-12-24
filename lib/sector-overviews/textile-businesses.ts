@@ -45,7 +45,7 @@ const profiles: BusinessProfile[] = [
         inShort: [
             "**One of India's biggest makers of denim and shirting fabric**, which sews more and more of it into garments for global brands and owns a fast-growing technical-fabrics business, now including Dalco-GFT in the US.",
             "**Good:** record sales (₹2,919cr in Q2 FY27, +23%), free cash every year for five years, credit rating raised to AA, and technical fabrics now 28% of sales. **Watch:** cotton and chemical costs are rising faster than it can raise prices, and debt went back up to about ₹2,060cr after buying Dalco-GFT.",
-            "**Verdict:** A well-run business, but the price asks for a little more growth than I expect; I would buy about a tenth lower.",
+            "**Verdict:** A well-run business, but the price needs about {need:Arvind|19}% growth a year, which looks a little demanding for this business; I would buy about a tenth lower.",
         ],
         tagline: "An Ahmedabad textile group (Lalbhai family) making denim, shirting and knitted fabric, garments for global brands, and technical fabrics for defence, industry and composites.",
         revenue: '₹9,303cr (FY26, consolidated)',

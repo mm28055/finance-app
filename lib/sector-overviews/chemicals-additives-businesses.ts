@@ -56,7 +56,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Himadri Speciality',
-        inShort: ["**A coal-tar distiller that turns steel-plant waste into pitch for aluminium smelters and carbon black for tyres and plastics**, now adding battery materials and running the revived Birla Tyres.", "**Good:** owning its feedstock lifted the margin from 6% to 21% in four years and holds ₹1,025cr of net cash. **Bad:** only 54% of profit became cash over five years, other income and forex swings blur earnings, borrowings rose from ₹770cr in March to about ₹1,156cr in September 2026 as H1 operating cash turned negative (−₹154cr), and about ₹935cr is lent to the company that owns Birla Tyres.", "**Verdict:** The best business here, but the price needs more growth than I expect."],
+        inShort: ["**A coal-tar distiller that turns steel-plant waste into pitch for aluminium smelters and carbon black for tyres and plastics**, now adding battery materials and running the revived Birla Tyres.", "**Good:** owning its feedstock lifted the margin from 6% to 21% in four years and holds ₹1,025cr of net cash. **Bad:** only 54% of profit became cash over five years, other income and forex swings blur earnings, borrowings rose from ₹770cr in March to about ₹1,156cr in September 2026 as H1 operating cash turned negative (−₹154cr), and about ₹935cr is lent to the company that owns Birla Tyres.", "**Verdict:** The best business here, but the price needs about {need:Himadri Speciality|19}% growth a year, which looks demanding for this business."],
         tagline: "India's largest coal-tar distiller: pitch for aluminium and graphite electrodes, carbon black for tyres and specialty uses, and new battery-material lines.",
         revenue: '₹4,661cr (FY26, consolidated)',
         products: [
@@ -85,7 +85,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Sh. Pushkar Chem.',
-        inShort: ["**A sulphur-chain maker**: it burns sulphur into acid, turns the acid into dye intermediates and reactive dyes for cotton, and uses the spent acid to make fertiliser.", "**Good:** the integrated chain let it pass on a three- to four-fold sulphur rise, FY26 operating cash of ₹102cr beat operating profit, and Q2 FY27 revenue rose 58% and profit 96% on scarce Chinese dye intermediates and a strong Kharif season. **Bad:** free cash was negative in four of five years, Unit 6 has slipped again (trials from about December 2026, little or no sales this year), borrowings rose to ₹232cr by September, and promoters lend it money while it holds deposits.", "**Verdict:** The price fits my growth estimate only if the new plants arrive close to plan."],
+        inShort: ["**A sulphur-chain maker**: it burns sulphur into acid, turns the acid into dye intermediates and reactive dyes for cotton, and uses the spent acid to make fertiliser.", "**Good:** the integrated chain let it pass on a three- to four-fold sulphur rise, FY26 operating cash of ₹102cr beat operating profit, and Q2 FY27 revenue rose 58% and profit 96% on scarce Chinese dye intermediates and a strong Kharif season. **Bad:** free cash was negative in four of five years, Unit 6 has slipped again (trials from about December 2026, little or no sales this year), borrowings rose to ₹232cr by September, and promoters lend it money while it holds deposits.", "**Verdict:** The price does not ask for much, but only if the new plants arrive close to plan."],
         tagline: "An integrated, zero-discharge sulphur-chain maker of acids, dye intermediates, reactive dyes and single super phosphate fertiliser, with nine plants in Maharashtra, Madhya Pradesh and Haryana.",
         revenue: '₹977cr (FY26, consolidated)',
         products: [
@@ -141,7 +141,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'JG Chemicals',
-        inShort: ["**India's largest zinc oxide maker**, recycling zinc scrap into the white powder that helps cure rubber in tyres, with about 31% of the Indian market.", "**Good:** debt-free with ₹168cr of net cash, and it supplies every Indian tyre major and nine of the world's top ten. **Bad:** the margin has stayed at 7–11% for five years, about half its sales go to a few large customers, and its new Dahej plant is late, with FY28 use cut to 50–60%.", "**Verdict:** The price needs more growth than I expect until Dahej starts and margins hold."],
+        inShort: ["**India's largest zinc oxide maker**, recycling zinc scrap into the white powder that helps cure rubber in tyres, with about 31% of the Indian market.", "**Good:** debt-free with ₹168cr of net cash, and it supplies every Indian tyre major and nine of the world's top ten. **Bad:** the margin has stayed at 7–11% for five years, about half its sales go to a few large customers, and its new Dahej plant is late, with FY28 use cut to 50–60%.", "**Verdict:** The price needs about {need:JG Chemicals|14}% growth a year, which looks demanding for this business until Dahej starts and margins hold."],
         tagline: "A zinc recycler: it turns zinc dross, ash and scrap into 90+ grades of zinc oxide for tyres, pharma, ceramics and fertiliser.",
         revenue: '₹973cr (FY26, consolidated)',
         products: [

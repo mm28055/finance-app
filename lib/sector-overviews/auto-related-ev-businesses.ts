@@ -112,7 +112,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Lumax Industries',
-        inShort: ["**India's leading car-lamp maker** and a large two-wheeler lamp supplier, 37.5% owned by Stanley Electric of Japan.", "**Good:** the order book is ₹2,580cr, about 80–88% LED, revenue grew 33% in both Q1 and Q2 FY27, and the FY27 revenue guide was raised to 25% plus. **Bad:** the margin fell to 9.2% in Q1 and 8.2% in Q2 against a promised 10%-plus, on dearer electronics recovered from carmakers only with a lag, FY27 capex has doubled after FY26's ran well over plan, free cash was negative in three of the last five years, and the royalty to Stanley was about a third of FY26 profit.", "**Verdict:** The price fits my growth estimate if the margin gets back above 10% with debt flat; I want to see that first."],
+        inShort: ["**India's leading car-lamp maker** and a large two-wheeler lamp supplier, 37.5% owned by Stanley Electric of Japan.", "**Good:** the order book is ₹2,580cr, about 80–88% LED, revenue grew 33% in both Q1 and Q2 FY27, and the FY27 revenue guide was raised to 25% plus. **Bad:** the margin fell to 9.2% in Q1 and 8.2% in Q2 against a promised 10%-plus, on dearer electronics recovered from carmakers only with a lag, FY27 capex has doubled after FY26's ran well over plan, free cash was negative in three of the last five years, and the royalty to Stanley was about a third of FY26 profit.", "**Verdict:** The price could hold up if the margin gets back above 10% with debt flat; I want to see that first."],
         tagline: "A car and two-wheeler lamp maker working on Stanley Electric technology, which also sells the model-specific moulds for each new launch.",
         revenue: '₹4,184cr (FY26, consolidated)',
         products: [
@@ -166,7 +166,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Minda Corp',
-        inShort: ["**The Spark Minda group's flagship**, making wiring harnesses, locks and keys, instrument clusters and die-cast parts, with 49% of EV-electronics maker Flash Electronics.", "**Good:** ₹12,500cr of lifetime orders won in five quarters and about 24% organic growth in Q1 FY27. **Bad:** the company's own net debt is about ₹1,165–1,369cr, interest doubled in FY26, Q1 profit included a ₹106cr one-off gain, ₹500cr of new bonds are coming, and 27% of sales go to truck makers just as truck volumes are expected to fall.", "**Verdict:** Good orders, but more debt than the dashboard shows and a price that needs more growth than I expect."],
+        inShort: ["**The Spark Minda group's flagship**, making wiring harnesses, locks and keys, instrument clusters and die-cast parts, with 49% of EV-electronics maker Flash Electronics.", "**Good:** ₹12,500cr of lifetime orders won in five quarters and about 24% organic growth in Q1 FY27. **Bad:** the company's own net debt is about ₹1,165–1,369cr, interest doubled in FY26, Q1 profit included a ₹106cr one-off gain, ₹500cr of new bonds are coming, and 27% of sales go to truck makers just as truck volumes are expected to fall.", "**Verdict:** Good orders, but more debt than the dashboard shows and a price that already asks for a lot of growth."],
         tagline: "A multi-product parts maker for two-wheeler, truck and car makers: harnesses, clusters, vehicle locks and die-castings, plus EV electronics through Flash.",
         revenue: '₹6,185cr (FY26, consolidated)',
         products: [
@@ -224,7 +224,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Motherson Sumi Wirin',
-        inShort: ["**India's largest wiring-harness maker** (Motherson Sumi Wiring India), jointly controlled by the Motherson group and Japan's Sumitomo Wiring Systems.", "**Good:** revenue up 37% in Q1 FY27 against 17% for the car industry on the company's measure (SIAM car wholesales +25.9%), a 39% return on capital and a 62% payout. **Bad:** operating profit has been flat for three years, the margin was 7.6% in Q1 before recovering to 9.2% in Q2 FY27 (revenue +47%), copper and wage rises are recovered only with a lag, and about 70% of materials come from its promoter groups.", "**Verdict:** Excellent returns, but profit per rupee of sales keeps shrinking and the price needs more growth than I expect."],
+        inShort: ["**India's largest wiring-harness maker** (Motherson Sumi Wiring India), jointly controlled by the Motherson group and Japan's Sumitomo Wiring Systems.", "**Good:** revenue up 37% in Q1 FY27 against 17% for the car industry on the company's measure (SIAM car wholesales +25.9%), a 39% return on capital and a 62% payout. **Bad:** operating profit has been flat for three years, the margin was 7.6% in Q1 before recovering to 9.2% in Q2 FY27 (revenue +47%), copper and wage rises are recovered only with a lag, and about 70% of materials come from its promoter groups.", "**Verdict:** Excellent returns, but profit per rupee of sales keeps shrinking and the price already asks for a lot of growth."],
         tagline: "Wiring harnesses, the copper nervous system of a vehicle, for almost every Indian car, two-wheeler, truck and tractor maker.",
         revenue: '₹11,478cr (FY26, standalone; it has no subsidiaries)',
         products: [
@@ -279,7 +279,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Sedemac Mechatronics',
-        inShort: ["**Designs and makes the electronic brains of two- and three-wheeler engines and motors**, led by patented sensorless starter-generator controllers; listed in March 2026.", "**Good:** revenue up 43% in Q1 FY27, a margin of about 20% and little debt; it supplied over 80% of India's FY26 growth in starter-generators. **Bad:** one customer is 77% of revenue, ₹40.9cr of development cost was capitalised, free cash has been negative over five years, GST officials searched it in September and pre-IPO investors are selling.", "**Verdict:** The best technology here, but a one-customer business at a price that needs more growth than I expect."],
+        inShort: ["**Designs and makes the electronic brains of two- and three-wheeler engines and motors**, led by patented sensorless starter-generator controllers; listed in March 2026.", "**Good:** revenue up 43% in Q1 FY27, a margin of about 20% and little debt; it supplied over 80% of India's FY26 growth in starter-generators. **Bad:** one customer is 77% of revenue, ₹40.9cr of development cost was capitalised, free cash has been negative over five years, GST officials searched it in September and pre-IPO investors are selling.", "**Verdict:** The best technology here, but a one-customer business at a price that already asks for a lot of growth."],
         tagline: "Electronic control units for two- and three-wheeler engines, electric motors and generator sets, designed in-house in Pune.",
         revenue: '₹1,058cr (FY26, standalone; it has no subsidiaries)',
         products: [

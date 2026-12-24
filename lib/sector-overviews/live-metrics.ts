@@ -3,7 +3,8 @@
 // page (nightly, and again the morning after its results) into live-metrics.json; this file turns
 // those raw figures into the chart grid's series and the valuation table's net debt and trailing
 // operating profit. Server code only (the JSON is read by lib/sector-overviews/index.ts).
-import type { MetricSeries, SectorOverview, ValuationBlock, CompanyVerdict } from './types';
+import type { MetricSeries, SectorOverview, ValuationBlock, CompanyVerdict, Stance } from './types';
+import addedTypes from './added-types.json';
 
 type N = number | null;
 
@@ -392,12 +393,15 @@ export function liveValuationBlock(block: ValuationBlock | undefined, store: Liv
     return { ...block, inputs };
 }
 
+/** Types of the companies with only a card: company → [type, why]. One not listed shows as "Added later". */
+const ADDED_TYPES = new Map(Object.entries(addedTypes as unknown as Record<string, [Stance, string]>).map(([c, [t]]) => [keyOf(c), t]));
+
 /** Ranked companies plus those with only a company card, as rows for the sector page's charts. */
 export function chartRows(note: SectorOverview): CompanyVerdict[] {
     const ranked = new Set(note.verdicts.map(v => keyOf(v.company)));
     const added = (note.businesses?.profiles || [])
         .filter(p => !ranked.has(keyOf(p.company)))
-        .map((p): CompanyVerdict => ({ company: p.company, stance: 'ADDED', what: p.tagline, view: '', watch: '', segment: p.segment || 'Not yet placed in a group' }));
+        .map((p): CompanyVerdict => ({ company: p.company, stance: ADDED_TYPES.get(keyOf(p.company)) ?? 'ADDED', what: p.tagline, view: '', watch: '', segment: p.segment || 'Not yet placed in a group' }));
     return [...note.verdicts, ...added];
 }
 

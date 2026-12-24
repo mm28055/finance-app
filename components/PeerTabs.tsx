@@ -105,7 +105,6 @@ export function PriceAssumes({ companyId }: { companyId: string }) {
 
     const needed = impliedGrowth(c.pe, want, exitPe, years) * 100;
     const compare: { label: string; hint: string; g: number | null; note?: boolean }[] = [
-        { label: "Note's growth estimate", hint: "The sector note's base case for yearly profit growth over the next 3–5 years", g: c.noteGrowth, note: true },
         { label: 'Profit growth, last 3 yrs', hint: 'Compounded yearly growth in net profit over the last three years', g: c.profitGrowth3 },
         { label: 'Profit growth, last 5 yrs', hint: 'Compounded yearly growth in net profit over the last five years', g: c.profitGrowth5 },
         { label: 'Profit growth, last 10 yrs', hint: 'Compounded yearly growth in net profit over the last ten years', g: c.profitGrowth10 },
@@ -114,15 +113,12 @@ export function PriceAssumes({ companyId }: { companyId: string }) {
     const scale = Math.max(needed, ...compare.map(x => x.g as number), 10);
     const width = (g: number) => `${Math.max(0, Math.min(100, (g / scale) * 100))}%`;
 
-    // A plain reading: is the price asking for more or less than the note and the record?
-    const yardsticks = [c.noteGrowth, c.profitGrowth5].filter((v): v is number => v !== null);
+    // A plain reading: is the price asking for more or less than the record?
     let reading = '';
-    if (yardsticks.length) {
-        const hi = Math.max(...yardsticks), lo = Math.min(...yardsticks);
-        const what = c.noteGrowth !== null && c.profitGrowth5 !== null ? "both the note's estimate and the last five years" : c.noteGrowth !== null ? "the note's estimate" : 'the last five years';
-        reading = needed > hi + 3 ? `The price asks for faster growth than ${what}.`
-            : needed < lo - 3 ? `The price asks for slower growth than ${what}.`
-                : `The price asks for roughly what ${what} ${c.noteGrowth !== null && c.profitGrowth5 !== null ? 'show' : 'shows'}.`;
+    if (c.profitGrowth5 !== null) {
+        reading = needed > c.profitGrowth5 + 3 ? 'The price asks for faster growth than the last five years.'
+            : needed < c.profitGrowth5 - 3 ? 'The price asks for slower growth than the last five years.'
+                : 'The price asks for roughly what the last five years show.';
     }
 
     return (
@@ -199,7 +195,6 @@ export function PeerTable({ companyId }: { companyId: string }) {
         { label: 'P/B', hint: 'Price ÷ book value (shareholders’ money), as on the company’s row', get: c => c.pb, fmt: times, better: 'low' },
         { label: 'P/Sales', hint: 'Market value ÷ last 12 months’ sales, as on the company’s row', get: c => c.ps, fmt: times, better: 'low' },
         { label: 'Price assumes', hint: 'Yearly profit growth needed for 10 years to earn 15% a year, if the P/E ends at 20 (the "Price assumes" tab lets you change both)', get: assumes, fmt: pct, better: 'low' },
-        { heading: 'The notes', label: 'Growth estimate', hint: 'The sector note’s base case for yearly profit growth, 3–5 years', get: c => c.noteGrowth, fmt: pct, better: 'high' },
     ];
     const best = (r: typeof rows[number]) => {
         if (!r.better) return null;

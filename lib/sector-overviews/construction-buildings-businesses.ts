@@ -51,7 +51,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Ahluwalia Contr.',
-        inShort: ["**A pure building contractor** that builds housing towers, offices, hospitals, airports, stations and government buildings such as part of Central Vista in Delhi; about half its work is in the Delhi region.", "**Good:** about ₹920cr of cash and almost no debt, a clean audit, CARE AA− and a ₹20,664cr order book. **Bad:** the Q1 FY27 margin fell to 4.29% (company figure) after a 35–40% minimum-wage rise and a ₹29cr bill cut, management withdrew its double-digit margin promise and cut its revenue and order targets within 11 weeks, and clients are paying more slowly.", "**Verdict:** The price fits my estimate, but I want two quarters of margins back above 8%, and collections to stop slipping, before buying."],
+        inShort: ["**A pure building contractor** that builds housing towers, offices, hospitals, airports, stations and government buildings such as part of Central Vista in Delhi; about half its work is in the Delhi region.", "**Good:** about ₹920cr of cash and almost no debt, a clean audit, CARE AA− and a ₹20,664cr order book. **Bad:** the Q1 FY27 margin fell to 4.29% (company figure) after a 35–40% minimum-wage rise and a ₹29cr bill cut, management withdrew its double-digit margin promise and cut its revenue and order targets within 11 weeks, and clients are paying more slowly.", "**Verdict:** The price does not ask for much, but I want two quarters of margins back above 8%, and collections to stop slipping, before buying."],
         tagline: "Delhi-based building contractor for housing towers, offices, hospitals, airports, stations and government buildings, for private developers and the government.",
         revenue: '₹4,565cr (FY26, consolidated)',
         products: [
@@ -107,7 +107,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'PSP Projects',
-        inShort: ["**An Ahmedabad building contractor** for factories, offices, housing, temples and government buildings, now 34.41% owned by the Adani group, which supplies about 70% of its work.", "**Good:** the order book doubled to ₹13,245cr, Q1 revenue rose 65%, and interest-free Adani advances repaired its cash flow. **Bad:** the margin has fallen from 15% in FY22 to 6%, return on equity is about 5%, CARE cut its short-term rating in December, about ₹190cr of old dues are uncollected, and the terms of most of its work are set by its co-owner.", "**Verdict:** Volume without margin, and the price needs more growth than I expect."],
+        inShort: ["**An Ahmedabad building contractor** for factories, offices, housing, temples and government buildings, now 34.41% owned by the Adani group, which supplies about 70% of its work.", "**Good:** the order book doubled to ₹13,245cr, Q1 revenue rose 65%, and interest-free Adani advances repaired its cash flow. **Bad:** the margin has fallen from 15% in FY22 to 6%, return on equity is about 5%, CARE cut its short-term rating in December, about ₹190cr of old dues are uncollected, and the terms of most of its work are set by its co-owner.", "**Verdict:** Volume without margin, and the price needs about {need:PSP Projects|19}% growth a year, which looks demanding for this business."],
         tagline: "Gujarat-based building contractor for industrial, institutional, government, residential and religious buildings, with its own precast plant; co-promoted by the Adani group.",
         revenue: '₹3,149cr (FY26, consolidated)',
         products: [

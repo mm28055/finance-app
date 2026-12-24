@@ -112,7 +112,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Eureka Forbes',
-        inShort: ["**Owner of Aquaguard, India's leading water-purifier brand**, plus Forbes vacuum and robotic cleaners and air purifiers, with a large after-sales service business; controlled by Advent International since 2022.", "**Good:** revenue grew 15.3% in Q1 FY27 with share gains, the margin has roughly doubled in three years and it holds net cash. **Bad:** service revenue grew only about 4% in FY26, Advent's holding company has pledged 51% of the company's shares (topped up in September). A ₹273.4cr GST notice for FY23 that arrived on 28 September was cut to ₹4.5cr on 1 October.", "**Verdict:** A strong brand, but the price asks a little more growth than I expect."],
+        inShort: ["**Owner of Aquaguard, India's leading water-purifier brand**, plus Forbes vacuum and robotic cleaners and air purifiers, with a large after-sales service business; controlled by Advent International since 2022.", "**Good:** revenue grew 15.3% in Q1 FY27 with share gains, the margin has roughly doubled in three years and it holds net cash. **Bad:** service revenue grew only about 4% in FY26, Advent's holding company has pledged 51% of the company's shares (topped up in September). A ₹273.4cr GST notice for FY23 that arrived on 28 September was cut to ₹4.5cr on 1 October.", "**Verdict:** A strong brand, but the price already asks for a lot."],
         tagline: "India's best-known water-purifier and vacuum-cleaner brand, earning about a quarter of its revenue from servicing the machines it has sold.",
         revenue: '₹2,709cr (FY26, consolidated)',
         products: [
@@ -139,7 +139,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'IFB Industries',
-        inShort: ["**A Kolkata maker of front-load washing machines, dryers, dishwashers, microwaves and ACs**, with an engineering arm that makes precision-pressed parts for carmakers.", "**Good:** return on capital rose from 6% to 20% in three years, appliances grew 18% in Q1 FY27 and cost savings are ahead of plan. **Bad:** appliances earn only about 4%, management admits it could not pass on costs, and it bought ₹235.7cr of goods from an associate it will not discuss.", "**Verdict:** Improving, but thin margins and related-party dealings, and the price asks a little more than I expect."],
+        inShort: ["**A Kolkata maker of front-load washing machines, dryers, dishwashers, microwaves and ACs**, with an engineering arm that makes precision-pressed parts for carmakers.", "**Good:** return on capital rose from 6% to 20% in three years, appliances grew 18% in Q1 FY27 and cost savings are ahead of plan. **Bad:** appliances earn only about 4%, management admits it could not pass on costs, and it bought ₹235.7cr of goods from an associate it will not discuss.", "**Verdict:** Improving, but thin margins and related-party dealings, and the price already asks for quite a lot."],
         tagline: "India's No.2 front-load washing-machine brand, with its own service network and a profitable fine-blanked auto-parts business.",
         revenue: '₹5,619cr (FY26, consolidated)',
         products: [
@@ -194,7 +194,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Eveready Industries India',
-        inShort: ["**India's largest dry-cell battery maker** (Eveready, PowerCell), with flashlights and LED lighting, controlled by the Burman family and now running India's only alkaline-battery plant, at Jammu.", "**Good:** it holds over half the battery market, took alkaline share from about 3% to 18% in 30 months and earned 15.1% in Q1 FY27. **Bad:** trailing profit is roughly double its underlying profit because of a land gain and a tax credit, and a ₹171.6cr competition penalty is unresolved.", "**Verdict:** A dominant franchise, but its reported profit flatters it and the price asks more than I expect."],
+        inShort: ["**India's largest dry-cell battery maker** (Eveready, PowerCell), with flashlights and LED lighting, controlled by the Burman family and now running India's only alkaline-battery plant, at Jammu.", "**Good:** it holds over half the battery market, took alkaline share from about 3% to 18% in 30 months and earned 15.1% in Q1 FY27. **Bad:** trailing profit is roughly double its underlying profit because of a land gain and a tax credit, and a ₹171.6cr competition penalty is unresolved.", "**Verdict:** A dominant franchise, but its reported profit flatters it and the price needs about {need:Eveready Industries India|8}% growth a year, which looks demanding for this business."],
         tagline: "The torch-battery company: India's No.1 in zinc batteries, fast gaining in alkaline, with a flashlight and lighting business alongside.",
         revenue: '₹1,455cr (FY26, consolidated)',
         products: [

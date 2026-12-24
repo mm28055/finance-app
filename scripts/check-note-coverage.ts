@@ -1,6 +1,6 @@
 /**
  * Daily check, after the 4pm price sync: lists companies moved to another sector, sitting in a
- * sector whose note does not cover them, or with a results call / AGM newer than their note, in
+ * sector whose note does not cover them, or with an AGM or special call newer than their note, in
  * lib/corporate-actions/needs-attention.json, which the reviews and working sessions read.
  * Nothing on the site changes by itself.
  *
@@ -58,31 +58,19 @@ async function main() {
             coverage.push({ company: co.name, sector: co.sector, subject: `Not in the ${co.sector} note`, why: `Add a company section to the ${co.sector} note (or write the note if the sector has none).` });
         }
     }
-    // New calls since the note: a results call for a later quarter than the note covers, or an
-    // AGM / special call held after the note was written. The weekly review updates just that
-    // company with what is new.
-    const REFRESHED = path.join(process.cwd(), 'lib', 'sector-overviews', 'cards-refreshed.json');
-    const refreshed: Record<string, string> = fs.existsSync(REFRESHED) ? JSON.parse(fs.readFileSync(REFRESHED, 'utf8')) : {};
-    const qRank = (q: string) => { const m = q.match(/^Q([1-4]) FY(\d{2})$/); return m ? Number(m[2]) * 10 + Number(m[1]) : -1; };
+    // An AGM or special call held after the note was written: the weekly review works its news into the card.
+    // Results calls are worked in by the night job (scripts/refresh-cards.ts), which retries until each is done.
     const transcripts = await prisma.transcript.findMany({
-        where: { company: { isVisible: true } },
+        where: { company: { isVisible: true }, quarter: { q: 'GEN' } },
         select: { sourceEventDate: true, createdAt: true, quarter: { select: { name: true, q: true } }, company: { select: { name: true, sector: true } } },
     });
     for (const t of transcripts) {
         const ci = info.get(t.company.name.trim().toLowerCase());
         if (!ci) continue;
-        if (t.quarter.q !== 'GEN') {
-            // Calls the night job has already worked into the card (scripts/refresh-cards.ts) need no review.
-            if (qRank(t.quarter.name) > qRank(ci.asOfQuarter) && qRank(refreshed[t.company.name.trim()] || '') < qRank(t.quarter.name)) {
-                coverage.push({ company: t.company.name.trim(), sector: t.company.sector, subject: `New results call: ${t.quarter.name}`,
-                    why: `The ${t.quarter.name} results call is in (the note covers ${ci.asOfQuarter}). Update this company only with what is new: guidance, margins, order book, capex, surprises.` });
-            }
-        } else {
-            const held = t.sourceEventDate || t.createdAt;
-            if (held.toISOString().slice(0, 10) > ci.lastUpdated) {
-                coverage.push({ company: t.company.name.trim(), sector: t.company.sector, subject: `New ${t.quarter.name}`,
-                    why: `${t.quarter.name} (held after the note was written). Add any new guidance, targets or plans to this company's section.` });
-            }
+        const held = t.sourceEventDate || t.createdAt;
+        if (held.toISOString().slice(0, 10) > ci.lastUpdated) {
+            coverage.push({ company: t.company.name.trim(), sector: t.company.sector, subject: `New ${t.quarter.name}`,
+                why: `${t.quarter.name} (held after the note was written). Add any new guidance, targets or plans to this company's section.` });
         }
     }
 
@@ -95,16 +83,10 @@ async function main() {
     const today = new Date().toISOString().slice(0, 10);
     let added = 0;
     for (const c of coverage) {
-        // Once raised (open or handled), the same company and subject is not raised again: a handled "New results call: Q2 FY27" is not raised again; Q3 FY27 is a new subject.
+        // Once raised (open or handled), the same company and subject is not raised again.
         if (list.some(e => e.company === c.company && e.subject === c.subject)) continue;
         list.push({ company: c.company, sector: c.sector, subject: c.subject, why: c.why, addedOn: today });
         added++;
-        // A newer results call replaces an older one still waiting: only the latest is worked in.
-        const q = c.subject.match(/^New results call: (Q[1-4] FY\d{2})$/)?.[1];
-        if (q) for (const e of list) {
-            const old = e.subject.match(/^New results call: (Q[1-4] FY\d{2})$/)?.[1];
-            if (e.company === c.company && !e.handled && old && qRank(old) < qRank(q)) e.handled = `Superseded by the ${q} call`;
-        }
     }
     if (added) fs.writeFileSync(FILE, JSON.stringify(list, null, 2) + '\n');
     console.log(`${added} new entries written to needs-attention.json`);

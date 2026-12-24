@@ -2,8 +2,8 @@
  * Redraws the capacity pictures whose facts have changed (new results call, a plant date moved), so the card does not
  * sit on the text version until someone gets to it. Runs in the 8pm job after refresh-cards.ts (24 Dec 2026).
  * Opus redraws from the stored facts alone, by the rules in ops/CAPACITY_PICTURES.md; a picture is saved only when it
- * passes every check in check.ts and carries no figure that is not in the facts. One that fails twice stays as text
- * and goes to the weekly review once.
+ * passes every check in check.ts and carries no figure that is not in the facts. One that fails stays as text and
+ * is tried again on later nights, after the others, up to five nights on the same facts (pictures-failed.json).
  *
  *   npx tsx scripts/pictures/redraw.ts [--limit=25] [--parallel=4] [--minutes=15] [--company="Nocil,CEAT"]
  */
@@ -15,7 +15,7 @@ import { checkpointsFor } from '../../lib/checkpoints';
 import { strayNumbers } from '../../lib/quote-check';
 import { checkPicture } from './check';
 
-const PIC = 'lib/projects/pictures.json', ATTENTION = 'lib/corporate-actions/needs-attention.json';
+const PIC = 'lib/projects/pictures.json', FAILED = 'lib/projects/pictures-failed.json', NIGHTS = 5;
 const arg = (n: string) => process.argv.find(a => a.startsWith(`--${n}=`))?.split('=').slice(1).join('=');
 const today = new Date(Date.now() + 5.5 * 3600000).toISOString().slice(0, 10);
 const key = (s: string) => s.trim().toLowerCase();
@@ -28,17 +28,19 @@ const print = (company: string) => pictureFingerprint(capacityFor(company), proj
 
 async function main() {
     if (!claudeAvailable()) { console.log('No Claude token here: nothing redrawn.'); return; }
-    const attention = JSON.parse(fs.readFileSync(ATTENTION, 'utf8')) as { company: string; sector: string; subject: string; why: string; addedOn: string; handled?: string }[];
+    // Tries so far on the facts as they stand; new facts start the count again.
+    const failed: Record<string, { fingerprint: string; nights: number; why: string }> = fs.existsSync(FAILED) ? JSON.parse(fs.readFileSync(FAILED, 'utf8')) : {};
+    const nights = (c: string) => (failed[c]?.fingerprint === print(c) ? failed[c].nights : 0);
+    const saveFailed = () => fs.writeFileSync(FAILED, JSON.stringify(Object.fromEntries(Object.entries(failed).sort()), null, 1) + '\n');
     const only = arg('company')?.split(',').map(key);
-    const subject = 'Capacity picture to redraw';
     const rules = fs.readFileSync('ops/CAPACITY_PICTURES.md', 'utf8').split('## Drawing rules')[1];
     const types = fs.readFileSync('lib/projects/types.ts', 'utf8');
     const shape = types.slice(types.indexOf('export interface CapacityPictureData'));
     const stale = PICTURES.filter(p => p.fingerprint !== print(p.company) && (!only || only.includes(key(p.company))));
-    // The most recently changed facts first; one that already failed on these facts waits for the review.
+    // The most recently changed facts first; ones that already failed on these facts come last.
     const newest = (c: string) => projectsFor(c).map(p => p.updatedOn).concat(checkpointsFor(c).filter(x => x.project).map(x => x.createdOn)).sort().pop() || '';
-    const todo = stale.filter(p => only || !attention.some(a => a.company === p.company && a.subject === subject && !a.handled))
-        .sort((a, b) => newest(b.company).localeCompare(newest(a.company))).slice(0, Number(arg('limit') || 25));
+    const todo = stale.filter(p => only || nights(p.company) < NIGHTS)
+        .sort((a, b) => nights(a.company) - nights(b.company) || newest(b.company).localeCompare(newest(a.company))).slice(0, Number(arg('limit') || 25));
     console.log(`${stale.length} pictures out of date, ${todo.length} to redraw now`);
 
     let done = 0, bad = 0, fails = 0;
@@ -82,17 +84,15 @@ Change only what the new facts change, and keep the rest of the picture as it wa
                 const store = JSON.parse(fs.readFileSync(PIC, 'utf8')) as { pictures: CapacityPictureData[] };
                 store.pictures = store.pictures.map(x => key(x.company) === key(old.company) ? p : x);
                 fs.writeFileSync(PIC, JSON.stringify(store, null, 1) + '\n');
+                if (failed[old.company]) { delete failed[old.company]; saveFailed(); }
                 done++; console.log(`   ${old.company}: redrawn${i ? ` (try ${i + 1})` : ''}`);
                 return;
             }
             ask = `${base}\n\nYOUR LAST TRY\n${JSON.stringify(drawn)}\n\nIt was refused for these reasons. Correct them:\n${problems.join('\n')}`;
         }
         bad++; console.log(`   ${old.company}: left as text (${problems.join('; ').slice(0, 300)})`);
-        const f = JSON.parse(fs.readFileSync(ATTENTION, 'utf8')) as typeof attention;
-        if (!f.some(a => a.company === old.company && a.subject === subject && !a.handled)) {
-            f.push({ company: old.company, sector: facts.capacity?.sector || facts.projects[0]?.sector || '', subject, why: `The night job could not redraw it: ${problems.join('; ').slice(0, 800)}`, addedOn: today });
-            fs.writeFileSync(ATTENTION, JSON.stringify(f, null, 2) + '\n');
-        }
+        failed[old.company] = { fingerprint: print(old.company), nights: nights(old.company) + 1, why: problems.join('; ').slice(0, 400) };
+        saveFailed();
     };
     const queue = [...todo];
     await Promise.all(Array.from({ length: Number(arg('parallel') || 4) }, async () => {
@@ -100,7 +100,7 @@ Change only what the new facts change, and keep the rest of the picture as it wa
             try { await draw(p); fails = 0; } catch (e) { fails = /limit/i.test((e as Error).message) ? 99 : fails + 1; console.log(`   ${p.company}: failed (${(e as Error).message.slice(0, 200)})`); }
         }
     }));
-    console.log(`${done} redrawn, ${bad} left as text for the review, ${todo.length - done - bad} for the next night.`);
+    console.log(`${done} redrawn, ${bad} left as text for now, ${todo.length - done - bad} for the next night.`);
 }
 
 main().catch(e => { console.error(e); process.exit(1); });

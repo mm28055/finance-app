@@ -1,8 +1,8 @@
-// The dashboard's own research for the chat, as plain text: each company's price check,
+// The dashboard's own research for the chat, as plain text: for each company
 // the note's view and watch item, capacity, projects, expectations, management and shareholding.
 // Compact and already checked, so a whole sector (or, trimmed, the whole book) fits in one prompt.
 import { prisma } from './prisma';
-import { allSectorOverviews, companyNoteInfo, livePriceCheck, type CompanyVerdict } from './sector-overviews';
+import { allSectorOverviews, type CompanyVerdict } from './sector-overviews';
 import { CHECKPOINTS } from './checkpoints';
 import { PROJECTS, capacityFor, PROJECT_STATUS_LABEL } from './projects';
 import { managementFor } from './management';
@@ -62,20 +62,16 @@ export async function researchContext(where: { sectors?: string[]; ids?: string[
         SELECT DISTINCT ON ("companyId") "companyId", "period", "promoter", "fii", "dii"
         FROM "ShareholdingQuarter" WHERE "companyId" = ANY(${ids}) ORDER BY "companyId", "periodEnd" DESC` : [];
     const holdBy = new Map(holding.map(h => [h.companyId, h]));
-    const notes = companyNoteInfo(allSectorOverviews());
     const verdicts = verdictMap();
     const num = (v: unknown) => (v === null || v === undefined ? null : Number(v));
 
     const blocks = companies.map(c => {
         const key = lc(c.name);
-        const info = notes.get(key);
         const v = verdicts.get(key);
         const mcap = num(c.marketCap), pe = num(c.peRatio), sales = num(c.ttmSales), roce = num(c.roce);
-        const check = livePriceCheck(info, { marketCap: mcap, peRatio: pe });
         const h = holdBy.get(c.id);
         const lines: string[] = [];
         lines.push(`### ${c.name} (${c.sector})` +
-            `${check !== 'n/a' ? ` | price ${check}` : ''}` +
             `${mcap ? ` | mcap ₹${Math.round(mcap).toLocaleString('en-IN')}cr` : ''}${pe ? ` | P/E ${pe}` : ''}` +
             `${sales ? ` | sales 12m ₹${Math.round(sales).toLocaleString('en-IN')}cr` : ''}${roce ? ` | ROCE ${roce}%` : ''}` +
             `${h ? ` | holders ${h.period}: promoter ${h.promoter ?? '–'}%, FII ${h.fii ?? '–'}%, DII ${h.dii ?? '–'}%` : ''}`);
