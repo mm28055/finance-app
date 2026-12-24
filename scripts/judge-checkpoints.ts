@@ -31,7 +31,7 @@ import fs from 'fs';
 import path from 'path';
 import { prisma } from '../lib/prisma';
 import { geminiLight, geminiDeep } from '../lib/gemini';
-import { claudeFirst, claudeTally } from '../lib/claude-cli';
+import { HeldForLater, claudeFirst, claudeTally } from '../lib/claude-cli';
 import { businessFor } from '../lib/sector-overviews';
 import { readLocalTranscripts } from '../lib/local-transcripts';
 import { type Checkpoint, type CheckpointMetric, type RevisionKind, dueRank, formatTarget } from '../lib/checkpoints';
@@ -154,7 +154,7 @@ const gemini = (model: typeof geminiLight) => ({
     generateContent: (p: string) => model.generateContent({ contents: [{ role: 'user', parts: [{ text: p }] }], generationConfig: { temperature: 0.1, responseMimeType: 'application/json' } }),
 });
 /** Opus on the owner's Claude plan, with Gemini as backup. */
-const reader = claudeFirst(gemini(geminiLight)), checker = claudeFirst(gemini(geminiDeep));
+const reader = claudeFirst(gemini(geminiLight), { hold: true }), checker = claudeFirst(gemini(geminiDeep), { hold: true });
 
 async function ask<T = Answer>(p: string, model = reader): Promise<T> {
     let last: unknown;
@@ -163,7 +163,7 @@ async function ask<T = Answer>(p: string, model = reader): Promise<T> {
             const res = await model.generateContent(p);
             const t: string = res.response.text();
             return { ...JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)), by: res.by || 'gemini' };
-        } catch (e) { last = e; await new Promise(r => setTimeout(r, 4000 * (i + 1))); }
+        } catch (e) { if (e instanceof HeldForLater) throw e; last = e; await new Promise(r => setTimeout(r, 4000 * (i + 1))); }
     }
     throw last;
 }

@@ -16,29 +16,55 @@ on:
       move_dates:
         description: 'Past trading days to explain big moves for (YYYY-MM-DD, comma-separated)'
         required: false
-
-# Never two at once: a late scheduled run and a manual one wait for each other.
-concurrency:
-  group: daily-filings-digest
-  cancel-in-progress: false
+      # The catch-up run (24 Dec 2026): when the owner's Claude plan reaches its 5-hour limit, the night job starts
+      # this workflow again with the time the limit resets. It waits until then and does only Claude's steps.
+      resume_at:
+        description: 'Catch-up run: wait until this time (ISO, UTC), then only the steps Claude could not finish'
+        required: false
 
 # Each step saves to master, which does not redeploy the site; the last step publishes everything
 # at once (scripts/publish-site.sh), including what the finance job saved earlier.
 permissions:
   contents: write
+  actions: write   # to start the catch-up run
 
 jobs:
+  # Its own job, outside the queue below, so the midday job is not kept waiting.
+  wait:
+    name: Wait for Claude's limit to reset
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Wait
+        if: ${{ inputs.resume_at }}
+        run: |
+          secs=$(( $(date -d "$AT" +%s) + 180 - $(date +%s) ))
+          echo "Waiting ${secs}s, until 3 minutes after $AT."
+          if [ "$secs" -gt 0 ]; then sleep "$secs"; fi
+        env:
+          AT: ${{ inputs.resume_at }}
+
   filings:
     name: Summarise material filings
+    needs: wait
+    # Never two at once: a late scheduled run, a manual one and the midday job wait for each other.
+    concurrency:
+      group: daily-filings-digest
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 360   # GitHub's ceiling for one job
     env:
       # Every Claude answer or failure is noted here for the night's record (scripts/claude-nights.ts).
       CLAUDE_LOG: /tmp/claude-answers.jsonl
+      # At the 5-hour limit, leave the judgement work for the catch-up run. In that run itself Gemini stands in.
+      CLAUDE_HOLD: ${{ !inputs.resume_at && '1' || '' }}
+      CATCH_UP: ${{ inputs.resume_at && '1' || '' }}
 
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # the newest state: a catch-up run was started hours earlier
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -61,7 +87,7 @@ jobs:
       # each), used the whole hour, and the fetch below never ran, so new transcripts (Capacite
       # and 36 others) waited. The 7am job collects whatever is left.
       - name: Collect waiting call analyses
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && !inputs.resume_at }}
         continue-on-error: true
         timeout-minutes: 45
         run: npx tsx scripts/collect-call-batches.ts
@@ -74,7 +100,7 @@ jobs:
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
 
       - name: Fetch call transcripts from the exchange
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && !inputs.resume_at }}
         continue-on-error: true
         timeout-minutes: 60
         run: npx tsx scripts/sync-exchange-transcripts.ts --batch
@@ -94,6 +120,7 @@ jobs:
         run: npm install -g @anthropic-ai/claude-code
 
       - name: Read and summarise the last two days of filings
+        if: ${{ !inputs.resume_at }}
         run: >-
           npx tsx scripts/sync-filings.ts
           ${{ inputs.from && format('--from={0}', inputs.from) || '' }}
@@ -106,6 +133,7 @@ jobs:
           GOOGLE_AI_KEYS: ${{ secrets.GOOGLE_AI_KEYS }}
 
       - name: Commit the updated digest
+        if: ${{ !inputs.resume_at }}
         run: |
           # checked.json lists the filings already read and found routine, so the next night skips them.
           git add lib/filings/filings.json lib/filings/checked.json
@@ -123,7 +151,7 @@ jobs:
       # Market and policy news from the business papers, and the reason for any share that moved
       # sharply. Runs after the digest (it reads the day's filings) and never fails the job.
       - name: Market news and why shares moved
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && !inputs.resume_at }}
         continue-on-error: true
         timeout-minutes: 45
         run: |
@@ -141,7 +169,7 @@ jobs:
       # Result dates (the exchange's board-meetings calendar) and earnings-call dates (the companies'
       # call notices). Never fails the job.
       - name: Result and earnings-call dates
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && !inputs.resume_at }}
         continue-on-error: true
         timeout-minutes: 30
         run: npx tsx scripts/sync-events.ts
@@ -153,7 +181,7 @@ jobs:
           GOOGLE_AI_KEYS: ${{ secrets.GOOGLE_AI_KEYS }}
 
       - name: Commit the news
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && !inputs.resume_at }}
         continue-on-error: true
         run: |
           if git diff --quiet lib/news lib/events; then
@@ -172,7 +200,7 @@ jobs:
       # The second pass after transcripts only adds call notes. Opus writes the view, and figures are read
       # again a few days later (23 Dec 2026), which replaced the weekly review's check of every result.
       - name: Results figures and the overnight view (first pass)
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && !inputs.resume_at }}
         continue-on-error: true
         timeout-minutes: 60
         run: |
@@ -341,6 +369,18 @@ jobs:
           git commit -m "Tonight's Claude and Gemini record" -- lib/claude-nights.json
           git pull --rebase --autostash
           git push
+
+      # The plan's 5-hour limit was met tonight: start the catch-up run, which waits for the reset. Never more than one.
+      - name: Come back when Claude's limit resets
+        if: ${{ always() && !inputs.resume_at }}
+        continue-on-error: true
+        run: |
+          at=$(npx tsx scripts/claude-nights.ts --resume-at)
+          if [ -z "$at" ]; then echo "Claude's limit was not met."; exit 0; fi
+          gh workflow run sync-filings.yml --ref "$GITHUB_REF_NAME" -f resume_at="$at"
+          echo "Catch-up run set for $at."
+        env:
+          GH_TOKEN: ${{ github.token }}
 
       # The site is rebuilt once, after everything above is saved (the finance job's saves go out with these).
       - name: Publish the site

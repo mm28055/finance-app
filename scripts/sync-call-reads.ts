@@ -22,7 +22,7 @@ const FILE = path.join(process.cwd(), 'lib/calls-read/reads.json');
 const arg = (n: string) => process.argv.find(a => a.startsWith(`--${n}=`))?.split('=').slice(1).join('=');
 const todayIst = () => new Date(Date.now() + 5.5 * 3600000).toISOString().slice(0, 10);
 /** Opus on the owner's Claude plan, with Gemini Helium as backup. */
-const reader = claudeFirst({ generateContent: (p: string) => geminiDeep.generateContent({ contents: [{ role: 'user', parts: [{ text: p }] }], generationConfig: { temperature: 0.2 } }) });
+const reader = claudeFirst({ generateContent: (p: string) => geminiDeep.generateContent({ contents: [{ role: 'user', parts: [{ text: p }] }], generationConfig: { temperature: 0.2 } }) }, { hold: true });
 const ask = async (prompt: string): Promise<string> => (await reader.generateContent(prompt)).response.text();
 
 async function main() {

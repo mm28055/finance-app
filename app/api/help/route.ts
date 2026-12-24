@@ -27,6 +27,7 @@ const GUIDE: { title: string; items: [string, string][] }[] = [
             ['What we were watching', 'For each new results call, Claude judges what was due from the transcript, tags targets management raised, cut, delayed or kept, adds what to watch next quarter, and writes what the call added to the results view. A second Claude reading must agree (Gemini as backup); a third reading settles doubtful ones.'],
             ['Cards from calls', 'Claude updates the business card, capacity, projects and capacity picture from each new results call. Calls left over are done the next night.'],
             ['Cards from filings and news', 'Claude picks the few filings, news items, AGMs and special calls that make a card, project or management record out of date, and updates only those.'],
+            ['Catch-up run', 'Only when Claude reaches the plan’s 5-hour limit: a second run starts by itself once it resets, and Claude finishes what was left. At a weekly limit, Gemini takes over where it can.'],
         ],
     },
     {

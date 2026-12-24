@@ -42,7 +42,7 @@ async function main() {
     if (process.argv.includes('--dry-run')) { for (const d of todo) console.log(`   ${d.name} ${d.quarter}`); return; }
 
     const stopAt = Date.now() + Number(arg('minutes') || 25) * 60000;
-    const writer = claudeFirst(geminiProfile);
+    const writer = claudeFirst(geminiProfile, { hold: true });
     let saved = 0, failed = 0;
     const work = async () => {
         for (let d = todo.shift(); d; d = todo.shift()) {

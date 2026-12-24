@@ -6,7 +6,8 @@
  * secret (made once with `claude setup-token`).
  *
  * Callers must keep a fallback: when the plan's limit is reached, or the command is missing, this
- * throws and the caller goes back to Gemini.
+ * throws and the caller goes back to Gemini. Work marked `hold` is instead left for the catch-up run, which the
+ * 8pm job starts by itself once the plan's 5-hour limit has reset (24 Dec 2026, the owner asked).
  */
 import { spawn } from 'child_process';
 import fs from 'fs';
@@ -21,10 +22,26 @@ const SYSTEM = 'You answer exactly as the user message asks. When it asks for JS
 export const claudeAvailable = () => !!process.env.CLAUDE_CODE_OAUTH_TOKEN || process.env.CLAUDE_FILINGS === '1';
 
 /** One line per answer for the night's record (scripts/claude-nights.ts); only where CLAUDE_LOG names a file. */
-function record(by: 'claude' | 'failed' | 'gemini', why?: string) {
+function record(by: 'claude' | 'failed' | 'gemini' | 'held', why?: string, resets?: string) {
     if (!process.env.CLAUDE_LOG) return;
     const job = path.basename(process.argv[1] || '', '.ts') + (process.argv.includes('--news') ? ' --news' : '');
-    try { fs.appendFileSync(process.env.CLAUDE_LOG, JSON.stringify({ job, by, ...(why ? { why: why.replace(/\S+@\S+/g, '').replace(/\s+/g, ' ').trim().slice(0, 160) } : {}) }) + '\n'); } catch { /* the record never stops a job */ }
+    try { fs.appendFileSync(process.env.CLAUDE_LOG, JSON.stringify({ job, by, ...(why ? { why: why.replace(/\S+@\S+/g, '').replace(/\s+/g, ' ').trim().slice(0, 160) } : {}), ...(resets ? { resets } : {}) }) + '\n'); } catch { /* the record never stops a job */ }
+}
+
+/** The plan's limit is reached. `resets` is set only for the 5-hour limit: a weekly one is not worth waiting for. */
+export class ClaudeLimit extends Error { constructor(message: string, public resets?: string) { super(message); } }
+/** Thrown instead of asking Gemini: this work waits for the catch-up run. */
+export class HeldForLater extends Error { }
+
+interface LimitInfo { status?: string; resetsAt?: number; rateLimitType?: string }
+/** Reads a failure: the plan's limit (and when it resets), or something else. Exported for the test. */
+export function readFailure(message: string, info?: LimitInfo): Error {
+    const msg = message.slice(0, 300), rejected = info?.status === 'rejected';
+    if (!rejected && !/hit your .{0,40}limit|usage limit reached|5-hour limit reached/i.test(msg)) return new Error(msg);
+    const short = rejected && info?.rateLimitType ? info.rateLimitType === 'five_hour' : /5-hour|session/i.test(msg);
+    if (!short) return new ClaudeLimit(msg);
+    const FIVE_HOURS = 5 * 3600000, at = info?.resetsAt ? info.resetsAt * 1000 : 0;
+    return new ClaudeLimit(msg, new Date(at && at < Date.now() + FIVE_HOURS + 600000 ? at : Date.now() + FIVE_HOURS).toISOString());
 }
 
 /** `search` lets Claude look things up on the web (nothing else: no files, no commands). */
@@ -34,12 +51,12 @@ export async function askClaude(prompt: string, model = OPUS, timeoutMs = 180000
         if (!text.trim()) throw new Error('empty answer');
         record('claude');
         return text;
-    } catch (e: any) { record('failed', e.message); throw e; }
+    } catch (e: any) { record('failed', e.message, e instanceof ClaudeLimit ? e.resets : undefined); throw e; }
 }
 
 function runClaude(prompt: string, model: string, timeoutMs: number, search: boolean): Promise<string> {
     return new Promise((resolve, reject) => {
-        const args = ['-p', '--model', model, '--output-format', 'json', '--tools', search ? 'WebSearch' : '',
+        const args = ['-p', '--model', model, '--output-format', 'stream-json', '--verbose', '--tools', search ? 'WebSearch' : '',
             ...(search ? ['--allowedTools', 'WebSearch'] : []), '--system-prompt', SYSTEM,
             '--no-session-persistence', '--strict-mcp-config', '--setting-sources', ''];
         // On Windows `claude` is a .cmd shim, which can't take these arguments safely: run the program behind it
@@ -47,7 +64,8 @@ function runClaude(prompt: string, model: string, timeoutMs: number, search: boo
         const win = process.platform === 'win32';
         const pkg = path.join(process.env.APPDATA || '', 'npm', 'node_modules', '@anthropic-ai', 'claude-code');
         const exe = path.join(pkg, 'bin', 'claude.exe');
-        const child = win
+        // CLAUDE_BIN: a stand-in script, for trying out what happens at the limit.
+        const child = process.env.CLAUDE_BIN ? spawn(process.execPath, [process.env.CLAUDE_BIN, ...args], { stdio: ['pipe', 'pipe', 'pipe'] }) : win
             ? fs.existsSync(exe)
                 ? spawn(exe, args, { stdio: ['pipe', 'pipe', 'pipe'] })
                 : spawn(process.execPath, [path.join(pkg, 'cli.js'), ...args], { stdio: ['pipe', 'pipe', 'pipe'] })
@@ -59,13 +77,18 @@ function runClaude(prompt: string, model: string, timeoutMs: number, search: boo
         child.on('error', e => { clearTimeout(timer); reject(e); });
         child.on('close', code => {
             clearTimeout(timer);
-            try {
-                const j = JSON.parse(out);
-                if (j.is_error || code !== 0) return reject(new Error(String(j.result || err || `exit ${code}`).slice(0, 300)));
-                resolve(String(j.result || ''));
-            } catch {
-                reject(new Error((err || out || `exit ${code}`).slice(0, 300)));
+            // One JSON message a line: the answer is the "result" one, and the limit's state comes in its own.
+            let j: { is_error?: boolean; result?: string } | undefined, info: LimitInfo | undefined;
+            for (const line of out.split('\n')) {
+                if (!line.startsWith('{')) continue;
+                try {
+                    const m = JSON.parse(line);
+                    if (m.type === 'result') j = m;
+                    else if (m.type === 'rate_limit_event') info = m.rate_limit_info;
+                } catch { /* a cut-off line */ }
             }
+            if (!j || j.is_error || code !== 0) return reject(readFailure(String(j?.result || err || (j ? '' : out) || `exit ${code}`), info));
+            resolve(String(j.result || ''));
         });
         child.stdin.end(prompt);
     });
@@ -75,15 +98,19 @@ interface TextModel { generateContent(prompt: string): Promise<any> }
 
 /** How many answers each side gave in this run, for the log. */
 export const claudeTally = { claude: 0, gemini: 0 };
-let on = claudeAvailable(), failsInRow = 0, lastWhy = 'no Claude token';
+let on = claudeAvailable(), failsInRow = 0, lastWhy = 'no Claude token', held = '';
 
 /**
  * Stands in for a Gemini model: Claude (Opus) answers, and the given Gemini model takes any question
  * Claude fails on. After two failures in a row (usually the plan's limit) the rest of the run goes to Gemini.
+ * With `hold`, where CLAUDE_HOLD=1 (the 8pm job), a 5-hour limit stops the questions instead (HeldForLater): the
+ * catch-up run asks Claude again, and there Gemini does stand in.
  */
-export function claudeFirst(fallback: TextModel, opts: { search?: boolean } = {}): TextModel {
+export function claudeFirst(fallback: TextModel, opts: { search?: boolean; hold?: boolean } = {}): TextModel {
     return {
         async generateContent(prompt: string) {
+            const wait = () => { record('held', held); return new HeldForLater(`left for the catch-up run: ${held}`); };
+            if (held && opts.hold) throw wait();
             if (on) {
                 try {
                     const text = await askClaude(prompt, OPUS, opts.search ? 420000 : 180000, opts.search);
@@ -91,6 +118,7 @@ export function claudeFirst(fallback: TextModel, opts: { search?: boolean } = {}
                     return { response: { text: () => text }, by: 'claude' as const };
                 } catch (e: any) {
                     lastWhy = e.message;
+                    if (opts.hold && process.env.CLAUDE_HOLD === '1' && e instanceof ClaudeLimit && e.resets) { held = e.message; throw wait(); }
                     console.warn(`  Claude failed (${e.message}) — Gemini takes this one`);
                     if (++failsInRow >= 2 && on) { on = false; console.warn('  Claude failed twice in a row — Gemini for the rest of the run'); }
                 }
