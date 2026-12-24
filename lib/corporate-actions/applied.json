@@ -77,5 +77,15 @@
     "kind": "split",
     "appliedOn": "2026-12-04",
     "factor": 5
+  },
+  {
+    "isin": "INE386D01027",
+    "symbol": "SBCL",
+    "subject": "Bonus 2:1",
+    "exDate": "24-Dec-2026",
+    "company": "Shivalik Bimetal",
+    "kind": "bonus",
+    "appliedOn": "2026-12-24",
+    "factor": 3
   }
 ]
