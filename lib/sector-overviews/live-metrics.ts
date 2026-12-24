@@ -28,6 +28,50 @@ export interface LiveFigures {
 
 export interface LiveStore { updated: string; companies: Record<string, LiveFigures> }
 
+/** One company's order book from its latest results call (scripts/sync-order-books.ts), keyed by its name in the note. */
+export interface OrderBook {
+    /** ₹ crore. */
+    cr: number;
+    /** The results call it comes from. */
+    quarter: string;
+    /** What the total adds up, where the company gives it in parts. */
+    basis?: string;
+    /** What to know when reading the figure, shown on hover. */
+    caveat?: string;
+    /** Sales to divide by where Screener's page covers less of the group than the order book does. */
+    sales?: { cr: number; label: string };
+    /** A newer call that was read and gave no usable figure. */
+    checked?: string;
+}
+export interface OrderBooks { updated: string; companies: Record<string, OrderBook>; /** Calls read for companies with no saved order book yet. */ checked?: Record<string, string> }
+
+/** Sales over the last four quarters (two halves), to set an order book against. */
+export function orderSales(f: LiveFigures): { cr: number; label: string } | null {
+    const n = f.half ? 2 : 4;
+    const last = f.qSales.slice(-n);
+    if (last.length < n || last.some(v => v === null || v === undefined)) return null;
+    const cr = last.reduce((s: number, v) => s + (v as number), 0);
+    return cr > 0 ? { cr, label: f.half ? 'sales over the last two half-years' : 'sales over the last four quarters' } : null;
+}
+
+const inr = (v: number) => `₹${Math.round(v).toLocaleString('en-IN')}cr`;
+
+/** The note's order book cover with each company's latest order book; one without a saved book stays as the note has it. */
+function liveOrderCover(s: MetricSeries, store: LiveStore, books: OrderBooks): MetricSeries {
+    const values = { ...s.values }, cellNotes = { ...s.cellNotes };
+    for (const [company, typed] of Object.entries(s.values)) {
+        const b = books.companies[company], f = store.companies[keyOf(company)];
+        if (!b && typed[0] !== null && typed[0] !== undefined && !cellNotes[company]) cellNotes[company] = 'Older figure, from when this sector was written up; no call since has given an order book.';
+        // Blank in the note = no comparable order book, so it stays blank.
+        if (!b || typed[0] === null || typed[0] === undefined) continue;
+        const sales = b.sales ?? (f ? orderSales(f) : null);
+        if (!sales) continue;
+        values[company] = [round(b.cr / sales.cr, 1)];
+        cellNotes[company] = `${inr(b.cr)} at the ${b.quarter} call ÷ ${inr(sales.cr)} of ${sales.label}.${b.caveat ? ` ${b.caveat}` : ''}`;
+    }
+    return { ...s, values, cellNotes, source: 'Order book from each company’s latest results call that gave one (hover for the date) ÷ sales over the last four quarters (Screener). Updated automatically after each call.' };
+}
+
 /**
  * Companies whose treasury investments (liquid funds, bonds) count as cash in net debt, as the
  * notes counted them. Everyone else's investments are treated as stakes, not cash.
@@ -282,9 +326,9 @@ const fmtDay = (iso: string) => new Date(iso + 'T00:00:00Z').toLocaleDateString(
 
 /**
  * The note's chart series rebuilt from the filed figures. A series this file cannot compute
- * (order book cover, from the calls) is left as the note has it. Lenders get the lender versions.
+ * is left as the note has it; order book cover comes from the calls (order-books.json). Lenders get the lender versions.
  */
-export function liveSeries(note: SectorOverview, store: LiveStore): { metrics: MetricSeries[]; latestQuarter: string | null } | null {
+export function liveSeries(note: SectorOverview, store: LiveStore, books: OrderBooks): { metrics: MetricSeries[]; latestQuarter: string | null } | null {
     const series = note.metrics;
     if (!series?.length) return null;
     const lender = !!note.valuation?.lender;
@@ -329,6 +373,7 @@ export function liveSeries(note: SectorOverview, store: LiveStore): { metrics: M
     const extraKeys = new Set(EXTRAS.map(e => e.key));
 
     const metrics = defs.map((s): MetricSeries => {
+        if (s.key === 'orderCover') return liveOrderCover(s, store, books);
         const qCalc = QUARTERLY[s.key], yCalc = YEARLY[s.key];
         // Lenders: "growth" is income growth, "leverage" assets ÷ net worth; the rest by the same rules.
         if ((!qCalc && !yCalc) || (lender && !['growth', 'gnpa', 'nnpa', 'roe', 'roa', 'leverage', 'margin'].includes(s.key))) return s;

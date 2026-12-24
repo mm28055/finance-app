@@ -1,9 +1,10 @@
 // Every note's full text (~13 MB): server code only. Browser components import from './shared'.
 import { SectorOverview, ValuationBlock, MetricSeries, OverviewSection } from './types';
-import { liveSeries, liveValuationBlock, chartRows, noteCompanies, type LiveStore } from './live-metrics';
+import { liveSeries, liveValuationBlock, chartRows, noteCompanies, type LiveStore, type OrderBooks } from './live-metrics';
 import liveStore from './live-metrics.json';
 import chartHovers from './chart-hovers.json';
 import chartHoversLive from './chart-hovers-live.json';
+import orderBooks from './order-books.json';
 import { combineHovers, type HoverNotes, type LiveHovers } from './live-hovers';
 import type { BusinessFound, NoteIndex } from './shared';
 import { PLACEMENTS } from './placements';
@@ -103,14 +104,15 @@ function withHovers(metrics: MetricSeries[] | undefined): MetricSeries[] | undef
                 else if (m.periods.includes(period)) (periodNotes[company] ||= {})[period] = text;
             }
         }
-        return { ...m, note: undefined, cellNotes, periodNotes };
+        // Order book cover carries its own notes, which say which call each figure is from.
+        return { ...m, note: undefined, cellNotes: m.key === 'orderCover' ? { ...cellNotes, ...m.cellNotes } : cellNotes, periodNotes };
     });
 }
 
 function chartsView(note: SectorOverview): SectorOverview {
     // Companies with a card but no ranking (added after the note) join the charts too.
     const o = { ...note, verdicts: chartRows(note) };
-    const live = liveSeries(o, LIVE);
+    const live = liveSeries(o, LIVE, orderBooks as OrderBooks);
     return {
         ...o,
         takeaways: undefined,

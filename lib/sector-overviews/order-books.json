@@ -1,0 +1,288 @@
+{
+ "updated": "2026-12-24",
+ "companies": {
+  "Kanohar Electricals": {
+   "cr": 2711.2,
+   "quarter": "Q2 FY27"
+  },
+  "Concord Control": {
+   "cr": 846,
+   "quarter": "Q2 FY27",
+   "caveat": "Includes orders held by its associate ProGOTA, which will not show up as Concord revenue."
+  },
+  "Vinyas Innovativ": {
+   "cr": 1430,
+   "quarter": "Q2 FY27"
+  },
+  "Krishna Defence & Allied Industries": {
+   "cr": 109,
+   "quarter": "Q2 FY27"
+  },
+  "Aimtron": {
+   "cr": 733,
+   "quarter": "Q2 FY27",
+   "caveat": "The order book includes the US business but the sales are standalone, so the figure is overstated."
+  },
+  "KP Green Engg.": {
+   "cr": 1892,
+   "quarter": "Q2 FY27"
+  },
+  "Mishra Dhatu Nigam (MIDHANI)": {
+   "cr": 2164,
+   "quarter": "Q2 FY27"
+  },
+  "HFCL": {
+   "cr": 28900,
+   "quarter": "Q2 FY27",
+   "caveat": "Includes maintenance work spread over years."
+  },
+  "Sterlite Technologies": {
+   "cr": 35274,
+   "quarter": "Q2 FY27",
+   "caveat": "Includes hyperscaler award letters counted at their full potential value; purchase orders are released over time, so not all of it is firm."
+  },
+  "Sahasra Electronic": {
+   "cr": 153.9,
+   "quarter": "Q2 FY27"
+  },
+  "Scoda Tubes": {
+   "cr": 185,
+   "quarter": "Q2 FY27"
+  },
+  "Maharashtra Seamless": {
+   "cr": 2200,
+   "quarter": "Q2 FY27"
+  },
+  "Ratnamani Metals": {
+   "cr": 5700,
+   "quarter": "Q2 FY27",
+   "basis": "the parent company’s pipes plus the spools subsidiary (RFSS)",
+   "caveat": "The parent company’s pipes and its spools subsidiary added together."
+  },
+  "Welspun Specialty": {
+   "cr": 200,
+   "quarter": "Q4 FY26",
+   "checked": "Q1 FY27"
+  },
+  "Cosmic CRF": {
+   "cr": 612,
+   "quarter": "Q2 FY27",
+   "sales": {
+    "cr": 717,
+    "label": "group sales in FY26"
+   },
+   "caveat": "Railway and infrastructure together."
+  },
+  "Shakti Pumps": {
+   "cr": 750,
+   "quarter": "Q2 FY27",
+   "caveat": "Scheme orders arrive in batches."
+  },
+  "Shilchar Tech.": {
+   "cr": 550,
+   "quarter": "Q2 FY27"
+  },
+  "Skipper": {
+   "cr": 10066,
+   "quarter": "Q2 FY27",
+   "caveat": "Includes construction work."
+  },
+  "Supreme Power": {
+   "cr": 565.8,
+   "quarter": "Q2 FY27",
+   "caveat": "Some customers may not be ready to take delivery on time."
+  },
+  "Syrma SGS Tech.": {
+   "cr": 7420,
+   "quarter": "Q2 FY27"
+  },
+  "Transformers & Rect": {
+   "cr": 7237,
+   "quarter": "Q2 FY27"
+  },
+  "Transrail Lighting": {
+   "cr": 14218,
+   "quarter": "Q2 FY27"
+  },
+  "Triveni Turbine": {
+   "cr": 2453,
+   "quarter": "Q2 FY27"
+  },
+  "Techno Electric &Eng": {
+   "cr": 10100,
+   "quarter": "Q2 FY27"
+  },
+  "TD Power Systems": {
+   "cr": 2319,
+   "quarter": "Q2 FY27"
+  },
+  "Va Tech Wabag": {
+   "cr": 20207,
+   "quarter": "Q2 FY27",
+   "caveat": "Includes long-term operation and maintenance."
+  },
+  "Venus Pipes & Tubes": {
+   "cr": 670,
+   "quarter": "Q2 FY27"
+  },
+  "Yash Highvoltage": {
+   "cr": 760,
+   "quarter": "Q2 FY27"
+  },
+  "Zen Technologies": {
+   "cr": 1375.7,
+   "quarter": "Q2 FY27"
+  },
+  "Apar Inds.": {
+   "cr": 15025,
+   "quarter": "Q2 FY27",
+   "basis": "conductor order book plus cable order book",
+   "caveat": "Conductor and cable order books added together; oils sell without an order book."
+  },
+  "Astra Microwave Products": {
+   "cr": 4708,
+   "quarter": "Q2 FY27"
+  },
+  "Avalon Tech": {
+   "cr": 2367,
+   "quarter": "Q2 FY27"
+  },
+  "Azad Engineering": {
+   "cr": 6500,
+   "quarter": "Q2 FY27",
+   "caveat": "Multi-year dedicated-plant contracts, delivered over many years."
+  },
+  "Atlanta Electricals": {
+   "cr": 3196.97,
+   "quarter": "Q2 FY27"
+  },
+  "Centum Electronics": {
+   "cr": 2000,
+   "quarter": "Q2 FY27"
+  },
+  "Cyient DLM": {
+   "cr": 2813,
+   "quarter": "Q2 FY27"
+  },
+  "Data Patterns (India)": {
+   "cr": 1742,
+   "quarter": "Q2 FY27"
+  },
+  "Elecon Engg.Co": {
+   "cr": 1635,
+   "quarter": "Q2 FY27",
+   "basis": "gear division open orders plus material handling division open orders",
+   "caveat": "Gear and material handling divisions added together."
+  },
+  "Dynamic Cables": {
+   "cr": 829,
+   "quarter": "Q2 FY27"
+  },
+  "EMS Limited": {
+   "cr": 3152,
+   "quarter": "Q2 FY27",
+   "caveat": "Includes operation and maintenance."
+  },
+  "Enviro Infra Engine.": {
+   "cr": 6778,
+   "quarter": "Q2 FY27",
+   "caveat": "Includes renewables and operation and maintenance."
+  },
+  "Frontier Springs": {
+   "cr": 325,
+   "quarter": "Q2 FY27"
+  },
+  "Exicom Tele-Sys.": {
+   "cr": 1645,
+   "quarter": "Q2 FY27"
+  },
+  "Genus Power": {
+   "cr": 22634,
+   "quarter": "Q2 FY27",
+   "caveat": "Includes 8–9 years of operation and maintenance, so it overstates near-term work."
+  },
+  "ideaForge Technology": {
+   "cr": 202.2,
+   "quarter": "Q2 FY27"
+  },
+  "ION Exchage": {
+   "cr": 2969,
+   "quarter": "Q2 FY27"
+  },
+  "Kirloskar Brothers": {
+   "cr": 4627.7,
+   "quarter": "Q2 FY27",
+   "basis": "domestic order book plus overseas order book",
+   "caveat": "Domestic and overseas together; excludes small pumps."
+  },
+  "Kalpataru Proj.": {
+   "cr": 71846,
+   "quarter": "Q2 FY27",
+   "caveat": "Across transmission, buildings, water, oil and gas and urban infrastructure."
+  },
+  "Jyoti CNC Auto.": {
+   "cr": 5082,
+   "quarter": "Q2 FY27"
+  },
+  "Kaynes Technology": {
+   "cr": 10563.5,
+   "quarter": "Q2 FY27",
+   "caveat": "Includes smart-meter orders that may be slowed until state utilities pay."
+  },
+  "KEC International": {
+   "cr": 40000,
+   "quarter": "Q2 FY27"
+  },
+  "Kirloskar Pneumatic": {
+   "cr": 2040,
+   "quarter": "Q2 FY27"
+  },
+  "Laser Power & Infra": {
+   "cr": 2543,
+   "quarter": "Q2 FY27",
+   "caveat": "Cables and turnkey projects together."
+  },
+  "KSB": {
+   "cr": 2859.9,
+   "quarter": "Q2 FY27",
+   "caveat": "Close to half is nuclear work delivered over several years."
+  },
+  "Man Industries (I)": {
+   "cr": 3500,
+   "quarter": "Q2 FY27"
+  },
+  "Manaksia Coated Metals": {
+   "cr": 525,
+   "quarter": "Q2 FY27"
+  },
+  "MTAR Technologies": {
+   "cr": 5143,
+   "quarter": "Q1 FY27",
+   "checked": "Q2 FY27"
+  },
+  "MV Electrosystems": {
+   "cr": 1075,
+   "quarter": "Q1 FY27",
+   "caveat": "Production has barely started, so sales are still very small against the orders.",
+   "checked": "Q2 FY27"
+  },
+  "Powerica": {
+   "cr": 1950,
+   "quarter": "Q2 FY27",
+   "basis": "generator set order book only",
+   "caveat": "Generator sets only; the wind farms sell power on long contracts."
+  },
+  "Quality Power El": {
+   "cr": 2000,
+   "quarter": "Q2 FY27"
+  },
+  "Schneider Ele. Infra": {
+   "cr": 2100,
+   "quarter": "Q1 FY27",
+   "checked": "Q2 FY27"
+  }
+ },
+ "checked": {
+  "Voltamp Transformers": "Q1 FY27"
+ }
+}
