@@ -1362,3 +1362,26 @@ No note changed on news alone.
 **Waiting entries:** no confirmation of any of the six (Ganesh Benzoplast's sale, the UPI merchant fee, the NPPA cancer-drug caps for Beta Drugs and HCG, Tata Steel's APL Apollo stake for SG Finserve, the construction-equipment scheme for ACE). SG Finserve's new credit line is from the same promoter company and is now on its card.
 
 **Needs a session:** the backlog item is updated (90 checkpoint outcomes and 21 plant records). New item: write cards for the 13 new companies that still have none.
+
+## 24 December 2026 (Thursday)
+
+**Checks:** the type check is clean. The notes check lists the same 153 problems as before I edited anything: mostly companies with no verdict, and live figures pointing at companies that moved sector. The picture check shows 5 errors, none from this run: Akums, Anondita, Gland Pharma, Godavari Power and OBSC Perfection have a project whose status moved on after the picture was drawn. The site shows the text version for these until the night job redraws them. Pushed to master.
+
+**Follow-ups: 3 closed, 25 still open.** Of the 25, 22 are the night job's (21 new results calls and Thomas Cook's special call) and 3 are waiting on events. No verdict line changed.
+
+**Waiting entries closed:**
+- **SG Finserve:** Tata Steel's purchase of APL Apollo Tubes is confirmed, on terms it cut back on 1 December.
+  - Tata Steel holds 9.91%, is offering to buy up to 26% more from the public, and will then buy 6.57% from the promoters' holding company. That company keeps 9.91% for at least three years.
+  - Tata Steel intends to propose APL Apollo's chairperson and CEO. SG Finserve's safest lending is to APL Apollo's dealers, so its risks, funding and watch items now say this.
+  - The CEO says APL Apollo guarantees none of its debt, and about half is backed by the promoter family (press interview). Promoter holding corrected to 54.87%.
+- **HealthCare Global (HCG):** the 30% cap on cancer-drug trade margins has been in force since 9 November. Management puts the cost at a mid-to-high single-digit percentage of yearly EBITDA, starting in Q3, and expects to make it up by FY28. My arithmetic on FY26 profit makes that roughly ₹25–40cr a year. I added no checkpoint because HCG already has six pending.
+- **Beta Drugs:** the same cap hardly touches it. Management says only ₹13cr of its ₹123cr of own-brand sales is newly exposed.
+- I could not open the regulator's order itself. The cap is confirmed by All India Radio and by both companies' calls.
+
+**Still waiting:** Ganesh Benzoplast (shareholders approved the sale on 7 December; it has not closed), the UPI merchant fee (no new date) and the construction-equipment scheme for ACE (rules still to come).
+
+**Management records:**
+- **Removed 26 executives whose last day has passed**, at Azad, Menon Bearings, Remsons, EPack Prefab, Ceigall, Crompton, Epack Durable, Carysil, Hindware, Genus, Inox Wind, Transformers & Rectifiers, Cyient DLM, JNK, CMR Green, Chennai Petroleum, Jubilant Ingrevia, Birlasoft, Apollo Tyres, Shankara Buildpro, Fabtech, HLE Glascoat, Anup Engineering, Ceinsys and HDFC Bank (two).
+- **Everest Kanto corrected:** its CFO, Sanjiv Kapur, is not retiring. The board gave him three more years on 13 November, subject to a shareholder vote.
+- **Chennai Petroleum:** S.G. Venkatesh is covering the operations director's post since 1 November.
+- **Added 8 missing bios** from the companies' own filings: Laxmi Organic, Crompton, Hindware (two), RHI Magnesita, Inox Wind, JNK and TAC Security.
