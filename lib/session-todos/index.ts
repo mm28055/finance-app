@@ -54,7 +54,7 @@ async function jobHealth(): Promise<SessionTodo[]> {
     const dueReview = lastDue([0], 2, 15);
     if (dueReview && dueReview >= Date.parse('2026-12-26T18:30:00Z')) {
         const reviewDay = new Date(dueReview + IST).toISOString().slice(0, 10);
-        const run = (nights as { ended: string; steps: Record<string, { failed: number }> }[]).filter(n => n.steps['Sunday review'] && n.ended >= reviewDay).pop();
+        const run = (nights as unknown as { ended: string; steps: Record<string, { failed: number }> }[]).filter(n => n.steps['Sunday review'] && n.ended >= reviewDay).pop();
         if (!run || run.steps['Sunday review'].failed) out.push({ id: 'health-review', text: `⚠ The Sunday note review (${reviewDay}) ${run ? 'stopped before it finished' : 'has not run'}. Check "Weekly Note Review" on GitHub Actions.` });
     }
 
