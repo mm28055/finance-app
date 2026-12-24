@@ -1,4 +1,4 @@
-# Weekly review (run by a scheduled Claude session every Sunday, 9am India time)
+# Weekly review (run by Claude in GitHub Actions every Sunday morning, India time: `.github/workflows/weekly-review.yml`)
 
 You are keeping the sector notes of this investment dashboard (Next.js; notes in `lib/sector-overviews/`) current
 for the owner, a non-technical long-term investor in Indian listed companies. Daily GitHub jobs already update prices,
@@ -19,7 +19,7 @@ Before you edit anything, also run `npx tsx scripts/check-notes.ts` once on the 
 of problems: those were already on master and are not yours (see section 3).
 
 One input: the open follow-ups in `lib/corporate-actions/needs-attention.json` (entries WITHOUT a `handled` field).
-If there are none, stop: change nothing, commit nothing.
+If there are none but "Waiting: " ones, check those and do the two management checks below. If nothing at all needs changing, change nothing and commit nothing.
 
 **Filings, news, AGMs and special calls are the night job's work, not yours (owner, 24 Dec 2026).** Each night
 `scripts/refresh-cards.ts --news` reads the new ones and updates the cards, projects, capacity and management records
@@ -54,7 +54,7 @@ For each entry, by its `subject`/`why`:
 - **Results calls are the night job's work, not yours (owner, 24 Dec 2026).** It updates the card, capacity, projects,
   pictures and "What we were watching" from each new results call, retries what it missed on later nights, and settles its own
   doubts with a third reading. Skip any open "New results call", "Checkpoint met/missed", "Checkpoints to judge", "Card verdict" or
-  "Capacity picture to redraw" entry left from before. Correct the job's work only where you find it wrong.
+  "Capacity picture to redraw" entry left from before, unless `lib/sector-overviews/cards-refreshed.json` shows that company at that quarter or later: then mark it handled ("Done by the night job"). Correct the job's work only where you find it wrong.
 - **New AGM / special call**: the night job reads these and closes the entry. Skip any still open.
 - **Call drift: …** (old entries only; the check was retired on 16 Dec 2026): mark handled with `"handled": "Calls removed"`, nothing else.
 - **Shareholding** (promoter holding fell 5+ points, or pledges jumped 20+ points): find out why from NSE filings
@@ -163,7 +163,7 @@ Then mark the entry done: add `"handled": "<YYYY-MM-DD>: <one line: what you fou
 3. Append a short entry to `ops/weekly-log.md`: the date, each entry handled (company — what changed), and any
    verdict that changed (one-line reason). Plain English; the owner reads this.
 4. Commit per note ("<Sector>: <what changed>"), plus one commit for needs-attention.json and the log; end every
-   commit message with the line `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
+   commit message with the line `Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>`.
 5. Push to `master` (the site publishes itself, unless the newest commit's message contains `[hold]`: the run's final
    push must not carry it). If checks fail and you cannot fix them, or the push to master is
    refused, push to a branch `weekly-review/<YYYY-MM-DD>` instead and say so at the top of the log entry. The next run merges

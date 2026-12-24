@@ -8,7 +8,7 @@ import { prisma } from '../prisma';
 import store from './todos.json';
 import filingsStore from '../filings/filings.json';
 import newsStore from '../news/news.json';
-import attention from '../corporate-actions/needs-attention.json';
+import nights from '../claude-nights.json';
 
 export interface SessionTodo { id: string; text: string; addedOn?: string; notBefore?: string }
 
@@ -49,16 +49,12 @@ async function jobHealth(): Promise<SessionTodo[]> {
     const newsRan = Date.parse((newsStore as { updated?: string }).updated || '') || 0;
     if (dueFilings && dueFilings >= Date.parse('2026-10-01T14:30:00Z') && newsRan < dueFilings) out.push({ id: 'health-news', text: `⚠ The evening news check has not saved since ${newsRan ? fmt(newsRan) : 'ever'}: price moves and market or policy news are not coming in. Check the "Market news" step of "Daily Filings Digest" on GitHub Actions.` });
 
-    // The review runs Sunday and Wednesday 9am IST (first run 30 Sep 2026). It should have handled
-    // something by then if flags were waiting from before it.
-    const dueReview = lastDue([0, 3], 9, 12);
-    if (dueReview && dueReview >= Date.parse('2026-09-30T03:30:00Z')) {
-        // Entries that deliberately wait for an event ("Waiting: …") stay open by design.
-        const entries = (attention as { addedOn?: string; handled?: string; subject?: string }[]).filter(e => !/^Waiting:/.test(e.subject || ''));
+    // The review runs early on Sunday (GitHub Actions, first run 27 Dec 2026) and always leaves an entry in the record.
+    const dueReview = lastDue([0], 2, 15);
+    if (dueReview && dueReview >= Date.parse('2026-12-26T18:30:00Z')) {
         const reviewDay = new Date(dueReview + IST).toISOString().slice(0, 10);
-        const waiting = entries.some(e => !e.handled && (e.addedOn || '') < reviewDay);
-        const lastHandled = entries.map(e => (e.handled || '').slice(0, 10)).filter(Boolean).sort().pop() || '';
-        if (waiting && lastHandled < reviewDay) out.push({ id: 'health-review', text: `⚠ The ${new Date(dueReview + IST).getUTCDay() === 0 ? 'Sunday' : 'Wednesday'} note review (${reviewDay}) did not deal with the waiting flags${lastHandled ? `; last handled ${lastHandled}` : ''}. Check the "Weekly note review" routine on claude.ai.` });
+        const run = (nights as { ended: string; steps: Record<string, { failed: number }> }[]).filter(n => n.steps['Sunday review'] && n.ended >= reviewDay).pop();
+        if (!run || run.steps['Sunday review'].failed) out.push({ id: 'health-review', text: `⚠ The Sunday note review (${reviewDay}) ${run ? 'stopped before it finished' : 'has not run'}. Check "Weekly Note Review" on GitHub Actions.` });
     }
     return out;
 }

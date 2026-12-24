@@ -1,7 +1,7 @@
 /**
  * Keeps one entry per night of who did the night job's work: how many answers Claude gave in each step,
  * how many Gemini gave in its place, how many tries at Claude failed, and why. Last but one step of the
- * 8pm job. The lines come from lib/claude-cli.ts, which writes them where CLAUDE_LOG points.
+ * 8pm job, and of the Sunday review (weekly-review.yml), which adds an entry of its own. The lines come from lib/claude-cli.ts, which writes them where CLAUDE_LOG points.
  *
  *   npx tsx scripts/claude-nights.ts           (adds tonight to lib/claude-nights.json)
  *   npx tsx scripts/claude-nights.ts --show    (prints the last nights)
@@ -16,7 +16,7 @@ const FILE = path.join(process.cwd(), 'lib', 'claude-nights.json'), KEEP = 150;
 const NAMES: Record<string, string> = {
     'sync-filings': 'Filings', 'sync-market-news': 'News and share moves', 'sync-events': 'Dates', 'sync-results': 'Results first view',
     'judge-checkpoints': 'What we were watching', 'sync-call-reads': 'AGMs and special calls', 'refresh-cards --news': 'Cards from filings and news',
-    'refresh-cards': 'Cards from calls', redraw: 'Capacity pictures', 'refresh-profiles': 'Profiles',
+    'refresh-cards': 'Cards from calls', redraw: 'Capacity pictures', 'refresh-profiles': 'Profiles', 'weekly-review': 'Sunday review',
 };
 
 const nights: Night[] = fs.existsSync(FILE) ? JSON.parse(fs.readFileSync(FILE, 'utf8')) : [];
