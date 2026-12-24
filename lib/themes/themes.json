@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-24",
  "method": "A company is listed under a theme only when its own management said something concrete about it in its last two results calls: revenue, orders in hand, approvals, or capex it has committed. Passing mentions, analysts' questions and 'we are exploring' do not count. 'Orders or revenue now' means it already sells or holds orders; 'Building' means money committed or approvals won, but no meaningful revenue yet. Each line says what the company said and where. The lists are read again from the new calls after each results season: at the end of February, in mid-June, and at the end of August and November. A list of who is exposed to the theme, not a recommendation.",
  "themes": [
   {
@@ -118,7 +118,7 @@
     {
      "company": "Avalon Tech",
      "level": "now",
-     "why": "Medical and defence together are close to 10% of revenue.",
+     "why": "Makes electronics for defence customers in India and the US, but management says volumes are not large and it is still evaluating defence as a separate business line.",
      "source": "Q1 FY27 call, Aug 2026"
     },
     {
@@ -343,6 +343,12 @@
      "level": "building",
      "why": "Commissioned a pilot battery-storage facility.",
      "source": "Q1 FY27 call, Aug 2026"
+    },
+    {
+     "company": "Exicom Tele-Sys.",
+     "level": "now",
+     "why": "Supplies battery storage systems to Indian factories, offices and small businesses; about 35 small projects (10 MWh) executed and about 30 MWh of orders in hand as of November 2026.",
+     "source": "Q2 FY27 call, Nov 2026"
     }
    ]
   },
@@ -533,9 +539,9 @@
     },
     {
      "company": "Praj Industries",
-     "level": "building",
-     "why": "Global supply deal to make modular units for hyperscale data centres.",
-     "source": "Q1 FY27 call, Aug 2026"
+     "level": "now",
+     "why": "Supplies modular units for data centres under a deal worth almost $52 million over two and a half years, with further orders received in Q2 FY27.",
+     "source": "Q2 FY27 call, Oct 2026"
     },
     {
      "company": "Interarch Building",
@@ -649,8 +655,8 @@
     {
      "company": "Praj Industries",
      "level": "now",
-     "why": "Global supply deal to build modular infrastructure for hyperscale data centres, with a minimum of about US$50mn over 2.5 years.",
-     "source": "Q1 FY27 call, Aug 2026"
+     "why": "Supplies modular units for hyperscale data centres under a deal worth almost $52 million over two and a half years, with another order received in Q2 FY27.",
+     "source": "Q2 FY27 call, Oct 2026"
     },
     {
      "company": "Kirloskar Oil",
@@ -752,8 +758,8 @@
     {
      "company": "Avalon Tech",
      "level": "now",
-     "why": "Revenue started for chip-making equipment.",
-     "source": "Q1 FY27 call, Aug 2026"
+     "why": "Supplies assemblies to makers of chip-making equipment and is already earning revenue; management expects this to reach around 10% of company revenue in the coming quarters.",
+     "source": "Q2 FY27 call, Nov 2026"
     },
     {
      "company": "Sahasra Electronic",
@@ -790,12 +796,6 @@
      "level": "now",
      "why": "Chip-making chemicals 'growing very fast', partly through its Jayhawk acquisition.",
      "source": "Q1 FY27 call, Aug 2026"
-    },
-    {
-     "company": "Everest Kanto Cylind",
-     "level": "now",
-     "why": "Entered semiconductors with a good order book for gas cylinders.",
-     "source": "Q3 FY26 call, Feb 2026"
     },
     {
      "company": "Jubilant Ingrevia",
@@ -1210,8 +1210,8 @@
     {
      "company": "KEC International",
      "level": "now",
-     "why": "Railway electrification and civil work alongside power transmission.",
-     "source": "Q1 FY27 call, Aug 2026"
+     "why": "Builds railway and metro works and installs Kavach train-safety systems; transportation revenue was ₹224 cr in Q2 FY27, with Kavach work under way on 1,765 km.",
+     "source": "Q2 FY27 call, Nov 2026"
     },
     {
      "company": "Railtel Corporation of India",
@@ -1236,6 +1236,12 @@
      "level": "now",
      "why": "₹46cr of metro-rail panel orders in its ₹307cr order book.",
      "source": "H1 FY27 call, Oct 2026"
+    },
+    {
+     "company": "Avalon Tech",
+     "level": "now",
+     "why": "Supplies electronics to rail customers, a sector it has served for 12-14 years; rail was about 17% of Q2 FY27 revenue.",
+     "source": "Q2 FY27 call, Nov 2026"
     }
    ]
   },
@@ -1424,12 +1430,6 @@
      "level": "building",
      "why": "Its engineering arm just received certification to make medical components in titanium and steel.",
      "source": "Q1 FY27 call, Aug 2026"
-    },
-    {
-     "company": "Avantel",
-     "level": "building",
-     "why": "Its subsidiary iMeds has approvals for about five products (ventilator, CPAP, oxygen concentrator, surgical staplers); sales not started.",
-     "source": "AGM, Jun 2026"
     }
    ]
   },
@@ -1491,12 +1491,6 @@
      "level": "now",
      "why": "Makes test systems for aircraft and missiles for DRDO and defence PSUs, and has delivered test facilities for space programmes.",
      "source": "Q4 FY26 call, Jun 2026"
-    },
-    {
-     "company": "Avantel",
-     "level": "now",
-     "why": "First order for 9 satellite ground stations for NSIL (India's space agency arm), built with Safran; also supplies satellite terminals to the Navy.",
-     "source": "AGM, Jun 2026"
     },
     {
      "company": "Premier Explosives",
@@ -1640,8 +1634,8 @@
     {
      "company": "Avalon Tech",
      "level": "now",
-     "why": "Aerospace is about 8% of revenue, up 47% in Q1; volume orders expected from a satellite-communication customer.",
-     "source": "Q1 FY27 call, Aug 2026"
+     "why": "Supplies electronics to aerospace customers; aerospace was 8% of Q2 FY27 revenue, growing over 40% from a year earlier.",
+     "source": "Q2 FY27 call, Nov 2026"
     },
     {
      "company": "AXISCADES Technologies",

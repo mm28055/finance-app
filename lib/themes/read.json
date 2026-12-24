@@ -1,6 +1,89 @@
 {
  "lastRun": "",
  "left": 0,
- "read": {},
- "changes": []
+ "read": {
+  "Avalon Tech": "Q2 FY27",
+  "Exicom Tele-Sys.": "Q2 FY27",
+  "KEC International": "Q2 FY27",
+  "Praj Industries": "Q2 FY27"
+ },
+ "changes": [
+  {
+   "on": "2026-12-24",
+   "theme": "semiconductor",
+   "company": "Everest Kanto Cylind",
+   "change": "removed",
+   "text": "No longer on the dashboard."
+  },
+  {
+   "on": "2026-12-24",
+   "theme": "medical",
+   "company": "Avantel",
+   "change": "removed",
+   "text": "No longer on the dashboard."
+  },
+  {
+   "on": "2026-12-24",
+   "theme": "aerospace_india",
+   "company": "Avantel",
+   "change": "removed",
+   "text": "No longer on the dashboard."
+  },
+  {
+   "on": "2026-12-24",
+   "theme": "bess",
+   "company": "Exicom Tele-Sys.",
+   "change": "added",
+   "text": "Supplies battery storage systems to Indian factories, offices and small businesses; about 35 small projects (10 MWh) executed and about 30 MWh of orders in hand as of November 2026."
+  },
+  {
+   "on": "2026-12-24",
+   "theme": "railways",
+   "company": "KEC International",
+   "change": "updated",
+   "text": "Builds railway and metro works and installs Kavach train-safety systems; transportation revenue was ₹224 cr in Q2 FY27, with Kavach work under way on 1,765 km."
+  },
+  {
+   "on": "2026-12-24",
+   "theme": "datacentre",
+   "company": "Praj Industries",
+   "change": "updated",
+   "text": "Supplies modular units for data centres under a deal worth almost $52 million over two and a half years, with further orders received in Q2 FY27."
+  },
+  {
+   "on": "2026-12-24",
+   "theme": "ai",
+   "company": "Praj Industries",
+   "change": "updated",
+   "text": "Supplies modular units for hyperscale data centres under a deal worth almost $52 million over two and a half years, with another order received in Q2 FY27."
+  },
+  {
+   "on": "2026-12-24",
+   "theme": "defence",
+   "company": "Avalon Tech",
+   "change": "updated",
+   "text": "Makes electronics for defence customers in India and the US, but management says volumes are not large and it is still evaluating defence as a separate business line."
+  },
+  {
+   "on": "2026-12-24",
+   "theme": "semiconductor",
+   "company": "Avalon Tech",
+   "change": "updated",
+   "text": "Supplies assemblies to makers of chip-making equipment and is already earning revenue; management expects this to reach around 10% of company revenue in the coming quarters."
+  },
+  {
+   "on": "2026-12-24",
+   "theme": "railways",
+   "company": "Avalon Tech",
+   "change": "added",
+   "text": "Supplies electronics to rail customers, a sector it has served for 12-14 years; rail was about 17% of Q2 FY27 revenue."
+  },
+  {
+   "on": "2026-12-24",
+   "theme": "aerospace_global",
+   "company": "Avalon Tech",
+   "change": "updated",
+   "text": "Supplies electronics to aerospace customers; aerospace was 8% of Q2 FY27 revenue, growing over 40% from a year earlier."
+  }
+ ]
 }
