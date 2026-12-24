@@ -51,12 +51,17 @@ async function main() {
                 const built = await buildProfilePrompt(d.id, d.quarter);
                 if ('reason' in built) { console.log(`   ${d.name} ${d.quarter}: not refreshed (${built.reason})`); continue; }
                 const revise = built.mode === 'revise';
-                let text = String((await writer.generateContent(built.prompt + (revise ? claudeProfileNote(d.old) : ''))).response.text()).trim(), by = '';
-                const problem = revise ? profileProblem(d.old, text) : '';
+                let text = String((await writer.generateContent(built.prompt + (revise ? claudeProfileNote(d.old, built.newOpening) : ''))).response.text()).trim(), by = '';
+                const wrong = (t: string) => revise ? profileProblem(d.old, t, built.newOpening ? built.prompt : undefined) : '';
+                let problem = wrong(text);
+                if (problem && built.newOpening) { // one more try by the same writer, told what was wrong
+                    text = String((await writer.generateContent(`${built.prompt}${claudeProfileNote(d.old, true)}\nAn earlier answer was turned down because it ${problem}. Avoid that.\n`)).response.text()).trim();
+                    problem = wrong(text);
+                }
                 if (problem) {
                     text = String((await geminiProfile.generateContent(built.prompt)).response.text()).trim();
-                    by = ` by Gemini, as the first answer ${problem}`;
-                    if (revise && profileProblem(d.old, text)) throw new Error(`second answer ${profileProblem(d.old, text)}; old profile kept`);
+                    by = ` by Gemini, as the answer before it ${problem}`;
+                    if (wrong(text)) throw new Error(`Gemini's answer ${wrong(text)}; old profile kept`);
                 }
                 const chars = await saveProfile(d.id, d.quarter, text);
                 saved++;

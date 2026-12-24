@@ -4,6 +4,8 @@ import { prisma } from './prisma';
 import { geminiProfile } from './gemini';
 import { searchWeb } from './web-search';
 import { quarterScore, GENERAL_Q } from './quarters';
+import { businessFor } from './sector-overviews';
+import { numbersIn } from './quote-check';
 
 // -----------------------------------------------------------------------------
 // Company profile upkeep.
@@ -23,6 +25,23 @@ import { quarterScore, GENERAL_Q } from './quarters';
 // A full rewrite is used only when there's nothing to revise (no profile yet) or
 // when the existing one is too far behind to be worth patching.
 // -----------------------------------------------------------------------------
+
+/**
+ * From this quarter's calls on, a profile opens with a new first paragraph (owner, 24 Dec 2026). The old
+ * one answered "why does this company exist?" and "Category Leader, Challenger or Commodity player?".
+ * Profiles written before it get it with their first call from this quarter; no profile is redone for it.
+ */
+const NEW_OPENING_FROM = 'Q3 FY27';
+
+/** What the first paragraph must be, for both the revise and the create prompt. */
+const OPENING_RULES = `It answers one question: what really decides whether this company does well from here? One paragraph of 4 to 6 plain sentences, 80 to 120 words, in this order:
+  1. What the company does, in everyday words a reader new to the industry understands, and in the same sentence or the next the one thing that stands out about it, with its number where there is one: for example a share of its customers' purchases, a rank, a cost or margin gap to rivals, a client that is most of its sales, a licence few others hold. It must be a fact from the sources below. If nothing truly stands out, leave it out; never dress up something ordinary.
+  2. Where growth can come from, and where it is running out.
+  3. What is holding profits or returns back.
+  4. The one thing to watch that would prove the story right or wrong, with the date or figure management gave, if it gave one.
+  Write it as someone explaining the company to a friend, so that no two companies read alike: no stock openers such as "Growth can come from", "Profits are held back by" or "The thing to watch is".
+  Leave out 2 or 3 where the sources do not support it. Use only facts from the sources; where they differ, the newest call wins. Copy each figure as a source gives it; do not work one out. Put what management said no more strongly than it did: a hope is not a promise, and "steady or better" is not "better". Do not add a growth estimate of your own, or a view on whether to buy.
+  Never write that the company "exists to" do something, never say what "problem it solves", and never label it a category leader, challenger or commodity player anywhere in the Executive Summary. No "definitive", "entrenched", "structural", "robust" or similar filler in this paragraph, and no bold.`;
 
 const TEMP_DATA_DIR = path.join(process.cwd(), 'temp', 'investor-data');
 
@@ -110,6 +129,20 @@ function analysisContext(a: any): string {
     ].filter(Boolean).join('\n\n');
 }
 
+/** The business card's facts that the first paragraph needs. The card's own verdict is left out. */
+function cardFactsFor(name: string): string | undefined {
+    const p = businessFor(name)?.profile;
+    if (!p) return undefined;
+    return [
+        `What it does: ${p.tagline}`,
+        ...(p.inShort || []).filter(s => !/^\**verdict/i.test(s)),
+        p.position && `Position: ${p.position}`,
+        p.moat && `Strengths and weaknesses: ${p.moat}`,
+        p.salesDrivers?.length && `What drives sales: ${p.salesDrivers.join(' ')}`,
+        p.watch?.length && `What to watch: ${p.watch.join(' ')}`,
+    ].filter(Boolean).join('\n');
+}
+
 function buildRevisePrompt(opts: {
     name: string;
     quarterName: string;
@@ -119,6 +152,9 @@ function buildRevisePrompt(opts: {
     // Only when the quarter has no write-up. The write-up comes from this same call, so also
     // sending the transcript paid for a second full read of it (dropped Nov 2026 to save cost).
     transcriptText?: string;
+    /** 'write': replace the old-style first paragraph; 'keep': it is already the new kind; none: before NEW_OPENING_FROM. */
+    opening?: 'write' | 'keep';
+    cardFacts?: string;
 }) {
     // Without a number Helium ran about 20% over each time, so profiles would have grown every quarter.
     const words = opts.existingProfile.split(/\s+/).length;
@@ -139,7 +175,13 @@ RULES:
 - No direct quotes — weave management commentary in naturally.
 - Do NOT add a changelog, a "what changed" section, revision notes, or any meta commentary. Return the profile itself.
 - LENGTH: the existing profile has ${words} words; yours must be about the same and never over ${ceiling}. For every new detail, cut or shorten one from last quarter that it supersedes. Do not add a detail just because the write-up has it.
-
+${opts.opening === 'write' ? `
+THE FIRST PARAGRAPH (the one exception to the rules above):
+- Throw away the first paragraph of the Executive Summary and write a new one. ${OPENING_RULES}
+- The rest of the Executive Summary stays, as its second paragraph, updated for the quarter as usual. Take out of it only what the new first paragraph already says, and any category leader / challenger / commodity player label. If the summary was a single paragraph, put what is still worth keeping from it, and is not in the new paragraph, into a short second one.
+` : opts.opening === 'keep' ? `
+THE FIRST PARAGRAPH of the Executive Summary: update its facts where the quarter changes them, and if what decides the company's future has changed, say so there. ${OPENING_RULES}
+` : ''}
 EXISTING PROFILE${opts.fromQuarter ? ` (last updated for ${opts.fromQuarter})` : ''}:
 ${opts.existingProfile}
 
@@ -148,7 +190,7 @@ ${opts.existingProfile}
 ANALYST WRITE-UP FOR THIS QUARTER:
 ${opts.analysisText}
 
-${opts.transcriptText ? `EARNINGS CALL TRANSCRIPT FOR THIS QUARTER:\n${opts.transcriptText.slice(0, 25000)}\n` : ''}
+${opts.transcriptText ? `EARNINGS CALL TRANSCRIPT FOR THIS QUARTER:\n${opts.transcriptText.slice(0, 25000)}\n` : ''}${opts.cardFacts ? `\nCHECKED FACTS ABOUT THE BUSINESS (for the first paragraph only):\n${opts.cardFacts}\n` : ''}
 OUTPUT FORMAT (Markdown):
 Return ONLY the complete updated Markdown profile. Start with: # ${opts.name}
 `;
@@ -158,18 +200,29 @@ const wordCount = (s: string) => s.trim().split(/\s+/).length;
 const headings = (s: string) => (s.match(/^#+ .*$/gm) || []).map(h => h.replace(/[\dQHFY]*\d[\dFY]*/g, '').replace(/\s+/g, ' ').trim()).join('|'); // a quarter or year in a heading may change
 
 /** Added to the revise prompt for Claude, which in the 24 Dec 2026 test ran 10–18% over and cut paragraphs into bullets. */
-export function claudeProfileNote(existing: string): string {
+export function claudeProfileNote(existing: string, newOpening = false): string {
     const words = wordCount(existing), bullets = (existing.match(/^\s*[-*] /gm) || []).length;
     // Asked for a little less, as answers come out longer than asked.
     return `
 BEFORE YOU ANSWER, these two rules matter most:
 - Length: aim for ${Math.round(Math.min(words, 1300) * 0.92)} words. Each paragraph, bullet and table cell stays about as long as it is now. When you add a figure, take out the one it replaces. Leave out details that a reader deciding on the company would not miss.
-- Form: keep paragraphs as paragraphs, and bullets as bullets (about ${bullets} in all). Do not split a paragraph into bullets, add bold labels or start new sub-lists. Copy sentences the quarter does not change word for word.
+- Form: keep paragraphs as paragraphs, and bullets as bullets (about ${bullets} in all). Do not split a paragraph into bullets, add bold labels or start new sub-lists. Copy sentences the quarter does not change word for word.${newOpening ? '\n- The first paragraph of the Executive Summary is the exception to both: write it new, as set out above.' : ''}
 `;
 }
 
-/** What is wrong with a revised profile, in words, or '' when it can be saved. */
-export function profileProblem(existing: string, revised: string): string {
+/** The first paragraph of the Executive Summary. */
+export const openingOf = (profile: string) => (profile.split(/^## .*$/m)[1] || '').trim().split(/\n\s*\n/)[0].trim();
+
+/** What is wrong with a revised profile, in words, or '' when it can be saved. `prompt` is given when the first paragraph is the new kind: its figures must be there. */
+export function profileProblem(existing: string, revised: string, prompt?: string): string {
+    if (prompt) {
+        const opening = openingOf(revised), n = wordCount(opening);
+        if (/\bexists to\b|category (leader|creator)|commodity player/i.test(opening)) return 'kept the old kind of first paragraph';
+        if (n < 40 || n > 160) return `had a first paragraph of ${n} words`;
+        const given = numbersIn(prompt); // a source's figure may be rounded
+        const stray = numbersIn(opening).filter(x => !given.some(g => g === x || Number(g.toFixed(String(x).split('.')[1]?.length || 0)) === x));
+        if (stray.length) return `had figures in its first paragraph that no source gives (${stray.join(', ')})`;
+    }
     const was = wordCount(existing), now = wordCount(revised);
     if (headings(existing) !== headings(revised)) return 'changed the headings';
     if (now > Math.max(1200, was * 1.2)) return `was too long (${now} words against ${was})`;
@@ -182,6 +235,7 @@ function buildCreatePrompt(opts: {
     quarterName: string;
     investorContext: string;
     transcriptContext: string;
+    cardFacts?: string;
 }) {
     const today = new Date().toLocaleDateString();
     return `
@@ -204,14 +258,13 @@ function buildCreatePrompt(opts: {
 
     2. **Conference Call Transcripts** (Tone, Strategy, Management Commentary):
     ${opts.transcriptContext}
-
+${opts.cardFacts ? `\n    3. **Checked facts about the business** (for the first paragraph):\n    ${opts.cardFacts}\n` : ''}
     STRUCTURE (Follow this exactly):
 
     ## Executive Summary
-    A penetrating 100-150 word summary that answers:
-    - Why does this company exist?
-    - What precise problem does it solve for its customers?
-    - Is it a Category Leader, a Challenger, or a Commodity player? Be definitive.
+    Two paragraphs.
+    - The first: ${OPENING_RULES}
+    - The second, 60 to 100 words: how the business is changing and what is behind it (new products or markets, capacity, costs, management's plans), without repeating the first.
 
     ## The Business Model
 
@@ -274,8 +327,8 @@ export async function updateCompanyProfile(
 export async function buildProfilePrompt(
     companyId: string,
     quarterName: string,
-    opts: { force?: boolean } = {}
-): Promise<{ prompt: string; mode: ProfileMode } | { reason: string }> {
+    opts: { force?: boolean; newOpening?: boolean } = {} // newOpening: try the new first paragraph on an earlier quarter
+): Promise<{ prompt: string; mode: ProfileMode; newOpening: boolean } | { reason: string }> {
     const company = await prisma.company.findUnique({
         where: { id: companyId },
         select: { id: true, name: true, ticker: true, businessProfile: true, profileQuarter: true }
@@ -318,6 +371,12 @@ export async function buildProfilePrompt(
     const mode: ProfileMode =
         hasUsableProfile && behindBy <= REWRITE_IF_BEHIND_BY ? 'revise' : 'create';
 
+    const from = quarterScore(NEW_OPENING_FROM);
+    const opening = opts.newOpening ? 'write' as const
+        : quarterScore(quarterName) < from ? undefined
+            : company.profileQuarter && quarterScore(company.profileQuarter) >= from ? 'keep' as const : 'write' as const;
+    const cardFacts = cardFactsFor(company.name.trim());
+
     let prompt: string;
     if (mode === 'revise') {
         const analysis = await prisma.analysis.findFirst({
@@ -329,6 +388,8 @@ export async function buildProfilePrompt(
             fromQuarter: company.profileQuarter,
             existingProfile: existing,
             analysisText: analysisContext(analysis),
+            opening,
+            cardFacts: opening && cardFacts,
             transcriptText: analysis?.investorBrief ? undefined : target.rawText
         });
     } else {
@@ -340,11 +401,12 @@ export async function buildProfilePrompt(
             name: company.name.trim(),
             quarterName,
             investorContext: JSON.stringify(investorData, null, 2),
-            transcriptContext
+            transcriptContext,
+            cardFacts
         });
     }
 
-    return { prompt, mode };
+    return { prompt, mode, newOpening: mode === 'create' || !!opening };
 }
 
 /** Stores a written profile, stamped with its quarter. Returns its length. */
