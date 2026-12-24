@@ -1,1 +1,13 @@
-[]
+[
+ {
+  "ended": "2026-12-24 13:10",
+  "ok": true,
+  "steps": {
+   "Sunday review": {
+    "claude": 1,
+    "gemini": 0,
+    "failed": 0
+   }
+  }
+ }
+]
