@@ -127,16 +127,15 @@ export function SectorSection({ name, hasNote = false, count, companies = [], al
                         <LayoutGrid className="w-3 h-3" />
                     </div>
                     {/* Overview Button — only where a note has been written (its column stays, so the rest line up) */}
-                    <span className="w-20 shrink-0 flex">
+                    <span className="w-5 shrink-0 flex">
                     {hasNote && (
                         <div
                             onClick={togglePanel('overview')}
                             onPointerEnter={() => { loadSectorNote(name).catch(() => {}); }}
-                            className={`px-1.5 py-1 rounded transition-all cursor-pointer flex items-center gap-1 ${panel === 'overview' ? 'text-[#6B9FCC] bg-[#D4E5F7]' : 'text-gray-400 hover:text-[#6B9FCC] hover:bg-[#D4E5F7]'}`}
+                            className={`p-1 rounded transition-all cursor-pointer ${panel === 'overview' ? 'text-[#6B9FCC] bg-[#D4E5F7]' : 'text-gray-400 hover:text-[#6B9FCC] hover:bg-[#D4E5F7]'}`}
                             title={`${label} sector overview`}
                         >
                             <BookOpen className="w-3 h-3" />
-                            <span className="text-[9px] font-semibold uppercase tracking-wide">Overview</span>
                         </div>
                     )}
                     </span>
