@@ -2,12 +2,28 @@
 import React, { useState, useEffect } from 'react';
 import { Download } from 'lucide-react';
 import { AnalysisResult } from '@/lib/ai-analyst';
-import ReactMarkdown from 'react-markdown';
+import ReactMarkdown, { type Components } from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 
 import type { CompanyFinancials } from './FinancialMatrix';
 import { useHoverOpen } from '@/lib/hover-open';
 import { isDeltaHeading } from '@/lib/brief-sections';
+
+/** Tables inside a call brief: names on the left, figures lined up on the right, clear gaps between columns.
+ *  The model's own column alignment (the `style` it carries) is dropped so every brief looks the same. */
+const briefTable: Components = {
+    table: ({ node, ...props }) => (
+        <div className="overflow-x-auto mb-3">
+            <table className="w-full max-w-lg text-xs tabular-nums border-collapse" {...props} />
+        </div>
+    ),
+    th: ({ node, style, ...props }) => (
+        <th className="px-2 py-1.5 first:pl-0 last:pr-0 text-right first:text-left align-bottom font-semibold text-gray-900 border-b border-gray-300" {...props} />
+    ),
+    td: ({ node, style, ...props }) => (
+        <td className="px-2 py-1.5 first:pl-0 last:pr-0 text-right first:text-left align-top text-gray-700 border-b border-gray-200/70" {...props} />
+    ),
+};
 
 export function AnalysisPanel({
     analysis,
@@ -239,6 +255,7 @@ export function AnalysisPanel({
                                         <ReactMarkdown
                                             remarkPlugins={[remarkGfm]}
                                             components={{
+                                                ...briefTable,
                                                 h2: ({ node, ...props }) => (
                                                     <h2 className="text-[13px] font-bold text-[#334155] mb-4 uppercase tracking-tight" {...props} />
                                                 ),
@@ -332,6 +349,7 @@ export function AnalysisPanel({
                                     <ReactMarkdown
                                         remarkPlugins={[remarkGfm]}
                                         components={{
+                                            ...briefTable,
                                             h2: ({ node, ...props }) => (
                                                 <h2 className="text-[13px] font-bold text-[#334155] mb-4 uppercase tracking-tight" {...props} />
                                             ),
