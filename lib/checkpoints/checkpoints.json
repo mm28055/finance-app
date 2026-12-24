@@ -6291,9 +6291,13 @@
    "text": "EBITDA of ₹21,000 a tonne or more in Q2 FY27 (company guide ₹21,000–22,000)",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
+   "status": "met",
    "promise": true,
-   "silentOn": "Q2 FY27"
+   "actual": "₹26,920 EBITDA a tonne in Q2 FY27",
+   "outcome": "Well above the ₹21,000 bar; management credits strong India and AMET volumes and a richer specialty mix.",
+   "resolvedOn": "2026-12-24",
+   "resolvedBy": "call",
+   "evidence": "Q2 FY27 call: EBITDA for Q2 of FY27 grew by 68% year-on-year to approximately INR196 crores, while EBITDA per metric ton improved by 56% to around INR26,920 per metric ton"
   },
   {
    "id": "galaxy-surfactants-q2fy27-2",
@@ -6302,8 +6306,12 @@
    "text": "Volume growth above 8% (guide 6–8%)",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
-   "outcome": "The filing reported high-single-digit volume growth for Q2 FY27, but did not disclose the exact figure to confirm if it exceeded 8%."
+   "status": "partly",
+   "outcome": "Volumes grew close to 8% but not above it, as strong India (+16%) and AMET (+15%) were held back by a 9% fall in rest-of-world on shipping disruption.",
+   "actual": "About 7.7% volume growth in Q2 (worked out: EBITDA +68% vs EBITDA per tonne +56%); full-year guided at the top of 6–8%, ",
+   "resolvedOn": "2026-12-24",
+   "resolvedBy": "call",
+   "evidence": "Q2 FY27 call: the EBITDA for Q2 of FY27 grew by 68% year-on-year to approximately INR196 crores, while EBITDA per metric ton improved by 56% to around INR26,920 per metric ton"
   },
   {
    "id": "galaxy-surfactants-q4fy27-1",
@@ -6313,7 +6321,14 @@
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
    "status": "pending",
-   "promise": true
+   "promise": true,
+   "revisions": [
+    {
+     "on": "2026-11-05",
+     "kind": "raised",
+     "text": "FY27 EBITDA guide raised to ₹26,000–27,000 a tonne, volume growth at the top of 6–8%"
+    }
+   ]
   },
   {
    "id": "rossari-biotech-q2fy27-1",
@@ -74083,6 +74098,46 @@
    "promise": false,
    "source": "call",
    "evidence": "Q2 FY27 call: Within India, adjusted revenue growth stood at approximately 18.1%. This was partly influenced by a stronger comparative base, as Diwali fell in early October last year",
+   "createdOn": "2026-12-24",
+   "status": "pending"
+  },
+  {
+   "id": "galaxy-surfactants-q4fy27-2",
+   "company": "Galaxy Surfactants",
+   "sector": "Chemicals",
+   "text": "FY27 EBITDA of ₹26,000–27,000 a tonne (raised guide)",
+   "due": "Q4 FY27",
+   "replaces": "galaxy-surfactants-q4fy27-1",
+   "promise": true,
+   "source": "call",
+   "createdOn": "2026-12-24",
+   "status": "pending"
+  },
+  {
+   "id": "galaxy-surfactants-q3fy27-1",
+   "company": "Galaxy Surfactants",
+   "sector": "Chemicals",
+   "text": "Q3 FY27 EBITDA at ₹26,000 a tonne or more, in line with the raised FY27 guide of ₹26,000–27,000 (₹26,920 in Q2)",
+   "due": "Q3 FY27",
+   "ifMet": "Gains look like mix, not just a war windfall",
+   "ifMissed": "Profit per tonne was mostly supply-disruption windfall",
+   "promise": true,
+   "source": "call",
+   "evidence": "Q2 FY27 call: we are pleased to enhance our EBITDA per metric ton guidance for the full year of FY27 to INR26,000-INR27,000 per metric ton",
+   "createdOn": "2026-12-24",
+   "status": "pending"
+  },
+  {
+   "id": "galaxy-surfactants-q3fy27-2",
+   "company": "Galaxy Surfactants",
+   "sector": "Chemicals",
+   "text": "Rest-of-world volumes grow year-on-year in Q3 FY27 (down about 9% in Q2)",
+   "due": "Q3 FY27",
+   "ifMet": "Shipping problems were temporary; exports to the Americas recovering",
+   "ifMissed": "Freight trouble is hurting export volumes for longer",
+   "promise": true,
+   "source": "call",
+   "evidence": "Q2 FY27 call: Although I do not see that we will be able to catch up on this close to 7%-8% drop in volume in the coming six months, we will be able to grow in the second half",
    "createdOn": "2026-12-24",
    "status": "pending"
   }
