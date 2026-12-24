@@ -4,6 +4,7 @@ import { Search, ExternalLink } from 'lucide-react';
 import type { QuarterResult } from '@/lib/results/types';
 import { ResultCard } from './ResultCard';
 import { companyHref } from '@/lib/company-link';
+import { useMoreRows } from './useMoreRows';
 
 // The Filings panel's Results and Calls tabs: every result read the night it came out (with the
 // overnight view), and every earnings call analysed in the last two months (score, guidance, the
@@ -37,7 +38,7 @@ function useWho() {
             <option value="portfolio">My portfolio</option>
         </select>
     );
-    return { ok, control };
+    return { who, ok, control };
 }
 
 function SearchBox({ q, setQ }: { q: string; setQ: (v: string) => void }) {
@@ -73,6 +74,7 @@ export function ResultsFeed({ results, onCompany }: { results: ResultRow[]; onCo
     const sectors = React.useMemo(() => [...new Set(results.map(r => r.sector).filter(Boolean))].sort(), [results]);
     const shown = results.filter(r => (verdict === 'any' || r.take?.verdict === verdict) && who.ok(r)
         && (sector === 'any' || r.sector === sector) && (!q || r.company.toLowerCase().includes(q.toLowerCase())));
+    const { visible, more } = useMoreRows(shown, [verdict, q, sector, who.who].join('|'));
     return (
         <div className="flex flex-col gap-4">
             <div className="sticky top-[var(--filters-top,0px)] z-10 shadow-[0_0_0_8px_#FAFBFC] flex flex-wrap items-center gap-2 bg-white border border-gray-200 rounded-xl p-3">
@@ -88,7 +90,7 @@ export function ResultsFeed({ results, onCompany }: { results: ResultRow[]; onCo
                 <SearchBox q={q} setQ={setQ} />
                 <span className="ml-auto text-[11px] text-gray-400">{shown.length} results</span>
             </div>
-            {byDay(shown.map(r => ({ ...r, date: r.resultsDate }))).map(([day, list]) => (
+            {byDay(visible.map(r => ({ ...r, date: r.resultsDate }))).map(([day, list]) => (
                 <section key={day}>
                     <p className="text-[11px] font-semibold text-gray-500 mb-1.5">{dayLabel(day)}</p>
                     <div className="bg-white border border-gray-200 rounded-xl divide-y divide-gray-100">
@@ -101,6 +103,7 @@ export function ResultsFeed({ results, onCompany }: { results: ResultRow[]; onCo
                     </div>
                 </section>
             ))}
+            {more}
             {!shown.length && <p className="text-sm text-gray-400">{results.length ? 'No results match.' : 'No results yet. They appear here the night each company reports (the season starts mid-October).'}</p>}
         </div>
     );
@@ -121,6 +124,7 @@ export function CallsFeed({ calls, onCompany }: { calls: CallRow[]; onCompany?: 
     const [q, setQ] = React.useState('');
     const who = useWho();
     const shown = calls.filter(c => (kind === 'other' ? c.general : !c.general) && who.ok(c) && (!q || c.company.toLowerCase().includes(q.toLowerCase())));
+    const { visible, more } = useMoreRows(shown, [kind, q, who.who].join('|'));
     const guide = (g: CallRow['guidance']) => {
         if (!g) return null;
         const range = g.min !== null && g.max !== null && g.min !== g.max ? `${g.min}–${g.max}%` : `${g.min ?? g.max}%`;
@@ -136,7 +140,7 @@ export function CallsFeed({ calls, onCompany }: { calls: CallRow[]; onCompany?: 
                 <SearchBox q={q} setQ={setQ} />
                 <span className="ml-auto text-[11px] text-gray-400">{shown.length} calls</span>
             </div>
-            {byDay(shown).map(([day, list]) => (
+            {byDay(visible).map(([day, list]) => (
                 <section key={day}>
                     <p className="text-[11px] font-semibold text-gray-500 mb-1.5">{dayLabel(day)}</p>
                     <div className="bg-white border border-gray-200 rounded-xl divide-y divide-gray-100">
@@ -172,6 +176,7 @@ export function CallsFeed({ calls, onCompany }: { calls: CallRow[]; onCompany?: 
                     </div>
                 </section>
             ))}
+            {more}
             {!shown.length && <p className="text-sm text-gray-400">No calls match.</p>}
             <p className="text-[11px] text-gray-400">Calls held in the last two months, analysed by Gemini Pro the night they are filed. The full analysis is in the company&apos;s card.</p>
         </div>

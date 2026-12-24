@@ -1,16 +1,12 @@
-import { filingsFeed } from "@/lib/filings/feed";
+import { getAllFilings } from "@/lib/filings/server";
 import { FilingsTabs } from "@/components/FilingsTabs";
-import { shownFilter } from "@/lib/hidden";
-
-// Read on each visit, so the portfolio filter follows changes to the portfolio.
-export const dynamic = "force-dynamic";
 
 export const metadata = { title: "Filings · Manish Dashboard" };
 
 // All companies' material filings in one list, newest first, defaulting to the ones that can
 // move the share price (marked nightly by the filings job).
-export default async function FilingsPage() {
-    const { to, filings: rows, news, results, calls, holdings } = await filingsFeed({ shown: await shownFilter() });
+export default function FilingsPage() {
+    const { to } = getAllFilings();
     return (
         <main className="min-h-screen bg-[#FAFBFC] p-6">
             <header className="flex justify-between items-center mb-6 pb-4 border-b border-gray-200">
@@ -21,7 +17,7 @@ export default async function FilingsPage() {
                 <a href="/" className="text-xs text-gray-500 hover:text-[#4A7AAF]">← Dashboard</a>
             </header>
             <div className="max-w-4xl">
-                <FilingsTabs filings={rows} news={news} results={results} calls={calls} callsComplete holdings={holdings} />
+                <FilingsTabs />
                 <p className="text-[11px] text-gray-400 mt-6">
                     From NSE and BSE announcements and insider-trading disclosures, read each evening. "Price-moving" means record sales,
                     promoter buying, selling or pledging, a fund moving 2% or more, orders worth about a tenth of yearly sales, plants starting,

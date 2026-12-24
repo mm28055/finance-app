@@ -47,40 +47,68 @@ function takeaways(summary: string | null, n = 4): string[] {
     });
 }
 
+/** The lists the Filings panel and page load, one per tab. */
+export const FEED_PARTS = ['filings', 'news', 'results', 'calls', 'portfolio'] as const;
+export type FeedPart = (typeof FEED_PARTS)[number];
+
 /**
- * `calls`: 'all' = every company's calls of the last two months; 'portfolio' = only holdings', six months (the panel loads the rest in the background).
+ * One tab's list, so opening Filings never waits for the others. 'portfolio' is the holdings' share
+ * of every list, with six months of their calls.
  * `shown`: leaves out companies it returns false for (the hidden ones, lib/hidden).
  */
-export async function filingsFeed(opts: { calls?: 'all' | 'portfolio'; shown?: (company: string) => boolean } = {}) {
-    const callScope = opts.calls ?? 'all';
-    const shown = opts.shown ?? (() => true);
-    const keep = <T extends { company: string }>(rows: T[]) => rows.filter(r => shown(r.company));
+export async function filingsFeed(part: FeedPart, shownFilter: Promise<(company: string) => boolean>) {
+    const [shown, held] = await Promise.all([
+        shownFilter,
+        prisma.company.findMany({ where: { inPortfolio: true }, select: { name: true, sector: true } }),
+    ]);
+    const portfolio = new Set(held.map(c => c.name));
     const { to, filings } = getAllFilings();
-    const portfolio = new Set((await prisma.company.findMany({ where: { inPortfolio: true }, select: { name: true } })).map(c => c.name));
-    const withPortfolio = <T extends { company: string }>(f: T) => ({ ...f, inPortfolio: portfolio.has(f.company) });
-    const news = getAllNews().map(n => withPortfolio({
+    const rows = <T extends { company: string }>(list: T[]) => list
+        .filter(r => (part === 'portfolio' ? portfolio.has(r.company) : shown(r.company)))
+        .map(r => ({ ...r, inPortfolio: portfolio.has(r.company) }));
+    if (part === 'filings') return { to, filings: rows(filings) };
+    if (part === 'news') return { to, news: rows(newsRows()) };
+    if (part === 'results') return { to, results: rows(resultRows()) };
+    if (part === 'calls') return { to, calls: rows(await callRows(false)) };
+    return { to, filings: rows(filings), news: rows(newsRows()), results: rows(resultRows()), calls: rows(await callRows(true)), holdings: holdingRows(held) };
+}
+
+function newsRows() {
+    return getAllNews().map(n => ({
         company: n.company, sector: n.sector, date: n.date, tone: n.tone, headline: n.headline, summary: n.summary,
         category: n.kind === 'move' ? 'Price move' : n.kind === 'holder' ? 'Large holder' : 'Market and policy',
         url: n.url || '', source: n.source, impact: (n.dot ? 'high' : 'normal') as 'high' | 'normal',
     }));
-    // Results read the night they came out (lib/results), newest first. The result's own call note
-    // is passed as `callNote`.
-    const results = (store as unknown as ResultsStore).results.map(({ call: callNote, ...r }) => ({ ...withPortfolio(r), callNote }));
+}
 
-    // Earnings calls, AGMs and special calls: the last two months for the Calls tab; six months for holdings
-    // (the My portfolio tab's longer views).
-    const since = new Date(Date.now() - (callScope === 'portfolio' ? 185 : 62) * 86400000);
+/** Results read the night they came out (lib/results), newest first. The result's own call note is passed as `callNote`. */
+function resultRows() {
+    return (store as unknown as ResultsStore).results.map(({ call: callNote, ...r }) => ({ ...r, callNote }));
+}
+
+/**
+ * Earnings calls, AGMs and special calls: the last two months for the Calls tab; six months for
+ * holdings (the My portfolio tab's longer views).
+ */
+async function callRows(holdingsOnly: boolean) {
+    const since = new Date(Date.now() - (holdingsOnly ? 185 : 62) * 86400000);
     const ts = await prisma.transcript.findMany({
-        where: { company: { isVisible: true, ...(callScope === 'portfolio' ? { inPortfolio: true } : {}) }, OR: [{ sourceEventDate: { gte: since } }, { sourceEventDate: null, createdAt: { gte: since } }] },
+        where: { company: { isVisible: true, ...(holdingsOnly ? { inPortfolio: true } : {}) }, OR: [{ sourceEventDate: { gte: since } }, { sourceEventDate: null, createdAt: { gte: since } }] },
         select: { companyId: true, quarterId: true, sourceEventDate: true, createdAt: true, fileUrl: true, filePath: true, company: { select: { name: true, sector: true } }, quarter: { select: { name: true, q: true } } },
     });
-    const analyses = ts.length ? await prisma.analysis.findMany({
-        // Two IN lists instead of one OR per call (much faster); unmatched pairs are dropped by the key below.
+    // Two IN lists instead of one OR per call (much faster); unmatched pairs are dropped by the key below.
+    // Without the long texts, which are then read only for the calls listed: they are most of the wait.
+    const wanted = new Map(ts.map(t => [`${t.companyId}|${t.quarterId}`, t]));
+    const found = (await prisma.analysis.findMany({
         where: { companyId: { in: [...new Set(ts.map(t => t.companyId))] }, quarterId: { in: [...new Set(ts.map(t => t.quarterId))] } },
-        select: { companyId: true, quarterId: true, summary: true, investorBrief: true, investibilityScore: true, guidanceGrowthMin: true, guidanceGrowthMax: true, guidanceFy: true, guidanceBasis: true },
-    }) : [];
-    const byKey = new Map(analyses.map(a => [`${a.companyId}|${a.quarterId}`, a]));
-    const callsList = ts.flatMap(t => {
+        select: { id: true, companyId: true, quarterId: true, investibilityScore: true, guidanceGrowthMin: true, guidanceGrowthMax: true, guidanceFy: true, guidanceBasis: true },
+    })).filter(a => wanted.has(`${a.companyId}|${a.quarterId}`));
+    const briefs = new Map((await prisma.analysis.findMany({ where: { id: { in: found.map(a => a.id) } }, select: { id: true, investorBrief: true } })).map(a => [a.id, a.investorBrief]));
+    // The full analysis only where it is used: no brief to take the points from, or an AGM or special call (for its label).
+    const needSummary = found.filter(a => (briefs.get(a.id) ?? '').trim().length <= 20 || wanted.get(`${a.companyId}|${a.quarterId}`)?.quarter.q === 'GEN').map(a => a.id);
+    const summaries = new Map(needSummary.length ? (await prisma.analysis.findMany({ where: { id: { in: needSummary } }, select: { id: true, summary: true } })).map(a => [a.id, a.summary]) : []);
+    const byKey = new Map(found.map(a => [`${a.companyId}|${a.quarterId}`, { ...a, investorBrief: briefs.get(a.id) ?? null, summary: summaries.get(a.id) ?? null }]));
+    return ts.flatMap(t => {
         const a = byKey.get(`${t.companyId}|${t.quarterId}`);
         // An AGM or special call is read the night it is filed, before its analysis is in, so it shows on its read alone.
         const read = t.quarter.q === 'GEN' ? (readsStore as unknown as CallReadsStore).reads[`${t.company.name}|${t.quarter.name}`] ?? null : null;
@@ -88,7 +116,7 @@ export async function filingsFeed(opts: { calls?: 'all' | 'portfolio'; shown?: (
         const g = a?.guidanceBasis && a.guidanceBasis !== 'NONE' && (a.guidanceGrowthMin !== null || a.guidanceGrowthMax !== null)
             ? { min: a.guidanceGrowthMin !== null ? Number(a.guidanceGrowthMin) : null, max: a.guidanceGrowthMax !== null ? Number(a.guidanceGrowthMax) : null, fy: a.guidanceFy || undefined }
             : null;
-        return [withPortfolio({
+        return [{
             company: t.company.name, sector: t.company.sector, general: t.quarter.q === 'GEN',
             // "General 17 Sep 2026" reads as "Special call · 17 Sep 2026", as on the company card.
             quarter: t.quarter.q === 'GEN' ? generalDocLabel(t.quarter.name, a?.summary) : t.quarter.name,
@@ -101,11 +129,15 @@ export async function filingsFeed(opts: { calls?: 'all' | 'portfolio'; shown?: (
                 ? { url: t.filePath, label: /bseindia/.test(t.filePath) ? 'BSE filing' : 'NSE filing' }
                 : t.fileUrl && /^https?:/.test(t.fileUrl) ? { url: t.fileUrl, label: 'Transcript PDF' } : null,
             guidance: g, points: takeaways(a?.investorBrief && a.investorBrief.trim().length > 20 ? a.investorBrief : a?.summary ?? null),
-        })];
+        }];
     }).sort((x, y) => y.date.localeCompare(x.date) || x.company.localeCompare(y.company));
+}
 
-    // The portfolio tab: per holding, its dates in the next 30 days and its expectations (the ones due
-    // next, and any marked met or missed in the last 90 days). The other lists carry inPortfolio already.
+/**
+ * The portfolio tab: per holding, its dates in the next 30 days and its expectations (the ones due
+ * next, and any marked met or missed in the last 90 days).
+ */
+function holdingRows(held: { name: string; sector: string }[]) {
     const today = new Date(Date.now() + 5.5 * 3600000).toISOString().slice(0, 10);
     const in30 = new Date(Date.now() + (5.5 + 30 * 24) * 3600000).toISOString().slice(0, 10);
     const ago90 = new Date(Date.now() - 90 * 86400000).toISOString().slice(0, 10);
@@ -113,19 +145,16 @@ export async function filingsFeed(opts: { calls?: 'all' | 'portfolio'; shown?: (
     type Cp = { company: string; text: string; due: string; status: string; actual?: string; resolvedOn?: string; silentOn?: string };
     const cps = (checkpointsStore as unknown as { checkpoints: Cp[] }).checkpoints;
     const quarterKey = (q: string) => { const m = q.match(/^([QH])([1-4]) FY(\d{2})$/); return m ? Number(m[3]) * 10 + Number(m[2]) * (m[1] === 'H' ? 2 : 1) : 999; };
-    const holdings = (await prisma.company.findMany({ where: { inPortfolio: true }, select: { name: true, sector: true } }))
-        .map(c => {
-            // Ones the due quarter's call left unanswered would otherwise crowd out what comes next.
-            const pending = cps.filter(x => x.company === c.name && x.status === 'pending' && !x.silentOn);
-            const next = pending.length ? Math.min(...pending.map(x => quarterKey(x.due))) : null;
-            return {
-                company: c.name, sector: c.sector,
-                upcoming: events.filter(e => e.company === c.name && e.date >= today && e.date <= in30).map(e => ({ kind: e.kind, date: e.date, time: e.time })),
-                watching: pending.filter(x => quarterKey(x.due) === next).slice(0, 6).map(x => ({ text: x.text, due: x.due })),
-                settled: cps.filter(x => x.company === c.name && x.status !== 'pending' && (x.resolvedOn || '') >= ago90)
-                    .map(x => ({ text: x.text, status: x.status, actual: x.actual, on: x.resolvedOn })),
-            };
-        });
-
-    return { to, filings: keep(filings).map(withPortfolio), news: keep(news), results: keep(results), calls: keep(callsList), holdings };
+    return held.map(c => {
+        // Ones the due quarter's call left unanswered would otherwise crowd out what comes next.
+        const pending = cps.filter(x => x.company === c.name && x.status === 'pending' && !x.silentOn);
+        const next = pending.length ? Math.min(...pending.map(x => quarterKey(x.due))) : null;
+        return {
+            company: c.name, sector: c.sector,
+            upcoming: events.filter(e => e.company === c.name && e.date >= today && e.date <= in30).map(e => ({ kind: e.kind, date: e.date, time: e.time })),
+            watching: pending.filter(x => quarterKey(x.due) === next).slice(0, 6).map(x => ({ text: x.text, due: x.due })),
+            settled: cps.filter(x => x.company === c.name && x.status !== 'pending' && (x.resolvedOn || '') >= ago90)
+                .map(x => ({ text: x.text, status: x.status, actual: x.actual, on: x.resolvedOn })),
+        };
+    });
 }

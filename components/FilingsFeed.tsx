@@ -4,6 +4,7 @@ import { ExternalLink, Search } from 'lucide-react';
 import type { MaterialFiling } from '@/lib/filings/types';
 import { TONE_STYLE } from './SectorFilings';
 import { companyHref } from '@/lib/company-link';
+import { useMoreRows } from './useMoreRows';
 
 type Row = MaterialFiling & { inPortfolio?: boolean; /** Publisher, for news rows. */ source?: string };
 
@@ -51,8 +52,9 @@ export function FilingsFeed({ filings, kind = 'filings', initialCompany = '' }: 
         (type === 'any' || !!types.find(t => t.key === type)?.test.test(f.category)) &&
         (sector === 'any' || (sector === 'portfolio' ? f.inPortfolio : f.sector === sector)) &&
         (exact ? f.company === exact : !q || f.company.toLowerCase().includes(q.toLowerCase())));
+    const { visible, more } = useMoreRows(shown, [all, tone, type, sector, exact, q].join('|'));
     const byDay = new Map<string, Row[]>();
-    for (const f of shown) byDay.set(f.date, [...(byDay.get(f.date) || []), f]);
+    for (const f of visible) byDay.set(f.date, [...(byDay.get(f.date) || []), f]);
 
     const chip = (active: boolean) => `px-2.5 py-1 rounded-lg border text-[11px] ${active ? 'bg-gray-800 text-white border-gray-800' : 'bg-white text-gray-600 border-gray-200 hover:border-[#A5C4E2]'}`;
     const select = 'px-2 py-1 rounded-lg border border-gray-200 bg-white text-[11px] text-gray-600';
@@ -131,6 +133,7 @@ export function FilingsFeed({ filings, kind = 'filings', initialCompany = '' }: 
                     </div>
                 </section>
             ))}
+            {more}
             {!shown.length && <p className="text-sm text-gray-400">{news ? 'Nothing matches.' : 'No filings match.'}</p>}
         </div>
     );

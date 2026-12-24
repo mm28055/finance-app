@@ -7,39 +7,61 @@ import { EventsCalendar } from './EventsCalendar';
 
 type Rows = React.ComponentProps<typeof FilingsFeed>['filings'];
 type Tab = 'portfolio' | 'filings' | 'calendar' | 'news' | 'results' | 'calls';
-type CalendarData = { updated: string; today: string; events: React.ComponentProps<typeof EventsCalendar>['events'] };
+type Lists = {
+    filings: { to: string; filings: Rows }; news: { to: string; news: Rows }; results: { to: string; results: ResultRow[] }; calls: { to: string; calls: CallRow[] };
+    portfolio: { to: string; filings: Rows; news: Rows; results: ResultRow[]; calls: CallRow[]; holdings: Holding[] };
+    calendar: { updated: string; today: string; events: React.ComponentProps<typeof EventsCalendar>['events'] };
+};
+type Loaded = { [K in Tab]?: Lists[K] };
+
+// What has been loaded so far on this visit, kept outside the component so the panel shows it at once
+// when it is opened again or on another company, while a fresh copy loads.
+const cache: Loaded = {};
 
 // The Filings page keeps its lists apart: what companies filed themselves; what happened around
 // them (market and policy events, and sharp price moves with the reason found); results as they
 // come in, with the overnight view; and the earnings calls analysed in the last two months.
-export function FilingsTabs({ filings, news, results = [], calls = [], callsComplete = false, holdings = [], initialTab = 'filings', initialCompany = '', onCompany }: {
-    filings: Rows; news: Rows; results?: ResultRow[]; calls?: CallRow[]; holdings?: Holding[]; initialTab?: Tab;
-    /** False when `calls` holds only the holdings' calls: the Calls tab then loads the full list when first opened. */ callsComplete?: boolean;
+// Each tab's list loads when the tab is first opened, and again each time the panel is reopened.
+export function FilingsTabs({ active = true, onLoaded, initialTab = 'filings', initialCompany = '', onCompany }: {
+    /** False while the panel holding it is closed. */ active?: boolean;
+    /** Told the date the filings run up to, once a list is in. */ onLoaded?: (to: string) => void;
+    initialTab?: Tab;
     /** Open on one company (from its row's marker). */ initialCompany?: string;
     /** Makes company names in Results and Calls find the company on the dashboard. */ onCompany?: (company: string) => void;
 }) {
     const [tab, setTab] = React.useState<Tab>(initialTab);
-    // The full Calls list (two months) is fetched in the background a moment after the panel opens (so the panel
-    // itself opens at once, and the list is usually ready by the time the Calls tab is clicked).
-    const [allCalls, setAllCalls] = React.useState<CallRow[] | 'error' | null>(callsComplete ? calls : null);
-    const started = React.useRef(false);
+    const [data, setData] = React.useState<Loaded>(() => ({ ...cache }));
+    const [failed, setFailed] = React.useState<Partial<Record<Tab, boolean>>>({});
+    // The tabs asked for since the panel was last opened.
+    const asked = React.useRef(new Set<Tab>());
     React.useEffect(() => {
-        if (allCalls || started.current) return;
-        const load = () => {
-            if (started.current) return;
-            started.current = true;
-            fetch('/api/filings?calls=1').then(r => (r.ok ? r.json() : Promise.reject())).then(d => setAllCalls(d.calls)).catch(() => { started.current = false; setAllCalls('error'); });
-        };
-        if (tab === 'calls') { load(); return; }
-        const t = setTimeout(load, 1200);
-        return () => clearTimeout(t);
-    }, [tab, allCalls]);
-    // The calendar (result dates and earnings calls ahead), loaded when its tab is first opened.
-    const [calendar, setCalendar] = React.useState<CalendarData | 'error' | null>(null);
-    React.useEffect(() => {
-        if (tab !== 'calendar' || calendar) return;
-        fetch('/api/calendar').then(r => (r.ok ? r.json() : Promise.reject())).then(setCalendar).catch(() => setCalendar('error'));
-    }, [tab, calendar]);
+        if (!active) { asked.current.clear(); return; }
+        if (asked.current.has(tab)) return;
+        asked.current.add(tab);
+        setFailed(f => ({ ...f, [tab]: false }));
+        fetch(tab === 'calendar' ? '/api/calendar' : `/api/filings?part=${tab}`)
+            .then(r => (r.ok ? r.json() : Promise.reject()))
+            .then(d => {
+                Object.assign(cache, { [tab]: d });
+                setData(old => ({ ...old, [tab]: d }));
+                if (d.to) onLoaded?.(d.to);
+            })
+            .catch(() => { asked.current.delete(tab); setFailed(f => ({ ...f, [tab]: true })); });
+    }, [tab, active, onLoaded]);
+    // Tabs opened so far stay mounted, so each keeps its own filters when you switch.
+    const [visited, setVisited] = React.useState<Tab[]>([initialTab]);
+    if (!visited.includes(tab)) setVisited([...visited, tab]);
+    const pane = <K extends Tab>(k: K, draw: (d: Lists[K]) => React.ReactNode) => {
+        if (!visited.includes(k)) return null;
+        const d = data[k] as Lists[K] | undefined;
+        return (
+            <div hidden={tab !== k}>
+                {d ? draw(d) : failed[k]
+                    ? <p className="text-sm text-gray-400">This list could not be loaded. Open another tab and come back to try again.</p>
+                    : <div className="h-40 bg-gray-100 rounded-xl animate-pulse" />}
+            </div>
+        );
+    };
     // Each tab's filter bar sticks just under the tab bar (8px below it), so the tab bar's height is measured.
     const bar = React.useRef<HTMLDivElement>(null);
     const [barH, setBarH] = React.useState(50);
@@ -62,26 +84,21 @@ export function FilingsTabs({ filings, news, results = [], calls = [], callsComp
                     </button>
                 ))}
             </div>
-            {/* All stay mounted so each keeps its own filters when you switch. */}
-            <div hidden={tab !== 'portfolio'}><PortfolioFeed holdings={holdings} filings={filings.filter(f => f.inPortfolio)} news={news.filter(f => f.inPortfolio)} results={results.filter(r => r.inPortfolio)} calls={calls.filter(c => c.inPortfolio)} /></div>
-            <div hidden={tab !== 'filings'}><FilingsFeed filings={filings} initialCompany={initialCompany} /></div>
-            <div hidden={tab !== 'calendar'}>
-                {calendar === null && <div className="h-40 bg-gray-100 rounded-xl animate-pulse" />}
-                {calendar === 'error' && <p className="text-sm text-gray-400">The calendar could not be loaded. Close and try again.</p>}
-                {calendar && calendar !== 'error' && <EventsCalendar events={calendar.events} today={calendar.today} initialQuery={initialTab === 'calendar' ? initialCompany : ''} onCompany={onCompany} />}
-                <p className="text-[11px] text-gray-400 mt-6">
-                    Result dates come from the board meetings companies notify to NSE, usually a week or two ahead; call dates from each
-                    company&apos;s own notice, often only a few days ahead. Companies listed only on BSE, and those that hold no call, are not
-                    shown. Refreshed each evening{calendar && calendar !== 'error' && calendar.updated ? ` (last ${calendar.updated.slice(0, 10)})` : ''}.
-                </p>
-            </div>
-            <div hidden={tab !== 'news'}><FilingsFeed filings={news} kind="news" initialCompany={initialCompany} /></div>
-            <div hidden={tab !== 'results'}><ResultsFeed results={results} onCompany={onCompany} /></div>
-            <div hidden={tab !== 'calls'}>
-                {allCalls === null && <div className="h-40 bg-gray-100 rounded-xl animate-pulse" />}
-                {allCalls === 'error' && <p className="text-sm text-gray-400">The calls could not be loaded. Close and try again.</p>}
-                {Array.isArray(allCalls) && <CallsFeed calls={allCalls} onCompany={onCompany} />}
-            </div>
+            {pane('portfolio', d => <PortfolioFeed holdings={d.holdings} filings={d.filings} news={d.news} results={d.results} calls={d.calls} />)}
+            {pane('filings', d => <FilingsFeed filings={d.filings} initialCompany={initialCompany} />)}
+            {pane('calendar', d => (
+                <>
+                    <EventsCalendar events={d.events} today={d.today} initialQuery={initialTab === 'calendar' ? initialCompany : ''} onCompany={onCompany} />
+                    <p className="text-[11px] text-gray-400 mt-6">
+                        Result dates come from the board meetings companies notify to NSE, usually a week or two ahead; call dates from each
+                        company&apos;s own notice, often only a few days ahead. Companies listed only on BSE, and those that hold no call, are not
+                        shown. Refreshed each evening{d.updated ? ` (last ${d.updated.slice(0, 10)})` : ''}.
+                    </p>
+                </>
+            ))}
+            {pane('news', d => <FilingsFeed filings={d.news} kind="news" initialCompany={initialCompany} />)}
+            {pane('results', d => <ResultsFeed results={d.results} onCompany={onCompany} />)}
+            {pane('calls', d => <CallsFeed calls={d.calls} onCompany={onCompany} />)}
         </div>
     );
 }
