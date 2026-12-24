@@ -11,6 +11,8 @@
  *        refreshes those calls need in a second batch.
  *   8pm  the next nightly job saves those profiles, and collects any call batch Google had not
  *        finished by the morning.
+ * Since 24 Dec 2026 the profiles are no longer sent as a batch: Claude writes them at the end of the 8pm
+ * job (scripts/refresh-profiles.ts), with Gemini as backup. Batches already sent are still collected.
  * Pending batches are kept in SystemConfig (CALL_BATCHES, PROFILE_BATCHES). If a batch fails or
  * expires, or an answer cannot be read, that item is done live instead, so nothing is dropped.
  */
@@ -192,7 +194,7 @@ export async function afterCallAnalysis(item: BatchItem, profiles?: ProfileItem[
                 if (i >= 0) profiles.splice(i, 1);
                 profiles.push({ companyId: item.companyId, company: item.company, slot: item.slot });
             }
-            return ', profile queued for batch';
+            return ', profile left for tonight';
         }
         const p = await updateCompanyProfile(item.companyId, item.slot);
         return p.updated ? ', profile refreshed' : `, profile not refreshed (${p.reason})`;
@@ -253,5 +255,6 @@ export async function collectCallBatches() {
             await analyseLive(item, `batch answer unreadable: ${e.message}`, profiles);
         }
     });
-    await submitProfileBatch(profiles);
+    // Since 24 Dec 2026 Claude writes these at night (scripts/refresh-profiles.ts), which finds them itself.
+    if (profiles.length) console.log(`\n${profiles.length} profiles left for tonight's job.`);
 }

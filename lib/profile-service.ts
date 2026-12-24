@@ -154,6 +154,29 @@ Return ONLY the complete updated Markdown profile. Start with: # ${opts.name}
 `;
 }
 
+const wordCount = (s: string) => s.trim().split(/\s+/).length;
+const headings = (s: string) => (s.match(/^#+ .*$/gm) || []).map(h => h.replace(/[\dQHFY]*\d[\dFY]*/g, '').replace(/\s+/g, ' ').trim()).join('|'); // a quarter or year in a heading may change
+
+/** Added to the revise prompt for Claude, which in the 24 Dec 2026 test ran 10–18% over and cut paragraphs into bullets. */
+export function claudeProfileNote(existing: string): string {
+    const words = wordCount(existing), bullets = (existing.match(/^\s*[-*] /gm) || []).length;
+    // Asked for a little less, as answers come out longer than asked.
+    return `
+BEFORE YOU ANSWER, these two rules matter most:
+- Length: aim for ${Math.round(Math.min(words, 1300) * 0.92)} words. Each paragraph, bullet and table cell stays about as long as it is now. When you add a figure, take out the one it replaces. Leave out details that a reader deciding on the company would not miss.
+- Form: keep paragraphs as paragraphs, and bullets as bullets (about ${bullets} in all). Do not split a paragraph into bullets, add bold labels or start new sub-lists. Copy sentences the quarter does not change word for word.
+`;
+}
+
+/** What is wrong with a revised profile, in words, or '' when it can be saved. */
+export function profileProblem(existing: string, revised: string): string {
+    const was = wordCount(existing), now = wordCount(revised);
+    if (headings(existing) !== headings(revised)) return 'changed the headings';
+    if (now > Math.max(1200, was * 1.2)) return `was too long (${now} words against ${was})`;
+    if (now < was * 0.7) return `was too short (${now} words against ${was})`;
+    return '';
+}
+
 function buildCreatePrompt(opts: {
     name: string;
     quarterName: string;
