@@ -6,7 +6,7 @@ import { ChevronDown, ChevronRight, MessageSquare, LayoutGrid, StickyNote, BookO
 import { useSectorChat } from '@/context/SectorChatContext';
 import { useNotes } from '@/context/NotesContext';
 import { useAdmin } from '@/context/AdminContext';
-import { isPortfolioSector } from '@/lib/portfolio';
+import { isPortfolioSector, sectorLabel } from '@/lib/portfolio';
 import { SectorSnapshot } from '@/components/SectorSnapshot';
 import { SectorOverview } from '@/components/SectorOverview';
 import type { SectorOverview as SectorOverviewData } from '@/lib/sector-overviews/shared';
@@ -31,6 +31,7 @@ interface SectorSectionProps {
 export function SectorSection({ name, hasNote = false, count, companies = [], allCompanies, children, defaultOpen = false }: SectorSectionProps) {
     // ZPortfolio opens, and shows its buttons, only when signed in (owner's request, 24 Dec 2026).
     const { isAdminMode } = useAdmin();
+    const label = sectorLabel(name);
     const locked = isPortfolioSector(name) && !isAdminMode;
     const [open, setIsOpen] = useState(defaultOpen);
     const isOpen = open && !locked;
@@ -106,8 +107,8 @@ export function SectorSection({ name, hasNote = false, count, companies = [], al
 
                 {/* Fixed-width columns, so the count and the buttons line up down the list as they do in the company rows */}
                 <span className="w-60 shrink-0 flex max-md:w-auto">
-                    <span className="truncate text-xs font-semibold text-[#4A7AAF] uppercase tracking-wide bg-[#D4E5F7] px-2.5 py-1 rounded-full" title={name}>
-                        {name}
+                    <span className="truncate text-xs font-semibold text-[#4A7AAF] uppercase tracking-wide bg-[#D4E5F7] px-2.5 py-1 rounded-full" title={label}>
+                        {label}
                     </span>
                 </span>
 
@@ -132,7 +133,7 @@ export function SectorSection({ name, hasNote = false, count, companies = [], al
                             onClick={togglePanel('overview')}
                             onPointerEnter={() => { loadSectorNote(name).catch(() => {}); }}
                             className={`px-1.5 py-1 rounded transition-all cursor-pointer flex items-center gap-1 ${panel === 'overview' ? 'text-[#6B9FCC] bg-[#D4E5F7]' : 'text-gray-400 hover:text-[#6B9FCC] hover:bg-[#D4E5F7]'}`}
-                            title={`${name} sector overview`}
+                            title={`${label} sector overview`}
                         >
                             <BookOpen className="w-3 h-3" />
                             <span className="text-[9px] font-semibold uppercase tracking-wide">Overview</span>
@@ -145,7 +146,7 @@ export function SectorSection({ name, hasNote = false, count, companies = [], al
                         <div
                             onClick={togglePanel('filings')}
                             className={`px-1.5 py-1 rounded transition-all cursor-pointer flex items-center gap-1 ${panel === 'filings' ? 'text-[#6B9FCC] bg-[#D4E5F7]' : 'text-gray-400 hover:text-[#6B9FCC] hover:bg-[#D4E5F7]'}`}
-                            title={`${name} material filings`}
+                            title={`${label} material filings`}
                         >
                             <Bell className="w-3 h-3" />
                             <span className="text-[9px] font-semibold uppercase tracking-wide">Filings</span>
@@ -159,7 +160,7 @@ export function SectorSection({ name, hasNote = false, count, companies = [], al
                     <div
                         onClick={handleChatClick}
                         className="p-1 text-gray-400 hover:text-[#6B9FCC] hover:bg-[#D4E5F7] rounded transition-all cursor-pointer"
-                        title={`Chat with ${name}`}
+                        title={`Chat with ${label}`}
                     >
                         <MessageSquare className="w-3 h-3" />
                     </div>
@@ -167,7 +168,7 @@ export function SectorSection({ name, hasNote = false, count, companies = [], al
                     <div
                         onClick={handleNotesClick}
                         className="p-1 text-gray-400 hover:text-[#6B9FCC] hover:bg-[#D4E5F7] rounded transition-all cursor-pointer"
-                        title={`${name} notes`}
+                        title={`${label} notes`}
                     >
                         <StickyNote className="w-3 h-3" />
                     </div>
@@ -179,7 +180,7 @@ export function SectorSection({ name, hasNote = false, count, companies = [], al
 
             {/* Snapshot Area */}
             {isOpen && panel === 'snapshot' && (
-                <SectorSnapshot sectorName={name} companies={companies} />
+                <SectorSnapshot sectorName={label} companies={companies} />
             )}
 
             {/* Sector Overview */}

@@ -1,6 +1,7 @@
 "use client";
 import React, { createContext, useContext, useState, useCallback, useEffect } from 'react';
 import { GENERAL_NOTE_KEY, defaultNoteTitle } from '@/lib/notes';
+import { sectorLabel } from '@/lib/portfolio';
 
 export { GENERAL_NOTE_KEY };
 
@@ -49,7 +50,7 @@ export function NotesProvider({ children }: { children: React.ReactNode }) {
     useEffect(() => { refreshGeneralNotes(); }, [refreshGeneralNotes]);
 
     const openSectorNotes = (sector: string) => {
-        setActiveNote({ scope: 'SECTOR', key: sector, title: `${sector} Notes` });
+        setActiveNote({ scope: 'SECTOR', key: sector, title: `${sectorLabel(sector)} Notes` });
         setIsOpen(true);
     };
 
