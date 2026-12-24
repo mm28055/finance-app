@@ -170,7 +170,7 @@ const profiles: BusinessProfile[] = [
             { name: 'Contract manufacturing', text: "Boards and boxes for EVs, cars, rail, aerospace, defence, medical and industrial customers." },
             { name: 'Smart meters', text: "Makes, installs and services electricity meters for state utilities, paid over eight years." },
             { name: 'Overseas', text: "August Electronics (Canada) and Digicom (US), together about ₹300cr of FY26 revenue." },
-            { name: 'New businesses', text: "Kaynes Semicon (chip packaging) and Kaynes Circuits (circuit boards), about ₹1,200cr invested, revenue expected from Q3 FY27. Also satellite electronics." },
+            { name: 'New businesses', text: "Kaynes Semicon (chip packaging) and Kaynes Circuits (circuit boards), about ₹1,200cr invested, revenue expected from Q3 FY27 for chips; commercial rollout of boards scheduled for Q4 FY27 (January–March 2027). Also satellite electronics." },
         ],
         revenueText: "In Q1 FY27, **Indian EMS was about 68% of revenue, smart meters 22% and overseas 11%** (my calculation from figures on the call).",
         mixes: [
@@ -189,7 +189,7 @@ const profiles: BusinessProfile[] = [
         competitors: [{ name: 'Syrma, Dixon, Avalon', note: 'Indian EMS rivals.' }, { name: 'Genus, HPL, Secure Meters', note: 'Rivals in smart meters.' }, { name: 'Tata Electronics, Micron, CG Semi', note: 'Other chip-packaging projects in India.' }],
         position: "**One of India's largest EMS companies and an early mover in chip packaging**, now weighed down by metering.",
         money: "Net debt about ₹114cr at FY26 (Screener); about ₹800cr by June 2026 (company). It spent ₹473cr on chip packaging and ₹324cr on boards in FY26 and plans about ₹850cr of capex in FY27. It has guaranteed ₹2,390cr of subsidiaries' borrowing and discounted ₹455cr of bills. One customer was 24% of FY26 revenue. In December 2025 Kotak found related-party items missing from its FY25 accounts; eight overseas subsidiaries were not audited in FY26, and Walker Chandiok is the proposed new auditor. Promoters hold **53%**, down from 64%.",
-        watch: ["Metering bills collected, or the metering business sold.", "Chip and board plants earning from Q3.", "Operating cash positive by year-end.", "A clean first audit by Walker Chandiok."],
+        watch: ["Metering bills collected, or the metering business sold.", "Chip plant earning from Q3 FY27 (October–December 2026); board plant starting commercial production in Q4 FY27 (January–March 2027), as now scheduled.", "Operating cash positive by year-end.", "A clean first audit by Walker Chandiok."],
         charts: emsElectronicsCharts['Kaynes Technology'],
     },
     {

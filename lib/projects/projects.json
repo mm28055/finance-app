@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "projects": [
   {
    "id": "azad-engineering-dedicated-plants-ramp",
@@ -2234,9 +2234,15 @@
    "cost": "About ₹120cr",
    "expectedStart": "Q3 FY27",
    "status": "building",
-   "source": "Q2 FY27 call (30 Oct 2026): trial runs in November–December, then customer approvals (PPAPs); 'on target'",
-   "updatedOn": "2026-11-06",
-   "capacityAdd": "About ₹240cr of sales at maturity (sector note), roughly +7% on FY26 revenue of ₹3,419cr"
+   "source": "exchange filing, 2026-12-23",
+   "updatedOn": "2026-12-25",
+   "capacityAdd": "About ₹240cr of sales at maturity (sector note), roughly +7% on FY26 revenue of ₹3,419cr",
+   "revisions": [
+    {
+     "on": "2026-12-23",
+     "text": "Commercial production now Q4 FY27 (January–March 2027), earlier Q3 FY27."
+    }
+   ]
   },
   {
    "id": "timken-india-plain-bearings",
@@ -6372,8 +6378,14 @@
    "cost": "about ₹300cr more in FY27",
    "expectedStart": "Q3 FY27",
    "status": "building",
-   "source": "Q1 FY27 call; start slipped a quarter to Q3",
-   "updatedOn": "2026-09-29"
+   "source": "exchange filing, 2026-12-24",
+   "updatedOn": "2026-12-25",
+   "revisions": [
+    {
+     "on": "2026-12-24",
+     "text": "Commercial production now due in Q4 FY27, earlier Q3 FY27; the company said on 24 December 2026 that the plant is ready for production."
+    }
+   ]
   },
   {
    "id": "sahasra-electronic-chip-unit",
@@ -14826,9 +14838,15 @@
    "cost": "about ₹20cr (internal accruals)",
    "expectedStart": "Q3 FY27",
    "capacityAdd": "1 GWh tubular batteries (against 1.3 GWh lost at Bawal)",
-   "status": "planned",
-   "source": "Board filing 25 Aug 2026",
-   "updatedOn": "2026-11-07"
+   "status": "started",
+   "source": "exchange filing, 2026-12-23",
+   "updatedOn": "2026-12-25",
+   "revisions": [
+    {
+     "on": "2026-12-23",
+     "text": "Only the first 0.5 GWh was commissioned in December 2026 (Q3 FY27), with no date given for the other 0.5 GWh; earlier the 1 GWh plant was due in Q3 FY27."
+    }
+   ]
   },
   {
    "id": "fujiyama-power-systems-zayo",
@@ -17572,9 +17590,9 @@
    "cost": "part of the ~₹646cr six-project pipeline (about ₹350cr pending)",
    "expectedStart": "FY28–FY30 (pipeline delivery window)",
    "adds": "1,878 owned beds",
-   "status": "started",
-   "source": "Q2 FY27 presentation p.21–22 and call (Nov 2026)",
-   "updatedOn": "2026-12-23",
+   "status": "planned",
+   "source": "Q2 FY27 call (2026-11-16)",
+   "updatedOn": "2026-12-25",
    "capacityAdd": "+1,878 beds (+8% on 22,877 owned beds after JGU)"
   },
   {
@@ -17766,6 +17784,89 @@
    "status": "building",
    "source": "Q2 FY27 call (2026-11-02)",
    "updatedOn": "2026-12-24"
+  },
+  {
+   "id": "behari-lal-engineering-machining-expansion-for-rolls",
+   "company": "Behari Lal Engineering",
+   "sector": "Industrials",
+   "name": "Machining expansion for rolls and castings",
+   "what": "New CNC (computer-controlled) machines, cranes and sheds at the melt shop division in Village Salani, Mandi Gobindgarh, to machine more metal rolls and engineering castings. The existing machining capacity of about 20,000 t a year is 100% full. Funded from internal cash, with no borrowing.",
+   "cost": "about ₹25cr",
+   "expectedStart": "Q3 FY28",
+   "adds": "More machined rolls and castings, which are higher-value products; the company says the effect on sales and profit cannot be quantified yet",
+   "capacityAdd": "about 10,000 t a year of machining, on top of about 20,000 t",
+   "status": "planned",
+   "source": "exchange filing, 2026-12-17",
+   "updatedOn": "2026-12-25"
+  },
+  {
+   "id": "chalet-hotels-six-senses-vana-dehradun",
+   "company": "Chalet Hotels",
+   "sector": "Hotels and Travels",
+   "name": "Six Senses Vana, Dehradun",
+   "what": "Purchase of a working 86-key luxury wellness retreat on 18.1 acres in Dehradun, run by IHG, including the Vana brand; completion depends on conditions such as third-party consents",
+   "cost": "₹479cr, subject to agreed adjustments",
+   "adds": "86 keys already in operation; the retreat's revenue and profit are not given",
+   "capacityAdd": "86 keys (+2.5% on 3,389)",
+   "status": "planned",
+   "source": "exchange filing, 2026-12-23",
+   "updatedOn": "2026-12-25"
+  },
+  {
+   "id": "great-eastern-shipping-two-newbuild-mr-product",
+   "company": "Great Eastern Shipping",
+   "sector": "Logistics",
+   "name": "Two newbuild MR product tankers",
+   "what": "Two new Medium Range tankers of about 50,000 dwt each, which carry refined fuels such as diesel and petrol, ordered from a Far-Eastern shipyard in December 2026. The company says the purpose is to expand the fleet and currently proposes to pay from internal accruals (its own cash).",
+   "cost": "not disclosed",
+   "expectedStart": "CY 2030",
+   "adds": "two product carriers of about 0.1 mn dwt in total, roughly 3% of today's 3.46 mn dwt fleet",
+   "capacityAdd": "+2 product carriers on 16 (about +13%)",
+   "status": "building",
+   "source": "exchange filing, 2026-12-23",
+   "updatedOn": "2026-12-25"
+  },
+  {
+   "id": "aeroflex-industries-liquid-cooling-skid-capacity",
+   "company": "Aeroflex Industries",
+   "sector": "Iron and Steel",
+   "name": "Liquid-cooling skid capacity to 40,000 a year",
+   "what": "A further expansion of data-centre cooling skid capacity from 30,000 to 40,000 a year, in phases, on top of the expansion to 30,000 approved in October 2026",
+   "cost": "₹59cr",
+   "expectedStart": "Q4 FY28",
+   "adds": "Management sees peak skid revenue of about ₹900cr a year from the full 40,000, not from this step alone",
+   "capacityAdd": "Skids +10,000 a year, from 30,000 to 40,000 (+33%)",
+   "status": "planned",
+   "source": "exchange filing, 2026-12-23",
+   "updatedOn": "2026-12-25"
+  },
+  {
+   "id": "sambhv-steel-tubes-kesda-steel-and-erw",
+   "company": "Sambhv Steel Tubes",
+   "sector": "Iron and Steel",
+   "name": "Kesda steel and ERW pipe expansion",
+   "what": "Sponge iron plant, steel melting shop, hot rolling mill, ERW pipe mill and waste-heat power plant at Kesda, to make structural pipes from the company's own steel",
+   "cost": "₹820cr, including ₹120cr for the power plant (up to ₹615cr of debt, rest own cash)",
+   "expectedStart": "Q4 FY29",
+   "adds": "5 lakh tonnes a year of ERW pipes",
+   "capacityAdd": "+5 lakh t of ERW pipes, against 3.5 lakh t today; plus 3.5 lakh t of sponge iron, 4.5 lakh t each of steel melting and hot rolling, and 25 MW of captive power",
+   "status": "planned",
+   "source": "exchange filing, 2026-12-23",
+   "updatedOn": "2026-12-25"
+  },
+  {
+   "id": "sambhv-steel-tubes-coated-products-expansion-at",
+   "company": "Sambhv Steel Tubes",
+   "sector": "Iron and Steel",
+   "name": "Coated products expansion at Kuthrel and Sarora",
+   "what": "New capacity for pre-galvanised (zinc-coated) and Galvalume (aluminium-zinc coated) steel products",
+   "cost": "₹160cr (up to ₹120cr of debt, rest own cash)",
+   "expectedStart": "Q4 FY28",
+   "adds": "2.4 lakh tonnes a year of coated products",
+   "capacityAdd": "+2.4 lakh t of coated products, from 1.16 to 3.56 lakh t, about 3x today's",
+   "status": "planned",
+   "source": "exchange filing, 2026-12-23",
+   "updatedOn": "2026-12-25"
   }
  ]
 }

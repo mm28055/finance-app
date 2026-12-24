@@ -74140,6 +74140,61 @@
    "evidence": "Q2 FY27 call: Although I do not see that we will be able to catch up on this close to 7%-8% drop in volume in the coming six months, we will be able to grow in the second half",
    "createdOn": "2026-12-24",
    "status": "pending"
+  },
+  {
+   "id": "behari-lal-engineering-machining-expansion-for-rolls-m1",
+   "company": "Behari Lal Engineering",
+   "sector": "Industrials",
+   "text": "Work due to begin on 21 December 2026",
+   "due": "Q3 FY27",
+   "createdOn": "2026-12-25",
+   "status": "pending",
+   "project": "behari-lal-engineering-machining-expansion-for-rolls",
+   "promise": true
+  },
+  {
+   "id": "behari-lal-engineering-machining-expansion-for-rolls-m2",
+   "company": "Behari Lal Engineering",
+   "sector": "Industrials",
+   "text": "Expansion due to be completed, around December 2027",
+   "due": "Q3 FY28",
+   "createdOn": "2026-12-25",
+   "status": "pending",
+   "project": "behari-lal-engineering-machining-expansion-for-rolls",
+   "promise": true
+  },
+  {
+   "id": "aeroflex-industries-liquid-cooling-skid-capacity-m1",
+   "company": "Aeroflex Industries",
+   "sector": "Iron and Steel",
+   "text": "Skid capacity at 40,000 a year",
+   "due": "Q4 FY28",
+   "createdOn": "2026-12-25",
+   "status": "pending",
+   "project": "aeroflex-industries-liquid-cooling-skid-capacity",
+   "promise": true
+  },
+  {
+   "id": "sambhv-steel-tubes-kesda-steel-and-erw-m1",
+   "company": "Sambhv Steel Tubes",
+   "sector": "Iron and Steel",
+   "text": "Sponge iron, steel melting, hot rolling, ERW pipe and 25 MW power capacity added at Kesda by March 2029",
+   "due": "Q4 FY29",
+   "createdOn": "2026-12-25",
+   "status": "pending",
+   "project": "sambhv-steel-tubes-kesda-steel-and-erw",
+   "promise": true
+  },
+  {
+   "id": "sambhv-steel-tubes-coated-products-expansion-at-m1",
+   "company": "Sambhv Steel Tubes",
+   "sector": "Iron and Steel",
+   "text": "2.4 lakh t a year of coated-product capacity added at Kuthrel and Sarora by March 2028",
+   "due": "Q4 FY28",
+   "createdOn": "2026-12-25",
+   "status": "pending",
+   "project": "sambhv-steel-tubes-coated-products-expansion-at",
+   "promise": true
   }
  ]
 }

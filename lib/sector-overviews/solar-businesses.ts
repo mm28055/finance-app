@@ -322,7 +322,7 @@ const profiles: BusinessProfile[] = [
             "**Good:** revenue up 72% to ₹2,654cr in FY26 and 125% in Q1 FY27 with a steady 19% margin, helped by its own 1 GW cell plant that makes the Indian-cell panels the PM Surya Ghar subsidy requires. **Watch:** profit is not turning into cash (operating cash was −₹3cr in FY26 and only ₹120cr over five years against ₹938cr of operating profit) because stock has piled up to 180 days of sales; growth leans on a government subsidy; and 2026 brought two BIS seizures and a plant fire.",
             "**Verdict:** The growth and margin are real, but I want to see operating cash turn positive and inventory fall toward the 100–110 days CRISIL expects before paying about 26 times earnings."
         ],
-        "tagline": "A rooftop solar company that designs and makes its own panels, solar cells, inverters and batteries and sells them as complete home systems through a large dealer network, with plants at Greater Noida, Dadri, Parwanoo, Bawal and Ratlam.",
+        "tagline": "A rooftop solar company that designs and makes its own panels, solar cells, inverters and batteries and sells them as complete home systems through a large dealer network, with plants at Greater Noida, Dadri, Parwanoo, Hathras and Ratlam.",
         "revenue": "₹2,654cr (FY26, standalone; consolidated figures are the same)",
         "products": [
             {
@@ -335,7 +335,7 @@ const profiles: BusinessProfile[] = [
             },
             {
                 "name": "Batteries",
-                "text": "Lithium-ion and tubular lead-acid batteries, 21% of FY25 revenue. The tubular plant at Bawal burned down in May 2026; it now buys from outside and plans to rent another plant. A 2 GWh lithium-ion line at Ratlam is due in Q2 FY27."
+                "text": "Lithium-ion and tubular lead-acid batteries, 21% of FY25 revenue. The 1.3 GWh tubular plant at Bawal burned down in May 2026; a replacement at Hathras started in December 2026 with 0.5 GWh a year, half of the 1 GWh planned. A 2 GWh lithium-ion line at Ratlam is due in Q2 FY27."
             },
             {
                 "name": "Solar cells",

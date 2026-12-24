@@ -281,7 +281,7 @@ const profiles: BusinessProfile[] = [
                 "text": "Components for medical equipment; about ₹2.36cr, or 8% of FY26 revenue. A new version of its main medical system was about to start production in June."
             }
         ],
-        "revenueText": "**Defence was about 65% of FY26 revenue, aerospace 26% and healthcare 8%**, per the CFO. About 90% of parts are delivered inside India even though most buyers are foreign makers; the offer document lists customers in the US, the Netherlands, Spain and Israel. The order book was **₹40.5cr** in June 2026 (₹25cr defence, ₹12.9cr aerospace), about 1.3 times FY26 revenue and almost all due within 12 months. Management expects defence to stay about 60% of the mix.",
+        "revenueText": "**Defence was about 65% of FY26 revenue, aerospace 26% and healthcare 8%**, per the CFO. About 90% of parts are delivered inside India even though most buyers are foreign makers; the offer document lists customers in the US, the Netherlands, Spain and Israel. The order book was **₹40.5cr** in June 2026 (₹25cr defence, ₹12.9cr aerospace), about 1.3 times FY26 revenue and almost all due within 12 months. A **₹28.86cr** order from an unnamed Indian defence customer followed in December 2026, to be completed within 1.5 years. Management expects defence to stay about 60% of the mix.",
         "mixes": [
             {
                 "caption": "Revenue by segment, FY26 (approximate, from management)",
@@ -318,7 +318,7 @@ const profiles: BusinessProfile[] = [
         "salesDrivers": [
             "**Capacity**: the first plant is full at about ₹30cr of sales a year; Unit 2, twice its size, starts in August 2026 and should be full in FY28, which management says supports ₹90–100cr a year.",
             "**Guidance**: ₹48cr for FY27 (₹30cr plant 1, ₹18cr Unit 2 at under 50% use) and a ₹500cr annual revenue target for FY31, which needs a third plant for assemblies (Unit 3, worth ₹70cr-plus of sales; investment not yet given).",
-            "**Orders**: ₹40.5cr in hand and a pipeline of more than ₹100cr, of which it usually wins about 30%; it turns work away for lack of capacity.",
+            "**Orders**: ₹40.5cr in hand as previously reported, a further ₹28.86cr defence order won in December 2026, and a pipeline of more than ₹100cr, of which it usually wins about 30%; it turns work away for lack of capacity.",
             "**Defence offsets and 'Make in India'**: foreign makers must source part of their Indian contracts locally."
         ],
         "inputs": "**Aerospace-grade metal bar and forgings**, much of it imported from the US and Europe, plus tooling. Materials were about 33% of FY26 sales (from gross profit).",
@@ -352,7 +352,7 @@ const profiles: BusinessProfile[] = [
             { name: 'Box-build', text: "21% of revenue, growing 85% a year." },
             { name: 'Cables, mechanical parts and build-to-spec products', text: "Its own designs built to a customer's requirement, which it says add 2.5–3 points of margin." },
         ],
-        revenueText: "In Q1 FY27, **aerospace was 42%** of revenue, industrial 32%, medical 16% and defence 9%. **94% came from outside India.** The order book is a record ₹2,599cr.",
+        revenueText: "In Q1 FY27, **aerospace was 42%** of revenue, industrial 32%, medical 16% and defence 9%. **94% came from outside India.** The order book was about ₹2,813cr at the end of September 2026.",
         mixes: [
             { caption: 'Revenue by sector, Q1 FY27', parts: [{ label: 'Aerospace', share: 42 }, { label: 'Industrial', share: 32 }, { label: 'Medical', share: 16 }, { label: 'Defence', share: 9 }, { label: 'Auto and other', share: 1 }] },
         ],
@@ -362,14 +362,14 @@ const profiles: BusinessProfile[] = [
         ],
         difficulty: { level: 'High', text: "Aerospace-grade boards and harnesses need Nadcap and aerospace approvals and near-zero defects." },
         moat: "Aerospace approvals are 'very difficult to get into, but once you are in, you are in' (the company's words). Concentrated in a few large customers.",
-        inShort: ["**Builds electronics for aerospace, defence, medical and industrial customers**, 94% exported; part of the Cyient engineering group.", "**Good:** a record ₹2,813cr order book (September 2026), revenue up 26.5% in Q2 FY27 and hard-won aerospace approvals. **Bad:** it holds a lot of stock, has consumed cash over four years, cut its FY27 margin guide to about 9%, and customers above 10% of sales are 56% of revenue.", "**Verdict:** Recovering well, but the price already asks for a lot."],
+        inShort: ["**Builds electronics for aerospace, defence, medical and industrial customers**, 94% exported; part of the Cyient engineering group.", "**Good:** a record ₹2,813cr order book (September 2026), revenue up 26.5% in Q2 FY27 and hard-won aerospace approvals. **Bad:** it holds a lot of stock, has consumed cash over four years, cut its FY27 guidance in December 2026 because of raw material shortages (margin to 7.5–8%, sales growth to 20–25%), and customers above 10% of sales are 56% of revenue.", "**Verdict:** Orders are strong, but material shortages have set back the recovery and the price already asks for a lot."],
         salesDrivers: ["**Aerospace programmes**: 42% of Q1 revenue and 47% in Q2 FY27 (up 62% on a year); Honeywell and Thales are ramping up.", "**Industrial, medical and defence** customers, plus new work in semiconductor equipment and power electronics.", "**Book-to-bill**: management targets 1.5 times, meaning orders arriving 50% faster than sales.", "**Lumpy programmes**: revenue fell 17% in FY26 when large programmes ended, then grew 34% in Q1."],
         inputs: "**Electronic components, circuit boards, cables and harnesses** to aerospace and defence standards, many imported. Materials were 60% of sales in FY26.",
         costEffect: "**Largely passed on** on engineered, build-to-spec work. **Rule of thumb:** a 10% rise in material costs not passed on would cut the margin by about 6 points (10% to 4%). **What happened:** the circuit-board index was flat over the chart period, and its margin moved from about 9% to 10–12% with mix; it says it is deliberately avoiding high-volume, low-margin work. The Q2 FY27 margin fell to 8.7% on mix, product-development costs and new sales staff, not materials.",
         competitors: [{ name: 'Avalon, Centum, Vinyas', note: 'Indian rivals for aerospace and defence electronics.' }, { name: 'Tata Advanced Systems, HAL', note: 'Larger Indian aerospace and defence makers.' }, { name: 'TT Electronics, Sparton, Southeast Asian EMS', note: 'Global rivals for the same aerospace primes.' }],
         position: "**One of India's leading aerospace electronics suppliers to global primes**, strongest in build-to-spec work with the Cyient group.",
         money: "Net debt about ₹46cr at FY26 (Screener); it repaid its bank loans and CRISIL withdrew its ratings at the company's request in July 2026. FY26 profit of ₹73cr included a ₹19.6cr tax-free reversal of the Altek earn-out (normalised about ₹56cr). Customers above 10% of sales were 56% of FY26 revenue. Promoters (Cyient) hold **52%**, down from 67% after share sales.",
-        watch: ["Working capital falling from 153 days (Q2 FY27) toward the 100–120 target.", "Honeywell and Thales ramp-ups; H2 FY27 growth above 30%, as guided.", "The margin back in double digits from FY28, after about 9% in FY27.", "First orders from AI data-centre and robotics customers (still 'exploring' in October 2026)."],
+        watch: ["Working capital falling from 153 days (Q2 FY27) toward the 100–120 target.", "Honeywell and Thales ramp-ups; operating performance recovering in Q4 FY27, as management expects, as raw material shortages ease, so that full-year sales growth reaches its lowered 20–25% guidance.", "The margin back in double digits from FY28, after the 7.5–8% management now expects for FY27.", "First orders from AI data-centre and robotics customers (still 'exploring' in October 2026)."],
         charts: aerospaceCharts['Cyient DLM'],
     },
 ];

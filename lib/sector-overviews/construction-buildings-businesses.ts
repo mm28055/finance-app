@@ -79,7 +79,7 @@ const profiles: BusinessProfile[] = [
     },
     {
         company: 'Capacite Infraproj.',
-        inShort: ["**A Mumbai builder of high-rise and super-high-rise towers and mass housing**, using special aluminium and tunnel moulds (formwork) to build tall towers fast, for developers and public housing agencies.", "**Good:** a steady 15–17% margin, a ₹13,535cr order book and a rating upgrade to BBB+. **Bad:** the auditor has qualified its accounts since 2023, only 22% of operating profit has turned into cash over five years, Q1 revenue grew 7% against 20% guided, the promoter stake is 31.7% with a pledge, and the CEO resigned in August.", "**Verdict:** Cheap for its margin, but it needs a clean audit and faster growth first."],
+        inShort: ["**A Mumbai builder of high-rise and super-high-rise towers and mass housing**, using special aluminium and tunnel moulds (formwork) to build tall towers fast, for developers and public housing agencies.", "**Good:** a steady 15–17% margin, a ₹13,535cr order book and a credit rating upgrade from BBB+ to A- by Infomerics in December 2026. **Bad:** the auditor has qualified its accounts since 2023, only 22% of operating profit has turned into cash over five years, Q1 revenue grew 7% against 20% guided, the promoter stake is 31.7% with a pledge, and the CEO resigned in August.", "**Verdict:** Cheap for its margin, but it needs a clean audit and faster growth first."],
         tagline: "Mumbai-based building contractor specialising in high-rise and super-high-rise towers, mass housing and public buildings.",
         revenue: '₹2,623cr (FY26, consolidated)',
         products: [
