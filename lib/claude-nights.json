@@ -20,5 +20,51 @@
     "failed": 0
    }
   }
+ },
+ {
+  "ended": "2026-12-25 02:06",
+  "ok": true,
+  "steps": {
+   "Filings": {
+    "claude": 99,
+    "gemini": 0,
+    "failed": 0
+   },
+   "News and share moves": {
+    "claude": 32,
+    "gemini": 0,
+    "failed": 0
+   },
+   "Dates": {
+    "claude": 1,
+    "gemini": 0,
+    "failed": 0
+   },
+   "AGMs and special calls": {
+    "claude": 1,
+    "gemini": 0,
+    "failed": 0
+   },
+   "Cards from filings and news": {
+    "claude": 38,
+    "gemini": 0,
+    "failed": 0
+   },
+   "Cards from calls": {
+    "claude": 40,
+    "gemini": 0,
+    "failed": 0
+   },
+   "Capacity pictures": {
+    "claude": 25,
+    "gemini": 0,
+    "failed": 0
+   },
+   "Profiles": {
+    "claude": 1,
+    "gemini": 0,
+    "failed": 0
+   }
+  }
  }
 ]
