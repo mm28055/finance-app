@@ -4,7 +4,8 @@ import { getServerSession } from 'next-auth';
 import { authOptions } from '@/lib/auth';
 import { defaultNoteTitle } from '@/lib/notes';
 
-// Reading notes is open to any visitor; changing them needs a signed-in editor.
+// Changing notes needs a signed-in editor, and so does reading the body of a
+// GENERAL (sidebar) note. Sector notes and the list of names are open to anyone.
 async function requireEditor() {
     const session = await getServerSession(authOptions);
     return session ? null : NextResponse.json({ error: "Unauthorized" }, { status: 401 });
@@ -36,6 +37,11 @@ export async function GET(req: NextRequest) {
 
         if (!scope || !key) {
             return NextResponse.json({ error: "scope and key required" }, { status: 400 });
+        }
+
+        if (scope === 'GENERAL') {
+            const denied = await requireEditor();
+            if (denied) return denied;
         }
 
         const note = await prisma.note.findUnique({

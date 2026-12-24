@@ -89,15 +89,18 @@ export function GeneralNotesList({ onNavigate }: GeneralNotesListProps) {
                             key={note.key}
                             className={cn(
                                 "group flex items-center gap-1 pl-3 pr-2 py-2 rounded-lg transition-colors",
-                                isActive ? "bg-[#D4E5F7] text-gray-900" : "text-gray-600 hover:bg-[#D4E5F7] hover:text-gray-900"
+                                isActive ? "bg-[#D4E5F7] text-gray-900" : "text-gray-600",
+                                !isActive && isAdminMode && "hover:bg-[#D4E5F7] hover:text-gray-900"
                             )}
                         >
+                            {/* Notes open only in edit mode; visitors see the names. */}
                             <button
+                                disabled={!isAdminMode}
                                 onClick={() => {
                                     openGeneralNote(note.key, note.title);
                                     if (onNavigate) onNavigate();
                                 }}
-                                className="flex-1 min-w-0 flex items-center gap-2 text-left text-xs font-medium"
+                                className="flex-1 min-w-0 flex items-center gap-2 text-left text-xs font-medium disabled:cursor-default"
                             >
                                 <FileText className="w-3.5 h-3.5 shrink-0" />
                                 <span className="truncate">{note.title}</span>
