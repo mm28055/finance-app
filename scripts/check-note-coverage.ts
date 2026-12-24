@@ -61,6 +61,8 @@ async function main() {
     // New calls since the note: a results call for a later quarter than the note covers, or an
     // AGM / special call held after the note was written. The weekly review updates just that
     // company with what is new.
+    const REFRESHED = path.join(process.cwd(), 'lib', 'sector-overviews', 'cards-refreshed.json');
+    const refreshed: Record<string, string> = fs.existsSync(REFRESHED) ? JSON.parse(fs.readFileSync(REFRESHED, 'utf8')) : {};
     const qRank = (q: string) => { const m = q.match(/^Q([1-4]) FY(\d{2})$/); return m ? Number(m[2]) * 10 + Number(m[1]) : -1; };
     const transcripts = await prisma.transcript.findMany({
         where: { company: { isVisible: true } },
@@ -70,7 +72,8 @@ async function main() {
         const ci = info.get(t.company.name.trim().toLowerCase());
         if (!ci) continue;
         if (t.quarter.q !== 'GEN') {
-            if (qRank(t.quarter.name) > qRank(ci.asOfQuarter)) {
+            // Calls the night job has already worked into the card (scripts/refresh-cards.ts) need no review.
+            if (qRank(t.quarter.name) > qRank(ci.asOfQuarter) && qRank(refreshed[t.company.name.trim()] || '') < qRank(t.quarter.name)) {
                 coverage.push({ company: t.company.name.trim(), sector: t.company.sector, subject: `New results call: ${t.quarter.name}`,
                     why: `The ${t.quarter.name} results call is in (the note covers ${ci.asOfQuarter}). Update this company only with what is new: guidance, margins, order book, capex, surprises.` });
             }

@@ -274,6 +274,38 @@ jobs:
           GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
           GOOGLE_AI_KEYS: ${{ secrets.GOOGLE_AI_KEYS }}
 
+      # The company's business card, capacity record and projects, brought up to date from each new results
+      # call, then the capacity pictures those changes made out of date (24 Dec 2026; the weekly review did
+      # this before and fell hundreds of calls behind in results season). Opus reads and checks, with no Gemini
+      # backup: calls left when the plan's limit is reached are read the next night. Runs after the
+      # expectations, whose moved plant dates the pictures show, and last of all, as it uses most of the plan. Never fails the job.
+      - name: Cards and capacity from the new calls
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        timeout-minutes: 90
+        run: |
+          npx tsx scripts/refresh-cards.ts --parallel=6 --minutes=55 || echo "Cards: stopped early; what was saved is kept."
+          npx tsx scripts/pictures/redraw.ts --parallel=5 --minutes=15 || echo "Pictures: stopped early; what was saved is kept."
+          if git diff --quiet lib/sector-overviews lib/projects lib/checkpoints lib/corporate-actions; then
+            echo "No cards changed."
+            exit 0
+          fi
+          # A card that does not compile would stop the site from building: drop the night's card edits instead.
+          if ! npx tsc --noEmit -p .; then
+            git checkout -- lib/sector-overviews lib/projects lib/checkpoints lib/corporate-actions
+            exit 1
+          fi
+          git config user.name "filings-bot"
+          git config user.email "filings-bot@users.noreply.github.com"
+          git add lib/sector-overviews lib/projects lib/checkpoints/checkpoints.json lib/corporate-actions/needs-attention.json
+          git commit -m "Cards and capacity from the new calls"
+          git pull --rebase || { git rebase --abort; git reset --hard origin/master; exit 1; }
+          git push
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DIRECT_URL: ${{ secrets.DIRECT_URL }}
+
       # The site is rebuilt once, after everything above is saved (the finance job's saves go out with these).
       - name: Publish the site
         if: ${{ always() }}

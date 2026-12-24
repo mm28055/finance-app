@@ -50,6 +50,14 @@ For each entry, by its `subject`/`why`:
 - **Renamed: <new name>**: in the company's card, refer to it as "<new name> (formerly <old
   name>)" the first time and by the new name after that. Keep the stored name as the key everywhere it is used as a
   key (verdict `company`, profile `company`, valuation inputs, chart keys, live placeholders) — only prose changes.
+- **Results calls are worked into the cards at night (owner, 24 Dec 2026).** `scripts/refresh-cards.ts` in the 8pm job
+  updates the card, the capacity record, the projects and the capacity picture from each new results call and lists it in
+  `lib/sector-overviews/cards-refreshed.json`. Do not redo those; correct one only if you find it wrong. A "New results
+  call" entry appears here only when the night job has not managed it for a day or more: do those as below, and set the
+  company's quarter in `cards-refreshed.json` so the job does not do it again.
+- **Card verdict to decide: <quarter>**: the job's two readings did not agree on the verdict line. Read the call and settle it.
+- **Growth estimate to check: <quarter>**: the call puts `myGrowth` in doubt. Weigh it and change it only if the evidence is clear.
+- **Capacity picture to redraw**: the job failed the checks twice; redraw it by `ops/CAPACITY_PICTURES.md`.
 - **New results call: <quarter>**: an incremental update of that one company, not a rewrite. Read the new call's
   transcript (NSE/BSE filing, or the company's Screener "Concalls" list), its results filing and presentation; take
   figures from Screener. Update only what is new: guidance and whether the last guidance was met, margins, order book,

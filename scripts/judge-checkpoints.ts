@@ -283,7 +283,7 @@ export function applyAnswer(all: Checkpoint[], call: Call, list: Checkpoint[], a
         }
         const t = ch.newTarget;
         if (moved && t?.text && t.due && DUE.test(t.due) && dueRank(t.due) > dueRank(call.quarter) && !all.some(x => x.replaces === c.id && x.status === 'pending') && !repeats(t.text, t.due, c.id)) {
-            add({ text: short(t.text, 200), due: t.due, ...numeric(t), replaces: c.id, promise: true, source: 'call' });
+            add({ text: short(t.text, 200), due: t.due, ...numeric(t), replaces: c.id, promise: true, source: 'call', ...(c.project ? { project: c.project } : {}) });
         }
     }
 
