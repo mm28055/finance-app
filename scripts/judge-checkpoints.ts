@@ -10,6 +10,8 @@
  *   4. Marks which expectations are management's own commitments (the record on the card).
  *   5. Writes what the call added to the results view ("What the call added" in lib/results/results.json), in the
  *      same answer. Calls it does not cover get theirs from the call's analysis, in scripts/sync-results.ts.
+ *   6. For companies on the sector pages' order book chart, notes the total order book said on the call, in the same
+ *      answer; scripts/sync-order-books.ts uses it at midday where the call summary's figure jumps or is missing.
  *
  * Claude (Opus) reads. Nothing is stored unless the words it rests on are found in the transcript or filing, and
  * a second, separate Opus reading, shown only those passages, reaches the same answer; only where they differ on
@@ -33,6 +35,7 @@ import { claudeFirst, claudeTally } from '../lib/claude-cli';
 import { businessFor } from '../lib/sector-overviews';
 import { readLocalTranscripts } from '../lib/local-transcripts';
 import { type Checkpoint, type CheckpointMetric, type RevisionKind, dueRank, formatTarget } from '../lib/checkpoints';
+import { orderBookCompanies, orderBookQuestion, provenOrderBook, readOrderBooks, writeOrderBooks, type OrderBookAnswer } from '../lib/sector-overviews/order-books';
 import type { QuarterResult, ResultsStore } from '../lib/results/types';
 import { type FigureLookup, type Guide, paceItems } from '../lib/checkpoints/pace';
 import { figuresFor, isHalfYearly, type Figures } from '../lib/checkpoints/figures';
@@ -81,12 +84,13 @@ interface Answer {
     guides?: { measure: string; low: number; words: string; quote?: string }[];
     next?: (NewItem & { quote?: string; ifMet?: string; ifMissed?: string; promise?: boolean })[];
     callNote?: { text?: string; quote?: string } | null;
+    orderBook?: OrderBookAnswer | null;
     /** Who answered. */
     by?: 'claude' | 'gemini';
 }
 interface NewItem { text: string; due?: string; metric?: string | null; op?: string | null; target?: number | null }
 
-function prompt(call: Call, list: Checkpoint[], figures: string, filings: string, card: string, view: string): string {
+function prompt(call: Call, list: Checkpoint[], figures: string, filings: string, card: string, view: string, orderBook: string): string {
     const line = (c: Checkpoint, i: number) => `${i + 1}. [due ${c.due}${c.status !== 'pending' ? `, already judged ${c.status}${c.outcome ? '' : ` at ${c.actual || 'no figure'}, NOT EXPLAINED`}` : ''}${c.project ? ', project milestone' : ''}] ${c.text}${formatTarget(c) ? ` (target ${formatTarget(c)})` : ''}${(c.revisions || []).map(r => ` {management since, noted ${r.on}: ${r.text}}`).join('')}`;
     const nq = nextQuarter(call.quarter);
     return `You keep a scorecard of expectations for a long-term investor in ${call.company} (India). Its ${call.quarter} results call was held on ${call.callDate || 'a date not given'}. Today is ${today}. Indian financial years end in March: FY27 is April 2026 to March 2027, so Q1 = Apr–Jun, Q2 = Jul–Sep, Q3 = Oct–Dec, Q4 = Jan–Mar; "due Q4 FY27" is the full year FY27 or by March 2027.
@@ -140,7 +144,7 @@ Return JSON with these fields.
 
 "next": one or two expectations for ${nq}, the ones that would most change the investment case, that a reader could mark met or missed when the ${nq} results and call come. Prefer a dated event management committed to for ${nq} (a plant start, an approval, an order, a debt or cash figure, a segment turning profitable), or the weak spot this call exposed. Each must be specific: a named thing with a figure, a level or a date, not "continued growth" or "progress on". Word it as the good outcome, so that "met" is good news for the investor ("Net interest margin holds at 4.1% or better (4.18% in Q2)", never "margin dips further"). It must be something ${nq} itself can settle, not the half-year or full year. Leave out side issues (accounting presentation, currency housekeeping, an investor day). If nothing decisive is left, return an empty list. Do not repeat any line above, and do not write a plain company revenue-growth or company-margin pace item (we work that out ourselves). {"text": at most 25 words, with the present level in brackets where there is one, "metric": null, "op": null, "target": null, "ifMet": what it would mean, at most 12 words, "ifMissed": the same, "promise": true if management itself committed to it, "quote": exact words from the call it rests on, 8–40 words}.
 ${view ? `
-"callNote": what the call added to our view of the results above. {"text": one or two plain sentences, at most 50 words together and no more than three or four figures, with what the figures alone did not show. Lead with full-year guidance if this call raised, kept or cut it (with the figure); then the reason behind the margin or growth, or the order, delay or one-off that matters most. Choose, do not list. Say what any comparison is against (last quarter, last year). Do not repeat or correct the view's figures. Do not mention our card, scorecard or tests. null if the call adds nothing, or if the transcript is plainly of another quarter's call. If the call changes the verdict, say how; otherwise leave the verdict out. No advice and no opinion on the share. "quote": exact words from the call for its main point, 8–40 words}.\n` : ''}
+"callNote": what the call added to our view of the results above. {"text": one or two plain sentences, at most 50 words together and no more than three or four figures, with what the figures alone did not show. Lead with full-year guidance if this call raised, kept or cut it (with the figure); then the reason behind the margin or growth, or the order, delay or one-off that matters most. Choose, do not list. Say what any comparison is against (last quarter, last year). Do not repeat or correct the view's figures. Do not mention our card, scorecard or tests. null if the call adds nothing, or if the transcript is plainly of another quarter's call. If the call changes the verdict, say how; otherwise leave the verdict out. No advice and no opinion on the share. "quote": exact words from the call for its main point, 8–40 words}.\n` : ''}${orderBook}
 metric, only when the target is a whole-company figure from the filed results: "revenueYoY", "ebitdaMargin", "patYoY" (quarter, %), "revenue", "ebitda", "pat", "orderBook" (₹ crore), "fyRevenueGrowth", "fyEbitdaMargin" (full year, %). op is ">=" or "<=". Otherwise null.
 
 Plain English, short, ₹ and cr, no jargon. JSON only.`;
@@ -374,6 +378,8 @@ async function main() {
     const store = JSON.parse(fs.readFileSync(FILE, 'utf8')) as { updated: string; checkpoints: Checkpoint[] };
     const done: Record<string, string> = fs.existsSync(DONE) ? JSON.parse(fs.readFileSync(DONE, 'utf8')) : {};
     const results = read<ResultsStore>('lib/results/results.json').results;
+    const books = readOrderBooks(), charted = orderBookCompanies(books);
+    const heard: NonNullable<typeof books.heard> = {};
     const notes = new Map<string, NonNullable<QuarterResult['call']>>();
     const filings = read<{ filings: { company: string; date: string; headline: string; summary: string }[] }>('lib/filings/filings.json').filings;
 
@@ -429,7 +435,8 @@ async function main() {
         const list = store.checkpoints.filter(x => key(x.company) === key(c.company));
         const entry = resultOf(results, c);
         const view = entry?.take ? `Verdict: ${entry.take.verdict}. ${entry.take.text}${entry.oneOff ? ` Caution: ${entry.oneOff}` : ''}` : '';
-        const a = await ask(prompt(call, list, figures, fl, card, view));
+        const ob = charted.get(key(c.company));
+        const a = await ask(prompt(call, list, figures, fl, card, view, ob ? orderBookQuestion(books, ob.name, ob.shown) : ''));
         const raw = JSON.parse(JSON.stringify(a));
         const second = await secondRead(call, list, a, figures, fl);
         // A finding whose quote is not in the call is as doubtful as one the readers disagree on.
@@ -450,6 +457,11 @@ async function main() {
             if (!quoted(a.callNote?.quote, words)) logs.push(`UNPROVEN call note: ${note} | ${a.callNote?.quote}`);
             else if (!entry.call || (a.by === 'claude' && entry.call.by !== 'claude')) { notes.set(`${entry.company}|${entry.quarter}`, { text: note, on: today, by: a.by }); logs.push(`CALL NOTE ${note}`); }
         }
+        if (ob) {
+            const callWords = sourceOf(call.text), cr = provenOrderBook(a.orderBook, q => quoted(q, callWords));
+            heard[ob.name] = { quarter: c.quarter, cr, by: a.by || 'gemini' };
+            logs.push(`ORDER BOOK ${cr ?? 'no clear total'} (shown ${Math.round(ob.shown)})${a.orderBook?.total && !cr ? ` UNPROVEN: ${JSON.stringify(a.orderBook)}` : ''}`);
+        }
         done[c.company] = c.quarter;
     };
     const queue = [...todo];
@@ -459,6 +471,11 @@ async function main() {
         store.updated = today;
         fs.writeFileSync(FILE, JSON.stringify(store, null, 1) + '\n');
         fs.writeFileSync(DONE, JSON.stringify(Object.fromEntries(Object.entries(done).sort()), null, 1) + '\n');
+        if (Object.keys(heard).length) {
+            const b = readOrderBooks();
+            b.heard = { ...b.heard, ...heard };
+            writeOrderBooks(b);
+        }
         if (notes.size) {
             const rs = read<ResultsStore>('lib/results/results.json');
             for (const r of rs.results) { const c = notes.get(`${r.company}|${r.quarter}`); if (c) r.call = c; }

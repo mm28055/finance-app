@@ -44,8 +44,8 @@ jobs:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           DIRECT_URL: ${{ secrets.DIRECT_URL }}
 
-      # "Order book ÷ yearly sales": the newest order book each call summary saved; a sharp move is
-      # checked against the call first (Gemini Helium). Never fails the job.
+      # "Order book ÷ yearly sales": the newest order book each call summary saved; a sharp move
+      # must match what the night job's reading of the call found. No AI here. Never fails the job.
       - name: Update order books from the calls
         if: ${{ !cancelled() }}
         continue-on-error: true
@@ -54,8 +54,6 @@ jobs:
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           DIRECT_URL: ${{ secrets.DIRECT_URL }}
-          GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
-          GOOGLE_AI_KEYS: ${{ secrets.GOOGLE_AI_KEYS }}
 
       # Hover notes for each company's newest squares, from that quarter's call brief (Gemini Helium).
       - name: Write hover notes for new quarters

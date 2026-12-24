@@ -43,7 +43,7 @@ export interface OrderBook {
     /** A newer call that was read and gave no usable figure. */
     checked?: string;
 }
-export interface OrderBooks { updated: string; companies: Record<string, OrderBook>; /** Calls read for companies with no saved order book yet. */ checked?: Record<string, string> }
+export interface OrderBooks { updated: string; companies: Record<string, OrderBook>; /** Calls read for companies with no saved order book yet. */ checked?: Record<string, string>; /** What the night's reading of the latest call found (null: no clear total), used at midday. */ heard?: Record<string, { quarter: string; cr: number | null; by: string }> }
 
 /** Sales over the last four quarters (two halves), to set an order book against. */
 export function orderSales(f: LiveFigures): { cr: number; label: string } | null {
