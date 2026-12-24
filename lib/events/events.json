@@ -1368,7 +1368,7 @@
   },
   {
    "company": "Steelcast",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "kind": "call",
    "date": "2026-11-13",
    "time": "5:00 pm",
@@ -1377,7 +1377,7 @@
   },
   {
    "company": "Steelcast",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "kind": "results",
    "date": "2026-11-13",
    "quarter": "Q2 FY27",
@@ -1577,7 +1577,7 @@
   },
   {
    "company": "Behari Lal Engineering",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "kind": "results",
    "date": "2026-11-14",
    "quarter": "Q2 FY27",
@@ -2227,7 +2227,7 @@
   },
   {
    "company": "Behari Lal Engineering",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "kind": "call",
    "date": "2026-11-17",
    "time": "4:30 pm",

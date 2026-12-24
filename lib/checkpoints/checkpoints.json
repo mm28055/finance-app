@@ -14770,7 +14770,7 @@
   {
    "id": "steelcast-q2fy27-1",
    "company": "Steelcast",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "Q2 tonnes well above 4,500 (Q1 grew only 11.6%)",
    "due": "Q2 FY27",
    "ifMet": "Supports the case",
@@ -14785,7 +14785,7 @@
   {
    "id": "steelcast-q2fy27-2",
    "company": "Steelcast",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "Operating margin (excluding other income) rising above Q1's flat 25.6%, moving toward 28%",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -14801,7 +14801,7 @@
   {
    "id": "steelcast-q4fy27-1",
    "company": "Steelcast",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "FY27 volume growth of 25–30% (raised guidance)",
    "due": "Q4 FY27",
    "ifMissed": "My ~20% earnings growth estimate needs the new guide broadly met",
@@ -14819,7 +14819,7 @@
   {
    "id": "steelcast-q4fy27-2",
    "company": "Steelcast",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "FY27 operating margin toward management's 28.5–29% aim",
    "metric": "fyEbitdaMargin",
    "op": ">=",
@@ -14958,7 +14958,7 @@
   {
    "id": "aia-engineering-q2fy27-1",
    "company": "AIA Engineering",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "A volume guide given on the Q2 call",
    "due": "Q2 FY27",
    "ifMet": "Would change my view for the better",
@@ -14974,7 +14974,7 @@
   {
    "id": "aia-engineering-q2fy27-2",
    "company": "AIA Engineering",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "Second big mine trial completed and converted",
    "due": "Q2 FY27",
    "ifMet": "Would change my view for the better",
@@ -14989,7 +14989,7 @@
   {
    "id": "aia-engineering-q2fy27-3",
    "company": "AIA Engineering",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "Quarterly volume breaking above the 60,000–65,000-tonne range",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -15003,7 +15003,7 @@
   {
    "id": "aia-engineering-q2fy27-4",
    "company": "AIA Engineering",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "Final FY27 capex figure given and a plan for the ₹4,500cr cash pile",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -15128,7 +15128,7 @@
   {
    "id": "synergy-green-q2fy27-1",
    "company": "Synergy Green",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "Q2 sales above ₹120cr (Q1: ₹75cr)",
    "metric": "revenue",
    "op": ">=",
@@ -15144,7 +15144,7 @@
   {
    "id": "synergy-green-q2fy27-2",
    "company": "Synergy Green",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "Operating margin back above 13% in Q2 (Q1: about 6%)",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -15160,7 +15160,7 @@
   {
    "id": "synergy-green-q4fy27-1",
    "company": "Synergy Green",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "FY27 revenue of ₹500cr, up 33% (guidance kept)",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -15180,7 +15180,7 @@
   {
    "id": "synergy-green-q2fy27-3",
    "company": "Synergy Green",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "Net debt stops rising (about ₹234cr now) and the next plant's funding is set out",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -37866,7 +37866,7 @@
   {
    "id": "steelcast-new-foundry-m1",
    "company": "Steelcast",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "New foundry commissioned (internal target 31 March 2028)",
    "due": "Q4 FY28",
    "createdOn": "2026-09-29",
@@ -37884,7 +37884,7 @@
   {
    "id": "steelcast-renewables-m1",
    "company": "Steelcast",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "Both power plants commissioned (by 31 Dec 2026)",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -38048,7 +38048,7 @@
   {
    "id": "synergy-green-45kt-foundry-m1",
    "company": "Synergy Green",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "Foundry averages 80% use for FY27",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -38066,7 +38066,7 @@
   {
    "id": "synergy-green-100kt-land-m1",
    "company": "Synergy Green",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "Land for the new plant acquired",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -47611,7 +47611,7 @@
   {
    "id": "blel-q2fy27-1",
    "company": "Behari Lal Engineering",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "High-value products (rolls, castings and special alloy grades) at 60% or more of revenue in Q2 FY27, with profit per tonne near Q1’s ₹13,500 — the two numbers management asked to be judged on (8 September); it guided no new melting capacity this year, so growth comes from mix.",
    "due": "Q2 FY27",
    "ifMet": "The mix shift keeps lifting profit faster than revenue",
@@ -47628,7 +47628,7 @@
   {
    "id": "blel-q4fy27-1",
    "company": "Behari Lal Engineering",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "About ₹80cr of capex in FY27 (₹5cr spent in Q1) on IPO-funded machining, solar and the new Unit 3 foundry, with the cash cycle held at 90–100 days on the company’s measure (Screener’s FY26 figure, 175 days, is much higher).",
    "due": "Q4 FY27",
    "ifMet": "Expansion stays funded from IPO money and profits without new debt",
@@ -47640,7 +47640,7 @@
   {
    "id": "blel-q1fy28-1",
    "company": "Behari Lal Engineering",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "Unit 3 (centrifugal casting for ICDP and high-speed-steel rolls, which India mostly imports) starts production in Q1 FY28, as said on 8 September; capex not yet disclosed.",
    "due": "Q1 FY28",
    "ifMet": "The next leg of growth arrives on time",
@@ -52616,7 +52616,7 @@
   {
    "id": "behari-lal-engineering-unit3-m1",
    "company": "Behari Lal Engineering",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "Unit 3 starts production (first quarter of FY28, as said on 8 September 2026)",
    "due": "Q1 FY28",
    "createdOn": "2026-11-07",
@@ -52627,7 +52627,7 @@
   {
    "id": "behari-lal-engineering-ipo-upgrades-m1",
    "company": "Behari Lal Engineering",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "About ₹75cr more capex spent over Q2–Q4 FY27 on the IPO upgrades, Unit 3 and solar (₹80cr for the year, ₹5cr in Q1)",
    "due": "Q4 FY27",
    "createdOn": "2026-11-07",
@@ -55382,7 +55382,7 @@
   {
    "id": "steelcast-q4fy27-3",
    "company": "Steelcast",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "FY27 operating margin of 26–27% (excluding other income), as management now guides",
    "metric": "fyEbitdaMargin",
    "op": ">=",
@@ -57474,7 +57474,7 @@
   {
    "id": "aia-engineering-q3fy27-1",
    "company": "AIA Engineering",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "Export freight cost falls back to 7–8% of sales (around 10% in Q2 FY27)",
    "due": "Q3 FY27",
    "ifMet": "Relieves pressure on operating margins",
@@ -57488,7 +57488,7 @@
   {
    "id": "aia-engineering-q3fy27-2",
    "company": "AIA Engineering",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "Decision on reactivating overseas capacity expansions in Ghana and China",
    "due": "Q3 FY27",
    "ifMet": "Resumes long-term geographic expansion plans",
@@ -59655,7 +59655,7 @@
   {
    "id": "behari-lal-engineering-q3fy27-1",
    "company": "Behari Lal Engineering",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "Inventory levels begin normalising after the ₹23.6cr first-half buildup as confirmed orders are executed",
    "due": "Q3 FY27",
    "ifMet": "working capital unwinds into operating cash flow",
@@ -70850,7 +70850,7 @@
   {
    "id": "steelcast-q3fy27-1",
    "company": "Steelcast",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "Q3 revenue of at least ₹135cr (+39% on last year). The second half must bring ₹287cr, up 37%, to reach the FY27 guide of approximately 30% revenue growth; the first half grew 23%",
    "metric": "revenue",
    "op": ">=",
@@ -70870,7 +70870,7 @@
   {
    "id": "steelcast-q3fy27-2",
    "company": "Steelcast",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "Decision taken on land and investment in additional 6 MW solar capacity for the existing facility",
    "due": "Q3 FY27",
    "ifMet": "Secures path to 80% captive power and operating savings",
@@ -71476,7 +71476,7 @@
   {
    "id": "synergy-green-q3fy27-1",
    "company": "Synergy Green",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "Q3 revenue of at least ₹135cr (+47% on last year). The second half must bring ₹309cr, up 47%, to reach the FY27 guide of ₹500cr of revenue; the first half grew 23%",
    "metric": "revenue",
    "op": ">=",
@@ -71496,7 +71496,7 @@
   {
    "id": "synergy-green-q3fy27-2",
    "company": "Synergy Green",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "text": "Weighted average customer price increase of at least 5% realized in Q3 FY27",
    "due": "Q3 FY27",
    "ifMissed": "Input costs continue to depress margins",

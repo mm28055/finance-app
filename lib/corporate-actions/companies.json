@@ -912,7 +912,7 @@
   },
   {
    "name": "AIA Engineering",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "ticker": "AIA Engineering",
    "isin": "INE212H01026",
    "price": 3130.8,
@@ -921,7 +921,7 @@
   },
   {
    "name": "Behari Lal Engineering",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "ticker": "BLEL",
    "isin": "INE1EEM01017",
    "price": 377.6,
@@ -930,7 +930,7 @@
   },
   {
    "name": "Steelcast",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "ticker": "Steelcast",
    "isin": "INE124E01038",
    "price": 360.5,
@@ -939,7 +939,7 @@
   },
   {
    "name": "Synergy Green",
-   "sector": "Castings & Wear Parts",
+   "sector": "Industrials",
    "ticker": "SGIL",
    "isin": "INE00QT01015",
    "price": 517.95,

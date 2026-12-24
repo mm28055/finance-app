@@ -32,10 +32,12 @@ export const industrialsComponents: SectorOverview = {
             'Omnitech Engineering': 22,
             'Tempsens Instruments': 18,
             'Patil Automation': 18,
+            'Steelcast': 20,
+            'Synergy Green': null,
         },
     },
     standfirst:
-        "Six companies that make parts, assemblies and systems to their customers' designs, so their revenue follows the customers' volumes and new programmes rather than a price list. This is one of three groups on the Industrials page. Five are qualified suppliers to equipment makers, several of them global: **Pitti Engineering** (the laminated steel core of motors and generators), **Gala Precision** (springs and fasteners for wind turbines and machinery), **KRN Heat Exchanger** (cooling coils, now for North American data centres), **Omnitech Engineering** (precision-machined parts for US oilfield and automation makers) and **Tempsens Instruments** (temperature sensors, cables and heaters for process plants). One sells one-off projects: **Patil Automation** (robotic production lines). The research behind it is the Q1 FY27 calls and presentations, the FY26 annual reports and the rating reports read for the former Industrial Manufacturing and Industrial Products notes. The headline: **the best businesses here are designed into a customer's machine and pass metal costs on; the weakest have their price set by one buyer, a tender or the price of imported steel. Seven of the ten had negative free cash flow over their filed history, so cash, not growth, is the test.** Subros (car air-conditioning) moved to Auto Related, Vilas Transcore (transformer cores) to Electrical Transformers and Airfloa Rail (coach interiors) to Industrial - Railway on 22 December 2026, and Everest Kanto Cylinder was taken off the dashboard the same day.",
+        "Eight companies that make parts, assemblies and systems to their customers' designs, so their revenue follows the customers' volumes and new programmes rather than a price list. This is one of three groups on the Industrials page. Five are qualified suppliers to equipment makers, several of them global: **Pitti Engineering** (the laminated steel core of motors and generators), **Gala Precision** (springs and fasteners for wind turbines and machinery), **KRN Heat Exchanger** (cooling coils, now for North American data centres), **Omnitech Engineering** (precision-machined parts for US oilfield and automation makers) and **Tempsens Instruments** (temperature sensors, cables and heaters for process plants). One sells one-off projects: **Patil Automation** (robotic production lines). The research behind it is the Q1 FY27 calls and presentations, the FY26 annual reports and the rating reports read for the former Industrial Manufacturing and Industrial Products notes. The headline: **the best businesses here are designed into a customer's machine and pass metal costs on; the weakest have their price set by one buyer, a tender or the price of imported steel. Seven of the ten had negative free cash flow over their filed history, so cash, not growth, is the test.** Subros (car air-conditioning) moved to Auto Related, Vilas Transcore (transformer cores) to Electrical Transformers and Airfloa Rail (coach interiors) to Industrial - Railway on 22 December 2026, and Everest Kanto Cylinder was taken off the dashboard the same day.",
     lastUpdated: '2026-09-29',
     asOfQuarter: 'Q1 FY27',
 
@@ -55,6 +57,12 @@ export const industrialsComponents: SectorOverview = {
                 'Omnitech Engineering': [26, 35, 38, 34, 31],
                 'Tempsens Instruments': [24, null, null, 22, 20],
                 'Patil Automation': [null, 14, null, 11, null],
+                'Steelcast': [25, 28, 29, 26, 26],
+                'Synergy Green': [13, 12, 9, 8, 7],
+            },
+            cellNotes: {
+                'Steelcast': 'The company reports 28.2% for Q1 FY27 on its own definition; Screener’s figure excludes other income.',
+                'Synergy Green': 'The company’s 7.0% for Q1 FY27 and 13.1% for FY26 include other income; Screener shows 6% and 11%.',
             },
         },
         {
@@ -71,6 +79,8 @@ export const industrialsComponents: SectorOverview = {
                 'Omnitech Engineering': [null, null, 81, 39, 62],
                 'Tempsens Instruments': [null, null, null, null, 34],
                 'Patil Automation': [null, 22, null, 32, null],
+                'Steelcast': [39, 43, -5, -7, 17],
+                'Synergy Green': [6, -19, -5, 23, -11],
             },
             cellNotes: {
                 'KRN Heat Exchan': 'Q1 FY27: data-centre revenue went from ₹20cr to ₹65cr in a quarter.',
@@ -92,6 +102,8 @@ export const industrialsComponents: SectorOverview = {
                 'Omnitech Engineering': [null, null, 18, 19, 18],
                 'Tempsens Instruments': [36, 29, 26, 23, 18],
                 'Patil Automation': [29, 17, 25, 24, 20],
+                'Steelcast': [25, 42, 40, 33, 32],
+                'Synergy Green': [13, 12, 24, 21, 9],
             },
         },
         {
@@ -110,6 +122,8 @@ export const industrialsComponents: SectorOverview = {
                 'Omnitech Engineering': [null, 388, 627, 786, 761],
                 'Tempsens Instruments': [153, 158, 151, 193, 210],
                 'Patil Automation': [12, 33, 135, 155, 204],
+                'Steelcast': [230, 78, 111, 153, 158],
+                'Synergy Green': [29, 61, 45, 41, 43],
             },
         },
         {
@@ -127,6 +141,8 @@ export const industrialsComponents: SectorOverview = {
                 'Omnitech Engineering': [null, 62, 32, -58, -1, -3],
                 'Tempsens Instruments': [33, 50, 67, 59, 42, 51],
                 'Patil Automation': [-12, 0, 54, 7, -20, 5],
+                'Steelcast': [0, 94, 70, 73, 75, 68],
+                'Synergy Green': [117, 100, 97, -31, 49, 53],
             },
         },
         {
@@ -145,6 +161,8 @@ export const industrialsComponents: SectorOverview = {
                 'Omnitech Engineering': [null, -4.0, -68.5, -42.0, -25.2, -33.3],
                 'Tempsens Instruments': [0.1, 0.0, 3.7, 6.1, 6.3, 4.0],
                 'Patil Automation': [-2.5, -2.4, 1.4, 0.5, -32.8, -9.2],
+                'Steelcast': [-10.9, 12.6, 15.6, 15.0, 12.5, 10.1],
+                'Synergy Green': [0.7, 5.5, 5.8, -28.5, -32.8, -11.4],
             },
         },
         {
@@ -164,6 +182,8 @@ export const industrialsComponents: SectorOverview = {
                 'Omnitech Engineering': [null, 1.6, 4.0, 3.0, 1.6],
                 'Tempsens Instruments': [0.5, 0.5, 0.3, 0.0, 0.4],
                 'Patil Automation': [1.1, 1.7, 0.4, 0.2, 0.3],
+                'Steelcast': [1.0, 0.1, -0.3, -0.4, -0.8],
+                'Synergy Green': [3.3, 3.0, 1.8, 1.9, 6.1],
             },
         },
         {
@@ -182,6 +202,8 @@ export const industrialsComponents: SectorOverview = {
                 'Omnitech Engineering': [null, 26.0, 80.3, 21.9, 24.9, 32.3],
                 'Tempsens Instruments': [7.1, 9.1, 9.7, 8.1, 3.1, 7.0],
                 'Patil Automation': [1.4, 2.4, 4.7, 0.3, 30.1, 9.7],
+                'Steelcast': [10.9, 9.9, 4.4, 5.1, 7.8, 7.6],
+                'Synergy Green': [9.2, 3.4, 5.8, 24.0, 38.0, 17.3],
             },
         },
         {
@@ -200,6 +222,8 @@ export const industrialsComponents: SectorOverview = {
                 'Omnitech Engineering': [null, 2.6, 0.8, 1.4, 1.5],
                 'Tempsens Instruments': [3.0, 3.0, 2.8, 1.3, 1.5],
                 'Patil Automation': [6.7, 5.6, 7.2, 9.1, 2.7],
+                'Steelcast': [2.8, 3.4, 3.0, 2.6, 2.7],
+                'Synergy Green': [3.7, 4.2, 4.1, 3.6, 1.5],
             },
         },
     ],
@@ -566,6 +590,18 @@ export const industrialsComponents: SectorOverview = {
             what: "Robotic welding, assembly and test lines for car, electric-vehicle, battery-storage and ammunition makers, with two 60%-owned subsidiaries; SME-listed.",
             view: "**A capable integrator whose targets outrun its order book.** FY26 revenue of ₹167cr met its promise and non-automotive work has grown fast. But the order book fell from ₹170cr to ₹118cr while the FY27 target rose to ₹260–270cr, operating cash was negative, rent and pay to the promoter family are large against profit, and it is changing the use of its IPO money; in October it also sold ₹96cr of shares and warrants to outside investors at ₹246, below the market price, which cut the promoters to 63.3%. The price needs about {need:Patil Automation|24}% a year against my ~18%. **13 Dec 2026:** the price now reads {label:Patil Automation|fits}; H1 revenue rose 36% and profit 48% (filing), but the order book and operating cash, the reasons for waiting, were not updated, so it stays wait.",
             watch: 'Order book rebuilt above ₹200cr in H1 FY27; positive operating cash; the details of the IPO-money change.',
+        },
+        {
+            company: 'Steelcast', rank: 7, stance: 'COMPOUNDER', segment: QUAL,
+            what: "Makes steel and alloy-steel castings, mostly machined, for global mining, earthmoving and construction-machine makers from one site in Bhavnagar, Gujarat; about 60% of FY26 sales were exported.",
+            view: "**High returns, guide behind, fit now thin.** Returns of 32–42% for four years, ₹96cr of net cash and a new foundry, now 11,750 tonnes for ₹151cr, paid from its own cash. Q2 FY27 (call of 13 Nov 2026) grew revenue 29% but profit was flat: tonnes were 4,370 (below the 4,500 I wanted; H1 about +20% against 25–30%), the margin without other income fell to 24.5%, and management now talks of 26–27% for FY27 instead of 28.5–29%. Three customer groups take 75–88% of sales, and the chairman's pledge was disclosed inconsistently. The price needs about {need:Steelcast|21}% a year against my ~20%.",
+            watch: 'H2 revenue growth that delivers about 30% for FY27; the margin excluding other income back above 26% in Q4 as September costs are passed on; the new foundry on track for about April 2028; an explanation of the 1.48% pledge.',
+        },
+        {
+            company: 'Synergy Green', rank: 8, stance: 'TURNAROUND', segment: QUAL,
+            what: "Makes heavy iron castings (3–30 tonnes) for wind-turbine makers such as Vestas, Nordex and Siemens Gamesa, and gearbox makers, from Kolhapur, with its own machining.",
+            view: "**Busy plant, loss-making quarter, heavy debt.** Capacity rose by half and July output ran at about 85%, with new Vestas and Nordex parts coming. But Q1 sales fell 11% to ₹75cr with a ₹10cr loss, net debt was about ₹234cr on ₹101cr of equity at June (company), and the ₹500cr FY27 target now needs nearly double Q1's sales each quarter. Its profit is too small to value it on.",
+            watch: 'Q2 sales above ₹120cr with the margin back above 13%; stock falling as castings ship; how the next plant is funded.',
         },
     ],
 

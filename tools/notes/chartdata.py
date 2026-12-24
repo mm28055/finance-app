@@ -182,8 +182,11 @@ CONFIG = {
     },
     'industrial-manufacturing': {
         'Pitti Engineering': ('PITTIENG', None, HR, False),
+        'Steelcast': ('STEELCAS_s', None, SCRAP, True),
+        'Synergy Green': ('SGIL_s', None, PIG, False),
         'Gala Precision Engi.': ('GALAPREC', None, ALLOYSTEEL, False),
         'Tega Industries': ('TEGA', None, HR, False),
+        'AIA Engineering': ('AIAENG', None, FERROCHROME, True),
         'GMM Pfaudler': ('GMMPFAUDLR', None, HR, False),
         'HLE Glascoat': ('HLEGLAS', None, HR, False),
         'Praj Industries': ('PRAJIND', None, ALLOYSTEEL, True),
@@ -322,11 +325,6 @@ CONFIG = {
         'Vasa Denticity': ('DENTALKART_s', None, DENTAL, True),
         'OSEL Devices': ('OSELDEVICE_s', None, PCB, True),
         'Prevest Denpro': ('543363_s', None, DENTAL, True),
-    },
-    'forging': {
-        'AIA Engineering': ('AIAENG', None, FERROCHROME, True),
-        'Steelcast': ('STEELCAS_s', None, SCRAP, True),
-        'Synergy Green': ('SGIL_s', None, PIG, False),
     },
     'platform': {
         'Crizac': ('CRIZAC', None, None, True),

@@ -995,7 +995,164 @@ export const industrialsProductsCharts: Record<string, ProfileCharts> = {
             ],
             "note": "Four years filed."
         }
-    }
+    },
+    "AIA Engineering": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 38
+                },
+                {
+                    "label": "Power and factory costs",
+                    "share": 16
+                },
+                {
+                    "label": "Staff",
+                    "share": 4
+                },
+                {
+                    "label": "Other costs",
+                    "share": 13
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 28
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Ferrochrome price",
+            "periods": [
+                "Q1 FY24",
+                "Q2 FY24",
+                "Q3 FY24",
+                "Q4 FY24",
+                "Q1 FY25",
+                "Q2 FY25",
+                "Q3 FY25",
+                "Q4 FY25",
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q3 FY26",
+                "Q4 FY26",
+                "Q1 FY27"
+            ],
+            "margin": [
+                27.7,
+                29.5,
+                26.6,
+                25.8,
+                28.3,
+                26.4,
+                26.5,
+                26.1,
+                29.5,
+                28.3,
+                27.2,
+                28.7,
+                26.4
+            ],
+            "index": [
+                100,
+                94,
+                93,
+                94,
+                93,
+                92,
+                89,
+                85,
+                90,
+                93,
+                98,
+                100,
+                107
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                726.0,
+                1245.0,
+                1340.0,
+                1154.0,
+                1261.0
+            ],
+            "ocf": [
+                -40.0,
+                868.0,
+                903.0,
+                1162.0,
+                592.0
+            ],
+            "fcf": [
+                -165.0,
+                673.0,
+                692.0,
+                1025.0,
+                488.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "29.2x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "25.9x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹4,516cr net cash",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "61%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "29%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                82,
+                97
+            ],
+            "inventoryDays": [
+                304,
+                270
+            ],
+            "payableDays": [
+                49,
+                47
+            ],
+            "cycleDays": [
+                337,
+                320
+            ],
+            "absorbed5y": -1199,
+            "receivables5y": -500,
+            "inventory5y": -501,
+            "payables5y": 55
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
@@ -1037,5 +1194,11 @@ export const industrialsProductsValuationInputs: Record<string, ValuationInput> 
         "mcapAtWriting": 6003,
         "peAtWriting": 44.7,
         "lossMaking": false
-    }
+    },
+    "AIA Engineering": {
+        "netDebt": -4516,
+        "ttmEbitda": 1258.0,
+        "mcapAtWriting": 37058.0,
+        "peAtWriting": 29.2
+    },
 };

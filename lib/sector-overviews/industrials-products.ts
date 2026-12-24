@@ -34,10 +34,11 @@ export const industrialsProducts: SectorOverview = {
             'Tega Industries': null,
             'Aditya Infotech': 25,
             'HPL Electric': 12,
+            'AIA Engineering': 10,
         },
     },
     standfirst:
-        "Six companies that sell something customers buy again and again: welding consumables (**Ador Welding**), hard-facing wear protection and the heavy equipment that uses it (**Diffusion Engineers**), abrasives and engineered ceramics (**Carborundum Universal**), mill liners and grinding balls for copper and gold mines (**Tega Industries**), CP PLUS CCTV cameras (**Aditya Infotech**) and smart meters and electrical goods (**HPL Electric**). This is one of three groups on the Industrials page, which brings together the former Industrial Manufacturing and Industrial Products sectors. What these eight share is repeat demand; what separates them is who sets the price. The research behind it is the last two earnings calls (HBL holds none), the Q1 FY27 presentations, the FY26 annual reports and rating reports, all carried over from those two notes. This year's oil, copper and wage spike was the test: Ador raised its prices, Tega's contracts and Aditya Infotech's price rises passed costs on, while Carborundum's abrasives and HPL's meters paid much of the rise themselves. **Two of the eight, HBL and Borosil, earn margins set by one programme or one import duty, so this note judges each company on what its profit actually rests on, not on the latest quarter.** Borosil Renewables (solar glass) moved to Solar on 22 December 2026. HBL Engineering, now about half Kavach train-safety systems, moved to Industrial - Railway on 22 December 2026, beside Concord Control.",
+        "Seven companies that sell something customers buy again and again: welding consumables (**Ador Welding**), hard-facing wear protection and the heavy equipment that uses it (**Diffusion Engineers**), abrasives and engineered ceramics (**Carborundum Universal**), mill liners and grinding balls for copper and gold mines (**Tega Industries**), CP PLUS CCTV cameras (**Aditya Infotech**) and smart meters and electrical goods (**HPL Electric**). This is one of three groups on the Industrials page, which brings together the former Industrial Manufacturing and Industrial Products sectors. What these eight share is repeat demand; what separates them is who sets the price. The research behind it is the last two earnings calls (HBL holds none), the Q1 FY27 presentations, the FY26 annual reports and rating reports, all carried over from those two notes. This year's oil, copper and wage spike was the test: Ador raised its prices, Tega's contracts and Aditya Infotech's price rises passed costs on, while Carborundum's abrasives and HPL's meters paid much of the rise themselves. **Two of the eight, HBL and Borosil, earn margins set by one programme or one import duty, so this note judges each company on what its profit actually rests on, not on the latest quarter.** Borosil Renewables (solar glass) moved to Solar on 22 December 2026. HBL Engineering, now about half Kavach train-safety systems, moved to Industrial - Railway on 22 December 2026, beside Concord Control.",
     lastUpdated: '2026-09-29',
     asOfQuarter: 'Q1 FY27',
 
@@ -57,10 +58,12 @@ export const industrialsProducts: SectorOverview = {
                 'Tega Industries': [16, 17, 11, 11, 3],
                 'Aditya Infotech': [8, 12, 12, 18, 15],
                 'HPL Electric': [15, 15, 15, 17, 12],
+                'AIA Engineering': [29, 28, 27, 29, 26],
             },
             cellNotes: {
                 'Ador Welding': 'Q1 FY26 included the last losses of its exited projects business.',
                 'Tega Industries': 'Q1 FY27 includes the first quarter of the Molycop acquisition and its deal costs.',
+                'AIA Engineering': 'The company’s own “EBITDA” margin of 36–40% includes treasury and currency income (₹110cr in Q1 FY27); the filed operating margin shown here is 26–29%.',
             },
         },
         {
@@ -78,6 +81,7 @@ export const industrialsProducts: SectorOverview = {
                 'Tega Industries': [5, 15, -1, -2, 384],
                 'Aditya Infotech': [16, 38, 37, 46, 89],
                 'HPL Electric': [-3, 3, 21, 5, 34],
+                'AIA Engineering': [2, 0, 0, 9, 12],
             },
         },
         {
@@ -96,6 +100,10 @@ export const industrialsProducts: SectorOverview = {
                 'Tega Industries': [19, 21, 19, 18, 8],
                 'Aditya Infotech': [35, 28, 28, 19, 29],
                 'HPL Electric': [6, 9, 11, 14, 13],
+                'AIA Engineering': [17, 25, 23, 19, 21],
+            },
+            cellNotes: {
+                'AIA Engineering': 'Held down by about ₹4,500cr of cash and investments.',
             },
         },
         {
@@ -114,6 +122,7 @@ export const industrialsProducts: SectorOverview = {
                 'Tega Industries': [247, 244, 215, 212, 153],
                 'Aditya Infotech': [19, 22, 82, 51, 61],
                 'HPL Electric': [337, 285, 276, 241, 221],
+                'AIA Engineering': [337, 233, 247, 243, 320],
             },
         },
         {
@@ -131,6 +140,7 @@ export const industrialsProducts: SectorOverview = {
                 'Tega Industries': [8, 66, 79, 57, 150, 74],
                 'Aditya Infotech': [33, 35, -81, 11, 2, -3],
                 'HPL Electric': [81, 66, 52, 54, 80, 66],
+                'AIA Engineering': [-6, 70, 67, 101, 47, 61],
             },
             cellNotes: {
                 'Aditya Infotech': 'FY26: operating cash of ₹13cr on ₹566cr of operating profit, because it pays chip suppliers in advance.',
@@ -152,6 +162,7 @@ export const industrialsProducts: SectorOverview = {
                 'Tega Industries': [-2.8, null, null, null, null, null],
                 'Aditya Infotech': [2.2, 2.1, -7.2, 0.0, -2.9, -1.7],
                 'HPL Electric': [6.4, 4.8, 4.0, 3.5, 2.4, 3.9],
+                'AIA Engineering': [-4.6, 13.7, 14.3, 23.9, 11.0, 12.3],
             },
         },
         {
@@ -171,6 +182,7 @@ export const industrialsProducts: SectorOverview = {
                 'Tega Industries': [1.1, 1.2, 0.7, 0.6, -7.4],
                 'Aditya Infotech': [-0.1, 0.3, 1.6, 1.3, 0.1],
                 'HPL Electric': [4.1, 3.4, 2.9, 2.3, 2.4],
+                'AIA Engineering': [-2.1, -2.1, -2.3, -3.4, -3.6],
             },
             cellNotes: {
                 'Tega Industries': 'FY26 is before the Molycop acquisition, which added about ₹11,200cr of group debt.',
@@ -192,6 +204,7 @@ export const industrialsProducts: SectorOverview = {
                 'Tega Industries': [4.3, null, null, null, null, null],
                 'Aditya Infotech': [0.4, 0.3, 0.7, 0.8, 3.2, 1.4],
                 'HPL Electric': [3.6, 3.5, 2.9, 4.6, 10.1, 5.3],
+                'AIA Engineering': [3.5, 4.0, 4.3, 3.2, 2.4, 3.5],
             },
         },
         {
@@ -210,6 +223,7 @@ export const industrialsProducts: SectorOverview = {
                 'Tega Industries': [3.2, 2.2, 2.5, 2.6, 2.6],
                 'Aditya Infotech': [29.9, 35.2, 39.7, 4.2, 5.2],
                 'HPL Electric': [2.3, 2.8, 3.2, 3.4, 2.9],
+                'AIA Engineering': [4.5, 4.9, 4.4, 3.6, 3.6],
             },
         },
     ],
@@ -560,6 +574,12 @@ export const industrialsProducts: SectorOverview = {
             what: "Electricity meters (mainly smart meters for installers serving state utilities), plus wires and cables, switchgear and lighting sold through dealers.",
             view: "**Two businesses pulling apart, cheap for a reason.** Consumer products grew 55% in Q1 and cables 79%, but meter prices fall with each repeat order, the gross margin dropped from 38% to 30%, interest and depreciation eat over half of operating profit, and the ₹3,200cr book has been flat for a year. The price needs about {need:HPL Electric|13}% a year against my ~12%, which fits, but I would not pay for weak pricing power.",
             watch: 'Margin back to 15% by Q3; new meter orders at higher prices; debt starting to fall.',
+        },
+        {
+            company: 'AIA Engineering', rank: 7, stance: 'PRICED', segment: CONSUME,
+            what: "The world's second-largest maker of grinding media, making high-chrome balls and mill liners that wear away inside the mills of mines and cement plants; about 64% of FY26 sales were exported.",
+            view: "**A superb niche, stalled.** Filed margins of 26–29%, about 20% of the world market and ₹4,516cr of net cash. But FY26 volume of 258,002 tonnes was flat for a third year, a second big mine trial slipped, FY27 capex jumped to ₹350–400cr for an office and land, and about 30% of pre-tax profit is other income. The price needs about {need:AIA Engineering|18}% a year against my ~10%.",
+            watch: 'A volume guide on the Q2 call; the second mine trial result; what it does with ₹4,500cr of cash.',
         },
     ],
 
