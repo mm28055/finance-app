@@ -1,8 +1,12 @@
-// Which material filings can move a company's share price. Judged by Gemini Helium in batches,
+// Which material filings can move a company's share price. Judged by Claude (Opus, on the owner's
+// plan) in one short question for the night's new filings, side by side; Gemini Helium is the backup (24 Dec 2026),
 // with the company's 12-month sales and market value so "large" is relative to its size.
 // Used by the nightly filings job (new filings) and once to mark the existing digest.
 import { geminiScreen } from '../gemini';
+import { claudeFirst } from '../claude-cli';
 import type { MaterialFiling } from './types';
+
+const marker = claudeFirst(geminiScreen);
 
 export interface SizeInfo { sales?: number | null; mcap?: number | null }
 
@@ -39,7 +43,7 @@ Classify each filing below. Reply with JSON only: [{"i": <number>, "impact": "hi
 
 ${lines}`;
         try {
-            const res = await geminiScreen.generateContent(prompt);
+            const res = await marker.generateContent(prompt);
             const raw = res.response.text();
             const arr = JSON.parse(raw.slice(raw.indexOf('['), raw.lastIndexOf(']') + 1)) as { i: number; impact: string; why?: string }[];
             for (const r of arr) {
