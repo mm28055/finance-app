@@ -1,9 +1,9 @@
 "use client";
 import React from 'react';
-import { ExternalLink, Search } from 'lucide-react';
+import { ChevronDown, ExternalLink, Search } from 'lucide-react';
 import type { CompanyEvent } from '@/lib/events/types';
 import type { QuarterResult } from '@/lib/results/types';
-import { ResultCard } from './ResultCard';
+import { ResultCard, VERDICT } from './ResultCard';
 import { displayCase } from '@/lib/display-name';
 
 type Row = CompanyEvent & { inPortfolio?: boolean; /** The quarter's figures and view, once the results are out. */ result?: QuarterResult };
@@ -16,7 +16,8 @@ const KIND = {
 const dayLabel = (iso: string) => new Date(iso + 'T00:00:00').toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'short' });
 
 // Result dates and earnings-call dates for every company, day by day. Upcoming by default;
-// "Recent" shows the last few weeks.
+// "Recent" shows the last few weeks, A to Z within a day. A result that is out is one line with its
+// verdict; clicking the verdict opens the full card (the Results tab shows them all).
 export function EventsCalendar({ events, today, initialQuery = '', onCompany }: {
     events: Row[]; today: string;
     /** Start filtered to one company (the panel opened from that company's marker). */
@@ -29,6 +30,10 @@ export function EventsCalendar({ events, today, initialQuery = '', onCompany }: 
     const [who, setWho] = React.useState('any');
     const [sector, setSector] = React.useState('any');
     const [q, setQ] = React.useState(initialQuery);
+    const [toggled, setToggled] = React.useState<Set<string>>(new Set());
+    // Opened from one company's marker, its card starts open.
+    const isOpen = (id: string) => toggled.has(id) !== (!!initialQuery && q === initialQuery);
+    const toggle = (id: string) => setToggled(old => { const next = new Set(old); if (!next.delete(id)) next.add(id); return next; });
 
     const sectors = React.useMemo(() => [...new Set(events.map(e => e.sector))].sort(), [events]);
     const shown = events.filter(e =>
@@ -37,7 +42,7 @@ export function EventsCalendar({ events, today, initialQuery = '', onCompany }: 
         (who === 'any' || !!e.inPortfolio) &&
         (sector === 'any' || e.sector === sector) &&
         (!q || e.company.toLowerCase().includes(q.toLowerCase())));
-    const ordered = when === 'upcoming' ? shown : [...shown].reverse();
+    const ordered = when === 'upcoming' ? shown : [...shown].sort((a, b) => b.date.localeCompare(a.date) || displayCase(a.company).localeCompare(displayCase(b.company)));
     const byDay = new Map<string, Row[]>();
     for (const e of ordered) byDay.set(e.date, [...(byDay.get(e.date) || []), e]);
 
@@ -84,12 +89,21 @@ export function EventsCalendar({ events, today, initialQuery = '', onCompany }: 
                                 {e.time && <span className="text-[12px] text-gray-700">{e.time}</span>}
                                 {e.quarter && <span className="text-[11px] text-gray-400">{e.quarter}</span>}
                                 <span className="text-[10px] text-gray-400">{e.sector}</span>
+                                {e.result && (() => {
+                                    const id = `${e.company}-${e.date}`, v = e.result.take ? VERDICT[e.result.take.verdict] : null;
+                                    return (
+                                        <button onClick={() => toggle(id)} aria-expanded={isOpen(id)} title={isOpen(id) ? 'Hide the results' : 'Show the results'}
+                                            className={`inline-flex items-center gap-0.5 px-1.5 rounded border text-[10px] font-semibold ${v?.chip ?? 'bg-white text-gray-600 border-gray-200'}`}>
+                                            {v?.label ?? 'Figures'}<ChevronDown className={`w-3 h-3 transition-transform ${isOpen(id) ? 'rotate-180' : ''}`} />
+                                        </button>
+                                    );
+                                })()}
                                 {e.url && (
                                     <a href={e.url} target="_blank" rel="noopener noreferrer" className="ml-auto inline-flex items-center gap-1 text-[11px] text-[#4A7AAF] hover:underline">
                                         Notice <ExternalLink className="w-3 h-3" />
                                     </a>
                                 )}
-                                {e.result && <ResultCard result={e.result} />}
+                                {e.result && isOpen(`${e.company}-${e.date}`) && <ResultCard result={e.result} />}
                             </div>
                         ))}
                     </div>

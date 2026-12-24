@@ -6,7 +6,7 @@ import type { QuarterResult, ResultRow } from '@/lib/results/types';
 // against last year and the quarter before, how the tracked expectations fared, what the earnings
 // call added once it has been analysed, and Claude's check from the weekly review (folded away).
 
-const VERDICT: Record<string, { label: string; chip: string }> = {
+export const VERDICT: Record<string, { label: string; chip: string }> = {
     ahead: { label: 'Ahead', chip: 'bg-emerald-50 text-emerald-700 border-emerald-200' },
     'in line': { label: 'In line', chip: 'bg-[#EAF2FB] text-[#4A7AAF] border-[#C9DCEF]' },
     behind: { label: 'Behind', chip: 'bg-rose-50 text-rose-600 border-rose-200' },
