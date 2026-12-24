@@ -711,7 +711,18 @@
   "Technocraft Ventures": "Q2 FY27",
   "Garden Reach Shipbuilders": "Q2 FY27",
   "HD Fire Protect": "Q2 FY27",
-  "Great Eastern Shipping": "Q2 FY27"
+  "Great Eastern Shipping": "Q2 FY27",
+  "Galaxy Surfactants": "Q2 FY27",
+  "Hero Motors": "Q2 FY27",
+  "DCW": "Q2 FY27",
+  "LCC Projects": "Q2 FY27",
+  "Affle 3i": "Q2 FY27",
+  "Elevate Campuses": "Q2 FY27",
+  "SS Retail": "Q2 FY27",
+  "SEAMEC": "Q2 FY27",
+  "BLS Polymers": "Q2 FY27",
+  "Orient Cables": "Q2 FY27",
+  "Lumino Industries": "Q2 FY27"
  },
  "pending": {
   "OBSC Perfection": {
@@ -775,10 +786,6 @@
    "since": "2026-12-23"
   },
   "Tanla Platforms": {
-   "quarter": "Q2 FY27",
-   "since": "2026-12-23"
-  },
-  "Affle 3i": {
    "quarter": "Q2 FY27",
    "since": "2026-12-23"
   },
@@ -1713,7 +1720,17 @@
    }
   },
   "Rossari Biotech": {},
-  "Galaxy Surfactants": {},
+  "Galaxy Surfactants": {
+   "opm": {
+    "Q2 FY27": "Richer specialty mix, operating leverage and pass-through contracts kept pricing ahead of high fatty alcohol costs ($2,763/MT), lifting margin from a year earlier."
+   },
+   "growth": {
+    "Q2 FY27": "India volumes rose 16% and AMET 15% year on year, while high fatty alcohol prices and 3–4x freight spikes were passed through to customers."
+   },
+   "opGrowth": {
+    "Q2 FY27": "Strong India and AMET volumes, richer specialty mix, operating leverage and tight petrochemical supply lifted unit profit sharply from a weak year-ago base."
+   }
+  },
   "Privi Speciality Che": {
    "opm": {
     "Q2 FY27": "Raw material costs fell to 52% of sales from 54% in the previous quarter, while operating leverage reduced fixed costs as a proportion of revenue."
@@ -4583,6 +4600,86 @@
   "Great Eastern Shipping": {
    "opGrowth": {
     "Q2 FY27": "Growth moderated from the previous quarter as crude and product tanker spot rates cooled sequentially, with Aframax realisations falling from around $85,000 to $50,000 per day."
+   }
+  },
+  "Hero Motors": {
+   "opm": {
+    "Q2 FY27": "Newly established subsidiaries (EDU, HYM, ESYNC) are still ramping up and weighed on consolidated margins, masking stronger standalone profitability."
+   }
+  },
+  "DCW": {
+   "opm": {
+    "Q2 FY27": "Lagging monthly C-PVC price resets squeezed spreads against rising PVC costs. A ₹7-8 cr US freight spike and a 10-day soda ash flood shutdown also weighed."
+   },
+   "growth": {
+    "Q2 FY27": "Specialty chemicals revenue rose 32% and basic chemicals rose 20%, supported by higher volumes and firmer PVC realisations as import prices climbed."
+   },
+   "opGrowth": {
+    "Q2 FY27": "Sharp C-PVC spread contraction, a ₹7-8 cr ocean freight spike to the US, higher coal prices, and a 10-day flood shutdown at Dhrangadhra hit profits."
+   }
+  },
+  "LCC Projects": {
+   "opm": {
+    "Q2 FY27": "Favourable project mix and bulk buying supported profitability, while 100% WPI- or rate-linked price-escalation clauses protected project costs."
+   }
+  },
+  "Affle 3i": {
+   "opGrowth": {
+    "Q2 FY27": "Average CPCU rates rose to ₹60.6 from ₹58.0 a year earlier, while employee costs grew just 4.9% to ₹66.3cr, lifting profit growth faster than sales."
+   }
+  },
+  "Elevate Campuses": {
+   "opm": {
+    "Q2 FY27": "Seasonal July–August maintenance, pre-listing corporate hiring (+₹5cr), ESOP charges (₹6cr), and ₹2cr of IPO expenses weighed on margins this quarter."
+   },
+   "growth": {
+    "Q2 FY27": "New portfolio additions contributed ₹51cr (96% of incremental revenue); fee escalations and renewals added ₹4cr, with organic same-store growth at 5–6%."
+   },
+   "opGrowth": {
+    "Q2 FY27": "Profit growth lagged revenue growth due to seasonal July–August maintenance, corporate hiring (+₹5cr), ESOP charges (₹6cr), and ₹2cr of IPO costs."
+   }
+  },
+  "SS Retail": {
+   "growth": {
+    "Q2 FY27": "Driven by 38 new stores and 46% same-store sales growth. In the first half, higher average selling prices from OEM hikes and premiumisation drove nearly half of growth."
+   },
+   "opGrowth": {
+    "Q2 FY27": "Gross profit surged 98% year on year on better OEM terms and muted discounting, partly offset by higher consumer-financing charges and partner incentives."
+   }
+  },
+  "SEAMEC": {
+   "opm": {
+    "Q2 FY27": "Monsoon idling across four spot vessels, ₹13cr of Prabha repairs and crew additions dragged margins down sharply from Q1, though charter rates held firm."
+   },
+   "growth": {
+    "Q2 FY27": "Year-round O&M and charter additions on Sevak, Prabha and Agastya, plus Swordfish utilisation, lifted monsoon-quarter sales sharply against a year earlier."
+   },
+   "opGrowth": {
+    "Q2 FY27": "New year-round contracts on Sevak, Prabha and Agastya, plus Swordfish utilisation, lifted a weak monsoon quarter a year earlier, despite ₹13cr of Prabha repairs."
+   }
+  },
+  "BLS Polymers": {
+   "opm": {
+    "Q2 FY27": "Margins normalised after a Q1 spike driven by West Asia crisis price increases, while unaudited Q2 FY26 cost allocations distorted year-on-year comparisons."
+   },
+   "growth": {
+    "Q2 FY27": "Growth came entirely from core compounding as newly commissioned lines lifted utilisation by 25% year on year, while trading revenue declined."
+   },
+   "opGrowth": {
+    "Q2 FY27": "Unaudited Q2 FY26 cost allocations distorted the year-on-year profit comparison; growth also came from higher-margin core compounding as trading revenue declined."
+   }
+  },
+  "Orient Cables": {
+   "opm": {
+    "Q2 FY27": "Gross margin fell from 22.5% to 20.3% on product mix and input costs, but strong operating leverage as sales doubled lifted the margin by 2.3 percentage points year-on-year."
+   }
+  },
+  "Lumino Industries": {
+   "opm": {
+    "Q2 FY27": "Margins dipped from the prior quarter as EPC normalised, though a richer mix of AL-59 and HTLS specialty conductors lifted them over the year-earlier quarter."
+   },
+   "growth": {
+    "Q2 FY27": "Growth accelerated as manufacturing revenue jumped 39% year on year to ₹460cr, while EPC rose 13% to ₹201cr."
    }
   }
  }
