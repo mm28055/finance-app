@@ -39,7 +39,7 @@ const GUIDE: { title: string; items: [string, string][] }[] = [
     {
         title: 'Sunday morning',
         items: [
-            ['Claude’s review', 'Company changes (renames, sector moves, demergers, cards for new companies), why a promoter’s holding fell sharply, and stories we are waiting on.'],
+            ['Claude’s review', 'Company changes (renames, sector moves, demergers, moves from SME to the main board, cards for new companies), why a promoter’s holding fell sharply, and stories we are waiting on.'],
         ],
     },
     {

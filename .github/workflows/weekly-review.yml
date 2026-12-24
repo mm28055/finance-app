@@ -1,7 +1,7 @@
 name: Weekly Note Review
 
 # The Sunday review (ops/WEEKLY_REVIEW.md): one long Claude session on the owner's Claude plan. It ran as a scheduled
-# task on claude.ai until 24 Dec 2026. No database access and no Google key: it needs neither, and it reads the web.
+# task on claude.ai until 24 Dec 2026. The session gets no database access and no Google key: it needs neither, and it reads the web (only the SME check before it uses the database).
 on:
   schedule:
     - cron: '10 21 * * 6'   # 2:40am IST on Sunday; GitHub usually starts it some hours late, so it lands on Sunday morning
@@ -39,6 +39,24 @@ jobs:
 
       - name: Install Claude Code
         run: npm install -g @anthropic-ai/claude-code
+
+      # Which companies moved from an SME board to the main board: from the exchanges' lists, no AI. The site's SME mark is
+      # corrected and each move becomes a follow-up, which the review below handles (24 Dec 2026, the owner asked).
+      - name: Moves from SME to the main board
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          npx tsx scripts/mark-sme.ts --attention
+          if git diff --quiet lib/corporate-actions/needs-attention.json; then exit 0; fi
+          git config user.name "filings-bot"
+          git config user.email "filings-bot@users.noreply.github.com"
+          git add lib/corporate-actions/needs-attention.json
+          git commit -m "Moves from SME to the main board [hold]"
+          git pull --rebase
+          git push
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DIRECT_URL: ${{ secrets.DIRECT_URL }}
 
       - name: Review
         timeout-minutes: 120

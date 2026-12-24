@@ -31,7 +31,7 @@ gives a last day that has now passed but who is still under `people` (remove the
 Order of work (at most 40 follow-ups per run; the rest wait for the next run — say how many are left in the log. After every
 10 handled, run the section-3 checks, commit and push, so a run that stops early loses nothing; end the subject of the
 last commit of every push except the run's final one with ` [hold]`, so the site is rebuilt only once per run):
-1. Renames and sector moves (quick).
+1. Renames, moves to the main board and sector moves (quick).
 2. Shareholding, demergers and new listings.
 3. New companies and sector moves that need a card.
 4. The "Waiting: " entries whose condition is met.
@@ -51,6 +51,9 @@ For each entry, by its `subject`/`why`:
 - **Renamed: <new name>**: in the company's card, refer to it as "<new name> (formerly <old
   name>)" the first time and by the new name after that. Keep the stored name as the key everywhere it is used as a
   key (verdict `company`, profile `company`, valuation inputs, chart keys, live placeholders) — only prose changes.
+- **Moved to the main board**: found just before this run from the exchanges' own lists, and the site's SME mark is already off. Search
+  the company's card, checkpoints and projects for "SME" and for any wait for this move, and correct what is now wrong (keep it short; it is
+  not a reason to change the verdict). Name the company in the log under **Moved from SME to the main board**, and say if it is hidden on the site.
 - **Results calls are the night job's work, not yours (owner, 24 Dec 2026).** It updates the card, capacity, projects,
   pictures and "What we were watching" from each new results call, retries what it missed on later nights, and settles its own
   doubts with a third reading. Skip any open "New results call", "Checkpoint met/missed", "Checkpoints to judge", "Card verdict" or
