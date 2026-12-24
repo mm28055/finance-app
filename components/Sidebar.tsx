@@ -65,7 +65,8 @@ export const Sidebar = ({ isOpen, onClose, isHidden, onToggleHidden }: SidebarPr
 
                 {/* Navigation */}
                 <div className="sidebar-body flex-1 overflow-y-auto py-4 custom-scrollbar">
-                    <GeneralNotesList onNavigate={onClose} />
+                    {/* The notes, names included, show only when signed in */}
+                    {isAdminMode && <GeneralNotesList onNavigate={onClose} />}
                 </div>
 
                 {/* Admin Toggle — clicking when off triggers next-auth sign-in;

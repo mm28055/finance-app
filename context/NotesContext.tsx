@@ -2,6 +2,7 @@
 import React, { createContext, useContext, useState, useCallback, useEffect } from 'react';
 import { GENERAL_NOTE_KEY, defaultNoteTitle } from '@/lib/notes';
 import { sectorLabel } from '@/lib/portfolio';
+import { useAdmin } from '@/context/AdminContext';
 
 export { GENERAL_NOTE_KEY };
 
@@ -31,6 +32,7 @@ interface NotesContextType {
 const NotesContext = createContext<NotesContextType | undefined>(undefined);
 
 export function NotesProvider({ children }: { children: React.ReactNode }) {
+    const { isAdminMode } = useAdmin();
     const [isOpen, setIsOpen] = useState(false);
     const [activeNote, setActiveNote] = useState<ActiveNote | null>(null);
     const [generalNotes, setGeneralNotes] = useState<NoteSummary[]>([]);
@@ -47,7 +49,8 @@ export function NotesProvider({ children }: { children: React.ReactNode }) {
         }
     }, []);
 
-    useEffect(() => { refreshGeneralNotes(); }, [refreshGeneralNotes]);
+    // The sidebar notes are the owner's own: their names load only when signed in.
+    useEffect(() => { if (isAdminMode) refreshGeneralNotes(); }, [isAdminMode, refreshGeneralNotes]);
 
     const openSectorNotes = (sector: string) => {
         setActiveNote({ scope: 'SECTOR', key: sector, title: `${sectorLabel(sector)} Notes` });
