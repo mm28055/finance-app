@@ -34,10 +34,14 @@ import { numbersIn } from './quote-check';
 const NEW_OPENING_FROM = 'Q3 FY27';
 
 /** What the first paragraph must be, for both the revise and the create prompt. */
-const OPENING_RULES = `It is a short introduction to the company for someone who has never heard of it: 2 or 3 plain sentences, 35 to 65 words, and nothing more.
+const OPENING_RULES = `It is an introduction to the company for someone who has never heard of it: 4 or 5 plain sentences, 75 to 110 words, as one paragraph. It tells them:
   - What the company does and who it sells to, in everyday words; explain any product a newcomer would not know.
-  - The one thing that stands out about it, with its number where there is one: for example a share of its customers' purchases, a rank, a licence few others hold, a client that is most of its sales. It must be a fact from the sources below. If nothing truly stands out, leave it out; never dress up something ordinary.
-  Nothing about growth, margins, profits, the quarter, plans, risks or what to watch: the rest of the profile covers those. No view on whether to buy.
+  - Where it is based (city, and state if the city is not well known), and where it makes things or operates if that says something. The city is usually in the letterhead below: take the company's own office, never the address of a stock exchange, a registrar or an investor-relations agency. If no source gives it, leave it out.
+  - Its size: yearly sales with the year, and one physical measure if there is a telling one (plants, branches, beds, stores, tonnes).
+  - Its market position: its rank or share, and who it is up against.
+  - What is really behind that position, or why it has none: the one insight that makes the business make sense, such as why customers stay, what is hard to copy, or why anyone can undercut it. Be concrete and honest; an ordinary business is described as one.
+  Work in the one thing that stands out most, with its number, near the start. Let the sentences run on from each other; it must not read like a form being filled in.
+  Nothing about growth, margins, profits, the latest quarter, plans or what to watch: the rest of the profile covers those. No view on whether to buy.
   Use only facts from the sources; where they differ, the newest call wins. Copy each figure as a source gives it; do not work one out. Put what management said no more strongly than it did.
   Never write that the company "exists to" do something, never say what "problem it solves", and never label it a category leader, challenger or commodity player anywhere in the Executive Summary. No "definitive", "entrenched", "structural", "robust" or similar filler in this paragraph, and no bold.`;
 
@@ -134,8 +138,12 @@ function cardFactsFor(name: string): string | undefined {
     return [
         `What it does: ${p.tagline}`,
         p.inShort?.[0],
+        `Yearly sales: ${p.revenue}`,
+        p.products?.length && `Products: ${p.products.map(x => `${x.name}: ${x.text}`).join(' ')}`,
         p.customers?.length && `Customers: ${p.customers.join(' ')}`,
         p.position && `Position: ${p.position}`,
+        p.competitors?.length && `Rivals: ${p.competitors.map(c => `${c.name}: ${c.note}`).join(' ')}`,
+        p.difficulty && `How hard it is to make (${p.difficulty.level}): ${p.difficulty.text}`,
         p.moat && `Strengths and weaknesses: ${p.moat}`,
     ].filter(Boolean).join('\n');
 }
@@ -215,7 +223,7 @@ export function profileProblem(existing: string, revised: string, prompt?: strin
     if (prompt) {
         const opening = openingOf(revised), n = wordCount(opening);
         if (/\bexists to\b|category (leader|creator)|commodity player/i.test(opening)) return 'kept the old kind of first paragraph';
-        if (n < 20 || n > 90) return `had a first paragraph of ${n} words`;
+        if (n < 45 || n > 145) return `had a first paragraph of ${n} words`;
         const given = numbersIn(prompt); // a source's figure may be rounded
         const stray = numbersIn(opening).filter(x => !given.some(g => g === x || Number(g.toFixed(String(x).split('.')[1]?.length || 0)) === x));
         if (stray.length) return `had figures in its first paragraph that no source gives (${stray.join(', ')})`;
@@ -373,6 +381,8 @@ export async function buildProfilePrompt(
         : quarterScore(quarterName) < from ? undefined
             : company.profileQuarter && quarterScore(company.profileQuarter) >= from ? 'keep' as const : 'write' as const;
     const cardFacts = cardFactsFor(company.name.trim());
+    // The top of the filed call: its letterhead has the company's address.
+    const letterhead = `Top of the filed call, for the company's address only: ${target.rawText.slice(0, 2500).replace(/\s+/g, ' ')}`;
 
     let prompt: string;
     if (mode === 'revise') {
@@ -386,7 +396,7 @@ export async function buildProfilePrompt(
             existingProfile: existing,
             analysisText: analysisContext(analysis),
             opening,
-            cardFacts: opening && cardFacts,
+            cardFacts: opening && [cardFacts, letterhead].filter(Boolean).join('\n'),
             transcriptText: analysis?.investorBrief ? undefined : target.rawText
         });
     } else {
@@ -399,7 +409,7 @@ export async function buildProfilePrompt(
             quarterName,
             investorContext: JSON.stringify(investorData, null, 2),
             transcriptContext,
-            cardFacts
+            cardFacts: [cardFacts, letterhead].filter(Boolean).join('\n')
         });
     }
 
