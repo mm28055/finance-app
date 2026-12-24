@@ -32,6 +32,9 @@ jobs:
     name: Summarise material filings
     runs-on: ubuntu-latest
     timeout-minutes: 360   # GitHub's ceiling for one job
+    env:
+      # Every Claude answer or failure is noted here for the night's record (scripts/claude-nights.ts).
+      CLAUDE_LOG: /tmp/claude-answers.jsonl
 
     steps:
       - name: Checkout code
@@ -323,6 +326,21 @@ jobs:
           DIRECT_URL: ${{ secrets.DIRECT_URL }}
           GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
           GOOGLE_AI_KEYS: ${{ secrets.GOOGLE_AI_KEYS }}
+
+      # Who answered tonight, step by step, and why Gemini stood in or work was left (24 Dec 2026, the owner asked).
+      # Kept in lib/claude-nights.json; a Claude session reads it and tells him. Never fails the job.
+      - name: Record what Claude could not do
+        if: ${{ always() }}
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          npx tsx scripts/claude-nights.ts
+          git config user.name "filings-bot"
+          git config user.email "filings-bot@users.noreply.github.com"
+          git add lib/claude-nights.json
+          git commit -m "Tonight's Claude and Gemini record" -- lib/claude-nights.json
+          git pull --rebase --autostash
+          git push
 
       # The site is rebuilt once, after everything above is saved (the finance job's saves go out with these).
       - name: Publish the site

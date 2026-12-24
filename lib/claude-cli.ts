@@ -20,8 +20,24 @@ const SYSTEM = 'You answer exactly as the user message asks. When it asks for JS
 /** True when this machine can reach Claude: a plan token is set (CI), or CLAUDE_FILINGS=1 locally. */
 export const claudeAvailable = () => !!process.env.CLAUDE_CODE_OAUTH_TOKEN || process.env.CLAUDE_FILINGS === '1';
 
+/** One line per answer for the night's record (scripts/claude-nights.ts); only where CLAUDE_LOG names a file. */
+function record(by: 'claude' | 'failed' | 'gemini', why?: string) {
+    if (!process.env.CLAUDE_LOG) return;
+    const job = path.basename(process.argv[1] || '', '.ts') + (process.argv.includes('--news') ? ' --news' : '');
+    try { fs.appendFileSync(process.env.CLAUDE_LOG, JSON.stringify({ job, by, ...(why ? { why: why.replace(/\S+@\S+/g, '').replace(/\s+/g, ' ').trim().slice(0, 160) } : {}) }) + '\n'); } catch { /* the record never stops a job */ }
+}
+
 /** `search` lets Claude look things up on the web (nothing else: no files, no commands). */
-export function askClaude(prompt: string, model = OPUS, timeoutMs = 180000, search = false): Promise<string> {
+export async function askClaude(prompt: string, model = OPUS, timeoutMs = 180000, search = false): Promise<string> {
+    try {
+        const text = await runClaude(prompt, model, timeoutMs, search);
+        if (!text.trim()) throw new Error('empty answer');
+        record('claude');
+        return text;
+    } catch (e: any) { record('failed', e.message); throw e; }
+}
+
+function runClaude(prompt: string, model: string, timeoutMs: number, search: boolean): Promise<string> {
     return new Promise((resolve, reject) => {
         const args = ['-p', '--model', model, '--output-format', 'json', '--tools', search ? 'WebSearch' : '',
             ...(search ? ['--allowedTools', 'WebSearch'] : []), '--system-prompt', SYSTEM,
@@ -59,7 +75,7 @@ interface TextModel { generateContent(prompt: string): Promise<any> }
 
 /** How many answers each side gave in this run, for the log. */
 export const claudeTally = { claude: 0, gemini: 0 };
-let on = claudeAvailable(), failsInRow = 0;
+let on = claudeAvailable(), failsInRow = 0, lastWhy = 'no Claude token';
 
 /**
  * Stands in for a Gemini model: Claude (Opus) answers, and the given Gemini model takes any question
@@ -71,16 +87,17 @@ export function claudeFirst(fallback: TextModel, opts: { search?: boolean } = {}
             if (on) {
                 try {
                     const text = await askClaude(prompt, OPUS, opts.search ? 420000 : 180000, opts.search);
-                    if (!text.trim()) throw new Error('empty answer');
                     failsInRow = 0; claudeTally.claude++;
                     return { response: { text: () => text }, by: 'claude' as const };
                 } catch (e: any) {
+                    lastWhy = e.message;
                     console.warn(`  Claude failed (${e.message}) — Gemini takes this one`);
                     if (++failsInRow >= 2 && on) { on = false; console.warn('  Claude failed twice in a row — Gemini for the rest of the run'); }
                 }
             }
             const res = await fallback.generateContent(prompt);
             claudeTally.gemini++;
+            record('gemini', lastWhy);
             return res;
         },
     };
