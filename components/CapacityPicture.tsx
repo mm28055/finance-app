@@ -1,5 +1,5 @@
 "use client";
-import React from 'react';
+import React, { useLayoutEffect, useRef, useState } from 'react';
 import { type Checkpoint } from '@/lib/checkpoints/types';
 import { type CapacityPictureData, PROJECT_STATUS_LABEL } from '@/lib/projects/types';
 import { STATUS_STYLE } from './checkpoint-status';
@@ -71,13 +71,50 @@ const Fill = ({ pct, color }: { pct: number; color: string }) => {
     return <div className="absolute inset-y-0 left-0" style={{ width: `${w}%`, background: color, borderRadius: w >= 100 ? 4 : '4px 0 0 4px' }} />;
 };
 
-function Split({ base, add, baseLabel, addLabel }: { base: number; add: number; baseLabel: string; addLabel: string }) {
-    const total = base + add;
+type AddBarData = NonNullable<CapacityPictureData['adds']>[number]['bars'][number];
+
+// Today's capacity plus what a project adds. A label too wide for its part of the bar is shown
+// under the bar instead of being cut off; re-measured whenever the bar changes width.
+function AddBar({ b }: { b: AddBarData }) {
+    const box = useRef<HTMLDivElement>(null);
+    const [fits, setFits] = useState({ base: true, add: true });
+    useLayoutEffect(() => {
+        const el = box.current;
+        if (!el) return;
+        const measure = () => {
+            const ok = (part: string) => {
+                const text = el.querySelector<HTMLElement>(`[data-part="${part}"]`);
+                return !text || !el.clientWidth || text.offsetWidth + 10 <= text.parentElement!.clientWidth;
+            };
+            const next = { base: ok('base'), add: ok('add') };
+            setFits(f => f.base === next.base && f.add === next.add ? f : next);
+        };
+        measure();
+        const seen = new ResizeObserver(measure);
+        seen.observe(el);
+        return () => seen.disconnect();
+    }, [b]);
+    const total = b.base + b.add;
+    const part = 'flex items-center pl-1.5 text-[10px] whitespace-nowrap overflow-hidden';
+    const below = (!fits.base && b.base > 0) || !fits.add;
     return (
-        <div className="absolute inset-0 flex gap-[2px]">
-            {base > 0 && <div className="rounded-l flex items-center pl-1.5 text-[10px] text-gray-600 whitespace-nowrap overflow-hidden" style={{ width: `${(base / total) * 100}%`, background: C.base }}>{baseLabel}</div>}
-            <div className={`${base > 0 ? 'rounded-r' : 'rounded'} flex items-center pl-1.5 text-[10px] whitespace-nowrap overflow-hidden`} style={{ width: `${(add / total) * 100}%`, background: C.added, color: C.addedText }}>{addLabel}</div>
-        </div>
+        <Bar label={b.name} sub={b.sub} right={b.right} caption={below ? (
+            <div className="flex flex-wrap gap-x-3">
+                {!fits.base && b.base > 0 && <span className="text-gray-600">{b.baseLabel}</span>}
+                {!fits.add && <span className="ml-auto text-right" style={{ color: C.addedText }}>{b.addLabel}</span>}
+            </div>
+        ) : undefined}>
+            <div ref={box} className="absolute inset-0 flex gap-[2px]">
+                {b.base > 0 && (
+                    <div className={`rounded-l text-gray-600 ${part}`} style={{ width: `${(b.base / total) * 100}%`, background: C.base }}>
+                        <span data-part="base" className={`shrink-0 ${fits.base ? '' : 'invisible'}`}>{b.baseLabel}</span>
+                    </div>
+                )}
+                <div className={`${b.base > 0 ? 'rounded-r' : 'rounded'} ${part}`} style={{ width: `${(b.add / total) * 100}%`, background: C.added, color: C.addedText }}>
+                    <span data-part="add" className={`shrink-0 ${fits.add ? '' : 'invisible'}`}>{b.addLabel}</span>
+                </div>
+            </div>
+        </Bar>
     );
 }
 
@@ -145,11 +182,7 @@ export function CapacityPicture({ data, checkpoints }: { data: CapacityPictureDa
                 <div key={a.heading}>
                     <Heading>{a.heading}</Heading>
                     <div className="flex flex-col gap-3">
-                        {a.bars.map(b => (
-                            <Bar key={b.name} label={b.name} sub={b.sub} right={b.right}>
-                                <Split base={b.base} add={b.add} baseLabel={b.baseLabel} addLabel={b.addLabel} />
-                            </Bar>
-                        ))}
+                        {a.bars.map(b => <AddBar key={b.name} b={b} />)}
                     </div>
                     {(a.notes || []).map(n => <Note key={n}>{n}</Note>)}
                     {a.caveat && <Note faint>{a.caveat}</Note>}
