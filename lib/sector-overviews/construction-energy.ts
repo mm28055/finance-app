@@ -8,7 +8,6 @@ const FY = ['FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 
 // Segment labels. The metric grid, the moat table and the company cards are grouped by these.
 const STEEL = 'Steel-building makers — pre-engineered buildings and structures';
-const SOLAR = 'Solar, battery-storage and farm-pump contractors';
 
 export const constructionEnergy: SectorOverview = {
     sector: 'Construction',
@@ -25,12 +24,11 @@ export const constructionEnergy: SectorOverview = {
             'M & B Engineer.': 15,
             'EPack Prefab Techno.': 15,
             'Interarch Building': 14,
-            'GK Energy': 8,
             'Pennar Industries': 10,
         },
     },
     standfirst:
-        "Five companies that build for India's factories and its energy transition rather than for its road budget. This is one of five groups on the Construction page; the others cover government project managers, road builders and developers, diversified heavy-civil contractors, and building contractors. Four here make **pre-engineered steel buildings**, the factory sheds, warehouses and heavy steel frames that are designed and cut in a plant and bolted together on site: **Interarch**, **EPack Prefab**, **M&B Engineering** and **Pennar Industries**, which also makes tubes, boilers and car-body parts. One builds power projects for others: **GK Energy** (solar water pumps for farmers under government schemes). Five of the original seven listed only in the last two years, and three of those trade below their IPO price. This edition was built from both earnings calls for every company (Solarworld held no Q1 call, so its presentation stands in), the FY26 annual reports, rating reports from CRISIL, CARE, ICRA and Infomerics, and sector work from ICRA, India Ratings, PRS and JLL. The headline: demand is real and order books grew in Q1 at four of the seven, but these are thin-margin businesses. The steel-building makers earn 8–12% on revenue and mostly sell at fixed prices, so the jump in steel after the West Asia war began cut their margins by one to two points; the solar contractors 5–13%, with only GK’s farm pumps higher. The annual reports and filings turned up a ₹611cr arbitration loss that the former owners do not cover and ₹3,655cr of exposure to one subsidiary under an auditor's emphasis at Sterling and Wilson, an income-tax search under an auditor's emphasis at Interarch, a plan to move IPO money into a joint venture at Solarworld, and a revenue plan at GK Energy that needs nearly five times its order book. Every chart uses filed results; the steel-building makers' company cards also plot margin against the official hot-rolled steel price index. Sterling and Wilson and Solarworld, which build solar and battery plants, moved to Solar on 22 December 2026.",
+        "Four companies that build for India's factories and its energy transition rather than for its road budget. This is one of five groups on the Construction page; the others cover government project managers, road builders and developers, diversified heavy-civil contractors, and building contractors. All four make **pre-engineered steel buildings**, the factory sheds, warehouses and heavy steel frames that are designed and cut in a plant and bolted together on site: **Interarch**, **EPack Prefab**, **M&B Engineering** and **Pennar Industries**, which also makes tubes, boilers and car-body parts. **GK Energy** (solar farm pumps) moved to Pumps on 24 December 2026. Five of the original seven listed only in the last two years, and three of those trade below their IPO price. This edition was built from both earnings calls for every company (Solarworld held no Q1 call, so its presentation stands in), the FY26 annual reports, rating reports from CRISIL, CARE, ICRA and Infomerics, and sector work from ICRA, India Ratings, PRS and JLL. The headline: demand is real and order books grew in Q1 at four of the seven, but these are thin-margin businesses. The steel-building makers earn 8–12% on revenue and mostly sell at fixed prices, so the jump in steel after the West Asia war began cut their margins by one to two points; the solar contractors 5–13%, with only GK’s farm pumps higher. The annual reports and filings turned up a ₹611cr arbitration loss that the former owners do not cover and ₹3,655cr of exposure to one subsidiary under an auditor's emphasis at Sterling and Wilson, an income-tax search under an auditor's emphasis at Interarch, a plan to move IPO money into a joint venture at Solarworld, and a revenue plan at GK Energy that needs nearly five times its order book. Every chart uses filed results; the steel-building makers' company cards also plot margin against the official hot-rolled steel price index. Sterling and Wilson and Solarworld, which build solar and battery plants, moved to Solar on 22 December 2026.",
     lastUpdated: '2026-09-27',
     asOfQuarter: 'Q1 FY27',
 
@@ -45,13 +43,11 @@ export const constructionEnergy: SectorOverview = {
             note: 'These are thin-margin businesses. The steel-building makers sit at 8–12%: the official hot-rolled steel price index fell about 16% from Q1 FY24 to Q3 FY26 and then rose about 12% in two quarters after the West Asia war began, and because most of their contracts are fixed-price, Q1 FY27 margins dipped at Interarch and EPack. Solar contractors earn less; only GK’s farm-pump business, sold under state subsidy schemes, earns more, and its margin is falling. Company figures differ slightly because they include other income: GK 17.05% in Q1, EPack 9.4%, Interarch 8.6%, M&B 11.4%.',
             values: {
                 'Interarch Building': [8, 9, 10, 11, 8],
-                'GK Energy': [18, 18, 19, 18, 16],
                 'EPack Prefab Techno.': [11, 12, 10, 10, 9],
                 'Pennar Industries': [10, 9, 9, 11, 11],
                 'M & B Engineer.': [12, 11, 11, 10, 11],
             },
             cellNotes: {
-                'GK Energy': 'Standalone. Q1 FY27 fell as price per pump dropped; CARE’s downgrade trigger is a margin below 12%.',
                 'Pennar Industries': 'Group margin held as lower-margin steel and rail lines shrink; the steel-building unit’s own profit margin fell by more than two points in Q1 FY27 while steel price rises were passed on late.',
             },
         },
@@ -65,13 +61,11 @@ export const constructionEnergy: SectorOverview = {
             note: 'The steel-building makers grew 20–25% in Q1 FY27, except Pennar, whose steel and rail lines are being deliberately run down. The solar contractors are lumpy because a few large projects start or stop in a quarter: Solarworld’s +147% came on a tiny base (₹168cr against ₹68cr) and was 72% below Q4, and Sterling and Wilson’s revenue fell because six large projects had not started.',
             values: {
                 'Interarch Building': [26, 52, 44, 9, 21],
-                'GK Energy': [null, null, 59, 35, 55],
                 'EPack Prefab Techno.': [10, 62, 22, 42, 24],
                 'Pennar Industries': [15, 21, 12, 2, 3],
                 'M & B Engineer.': [70, 48, 7, 16, 22],
             },
             cellNotes: {
-                'GK Energy': 'Listed in September 2025; earlier quarters were not filed. The company reported Q1 FY27 revenue of ₹505cr, up 71% on its own figures; the filed series used here shows a lower rate.',
                 'Pennar Industries': 'Steel-building revenue rose from ₹411cr to ₹507cr in Q1 FY27; the other engineering units fell from ₹450cr to ₹385cr.',
             },
         },
@@ -86,13 +80,11 @@ export const constructionEnergy: SectorOverview = {
             note: 'The steel-building makers earn a steady 22–24%, Pennar about 15%. Four companies listed between August and October 2025 and their IPO cash sits in the FY26 capital base, which is why GK and Solarworld fall sharply in FY26. Sterling and Wilson’s recent returns are high only because years of losses shrank its capital.',
             values: {
                 'Interarch Building': [10, 31, 29, 25, 24],
-                'GK Energy': [null, null, null, 74, 41],
                 'EPack Prefab Techno.': [21, 22, 27, 24, 22],
                 'Pennar Industries': [10, 13, 16, 16, 15],
                 'M & B Engineer.': [17, 23, 22, 26, 23],
             },
             cellNotes: {
-                'GK Energy': 'Filed ratios start in FY25. The FY26 fall reflects ₹400cr of IPO money in the capital base.',
                 'Pennar Industries': 'The company’s own figure for FY26 is 20.2% and its FY27 target is 25%; Screener’s filed ratio is lower.',
             },
         },
@@ -108,14 +100,12 @@ export const constructionEnergy: SectorOverview = {
             note: 'Steel-building makers hold steel stock and wait for customers to pay; M&B and Pennar hold about six months of inventory. Pennar’s 93 days sits just under CARE’s 95-day trigger for a negative rating action. Solarworld’s figure is flattered by paying its own suppliers slowly (150 payable days).',
             values: {
                 'Interarch Building': [72, 68, 54, 71, 73],
-                'GK Energy': [null, null, 80, 91, 102],
                 'EPack Prefab Techno.': [22, 32, 24, 36, 26],
                 'Pennar Industries': [94, 86, 64, 77, 93],
                 'M & B Engineer.': [65, 72, 129, 131, 137],
             },
             cellNotes: {
                 'M & B Engineer.': 'Inventory 175 days. The company gives net working capital as 39 days; CRISIL puts gross current assets at 189 days, down from 221.',
-                'GK Energy': 'Debtors are state subsidy schemes. CARE’s downgrade trigger is an operating cycle above 150 days.',
             },
         },
         {
@@ -129,14 +119,12 @@ export const constructionEnergy: SectorOverview = {
             note: 'Only Pennar and EPack turn most of their profit into cash over five years. In FY26, three of the seven had negative operating cash: Interarch (−₹19cr) and Solarworld (−₹50cr), both in a year of record profit, and Sterling and Wilson (−₹257cr). M&B’s filed −₹31cr counted ₹121cr of IPO deposits as operating spending; corrected, it was about +₹90cr. A company’s cash conversion of 70–80% is healthy.',
             values: {
                 'Interarch Building': [70, 28, 68, 37, -10, 29],
-                'GK Energy': [null, null, -9, -50, 16, -10],
                 'EPack Prefab Techno.': [81, 4, 83, 53, 85, 67],
                 'Pennar Industries': [114, 110, 82, 82, 57, 84],
                 'M & B Engineer.': [91, 43, 6, 26, 63, 43],
             },
             cellNotes: {
                 'Interarch Building': 'FY26: big projects billed but not collected, extra steel bought ahead of price rises and advances to steel mills; management says cash was ‘back to positive’ in Q1 FY27.',
-                'GK Energy': 'FY26 operating cash (₹50cr) is before ₹400cr of IPO money, much of which went into working capital.',
                 'M & B Engineer.': 'FY26 and five years corrected: the filed statement (−22% in FY26, 17% over five years) counted ₹120.81cr of IPO money placed in fixed deposits as operating spending; the company moved it to investing in June 2026.',
             },
         },
@@ -151,7 +139,6 @@ export const constructionEnergy: SectorOverview = {
             note: 'Only Pennar has produced free cash over five years, and even it burned cash in FY26 on a US acquisition, new plants and extra stock. The rest have funded growth with IPO money: the steel-building makers are building new plants, Solarworld built module and battery lines, and Sterling and Wilson paid for old overseas losses.',
             values: {
                 'Interarch Building': [2.6, 1.5, 4.4, -1.6, -7.3, -1.0],
-                'GK Energy': [null, null, -2.4, -9.5, -2.9, -5.1],
                 'EPack Prefab Techno.': [-10.7, -4.1, -2.7, -2.2, 0.2, -2.6],
                 'Pennar Industries': [6.1, 6.0, -0.7, 4.0, -3.5, 1.9],
                 'M & B Engineer.': [4.5, 1.2, -9.2, -0.7, 4.5, 0.4],
@@ -171,7 +158,6 @@ export const constructionEnergy: SectorOverview = {
             note: 'Five of the seven hold net cash after their IPOs. The two with real debt are Pennar (borrowings up 43% to ₹1,162cr in FY26) and Sterling and Wilson (₹1,191cr of borrowings), where Infomerics puts adjusted debt at 2.87 times net worth against a downgrade trigger of 3 times.',
             values: {
                 'Interarch Building': [-2.3, -0.9, -1.1, -1.2, -0.3],
-                'GK Energy': [null, null, 1.0, 0.8, -0.8],
                 'EPack Prefab Techno.': [1.9, 1.8, 1.5, 0.5, -1.1],
                 'Pennar Industries': [3.3, 2.3, 2.4, 2.0, 2.5],
                 'M & B Engineer.': [0.2, 0.3, 1.3, 0.8, -1.4],
@@ -191,7 +177,6 @@ export const constructionEnergy: SectorOverview = {
             note: 'The solar contractors are asset-light: Sterling and Wilson spends almost nothing on fixed assets and GK owns no factory. The steel-building makers spend 4–9% of revenue a year on plants, and all four are adding capacity at the same time in FY27.',
             values: {
                 'Interarch Building': [0.5, 1.2, 1.9, 5.2, 6.3, 3.6],
-                'GK Energy': [null, null, 1.2, 0.5, 5.8, 3.4],
                 'EPack Prefab Techno.': [17.1, 4.4, 10.6, 7.7, 8.7, 9.0],
                 'Pennar Industries': [2.5, 2.5, 7.9, 3.9, 9.1, 5.5],
                 'M & B Engineer.': [1.5, 2.1, 9.8, 4.0, 2.7, 3.9],
@@ -217,8 +202,6 @@ export const constructionEnergy: SectorOverview = {
                 grades: { delivery: { grade: 'A', note: 'IPO promises met; FY26 +34%' }, scale: { grade: 'B', note: '147,122t; three plants coming' }, clients: { grade: 'B', note: 'Solar, data-centre and auto plants' }, pricing: { grade: 'C', note: 'Mostly fixed-price contracts' }, cash: { grade: 'B', note: 'FY22–FY26 cash above profit; H1 FY27 negative; ICRA A+' } } },
             { company: 'Interarch Building', trend: 'stable', trendNote: 'Revenue +21% in Q1 at an 8.6% margin; capacity up 23% to 245,000t; FY28 target raised to ₹2,700cr.',
                 grades: { delivery: { grade: 'A', note: 'Guidance met; FY26 +31%' }, scale: { grade: 'A', note: 'Second-largest integrated capacity (CRISIL)' }, clients: { grade: 'A', note: 'Reliance, Tata, Aditya Birla, Micron' }, pricing: { grade: 'C', note: 'Margin stuck at 6–11%' }, cash: { grade: 'C', note: 'Tax-search emphasis; cash −₹19cr' } } },
-            { company: 'GK Energy', trend: 'narrowing', trendNote: 'Pumps installed more than doubled in Q1, but price per pump fell, margin slipped and the order book shrank from ₹710cr to ₹541cr.',
-                grades: { delivery: { grade: 'C', note: 'FY26 pumps 60,000+ against 70,000' }, scale: { grade: 'B', note: '164,500+ systems; 15,000 a month' }, clients: { grade: 'D', note: 'State schemes only; Maharashtra-heavy' }, pricing: { grade: 'B', note: 'Supplier prices fixed up front' }, cash: { grade: 'C', note: 'Slow scheme payments; clean audit' } } },
             { company: 'Pennar Industries', trend: 'widening', trendNote: 'Steel-building books at records in India (₹1,008cr) and the US (over US$100m); gross margin up; legacy steel shrinking.',
                 grades: { delivery: { grade: 'D', note: 'Profit-margin goals missed and moved' }, scale: { grade: 'B', note: '14 plants, three in the US' }, clients: { grade: 'B', note: 'Custom designs keep clients' }, pricing: { grade: 'C', note: 'Passed on steel later than peers' }, cash: { grade: 'B', note: 'Cash 84% of profit over 5 years' } } },
         ],
@@ -545,13 +528,7 @@ export const constructionEnergy: SectorOverview = {
             watch: 'Operating cash positive in H1 FY27, as management says Q1 was; the block assessment closing without a large demand; revenue running at about ₹570cr a quarter to meet the FY27 guide; the QIP priced without heavy dilution.',
         },
         {
-            company: 'GK Energy', rank: 4, stance: 'CYCLICAL', segment: SOLAR,
-            what: "A Pune-based installer of solar water pumps for farmers under PM-KUSUM and state schemes, mainly in Maharashtra, now adding rooftop solar and battery storage; listed in September 2025.",
-            view: "**High returns tied to one scheme.** It earns a filed margin of 16–19% and about 41% on capital, holds net cash, and more than doubled installations in Q1. But the plan to double revenue to about ₹3,000cr needs about ₹2,500cr in three quarters against a ₹541cr order book, price per pump is falling, its margin fell from 20.4% to 17.05% (company figures), and PM-KUSUM 2.0 has no firm date. Q2 (call of 30 Oct 2026) showed the strain: revenue flat on the year as the monsoon slowed installations (H1 +38.9% to ₹908cr), receivables reached ₹1,012cr at September (about 128 days after ₹377.5cr collected since), and the order book rebuilt only to ₹788cr; the margin held at 18.5%. Management now speaks of 35–40% growth even if PM-KUSUM 2.0 slips, so the ₹3,000cr doubling looks out of reach. The price needs about {need:GK Energy|7}% a year against my ~8%.",
-            watch: 'A formal PM-KUSUM 2.0 launch, which management again expects in Q3; receivables falling from ₹1,012cr as H2 collections come in; the order book above ₹1,000cr; margin staying above CARE’s 12% trigger.',
-        },
-        {
-            company: 'Pennar Industries', rank: 5, stance: 'CYCLICAL', segment: STEEL,
+            company: 'Pennar Industries', rank: 4, stance: 'CYCLICAL', segment: STEEL,
             what: "A Hyderabad-based engineered-steel group with 14 plants: steel buildings in India and the US, precision tubes, boilers, hydraulics, car-body parts and a shrinking steel and rail business; it also owns about 45% of a solar-module venture with Zetwerk.",
             view: "**A better mix, a weaker record on promises.** Its steel-building order books are at records in India (₹1,008cr) and the US (over US$100m), gross margin and pre-tax profit rose in Q1, and it has the best five-year cash record here. But it missed its 5% profit-margin target for FY26, has reworded the next one, borrowed 43% more, its building margin lagged steel prices by more than two points, and working capital sits just inside CARE's trigger. The price needs about {need:Pennar Industries|12}% a year against my ~10%.",
             watch: 'Segment profit figures, promised for Q2; revenue growth back to double digits; debt to equity staying at or below 0.7.',

@@ -20,10 +20,14 @@ export const isHiddenCo = (c: { hidden?: boolean | null; inPortfolio?: boolean |
 
 /**
  * A test for lists keyed by company name: true when the company should be listed.
- * With "Show hidden" on, everything is listed.
+ * With "Show hidden" on, hidden companies are listed too. A company taken off the dashboard
+ * (isVisible=false) never is.
  */
 export async function shownFilter(): Promise<(company: string) => boolean> {
-    if (await showingHidden()) return () => true;
-    const hidden = new Set((await prisma.company.findMany({ where: { hidden: true, inPortfolio: false }, select: { name: true } })).map(c => c.name));
+    const all = await showingHidden();
+    const hidden = new Set((await prisma.company.findMany({
+        where: { OR: [{ isVisible: false }, ...(all ? [] : [{ hidden: true, inPortfolio: false }])] },
+        select: { name: true },
+    })).map(c => c.name));
     return (company: string) => !hidden.has(company);
 }

@@ -5,6 +5,7 @@ import type { MaterialFiling } from '@/lib/filings/types';
 import { TONE_STYLE } from './SectorFilings';
 import { companyHref } from '@/lib/company-link';
 import { useMoreRows } from './useMoreRows';
+import { displayCase } from '@/lib/display-name';
 
 type Row = MaterialFiling & { inPortfolio?: boolean; /** Publisher, for news rows. */ source?: string };
 
@@ -110,7 +111,7 @@ export function FilingsFeed({ filings, kind = 'filings', initialCompany = '' }: 
                                         <div className="flex flex-wrap items-center gap-2">
                                             {/* Opens the company's row on the dashboard in a new tab. */}
                                             <a href={companyHref(f.company)} target="_blank" rel="noopener" onClick={e => e.stopPropagation()}
-                                                title="Open this company on the dashboard (new tab)" className="text-[13px] font-semibold text-gray-800 hover:text-[#4A7AAF] hover:underline">{f.company}</a>
+                                                title="Open this company on the dashboard (new tab)" className="text-[13px] font-semibold text-gray-800 hover:text-[#4A7AAF] hover:underline">{displayCase(f.company)}</a>
                                             <span className={`px-1.5 rounded border text-[10px] font-semibold uppercase ${t.chip}`}>{f.category}</span>
                                             <span className="text-[10px] text-gray-400">{f.sector}</span>
                                         </div>

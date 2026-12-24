@@ -965,7 +965,7 @@
     {
       "id": "2026-12-17|Honasa Consumer (Mamaearth)|holder",
       "company": "Honasa Consumer (Mamaearth)",
-      "sector": "Consumer Durables",
+      "sector": "Personal & Home Care",
       "date": "2026-12-17",
       "kind": "holder",
       "tone": "watch",
@@ -3385,7 +3385,7 @@
     {
       "id": "2026-12-01|Behari Lal Engineering|move",
       "company": "Behari Lal Engineering",
-      "sector": "Forging",
+      "sector": "Castings & Wear Parts",
       "date": "2026-12-01",
       "kind": "move",
       "pct": 8.4,
@@ -5354,7 +5354,7 @@
     {
       "id": "2026-11-19|Steelcast|move",
       "company": "Steelcast",
-      "sector": "Forging",
+      "sector": "Castings & Wear Parts",
       "date": "2026-11-19",
       "kind": "move",
       "pct": 8.7,
@@ -9458,7 +9458,7 @@
     {
       "id": "2026-11-03|Synergy Green|move",
       "company": "Synergy Green",
-      "sector": "Forging",
+      "sector": "Castings & Wear Parts",
       "date": "2026-11-03",
       "kind": "move",
       "pct": -8.5,
@@ -11702,7 +11702,7 @@
     {
       "id": "2026-10-26|GK Energy|move",
       "company": "GK Energy",
-      "sector": "Construction",
+      "sector": "Pumps Comp & Eng",
       "date": "2026-10-26",
       "kind": "move",
       "pct": 7.1,
@@ -13081,7 +13081,7 @@
     {
       "id": "2026-10-15|Bajaj Consumer Care|move",
       "company": "Bajaj Consumer Care",
-      "sector": "Consumer Durables",
+      "sector": "Personal & Home Care",
       "date": "2026-10-15",
       "kind": "move",
       "pct": -9.9,
@@ -14521,7 +14521,7 @@
     {
       "id": "2026-10-06|Honasa Consumer (Mamaearth)|move",
       "company": "Honasa Consumer (Mamaearth)",
-      "sector": "Consumer Durables",
+      "sector": "Personal & Home Care",
       "date": "2026-10-06",
       "kind": "move",
       "pct": 8.2,
@@ -14967,7 +14967,7 @@
     {
       "id": "2026-10-01|Synergy Green|move",
       "company": "Synergy Green",
-      "sector": "Forging",
+      "sector": "Castings & Wear Parts",
       "date": "2026-10-01",
       "kind": "move",
       "pct": -7.9,

@@ -1383,7 +1383,107 @@ export const pumpsCompEngCharts: Record<string, ProfileCharts> = {
             "inventory5y": -155,
             "payables5y": 302
         }
-    }
+    },
+    "GK Energy": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials (steel, cement, bitumen and parts)",
+                    "share": 69
+                },
+                {
+                    "label": "Site, subcontract and running costs",
+                    "share": 11
+                },
+                {
+                    "label": "Staff",
+                    "share": 2
+                },
+                {
+                    "label": "Other costs",
+                    "share": 1
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 17
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                54.0,
+                200.0,
+                309.0
+            ],
+            "ocf": [
+                -5.0,
+                -99.0,
+                50.0
+            ],
+            "fcf": [
+                -10.0,
+                -104.0,
+                -49.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "11.1x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "6.8x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹237cr net cash",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "n/m",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "18%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY24",
+            "toYear": "FY26",
+            "debtorDays": [
+                135,
+                125
+            ],
+            "inventoryDays": [
+                23,
+                18
+            ],
+            "payableDays": [
+                78,
+                42
+            ],
+            "cycleDays": [
+                80,
+                102
+            ],
+            "absorbed5y": -501,
+            "receivables5y": -481,
+            "inventory5y": -46,
+            "payables5y": 58
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
@@ -1441,5 +1541,11 @@ export const pumpsCompEngValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 447.0,
         "mcapAtWriting": 3138.0,
         "peAtWriting": 9.29
-    }
+    },
+    "GK Energy": {
+        "netDebt": -237,
+        "ttmEbitda": 334.0,
+        "mcapAtWriting": 2508.0,
+        "peAtWriting": 11.1
+    },
 };

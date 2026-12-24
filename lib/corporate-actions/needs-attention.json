@@ -35,7 +35,7 @@
   },
   {
     "company": "Bajaj Consumer Care",
-    "sector": "Consumer Durables",
+    "sector": "Personal & Home Care",
     "subject": "Not in the Consumer Durables note",
     "why": "Add a company section to the Consumer Durables note (or write the note if the sector has none).",
     "addedOn": "2026-09-28",
@@ -594,7 +594,7 @@
   },
   {
     "company": "GK Energy",
-    "sector": "Construction",
+    "sector": "Pumps Comp & Eng",
     "subject": "New General 30 Sep 2026",
     "why": "General 30 Sep 2026 (held after the note was written). Add any new guidance, targets or plans to this company's section.",
     "addedOn": "2026-10-06",
@@ -882,7 +882,7 @@
   },
   {
     "company": "Steelcast",
-    "sector": "Forging",
+    "sector": "Castings & Wear Parts",
     "subject": "New General 28 Sep 2026",
     "why": "General 28 Sep 2026 (held after the note was written). Add any new guidance, targets or plans to this company's section.",
     "addedOn": "2026-10-06",
@@ -1224,7 +1224,7 @@
   },
   {
     "company": "Bajaj Consumer Care",
-    "sector": "Consumer Durables",
+    "sector": "Personal & Home Care",
     "subject": "Big holder change: Sep 2026",
     "why": "Hdfc Small Cap Fund (DII) cut its stake from 6.85% to 3.89%; 360 One Focused Equity Fund (DII) raised its stake from 1.56% to 3.87%. Find out why (block deal, share issue, index change, fund exit) and mention it in the company's section only if it matters.",
     "addedOn": "2026-10-15",
@@ -1480,7 +1480,7 @@
   },
   {
     "company": "Behari Lal Engineering",
-    "sector": "Forging",
+    "sector": "Castings & Wear Parts",
     "subject": "Not in the Forging note",
     "why": "Add a company section to the Forging note (or write the note if the sector has none).",
     "addedOn": "2026-10-20",
@@ -2088,7 +2088,7 @@
   },
   {
     "company": "Jyothy Labs",
-    "sector": "Consumer Durables",
+    "sector": "Personal & Home Care",
     "subject": "Big holder change: Sep 2026",
     "why": "Nalanda India Equity Fund Limited (FII) raised its stake from 5.96% to 8.27%. Find out why (block deal, share issue, index change, fund exit) and mention it in the company's section only if it matters.",
     "addedOn": "2026-10-21",
@@ -2200,7 +2200,7 @@
   },
   {
     "company": "Bajaj Consumer Care",
-    "sector": "Consumer Durables",
+    "sector": "Personal & Home Care",
     "subject": "Call drift: wait → Fits",
     "why": "Call is wait; the price check has moved from full to fits since the note. Revisit the call.",
     "addedOn": "2026-10-21",
@@ -2352,7 +2352,7 @@
   },
   {
     "company": "Honasa Consumer (Mamaearth)",
-    "sector": "Consumer Durables",
+    "sector": "Personal & Home Care",
     "subject": "Big holder change: Sep 2026",
     "why": "Peak Xv Partners Investments Vi (public holder) cut its stake from 14.8% to 11.5%. Find out why (block deal, share issue, index change, fund exit) and mention it in the company's section only if it matters.",
     "addedOn": "2026-10-22",
@@ -2360,7 +2360,7 @@
   },
   {
     "company": "Rishabh Instruments",
-    "sector": "Electrical Transformers",
+    "sector": "Electrical Equipment",
     "subject": "Big holder change: Sep 2026",
     "why": "Quant Mutual Fund - Quant Small Cap Fund (DII) cut its stake from 4.91% to 1.01%. Find out why (block deal, share issue, index change, fund exit) and mention it in the company's section only if it matters.",
     "addedOn": "2026-10-22",
@@ -2448,7 +2448,7 @@
   },
   {
     "company": "Bajaj Consumer Care",
-    "sector": "Consumer Durables",
+    "sector": "Personal & Home Care",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-10-22",
@@ -2504,7 +2504,7 @@
   },
   {
     "company": "Bajaj Consumer Care",
-    "sector": "Consumer Durables",
+    "sector": "Personal & Home Care",
     "subject": "Checkpoint met: bajaj-consumer-care-q2fy27-1",
     "why": "Operating margin holding above 21% through the costlier second quarter — actual 24.6% (met). View improves if it holds 22%+ Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-10-22",
@@ -2912,7 +2912,7 @@
   },
   {
     "company": "Bajaj Consumer Care",
-    "sector": "Consumer Durables",
+    "sector": "Personal & Home Care",
     "subject": "Call drift: follow → Fits",
     "why": "Call is follow; the price check has moved from full to fits since the note — a possible upgrade to own. Revisit the call.",
     "addedOn": "2026-10-23",
@@ -3840,7 +3840,7 @@
   },
   {
     "company": "Rishabh Instruments",
-    "sector": "Electrical Transformers",
+    "sector": "Electrical Equipment",
     "subject": "Call drift: pass → Fits",
     "why": "Call is pass; the price check has moved from full to fits since the note. Revisit the call.",
     "addedOn": "2026-10-30",
@@ -4824,7 +4824,7 @@
   },
   {
     "company": "GK Energy",
-    "sector": "Construction",
+    "sector": "Pumps Comp & Eng",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-04",
@@ -4880,7 +4880,7 @@
   },
   {
     "company": "GK Energy",
-    "sector": "Construction",
+    "sector": "Pumps Comp & Eng",
     "subject": "Checkpoint missed: gk-energy-q2fy27-1",
     "why": "Order book rebuilding above ₹1,000cr (₹541cr now) — actual ₹788cr (missed).  Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-11-04",
@@ -4888,7 +4888,7 @@
   },
   {
     "company": "GK Energy",
-    "sector": "Construction",
+    "sector": "Pumps Comp & Eng",
     "subject": "Checkpoint met: gk-energy-q2fy27-2",
     "why": "Operating margin staying above CARE's 12% trigger — actual 17.6% (met).  Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-11-04",
@@ -5496,7 +5496,7 @@
   },
   {
     "company": "TBO Tek",
-    "sector": "Platform Cos",
+    "sector": "Travel Services",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-09",
@@ -5640,7 +5640,7 @@
   },
   {
     "company": "AIA Engineering",
-    "sector": "Forging",
+    "sector": "Castings & Wear Parts",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-09",
@@ -5664,7 +5664,7 @@
   },
   {
     "company": "Synergy Green",
-    "sector": "Forging",
+    "sector": "Castings & Wear Parts",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-09",
@@ -6664,7 +6664,7 @@
   },
   {
     "company": "Synergy Green",
-    "sector": "Forging",
+    "sector": "Castings & Wear Parts",
     "subject": "Checkpoint partly: synergy-green-q2fy27-1",
     "why": "Q2 sales above ₹120cr (Q1: ₹75cr) — actual ₹116cr (partly). Stays pass Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-11-09",
@@ -6672,7 +6672,7 @@
   },
   {
     "company": "Synergy Green",
-    "sector": "Forging",
+    "sector": "Castings & Wear Parts",
     "subject": "Checkpoint missed: synergy-green-q2fy27-2",
     "why": "Operating margin back above 13% in Q2 (Q1: about 6%) — actual 9.8% (missed). Stays pass Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-11-09",
@@ -7049,7 +7049,7 @@
   },
   {
     "company": "Jyothy Labs",
-    "sector": "Consumer Durables",
+    "sector": "Personal & Home Care",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-10",
@@ -7289,7 +7289,7 @@
   },
   {
     "company": "Honasa Consumer (Mamaearth)",
-    "sector": "Consumer Durables",
+    "sector": "Personal & Home Care",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-11",
@@ -9978,7 +9978,7 @@
   },
   {
     "company": "Behari Lal Engineering",
-    "sector": "Forging",
+    "sector": "Castings & Wear Parts",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-20",
@@ -10026,7 +10026,7 @@
   },
   {
     "company": "Steelcast",
-    "sector": "Forging",
+    "sector": "Castings & Wear Parts",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-20",
@@ -10507,7 +10507,7 @@
   },
   {
     "company": "Rishabh Instruments",
-    "sector": "Electrical Transformers",
+    "sector": "Electrical Equipment",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises; change the call if the evidence warrants.",
     "addedOn": "2026-11-20",
@@ -10595,7 +10595,7 @@
   },
   {
     "company": "Steelcast",
-    "sector": "Forging",
+    "sector": "Castings & Wear Parts",
     "subject": "Checkpoint partly: steelcast-q2fy27-2",
     "why": "Operating margin (excluding other income) rising above Q1's flat 25.6%, moving toward 28% — actual 24.6% (partly).  Weigh it in the call and write the outcome on the checkpoint.",
     "addedOn": "2026-11-20",
@@ -11678,7 +11678,7 @@
   },
   {
     "company": "Emami",
-    "sector": "Consumer Durables",
+    "sector": "Personal & Home Care",
     "subject": "Not in the Consumer Durables note",
     "why": "Add a company section to the Consumer Durables note (or write the note if the sector has none).",
     "addedOn": "2026-12-22",
@@ -12061,7 +12061,7 @@
   },
   {
     "company": "Emami",
-    "sector": "Consumer Durables",
+    "sector": "Personal & Home Care",
     "subject": "New results call: Q2 FY27",
     "why": "The Q2 FY27 results call is in (the note covers Q1 FY27). Update this company only with what is new: guidance, margins, order book, capex, surprises.",
     "addedOn": "2026-12-23"

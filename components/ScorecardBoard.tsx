@@ -4,6 +4,7 @@ import { Search } from 'lucide-react';
 import { dueRank, formatTarget, type Checkpoint } from '@/lib/checkpoints/types';
 import { STATUS_STYLE } from './checkpoint-status';
 import { Revisions } from './Revisions';
+import { displayCase } from '@/lib/display-name';
 
 export type ScoreRow = Checkpoint & { inPortfolio?: boolean };
 
@@ -29,7 +30,7 @@ function Row({ c }: { c: ScoreRow }) {
             <Icon className={`w-3.5 h-3.5 mt-0.5 shrink-0 ${s.cls}`} />
             <div className="flex-1 min-w-0">
                 <p className="text-gray-700">
-                    <span className="font-semibold text-gray-800">{c.company}</span>
+                    <span className="font-semibold text-gray-800">{displayCase(c.company)}</span>
                     {' '}· {c.text}
                 </p>
                 <p className="text-[10px] text-gray-400 mt-0.5">

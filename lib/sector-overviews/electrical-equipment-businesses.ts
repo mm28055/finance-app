@@ -740,6 +740,37 @@ const profiles: BusinessProfile[] = [
         ],
         charts: electricalEquipmentCharts["Prostarm Info Systems"],
     },
+    {
+        company: 'Rishabh Instruments',
+        tagline: "Maker of electrical measuring instruments and current transformers in India and Poland, plus a loss-making aluminium die-casting business in Poland.",
+        revenue: '₹775cr (FY26, consolidated)',
+        products: [
+            { name: 'Measuring and control instruments', text: "Panel meters, energy and power-quality analysers, test and measurement tools, and low- and medium-voltage current transformers." },
+            { name: 'Solar inverters and electronics', text: "Its own single- and three-phase solar inverters, plus contract electronics (circuit-board assembly)." },
+            { name: 'Lumel (Poland)', text: "Instruments, grid-control equipment for German grid upgrades, and radiation-detection gates for airports and borders." },
+            { name: 'Lumel Alucast', text: "High-pressure aluminium die-casting, mostly for cars; deliberately shrinking out of unprofitable contracts." },
+        ],
+        revenueText: "Instrumentation was **69% of FY26 revenue** and die-casting 31%; in Q1 FY27 the split was 78% and 22% as die-casting shrank. Instrumentation earns about a 25% adjusted EBITDA margin; die-casting roughly broke even in FY26 (1.4%) and slipped back to a loss in Q1 FY27 (−6.4%).",
+        mixes: [
+            { caption: 'Revenue by segment, FY26', parts: [{ label: 'Instrumentation', share: 69 }, { label: 'Die-casting', share: 31 }] },
+            { caption: 'Revenue by segment, Q1 FY27', parts: [{ label: 'Instrumentation', share: 78 }, { label: 'Die-casting', share: 22 }] },
+        ],
+        customers: [
+            "**Utilities, panel builders, industry, data centres and railways** in India, Europe, the US (about ₹30cr, targeting ₹100cr) and China.",
+            "**Car-part buyers** in Europe for die-casting.",
+        ],
+        difficulty: { level: 'Medium', text: "Precision instruments need design and certification (UL for the US), but many competitors exist. Die-casting is a commodity business." },
+        moat: "Its own designs, a broad range and 60–70% gross margins on core products. None in die-casting.",
+        inShort: ["**Makes electrical measuring instruments**, current transformers and solar inverters in India and Poland, plus a loss-making die-casting business.", "**Good:** instrumentation grows 20–25% a year at about a 25% margin, and the group has net cash. **Bad:** die-casting (22–31% of sales) still loses money.", "**Verdict:** A good business inside a weak one."],
+        salesDrivers: ["**Grid and industrial instrumentation** in India and Europe, including grid-control equipment for German grid upgrades.", "**Solar inverters**: EPC contractors turning away from Chinese kits.", "**The US**: about ₹30cr of sales, targeted at ₹100cr.", "**Die-casting shrinking on purpose** as it exits unprofitable contracts, which cuts sales but helps margin."],
+        inputs: "**Electronic parts and circuit boards**, copper and steel for current transformers, and **aluminium** for die-casting. Materials were 38% of sales and staff 30% in FY26.",
+        costEffect: "**Mostly insulated.** Core products earn 60–70% gross margins, so a metal spike barely moves them; die-casting is the exposed part. **Rule of thumb:** a 10% rise in material costs not passed on would cut the margin by about 4 points. **What happened:** circuit-board prices were flat over the chart period, and the margin rose from about 10% to 17% as die-casting losses shrank.",
+        competitors: [{ name: 'Secure Meters, Schneider, Siemens', note: 'Rivals in panel meters and power-quality analysers.' }, { name: 'Fluke, Megger', note: 'Global names in test and measurement tools.' }, { name: 'Chinese inverter makers', note: 'The main competition in solar inverters.' }],
+        position: "**A niche instrument maker with its own designs**, selling in India, Europe, the US and China; small in each market.",
+        money: "Net cash about ₹121cr at FY26 (Screener); the company puts it at ₹161cr in June 2026. Gross debt is ₹81cr and the cash cycle 184 days. CRISIL upgraded it to BBB+ in March 2026. An inverter customer claims ₹6.58cr (disputed). Promoters hold **69%**; in August a press report said they were talking to buyers, and the company did not deny it.",
+        watch: ["Die-casting breakeven by the end of FY27.", "Any sale or demerger of die-casting.", "Any change of control after the stake-sale report."],
+        charts: electricalEquipmentCharts['Rishabh Instruments'],
+    },
 ];
 
 export const electricalEquipmentBusinesses = { intro, profiles };

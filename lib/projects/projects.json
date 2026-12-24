@@ -4469,7 +4469,7 @@
   {
    "id": "gk-energy-msedcl-bess",
    "company": "GK Energy",
-   "sector": "Construction",
+   "sector": "Pumps Comp & Eng",
    "name": "Maharashtra battery-storage project",
    "what": "150 MW / 300 MWh battery project for the Maharashtra power distributor, won on 21 September 2026, paid monthly for 15 years",
    "adds": "About ₹42.8cr a year for 15 years",
@@ -6170,7 +6170,7 @@
   {
    "id": "rishabh-instruments-nashik",
    "company": "Rishabh Instruments",
-   "sector": "Electrical Transformers",
+   "sector": "Electrical Equipment",
    "name": "New Nashik manufacturing facility",
    "what": "A new facility (one floor for automated solar-inverter lines) that roughly doubles production capacity, built for 2.5 times today's output over 4–5 years",
    "cost": "not disclosed",
@@ -6184,7 +6184,7 @@
   {
    "id": "rishabh-instruments-ct-lines",
    "company": "Rishabh Instruments",
-   "sector": "Electrical Transformers",
+   "sector": "Electrical Equipment",
    "name": "Current-transformer capacity",
    "what": "Raising current-transformer output from about 6,000 to 10,000 a day for metering and data centres",
    "adds": "about two-thirds more current-transformer output",
@@ -6887,7 +6887,7 @@
   {
    "id": "steelcast-new-foundry",
    "company": "Steelcast",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "name": "New foundry (8,500 + 3,250 tonnes)",
    "what": "Board-approved greenfield steel foundry for castings of 5–1,000 kg, enlarged on 13 Nov 2026 with 3,250 tonnes for heavier castings up to about 3.5 tonnes (from 2.5 tonnes), for construction, mining and earthmoving",
    "cost": "₹151cr over FY27–FY28 from own cash (₹120cr approved first, ₹31cr added on 13 Nov 2026)",
@@ -6907,7 +6907,7 @@
   {
    "id": "steelcast-renewables",
    "company": "Steelcast",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "name": "3.8 MW solar and wind power",
    "what": "A 2.4 MW wind-solar hybrid plant and a 1.4 MW solar plant to cut gas and power costs",
    "expectedStart": "Q3 FY27",
@@ -6920,7 +6920,7 @@
   {
    "id": "aia-engineering-ghana-china",
    "company": "AIA Engineering",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "name": "Plants in Ghana and China",
    "what": "About 100,000 tonnes of new capacity split between Ghana (site chosen, talks with government) and China (a small lab-type unit set up so far)",
    "status": "planned",
@@ -6931,7 +6931,7 @@
   {
    "id": "aia-engineering-corporate-house",
    "company": "AIA Engineering",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "name": "Corporate house and land for expansion",
    "what": "A corporate office on land already contracted, plus land bought for future expansion",
    "cost": "₹170–200cr for the office over FY27–FY28, plus ₹50–100cr of land",
@@ -6943,7 +6943,7 @@
   {
    "id": "aia-engineering-hybrid-power",
    "company": "AIA Engineering",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "name": "Hybrid solar-wind power project",
    "what": "Group-captive hybrid power plant of 100 MW rated capacity",
    "cost": "about ₹30cr of balancing capex left, spent in Q1 FY27",
@@ -6956,7 +6956,7 @@
   {
    "id": "aia-engineering-gidc-brownfield",
    "company": "AIA Engineering",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "name": "Brownfield expansion near Ahmedabad (paused)",
    "what": "Paused brownfield expansion at a GIDC estate near Ahmedabad that can be finished in 6–12 months",
    "adds": "50,000–75,000 tonnes a year",
@@ -7097,7 +7097,7 @@
   {
    "id": "synergy-green-45kt-foundry",
    "company": "Synergy Green",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "name": "Foundry expansion to 45,000 t and new machining plant",
    "what": "Brownfield foundry expansion from 30,000 to 45,000 tonnes and a 20,000-tonne machining and coating plant next door",
    "adds": "₹500cr FY27 sales target (+33%) and a 3-point margin rise",
@@ -7109,7 +7109,7 @@
   {
    "id": "synergy-green-100kt-land",
    "company": "Synergy Green",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "name": "Land and next plant toward 100,000 tonnes",
    "what": "A second piece of land for a new plant taking capacity toward 100,000 tonnes; partly funded by new shares in 2028",
    "cost": "land about ₹25cr from own cash; the plant once put at ₹500–600cr",
@@ -14644,7 +14644,7 @@
   {
    "id": "behari-lal-engineering-unit3",
    "company": "Behari Lal Engineering",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "name": "Unit 3 centrifugal roll foundry",
    "what": "Third unit at Village Salani with new melting and vertical and horizontal centrifugal casting for ICDP and high-speed-steel rolls, which India mostly imports; funded from profits",
    "cost": "not yet disclosed",
@@ -14657,7 +14657,7 @@
   {
    "id": "behari-lal-engineering-ipo-upgrades",
    "company": "Behari Lal Engineering",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "name": "IPO-funded upgrades at both plants",
    "what": "Machinery and civil work at Facility 1 (₹19.6cr) and Facility 2 (₹36.7cr) for machining and melting upgrades, plus rooftop solar at each (₹3.4cr each)",
    "cost": "about ₹63cr (RHP)",

@@ -70,6 +70,7 @@ CONFIG = {
         'Servotech Renew': ('SERVOTECH', None, PCB, False),
         'RIR Power Electr': ('RIR', 'RIR_s', None, False),
         'Vivid Electromech': ('VIVIDEL_s', None, HR, False),
+        'Rishabh Instruments': ('RISHABH', None, PCB, False),
     },
     'electrical-transformers': {
         'Vilas Transcore': ('VILAS_s', None, COPPER, False),
@@ -80,7 +81,6 @@ CONFIG = {
         'Yash Highvoltage': ('544310_s', None, COPPER, False),
         'Quality Power El': ('QPOWER', None, ALU, False),
         'Transformers & Rect': ('TARIL', None, COPPER, False),
-        'Rishabh Instruments': ('RISHABH', None, PCB, False),
         'Schneider Ele. Infra': ('SCHNEIDER_s', None, COPPER, False),
     },
     'ems-electronics': {
@@ -105,6 +105,7 @@ CONFIG = {
         'Greaves Cotton': ('GREAVESCOT', None, CASTING, False),
         'Shakti Pumps': ('SHAKTIPUMP', None, COPPER, False),
         'Oswal Pumps': ('OSWALPUMPS', None, COPPER, False),
+        'GK Energy': ('GKENERGY', None, None, False),
     },
     'elect-and-refrac': {
         'HEG': ('HEGAM', None, PETCOKE, False),
@@ -269,6 +270,7 @@ CONFIG = {
         'Le Travenues Techno': ('IXIGO', None, ATF, True),
         'Thomas Cook India': ('THOMASCOOK', None, ATF, True),
         'Yatra Online': ('YATRA', None, ATF, True),
+        'TBO Tek': ('TBOTEK', None, ATF, True),
     },
     'hardware': {
         'Netweb Technologies': ('NETWEB_s', None, None, True),
@@ -332,7 +334,6 @@ CONFIG = {
         'Swiggy': ('SWIGGY', None, None, True),
         'Urban Company': ('URBANCO', None, None, True),
         'Pine Labs': ('PINELABS', None, None, True),
-        'TBO Tek': ('TBOTEK', None, ATF, True),
         'Cartrade Tech': ('CARTRADE', None, None, True),
         'BlackBuck': ('BLACKBUCK', None, HSD, True),
         'Macfos': ('543787_s', None, PCB, False),
@@ -557,7 +558,6 @@ CONFIG = {
         'H.G. Infra Engg.': ('HGINFRA', None, ('Bitumen', 'Bitumen'), False),
         'Interarch Building': ('INTERARCH_s', None, HR, False),
         'Patel Engineering': ('PATELENG', None, None, False),
-        'GK Energy': ('GKENERGY', None, None, False),
         'EPack Prefab Techno.': ('EPACKPEB', None, HR, False),
         'Pennar Industries': ('PENIND', None, HR, False),
         'Capacite Infraproj.': ('CAPACITE', None, None, False),
@@ -661,12 +661,15 @@ CONFIG = {
         'Fairchem Organics': ('FAIRCHEMOR_s', None, None, True),
         'Chembond Chemicals': ('CHEMBONDCH', None, None, True),
     },
+    'personal-care': {
+        'Honasa Consumer (Mamaearth)': ('HONASA', None, None, True),
+        'Jyothy Labs': ('JYOTHYLAB_s', None, None, True),
+    },
     'consumer-durables': {
         'Voltas': ('VOLTAS', None, COPPER, True),
         'Blue Star': ('BLUESTARCO', None, COPPER, True),
         'Kajaria Ceramics': ('KAJARIACER', None, None, True),
         'Century Plyboards(I)': ('CENTURYPLY', None, None, True),
-        'Honasa Consumer (Mamaearth)': ('HONASA', None, None, True),
         'Kansai Nerolac': ('KANSAINER', None, None, True),
         'Akzo Nobel': ('JSWDULUX', None, None, True),
         'Crompt.Greaves Cons.': ('CROMPTON', None, COPPER, True),
@@ -676,7 +679,6 @@ CONFIG = {
         'Relaxo Footwears': ('RELAXO_s', None, None, True),
         'Eureka Forbes': ('EUREKAFORB', None, None, True),
         'TTK Prestige': ('TTKPRESTIG', None, ALU, True),
-        'Jyothy Labs': ('JYOTHYLAB_s', None, None, True),
         'Cera Sanitaryware': ('CERA_s', None, None, True),
         'Sheela Foam': ('SFL', None, None, True),
         'Borosil': ('BOROLTD', None, None, True),

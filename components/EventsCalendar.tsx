@@ -4,6 +4,7 @@ import { ExternalLink, Search } from 'lucide-react';
 import type { CompanyEvent } from '@/lib/events/types';
 import type { QuarterResult } from '@/lib/results/types';
 import { ResultCard } from './ResultCard';
+import { displayCase } from '@/lib/display-name';
 
 type Row = CompanyEvent & { inPortfolio?: boolean; /** The quarter's figures and view, once the results are out. */ result?: QuarterResult };
 
@@ -77,8 +78,8 @@ export function EventsCalendar({ events, today, initialQuery = '', onCompany }: 
                         {list.map(e => (
                             <div key={`${e.company}-${e.kind}`} className="px-3 py-2 flex flex-wrap items-center gap-2">
                                 {onCompany
-                                    ? <button onClick={() => onCompany(e.company)} title="Show this company on the dashboard" className="text-[13px] font-semibold text-gray-800 hover:text-[#4A7AAF] hover:underline">{e.company}</button>
-                                    : <span className="text-[13px] font-semibold text-gray-800">{e.company}</span>}
+                                    ? <button onClick={() => onCompany(e.company)} title="Show this company on the dashboard" className="text-[13px] font-semibold text-gray-800 hover:text-[#4A7AAF] hover:underline">{displayCase(e.company)}</button>
+                                    : <span className="text-[13px] font-semibold text-gray-800">{displayCase(e.company)}</span>}
                                 <span className={`px-1.5 rounded border text-[10px] font-semibold uppercase ${KIND[e.kind].chip}`}>{KIND[e.kind].label}</span>
                                 {e.time && <span className="text-[12px] text-gray-700">{e.time}</span>}
                                 {e.quarter && <span className="text-[11px] text-gray-400">{e.quarter}</span>}

@@ -5,6 +5,7 @@ import type { QuarterResult } from '@/lib/results/types';
 import { ResultCard } from './ResultCard';
 import { companyHref } from '@/lib/company-link';
 import { useMoreRows } from './useMoreRows';
+import { displayCase } from '@/lib/display-name';
 
 // The Filings panel's Results and Calls tabs: every result read the night it came out (with the
 // overnight view), and every earnings call analysed in the last two months (score, guidance, the
@@ -55,7 +56,7 @@ function Name({ r, onCompany }: { r: Extra & { company: string }; onCompany?: (c
         <>
             {/* Opens the company's row on the dashboard in a new tab. */}
             <a href={companyHref(r.company)} target="_blank" rel="noopener" title="Open this company on the dashboard (new tab)"
-                className="text-[13px] font-semibold text-gray-800 hover:text-[#4A7AAF] hover:underline">{r.company}</a>
+                className="text-[13px] font-semibold text-gray-800 hover:text-[#4A7AAF] hover:underline">{displayCase(r.company)}</a>
         </>
     );
 }

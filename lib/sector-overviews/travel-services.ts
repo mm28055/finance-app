@@ -27,10 +27,11 @@ export const travelServices: SectorOverview = {
             'Le Travenues Techno': 20,
             'Yatra Online': 15,
             'Thomas Cook India': 10,
+            'TBO Tek': 20,
         },
     },
     standfirst:
-        "Four companies that earn money when people travel, in very different ways. BLS International runs visa and passport centres for governments and is paid a fee by every applicant. ixigo and Yatra are online travel agents that take a small cut of each ticket or hotel booking. Thomas Cook sells foreign exchange, holidays and resort stays. This year the Middle East conflict, airline capacity cuts and dearer jet fuel hit the booking businesses hard, while the visa business barely noticed. This update draws on each company's last two earnings calls, their presentations, FY26 annual reports and CRISIL's rating reports, which turned up audit gaps, disputed claims and a cut growth target that the calls barely mentioned. Every chart uses filed results and five years of history.",
+        "Five companies that earn money when people travel, in very different ways. BLS International runs visa and passport centres for governments and is paid a fee by every applicant. ixigo and Yatra are online travel agents that take a small cut of each ticket or hotel booking; TBO Tek, which joined from Platform Cos on 24 December 2026, does the same for travel agents worldwide. Thomas Cook sells foreign exchange, holidays and resort stays. This year the Middle East conflict, airline capacity cuts and dearer jet fuel hit the booking businesses hard, while the visa business barely noticed. This update draws on each company's last two earnings calls, their presentations, FY26 annual reports and CRISIL's rating reports, which turned up audit gaps, disputed claims and a cut growth target that the calls barely mentioned. Every chart uses filed results and five years of history.",
     lastUpdated: '2026-09-27',
     asOfQuarter: 'Q1 FY27',
 
@@ -48,6 +49,7 @@ export const travelServices: SectorOverview = {
                 'Le Travenues Techno': [7, -2, 8, 6, 6],
                 'Yatra Online': [11, 7, 9, 6, 7],
                 'Thomas Cook India': [5, 5, 5, 4, 4],
+                'TBO Tek': [14, 15, 13, 13, 15],
             },
             cellNotes: {
                 'Le Travenues Techno': 'Q2 FY26 negative on filed figures; the company reports a positive adjusted EBITDA for that quarter.',
@@ -67,9 +69,11 @@ export const travelServices: SectorOverview = {
                 'Le Travenues Techno': [74, 37, 32, 8, 13],
                 'Yatra Online': [108, 48, 9, -14, -10],
                 'Thomas Cook India': [14, 3, 4, -10, -13],
+                'TBO Tek': [22, 26, 86, 83, 81],
             },
             cellNotes: {
                 'BLS International': 'Includes acquisitions, such as iDATA in visas and Atyati in banking services.',
+                'TBO Tek': 'Reported growth since Q3 FY26 includes an acquired business; the company reports organic growth separately.',
             },
         },
         {
@@ -86,6 +90,7 @@ export const travelServices: SectorOverview = {
                 'Le Travenues Techno': [-9, 8, 7, 13, 7],
                 'Yatra Online': [-7, 14, 4, 5, 7],
                 'Thomas Cook India': [-11, 5, 19, 19, 15],
+                'TBO Tek': [18, 53, 43, 27, 18],
             },
         },
         {
@@ -102,6 +107,10 @@ export const travelServices: SectorOverview = {
                 'Le Travenues Techno': [8, 9, 15, 15, 14],
                 'Yatra Online': [358, 276, 389, 251, 194],
                 'Thomas Cook India': [45, 41, 32, 28, 29],
+                'TBO Tek': [null, null, null, null, null],
+            },
+            cellNotes: {
+                'TBO Tek': 'Not meaningful: it books only its commission as revenue, while money owed by travel agents is the full booking value.',
             },
         },
         {
@@ -117,6 +126,7 @@ export const travelServices: SectorOverview = {
                 'Le Travenues Techno': [null, 107, 113, 169, 316, 189],
                 'Yatra Online': [null, null, null, -202, 95, null],
                 'Thomas Cook India': [null, 365, 190, 150, 150, 202],
+                'TBO Tek': [619, 125, 87, 101, -6, 81],
             },
             cellNotes: {
                 'Yatra Online': 'Operating cash was negative every year from FY22 to FY25 as credit to corporate customers grew; FY26 was the first positive year (₹76cr).',
@@ -137,6 +147,7 @@ export const travelServices: SectorOverview = {
                 'Le Travenues Techno': [-9.5, 5.2, 5.5, 12.9, 14.3, 8.7],
                 'Yatra Online': [-47.0, -44.3, -40.0, -15.0, 3.1, -18.5],
                 'Thomas Cook India': [-10.6, 11.5, 9.9, 7.4, 6.2, 7.2],
+                'TBO Tek': [38.1, 21.6, 13.5, 13.6, -3.3, 10.2],
             },
         },
         {
@@ -154,6 +165,7 @@ export const travelServices: SectorOverview = {
                 'Le Travenues Techno': [null, -4.5, -3.2, -5.0, -15.4],
                 'Yatra Online': [null, 2.1, null, -0.5, 0.1],
                 'Thomas Cook India': [null, -1.8, -2.1, -1.4, -2.0],
+                'TBO Tek': [-13.8, -3.1, -2.5, -4.4, -2.1],
             },
         },
         {
@@ -170,6 +182,7 @@ export const travelServices: SectorOverview = {
                 'Le Travenues Techno': [0.5, 1.0, 1.1, 0.4, 1.7, 1.1],
                 'Yatra Online': [5.1, 4.1, 6.3, 3.7, 4.5, 4.5],
                 'Thomas Cook India': [3.3, 1.3, 1.4, 1.4, 1.5, 1.5],
+                'TBO Tek': [2.9, 0.7, 2.7, 3.1, 2.5, 2.4],
             },
         },
         {
@@ -540,6 +553,12 @@ export const travelServices: SectorOverview = {
             what: "India's largest managed corporate-travel company (1,300-plus large clients, about 60,000 small ones), with events, expense software, a consumer booking site and a Middle East partnership with Kanoo Travel.",
             view: "**Sticky clients, a bad year and slow cash.** 97% retention and steady new wins, but Q1 adjusted EBITDA fell 39%, profit was ₹0.3cr, receivables sit at 194 days and the corporate card is delayed. Its auditor has flagged a SEBI query on IPO money, and contingent claims are ₹131cr. The price needs about {need:Yatra Online|24}% a year against my ~15%. 15 Dec 2026: ixigo agreed to buy the US parent's 55.59% at ₹110 a share, which triggers an open offer to public holders at the same price, about 12% above the market then. The old plan to merge the parent into the Indian company now looks unlikely to go ahead. Pass stands: for a holder the offer is the exit.",
             watch: 'The ixigo open offer at ₹110 (approvals and timing); the SEBI query closed; receivables and the corporate card.',
+        },
+        {
+            company: 'TBO Tek', rank: 5, stance: 'PRICED', segment: ONLINE,
+            what: "A marketplace where about 50,000 travel agents worldwide book hotels, flights and other travel; bought Classic Vacations, a US luxury-travel wholesaler, in October 2025.",
+            view: "**Good platform, legal overhang.** Reported revenue rose 81%, but organic bookings rose 22% and organic adjusted operating profit 25%, and cash rose ₹392cr. A FEMA case with a penalty of up to three times ₹71.2cr is pending, and the Middle East is flat. The price needs about {need:TBO Tek|28}% a year against my ~20%.",
+            watch: 'The FEMA adjudication; organic gross-profit growth back above 20%; Classic Vacations on TBO\'s platform by end-2026.',
         },
     ],
 

@@ -8,12 +8,11 @@ const FY = ['FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 
 // Segment labels. The metric grid, the moat table and the company cards are grouped by these.
 const SPECIAL = 'Specialists — wear parts and steel castings for mines, machines and railways';
-const AUTO = 'Truck and tractor parts — forgings and iron castings';
 const WIND = 'Wind turbine castings';
 
 export const forging: SectorOverview = {
-    sector: 'Forging',
-    title: 'Forging',
+    sector: 'Castings & Wear Parts',
+    title: 'Castings & Wear Parts',
     format: 'ranked',
     businesses: forgingBusinesses,
     moatCompact: true,

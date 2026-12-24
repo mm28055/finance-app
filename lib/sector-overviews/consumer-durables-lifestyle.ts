@@ -8,7 +8,6 @@ const FY = ['FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 
 // Segment labels. The metric grid, the moat table and the company cards are grouped by these.
 const FOOT = 'Footwear makers';
-const CARE = 'Personal and home care brands';
 const SLEEP = 'Mattresses and sleep';
 
 export const consumerDurablesLifestyle: SectorOverview = {
@@ -23,9 +22,6 @@ export const consumerDurablesLifestyle: SectorOverview = {
         inputs: consumerDurablesValuationInputs,
         // My base-case earnings growth, % a year over three to five years (section 6).
         myGrowth: {
-            'Jyothy Labs': 11,
-            'Bajaj Consumer Care': 13,
-            'Honasa Consumer (Mamaearth)': 20,
             'Campus Activewear': 15,
             'Wakefit Innovations': 11,
             'Sheela Foam': 13,
@@ -33,7 +29,7 @@ export const consumerDurablesLifestyle: SectorOverview = {
         },
     },
     standfirst:
-        "Seven brand businesses whose returns depend on the strength of a name and the reach of a shop network, not on the size of a factory. This is one of five groups on the Consumer Durables page; the others cover cooling and electrical appliances, kitchen and houseware, paints and coatings, and tiles, bath and wood panels. Two make footwear and sell it through dealers: **Relaxo** (Sparx and Flite slippers and shoes) and **Campus Activewear** (India's largest sports-shoe brand). On 21 December 2026 the shoe-store chains **Metro Brands** and **Bata India** moved to Retail, and **Mayur Uniquoters** (synthetic leather, mostly for car seats) moved to Auto Related. Three are household and personal-care brands: **Honasa Consumer** (Mamaearth and The Derma Co), **Jyothy Labs** (Ujala, Exo, Henko, Margo) and **Bajaj Consumer Care** (Almond Drops hair oil and Banjara's). Two sell mattresses: **Sheela Foam** (Sleepwell and Kurlon) and **Wakefit**, which listed in December 2025. This edition was built from both earnings calls for every company (Relaxo held no Q1 call, so its Q2 and Q4 FY26 calls were used), the Q1 FY27 presentations, the FY26 annual reports, rating reports from CARE, ICRA, CRISIL and India Ratings, and sector work on GST, footwear, mattress and synthetic-leather markets. The headline: the September 2025 GST cut helped every company here, but Q1 FY27 growth was mostly price, not volume, and crude-linked inputs squeezed Jyothy and Sheela Foam hardest. The annual reports turned up more than the calls did: auditors could not confirm that accounting edit logs were kept at **Campus**, **Wakefit** and **Honasa**; **Bajaj Consumer** paid ₹27cr to promoter companies ‘against residential flats’, which the annual report does not explain, on top of ₹11cr a year of royalty to its promoter; a depreciation change adds about ₹35–40cr a year to **Sheela Foam**'s pre-tax profit; a ₹98cr tax credit props up **Wakefit**'s trailing profit; **Mayur**'s auditor flagged a ₹102.7cr loss-making plant; **Bata** pays about ₹92cr a year to its parent's group companies; and **Jyothy** lost two licensed brands to Henkel and is now in arbitration. Every chart uses filed results.",
+        "Four brand businesses whose returns depend on the strength of a name and the reach of a shop network, not on the size of a factory. This is one of five groups on the Consumer Durables page; the others cover cooling and electrical appliances, kitchen and houseware, paints and coatings, and tiles, bath and wood panels. Two make footwear and sell it through dealers: **Relaxo** (Sparx and Flite slippers and shoes) and **Campus Activewear** (India's largest sports-shoe brand). On 21 December 2026 the shoe-store chains **Metro Brands** and **Bata India** moved to Retail, and **Mayur Uniquoters** (synthetic leather, mostly for car seats) moved to Auto Related. The household and personal-care brands (Honasa, Jyothy Labs, Bajaj Consumer Care and Emami) moved to their own sector, Personal & Home Care, on 24 December 2026. Two sell mattresses: **Sheela Foam** (Sleepwell and Kurlon) and **Wakefit**, which listed in December 2025. This edition was built from both earnings calls for every company (Relaxo held no Q1 call, so its Q2 and Q4 FY26 calls were used), the Q1 FY27 presentations, the FY26 annual reports, rating reports from CARE, ICRA, CRISIL and India Ratings, and sector work on GST, footwear, mattress and synthetic-leather markets. The headline: the September 2025 GST cut helped every company here, but Q1 FY27 growth was mostly price, not volume, and crude-linked inputs squeezed Jyothy and Sheela Foam hardest. The annual reports turned up more than the calls did: auditors could not confirm that accounting edit logs were kept at **Campus**, **Wakefit** and **Honasa**; **Bajaj Consumer** paid ₹27cr to promoter companies ‘against residential flats’, which the annual report does not explain, on top of ₹11cr a year of royalty to its promoter; a depreciation change adds about ₹35–40cr a year to **Sheela Foam**'s pre-tax profit; a ₹98cr tax credit props up **Wakefit**'s trailing profit; **Mayur**'s auditor flagged a ₹102.7cr loss-making plant; **Bata** pays about ₹92cr a year to its parent's group companies; and **Jyothy** lost two licensed brands to Henkel and is now in arbitration. Every chart uses filed results.",
     lastUpdated: '2026-09-28',
     asOfQuarter: 'Q1 FY27',
 
@@ -47,19 +43,13 @@ export const consumerDurablesLifestyle: SectorOverview = {
             source: 'Filed quarterly results (Screener). Operating profit ÷ revenue. Consolidated unless noted as standalone.',
             note: "These are Screener’s operating margins on filed results. Three things distort them. The store-heavy companies (Metro, Bata, Wakefit) report under the lease rule (Ind AS 116), which moves store rent out of operating costs: Metro’s FY26 margin was about 21% before that rule (company), and Wakefit’s margin after rent was 9.1% in Q1 FY27 against 14% here. Q1 FY27 was flattered at Honasa by a one-time ESOP reversal (about 1.5 points), and Mayur’s 31% in Q4 FY26 was later put down to the rupee. Jyothy’s fall to 8% is crude-linked input costs, not a one-off. Bajaj Consumer’s climb from 15% to 24% is real but sits at the top of its own ‘low to mid 20s’ band. Relaxo, Jyothy, Campus and Wakefit are standalone.",
             values: {
-                'Honasa Consumer (Mamaearth)': [8, 9, 11, 12, 15],
                 'Relaxo Footwears': [15, 13, 10, 17, 15],
-                'Jyothy Labs': [17, 16, 15, 14, 8],
                 'Sheela Foam': [9, 10, 11, 11, 11],
                 'Campus Activewear': [14, 13, 19, 18, 14],
                 'Wakefit Innovations': [13, 11, 14, 10, 14],
-                'Bajaj Consumer Care': [15, 18, 18, 24, 24],
             },
             cellNotes: {
-                "Bajaj Consumer Care": "Company EBITDA was 23.7% in Q4 FY26 and 24.7% in Q1 FY27. The rise came from smaller packs at the same price (ml cuts), mix and fixed-cost savings; management says price will not lift it further and Q2 gross margin is under more pressure.",
-                "Honasa Consumer (Mamaearth)": "Q1 FY27 includes a one-time ESOP reversal worth about 1.5 points; management puts the clean margin at about 12%. Company margins use ‘like-for-like’ revenue and are about half a point lower.",
                 "Relaxo Footwears": "Standalone (no subsidiaries). Q1 FY27 held its margin because revenue per pair rose about 10% while pairs sold fell.",
-                "Jyothy Labs": "Standalone (its Bangladesh subsidiary was sold in March 2025). Gross margin fell from 48.0% to 38.5% in Q1 FY27 as LABSA rose 60–65% and packaging 50–55%.",
                 "Sheela Foam": "The Indian business earned only 9.0% in Q1 FY27 (gross margin 37.6% against 44.4%); Australia and Spain earned 13–15% on cheaper older stock, which management says fades from Q2.",
                 "Campus Activewear": "Standalone. Company ‘EBITDA’ includes other income (15.9% in Q1 FY27). The first two quarters are the weak ones; the second half of FY26 ran at about 19%.",
                 "Wakefit Innovations": "Standalone. Adds back about ₹21cr a quarter of store rent; after rent, the company’s ‘operating EBITDA’ was 9.1% in Q1 FY27 and 7.5% in FY26.",
@@ -74,19 +64,13 @@ export const consumerDurablesLifestyle: SectorOverview = {
             source: 'Filed quarterly revenue, each quarter against the same quarter a year earlier. Consolidated unless noted as standalone.',
             note: "Q1 FY27 growth was mostly price. Relaxo sold 2% fewer pairs for 8% more revenue, Mayur’s volume rose about 3% against 25% more revenue, and Bata’s volume rose 2.3%. The exceptions are Honasa (volume +30.5%) and Campus (+11.7%, about 40% of it school shoes). Bajaj Consumer’s Almond Drops grew ‘low teens’ in volume, but that is ‘adjusted’ for the ml it cut from each pack; in Q4 FY26 the adjusted figure was about 10% against mid-single digits unadjusted. Jyothy’s 3% is after losing Pril and Fa at the end of May; without them it grew 8.1%. Early FY26 figures for Relaxo and Bata are held down by distributors running down stock ahead of the September 2025 GST cut. Wakefit listed in December 2025 and Screener has no year-earlier figures for its first two columns.",
             values: {
-                'Honasa Consumer (Mamaearth)': [7, 16, 16, 23, 27],
                 'Relaxo Footwears': [-13, -7, 0, 8, 8],
-                'Jyothy Labs': [1, 0, 5, 8, 3],
                 'Sheela Foam': [1, 8, 11, 24, 26],
                 'Campus Activewear': [1, 16, 14, 12, 12],
                 'Wakefit Innovations': [null, null, 9, 14, 17],
-                'Bajaj Consumer Care': [11, 13, 31, 31, 25],
             },
             cellNotes: {
-                "Bajaj Consumer Care": "The company reports +28.3% for Q1 FY27 on net sales; Screener includes other operating income in the year-earlier base. Banjara’s (bought in May 2025, about 5% of sales) has no base in the first quarters of FY26.",
-                "Honasa Consumer (Mamaearth)": "Company ‘like-for-like’ growth adds back a Flipkart settlement change (₹29cr in Q1 FY27): 32% against 27% reported. Volume grew 30.5%.",
                 "Relaxo Footwears": "Standalone. Q1 FY27: pairs sold fell to 4.2 crore from 4.3 crore while revenue per pair rose about 10% to ₹166.",
-                "Jyothy Labs": "Standalone. Pril and Fa (about 7–8% of sales) left on 31 May 2026; excluding them Q1 FY27 grew 8.1% in value and 5.3% in volume (company).",
                 "Sheela Foam": "India grew 20% (mattress volume +6%, foam +4%); Australia grew 31% and Spain 54%.",
                 "Campus Activewear": "Standalone. Q1 FY27 volume +11.7% after an ~8% price rise on 1 April; marketplace fee netting took about 2.5 points off revenue.",
                 "Wakefit Innovations": "Standalone. Listed December 2025; no year-earlier quarters on Screener for Q1–Q2 FY26. Mattresses grew 27% in Q1 FY27.",
@@ -102,19 +86,13 @@ export const consumerDurablesLifestyle: SectorOverview = {
             source: 'Filed annual ratios (Screener): return on capital employed. Consolidated unless noted as standalone.',
             note: "Return on capital splits the group in three. Bajaj Consumer (30%), Jyothy (29%), Mayur (24%), Campus (21%), Metro (20%) and Honasa (19%) earn well above their cost of capital with little plant. Bata (13%) and Relaxo (11%) have seen returns sag as revenue stalled while store leases and idle plants stayed. Sheela Foam (6%) carries ₹1,612cr of goodwill and brands from buying Kurlon and overseas foam makers. Wakefit earned a positive return for the first time in FY26.",
             values: {
-                'Honasa Consumer (Mamaearth)': [5, 3, 16, 8, 19],
                 'Relaxo Footwears': [18, 12, 14, 11, 11],
-                'Jyothy Labs': [18, 31, 44, 37, 29],
                 'Sheela Foam': [18, 14, 8, 4, 6],
                 'Campus Activewear': [32, 23, 17, 20, 21],
                 'Wakefit Innovations': [-33, -29, 0, -2, 11],
-                'Bajaj Consumer Care': [26, 21, 23, 19, 30],
             },
             cellNotes: {
-                "Bajaj Consumer Care": "FY26 rose as the margin recovered and a ₹187cr buyback shrank the capital base; it earned 53–58% in FY17–FY19 when margins were over 30%.",
-                "Honasa Consumer (Mamaearth)": "FY25 fell because a distributor-stock correction caused a ₹31cr operating loss in Q2 FY25.",
                 "Relaxo Footwears": "Standalone. Plants ran at about 58% of capacity in FY26; capacity was cut from 10.5 to 9.1 lakh pairs a day in August 2026.",
-                "Jyothy Labs": "Standalone. Falling with margins, but still high because the business needs little capital (fixed assets turn over about 5.8 times a year).",
                 "Sheela Foam": "Held down by ₹1,612cr of goodwill and brands; management quotes about 18% excluding Kurlon intangibles and targets 20–25% within three years.",
                 "Campus Activewear": "Standalone; the company’s own figure was 22.4% in FY26.",
                 "Wakefit Innovations": "Standalone. First positive year; diluted by about ₹958cr of cash (company) after the December 2025 IPO.",
@@ -131,19 +109,13 @@ export const consumerDurablesLifestyle: SectorOverview = {
             source: 'Filed annual ratios (Screener): debtor days + inventory days − payable days. Consolidated unless noted as standalone.',
             note: "Footwear makers and retailers carry months of stock across sizes and styles: Metro held 273 days of inventory in FY26, Campus 207, Relaxo 184 and Bata 164. Mayur’s 197-day cycle comes from stock it keeps in the US for car makers. The brands that sell through FMCG distributors or online run far leaner: Honasa’s cycle is negative because suppliers are paid after customers, Wakefit’s is about two days, Jyothy’s is helped by distributors who pay in advance, and Bajaj Consumer’s has crept from about three weeks to six as organised trade grew.",
             values: {
-                'Honasa Consumer (Mamaearth)': [-105, -30, -71, -84, -71],
                 'Relaxo Footwears': [170, 121, 148, 155, 138],
-                'Jyothy Labs': [40, 41, 28, 45, 38],
                 'Sheela Foam': [40, 51, 34, 37, 31],
                 'Campus Activewear': [138, 161, 143, 118, 140],
                 'Wakefit Innovations': [61, 12, 0, 6, 2],
-                'Bajaj Consumer Care': [19, 17, 30, 31, 42],
             },
             cellNotes: {
-                "Bajaj Consumer Care": "Debtor days rose from 8 (FY22) to 24 (FY26) as supermarkets, online and quick commerce, which buy on credit, reached nearly 30% of sales; stock is about 52 days.",
-                "Honasa Consumer (Mamaearth)": "FY26: payable days 193 against inventory 92 and debtors 30.",
                 "Relaxo Footwears": "Standalone. Stock rose by about ₹99cr in Q1 FY27, although management says it is buying cautiously.",
-                "Jyothy Labs": "Standalone. Much of general trade pays in advance; distributors hold 15–20 days of stock.",
                 "Campus Activewear": "Standalone. Inventory rose to ₹500cr at June 2026 from ₹415cr at March for the festive season; 158 franchise stores moved to sale-or-return, which keeps their stock on Campus’s books.",
                 "Wakefit Innovations": "Standalone. Online customers pay upfront; about 109 days of stock are matched by about 108 days of payables.",
             },
@@ -158,19 +130,13 @@ export const consumerDurablesLifestyle: SectorOverview = {
             source: 'Filed cash-flow statements and P&L (Screener). The last column uses all five years. Consolidated unless noted as standalone.',
             note: "Tax comes out of cash but not out of operating profit, so 70–90% is healthy. The steadiest converters are Sheela Foam (94% over five years), Jyothy (86%), Bata and Relaxo (75% each) and Bajaj Consumer (74%). Metro (69%), Campus and Mayur (63% each) lose cash to stock. Honasa’s and Wakefit’s early years are meaningless because operating profit was tiny or negative. For the store chains, the lease rule moves rent into financing cash flow, which flatters operating cash.",
             values: {
-                'Honasa Consumer (Mamaearth)': [375, -226, 170, 146, 60, 98],
                 'Relaxo Footwears': [13, 117, 57, 105, 92, 75],
-                'Jyothy Labs': [81, 104, 95, 62, 92, 86],
                 'Sheela Foam': [63, 73, 134, 98, 104, 94],
                 'Campus Activewear': [7, 50, 125, 96, 46, 63],
                 'Wakefit Innovations': [null, null, 225, 127, 132, 198],
-                'Bajaj Consumer Care': [74, 72, 75, 51, 89, 74],
             },
             cellNotes: {
-                "Bajaj Consumer Care": "FY25 dipped to 51% as receivables rose; FY26 recovered to 89% with operating cash of ₹197cr.",
-                "Honasa Consumer (Mamaearth)": "Operating profit was only ₹12cr in FY22 and ₹23cr in FY23, so those ratios mean little.",
                 "Relaxo Footwears": "Standalone.",
-                "Jyothy Labs": "Standalone.",
                 "Campus Activewear": "Standalone. FY26 fell to 46% as stock rose; free cash was only ₹46cr.",
                 "Wakefit Innovations": "Standalone. FY22–FY23 were loss-making, so the five-year figure compares cash with a small cumulative profit. About ₹80cr of FY26 store rent sits in financing cash flow.",
             },
@@ -185,18 +151,13 @@ export const consumerDurablesLifestyle: SectorOverview = {
             source: 'Filed cash-flow statements (Screener): operating cash minus spending on fixed assets, as a share of revenue. Consolidated unless noted as standalone.',
             note: "Metro, Bata, Jyothy, Bajaj Consumer and Mayur turn 10–17% of revenue into free cash over five years. Relaxo (4.5%) turns much less, after heavy plant spending on capacity it is now cutting. Sheela Foam’s five-year figure is negative only because Screener counts the FY24 Kurlon purchase as spending on fixed assets. The store chains’ figures are flattered because rent is paid through financing cash flow, not operating cash.",
             values: {
-                'Honasa Consumer (Mamaearth)': [4.5, -4.3, 11.6, 4.0, 5.6, 4.7],
                 'Relaxo Footwears': [-3.2, 7.7, -0.5, 10.4, 7.8, 4.5],
-                'Jyothy Labs': [8.0, 11.8, 15.3, 8.9, 11.7, 11.3],
                 'Sheela Foam': [1.2, 0.2, -65.2, 2.9, 7.1, -9.6],
                 'Campus Activewear': [-1.3, 3.8, 15.1, 11.0, 2.5, 6.4],
                 'Wakefit Innovations': [-38.2, -7.4, 5.3, 2.0, 14.4, -0.2],
-                'Bajaj Consumer Care': [13.4, 9.9, 11.3, 6.1, 14.1, 11.0],
             },
             cellNotes: {
-                "Bajaj Consumer Care": "FY26 free cash ₹164cr. The cash went on a ₹187cr buyback and about ₹120cr for Banjara’s, not on plants.",
                 "Relaxo Footwears": "Standalone.",
-                "Jyothy Labs": "Standalone.",
                 "Sheela Foam": "FY24 includes the Kurlon purchase, which Screener counts as spending on fixed assets.",
                 "Campus Activewear": "Standalone. FY26 leaves out the ~₹65cr Pantnagar land lease, paid as a lease; true FY26 investment was about ₹155cr.",
                 "Wakefit Innovations": "Standalone. FY26 leaves out about ₹80cr of store rent paid through financing cash flow; after rent, free cash was nearer ₹135cr (research estimate).",
@@ -213,19 +174,13 @@ export const consumerDurablesLifestyle: SectorOverview = {
             source: 'Filed balance sheets and P&L (Screener): borrowings (including lease liabilities) minus cash and treasury investments, ÷ operating profit. Consolidated unless noted as standalone.',
             note: "Below zero means net cash. Screener counts store and land leases as borrowings, which is why the retailers look indebted: Metro’s ₹1,570cr and Bata’s ₹1,387cr of ‘borrowings’ are almost all leases, and neither has bank debt. Only Sheela Foam carries real borrowing (₹714cr gross at March 2026, India Ratings), falling fast after the Kurlon purchase. Jyothy, Bajaj Consumer, Mayur, Relaxo and Honasa hold large treasuries.",
             values: {
-                'Honasa Consumer (Mamaearth)': [118.8, 67.7, -4.7, -7.1, -1.5],
                 'Relaxo Footwears': [-0.1, -0.4, -0.0, -0.4, -0.6],
-                'Jyothy Labs': [-0.2, -0.8, -0.6, -1.1, -1.7],
                 'Sheela Foam': [-0.6, -0.8, 1.9, 2.2, 0.7],
                 'Campus Activewear': [1.2, 1.2, 0.7, 0.8, 0.8],
                 'Wakefit Innovations': [null, null, 1.5, 3.9, -0.3],
-                'Bajaj Consumer Care': [-3.6, -4.1, -4.0, -4.0, -1.8],
             },
             cellNotes: {
-                "Bajaj Consumer Care": "Net cash fell from ₹509cr to ₹390cr in FY26 after the ₹187cr buyback and the Banjara’s purchase; CRISIL puts liquid surplus at about ₹409cr. No bank debt.",
-                "Honasa Consumer (Mamaearth)": "FY22–FY23 are huge only because operating profit was tiny (₹12cr and ₹23cr). No bank debt now; ₹135cr of leases.",
                 "Relaxo Footwears": "Standalone. No term debt; ₹233cr of leases against ₹436cr of investments.",
-                "Jyothy Labs": "Standalone. About ₹850cr of cash in August 2026 against ₹52cr of leases.",
                 "Sheela Foam": "FY24–FY25 reflect debt taken to buy Kurlon; ₹437cr is due for repayment in FY27. Leaves out corporate guarantees for the Australian and Spanish subsidiaries.",
                 "Campus Activewear": "Standalone. Bank debt only ₹36cr; the rest is ₹200cr of leases, against ₹132cr of cash and deposits.",
                 "Wakefit Innovations": "Standalone. The company reports about ₹958cr of investable cash at March 2026 against ₹272cr of leases; Screener’s cash and investment lines show much less of it.",
@@ -241,18 +196,13 @@ export const consumerDurablesLifestyle: SectorOverview = {
             source: 'Filed cash-flow statements (Screener): spending on fixed assets as a share of revenue. Consolidated unless noted as standalone.',
             note: "Mostly light. Honasa (0.6% of revenue) outsources all its manufacturing, Jyothy (1.7%) runs cheap multi-product plants, and Bajaj Consumer (1.2%) needs almost nothing to bottle hair oil. Metro and Bata spend on store fit-outs and IT; Bata’s franchisees pay for their own stores. Relaxo spent about 6% a year on plants it is now shrinking. Sheela Foam’s five-year figure is swollen by the Kurlon purchase.",
             values: {
-                'Honasa Consumer (Mamaearth)': [0.3, 0.8, 0.6, 1.0, 0.3, 0.6],
                 'Relaxo Footwears': [5.3, 6.6, 8.5, 4.2, 5.1, 6.0],
-                'Jyothy Labs': [1.2, 1.4, 1.3, 2.0, 2.3, 1.7],
                 'Sheela Foam': [5.7, 7.4, 78.8, 4.2, 3.6, 18.8],
                 'Campus Activewear': [2.8, 4.6, 3.1, 3.7, 5.1, 4.0],
                 'Wakefit Innovations': [14.8, 4.9, 2.9, 4.0, 2.0, 4.7],
-                'Bajaj Consumer Care': [1.2, 0.6, 0.5, 0.6, 2.8, 1.2],
             },
             cellNotes: {
-                "Bajaj Consumer Care": "FY26 spending jumped to ₹33cr from ₹5cr; the annual report shows ₹27cr paid that year to promoter companies ‘against residential flats’, which appears to be most of it. Normal capex is ₹5–6cr a year.",
                 "Relaxo Footwears": "Standalone. FY27 plan ₹180–200cr (moulds, a head office, machinery and 100 stores), none of it for new capacity.",
-                "Jyothy Labs": "Standalone.",
                 "Sheela Foam": "FY24 includes the Kurlon purchase.",
                 "Campus Activewear": "Standalone. FY26 leaves out the ~₹65cr Pantnagar land lease, recorded as a lease payment.",
                 "Wakefit Innovations": "Standalone. FY27 capex cut to ₹100–120cr, mostly stores and two very large Bangalore stores.",
@@ -269,12 +219,6 @@ export const consumerDurablesLifestyle: SectorOverview = {
             { key: 'cash', label: 'Cash and governance', description: 'Net cash, profit turning into cash, clean audits, stable management and fair dealing with minority shareholders.' },
         ],
         rows: [
-            { company: 'Jyothy Labs', trend: 'narrowing', trendNote: 'Operating margin 17% → 8% in a year; Pril and Fa lost to Henkel on 31 May; volume still +5.3% excluding them.',
-                grades: { brand: { grade: 'B', note: 'Ujala No.1 for four decades' }, reach: { grade: 'A', note: '1.4m direct outlets; cash in advance' }, cost: { grade: 'C', note: '~90% of inputs crude-linked' }, pricing: { grade: 'D', note: '~3% price against ~5% at rivals' }, cash: { grade: 'A', note: 'Debt-free; ~₹850cr cash (company, Aug)' } } },
-            { company: 'Bajaj Consumer Care', trend: 'widening', trendNote: 'Almond Drops unit volume up double digits in Q2 FY27; margin 13% (FY25) → 25%, held through costlier stock; but ~80% of sales from one brand.',
-                grades: { brand: { grade: 'A', note: '60%+ of light hair oil (CRISIL)' }, reach: { grade: 'A', note: '45 lakh outlets; Aarohan direct reach' }, cost: { grade: 'B', note: 'Own plants; LLP and oils volatile' }, pricing: { grade: 'B', note: 'ml cuts held volume; no more planned' }, cash: { grade: 'B', note: 'Net cash; promoter royalty and flats' } } },
-            { company: 'Honasa Consumer (Mamaearth)', trend: 'widening', trendNote: 'Volume +30.5% in Q1 FY27; face-cleanser share +138 bps (NielsenIQ); margin 3% (FY25) → about 12% clean.',
-                grades: { brand: { grade: 'A', note: 'Measured share gains; Derma Co ₹1,000cr' }, reach: { grade: 'B', note: '3 lakh outlets; 68% online' }, cost: { grade: 'B', note: 'No plants; suppliers fund stock' }, pricing: { grade: 'C', note: 'Easy switching; calibrated rises' }, cash: { grade: 'B', note: 'Audit-trail lapse; Dubai dispute' } } },
             { company: 'Campus Activewear', trend: 'widening', trendNote: 'Grew 12% against an industry at 7–8% in FY26; an 8% price rise held with Q1 volume +11.7%.',
                 grades: { brand: { grade: 'A', note: 'No.1 sports brand; ~17% share' }, reach: { grade: 'B', note: '31,000 retailers; 46% direct' }, cost: { grade: 'A', note: '60–90-day in-house supply chain' }, pricing: { grade: 'B', note: '8% rise held; volume up' }, cash: { grade: 'C', note: 'Audit-trail remark; CFO left' } } },
             { company: 'Wakefit Innovations', trend: 'widening', trendNote: 'First profitable year, 27 stores opened in Q1 FY27, but rivals match prices and entry barriers are low.',
@@ -607,43 +551,25 @@ export const consumerDurablesLifestyle: SectorOverview = {
 
     verdicts: [
         {
-            company: 'Jyothy Labs', rank: 1, stance: 'HARVEST', segment: CARE,
-            what: "A home and personal care company selling Ujala, Henko, Exo, Maxo, Margo and Neem through about 4 million shops; fabric care is about half of sales and home care about a third.",
-            view: "**A good franchise in a bad quarter.** It is debt-free with about ₹850cr of cash (company, August), earns a 29% return on capital and converts profit to cash well. But Q1 FY27's operating margin halved to 8% on crude-linked inputs, it realised only about 3% of price against rivals' 5%, and it lost Pril and Fa (7–8% of sales) to Henkel and is in arbitration. The price needs about {need:Jyothy Labs|16}% a year against my ~11%. **13 Dec 2026 (Q2 call, 4 Nov):** the business kept growing (12.4% in value and 8.1% in volume excluding Pril and Fa), but the gross margin fell to 34.8% from 48.1% a year earlier and the operating margin to 2.5%, so profit was only ₹10.6cr; management gives no guide and says a full H2 recovery 'cannot be assumed'. The board approved a ₹147cr tender buyback at ₹215 in which the promoters will not take part. It stays follow on its cash and brands; the margin, not demand, is the question.",
-            watch: 'Gross margin rising from 34.8% in Q3 and Q4 as crude-linked costs ease and more price rises land; the operating margin back in double digits; volume growth staying high single-digit without Pril; the size and price of any acquisition.',
-        },
-        {
-            company: 'Bajaj Consumer Care', rank: 2, stance: 'PRICED', segment: CARE,
-            what: "A hair-oil and personal-care company built on Bajaj Almond Drops, the leading light hair oil (about 80% of sales), plus Bajaj coconut oil, Banjara's herbal hair and skin care, Amla and Nomarks, sold through 45 lakh shops.",
-            view: "**A real turnaround, at a price that now fits.** Revenue grew 21% in FY26 and 28% in H1 FY27 (company) after four flat years, the operating margin rose from 13% to 25% and held there through the costlier Q2, return on capital is 30%, and it holds ₹390cr of net cash after a ₹187cr buyback. But the margin is at the top of management's own band, partly thanks to smaller packs at the same price, one brand still makes about 80% of sales, and ₹27cr went to promoter companies for residential flats with no explanation. The price needs about {need:Bajaj Consumer Care|14}% a year against my ~13%. 23 Oct 2026: moved from wait to follow; the price fits and the margin held, but the flat payments still need explaining. **28 Oct 2026:** Q2 revenue rose 26% and profit 67% at a 25% margin, and the price still fits; an independent director on the audit committee resigned on 14 October for health and work reasons. The flat payments are still unexplained, so it stays follow.",
-            watch: 'Volume holding after the Q3 price rise and smaller packs; the growth brands moving from ₹225cr toward ₹500cr; an explanation of the flat purchases and no further payments to promoter companies.',
-        },
-        {
-            company: 'Honasa Consumer (Mamaearth)', rank: 3, stance: 'PRICED', segment: CARE,
-            what: "A house of beauty and personal-care brands (Mamaearth, The Derma Co, Aqualogica, Dr. Sheth's, BBlunt, Reginald, FIKN), made by contract makers and sold 68% online.",
-            view: "**A real turnaround, priced for its whole five-year plan.** Volume rose 30.5% in Q1 FY27, NielsenIQ shows share gains in face cleansers and shampoo, and the clean operating margin is about 12%, up from 3% in FY25. But the Q1 margin included a one-time ESOP gain, a nutraceutical deal was cancelled within two months, and one system ran without an edit log. The price needs about {need:Honasa Consumer (Mamaearth)|26}% a year against my ~20%.",
-            watch: 'Clean margin rising toward 11–12% for FY27 as guided; share gains continuing offline; no repeat of the FY25 distributor-stock correction.',
-        },
-        {
-            company: 'Campus Activewear', rank: 4, stance: 'SCALEUP', segment: FOOT,
+            company: 'Campus Activewear', rank: 1, stance: 'SCALEUP', segment: FOOT,
             what: "India's largest sports and athleisure footwear brand, selling about 26 million pairs a year at about ₹680 a pair through 31,000 retailers, its own stores and online.",
             view: "**Taking share, with controls to prove.** It grew 12% against an industry at 7–8% in FY26, held an 8% price rise with volume up 11.7%, and builds its own sneaker uppers. But free cash fell to ₹46cr, stock rose to ₹500cr, its CFO resigned in June, and the auditor said its FY26 audit trail was not preserved. The price needs about {need:Campus Activewear|22}% a year against my ~15%.",
             watch: 'Margin back in the 17–19% band in the second half; festive sell-through bringing stock back toward ₹415cr; a clean FY27 audit-trail report.',
         },
         {
-            company: 'Wakefit Innovations', rank: 5, stance: 'SCALEUP', segment: SLEEP,
+            company: 'Wakefit Innovations', rank: 2, stance: 'SCALEUP', segment: SLEEP,
             what: "A direct-to-consumer home brand: mattresses (about two-thirds of sales), furniture and furnishings, made in its own plants and sold online and through 165 of its own stores; listed December 2025.",
             view: "**Improving fast, but thinly profitable underneath.** Revenue grew 17% in Q1 FY27, stores pay back in about a year, and it holds about ₹958cr of cash (company; ₹51cr of net cash on Screener). But margin after rent was 7.5% in FY26, trailing profit includes a ₹98cr tax credit, 43% of Q1 pre-tax profit was interest, and it has had three CFOs since 2023. The price needs about {need:Wakefit Innovations|15}% a year against my ~11% (about 21% on underlying profit).",
             watch: 'Margin after rent above 8% through the second half; about 80 stores opened this year; the first Jumbo store opening by mid-2027.',
         },
         {
-            company: 'Sheela Foam', rank: 6, stance: 'TURNAROUND', segment: SLEEP,
+            company: 'Sheela Foam', rank: 3, stance: 'TURNAROUND', segment: SLEEP,
             what: "India's largest foam and mattress maker (Sleepwell, Kurlon), with foam businesses in Australia and Spain and about 35% of the furniture-rental company Furlenco.",
             view: "**Recovering, but the returns and the accounting need work.** Revenue grew 26% in Q1 FY27, operating profit rose 45% and debt is being repaid. But Indian volume grew only 4–6%, return on capital is 6% on ₹1,612cr of goodwill and brands, the 15% margin goal slipped to FY28, and a depreciation change adds about ₹35–40cr a year to pre-tax profit. The price needs about {need:Sheela Foam|19}% a year against my ~13%.",
             watch: 'Indian mattress volume back near 10% in the festive quarters; margin inside the 11–12% band; the Furlenco IPO decision.',
         },
         {
-            company: 'Relaxo Footwears', rank: 7, stance: 'TURNAROUND', segment: FOOT,
+            company: 'Relaxo Footwears', rank: 4, stance: 'TURNAROUND', segment: FOOT,
             what: "India's largest non-leather footwear maker by volume: Sparx, Flite and Relaxo slippers, sandals and sports shoes, made in its own plants and sold through 70,000+ retailers.",
             view: "**Cash-rich, but volume keeps falling.** It has no term debt, about ₹436cr of investments and is rated AA. But revenue has been flat since FY22, Q1 FY27 growth came entirely from 15–18% price rises while pairs sold fell 2%, capacity was cut to 9.1 lakh pairs a day, and it held no Q1 call. The price needs about {need:Relaxo Footwears|21}% a year against my ~10%.",
             watch: 'Pairs sold growing again in Q2 and Q3; about 100 new stores opened by March 2027; an earnings call for every quarter.',

@@ -2924,106 +2924,6 @@ export const constructionCharts: Record<string, ProfileCharts> = {
             "payables5y": 1016
         }
     },
-    "GK Energy": {
-        "costSplit": {
-            "year": "FY26",
-            "parts": [
-                {
-                    "label": "Materials (steel, cement, bitumen and parts)",
-                    "share": 69
-                },
-                {
-                    "label": "Site, subcontract and running costs",
-                    "share": 11
-                },
-                {
-                    "label": "Staff",
-                    "share": 2
-                },
-                {
-                    "label": "Other costs",
-                    "share": 1
-                },
-                {
-                    "label": "Operating profit",
-                    "share": 17
-                }
-            ],
-            "note": "Filed expense split (Screener). Materials include changes in stock."
-        },
-        "profitVsCash": {
-            "years": [
-                "FY24",
-                "FY25",
-                "FY26"
-            ],
-            "ebitda": [
-                54.0,
-                200.0,
-                309.0
-            ],
-            "ocf": [
-                -5.0,
-                -99.0,
-                50.0
-            ],
-            "fcf": [
-                -10.0,
-                -104.0,
-                -49.0
-            ]
-        },
-        "stats": [
-            {
-                "label": "P/E",
-                "value": "11.1x"
-            },
-            {
-                "label": "EV/EBITDA",
-                "value": "6.8x",
-                "note": "Market value plus net debt, ÷ operating profit over the last year."
-            },
-            {
-                "label": "Net debt",
-                "value": "₹237cr net cash",
-                "note": "Borrowings including leases, minus cash, latest year end."
-            },
-            {
-                "label": "Cash conversion, 5 yrs",
-                "value": "n/m",
-                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
-            },
-            {
-                "label": "Operating margin FY26",
-                "value": "18%"
-            }
-        ],
-        "statsAsOf": "23 Sep 2026",
-        "workingCapital": {
-            "fromYear": "FY24",
-            "toYear": "FY26",
-            "debtorDays": [
-                135,
-                125
-            ],
-            "inventoryDays": [
-                23,
-                18
-            ],
-            "payableDays": [
-                78,
-                42
-            ],
-            "cycleDays": [
-                80,
-                102
-            ],
-            "absorbed5y": -501,
-            "receivables5y": -481,
-            "inventory5y": -46,
-            "payables5y": 58
-        }
-    },
     "EPack Prefab Techno.": {
         "costSplit": {
             "year": "FY26",
@@ -3791,91 +3691,6 @@ export const constructionCharts: Record<string, ProfileCharts> = {
             "payables5y": 336
         }
     },
-    "JSW Cement": {
-        "stats": [
-            {
-                "label": "P/E",
-                "value": "19.6x",
-                "note": "Last year's profit includes a large tax credit in Q4 FY26."
-            },
-            {
-                "label": "EV/EBITDA",
-                "value": "15.9x",
-                "note": "Market value plus net debt, ÷ operating profit over the last year."
-            },
-            {
-                "label": "Net debt",
-                "value": "₹3,856cr",
-                "note": "Company figure, 30 June 2026; 2.95 times EBITDA."
-            },
-            {
-                "label": "Operating margin FY26",
-                "value": "19%",
-                "note": "16% in Q1 FY27."
-            },
-            {
-                "label": "EBITDA per tonne",
-                "value": "₹784",
-                "note": "Q1 FY27; ₹979 excluding the North."
-            }
-        ],
-        "statsAsOf": "21 Oct 2026",
-        "workingCapital": {
-            "fromYear": "FY22",
-            "toYear": "FY26",
-            "debtorDays": [
-                60,
-                48
-            ],
-            "inventoryDays": [
-                143,
-                132
-            ],
-            "payableDays": [
-                336,
-                317
-            ],
-            "cycleDays": [
-                -133,
-                -136
-            ],
-            "absorbed5y": null,
-            "receivables5y": null,
-            "inventory5y": null,
-            "payables5y": null
-        },
-        "profitVsCash": {
-            "years": [
-                "FY22",
-                "FY23",
-                "FY24",
-                "FY25",
-                "FY26"
-            ],
-            "ebitda": [
-                756,
-                663,
-                853,
-                617,
-                1242
-            ],
-            "ocf": [
-                339,
-                653,
-                1408,
-                737,
-                1170
-            ],
-            "fcf": [
-                -715,
-                -979,
-                476,
-                -409,
-                -791
-            ],
-            "note": "Screener consolidated."
-        }
-    },
     "E to E Transportation": {
         "stats": [
             {
@@ -4306,12 +4121,6 @@ export const constructionValuationInputs: Record<string, ValuationInput> = {
         "mcapAtWriting": 2739.0,
         "peAtWriting": 6.98
     },
-    "GK Energy": {
-        "netDebt": -237,
-        "ttmEbitda": 334.0,
-        "mcapAtWriting": 2508.0,
-        "peAtWriting": 11.1
-    },
     "EPack Prefab Techno.": {
         "netDebt": -171,
         "ttmEbitda": 163.0,
@@ -4347,12 +4156,6 @@ export const constructionValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 83.0,
         "mcapAtWriting": 1407.0,
         "peAtWriting": 16.5
-    },
-    "JSW Cement": {
-        "netDebt": 3856,
-        "ttmEbitda": 1217,
-        "mcapAtWriting": 15474,
-        "peAtWriting": 19.6
     },
     "E to E Transportation": {
         "netDebt": null,

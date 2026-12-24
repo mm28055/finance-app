@@ -3,6 +3,7 @@ import React from 'react';
 import { ExternalLink, Search } from 'lucide-react';
 import { companyHref } from '@/lib/company-link';
 import { Takeaway, type ResultRow, type CallRow } from './ResultsCallsFeeds';
+import { displayCase } from '@/lib/display-name';
 
 // The Filings panel's "My portfolio" tab, by date: what is coming up for the holdings, then day by
 // day what happened (filings, news and price moves, results, calls), newest first,
@@ -122,7 +123,7 @@ export function PortfolioFeed({ holdings, filings, news, results, calls }: {
                 </details>
             )}
             {quiet.length > 0 && (
-                <p className="text-[11px] text-gray-400 leading-relaxed">Nothing new in the last {days} days: {quiet.map(h => h.company).join(', ')}.</p>
+                <p className="text-[11px] text-gray-400 leading-relaxed">Nothing new in the last {days} days: {quiet.map(h => displayCase(h.company)).join(', ')}.</p>
             )}
         </div>
     );
@@ -132,7 +133,7 @@ function Company({ name }: { name: string }) {
     return (
         <>
             <a href={companyHref(name)} target="_blank" rel="noopener" title="Open this company on the dashboard (new tab)"
-                className="text-[12px] font-semibold text-gray-800 hover:text-[#4A7AAF] hover:underline">{name}</a>
+                className="text-[12px] font-semibold text-gray-800 hover:text-[#4A7AAF] hover:underline">{displayCase(name)}</a>
         </>
     );
 }

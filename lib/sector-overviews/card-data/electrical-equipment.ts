@@ -2039,7 +2039,164 @@ export const electricalEquipmentCharts: Record<string, ProfileCharts> = {
             }
         ],
         "statsAsOf": "8 Nov 2026"
-    }
+    },
+    "Rishabh Instruments": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 38
+                },
+                {
+                    "label": "Power and factory costs",
+                    "share": 6
+                },
+                {
+                    "label": "Staff",
+                    "share": 30
+                },
+                {
+                    "label": "Other costs",
+                    "share": 10
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 16
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Circuit boards price",
+            "periods": [
+                "Q1 FY24",
+                "Q2 FY24",
+                "Q3 FY24",
+                "Q4 FY24",
+                "Q1 FY25",
+                "Q2 FY25",
+                "Q3 FY25",
+                "Q4 FY25",
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q3 FY26",
+                "Q4 FY26",
+                "Q1 FY27"
+            ],
+            "margin": [
+                9.9,
+                17.8,
+                3.1,
+                10.1,
+                4.7,
+                5.5,
+                7.7,
+                8.6,
+                14.7,
+                16.8,
+                16.8,
+                16.1,
+                16.7
+            ],
+            "index": [
+                100,
+                97,
+                99,
+                94,
+                95,
+                98,
+                97,
+                99,
+                94,
+                99,
+                97,
+                95,
+                98
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                73.0,
+                77.0,
+                72.0,
+                49.0,
+                127.0
+            ],
+            "ocf": [
+                13.0,
+                28.0,
+                76.0,
+                65.0,
+                108.0
+            ],
+            "fcf": [
+                -3.0,
+                -2.0,
+                7.0,
+                -11.0,
+                -2.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "35.2x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "20.8x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹121cr net cash",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "73%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "16%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                62,
+                62
+            ],
+            "inventoryDays": [
+                237,
+                213
+            ],
+            "payableDays": [
+                125,
+                91
+            ],
+            "cycleDays": [
+                174,
+                184
+            ],
+            "absorbed5y": -111,
+            "receivables5y": -56,
+            "inventory5y": -92,
+            "payables5y": 11
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
@@ -2133,5 +2290,11 @@ export const electricalEquipmentValuationInputs: Record<string, ValuationInput> 
         "ttmEbitda": 50.0,
         "mcapAtWriting": 949.0,
         "peAtWriting": 26.9
-    }
+    },
+    "Rishabh Instruments": {
+        "netDebt": -121,
+        "ttmEbitda": 131.0,
+        "mcapAtWriting": 2844.0,
+        "peAtWriting": 35.2
+    },
 };

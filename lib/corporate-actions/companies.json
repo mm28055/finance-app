@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "companies": [
   {
    "name": "Aequs",
@@ -911,6 +911,42 @@
    "peRatio": 20.89
   },
   {
+   "name": "AIA Engineering",
+   "sector": "Castings & Wear Parts",
+   "ticker": "AIA Engineering",
+   "isin": "INE212H01026",
+   "price": 3130.8,
+   "marketCap": 29216.74,
+   "peRatio": 23.56
+  },
+  {
+   "name": "Behari Lal Engineering",
+   "sector": "Castings & Wear Parts",
+   "ticker": "BLEL",
+   "isin": "INE1EEM01017",
+   "price": 377.6,
+   "marketCap": 1597.34,
+   "peRatio": 23.3
+  },
+  {
+   "name": "Steelcast",
+   "sector": "Castings & Wear Parts",
+   "ticker": "Steelcast",
+   "isin": "INE124E01038",
+   "price": 360.5,
+   "marketCap": 3648.26,
+   "peRatio": 40.17
+  },
+  {
+   "name": "Synergy Green",
+   "sector": "Castings & Wear Parts",
+   "ticker": "SGIL",
+   "isin": "INE00QT01015",
+   "price": 517.95,
+   "marketCap": 805.05,
+   "peRatio": null
+  },
+  {
    "name": "Aarti Industries",
    "sector": "Chemicals",
    "ticker": "AARTIIND",
@@ -1613,15 +1649,6 @@
    "peRatio": 21.5
   },
   {
-   "name": "GK Energy",
-   "sector": "Construction",
-   "ticker": "GK Energy",
-   "isin": "INE1AG301022",
-   "price": 76.89,
-   "marketCap": 1559.46,
-   "peRatio": 6.81
-  },
-  {
    "name": "Glass Wall Systems",
    "sector": "Construction",
    "ticker": "GLASSWALL",
@@ -1692,15 +1719,6 @@
    "price": 410.85,
    "marketCap": 3108.72,
    "peRatio": 7.55
-  },
-  {
-   "name": "JSW Cement",
-   "sector": "Construction",
-   "ticker": "JSWCEMENT",
-   "isin": "INE718I01012",
-   "price": 123.73,
-   "marketCap": 16868.91,
-   "peRatio": 21.46
   },
   {
    "name": "KNR Constructions",
@@ -1928,15 +1946,6 @@
    "peRatio": 33.76
   },
   {
-   "name": "Bajaj Consumer Care",
-   "sector": "Consumer Durables",
-   "ticker": "BAJAJCON",
-   "isin": "INE933K01021",
-   "price": 348.75,
-   "marketCap": 4555.31,
-   "peRatio": 18.2
-  },
-  {
    "name": "Bajaj Electricals",
    "sector": "Consumer Durables",
    "ticker": "Bajaj Electricals",
@@ -2018,15 +2027,6 @@
    "peRatio": 29
   },
   {
-   "name": "Emami",
-   "sector": "Consumer Durables",
-   "ticker": "EMAMILTD",
-   "isin": "INE548C01032",
-   "price": 408.05,
-   "marketCap": 17811.38,
-   "peRatio": 23.67
-  },
-  {
    "name": "Eureka Forbes",
    "sector": "Consumer Durables",
    "ticker": "Eureka Forbes",
@@ -2090,15 +2090,6 @@
    "peRatio": null
   },
   {
-   "name": "Honasa Consumer (Mamaearth)",
-   "sector": "Consumer Durables",
-   "ticker": "HONASA",
-   "isin": "INE0J5401028",
-   "price": 576.35,
-   "marketCap": 18790.41,
-   "peRatio": 65.65
-  },
-  {
    "name": "IFB Industries",
    "sector": "Consumer Durables",
    "ticker": "IFBIND",
@@ -2115,15 +2106,6 @@
    "price": 1076.6,
    "marketCap": 5138.9,
    "peRatio": 33.48
-  },
-  {
-   "name": "Jyothy Labs",
-   "sector": "Consumer Durables",
-   "ticker": "Jyothy Labs",
-   "isin": "INE668F01031",
-   "price": 208.05,
-   "marketCap": 7639.9,
-   "peRatio": 36.89
   },
   {
    "name": "Kajaria Ceramics",
@@ -2558,6 +2540,15 @@
    "peRatio": 110.96
   },
   {
+   "name": "Rishabh Instruments",
+   "sector": "Electrical Equipment",
+   "ticker": "Rishabh Instruments",
+   "isin": "INE0N2P01017",
+   "price": 526.75,
+   "marketCap": 2038.36,
+   "peRatio": 26.51
+  },
+  {
    "name": "Salzer Electronics",
    "sector": "Electrical Equipment",
    "ticker": "Salzer Electronics",
@@ -2628,15 +2619,6 @@
    "price": 1719.6,
    "marketCap": 13317.29,
    "peRatio": 87.97
-  },
-  {
-   "name": "Rishabh Instruments",
-   "sector": "Electrical Transformers",
-   "ticker": "Rishabh Instruments",
-   "isin": "INE0N2P01017",
-   "price": 526.75,
-   "marketCap": 2038.36,
-   "peRatio": 26.51
   },
   {
    "name": "Schneider Ele. Infra",
@@ -3078,42 +3060,6 @@
    "price": 440.3,
    "marketCap": 14008.62,
    "peRatio": 55.8
-  },
-  {
-   "name": "AIA Engineering",
-   "sector": "Forging",
-   "ticker": "AIA Engineering",
-   "isin": "INE212H01026",
-   "price": 3130.8,
-   "marketCap": 29216.74,
-   "peRatio": 23.56
-  },
-  {
-   "name": "Behari Lal Engineering",
-   "sector": "Forging",
-   "ticker": "BLEL",
-   "isin": "INE1EEM01017",
-   "price": 377.6,
-   "marketCap": 1597.34,
-   "peRatio": 23.3
-  },
-  {
-   "name": "Steelcast",
-   "sector": "Forging",
-   "ticker": "Steelcast",
-   "isin": "INE124E01038",
-   "price": 360.5,
-   "marketCap": 3648.26,
-   "peRatio": 40.17
-  },
-  {
-   "name": "Synergy Green",
-   "sector": "Forging",
-   "ticker": "SGIL",
-   "isin": "INE00QT01015",
-   "price": 517.95,
-   "marketCap": 805.05,
-   "peRatio": null
   },
   {
    "name": "Control Print",
@@ -4700,6 +4646,42 @@
    "peRatio": 18.82
   },
   {
+   "name": "Bajaj Consumer Care",
+   "sector": "Personal & Home Care",
+   "ticker": "BAJAJCON",
+   "isin": "INE933K01021",
+   "price": 348.75,
+   "marketCap": 4555.31,
+   "peRatio": 18.2
+  },
+  {
+   "name": "Emami",
+   "sector": "Personal & Home Care",
+   "ticker": "EMAMILTD",
+   "isin": "INE548C01032",
+   "price": 408.05,
+   "marketCap": 17811.38,
+   "peRatio": 23.67
+  },
+  {
+   "name": "Honasa Consumer (Mamaearth)",
+   "sector": "Personal & Home Care",
+   "ticker": "HONASA",
+   "isin": "INE0J5401028",
+   "price": 576.35,
+   "marketCap": 18790.41,
+   "peRatio": 65.65
+  },
+  {
+   "name": "Jyothy Labs",
+   "sector": "Personal & Home Care",
+   "ticker": "Jyothy Labs",
+   "isin": "INE668F01031",
+   "price": 208.05,
+   "marketCap": 7639.9,
+   "peRatio": 36.89
+  },
+  {
    "name": "Ajanta Pharma",
    "sector": "Pharma",
    "ticker": "Ajanta Pharma",
@@ -5492,15 +5474,6 @@
    "peRatio": null
   },
   {
-   "name": "TBO Tek",
-   "sector": "Platform Cos",
-   "ticker": "TBO Tek",
-   "isin": "INE673O01025",
-   "price": 1509.7,
-   "marketCap": 16393.5,
-   "peRatio": 57.71
-  },
-  {
    "name": "Turtlemint Fintech",
    "sector": "Platform Cos",
    "ticker": "TURTLEMINT",
@@ -5526,6 +5499,15 @@
    "price": 541.35,
    "marketCap": 17155.87,
    "peRatio": 36.19
+  },
+  {
+   "name": "GK Energy",
+   "sector": "Pumps Comp & Eng",
+   "ticker": "GK Energy",
+   "isin": "INE1AG301022",
+   "price": 76.89,
+   "marketCap": 1559.46,
+   "peRatio": 6.81
   },
   {
    "name": "Greaves Cotton",
@@ -6660,6 +6642,15 @@
    "price": 150.98,
    "marketCap": 6659.5,
    "peRatio": 56.09
+  },
+  {
+   "name": "TBO Tek",
+   "sector": "Travel Services",
+   "ticker": "TBO Tek",
+   "isin": "INE673O01025",
+   "price": 1509.7,
+   "marketCap": 16393.5,
+   "peRatio": 57.71
   },
   {
    "name": "Thomas Cook India",

@@ -609,7 +609,156 @@ export const travelCharts: Record<string, ProfileCharts> = {
             "inventory5y": 0,
             "payables5y": 146
         }
-    }
+    },
+    "TBO Tek": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Staff",
+                    "share": 22
+                },
+                {
+                    "label": "Other costs",
+                    "share": 63
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 15
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Jet fuel price",
+            "periods": [
+                "Q1 FY24",
+                "Q2 FY24",
+                "Q3 FY24",
+                "Q4 FY24",
+                "Q1 FY25",
+                "Q2 FY25",
+                "Q3 FY25",
+                "Q4 FY25",
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q3 FY26",
+                "Q4 FY26",
+                "Q1 FY27"
+            ],
+            "margin": [
+                19.4,
+                19.9,
+                17.1,
+                17.9,
+                18.9,
+                16.6,
+                13.0,
+                14.6,
+                14.5,
+                15.5,
+                12.8,
+                12.9,
+                14.9
+            ],
+            "index": [
+                100,
+                106,
+                119,
+                107,
+                105,
+                101,
+                94,
+                98,
+                89,
+                94,
+                99,
+                96,
+                212
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                32.0,
+                189.0,
+                261.0,
+                285.0,
+                378.0
+            ],
+            "ocf": [
+                198.0,
+                237.0,
+                226.0,
+                289.0,
+                -21.0
+            ],
+            "fcf": [
+                184.0,
+                230.0,
+                188.0,
+                236.0,
+                -88.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "68.6x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "40.9x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹785cr net cash",
+                "note": "Borrowings including leases, minus cash and mutual-fund investments, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "81%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "14%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                401,
+                724
+            ],
+            "inventoryDays": [
+                null,
+                null
+            ],
+            "payableDays": [
+                null,
+                null
+            ],
+            "cycleDays": [
+                401,
+                724
+            ],
+            "absorbed5y": -172,
+            "receivables5y": -3693,
+            "inventory5y": null,
+            "payables5y": 3484
+        }
+    },
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
@@ -637,5 +786,11 @@ export const travelValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 70.0,
         "mcapAtWriting": 1707.0,
         "peAtWriting": 49.6
-    }
+    },
+    "TBO Tek": {
+        "netDebt": -785,
+        "ttmEbitda": 432.0,
+        "mcapAtWriting": 18449.0,
+        "peAtWriting": 68.6
+    },
 };

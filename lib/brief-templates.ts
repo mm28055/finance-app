@@ -14,6 +14,7 @@ const SECTOR_KIND: Record<string, BriefKind> = {
     'Platform Cos': 'platform',
     'Finance': 'lender',
     'Consumer Durables': 'consumer',
+    'Personal & Home Care': 'consumer',
     'Food Products': 'consumer',
     'Retail': 'consumer',
     'Health Products': 'consumer',
@@ -32,6 +33,7 @@ const SECTOR_KIND: Record<string, BriefKind> = {
 const COMPANY_KIND: Record<string, BriefKind | null> = {
     'Le Travenues Techno': 'platform', // ixigo: online travel bookings
     'Yatra Online': 'platform',
+    'TBO Tek': 'platform', // travel-agent booking platform
     'Go Digit General Insurance': 'insurer', // general insurer in the Finance sector
 };
 

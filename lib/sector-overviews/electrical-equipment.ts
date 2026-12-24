@@ -40,10 +40,11 @@ export const electricalEquipment: SectorOverview = {
             'Exicom Tele-Sys.': null,
             'Servotech Renew': 15,
             'RIR Power Electr': 30,
+            'Rishabh Instruments': 16,
         },
     },
     standfirst:
-        "Eleven companies that make the hardware of electricity, from generators and steam turbines to smart meters, wind turbines and EV chargers. They share a tailwind (India's grid build-out and a global shortage of power equipment) but not a business model. The engineered-machine makers earn high returns and collect their cash; most of the grid, wind and power-electronics names report profits that have not yet become cash, and several carry governance questions that only show up in their annual reports. This rewrite draws on both of each company's latest calls, its presentation, its FY26 annual report and its rating report. No company is a clear buy at today's prices; Elecon is the closest. Apar Industries, whose conductors and cables are about three-quarters of its sales, moved to Cables on 22 December 2026.",
+        "Twelve companies that make the hardware of electricity, from generators and steam turbines to smart meters, wind turbines and EV chargers. They share a tailwind (India's grid build-out and a global shortage of power equipment) but not a business model. The engineered-machine makers earn high returns and collect their cash; most of the grid, wind and power-electronics names report profits that have not yet become cash, and several carry governance questions that only show up in their annual reports. This rewrite draws on both of each company's latest calls, its presentation, its FY26 annual report and its rating report. No company is a clear buy at today's prices; Elecon is the closest. Apar Industries, whose conductors and cables are about three-quarters of its sales, moved to Cables on 22 December 2026; Rishabh Instruments (electrical measuring instruments) joined from Transformers on 24 December.",
     lastUpdated: '2026-09-28',
     asOfQuarter: 'Q1 FY27',
 
@@ -68,6 +69,7 @@ export const electricalEquipment: SectorOverview = {
                 'Exicom Tele-Sys.': [-19, -12, -12, 0, -7],
                 'Servotech Renew': [8, 6, 13, 10, 9],
                 'RIR Power Electr': [14, 17, 4, 9, 15],
+                'Rishabh Instruments': [15, 17, 17, 16, 17],
             },
             cellNotes: {
                 'Triveni Turbine': 'Q1 FY27: more domestic orders in the mix, export deliveries delayed by freight, and a near-zero-margin NTPC energy-storage order.',
@@ -96,9 +98,11 @@ export const electricalEquipment: SectorOverview = {
                 'Exicom Tele-Sys.': [-19, 84, 41, 46, 61],
                 'Servotech Renew': [22, -47, -2, 49, 58],
                 'RIR Power Electr': [0, 36, 2, -9, 29],
+                'Rishabh Instruments': [12, 8, 2, 10, 4],
             },
             cellNotes: {
                 'RMC Switchgears': 'Q1 FY27: revenue ₹37cr against ₹85cr a year earlier.',
+                'Rishabh Instruments': 'Q1 FY27: instrumentation grew 34%; the die-casting arm shrank 41% as it exited unprofitable contracts on purpose.',
             },
         },
         {
@@ -122,6 +126,7 @@ export const electricalEquipment: SectorOverview = {
                 'Exicom Tele-Sys.': [17, 15, 20, -6, -15],
                 'Servotech Renew': [12, 18, 11, 20, 13],
                 'RIR Power Electr': [13, 15, 13, 11, 8],
+                'Rishabh Instruments': [15, 14, 10, 5, 14],
             },
         },
         {
@@ -145,6 +150,7 @@ export const electricalEquipment: SectorOverview = {
                 'Exicom Tele-Sys.': [57, 54, 76, 184, 152],
                 'Servotech Renew': [77, 108, 89, 89, 61],
                 'RIR Power Electr': [188, 194, 185, 161, 199],
+                'Rishabh Instruments': [174, 178, 189, 165, 184],
             },
         },
         {
@@ -167,6 +173,7 @@ export const electricalEquipment: SectorOverview = {
                 'Exicom Tele-Sys.': [84, 6, 25, null, null, -182],
                 'Servotech Renew': [89, -126, 5, -98, -3, -42],
                 'RIR Power Electr': [-36, 9, 16, 12, -215, -45],
+                'Rishabh Instruments': [18, 36, 106, 133, 85, 73],
             },
             cellNotes: {
                 'GE Power': 'Operating profit was negative or near zero until FY25, while operating cash was positive (customer advances and collections from old contracts). FY26: ₹469cr of cash on ₹269cr of operating profit.',
@@ -196,6 +203,7 @@ export const electricalEquipment: SectorOverview = {
                 'Exicom Tele-Sys.': [4.3, -1.8, 0.4, -82.3, -29.1, -22.3],
                 'Servotech Renew': [3.5, -13.3, -7.1, -10.8, -15.6, -11.1],
                 'RIR Power Electr': [-59.2, -5.5, -3.6, -57.6, -53.5, -37.5],
+                'Rishabh Instruments': [-0.6, -0.4, 1.0, -1.5, -0.3, -0.3],
             },
             cellNotes: {
                 'GE Power': 'FY25–FY26: collections on old contracts while revenue shrank.',
@@ -225,6 +233,7 @@ export const electricalEquipment: SectorOverview = {
                 'Exicom Tele-Sys.': [1.1, 1.5, -2.8, null, null],
                 'Servotech Renew': [1.2, 1.4, 0.3, 0.6, 2.1],
                 'RIR Power Electr': [5.8, 3.8, 0.5, 1.5, -0.6],
+                'Rishabh Instruments': [0.0, 0.0, -1.3, -2.0, -1.0],
             },
             cellNotes: {
                 'GE Power': 'FY22–FY25: operating profit negative or near zero, so the ratio is not meaningful; it held net cash throughout.',
@@ -253,6 +262,7 @@ export const electricalEquipment: SectorOverview = {
                 'Exicom Tele-Sys.': [2.4, 2.3, 2.4, 62.8, 21.5, 18.6],
                 'Servotech Renew': [2.1, 4.7, 7.4, 2.7, 15.3, 7.7],
                 'RIR Power Electr': [55.1, 6.8, 6.0, 59.1, 29.4, 31.7],
+                'Rishabh Instruments': [3.4, 5.3, 10.0, 10.6, 14.2, 9.3],
             },
         },
         {
@@ -276,6 +286,7 @@ export const electricalEquipment: SectorOverview = {
                 'Exicom Tele-Sys.': [8.3, 9.0, 11.1, 1.5, 1.3],
                 'Servotech Renew': [12.0, 12.6, 11.0, 9.8, 4.3],
                 'RIR Power Electr': [5.0, 8.0, 8.6, 6.5, 1.4],
+                'Rishabh Instruments': [2.1, 2.6, 2.6, 2.3, 2.1],
             },
             cellNotes: {
                 'Exicom Tele-Sys.': 'FY25 onward: the Tritium acquisition and new plant added fixed assets.',
@@ -303,6 +314,7 @@ export const electricalEquipment: SectorOverview = {
                 'Exicom Tele-Sys.': [1.1],
                 'Servotech Renew': [null],
                 'RIR Power Electr': [null],
+                'Rishabh Instruments': [null],
             },
             cellNotes: {
                 'Genus Power': 'Includes 8–9 years of operation and maintenance, so it overstates near-term work.',
@@ -732,6 +744,12 @@ export const electricalEquipment: SectorOverview = {
             what: "Jaipur-based maker of meter enclosures and feeder pillars, plus electrical and solar EPC for state utilities; almost all revenue from government, and about 55% of FY25 sales from one Maharashtra utility.",
             view: "**Cheap for reasons in its filings.** Q1 revenue fell 56% to ₹37cr, FY26 profit fell 27%, operating cash was negative, and receivables rose from ₹148cr to ₹205cr. CARE still carries a ‘D, issuer not cooperating’ rating, a promoter traded in breach of insider-trading rules, and a 51% subsidiary was pledged to a lender and dropped from the accounts. New Gujarat awards lifted the order book to about ₹1,188cr. The price needs about {need:RMC Switchgears|7}% a year against my ~5%.",
             watch: 'Positive operating cash in H1 FY27 and the ~₹58cr of retention money collected; profitable execution of the Gujarat orders; a first paid PulseBox order.',
+        },
+        {
+            company: 'Rishabh Instruments', rank: 12, stance: 'TURNAROUND', segment: GRID,
+            what: "Electrical measuring instruments, current transformers, meters and solar inverters (India, Poland, US, China), plus an aluminium die-casting business in Poland that is losing money again.",
+            view: "**A good business inside a weak one.** Instrumentation grew 34% in Q1 at a 24.8% adjusted margin and the group held about ₹161cr of net cash at June (company figure; ₹121cr at March on Screener). But die-casting (31% of FY26 revenue) slipped back to a loss after breaking even, group profit has been flat at about ₹20cr a quarter for five quarters, and the cash cycle is 184 days. The price needs about {need:Rishabh Instruments|20}% a year against my ~16%. **It stays pass (7 November 2026):** a lower share price means the price now only just {label:Rishabh Instruments|fits}, and cash is not the problem (₹290cr of operating cash against ₹243cr of profit over FY22–FY26), but the business has not changed: June-quarter profit was ₹19cr, still flat, and die-casting still loses money; Q2 FY27 results and the die-casting figure decide the next move.",
+            watch: 'Die-casting at breakeven by the end of FY27, or an exit; instrument growth once the German grid orders end; any change of control.',
         },
     ],
 

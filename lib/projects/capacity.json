@@ -1401,7 +1401,7 @@
   },
   {
    "company": "GK Energy",
-   "sector": "Construction",
+   "sector": "Pumps Comp & Eng",
    "today": "Asset-light: no factory; installs solar pumps with its own crews (1,500-plus people, 40-plus vehicles), capacity about 15,000 systems a month; 164,500 systems (726 MW) installed so far",
    "utilisation": "24,118 systems installed in Q1 FY27, about 8,000 a month, roughly half of capacity in the slow season",
    "capexStatus": "No plant capex: uses partner makers' idle capacity; the new 150 MW / 300 MWh battery project for the Maharashtra distributor is its first owned asset",
@@ -1718,21 +1718,21 @@
   },
   {
    "company": "Jyothy Labs",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "today": "Own low-cost plants for detergents, dishwash, insecticides and personal care; capacity not given in units",
    "capexStatus": "No expansion under way; capex about ₹67cr a year, most cash (about ₹850cr) kept for acquisitions",
    "source": "Sector note and Q4 FY26 call (May 2026)"
   },
   {
    "company": "Bajaj Consumer Care",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "today": "Hair-oil bottling plants at Guwahati and Paonta Sahib plus contract units; capacity not given in units",
    "capexStatus": "No plant capex: normal capex ₹5–6cr a year; cash went to buybacks and the Banjara's purchase",
    "source": "Sector note"
   },
   {
    "company": "Honasa Consumer (Mamaearth)",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "today": "Asset-light: owns no factories; contract makers produce everything; reach about 3 lakh shops",
    "capexStatus": "Capex negligible; spends about 32% of revenue on advertising instead",
    "source": "Sector note and Q1 FY27 call (Aug 2026)"
@@ -2099,7 +2099,7 @@
   },
   {
    "company": "Rishabh Instruments",
-   "sector": "Electrical Transformers",
+   "sector": "Electrical Equipment",
    "today": "Instruments in India (Nashik) and Poland (Lumel); current transformers about 6,000 a day; Lumel Alucast die-casting in Poland",
    "utilisation": "Die-casting has spare capacity, cut from three shifts to two, and is being refilled; instruments growing",
    "capexStatus": "Basic expansion done: new Nashik plants (partly commissioned) double production capacity and allow 2.5x today's output over 4–5 years; CT lines going to 10,000 a day",
@@ -2408,7 +2408,7 @@
   },
   {
    "company": "Steelcast",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "today": "One steel foundry at Bhavnagar, Gujarat: 29,000 t a year of castings",
    "utilisation": "48% in FY26; about 63–66% in Q1 FY27 and 57% in Q2 (Q1 stock sold in Q2); about 60% expected for FY27; aims for 90% by FY29",
    "fullUse": "Management aims to double FY26 sales by FY29 on today's plant at about 90% use",
@@ -2435,7 +2435,7 @@
   },
   {
    "company": "AIA Engineering",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "today": "About 436,000–450,000 t a year of grinding media and mill-liner capacity in Gujarat",
    "utilisation": "About 55% in FY26 (258,000 t sold); Q1 FY27 64,644 t, about 59% annualised; can reach 70–75% without new plants",
    "fullUse": "About ₹6,000cr of sales at 350,000 t (75% use), at FY26's ₹4,420cr on 258,000 t",
@@ -2462,7 +2462,7 @@
   },
   {
    "company": "Synergy Green",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "today": "Kolhapur: 45,000 t a year foundry (up from 30,000 t) and a 20,000 t machining plant; 10 MW captive solar",
    "utilisation": "Foundry 66% in Q1 FY27 and about 85% in July (93% of the old 30,000 t in FY26); machining 50%; 80% targeted for FY27",
    "fullUse": "About ₹600cr of sales at full use (the ₹500cr FY27 target assumes about 80% use)",
@@ -4138,7 +4138,7 @@
   },
   {
    "company": "TBO Tek",
-   "sector": "Platform Cos",
+   "sector": "Travel Services",
    "today": "Asset-light: travel marketplace for about 50,000 agents; no plants",
    "capexStatus": "Capitalised technology only; growth by acquisition (Classic Vacations, US$110m)",
    "source": "Sector note"
@@ -5250,7 +5250,7 @@
   },
   {
    "company": "Behari Lal Engineering",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "today": "Two plants at Mandi Gobindgarh, Punjab: about 1.2 lakh t a year in all (about 54,500 t of melting/foundry and finished-steel processing at Facility 1 and a 65,000 t rolling mill at Facility 2, per the RHP; IPO notes give 119,464 t or 119,690 t)",
    "utilisation": "90.5% in Q1 FY27: melt shop 94%, rolling mill 87.5%; melting has run in the mid-90s for almost two years (FY26 overall about 88%)",
    "capexStatus": "About ₹80cr of capex in FY27 (₹5cr spent in Q1): IPO-funded machining and melting upgrades at both plants (₹56cr plus about ₹7cr rooftop solar), the new Unit 3 roll foundry and a ground-mounted solar plant from profits. No new melting capacity this year; it comes next year with Unit 3",
@@ -5929,7 +5929,7 @@
   },
   {
    "company": "Emami",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "today": "Five own plants in India – Pacharia, Assam (64,648 t a year), Pantnagar (17,508 t), Amingaon, Assam (17,180 t), Vapi (13,262 t) and Masat (2,000 t) – plus Gazipur, Bangladesh (16,100 t): about 1,30,698 t a year in all, with 35+ contract makers in India, Sri Lanka, Germany, Thailand and the UAE",
    "utilisation": "Not disclosed (equipment effectiveness 74% in FY26)",
    "fullUse": "Capacity is not a constraint; contract makers add flexibility",

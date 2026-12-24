@@ -33,11 +33,12 @@ export const pumpsCompEng: SectorOverview = {
             'Greaves Cotton': 15,
             'Shakti Pumps': 8,
             'Oswal Pumps': 0,
+            'GK Energy': 8,
         },
     },
     standfirst:
-        "Nine makers of pumps, compressors, engines and generator sets, sorted into four businesses before anything is compared. " +
-        "Compressor makers win on the customer's electricity bill and earn the steadiest returns. Engineered-pump makers win on qualification for nuclear, thermal and data-centre work. Engine and genset makers win on channel and service, in a year of strong volumes and squeezed margins. Solar-pump makers sell into government schemes that set the price and pay late, and the next scheme is not yet approved. After reading every company's calls, presentation and annual report, none is priced for the growth I expect today; four are good businesses to follow. Every chart uses filed results and five years of history.",
+        "Ten makers of pumps, compressors, engines and generator sets, sorted into four businesses before anything is compared. " +
+        "Compressor makers win on the customer's electricity bill and earn the steadiest returns. Engineered-pump makers win on qualification for nuclear, thermal and data-centre work. Engine and genset makers win on channel and service, in a year of strong volumes and squeezed margins. Solar-pump makers sell into government schemes that set the price and pay late, and the next scheme is not yet approved; GK Energy, which installs solar pumps but does not make its own, joined them from Construction on 24 December 2026. After reading every company's calls, presentation and annual report, none is priced for the growth I expect today; four are good businesses to follow. Every chart uses filed results and five years of history.",
     lastUpdated: '2026-09-28',
     asOfQuarter: 'Q1 FY27',
 
@@ -60,12 +61,14 @@ export const pumpsCompEng: SectorOverview = {
                 'Greaves Cotton': [8, 6, 7, 7, 6],
                 'Shakti Pumps': [23, 20, 11, 10, 10],
                 'Oswal Pumps': [27, 24, 25, 23, 16],
+                'GK Energy': [18, 18, 19, 18, 16],
             },
             cellNotes: {
                 'Kirloskar Oil': 'Standalone engine business. The consolidated figure includes Arka Fincap, a lender with a ₹7,651cr loan book.',
                 'Kirloskar Pneumatic': 'Standalone; consolidated figures are filed only from FY25. Q4 is always the largest quarter.',
                 'Greaves Cotton': 'Consolidated, including electric-scooter losses at Greaves Electric Mobility. The core business alone earned 11–14%.',
                 'Powerica': 'Blend of a genset business (5.6% margin in Q1 FY27) and wind power (48.6%).',
+                'GK Energy': 'Standalone. Q1 FY27 fell as price per pump dropped; CARE’s downgrade trigger is a margin below 12%.',
             },
         },
         {
@@ -86,11 +89,13 @@ export const pumpsCompEng: SectorOverview = {
                 'Greaves Cotton': [17, 16, 17, 22, 31],
                 'Shakti Pumps': [10, 5, -15, 29, 38],
                 'Oswal Pumps': [37, 74, 32, 40, -8],
+                'GK Energy': [null, null, 59, 35, 55],
             },
             cellNotes: {
                 'Elgi Equipments': 'Q1 FY27: currency added about 7 points (company).',
                 'Shakti Pumps': 'Q1 FY27: pumps installed +58% (27,678), but price per pump flat.',
                 'Oswal Pumps': 'Q1 FY27: pumps supplied fell to about 43,000 from 56,000 a year earlier.',
+                'GK Energy': 'Listed in September 2025; earlier quarters were not filed. The company reported Q1 FY27 revenue of ₹505cr, up 71% on its own figures; the filed series used here shows a lower rate.',
             },
         },
         {
@@ -112,10 +117,12 @@ export const pumpsCompEng: SectorOverview = {
                 'Greaves Cotton': [-1, 9, 4, 5, 10],
                 'Shakti Pumps': [21, 10, 31, 55, 24],
                 'Oswal Pumps': [null, 38, 74, 78, 38],
+                'GK Energy': [null, null, null, 74, 41],
             },
             cellNotes: {
                 'Kirloskar Oil': 'Standalone. Consolidated is lower (14–15%) because the lender’s capital sits inside it.',
                 'Greaves Cotton': 'Consolidated. The standalone engine business earned 15–20% in FY23–FY26.',
+                'GK Energy': 'Filed ratios start in FY25. The FY26 fall reflects ₹400cr of IPO money in the capital base.',
             },
         },
         {
@@ -137,10 +144,12 @@ export const pumpsCompEng: SectorOverview = {
                 'Greaves Cotton': [-14, -19, 10, 8, -6],
                 'Shakti Pumps': [91, 131, 102, 124, 134],
                 'Oswal Pumps': [69, 80, 157, 221, 218],
+                'GK Energy': [null, null, 80, 91, 102],
             },
             cellNotes: {
                 'KSB': 'CY2025: receivables from state solar-pump agencies and export stock waiting to ship (company).',
                 'Oswal Pumps': 'June 2026 (company): 244 days, with receivables up from 155 to 229 days on delayed state payments.',
+                'GK Energy': 'Debtors are state subsidy schemes. CARE’s downgrade trigger is an operating cycle above 150 days.',
             },
         },
         {
@@ -161,11 +170,13 @@ export const pumpsCompEng: SectorOverview = {
                 'Greaves Cotton': [null, -106, -168, -17, 14, null],
                 'Shakti Pumps': [15, 58, 22, 3, 29, 18],
                 'Oswal Pumps': [167, 86, 11, -36, -15, -8],
+                'GK Energy': [null, null, -9, -50, 16, -10],
             },
             cellNotes: {
                 'Greaves Cotton': 'Consolidated, including electric-scooter losses and the lending arm. The standalone engine business turned 80% of profit into cash over five years.',
                 'Kirloskar Oil': 'Standalone. Consolidated operating cash is negative because loans made by Arka count as operating outflows.',
                 'Oswal Pumps': 'FY25 and FY26 negative: receivables from state agencies grew faster than profit.',
+                'GK Energy': 'FY26 operating cash (₹50cr) is before ₹400cr of IPO money, much of which went into working capital.',
             },
         },
         {
@@ -187,6 +198,7 @@ export const pumpsCompEng: SectorOverview = {
                 'Greaves Cotton': [-7.1, -7.9, -11.8, -3.6, -1.8, -6.1],
                 'Shakti Pumps': [-0.4, 1.5, -0.7, -3.5, -2.1, -1.6],
                 'Oswal Pumps': [8.3, 6.5, -1.1, -14.0, -10.4, -7.3],
+                'GK Energy': [null, null, -2.4, -9.5, -2.9, -5.1],
             },
             cellNotes: {
                 'Powerica': 'FY25–FY26: spending on new wind farms, funded from its own cash.',
@@ -214,6 +226,7 @@ export const pumpsCompEng: SectorOverview = {
                 'Greaves Cotton': [6.3, -4.0, -2.6, -2.5, -0.7],
                 'Shakti Pumps': [0.6, 0.9, -0.5, 0.0, -0.4],
                 'Oswal Pumps': [1.9, 0.9, 0.5, 0.8, -0.3],
+                'GK Energy': [null, null, 1.0, 0.8, -0.8],
             },
             cellNotes: {
                 'Kirloskar Oil': 'Standalone engine business; excludes the lending subsidiary, Arka Fincap.',
@@ -240,6 +253,7 @@ export const pumpsCompEng: SectorOverview = {
                 'Greaves Cotton': [3.9, 2.9, 6.0, 2.8, 2.8, 3.6],
                 'Shakti Pumps': [1.9, 2.5, 4.4, 4.3, 6.7, 4.5],
                 'Oswal Pumps': [9.7, 6.5, 3.3, 3.4, 6.6, 5.4],
+                'GK Energy': [null, null, 1.2, 0.5, 5.8, 3.4],
             },
             cellNotes: {
                 'Shakti Pumps': 'It plans ₹1,500–1,700cr more by September 2027 on solar cells and modules, about three-fifths of a year’s sales.',
@@ -690,6 +704,12 @@ export const pumpsCompEng: SectorOverview = {
             what: "Solar pumps and motors for state schemes, plus solar modules, and now rooftop solar (PM Surya Ghar) and wires and cables. It listed in 2025.",
             view: "**Cheap on paper, weak in cash and governance.** Q1 revenue fell 8% and margin to 15.7%, customers take 229 days to pay, and net debt doubled to ₹266cr in a quarter. The margin guide was cut 6 points, the CFO left, ICRA moved its outlook to negative and then, on 23 Nov 2026, cut the rating to A, and related-party purchases doubled to ₹132cr. The price needs about {need:Oswal Pumps|5}% a year, but I expect roughly none from today's profit. On 10 Oct 2026 it proposed a ₹456cr cell plant for April 2028, two-thirds of it on new debt, on top of a balance sheet that has already turned to net debt; it stays pass. On 30 Oct 2026 it won a ₹236cr MSEDCL solar-pump order, about 11% of a year's sales (our arithmetic); orders are not its problem, collections are, so it stays pass.",
             watch: 'Receivables below 200 days in Q3, or a rating downgrade after ICRA’s negative outlook; Q2 revenue +10–15% as guided; the ₹297.5cr Telangana schools rooftop order (about 14% of a year’s sales) built within its 180 days and paid on time; related-party purchases in FY27.',
+        },
+        {
+            company: 'GK Energy', rank: 10, stance: 'CYCLICAL', segment: SOLAR,
+            what: "A Pune-based installer of solar water pumps for farmers under PM-KUSUM and state schemes, mainly in Maharashtra, now adding rooftop solar and battery storage; listed in September 2025.",
+            view: "**High returns tied to one scheme.** It earns a filed margin of 16–19% and about 41% on capital, holds net cash, and more than doubled installations in Q1. But the plan to double revenue to about ₹3,000cr needs about ₹2,500cr in three quarters against a ₹541cr order book, price per pump is falling, its margin fell from 20.4% to 17.05% (company figures), and PM-KUSUM 2.0 has no firm date. Q2 (call of 30 Oct 2026) showed the strain: revenue flat on the year as the monsoon slowed installations (H1 +38.9% to ₹908cr), receivables reached ₹1,012cr at September (about 128 days after ₹377.5cr collected since), and the order book rebuilt only to ₹788cr; the margin held at 18.5%. Management now speaks of 35–40% growth even if PM-KUSUM 2.0 slips, so the ₹3,000cr doubling looks out of reach. The price needs about {need:GK Energy|7}% a year against my ~8%.",
+            watch: 'A formal PM-KUSUM 2.0 launch, which management again expects in Q3; receivables falling from ₹1,012cr as H2 collections come in; the order book above ₹1,000cr; margin staying above CARE’s 12% trigger.',
         },
     ],
 

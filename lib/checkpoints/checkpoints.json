@@ -8323,7 +8323,7 @@
   {
    "id": "gk-energy-q3fy27-1",
    "company": "GK Energy",
-   "sector": "Construction",
+   "sector": "Pumps Comp & Eng",
    "text": "Formal PM-KUSUM 2.0 launch in Q3 FY27 (chairman: 'in Q3. Not before.')",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -8340,7 +8340,7 @@
   {
    "id": "gk-energy-q2fy27-1",
    "company": "GK Energy",
-   "sector": "Construction",
+   "sector": "Pumps Comp & Eng",
    "text": "Order book rebuilding above ₹1,000cr (₹541cr now)",
    "metric": "orderBook",
    "op": ">=",
@@ -8356,7 +8356,7 @@
   {
    "id": "gk-energy-q2fy27-2",
    "company": "GK Energy",
-   "sector": "Construction",
+   "sector": "Pumps Comp & Eng",
    "text": "Operating margin staying above CARE's 12% trigger",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -8372,7 +8372,7 @@
   {
    "id": "gk-energy-q4fy27-1",
    "company": "GK Energy",
-   "sector": "Construction",
+   "sector": "Pumps Comp & Eng",
    "text": "FY27 revenue doubling to about ₹3,000cr as planned",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -10522,7 +10522,7 @@
   {
    "id": "jyothy-labs-q3fy27-1",
    "company": "Jyothy Labs",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "text": "Gross margin rising in Q3 FY27 as crude-linked costs ease",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -10531,7 +10531,7 @@
   {
    "id": "jyothy-labs-q4fy27-1",
    "company": "Jyothy Labs",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "text": "Gross margin rising again in Q4 FY27 (second quarter in a row)",
    "due": "Q4 FY27",
    "ifMet": "A closer look after two quarters of rising gross margin",
@@ -10541,7 +10541,7 @@
   {
    "id": "jyothy-labs-q2fy27-1",
    "company": "Jyothy Labs",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "text": "Double-digit growth excluding Pril and Fa, as guided",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -10555,7 +10555,7 @@
   {
    "id": "jyothy-labs-q2fy27-2",
    "company": "Jyothy Labs",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "text": "Volume growth staying high single-digit without Pril",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -10568,7 +10568,7 @@
   {
    "id": "bajaj-consumer-care-q2fy27-1",
    "company": "Bajaj Consumer Care",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "text": "Operating margin holding above 21% through the costlier second quarter",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -10585,7 +10585,7 @@
   {
    "id": "bajaj-consumer-care-q4fy27-1",
    "company": "Bajaj Consumer Care",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "text": "No new payments to promoter companies, and an explanation of the ₹27cr paid for flats",
    "due": "Q4 FY27",
    "ifMissed": "View turns worse",
@@ -10595,7 +10595,7 @@
   {
    "id": "bajaj-consumer-care-q4fy27-2",
    "company": "Bajaj Consumer Care",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "text": "FY27 revenue growth in double digits, as aspired",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -10615,7 +10615,7 @@
   {
    "id": "honasa-consumer-mamaearth-q4fy27-1",
    "company": "Honasa Consumer (Mamaearth)",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "text": "Clean margin rising toward 11–12% for FY27 (margin +1.5–2 points), as guided",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -10632,7 +10632,7 @@
   {
    "id": "honasa-consumer-mamaearth-q4fy27-2",
    "company": "Honasa Consumer (Mamaearth)",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "text": "FY27 revenue growth above the high teens, as guided",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -10645,7 +10645,7 @@
   {
    "id": "honasa-consumer-mamaearth-q2fy27-1",
    "company": "Honasa Consumer (Mamaearth)",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "text": "No repeat of the FY25 distributor-stock correction",
    "due": "Q2 FY27",
    "ifMissed": "View turns worse",
@@ -12823,7 +12823,7 @@
   {
    "id": "rishabh-instruments-q4fy27-1",
    "company": "Rishabh Instruments",
-   "sector": "Electrical Transformers",
+   "sector": "Electrical Equipment",
    "text": "Die-casting at breakeven by the end of FY27, or an exit",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -12840,7 +12840,7 @@
   {
    "id": "rishabh-instruments-q4fy27-2",
    "company": "Rishabh Instruments",
-   "sector": "Electrical Transformers",
+   "sector": "Electrical Equipment",
    "text": "Instruments growing 20–25% at a 20–22% margin in FY27, as guided",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -12857,7 +12857,7 @@
   {
    "id": "rishabh-instruments-q4fy27-3",
    "company": "Rishabh Instruments",
-   "sector": "Electrical Transformers",
+   "sector": "Electrical Equipment",
    "text": "FY27 adjusted EBITDA of ₹150–160cr, as guided",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -14755,7 +14755,7 @@
   {
    "id": "steelcast-q2fy27-1",
    "company": "Steelcast",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "Q2 tonnes well above 4,500 (Q1 grew only 11.6%)",
    "due": "Q2 FY27",
    "ifMet": "Supports the case",
@@ -14770,7 +14770,7 @@
   {
    "id": "steelcast-q2fy27-2",
    "company": "Steelcast",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "Operating margin (excluding other income) rising above Q1's flat 25.6%, moving toward 28%",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -14786,7 +14786,7 @@
   {
    "id": "steelcast-q4fy27-1",
    "company": "Steelcast",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "FY27 volume growth of 25–30% (raised guidance)",
    "due": "Q4 FY27",
    "ifMissed": "My ~20% earnings growth estimate needs the new guide broadly met",
@@ -14804,7 +14804,7 @@
   {
    "id": "steelcast-q4fy27-2",
    "company": "Steelcast",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "FY27 operating margin toward management's 28.5–29% aim",
    "metric": "fyEbitdaMargin",
    "op": ">=",
@@ -14943,7 +14943,7 @@
   {
    "id": "aia-engineering-q2fy27-1",
    "company": "AIA Engineering",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "A volume guide given on the Q2 call",
    "due": "Q2 FY27",
    "ifMet": "Would change my view for the better",
@@ -14959,7 +14959,7 @@
   {
    "id": "aia-engineering-q2fy27-2",
    "company": "AIA Engineering",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "Second big mine trial completed and converted",
    "due": "Q2 FY27",
    "ifMet": "Would change my view for the better",
@@ -14974,7 +14974,7 @@
   {
    "id": "aia-engineering-q2fy27-3",
    "company": "AIA Engineering",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "Quarterly volume breaking above the 60,000–65,000-tonne range",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -14988,7 +14988,7 @@
   {
    "id": "aia-engineering-q2fy27-4",
    "company": "AIA Engineering",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "Final FY27 capex figure given and a plan for the ₹4,500cr cash pile",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -15113,7 +15113,7 @@
   {
    "id": "synergy-green-q2fy27-1",
    "company": "Synergy Green",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "Q2 sales above ₹120cr (Q1: ₹75cr)",
    "metric": "revenue",
    "op": ">=",
@@ -15129,7 +15129,7 @@
   {
    "id": "synergy-green-q2fy27-2",
    "company": "Synergy Green",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "Operating margin back above 13% in Q2 (Q1: about 6%)",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -15145,7 +15145,7 @@
   {
    "id": "synergy-green-q4fy27-1",
    "company": "Synergy Green",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "FY27 revenue of ₹500cr, up 33% (guidance kept)",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -15165,7 +15165,7 @@
   {
    "id": "synergy-green-q2fy27-3",
    "company": "Synergy Green",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "Net debt stops rising (about ₹234cr now) and the next plant's funding is set out",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -25053,7 +25053,7 @@
   {
    "id": "tbo-tek-q2fy27-1",
    "company": "TBO Tek",
-   "sector": "Platform Cos",
+   "sector": "Travel Services",
    "text": "FEMA adjudication without a large penalty (up to three times ₹71.2cr)",
    "due": "Q2 FY27",
    "ifMissed": "View changes for the worse",
@@ -25064,7 +25064,7 @@
   {
    "id": "tbo-tek-q2fy27-2",
    "company": "TBO Tek",
-   "sector": "Platform Cos",
+   "sector": "Travel Services",
    "text": "Organic gross-profit growth back above 20% (16% in Q1)",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -25074,7 +25074,7 @@
   {
    "id": "tbo-tek-q3fy27-1",
    "company": "TBO Tek",
-   "sector": "Platform Cos",
+   "sector": "Travel Services",
    "text": "Classic Vacations moved onto TBO's platform by end-2026",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -25091,7 +25091,7 @@
   {
    "id": "tbo-tek-q4fy27-1",
    "company": "TBO Tek",
-   "sector": "Platform Cos",
+   "sector": "Travel Services",
    "text": "Cash conversion above 100% by FY27-end, as guided",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -37851,7 +37851,7 @@
   {
    "id": "steelcast-new-foundry-m1",
    "company": "Steelcast",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "New foundry commissioned (internal target 31 March 2028)",
    "due": "Q4 FY28",
    "createdOn": "2026-09-29",
@@ -37869,7 +37869,7 @@
   {
    "id": "steelcast-renewables-m1",
    "company": "Steelcast",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "Both power plants commissioned (by 31 Dec 2026)",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -38033,7 +38033,7 @@
   {
    "id": "synergy-green-45kt-foundry-m1",
    "company": "Synergy Green",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "Foundry averages 80% use for FY27",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -38051,7 +38051,7 @@
   {
    "id": "synergy-green-100kt-land-m1",
    "company": "Synergy Green",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "Land for the new plant acquired",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -47596,7 +47596,7 @@
   {
    "id": "blel-q2fy27-1",
    "company": "Behari Lal Engineering",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "High-value products (rolls, castings and special alloy grades) at 60% or more of revenue in Q2 FY27, with profit per tonne near Q1’s ₹13,500 — the two numbers management asked to be judged on (8 September); it guided no new melting capacity this year, so growth comes from mix.",
    "due": "Q2 FY27",
    "ifMet": "The mix shift keeps lifting profit faster than revenue",
@@ -47613,7 +47613,7 @@
   {
    "id": "blel-q4fy27-1",
    "company": "Behari Lal Engineering",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "About ₹80cr of capex in FY27 (₹5cr spent in Q1) on IPO-funded machining, solar and the new Unit 3 foundry, with the cash cycle held at 90–100 days on the company’s measure (Screener’s FY26 figure, 175 days, is much higher).",
    "due": "Q4 FY27",
    "ifMet": "Expansion stays funded from IPO money and profits without new debt",
@@ -47625,7 +47625,7 @@
   {
    "id": "blel-q1fy28-1",
    "company": "Behari Lal Engineering",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "Unit 3 (centrifugal casting for ICDP and high-speed-steel rolls, which India mostly imports) starts production in Q1 FY28, as said on 8 September; capex not yet disclosed.",
    "due": "Q1 FY28",
    "ifMet": "The next leg of growth arrives on time",
@@ -50882,7 +50882,7 @@
    "createdOn": "2026-10-23",
    "status": "pending",
    "company": "Bajaj Consumer Care",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "id": "bajaj-consumer-care-q3fy27-1",
    "text": "Almond Drops unit volume still growing after the Q3 price rise of about 5% (half through smaller packs)",
    "due": "Q3 FY27"
@@ -51813,7 +51813,7 @@
   {
    "id": "gk-energy-q4fy27-2",
    "company": "GK Energy",
-   "sector": "Construction",
+   "sector": "Pumps Comp & Eng",
    "text": "Receivables falling well below ₹1,012cr (September) by March 2027 as H2 collections arrive",
    "due": "Q4 FY27",
    "createdOn": "2026-11-06",
@@ -52601,7 +52601,7 @@
   {
    "id": "behari-lal-engineering-unit3-m1",
    "company": "Behari Lal Engineering",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "Unit 3 starts production (first quarter of FY28, as said on 8 September 2026)",
    "due": "Q1 FY28",
    "createdOn": "2026-11-07",
@@ -52612,7 +52612,7 @@
   {
    "id": "behari-lal-engineering-ipo-upgrades-m1",
    "company": "Behari Lal Engineering",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "About ₹75cr more capex spent over Q2–Q4 FY27 on the IPO upgrades, Unit 3 and solar (₹80cr for the year, ₹5cr in Q1)",
    "due": "Q4 FY27",
    "createdOn": "2026-11-07",
@@ -55367,7 +55367,7 @@
   {
    "id": "steelcast-q4fy27-3",
    "company": "Steelcast",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "FY27 operating margin of 26–27% (excluding other income), as management now guides",
    "metric": "fyEbitdaMargin",
    "op": ">=",
@@ -55951,7 +55951,7 @@
   {
    "id": "jyothy-labs-q4fy27-2",
    "company": "Jyothy Labs",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "text": "Operating margin back above 10% by Q4 FY27 (Q2 FY27: 2.5%)",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -56275,7 +56275,7 @@
   {
    "id": "emami-q3fy27-1",
    "company": "Emami",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "text": "Revenue growth of 18–20% in Q3 FY27 on the year, as guided for H2 (Q3 FY26 revenue ₹1,152cr)",
    "metric": "revenueYoY",
    "op": ">=",
@@ -56295,7 +56295,7 @@
   {
    "id": "emami-q4fy27-1",
    "company": "Emami",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "text": "Strategic investments (new-age brands) reaching ₹800–850cr of FY27 revenue, as guided on the Q2 call",
    "due": "Q4 FY27",
    "createdOn": "2026-12-23",
@@ -56312,7 +56312,7 @@
   {
    "id": "emami-q4fy27-2",
    "company": "Emami",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "text": "Advertising held at or below 19% of FY27 sales, as guided ('18–19% max')",
    "due": "Q4 FY27",
    "createdOn": "2026-12-23",
@@ -56329,7 +56329,7 @@
   {
    "id": "emami-q1fy28-1",
    "company": "Emami",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "text": "Gross margin recovering above 68% as input costs ease in FY28 (Q2 FY27: 65.8%, down 520 basis points)",
    "due": "Q1 FY28",
    "createdOn": "2026-12-23",
@@ -57459,7 +57459,7 @@
   {
    "id": "aia-engineering-q3fy27-1",
    "company": "AIA Engineering",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "Export freight cost falls back to 7–8% of sales (around 10% in Q2 FY27)",
    "due": "Q3 FY27",
    "ifMet": "Relieves pressure on operating margins",
@@ -57473,7 +57473,7 @@
   {
    "id": "aia-engineering-q3fy27-2",
    "company": "AIA Engineering",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "Decision on reactivating overseas capacity expansions in Ghana and China",
    "due": "Q3 FY27",
    "ifMet": "Resumes long-term geographic expansion plans",
@@ -59625,7 +59625,7 @@
   {
    "id": "bajaj-consumer-care-q4fy27-3",
    "company": "Bajaj Consumer Care",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "text": "FY27 revenue growth in high teens (target at least 15%)",
    "due": "Q4 FY27",
    "metric": "fyRevenueGrowth",
@@ -59640,7 +59640,7 @@
   {
    "id": "behari-lal-engineering-q3fy27-1",
    "company": "Behari Lal Engineering",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "Inventory levels begin normalising after the ₹23.6cr first-half buildup as confirmed orders are executed",
    "due": "Q3 FY27",
    "ifMet": "working capital unwinds into operating cash flow",
@@ -61981,7 +61981,7 @@
   {
    "id": "gk-energy-q3fy27-2",
    "company": "GK Energy",
-   "sector": "Construction",
+   "sector": "Pumps Comp & Eng",
    "text": "Q3 operating margin of at least 16.9%. The second half must average that to reach the FY27 guide of 17–18% EBITDA margin; the first half made 17.1%",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -62090,7 +62090,7 @@
   {
    "id": "emami-q3fy27-2",
    "company": "Emami",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "text": "International business returns to positive year-on-year revenue growth in Q3 FY27.",
    "due": "Q3 FY27",
    "ifMet": "Confirms external disruptions in Gulf and Nepal have eased",
@@ -63045,7 +63045,7 @@
   {
    "id": "honasa-consumer-mamaearth-q3fy27-1",
    "company": "Honasa Consumer (Mamaearth)",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "text": "Mamaearth brand maintains at least high-teens YoY revenue growth despite a higher base.",
    "due": "Q3 FY27",
    "ifMet": "Confirms brand resilience and core franchise strength.",
@@ -63059,7 +63059,7 @@
   {
    "id": "honasa-consumer-mamaearth-q3fy27-2",
    "company": "Honasa Consumer (Mamaearth)",
-   "sector": "Consumer Durables",
+   "sector": "Personal & Home Care",
    "text": "Younger brands outside The Derma Co sustain at least 40% YoY growth.",
    "due": "Q3 FY27",
    "ifMet": "Validates multi-brand scaling engine beyond the core brands.",
@@ -68774,7 +68774,7 @@
   {
    "id": "rishabh-instruments-q3fy27-1",
    "company": "Rishabh Instruments",
-   "sector": "Electrical Transformers",
+   "sector": "Electrical Equipment",
    "text": "Sign new die-casting customer contracts of €2–3m annual turnover within one to two months",
    "due": "Q3 FY27",
    "ifMet": "Secures die-casting volume pipeline and underpins next year's profitability recovery.",
@@ -70835,7 +70835,7 @@
   {
    "id": "steelcast-q3fy27-1",
    "company": "Steelcast",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "Q3 revenue of at least ₹135cr (+39% on last year). The second half must bring ₹287cr, up 37%, to reach the FY27 guide of approximately 30% revenue growth; the first half grew 23%",
    "metric": "revenue",
    "op": ">=",
@@ -70855,7 +70855,7 @@
   {
    "id": "steelcast-q3fy27-2",
    "company": "Steelcast",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "Decision taken on land and investment in additional 6 MW solar capacity for the existing facility",
    "due": "Q3 FY27",
    "ifMet": "Secures path to 80% captive power and operating savings",
@@ -71461,7 +71461,7 @@
   {
    "id": "synergy-green-q3fy27-1",
    "company": "Synergy Green",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "Q3 revenue of at least ₹135cr (+47% on last year). The second half must bring ₹309cr, up 47%, to reach the FY27 guide of ₹500cr of revenue; the first half grew 23%",
    "metric": "revenue",
    "op": ">=",
@@ -71481,7 +71481,7 @@
   {
    "id": "synergy-green-q3fy27-2",
    "company": "Synergy Green",
-   "sector": "Forging",
+   "sector": "Castings & Wear Parts",
    "text": "Weighted average customer price increase of at least 5% realized in Q3 FY27",
    "due": "Q3 FY27",
    "ifMissed": "Input costs continue to depress margins",
@@ -72476,7 +72476,7 @@
   {
    "id": "tbo-tek-q4fy27-2",
    "company": "TBO Tek",
-   "sector": "Platform Cos",
+   "sector": "Travel Services",
    "text": "Classic Vacations platform integration fully rolled out across next several months",
    "due": "Q4 FY27",
    "replaces": "tbo-tek-q3fy27-1",
@@ -72488,7 +72488,7 @@
   {
    "id": "tbo-tek-q3fy27-2",
    "company": "TBO Tek",
-   "sector": "Platform Cos",
+   "sector": "Travel Services",
    "text": "Classic Vacations GTV in Q3 FY27 increases sequentially over Q2 FY27 as check-in seasonality improves",
    "due": "Q3 FY27",
    "ifMet": "confirms luxury travel seasonality thesis despite macro headwinds",

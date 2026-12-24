@@ -8,7 +8,7 @@ const FY = ['FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 
 // Segment labels. The metric grid, the moat table and the company cards are grouped by these.
 const MAKERS = 'Transformer makers';
-const PARTS = 'Components: cores, bushings, reactors, instruments';
+const PARTS = 'Components: cores, bushings, reactors';
 const MV = 'Medium-voltage equipment (multinational)';
 
 export const electricalTransformers: SectorOverview = {
@@ -31,13 +31,12 @@ export const electricalTransformers: SectorOverview = {
             'Transformers & Rect': 18,
             'Yash Highvoltage': 25,
             'Quality Power El': 22,
-            'Rishabh Instruments': 16,
             'Schneider Ele. Infra': 15,
             'Vilas Transcore': 12,
         },
     },
     standfirst:
-        "Eleven companies riding India's largest ever grid build-out and a global shortage of transformers. Six make transformers, four make the parts that go inside or alongside them, and one (Schneider) makes medium-voltage equipment for a multinational parent. Every one has a full order book, so the order book does not separate them. What does: which voltage classes each factory is approved for, how much of each contract passes on copper and steel price rises, whether profit turns into cash, and what the annual reports and rating notes say that the calls did not. Every chart uses filed results and five years of history. Vilas Transcore, which makes transformer cores, joined from Industrials on 22 December 2026.",
+        "Ten companies riding India's largest ever grid build-out and a global shortage of transformers. Six make transformers, three make the parts that go inside or alongside them, and one (Schneider) makes medium-voltage equipment for a multinational parent. Every one has a full order book, so the order book does not separate them. What does: which voltage classes each factory is approved for, how much of each contract passes on copper and steel price rises, whether profit turns into cash, and what the annual reports and rating notes say that the calls did not. Every chart uses filed results and five years of history. Vilas Transcore, which makes transformer cores, joined from Industrials on 22 December 2026.",
     lastUpdated: '2026-09-23',
     asOfQuarter: 'Q1 FY27',
 
@@ -59,7 +58,6 @@ export const electricalTransformers: SectorOverview = {
                 'Transformers & Rect': [17, 11, 17, 15, 16],
                 'Yash Highvoltage': [null, 21, null, 26, null],
                 'Quality Power El': [18, 17, 28, 11, 18],
-                'Rishabh Instruments': [15, 17, 17, 16, 17],
                 'Schneider Ele. Infra': [11, 13, 17, 8, 5],
                 'Vilas Transcore': [null, 14, null, 9, null],
             },
@@ -88,13 +86,11 @@ export const electricalTransformers: SectorOverview = {
                 'Transformers & Rect': [64, 0, 32, 16, 8],
                 'Yash Highvoltage': [null, 75, null, 46, null],
                 'Quality Power El': [190, 119, 289, 160, 32],
-                'Rishabh Instruments': [12, 8, 2, 10, 4],
                 'Schneider Ele. Infra': [5, 8, 20, 1, 5],
                 'Vilas Transcore': [null, 41, null, 21, null],
             },
             cellNotes: {
                 'Shilchar Tech.': 'Q1 FY27: about ₹30–35cr of export shipments did not move because customers deferred collection when container costs rose three to five times.',
-                'Rishabh Instruments': 'Q1 FY27: instrumentation grew 34%; the die-casting arm shrank 41% as it exited unprofitable contracts on purpose.',
                 'Kanohar Electricals': 'Q1 FY27 against a small Q1 FY26 (₹67cr). FY26 revenue rose 45% for the year, and the March quarter alone was 46% of it.',
                 'Atlanta Electricals': 'Q1 FY27: management called the growth volume-led, but its own figures show units sold (MVA) up about 22% and revenue per MVA up about 22%, as price clauses passed on metal costs.',
             },
@@ -117,7 +113,6 @@ export const electricalTransformers: SectorOverview = {
                 'Transformers & Rect': [10, 15, 15, 28, 23],
                 'Yash Highvoltage': [52, 48, 45, 28, 29],
                 'Quality Power El': [null, 28, 31, 27, 32],
-                'Rishabh Instruments': [15, 14, 10, 5, 14],
                 'Schneider Ele. Infra': [14, 26, 38, 41, 30],
                 'Vilas Transcore': [23, 22, 21, 22, 16],
             },
@@ -140,7 +135,6 @@ export const electricalTransformers: SectorOverview = {
                 'Transformers & Rect': [139, 141, 188, 94, 200],
                 'Yash Highvoltage': [102, 82, 82, 112, 187],
                 'Quality Power El': [154, 82, 23, 167, 63],
-                'Rishabh Instruments': [174, 178, 189, 165, 184],
                 'Schneider Ele. Infra': [30, 56, 65, 56, 61],
                 'Vilas Transcore': [57, 84, 40, 103, 104],
             },
@@ -162,7 +156,6 @@ export const electricalTransformers: SectorOverview = {
                 'Transformers & Rect': [3, 23, 22, 48, -27, 11],
                 'Yash Highvoltage': [47, 47, 64, 30, 16, 34],
                 'Quality Power El': [39, 138, 133, 95, 45, 74],
-                'Rishabh Instruments': [18, 36, 106, 133, 85, 73],
                 'Schneider Ele. Infra': [140, 52, 64, 80, 60, 71],
                 'Vilas Transcore': [48, 45, 163, -93, -4, 17],
             },
@@ -191,7 +184,6 @@ export const electricalTransformers: SectorOverview = {
                 'Transformers & Rect': [-0.6, 1.3, 1.0, -3.9, -8.5, -3.2],
                 'Yash Highvoltage': [0.0, 5.6, 0.9, -18.7, -21.3, -11.1],
                 'Quality Power El': [2.7, 10.7, 1.3, 10.7, -5.2, 1.1],
-                'Rishabh Instruments': [-0.6, -0.4, 1.0, -1.5, -0.3, -0.3],
                 'Schneider Ele. Infra': [6.1, 2.8, 5.9, 9.3, 4.2, 5.8],
                 'Vilas Transcore': [4.7, 4.3, 15.4, -22.8, -8.9, -3.1],
             },
@@ -221,7 +213,6 @@ export const electricalTransformers: SectorOverview = {
                 'Transformers & Rect': [3.8, 2.5, 1.7, 0.3, 0.8],
                 'Yash Highvoltage': [0.1, 0.1, 0.2, -1.5, 0.3],
                 'Quality Power El': [-2.4, -1.3, -0.3, -3.1, -1.2],
-                'Rishabh Instruments': [0.0, 0.0, -1.3, -2.0, -1.0],
                 'Schneider Ele. Infra': [6.4, 3.6, 1.8, 0.9, 0.7],
                 'Vilas Transcore': [-1.3, -1.2, -2.4, -2.2, -1.1],
             },
@@ -249,7 +240,6 @@ export const electricalTransformers: SectorOverview = {
                 'Transformers & Rect': [0.8, 0.7, 1.2, 11.7, 4.3, 4.5],
                 'Yash Highvoltage': [10.8, 4.4, 12.0, 25.3, 25.1, 18.7],
                 'Quality Power El': [2.2, 6.7, 15.9, 7.7, 13.6, 11.1],
-                'Rishabh Instruments': [3.4, 5.3, 10.0, 10.6, 14.2, 9.3],
                 'Schneider Ele. Infra': [1.7, 2.1, 2.6, 2.4, 3.6, 2.6],
                 'Vilas Transcore': [0.9, 0.3, 0.4, 10.9, 8.5, 5.0],
             },
@@ -272,7 +262,6 @@ export const electricalTransformers: SectorOverview = {
                 'Transformers & Rect': [6.9, 9.1, 9.0, 8.0, 10.0],
                 'Yash Highvoltage': [4.6, 5.3, 6.0, 3.6, 4.5],
                 'Quality Power El': [5.4, 6.3, 4.6, 1.4, 3.5],
-                'Rishabh Instruments': [2.1, 2.6, 2.6, 2.3, 2.1],
                 'Schneider Ele. Infra': [5.0, 5.6, 5.5, 6.3, 6.3],
                 'Vilas Transcore': [6.3, 8.3, 9.4, 11.0, 5.7],
             },
@@ -301,7 +290,6 @@ export const electricalTransformers: SectorOverview = {
                 'Transformers & Rect': [2.6],
                 'Yash Highvoltage': [1.7],
                 'Quality Power El': [1.9],
-                'Rishabh Instruments': [null],
                 'Schneider Ele. Infra': [0.7],
             },
             cellNotes: {
@@ -336,8 +324,6 @@ export const electricalTransformers: SectorOverview = {
                 grades: { qual: { grade: 'A', note: '96% repeat orders; approvals in 60+ countries' }, tech: { grade: 'B', note: 'Core technology from a Swiss partner, now being localised' }, scale: { grade: 'B', note: 'One of fewer than 12 independent bushing makers worldwide' }, price: { grade: 'B', note: 'Passes cost rises on; margins rose in FY26' }, reach: { grade: 'B', note: '1,000+ customers; exports 7%' } } },
             { company: 'Quality Power El', trend: 'widening', trendNote: 'Buying an insulator maker (Win-Win); adding gas-insulated switchgear parts, magnet wire and a storage-converter plant in Turkey.',
                 grades: { qual: { grade: 'A', note: 'Approved by Hitachi, Siemens, GE Vernova' }, tech: { grade: 'A', note: 'HVDC reactors and magnet wire; STATCOMs' }, scale: { grade: 'C', note: 'Seven plants, each niche' }, price: { grade: 'B', note: 'Orders booked above its margin guide' }, reach: { grade: 'A', note: '200+ customers in 100+ countries' } } },
-            { company: 'Rishabh Instruments', trend: 'stable', trendNote: 'Instrumentation strong; die-casting arm still losing money.',
-                grades: { qual: { grade: 'B', note: 'Utility, rail and industrial approvals' }, tech: { grade: 'B', note: 'Own instruments; about 15 launches in two years' }, scale: { grade: 'C', note: '₹775cr across two unrelated businesses' }, price: { grade: 'B', note: '60–70% gross margins on core products' }, reach: { grade: 'A', note: 'India, Poland, US, UK, China' } } },
             { company: 'Schneider Ele. Infra', trend: 'narrowing', trendNote: 'Record orders, but only 20–25% of contracts reprice and margins collapsed.',
                 grades: { qual: { grade: 'B', note: 'Utility, data-centre and railway approvals' }, tech: { grade: 'A', note: 'Schneider group designs and EcoStruxure software' }, scale: { grade: 'B', note: 'Three plants; ₹2,900cr revenue' }, price: { grade: 'D', note: 'Price variation on only 20–25% of contracts' }, reach: { grade: 'B', note: 'Exports 10–12% of revenue' } } },
         ],
@@ -708,19 +694,13 @@ export const electricalTransformers: SectorOverview = {
             watch: "Sangli's first revenue in Q3–Q4 FY27; how the ₹570cr QIP money is spent; the EGM vote on Win-Win; operating cash catching up with profit.",
         },
         {
-            company: 'Rishabh Instruments', rank: 9, stance: 'TURNAROUND', segment: PARTS,
-            what: "Electrical measuring instruments, current transformers, meters and solar inverters (India, Poland, US, China), plus an aluminium die-casting business in Poland that is losing money again.",
-            view: "**A good business inside a weak one.** Instrumentation grew 34% in Q1 at a 24.8% adjusted margin and the group held about ₹161cr of net cash at June (company figure; ₹121cr at March on Screener). But die-casting (31% of FY26 revenue) slipped back to a loss after breaking even, group profit has been flat at about ₹20cr a quarter for five quarters, and the cash cycle is 184 days. The price needs about {need:Rishabh Instruments|20}% a year against my ~16%. **It stays pass (7 November 2026):** a lower share price means the price now only just {label:Rishabh Instruments|fits}, and cash is not the problem (₹290cr of operating cash against ₹243cr of profit over FY22–FY26), but the business has not changed: June-quarter profit was ₹19cr, still flat, and die-casting still loses money; Q2 FY27 results and the die-casting figure decide the next move.",
-            watch: 'Die-casting at breakeven by the end of FY27, or an exit; instrument growth once the German grid orders end; any change of control.',
-        },
-        {
-            company: 'Schneider Ele. Infra', rank: 10, stance: 'AVOID', segment: MV,
+            company: 'Schneider Ele. Infra', rank: 9, stance: 'AVOID', segment: MV,
             what: "Schneider Electric's Indian listed unit: distribution transformers, medium-voltage switchgear and ring main units up to 33 kV, protection relays and grid software.",
             view: "**A good franchise at a price that ignores its margins.** Q1 orders were a record ₹915cr and the backlog ₹2,169cr, with data centres and chip plants over a fifth of it. But the Q1 operating margin was 5%, only 20–25% of the backlog reprices, it pays about ₹118cr a year in fees to its parent, all its borrowing is from the group, and its auditor reported ₹2.18cr of missing inventory. The price needs about {need:Schneider Ele. Infra|39}% growth a year against my ~15%.",
             watch: 'Operating margin back above 12% in Q2–Q3; the promised product-mix disclosure; parent fees as a share of sales.',
         },
         {
-            company: 'Vilas Transcore', rank: 11, stance: 'CYCLICAL', segment: PARTS,
+            company: 'Vilas Transcore', rank: 10, stance: 'CYCLICAL', segment: PARTS,
             what: "Transformer cores and laminations from imported electrical steel, plus radiators, nanocrystalline cores and copper conductors; SME-listed.",
             view: "**Growing into a transformer boom as a price-taker.** Volume rose 65% in FY26 and capacity tripled, but revenue grew only about 30% as steel prices fell, guidance was cut within four months, and operating cash has been negative for two years. It buys ₹35cr a year from its MD's own company and keeps 75% of a new venture with the promoter. The price needs about {need:Vilas Transcore|16}% a year against my ~12%. 1 Nov 2026: the price now reads {label:Vilas Transcore|fits} after a 17% fall, but it stays pass: operating cash has been negative for two years and the related-party buying continues; no new filings.",
             watch: 'Positive operating cash in H1 FY27; related-party purchases from Atlas; PAT margin holding at 7% or more.',

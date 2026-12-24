@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from 'react';
 import { ExternalLink } from 'lucide-react';
 import type { FilingTone, MaterialFiling, SectorFilingsResponse } from '@/lib/filings/types';
+import { displayCase } from '@/lib/display-name';
 
 // Tone colours sit outside the site's blue accent so a warning reads at a glance;
 // the owner prefers purple to red for warnings.
@@ -75,7 +76,7 @@ function SectorFilingsList({ data }: { data: SectorFilingsResponse }) {
                         <div className="min-w-0">
                             <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
                                 <span className={`w-1.5 h-1.5 rounded-full flex-shrink-0 ${TONE_STYLE[f.tone].dot}`} aria-hidden="true" />
-                                <span className="text-xs font-semibold text-gray-800">{f.company}</span>
+                                <span className="text-xs font-semibold text-gray-800">{displayCase(f.company)}</span>
                                 <span className={`text-[9px] font-semibold uppercase tracking-wide px-1.5 py-0.5 rounded border ${TONE_STYLE[f.tone].chip}`}>
                                     {f.category}
                                 </span>
