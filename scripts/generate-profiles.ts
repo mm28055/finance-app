@@ -1,6 +1,6 @@
 
 import { PrismaClient } from '@prisma/client';
-import { geminiDeep } from '../lib/gemini';
+import { geminiProfile } from '../lib/gemini';
 import { parseArgs } from 'node:util';
 import 'dotenv/config';
 
@@ -147,7 +147,7 @@ async function generateCompanyProfile(ticker: string) {
         });
 
         console.log("Invoking Gemini Helium...");
-        const result = await geminiDeep.generateContent(prompt);
+        const result = await geminiProfile.generateContent(prompt);
         console.log("Gemini Response received.");
 
         const text = result.response.text();

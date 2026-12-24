@@ -125,10 +125,13 @@ export const CALL_BRIEF_CONFIG = { thinkingConfig: { thinkingLevel: "high" } };
 export const geminiBrief = new RotatingModel(CALL_BRIEF_MODEL, undefined, CALL_BRIEF_CONFIG);
 
 // Gemini Helium (24 Dec 2026, the owner's choice after a side-by-side test against Pro 3.1 and Flash 3.8):
-// company Profiles and the backup for Claude's night work that needs judgement, on high thinking.
+// company Profiles on medium thinking (as many facts kept as on high, at under half the cost).
 export const HELIUM_MODEL = "gemini-helium";
-export const PROFILE_CONFIG = { thinkingConfig: { thinkingLevel: "high" } };
-export const geminiDeep = new RotatingModel(HELIUM_MODEL, undefined, PROFILE_CONFIG);
+export const PROFILE_CONFIG = { thinkingConfig: { thinkingLevel: "medium" } };
+export const geminiProfile = new RotatingModel(HELIUM_MODEL, undefined, PROFILE_CONFIG);
+
+// The backup for Claude's night work that needs judgement, on high thinking.
+export const geminiDeep = new RotatingModel(HELIUM_MODEL, undefined, { thinkingConfig: { thinkingLevel: "high" } });
 
 // The small jobs, on Helium with medium thinking (high cost twice as much in the test and was no more
 // accurate; Flash 3.8 doubles to Helium's price on 1 Jan 2027). "gemini-flash-latest" does not lead to

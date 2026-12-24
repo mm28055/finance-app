@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { prisma } from './prisma';
-import { geminiDeep } from './gemini';
+import { geminiProfile } from './gemini';
 import { searchWeb } from './web-search';
 import { quarterScore, GENERAL_Q } from './quarters';
 
@@ -238,7 +238,7 @@ export async function updateCompanyProfile(
     const built = await buildProfilePrompt(companyId, quarterName, opts);
     if ('reason' in built) return { updated: false, reason: built.reason };
 
-    const result = await geminiDeep.generateContent(built.prompt);
+    const result = await geminiProfile.generateContent(built.prompt);
     const markdown = (result.response.text() || '').trim();
     const chars = await saveProfile(companyId, quarterName, markdown);
     return { updated: true, mode: built.mode, chars };
