@@ -69,6 +69,15 @@ export function dueEnd(due: string): string | null {
     return ['', `${fy - 1}-06-30`, `${fy - 1}-09-30`, `${fy - 1}-12-31`, `${fy}-03-31`][q];
 }
 
+/** Judged checkpoints split for the card: the latest `quarters` finished quarters stay in view, older ones fold
+ *  away. Ones judged before their quarter has ended stay in view and do not use up a place. Order is kept. */
+export function splitSettled(settled: Checkpoint[], today: string, quarters = 2) {
+    const ended = (c: Checkpoint) => (dueEnd(c.due) ?? today) < today;
+    const ranks = [...new Set(settled.filter(ended).map(c => dueRank(c.due)))].sort((a, b) => b - a).slice(0, quarters);
+    const inView = (c: Checkpoint) => !ended(c) || ranks.includes(dueRank(c.due));
+    return { recent: settled.filter(inView), earlier: settled.filter(c => !inView(c)) };
+}
+
 /** How long checkpoints are kept after their quarter ends. */
 export const KEEP_YEARS = 3;
 
@@ -85,9 +94,24 @@ export function judge(actual: number, op: NonNullable<Checkpoint['op']>, target:
     return actual <= t ? 'met' : actual <= t + slack(t) ? 'partly' : 'missed';
 }
 
-/** Management's record at a company: its own guidance and commitments that have come due. */
+/** Management's record at a company: its own guidance and commitments that have come due. Pass all of the
+ *  company's checkpoints. A target management later raised, cut or delayed counts once, by the original: the
+ *  replacement is left out, so a lowered target cannot score as a success. */
 export function promiseRecord(list: Checkpoint[]) {
-    const due = list.filter(c => c.promise && !c.correction && c.status !== 'pending');
+    const byId = new Map(list.map(c => [c.id, c]));
+    // True when an earlier target in the chain already stands for this commitment (or was removed with age).
+    // An original that was our own test is not management's, so the first target of theirs counts instead.
+    const replacesCounted = (c: Checkpoint) => {
+        const seen = new Set([c.id]);
+        for (let id = c.replaces; id && !seen.has(id);) {
+            seen.add(id);
+            const old = byId.get(id);
+            if (!old || (old.promise && !old.correction)) return true;
+            id = old.replaces;
+        }
+        return false;
+    };
+    const due = list.filter(c => c.promise && !c.correction && c.status !== 'pending' && !replacesCounted(c));
     const n = (s: CheckpointStatus) => due.filter(c => c.status === s).length;
     return { total: due.length, met: n('met'), partly: n('partly'), missed: n('missed') };
 }

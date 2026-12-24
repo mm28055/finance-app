@@ -1,7 +1,7 @@
 "use client";
 import React from 'react';
 import { Eye, Factory } from 'lucide-react';
-import { type Checkpoint, dueRank, formatTarget, promiseRecord } from '@/lib/checkpoints/types';
+import { type Checkpoint, dueRank, formatTarget, promiseRecord, splitSettled } from '@/lib/checkpoints/types';
 import { type Project, type Capacity, PROJECT_STATUS_LABEL } from '@/lib/projects/types';
 import { STATUS_STYLE } from './checkpoint-status';
 import { CapacityPicture } from './CapacityPicture';
@@ -74,7 +74,7 @@ function Record({ list }: { list: Checkpoint[] }) {
     const tone = r.total < 3 ? 'bg-gray-100 text-gray-600' : score >= 0.7 ? 'bg-emerald-50 text-emerald-700' : score >= 0.4 ? 'bg-amber-50 text-amber-700' : 'bg-rose-50 text-rose-700';
     return (
         <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-gray-500 mb-3"
-            title="Management's own guidance and dated commitments that have come due, including plant milestones. Our own tests are not counted.">
+            title="Management's own guidance and dated commitments that have come due, including plant milestones. A target changed later counts once, by the original. Our own tests are not counted.">
             <span className={`px-1.5 py-px rounded text-[11px] font-semibold ${tone}`}>Management met {r.met} of {r.total} commitments</span>
             {(r.partly > 0 || r.missed > 0) && <span>{[r.partly && `${r.partly} partly`, r.missed && `${r.missed} missed`].filter(Boolean).join(', ')}</span>}
         </p>
@@ -126,8 +126,8 @@ export function CompanyCheckpoints({ checkpoints, projects, capacity, picture }:
     const milestones = (id: string) => checkpoints.filter(c => c.project === id).sort(byStatusThenDue);
     if (!general.length && !projects.length && !capacity) return null;
 
-    // Settled expectations first, then pending ones under their quarter.
-    const settled = general.filter(c => c.status !== 'pending');
+    // Settled expectations first (older quarters folded away), then pending ones under their quarter.
+    const { recent, earlier } = splitSettled(general.filter(c => c.status !== 'pending'), new Date().toISOString().slice(0, 10));
     const byDue = new Map<string, Checkpoint[]>();
     for (const c of general.filter(c => c.status === 'pending')) byDue.set(c.due, [...(byDue.get(c.due) || []), c]);
 
@@ -140,10 +140,19 @@ export function CompanyCheckpoints({ checkpoints, projects, capacity, picture }:
                     </SectionTitle>
                     <Record list={checkpoints} />
                     <div className="flex flex-col gap-4">
-                        {settled.length > 0 && (
+                        {recent.length > 0 && (
                             <div>
                                 <p className="text-[10px] font-semibold text-gray-500 mb-2">Results in</p>
-                                <ul className="flex flex-col gap-2.5">{settled.map(c => <CheckpointItem key={c.id} c={c} />)}</ul>
+                                <ul className="flex flex-col gap-2.5">{recent.map(c => <CheckpointItem key={c.id} c={c} />)}</ul>
+                                {earlier.length > 0 && (
+                                    <details className="group mt-2.5">
+                                        <summary className="list-none [&::-webkit-details-marker]:hidden text-[11px] text-gray-400 hover:text-[#4A7AAF] cursor-pointer select-none">
+                                            <span className="group-open:hidden">Show earlier ({earlier.length})</span>
+                                            <span className="hidden group-open:inline">Hide earlier</span>
+                                        </summary>
+                                        <ul className="flex flex-col gap-2.5 mt-2.5">{earlier.map(c => <CheckpointItem key={c.id} c={c} />)}</ul>
+                                    </details>
+                                )}
                             </div>
                         )}
                         {[...byDue.entries()].map(([due, list]) => (
