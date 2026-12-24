@@ -70,7 +70,7 @@ export function claudeFirst(fallback: TextModel, opts: { search?: boolean } = {}
                     const text = await askClaude(prompt, 'opus', opts.search ? 420000 : 180000, opts.search);
                     if (!text.trim()) throw new Error('empty answer');
                     failsInRow = 0; claudeTally.claude++;
-                    return { response: { text: () => text } };
+                    return { response: { text: () => text }, by: 'claude' as const };
                 } catch (e: any) {
                     console.warn(`  Claude failed (${e.message}) — Gemini takes this one`);
                     if (++failsInRow >= 2 && on) { on = false; console.warn('  Claude failed twice in a row — Gemini for the rest of the run'); }

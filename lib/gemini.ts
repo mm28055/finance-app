@@ -141,8 +141,8 @@ const LIGHT_CONFIG = { thinkingConfig: { thinkingLevel: "medium" } };
 // Usage: marking filings as price-moving, and first-pass screening when Claude cannot be reached.
 export const geminiScreen = new RotatingModel(HELIUM_MODEL, undefined, LIGHT_CONFIG);
 
-// Usage: short, tightly guided write-ups: the guidance figure, chart hovers, the call note on results, and
-// the backup for the results view, insider trades and call notices.
+// Usage: short, tightly guided write-ups: the guidance figure, chart hovers, and
+// the backup for the results view and its call note, insider trades and call notices.
 export const geminiLight = new RotatingModel(HELIUM_MODEL, undefined, LIGHT_CONFIG);
 
 // Usage: the same with Google Search switched on, for the one job that must look something up on the web

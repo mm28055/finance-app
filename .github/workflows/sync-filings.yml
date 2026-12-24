@@ -222,7 +222,8 @@ jobs:
           git push
 
       # "What we were watching": what was due is judged from the new call transcripts, moved targets are
-      # tagged and tracked, and next quarter's tests are added. Opus reads and checks on the owner's Claude
+      # tagged and tracked, and next quarter's tests are added. The same answer gives what the call added to
+      # the results view (24 Dec 2026). Opus reads and checks on the owner's Claude
       # plan, at night so it does not use up his daytime allowance (23 Dec 2026); Gemini is the backup.
       # Once per call; a call that fails is read again by the 7am job. Never fails the job.
       - name: Judge expectations from the new calls
@@ -231,13 +232,13 @@ jobs:
         timeout-minutes: 45
         run: |
           npx tsx scripts/judge-checkpoints.ts --parallel=6
-          if git diff --quiet lib/checkpoints lib/corporate-actions; then
+          if git diff --quiet lib/checkpoints lib/corporate-actions lib/results; then
             echo "No expectations changed."
             exit 0
           fi
           git config user.name "filings-bot"
           git config user.email "filings-bot@users.noreply.github.com"
-          git add lib/checkpoints/checkpoints.json lib/checkpoints/calls-judged.json lib/corporate-actions/needs-attention.json
+          git add lib/checkpoints/checkpoints.json lib/checkpoints/calls-judged.json lib/corporate-actions/needs-attention.json lib/results/results.json
           git commit -m "Judge expectations from the new calls"
           git pull --rebase || { git rebase --abort; git reset --hard origin/master; exit 1; }
           git push

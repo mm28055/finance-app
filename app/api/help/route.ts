@@ -24,7 +24,7 @@ const GUIDE: { title: string; items: [string, string][] }[] = [
             ['Calls', 'New call transcripts fetched and analysed by Gemini Neon: score, highlights, guidance (which sets the name colour).'],
             ['AGMs and special calls', 'Claude reads the transcript and marks it positive, neutral or concerning, with one line on what changed since the last results call (Gemini as backup). Shown in Filings.'],
             ['Results', 'Numbers from Screener; Claude writes the first view (ahead, in line, behind) in the calendar (Gemini as backup). The figures are checked against Screener again a few days later.'],
-            ['What we were watching', 'For each new results call, Claude judges what was due from the transcript, tags targets management raised, cut, delayed or kept, and adds what to watch next quarter. A second Claude reading must agree (Gemini as backup); a third reading settles doubtful ones.'],
+            ['What we were watching', 'For each new results call, Claude judges what was due from the transcript, tags targets management raised, cut, delayed or kept, adds what to watch next quarter, and writes what the call added to the results view. A second Claude reading must agree (Gemini as backup); a third reading settles doubtful ones.'],
             ['Cards from calls', 'Claude updates the business card, capacity, projects and capacity picture from each new results call. Calls left over are done the next night.'],
             ['Cards from filings and news', 'Claude picks the few filings, news items, AGMs and special calls that make a card, project or management record out of date, and updates only those.'],
         ],
@@ -32,7 +32,7 @@ const GUIDE: { title: string; items: [string, string][] }[] = [
     {
         title: 'Every morning, 7am',
         items: [
-            ['Call analyses', 'The analyses of calls sent off the night before are saved, with what each call added to the results view.'],
+            ['Call analyses', 'The analyses of calls sent off the night before are saved. A result still missing what its call added gets it from the analysis.'],
         ],
     },
     {

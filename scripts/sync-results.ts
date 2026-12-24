@@ -3,8 +3,9 @@
  * fell in the last few days, read the quarter's figures from Screener's quarterly table (revenue,
  * operating profit, margin, net profit, against the same quarter last year and the quarter before),
  * write a short view on them (Claude Opus in the 8pm job, Gemini as backup; judged against the last call's guidance, the sector note and
- * the expectations tracked for that quarter), and, once the earnings call has been analysed, add
- * what the call changed. Writes lib/results/results.json; the calendar shows it under the results date.
+ * the expectations tracked for that quarter). What the call added is normally written by
+ * scripts/judge-checkpoints.ts, from the transcript; a result still without it once the call has been
+ * analysed gets it here (Claude in the 8pm job, Gemini in the 7am one). Writes lib/results/results.json; the calendar shows it under the results date.
  *
  *   npx tsx scripts/sync-results.ts                          (results dates in the last 5 days)
  *   npx tsx scripts/sync-results.ts --days=10
@@ -35,10 +36,7 @@ const EVENTS = path.join(process.cwd(), 'lib/events/events.json');
 const CHECKPOINTS = path.join(process.cwd(), 'lib/checkpoints/checkpoints.json');
 
 const sleep = (ms: number) => new Promise(r => setTimeout(r, ms));
-// A low temperature, so the same result gets the same verdict if it is ever written again.
-const ask = async (prompt: string): Promise<string> =>
-    (await geminiLight.generateContent({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { temperature: 0.2 } })).response.text();
-/** The view is a judgement: Opus on the owner's Claude plan, with Gemini as backup. */
+/** The view is a judgement: Opus on the owner's Claude plan, with Gemini as backup (at a low temperature, so the same result gets the same verdict if it is ever written again). */
 const judge = claudeFirst({ generateContent: (p: string) => geminiLight.generateContent({ contents: [{ role: 'user', parts: [{ text: p }] }], generationConfig: { temperature: 0.2 } }) });
 const todayIst = () => new Date(Date.now() + 5.5 * 3600000).toISOString().slice(0, 10);
 const daysAgo = (n: number) => { const d = new Date(todayIst() + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() - n); return d.toISOString().slice(0, 10); };
@@ -219,7 +217,7 @@ Answer with JSON only: {"verdict": "...", "points": ["...", "..."], "checks": [.
     return { verdict, points, text: points.join(' '), checks:Array.isArray(j.checks) ? j.checks.filter((c: any) => c && c.text).map((c: any) => ({ text: String(c.text), status: ['met', 'missed'].includes(c.status) ? c.status : 'unclear', why: String(c.why || '') })) : [], on: todayIst(), by };
 }
 
-/** Once the quarter's call has been analysed: a line or two on what it changed. */
+/** For a call whose note the transcript reading did not write: a line or two on what it changed, from the analysis. */
 async function writeCallNote(r: QuarterResult, companyId: string) {
     const a = await prisma.analysis.findFirst({
         where: { companyId, quarter: { name: r.quarter } },
@@ -233,10 +231,11 @@ ${(a.investorBrief || '').slice(0, 6000)}
 ${a.keyHighlights ? `Highlights: ${String(a.keyHighlights).slice(0, 2000)}` : ''}
 ${a.guidanceText ? `Guidance: ${a.guidanceText.slice(0, 1500)}` : ''}
 
-In one or two plain sentences, say what the call added that the figures alone did not: guidance raised, kept or cut; the reason behind the margin or growth; an order, a delay or a one-off explained. If it changes the verdict above, say how. Plain text only.`;
+In one or two plain sentences, say what the call added that the figures alone did not: guidance raised, kept or cut; the reason behind the margin or growth; an order, a delay or a one-off explained. If it changes the verdict above, say how; otherwise leave the verdict out. No advice and no opinion on the share. Plain text only.`;
     // Strip quotes only when they wrap the whole answer, so a quote that ends the text survives.
-    const text = (await ask(prompt)).trim().replace(/^"([\s\S]*)"$/, '$1');
-    return text ? { text, on: todayIst() } : null;
+    const answer = await judge.generateContent(prompt);
+    const text = (answer.response.text() as string).trim().replace(/^"([\s\S]*)"$/, '$1');
+    return text ? { text, on: todayIst(), by: (answer.by || 'gemini') as 'claude' | 'gemini' } : null;
 }
 
 async function main() {
