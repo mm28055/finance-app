@@ -2,9 +2,11 @@
 "use client";
 
 import React, { useState, useEffect } from 'react';
-import { ChevronDown, ChevronRight, MessageSquare, LayoutGrid, StickyNote, BookOpen, Bell } from 'lucide-react';
+import { ChevronDown, ChevronRight, MessageSquare, LayoutGrid, StickyNote, BookOpen, Bell, Lock } from 'lucide-react';
 import { useSectorChat } from '@/context/SectorChatContext';
 import { useNotes } from '@/context/NotesContext';
+import { useAdmin } from '@/context/AdminContext';
+import { isPortfolioSector } from '@/lib/portfolio';
 import { SectorSnapshot } from '@/components/SectorSnapshot';
 import { SectorOverview } from '@/components/SectorOverview';
 import type { SectorOverview as SectorOverviewData } from '@/lib/sector-overviews/shared';
@@ -27,7 +29,11 @@ interface SectorSectionProps {
 }
 
 export function SectorSection({ name, hasNote = false, count, companies = [], allCompanies, children, defaultOpen = false }: SectorSectionProps) {
-    const [isOpen, setIsOpen] = useState(defaultOpen);
+    // ZPortfolio opens, and shows its buttons, only when signed in (owner's request, 24 Dec 2026).
+    const { isAdminMode } = useAdmin();
+    const locked = isPortfolioSector(name) && !isAdminMode;
+    const [open, setIsOpen] = useState(defaultOpen);
+    const isOpen = open && !locked;
     // Snapshot and Overview behave as tabs: at most one is open at a time.
     const [panel, setPanel] = useState<'none' | 'snapshot' | 'overview' | 'filings'>('none');
     const { openChat } = useSectorChat();
@@ -82,6 +88,8 @@ export function SectorSection({ name, hasNote = false, count, companies = [], al
             {/* Sector Header: on a phone one line that slides sideways */}
             <div className="max-md:overflow-x-auto max-md:overscroll-x-contain max-md:[scrollbar-width:none] max-md:[&::-webkit-scrollbar]:hidden">
             <button
+                disabled={locked}
+                title={locked ? 'Sign in to open' : undefined}
                 // One click on the sector name always lands on the plain company list. With an Overview,
                 // results table or Filings tab open, the click closes that tab and keeps the sector
                 // open; otherwise it opens or closes the sector.
@@ -90,10 +98,10 @@ export function SectorSection({ name, hasNote = false, count, companies = [], al
                     setPanel('none');
                     setIsOpen(!isOpen);
                 }}
-                className="flex items-center gap-2 w-full text-left group focus:outline-none py-2 px-1 max-md:w-max max-md:pr-4"
+                className="flex items-center gap-2 w-full text-left group focus:outline-none py-2 px-1 max-md:w-max max-md:pr-4 disabled:cursor-default"
             >
                 <div className={`p-0.5 rounded transition-colors ${isOpen ? 'text-[#6B9FCC]' : 'text-gray-400 group-hover:text-[#6B9FCC]'}`}>
-                    {isOpen ? <ChevronDown className="w-4 h-4" /> : <ChevronRight className="w-4 h-4" />}
+                    {locked ? <Lock className="w-4 h-4 p-0.5" /> : isOpen ? <ChevronDown className="w-4 h-4" /> : <ChevronRight className="w-4 h-4" />}
                 </div>
 
                 {/* Fixed-width columns, so the count and the buttons line up down the list as they do in the company rows */}
@@ -108,7 +116,7 @@ export function SectorSection({ name, hasNote = false, count, companies = [], al
                 </span>
 
                 {/* Actions */}
-                <div className="flex items-center gap-1">
+                {!locked && <div className="flex items-center gap-1">
                     {/* Snapshot Button */}
                     <div
                         onClick={togglePanel('snapshot')}
@@ -163,7 +171,7 @@ export function SectorSection({ name, hasNote = false, count, companies = [], al
                     >
                         <StickyNote className="w-3 h-3" />
                     </div>
-                </div>
+                </div>}
 
                 <div className="flex-1 max-md:hidden h-px bg-gray-200 ml-3 group-hover:bg-[#A5C4E2] transition-colors" />
             </button>
