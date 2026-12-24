@@ -44,7 +44,7 @@ jobs:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           DIRECT_URL: ${{ secrets.DIRECT_URL }}
 
-      # Hover notes for each company's newest squares, from that quarter's call brief (Gemini Flash).
+      # Hover notes for each company's newest squares, from that quarter's call brief (Gemini Helium).
       - name: Write hover notes for new quarters
         if: ${{ !cancelled() }}
         continue-on-error: true

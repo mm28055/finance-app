@@ -17,6 +17,7 @@ const SEARCH_USD = 14 / 1000;
 // Matched against the start of the model name Google reports.
 const PRICES: [RegExp, number, number][] = [
     [/neon/i, 3, 15],
+    [/helium/i, 1.50, 7.50],
     [/hydrogen/i, 1.50, 7.50],
     [/pro/i, 2, 12],
     [/flash-lite/i, 0.10, 0.40],

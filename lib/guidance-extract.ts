@@ -12,6 +12,9 @@
 // -----------------------------------------------------------------------------
 import { prisma } from './prisma';
 import { geminiLight } from './gemini';
+import live from './sector-overviews/live-metrics.json';
+
+const LIVE = new Map(Object.entries((live as unknown as { companies: Record<string, { y?: string[]; sales?: (number | null)[] }> }).companies).map(([k, v]) => [k.trim().toLowerCase(), v]));
 
 export interface ExtractedGuidance {
     growth_min: number | null;
@@ -62,7 +65,14 @@ RULES
 - basis "NONE": management declined to guide, spoke only qualitatively
   ("optimistic", "strong demand", "outgrow the industry" with no figures), or
   the brief simply does not say. Set every other field to null.
-- If guidance covers several years, take the NEAREST full year.
+- If guidance covers several years, take the NEAREST full year: the one now running
+  (after a Q4 call, the one that follows). If management gave a target for that
+  year but you have no base to turn it into growth, the answer is NONE. Never
+  report a later year's growth in its place. A multi-year rate is fine when
+  no single-year guide is given.
+- Growth over a FULL YEAR against the year before it. A half-year or quarter
+  guide, or one half against the half before ("H2 up 30% over H1"), is NOT yearly
+  growth: ignore it, and answer NONE if there is nothing else.
 - An ANNUAL growth rate. If the brief gives a multi-year target ("₹9,000 Cr by
   FY30 from ₹4,000 Cr today"), annualise it — do not report the total.
 - NEVER invent an upper bound. A phrase that only sets a floor is stored as a
@@ -113,11 +123,16 @@ function parseJson(text: string): ExtractedGuidance | null {
 export { PROMPT as GUIDANCE_PROMPT, parseJson as parseGuidanceJson };
 
 /**
- * The company's last full year of revenue from its stored quarters ("FY26 revenue ₹977 Cr"), so a
+ * The company's last full year of revenue ("FY26 revenue ₹977 Cr"): Screener's yearly figure, saved for
+ * the sector charts, or else the sum of its stored quarters, which many companies lack. With it a
  * rupee target ("₹1,250 Cr this year") can be turned into growth. Briefs quote the target but often
  * not the base: Shree Pushkar's Q1 FY27 guide read as no guidance for want of it.
  */
 export async function lastYearRevenue(companyId: string): Promise<string | null> {
+    const co = await prisma.company.findUnique({ where: { id: companyId }, select: { name: true } });
+    const l = LIVE.get(co?.name.trim().toLowerCase() || '');
+    const at = l?.y?.reduce((best, y, i) => /^Mar 20\d{2}$/.test(y) && l.sales?.[i] ? i : best, -1) ?? -1;
+    if (at >= 0) return `FY${l!.y![at].slice(-2)} revenue ₹${Math.round(l!.sales![at]!).toLocaleString('en-IN')} Cr (filed)`;
     const rows = await prisma.financials.findMany({
         where: { companyId, revenue: { not: null } },
         select: { revenue: true, quarter: { select: { name: true } } },

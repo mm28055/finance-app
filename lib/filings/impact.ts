@@ -1,4 +1,4 @@
-// Which material filings can move a company's share price. Judged by Gemini Flash in batches,
+// Which material filings can move a company's share price. Judged by Gemini Helium in batches,
 // with the company's 12-month sales and market value so "large" is relative to its size.
 // Used by the nightly filings job (new filings) and once to mark the existing digest.
 import { geminiScreen } from '../gemini';

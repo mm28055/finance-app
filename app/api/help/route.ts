@@ -18,10 +18,10 @@ const GUIDE: { title: string; items: [string, string][] }[] = [
     {
         title: 'Every evening, Mon–Sat, 8pm',
         items: [
-            ['Filings', 'New NSE filings. Gemini Flash sorts out the routine ones; Gemini Pro summarises the rest. Shown in Filings and on the row.'],
+            ['Filings', 'New NSE filings. Claude sorts out the routine ones and summarises the rest, with Gemini Helium as backup. Shown in Filings and on the row.'],
             ['News', 'Business papers and 7%+ price moves. Claude finds the reason (Gemini as backup). Shown as "news".'],
             ['Calendar', 'New results and call dates. Claude reads call dates from the notices (Gemini as backup).'],
-            ['Calls', 'New call transcripts fetched and analysed by Gemini Pro: score, highlights, guidance (which sets the name colour).'],
+            ['Calls', 'New call transcripts fetched and analysed by Gemini Neon: score, highlights, guidance (which sets the name colour).'],
             ['AGMs and special calls', 'Claude reads the transcript and marks it positive, neutral or concerning, with one line on what changed since the last results call (Gemini as backup). Shown in Filings.'],
             ['Results', 'Numbers from Screener; Claude writes the first view (ahead, in line, behind) in the calendar (Gemini as backup). The figures are checked against Screener again a few days later.'],
             ['What we were watching', 'For each new results call, Claude judges what was due from the transcript, tags targets management raised, cut, delayed or kept, and adds what to watch next quarter. A second Claude reading must agree (Gemini as backup); doubtful ones go to Claude’s review.'],

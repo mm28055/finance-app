@@ -66,6 +66,9 @@ class RotatingModel {
 
     // Proxy specifically for generateContent which is the main method used
     async generateContent(prompt: any): Promise<any> {
+        // A request's own settings (temperature, JSON) replace the model's in Google's library, which would
+        // drop the thinking level: join the two.
+        if (this.generationConfig && prompt?.generationConfig) prompt = { ...prompt, generationConfig: { ...this.generationConfig, ...prompt.generationConfig } };
         let keyIdx = currentKeyIndex;
         let limitedThisRound = 0;
         let waits = 0;
@@ -110,30 +113,36 @@ class RotatingModel {
 }
 
 // Export a proxy object that mimics the real model interface for commonly used methods
-// Usage: High-Intelligence Model for complex reasoning (Upgraded to v3)
+// Usage: the sector chat on the site and the by-hand annual-report and investor-data scripts.
 export const PRO_MODEL = "gemini-3.1-pro-preview";
 export const geminiPro = new RotatingModel(PRO_MODEL);
 
 // Usage: the call brief (investor brief + figures from each results call), live and in batch. The owner
 // chose Gemini 4 Neon on high thinking on 4 Dec 2026 after a side-by-side test against Pro, Hydrogen
-// and Opus 5.5 (research/hydrogen-trial/compare.html). Profiles and AGM call reads stay on Pro.
+// and Opus 5.5 (research/hydrogen-trial/compare.html).
 export const CALL_BRIEF_MODEL = "gemini-4-neon";
 export const CALL_BRIEF_CONFIG = { thinkingConfig: { thinkingLevel: "high" } };
 export const geminiBrief = new RotatingModel(CALL_BRIEF_MODEL, undefined, CALL_BRIEF_CONFIG);
 
-// Usage: Fast Model (Overridden to use Pro as per user request to ONLY use this model)
-export const geminiFlash = new RotatingModel("gemini-3.1-pro-preview");
+// Gemini Helium (24 Dec 2026, the owner's choice after a side-by-side test against Pro 3.1 and Flash 3.8):
+// company Profiles and the backup for Claude's night work that needs judgement, on high thinking.
+export const HELIUM_MODEL = "gemini-helium";
+export const PROFILE_CONFIG = { thinkingConfig: { thinkingLevel: "high" } };
+export const geminiDeep = new RotatingModel(HELIUM_MODEL, undefined, PROFILE_CONFIG);
 
-// Usage: first-pass screening only (is a filing material or routine?). The owner approved
-// Flash for this one job on 28 Sep 2026; everything that writes analysis stays on Pro.
-export const geminiScreen = new RotatingModel("gemini-flash-latest");
+// The small jobs, on Helium with medium thinking (high cost twice as much in the test and was no more
+// accurate; Flash 3.8 doubles to Helium's price on 1 Jan 2027). "gemini-flash-latest" does not lead to
+// Helium, so the name is fixed here: change it when Google brings out a newer model.
+const LIGHT_CONFIG = { thinkingConfig: { thinkingLevel: "medium" } };
 
-// Usage: short, tightly guided write-ups in the nightly job: the results view and call note, filing
-// summaries, the results calendar's notices and the guidance figure. The owner approved Flash for
-// these on 7 Nov 2026 to cut cost; the call brief, profiles and news stay on Pro.
-export const geminiLight = new RotatingModel("gemini-flash-latest");
+// Usage: marking filings as price-moving, and first-pass screening when Claude cannot be reached.
+export const geminiScreen = new RotatingModel(HELIUM_MODEL, undefined, LIGHT_CONFIG);
 
-// Usage: Flash (Pro until 7 Nov 2026) with Google Search switched on, for the one job that must look something up on the web
-// (why a share moved sharply, scripts/sync-market-news.ts). The answer carries the pages it used in
-// response.candidates[0].groundingMetadata.
-export const geminiSearch = new RotatingModel("gemini-flash-latest", [{ googleSearch: {} }]);
+// Usage: short, tightly guided write-ups: the guidance figure, chart hovers, the call note on results, and
+// the backup for the results view, insider trades and call notices.
+export const geminiLight = new RotatingModel(HELIUM_MODEL, undefined, LIGHT_CONFIG);
+
+// Usage: the same with Google Search switched on, for the one job that must look something up on the web
+// (why a share moved sharply, scripts/sync-market-news.ts; backup to Claude). The answer carries the pages
+// it used in response.candidates[0].groundingMetadata.
+export const geminiSearch = new RotatingModel(HELIUM_MODEL, [{ googleSearch: {} }], LIGHT_CONFIG);

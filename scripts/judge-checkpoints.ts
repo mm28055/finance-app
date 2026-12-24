@@ -11,7 +11,7 @@
  *
  * Claude (Opus) reads. Nothing is stored unless the words it rests on are found in the transcript or filing, and
  * a second, separate Opus reading, shown only those passages, reaches the same answer; the rest go to the weekly
- * review. Where Claude cannot be reached (no token, or the plan's limit), Gemini Flash reads and Gemini Pro checks.
+ * review. Where Claude cannot be reached (no token, or the plan's limit), Gemini Helium reads and checks.
  * Calls already done are listed in lib/checkpoints/calls-judged.json, saved with the checkpoints.
  *
  *   npx tsx scripts/judge-checkpoints.ts                           (new calls of the last 45 days)
@@ -25,7 +25,7 @@ import 'dotenv/config';
 import fs from 'fs';
 import path from 'path';
 import { prisma } from '../lib/prisma';
-import { geminiLight, geminiPro } from '../lib/gemini';
+import { geminiLight, geminiDeep } from '../lib/gemini';
 import { claudeFirst, claudeTally } from '../lib/claude-cli';
 import { businessFor } from '../lib/sector-overviews';
 import { readLocalTranscripts } from '../lib/local-transcripts';
@@ -138,7 +138,7 @@ const gemini = (model: typeof geminiLight) => ({
     generateContent: (p: string) => model.generateContent({ contents: [{ role: 'user', parts: [{ text: p }] }], generationConfig: { temperature: 0.1, responseMimeType: 'application/json' } }),
 });
 /** Opus on the owner's Claude plan, with Gemini as backup. */
-const reader = claudeFirst(gemini(geminiLight)), checker = claudeFirst(gemini(geminiPro));
+const reader = claudeFirst(gemini(geminiLight)), checker = claudeFirst(gemini(geminiDeep));
 
 async function ask<T = Answer>(p: string, model = reader): Promise<T> {
     let last: unknown;

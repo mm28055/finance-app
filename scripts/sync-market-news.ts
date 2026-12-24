@@ -18,7 +18,7 @@
  *    clear cause the entry says so and is recorded quietly (no dot).
  *
  * Writes lib/news/news.json (kept a year) and lib/news/seen.json (links already screened). Claude (Opus, on the owner's plan)
- * does the screening, the judgements and the web searches since 23 Dec 2026; Gemini Flash is the fallback.
+ * does the screening, the judgements and the web searches since 23 Dec 2026; Gemini Helium is the fallback.
  */
 import 'dotenv/config';
 import fs from 'fs';

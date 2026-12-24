@@ -1,7 +1,7 @@
 /**
  * A three-way read on each AGM and special call — positive, neutral or concerning — and one line on
  * what changed since the company's last results call. Written by Claude (Opus) in the 8pm job, from the
- * call's own transcript and the last results call's analysis, for calls without a read yet (Gemini Pro
+ * call's own transcript and the last results call's analysis, for calls without a read yet (Gemini Helium
  * when Claude cannot be reached; the 7am job catches up any call the night missed). Shown only in the Filings
  * panel's Calls tab (AGMs and special calls), never on the company row or card. Never touches the
  * database. Writes lib/calls-read/reads.json, keyed "<company>|<slot>".
@@ -13,7 +13,7 @@
 import fs from 'fs';
 import path from 'path';
 import { prisma } from '../lib/prisma';
-import { geminiPro } from '../lib/gemini';
+import { geminiDeep } from '../lib/gemini';
 import { claudeFirst, claudeTally } from '../lib/claude-cli';
 import { generalSlotDate } from '../lib/doc-label';
 import type { CallRead, CallReadsStore } from '../lib/calls-read/types';
@@ -21,8 +21,8 @@ import type { CallRead, CallReadsStore } from '../lib/calls-read/types';
 const FILE = path.join(process.cwd(), 'lib/calls-read/reads.json');
 const arg = (n: string) => process.argv.find(a => a.startsWith(`--${n}=`))?.split('=').slice(1).join('=');
 const todayIst = () => new Date(Date.now() + 5.5 * 3600000).toISOString().slice(0, 10);
-/** Opus on the owner's Claude plan, with Gemini Pro as backup. */
-const reader = claudeFirst({ generateContent: (p: string) => geminiPro.generateContent({ contents: [{ role: 'user', parts: [{ text: p }] }], generationConfig: { temperature: 0.2 } }) });
+/** Opus on the owner's Claude plan, with Gemini Helium as backup. */
+const reader = claudeFirst({ generateContent: (p: string) => geminiDeep.generateContent({ contents: [{ role: 'user', parts: [{ text: p }] }], generationConfig: { temperature: 0.2 } }) });
 const ask = async (prompt: string): Promise<string> => (await reader.generateContent(prompt)).response.text();
 
 async function main() {

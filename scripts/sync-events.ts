@@ -13,7 +13,7 @@
  *
  * Writes lib/events/events.json (past events kept 45 days) and lib/events/seen.json (notices read).
  * Companies listed only on BSE are not covered. Claude (Opus) reads the notices
- * since 23 Dec 2026, with Gemini Flash as the fallback.
+ * since 23 Dec 2026, with Gemini Helium as the fallback.
  */
 import 'dotenv/config';
 import fs from 'fs';

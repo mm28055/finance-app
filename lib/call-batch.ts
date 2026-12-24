@@ -1,7 +1,7 @@
 /**
  * Call analyses and profile refreshes through Gemini's batch mode, at half the price of asking for
  * them one by one. Same models and prompts as the live path (call briefs on Neon since 4 Dec 2026,
- * profiles on Pro); only the timing and the price differ.
+ * profiles on Helium); only the timing and the price differ.
  *
  * The owner chose this on 7 Nov 2026:
  *   8pm  the nightly job stores the day's new transcripts and sends their analyses in one batch
@@ -15,7 +15,7 @@
  * expires, or an answer cannot be read, that item is done live instead, so nothing is dropped.
  */
 import { prisma } from './prisma';
-import { PRO_MODEL, CALL_BRIEF_MODEL, CALL_BRIEF_CONFIG } from './gemini';
+import { PRO_MODEL, HELIUM_MODEL, PROFILE_CONFIG, CALL_BRIEF_MODEL, CALL_BRIEF_CONFIG } from './gemini';
 import { recordGeminiUsage } from './gemini-usage';
 import { processTranscript } from './sync-service';
 import { parseAnalysisText } from './ai-analyst';
@@ -60,11 +60,11 @@ async function google(path: string, init?: RequestInit): Promise<any> {
     return j;
 }
 
-const modelFor = (key: string) => key === CALLS ? CALL_BRIEF_MODEL : PRO_MODEL;
+const modelFor = (key: string) => key === CALLS ? CALL_BRIEF_MODEL : HELIUM_MODEL;
 
-/** Sends prompts (keyed) as one batch (call briefs to Neon, profiles to Pro) and records it under `key`. Throws if Google refuses it. */
+/** Sends prompts (keyed) as one batch (call briefs to Neon, profiles to Helium) and records it under `key`. Throws if Google refuses it. */
 async function sendBatch<T>(key: string, label: string, prompts: { key: string; prompt: string }[], items: T[]) {
-    const gen = key === CALLS ? { generationConfig: CALL_BRIEF_CONFIG } : {};
+    const gen = key === CALLS ? { generationConfig: CALL_BRIEF_CONFIG } : { generationConfig: PROFILE_CONFIG };
     const j = await google(`models/${modelFor(key)}:batchGenerateContent`, {
         method: 'POST',
         body: JSON.stringify({ batch: {

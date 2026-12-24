@@ -295,7 +295,7 @@ export interface ProcessOptions {
     promptOnly?: boolean;
     /** An answer already written elsewhere (Claude, via scripts/claude-analysis.ts): saved instead of calling Gemini. */
     aiResult?: AnalysisResult;
-    /** Guidance already read from that answer; saved instead of the Gemini Flash read. */
+    /** Guidance already read from that answer; saved instead of the Gemini Helium read. */
     guidance?: ExtractedGuidance | null;
     /** Analyse even when an analysis exists (a deliberate rewrite); it is replaced. */
     ignoreExisting?: boolean;

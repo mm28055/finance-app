@@ -3,7 +3,7 @@
  *
  * For every company on a sector page whose newest filed quarter (from the chart figures that
  * scripts/sync-sector-charts.ts reads) has no notes yet, reads that quarter's results-call brief
- * (Analysis.investorBrief) and asks Gemini Flash for a short note on each new square that needs
+ * (Analysis.investorBrief) and asks Gemini Helium for a short note on each new square that needs
  * explaining: a sharp move, a one-off, an acquisition, a cost shock, prices passed on. Ordinary
  * figures get nothing. After a fourth quarter the year's squares (return on capital, cash
  * conversion and the rest) are covered too.

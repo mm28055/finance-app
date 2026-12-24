@@ -30,7 +30,7 @@ import path from 'path';
 // @ts-ignore - pdf-parse ships no types
 import pdfParse from 'pdf-parse';
 import { prisma } from '../lib/prisma';
-import { geminiPro, geminiScreen, geminiLight } from '../lib/gemini';
+import { geminiDeep, geminiScreen, geminiLight } from '../lib/gemini';
 import { askClaude, claudeAvailable, claudeFirst } from '../lib/claude-cli';
 import { classifyImpact } from '../lib/filings/impact';
 import { nseAnnouncements, nseInsiderFilings, nsePitDisclosure, parseNseDate, NSE_UA, type PitTrade } from '../lib/filings/nse';
@@ -383,7 +383,7 @@ Reply with JSON only:
 
 // Since 8 Nov 2026 Claude (Opus, on the owner's Claude plan) makes the call and writes the headline
 // and summary; on Gemini this was about ₹2,300 a month. If Claude fails twice in a row (usually the
-// plan's limit), the rest of the night goes to Gemini: Flash, and Pro only when Flash fails twice,
+// plan's limit), the rest of the night goes to Gemini Helium: medium thinking, and high only when that fails twice,
 // so a filing is never dropped.
 const claude = { on: claudeAvailable(), failsInRow: 0, used: 0, gemini: 0 };
 async function judge(c: any, a: any, text: string) {
@@ -398,11 +398,11 @@ async function judge(c: any, a: any, text: string) {
         }
     }
     claude.gemini++;
-    const ask = async (model: typeof geminiPro) => parse((await model.generateContent(PROMPT(c, a, text))).response.text());
+    const ask = async (model: typeof geminiDeep) => parse((await model.generateContent(PROMPT(c, a, text))).response.text());
     for (const model of [geminiScreen, geminiLight]) {
         try { return await ask(model); } catch { /* try again, then fall back to Pro */ }
     }
-    return ask(geminiPro);
+    return ask(geminiDeep);
 }
 
 async function main() {

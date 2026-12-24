@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { prisma } from './prisma';
-import { geminiPro } from './gemini';
+import { geminiDeep } from './gemini';
 import { searchWeb } from './web-search';
 import { quarterScore, GENERAL_Q } from './quarters';
 
@@ -120,6 +120,9 @@ function buildRevisePrompt(opts: {
     // sending the transcript paid for a second full read of it (dropped Nov 2026 to save cost).
     transcriptText?: string;
 }) {
+    // Without a number Helium ran about 20% over each time, so profiles would have grown every quarter.
+    const words = opts.existingProfile.split(/\s+/).length;
+    const ceiling = words > 1300 ? words : Math.round(words * 1.05);
     return `
 Role: You are a Senior Equity Research Analyst maintaining a living company profile for your Investment Committee.
 
@@ -135,7 +138,7 @@ RULES:
 - Update any stale figures (revenue mix, capacity, order book, guidance) to this quarter's numbers.
 - No direct quotes — weave management commentary in naturally.
 - Do NOT add a changelog, a "what changed" section, revision notes, or any meta commentary. Return the profile itself.
-- Keep total length within roughly 10% of the existing profile.
+- LENGTH: the existing profile has ${words} words; yours must be about the same and never over ${ceiling}. For every new detail, cut or shorten one from last quarter that it supersedes. Do not add a detail just because the write-up has it.
 
 EXISTING PROFILE${opts.fromQuarter ? ` (last updated for ${opts.fromQuarter})` : ''}:
 ${opts.existingProfile}
@@ -235,7 +238,7 @@ export async function updateCompanyProfile(
     const built = await buildProfilePrompt(companyId, quarterName, opts);
     if ('reason' in built) return { updated: false, reason: built.reason };
 
-    const result = await geminiPro.generateContent(built.prompt);
+    const result = await geminiDeep.generateContent(built.prompt);
     const markdown = (result.response.text() || '').trim();
     const chars = await saveProfile(companyId, quarterName, markdown);
     return { updated: true, mode: built.mode, chars };
@@ -327,6 +330,13 @@ export async function saveProfile(companyId: string, quarterName: string, markdo
     // A truncated or empty response must never replace a good profile.
     if (markdown.length < 500) {
         throw new Error(`profile response too short (${markdown.length} chars) — keeping existing profile`);
+    }
+
+    // Once in the Dec 2026 tests Helium wrote its workings into the answer, at three times the length.
+    const old = (await prisma.company.findUnique({ where: { id: companyId }, select: { businessProfile: true } }))?.businessProfile?.trim() || '';
+    const count = (s: string) => s.split(/\s+/).length;
+    if (old.length > 200 && count(markdown) > Math.max(1500, count(old) * 1.5)) {
+        throw new Error(`profile response too long (${count(markdown)} words against ${count(old)}) — keeping existing profile`);
     }
 
     await prisma.company.update({

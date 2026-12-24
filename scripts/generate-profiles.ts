@@ -1,6 +1,6 @@
 
 import { PrismaClient } from '@prisma/client';
-import { geminiPro, geminiFlash } from '../lib/gemini';
+import { geminiDeep } from '../lib/gemini';
 import { parseArgs } from 'node:util';
 import 'dotenv/config';
 
@@ -146,8 +146,8 @@ async function generateCompanyProfile(ticker: string) {
             SEARCH_KEY_PRESENT: !!process.env.GOOGLE_SEARCH_KEY
         });
 
-        console.log("Invoking Gemini 2.0 Flash...");
-        const result = await geminiFlash.generateContent(prompt);
+        console.log("Invoking Gemini Helium...");
+        const result = await geminiDeep.generateContent(prompt);
         console.log("Gemini Response received.");
 
         const text = result.response.text();
