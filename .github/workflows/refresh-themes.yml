@@ -1,0 +1,77 @@
+name: Refresh Themes
+
+# The dashboard's Themes, read again from the new calls after each results season, by Claude (Opus) on the owner's plan
+# (scripts/refresh-themes.ts, 24 Dec 2026, he asked). Three nights each time: a night cut short by the plan's limit goes
+# on the next night, and a night with nothing left to read ends at once.
+on:
+  schedule:            # 9pm IST; GitHub usually starts it some hours late, in the small hours
+    - cron: '30 15 26-28 2 *'     # October to December results
+    - cron: '30 15 14-16 6 *'     # January to March results (due by 30 May, so the calls run into June)
+    - cron: '30 15 29-31 8 *'     # April to June results
+    - cron: '30 15 28-30 11 *'    # July to September results
+  workflow_dispatch:   # Run by hand
+    inputs:
+      company:
+        description: 'Only these companies (names as on the dashboard, comma-separated; blank = all with a new call)'
+        required: false
+
+# Shared with the 8pm job, so the two never use the plan or save the Claude record at the same time.
+concurrency:
+  group: daily-filings-digest
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  themes:
+    name: Read the season's calls for the themes
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      CLAUDE_LOG: /tmp/claude-answers.jsonl
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # the newest state: this run may have waited for the 8pm job
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code
+
+      - name: Refresh the themes
+        timeout-minutes: 130
+        run: npx tsx scripts/refresh-themes.ts --parallel=4 --minutes=110 ${COMPANY:+"--company=$COMPANY"}
+        env:
+          COMPANY: ${{ inputs.company }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DIRECT_URL: ${{ secrets.DIRECT_URL }}
+
+      # What was finished is saved even when the run stopped early.
+      - name: Save
+        if: ${{ always() }}
+        run: |
+          npx tsx scripts/claude-nights.ts
+          git config user.name "filings-bot"
+          git config user.email "filings-bot@users.noreply.github.com"
+          git add lib/themes/themes.json lib/themes/read.json lib/claude-nights.json
+          git commit -m "Themes refreshed from the new calls"
+          git pull --rebase
+          git push
+
+      - name: Publish the site
+        if: ${{ always() }}
+        run: bash scripts/publish-site.sh
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -28,3 +28,13 @@ export interface ThemesStore {
     method: string;
     themes: Theme[];
 }
+
+/** lib/themes/read.json, kept by scripts/refresh-themes.ts. */
+export interface ThemesRead {
+    lastRun: string;
+    /** Companies whose newest call is still to be read. */
+    left: number;
+    /** Company → newest results call read for the themes. */
+    read: Record<string, string>;
+    changes: { on: string; theme: string; company: string; change: 'added' | 'updated' | 'removed'; text: string }[];
+}

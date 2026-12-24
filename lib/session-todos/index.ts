@@ -9,6 +9,7 @@ import store from './todos.json';
 import filingsStore from '../filings/filings.json';
 import newsStore from '../news/news.json';
 import nights from '../claude-nights.json';
+import themesRead from '../themes/read.json';
 
 export interface SessionTodo { id: string; text: string; addedOn?: string; notBefore?: string }
 
@@ -56,6 +57,13 @@ async function jobHealth(): Promise<SessionTodo[]> {
         const run = (nights as { ended: string; steps: Record<string, { failed: number }> }[]).filter(n => n.steps['Sunday review'] && n.ended >= reviewDay).pop();
         if (!run || run.steps['Sunday review'].failed) out.push({ id: 'health-review', text: `⚠ The Sunday note review (${reviewDay}) ${run ? 'stopped before it finished' : 'has not run'}. Check "Weekly Note Review" on GitHub Actions.` });
     }
+
+    // The themes are refreshed on the nights these ranges give (refresh-themes.yml: month, first and last day), from Feb 2027.
+    const y = new Date(Date.now() + IST).getUTCFullYear();
+    const ended = [y - 1, y].flatMap(yr => [[2, 26, 28], [6, 14, 16], [8, 29, 31], [11, 28, 30]].map(([m, a, b]) => ({ from: Date.UTC(yr, m - 1, a), to: Date.UTC(yr, m - 1, b) })))
+        .filter(w => w.from >= Date.UTC(2027, 0, 1) && w.to + (21 + 15) * HOUR - IST <= Date.now()).pop();
+    const themes = themesRead as { lastRun: string; left: number };
+    if (ended && (themes.lastRun < new Date(ended.from).toISOString().slice(0, 10) || themes.left)) out.push({ id: 'health-themes', text: `⚠ The Themes lists ${themes.left ? `are only partly refreshed (${themes.left} companies left)` : 'were not refreshed after the results season'}. Check "Refresh Themes" on GitHub Actions.` });
     return out;
 }
 

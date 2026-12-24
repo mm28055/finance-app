@@ -500,7 +500,7 @@ export const SectorList = ({ sectors, noteIndex, toolbarExtras }: { sectors: Sec
                     </p>
                     <details className="mt-1">
                         <summary className="cursor-pointer select-none text-[11px] text-[#4A7AAF]">How these were chosen</summary>
-                        <p className="mt-1 text-[11px] text-gray-600">{THEMES.method}</p>
+                        <p className="mt-1 text-[11px] text-gray-600">{THEMES.method} Last updated {new Date(THEMES.updated).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}.</p>
                     </details>
                 </div>
             )}
