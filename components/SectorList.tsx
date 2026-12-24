@@ -349,6 +349,12 @@ export const SectorList = ({ sectors, noteIndex, toolbarExtras }: { sectors: Sec
         .filter(s => !isPortfolioSector(s.sector))
         .reduce((sum, s) => sum + s.companies.length, 0);
     const totalCompanies = countCompanies(sectors);
+    // Any filter on (the search box is separate): shows the match count and the Clear button.
+    const anyFilter = convictionFilter !== 'ALL' || guidanceOnly || scoreBand !== null || bigMoveOnly || holdingOnly || !!activeTag || !!activeTheme;
+    const clearFilters = () => {
+        setConvictionFilter('ALL'); setGuidanceOnly(false); setScoreBand(null); setBigMoveOnly(false);
+        setHoldingOnly(false); setTagFilter(''); setThemeKey('');
+    };
 
     if (sectors.length === 0) {
         return <div className="text-gray-400 text-center py-10 text-sm">No companies found.</div>;
@@ -395,8 +401,9 @@ export const SectorList = ({ sectors, noteIndex, toolbarExtras }: { sectors: Sec
                     >By business</button>
                 </div>
 
-                {/* Row 2: Conviction Filter, and the other filters; on a phone one line that slides sideways */}
-                <div className="flex items-center gap-1.5 [&>*]:shrink-0 [&>*]:whitespace-nowrap max-md:overflow-x-auto max-md:overscroll-x-contain max-md:-mx-3 max-md:px-3 max-md:[scrollbar-width:none] max-md:[&::-webkit-scrollbar]:hidden">
+                {/* Row 2: Conviction Filter, and the other filters; one line that slides sideways when it does not fit, with the count and Clear kept in view at the right */}
+                <div className="flex items-center gap-1.5 [&>*]:shrink-0 [&>*]:whitespace-nowrap overflow-x-auto overscroll-x-contain max-md:-mx-3 max-md:px-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+                    <span className="text-[10px] font-medium text-gray-500">Conviction</span>
                     {(['ALL', 'HIGH', 'MEDIUM', 'LOW'] as const).map(f => {
                         const active = convictionFilter === f;
                         let cls = '';
@@ -471,6 +478,16 @@ export const SectorList = ({ sectors, noteIndex, toolbarExtras }: { sectors: Sec
                         <option value="">Themes</option>
                         {THEMES.themes.map(t => <option key={t.key} value={t.key}>{t.label} ({t.companies.length})</option>)}
                     </select>
+                    {anyFilter && (
+                        <div className="sticky right-0 max-md:-right-3 flex items-center gap-1.5 bg-white pl-2 max-md:pr-3">
+                            <span className="text-[10px] font-medium text-gray-600" aria-live="polite">{countCompanies(filteredSectors)}<span className="max-md:hidden"> of {totalCompanies} companies</span></span>
+                            <button
+                                onClick={clearFilters}
+                                title="Turn off every filter"
+                                className="px-2 py-0.5 text-[10px] font-medium rounded border bg-white text-gray-600 border-gray-300 hover:border-gray-400 hover:text-gray-800 transition-all"
+                            >✕ Clear</button>
+                        </div>
+                    )}
                 </div>
             </div>
 
