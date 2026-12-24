@@ -2,7 +2,7 @@
 "use client";
 
 import React, { useState, useEffect } from 'react';
-import { ChevronDown, ChevronRight, MessageSquare, LayoutGrid, StickyNote, BookOpen, Bell, Lock } from 'lucide-react';
+import { ChevronDown, ChevronRight, MessageSquare, LayoutGrid, StickyNote, BookOpen, Lock } from 'lucide-react';
 import { useSectorChat } from '@/context/SectorChatContext';
 import { useNotes } from '@/context/NotesContext';
 import { useAdmin } from '@/context/AdminContext';
@@ -11,8 +11,6 @@ import { SectorSnapshot } from '@/components/SectorSnapshot';
 import { SectorOverview } from '@/components/SectorOverview';
 import type { SectorOverview as SectorOverviewData } from '@/lib/sector-overviews/shared';
 import { loadSectorNote } from '@/lib/sector-notes-client';
-import { SECTOR_FILING_DAYS } from '@/lib/filings/types';
-import { SectorFilings } from '@/components/SectorFilings';
 
 import { EnrichedCompany } from './SectorList';
 
@@ -36,7 +34,7 @@ export function SectorSection({ name, hasNote = false, count, companies = [], al
     const [open, setIsOpen] = useState(defaultOpen);
     const isOpen = open && !locked;
     // Snapshot and Overview behave as tabs: at most one is open at a time.
-    const [panel, setPanel] = useState<'none' | 'snapshot' | 'overview' | 'filings'>('none');
+    const [panel, setPanel] = useState<'none' | 'snapshot' | 'overview'>('none');
     const { openChat } = useSectorChat();
     const { openSectorNotes } = useNotes();
 
@@ -54,15 +52,8 @@ export function SectorSection({ name, hasNote = false, count, companies = [], al
             .catch(err => { console.error('Failed to load the sector note', err); if (!cancelled) setOverviewFailed(true); });
         return () => { cancelled = true; };
     }, [hasNote, isOpen, panel, overview, name, overviewTry]);
-    // Filings tab: shown when any company here has a material filing in the last
-    // month. Counts come from the headlines already on each company.
-    const monthAgo = React.useMemo(() => {
-        const d = new Date(); d.setDate(d.getDate() - SECTOR_FILING_DAYS); return d.toISOString().slice(0, 10);
-    }, []);
-    const recent = companies.flatMap(c => (c.filingHeadlines || []).filter(h => h.date >= monthAgo));
-    const filingCount = recent.length;
 
-    const togglePanel = (next: 'snapshot' | 'overview' | 'filings') => (e: React.MouseEvent) => {
+    const togglePanel = (next: 'snapshot' | 'overview') => (e: React.MouseEvent) => {
         e.stopPropagation();
         setPanel(p => (p === next ? 'none' : next));
         if (!isOpen) setIsOpen(true);
@@ -91,8 +82,8 @@ export function SectorSection({ name, hasNote = false, count, companies = [], al
             <button
                 disabled={locked}
                 title={locked ? 'Sign in to open' : undefined}
-                // One click on the sector name always lands on the plain company list. With an Overview,
-                // results table or Filings tab open, the click closes that tab and keeps the sector
+                // One click on the sector name always lands on the plain company list. With an Overview
+                // or results table open, the click closes that tab and keeps the sector
                 // open; otherwise it opens or closes the sector.
                 onClick={() => {
                     if (isOpen && panel !== 'none') { setPanel('none'); return; }
@@ -139,22 +130,6 @@ export function SectorSection({ name, hasNote = false, count, companies = [], al
                         </div>
                     )}
                     </span>
-                    {/* Filings Button — only where a filings digest exists */}
-                    <span className="w-[92px] shrink-0 flex">
-                    {filingCount > 0 && (
-                        <div
-                            onClick={togglePanel('filings')}
-                            className={`px-1.5 py-1 rounded transition-all cursor-pointer flex items-center gap-1 ${panel === 'filings' ? 'text-[#6B9FCC] bg-[#D4E5F7]' : 'text-gray-400 hover:text-[#6B9FCC] hover:bg-[#D4E5F7]'}`}
-                            title={`${label} material filings`}
-                        >
-                            <Bell className="w-3 h-3" />
-                            <span className="text-[9px] font-semibold uppercase tracking-wide">Filings</span>
-                            <span className={`text-[9px] font-semibold px-1 rounded-full bg-gray-100 text-gray-400`}>
-                                {filingCount}
-                            </span>
-                        </div>
-                    )}
-                    </span>
                     {/* Chat Button */}
                     <div
                         onClick={handleChatClick}
@@ -193,11 +168,6 @@ export function SectorSection({ name, hasNote = false, count, companies = [], al
                         ) : 'Loading the note…'}
                     </div>
                 )
-            )}
-
-            {/* Material filings */}
-            {isOpen && panel === 'filings' && (
-                <SectorFilings sector={name} />
             )}
 
             {/* Company List */}
