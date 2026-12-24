@@ -584,7 +584,7 @@ export function MetricsGrid({ series, verdicts, labels }: {
                                                                 : { background: c!.bg, color: c!.dark ? '#FFFFFF' : '#1F2937' }}
                                                         >
                                                             {missing ? '—' : fmtMetric(val, s.unit)}
-                                                            {s.periodNotes?.[v.company]?.[p] && <span aria-hidden className="absolute top-[3px] right-[3px] w-[5px] h-[5px] rounded-full" style={{ background: !missing && c!.dark ? '#FFFFFF' : '#4A7AAF', opacity: 0.85 }} />}
+                                                            {s.periodNotes?.[v.company]?.[p] && <span aria-hidden className="absolute top-[3px] right-[3px] w-[6px] h-[6px] rounded-full" style={{ background: !missing && c!.dark ? '#FFFFFF' : '#1F2937' }} />}
                                                         </td>
                                                     );
                                                 })}
