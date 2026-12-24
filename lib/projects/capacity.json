@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "capacity": [
   {
    "company": "Krishna Defence & Allied Industries",
@@ -1041,10 +1041,10 @@
   {
    "company": "Camlin Fine",
    "sector": "Chemicals",
-   "today": "Vanillin/ethyl vanillin 6,000 t a year at Dahej (about 4,500–5,000 t achievable); Dahej diphenol (hydroquinone, catechol) plant shut since May 2026; blend plants in India, Mexico, Brazil, US, France and Belgium",
-   "utilisation": "Ethyl vanillin 400 t in Q1 FY27 against 1,500 t a quarter (about 25%); vanillin under 30% in FY26; aroma needs 70–80% to cover costs",
-   "capexStatus": "No new plant capex; the aim is to fill the vanillin plant and decide by Q3 FY27 whether to restart or repurpose the diphenol plant",
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call and sector note"
+   "today": "Vanillin/ethyl vanillin 6,000 t a year at Dahej (about 4,500–5,000 t achievable); Dahej 18,000 t diphenol (hydroquinone, catechol) plant shut since May 2026 and kept mothballed; blend plants in India, Mexico, Brazil, US, France and Belgium",
+   "utilisation": "Ethyl vanillin about 334 t in Q2 FY27 (358 t of all vanillin) against 1,500 t a quarter (about 22%); 400 t in Q1 FY27; vanillin under 30% in FY26; aroma needs 70–80% to cover costs",
+   "capexStatus": "No new plant capex; the ₹250cr rights issue is for working capital only. The aim is to fill the vanillin plant; management sees no visibility of restarting the diphenol plant (November 2026)",
+   "source": "Q2 FY27 call (2026-11-03); earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call and sector note"
   },
   {
    "company": "Navin Fluorine Intl",
@@ -1530,9 +1530,9 @@
   {
    "company": "KNR Constructions",
    "sector": "Construction",
-   "today": "Road contractor, so capacity is execution: order book ₹15,234cr (₹8,667cr executable now, about 3 years of work) against FY26 revenue of ₹2,698cr; own fleet; now adding coal-mining equipment",
-   "capexStatus": "₹250–300cr in FY27 (₹14cr in Q1), mostly Kusmunda mine equipment (₹500–600cr in total), plus about ₹200cr if the Bandhadi mine starts; ₹900–1,000cr for both mines",
-   "source": "Q1 FY27 call (Aug 2026) and sector note"
+   "today": "Road contractor, so capacity is execution: order book ₹16,355cr including new wins (₹11,709cr without them, at September 2026), 3 to 3.5 years of work excluding mining, against FY26 revenue of ₹2,698cr; own fleet; now adding coal-mining equipment",
+   "capexStatus": "About ₹400cr in FY27 (₹220cr in H1, ₹180cr of it mining), of which ₹300–320cr is mining. Kusmunda about ₹500cr in total (₹370–380cr spent). Banhardih another ₹400–500cr once it starts. About ₹1,000cr for both mines.",
+   "source": "Q2 FY27 call (2026-11-16); earlier: Q1 FY27 call (Aug 2026) and sector note"
   },
   {
    "company": "Dilip Buildcon",
@@ -1651,10 +1651,10 @@
   {
    "company": "Epack Durable",
    "sector": "EMS & Electronics",
-   "today": "Contract-made ACs, washers and parts at Dehradun, Bhiwadi (old and new greenfield) and Sri City (including the Hisense-dedicated plant)",
+   "today": "Contract-made ACs, washers and parts at Dehradun, Bhiwadi (old and new greenfield) and Sri City (including the Hisense-dedicated plant). Installed AC capacity is about 2.3 million sets (October 2026).",
    "utilisation": "Dehradun and Bhiwadi about 85–90% in Q1 FY27; Sri City about 50% (under 25% in FY26)",
-   "capexStatus": "About ₹450cr programme mostly spent (₹340–350cr booked, ₹40–45cr in progress); ₹60–70cr more in FY27; revenue per rupee of plant fell from 3.2 to about 2.6",
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note"
+   "capexStatus": "About ₹470cr programme mostly spent (₹370cr by end-September 2026). The last ₹100cr is spread over the next 6–12 months, with no significant new investment planned in the medium term. Revenue per rupee of plant fell from 3.2 to about 2.6.",
+   "source": "Q2 FY27 call (2026-10-30); earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note"
   },
   {
    "company": "Carysil",
@@ -2718,10 +2718,10 @@
   {
    "company": "Global Health (Medanta)",
    "sector": "Hospitals",
-   "today": "Six hospitals (Gurugram, Lucknow, Patna, Ranchi, Indore, Noida), 3,737 installed beds; Lucknow about 1,000 beds, Noida 550",
-   "utilisation": "62.6% in Q1 FY27 (about 66% without Noida); Noida 30–40% and rising",
-   "capexStatus": "FY27 capex ₹800–900cr (₹161cr in Q1); about ₹4,500–4,850cr over five years for about 3,350 beds: about 500 cheap brownfield beds in existing hospitals and about 2,700 in five greenfields; a 500-bed Ghaziabad hospital approved on 3 Nov 2026 for ₹997cr including land, phased over 3–4 years (3,811 beds at September 2026)",
-   "source": "Board outcome 3 Nov 2026 (NSE), Q1 FY27 call (July 2026), Q4 FY26 call and sector note"
+   "today": "Six hospitals (Gurugram, Lucknow, Patna, Ranchi, Indore, Noida), 3,811 installed beds at September 2026 (3,115 census beds); Lucknow about 1,000 beds planned, Noida 482 open of 550",
+   "utilisation": "67% in Q2 FY27, up from 64% a year earlier (Cluster 1 66%, Cluster 2 67%), measured on census beds",
+   "capexStatus": "FY27 capex ₹800–900cr (₹161cr in Q1). Over ₹6,000cr planned over the next 4–5 years (November 2026) for about 3,450 more beds across six greenfield hospitals and existing ones, taking the network above 7,600 beds. A 500-bed Ghaziabad hospital was approved on 3 Nov 2026 for ₹997cr including land, phased over 3–4 years. South Delhi, Guwahati and Mumbai are expected around FY30; Pitampura is delayed.",
+   "source": "Q2 FY27 call (2026-11-04); earlier: Board outcome 3 Nov 2026 (NSE), Q1 FY27 call (July 2026), Q4 FY26 call and sector note"
   },
   {
    "company": "Dr Agarwal's Health Care",
@@ -3288,8 +3288,8 @@
    "sector": "Logistics",
    "today": "National network of gateways, hubs and fulfilment centres for parcels, part-truckload freight and warehousing, largely leased; no capacity figure given",
    "utilisation": "No figure; management says network use keeps improving",
-   "capexStatus": "Capex falling as a share of sales (7.2% three years ago to 4.7%; ₹422cr in FY26) and not set to rise with volume; automation in mega gateways; ₹160–175cr for new businesses this year",
-   "source": "Q4 FY26 call (May 2026), Q1 FY27 call (Aug 2026) and sector note"
+   "capexStatus": "Capex falling as a share of sales (7.2% three years ago to 4.7%; ₹422cr in FY26) and not set to rise with volume; automation in mega gateways, with management (October 2026) pushing further into robots as labour gets costlier and scarcer; wider same-day and next-day reach needs no new fixed infrastructure; ₹160–175cr for new businesses this year",
+   "source": "Q2 FY27 call (2026-10-30); earlier: Q4 FY26 call (May 2026), Q1 FY27 call (Aug 2026) and sector note"
   },
   {
    "company": "TVS Supply Chain Sol",
@@ -4320,9 +4320,9 @@
   {
    "company": "Sobha",
    "sector": "Realty",
-   "today": "33.64 mn sq ft under construction; 20.77 mn sq ft of launches to come (₹29,557cr); 361 acres plus 1,749 acres being assembled; rent about ₹52cr a year",
-   "capexStatus": "FY27 land spending ₹1,500–1,600cr; own construction plants on 45-plus acres",
-   "source": "Sector note"
+   "today": "33.64 mn sq ft under construction; 20.42 mn sq ft of launches to come in 18 projects and about 15 mn sq ft unsold (September 2026); 361 acres plus 1,749 acres being assembled; rent ₹24cr in Q2 FY27",
+   "capexStatus": "FY27 land spending ₹1,500–1,600cr, of which ₹987cr paid in H1 FY27; own construction plants on 45-plus acres",
+   "source": "Q2 FY27 call (2026-10-19); earlier: Sector note"
   },
   {
    "company": "Raymond Realty",
@@ -4866,10 +4866,10 @@
   {
    "company": "Sonata Software",
    "sector": "Software",
-   "today": "Asset-light: 6,293 engineers in the international arm; the Indian arm resells Microsoft licences",
-   "utilisation": "88.5% in Q1 FY27 (91.8% in Q4), hit by a delayed large-deal ramp-up",
+   "today": "Asset-light: 6,214 staff including the domestic arm in Q2 FY27, mostly engineers in the international arm; the Indian arm resells Microsoft licences",
+   "utilisation": "90.5% in Q2 FY27 (88.5% in Q1, 91.8% in Q4), up as a delayed large-deal ramp-up was completed",
    "capexStatus": "Negligible; a one-time new Chennai facility for a large BFSI client in Q4 FY26, no other facility plans",
-   "source": "Q1 FY27 and Q4 FY26 calls; sector note"
+   "source": "Q2 FY27 call (2026-11-06); earlier: Q1 FY27 and Q4 FY26 calls; sector note"
   },
   {
    "company": "Saksoft",
@@ -5456,10 +5456,10 @@
   {
    "company": "Kirloskar Ferrous",
    "sector": "Iron and Steel",
-   "today": "Castings: Koppal about 1,10,000 t a year, Solapur close to 90,000 t (with the new 15,000 t two-part foundry for large castings), Rajpura about 25,000 t (about 2,200 t a month); pig iron from mini blast furnaces at Koppal and Hiriyur (close to 7 lakh t planned in FY27); alloy steel at Jejuri (about 3.5 lakh t, rolling 15,000 t a month); seamless tubes at Baramati and Ahilyanagar (1,88,704 t sold in FY26)",
-   "utilisation": "Rajpura foundry 'totally sold out' (Q1 FY27); the new Solapur two-part foundry to reach 500–600 t a month of its 1,250 t within 1–1.5 years and full use a year after that; no company-wide figure",
-   "capexStatus": "₹600–700cr of capex in FY27 (₹274cr by September per the Q2 presentation, as reported), rising in later years; about ₹3,500cr of projects over the next four years (the sector note says ₹3,000–3,500cr): 35 MW solar and 12 windmills, Solapur two-part foundry, Rajpura expansion, Koppal oxygen plant and coal injection, Hiriyur pig-iron upgrade, Jejuri rolling, premium couplings, and three large ones (Koppal steel plant, Baramati expander mill, Koppal pellet plant and iron-ore mines). Aim: double castings and steel sales and take tubes to 3.5–4 lakh t",
-   "source": "Q1 FY27 call (Aug 2026), Q2 FY27 presentation (Oct 2026, as reported) and sector note"
+   "today": "Castings: Koppal about 1,10,000 t a year, Solapur close to 90,000 t (with the new 15,000 t two-part foundry for large castings), Rajpura about 25,000 t (about 2,200 t a month); pig iron from mini blast furnaces at Koppal and Hiriyur (6.6–6.7 lakh t expected in FY27, management said November 2026); alloy steel at Jejuri (about 3.5 lakh t, rolling 15,000 t a month); seamless tubes at Baramati and Ahilyanagar (1,88,704 t sold in FY26)",
+   "utilisation": "All three foundries fully loaded in Q2 FY27 and October 2026; Rajpura 'totally sold out' (Q1 FY27) at about 2,200 t a month; the new Solapur two-part foundry to be fully running from January 2027 but with no meaningful volume in FY27, reaching 500–600 t a month of its 1,250 t within 1–1.5 years and full use a year after that (said August 2026); no company-wide figure",
+   "capexStatus": "₹600–700cr of capex in FY27 (₹274cr by September per the Q2 presentation, as reported), rising in later years; about ₹3,500cr of projects over the next four years (the sector note says ₹3,000–3,500cr). Done: 35 MW solar at Solapur; not all windmills yet (November 2026). Building: Solapur two-part foundry (full use from January 2027), Rajpura expansion (to about 4,000 t a month by March 2027), Koppal oxygen plant and coal injection (by March 2027), Jejuri rolling, Baramati expander mill and small piercing mills at Ahilyanagar (in execution, November 2026). Koppal steel plant delayed by local and technology issues: full start expected in early 2027, then about 20 months to build. Still planned: Hiriyur pig-iron upgrade, premium couplings, Koppal pellet plant and iron-ore mines. Aim: double castings and steel sales and take tubes to 3.5–4 lakh t",
+   "source": "Q2 FY27 call (2026-11-02); earlier: Q1 FY27 call (Aug 2026), Q2 FY27 presentation (Oct 2026, as reported) and sector note"
   },
   {
    "company": "KRM Ayurveda",

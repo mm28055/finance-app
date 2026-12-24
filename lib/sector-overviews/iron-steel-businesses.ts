@@ -728,7 +728,7 @@ const profiles: BusinessProfile[] = [
         "segment": "Integrated steel makers — from iron ore to finished steel",
         "inShort": [
             "**A Kirloskar Group maker of pig iron, engine castings, alloy steel and seamless steel tubes** with plants in Karnataka, Maharashtra and Punjab. It turns its own pig iron into cylinder blocks and heads for tractor, truck and engine makers, and since buying ISMT in 2022 also makes bearing steel and seamless tubes.",
-            "**Good:** castings volumes grew 18% in Q1 FY27 with prices holding, it is one of India's largest foundry groups, rated ICRA AA, and has turned four of the last five years' profit into free cash. **Bad:** the operating margin has been stuck at 11–13% since FY23 (17% in FY22), underlying profit has not grown in four years (FY26's ₹507cr includes a one-off tax credit), tube volumes fell 14% in Q1, power costs jumped after state rule changes, a ₹331cr forest-fee case is pending in the Supreme Court, and ₹3,000–3,500cr of projects lie ahead.",
+            "**Good:** castings volumes grew 20% in Q2 FY27 and castings prices rose about 7%, it is one of India's largest foundry groups, rated ICRA AA, and has turned four of the last five years' profit into free cash. **Bad:** the operating margin has been stuck at 11–13% since FY23 (17% in FY22) and fell to 10.9% in Q2 FY27, underlying profit has not grown in four years (FY26's ₹507cr includes a one-off tax credit), tube volumes were about 7.5% lower in H1 FY27, power costs jumped after state rule changes, a ₹331cr forest-fee case is pending in the Supreme Court, and ₹3,000–3,500cr of projects lie ahead.",
             "**Verdict:** A fair price (about 10 times EBITDA) for a well-run, integrated group, but profit has been flat for four years and the margin needs to break above 12% before a big four-year spending plan starts."
         ],
         "tagline": "An integrated Kirloskar Group iron and steel company: pig iron from its own blast furnaces, engine and tractor castings, alloy steel bars and seamless tubes (the former ISMT).",
@@ -740,18 +740,18 @@ const profiles: BusinessProfile[] = [
             },
             {
                 "name": "Pig iron",
-                "text": "Iron made in mini blast furnaces at Koppal and Hiriyur (Karnataka), sold to foundries, pump and pipe makers and steel makers, and used in its own castings. 5,13,043 tonnes sold outside in FY26 at ₹38,032 a tonne (down 6%); about ₹42,383 in Q1 FY27 as prices recovered. Own coke ovens, waste-heat power and the Bharath iron-ore mine cut costs."
+                "text": "Iron made in mini blast furnaces at Koppal and Hiriyur (Karnataka), sold to foundries, pump and pipe makers and steel makers, and used in its own castings. 5,13,043 tonnes sold outside in FY26 at ₹38,032 a tonne (down 6%); about ₹43,054 in Q2 FY27 as prices recovered. Own coke ovens, waste-heat power and the Bharath iron-ore mine cut costs."
             },
             {
                 "name": "Iron castings",
-                "text": "Cylinder blocks, cylinder heads, housings and transmission parts, mostly over 50kg, poured at Koppal, Solapur and Rajpura (Punjab) and increasingly machined ready for assembly. 1,40,245 tonnes sold in FY26 at about ₹1.25 lakh a tonne; Rajpura is sold out and a large-castings line (pieces up to about 3 tonnes) is starting at Solapur."
+                "text": "Cylinder blocks, cylinder heads, housings and transmission parts, mostly over 50kg, poured at Koppal, Solapur and Rajpura (Punjab) and increasingly machined ready for assembly. 1,40,245 tonnes sold in FY26 at about ₹1.25 lakh a tonne; Rajpura is sold out and a large-castings line (pieces up to about 3 tonnes) at Solapur should run fully from January 2027, with real volume only in FY28."
             },
             {
                 "name": "Alloy steel",
                 "text": "Steel bars and rounds from an electric furnace at Jejuri, mostly bearing-quality steel; most of its 3.5 lakh tonnes goes into its own tubes and the rest is sold (85,644 tonnes in FY26, up 17%, at ₹70,571 a tonne). Rolling is being expanded so external sales can reach 2.4 lakh tonnes once a Koppal steel plant feeds it, about two years away."
             }
         ],
-        "revenueText": "**Tubes were 31% of FY26 revenue, pig iron 28%, castings 27% and steel 9%**, with by-products the last 5% (annual report). Profit is concentrated: the castings segment (which includes pig iron) earned **₹397cr of FY26 segment profit, tubes ₹181cr and steel ₹57cr**. In Q1 FY27 pig iron brought ₹546cr, castings ₹527cr, tubes ₹475cr (down 14%) and steel ₹168cr (up 17%). By volume, 40% of Q1 FY27 castings went to tractors and 34% to trucks (domestic and deemed-export); 69% of FY26 steel went to bearing makers. Customer concentration in castings is high (ICRA) but not quantified.",
+        "revenueText": "**Tubes were 31% of FY26 revenue, pig iron 28%, castings 27% and steel 9%**, with by-products the last 5% (annual report). Profit is concentrated: the castings segment (which includes pig iron) earned **₹397cr of FY26 segment profit, tubes ₹181cr and steel ₹57cr**. In Q2 FY27 pig iron brought ₹581cr (up 20%), castings ₹633cr (up 30%) and steel ₹206cr (up 48%), while tubes were about flat. By volume, 40% of Q1 FY27 castings went to tractors and 34% to trucks (domestic and deemed-export); 69% of FY26 steel went to bearing makers. Customer concentration in castings is high (ICRA) but not quantified.",
         "mixes": [
             {
                 "caption": "Revenue by product, FY26 (annual report)",
@@ -812,10 +812,10 @@ const profiles: BusinessProfile[] = [
         },
         "moat": "Scale and integration: own coke, waste-heat power, iron ore and pig iron feed its foundries, and OEMs that single-source a cylinder block rarely switch. Castings prices held through FY26 even as commodity prices fell. The weaker half is commodity pig iron and tubes, which face market prices and Chinese dumping, and energy costs exposed to state power rules.",
         "salesDrivers": [
-            "**Tractor and truck demand**: castings are the growth engine, with Q1 FY27 volume up 18% and demand 'very strong' across tractors, trucks, engines and earth-moving. Capacity rises from Rajpura (25,000 to 40–45,000 tonnes within about eight months, later 70,000) and the Solapur large-castings line, towards 2.7 lakh tonnes of castings capacity in about three years.",
-            "**Pig iron prices**: the MD blames pig iron for four poor years; prices turned up in Q1 FY27 (₹42,383 a tonne, up 9%) helped by exports of about 30,000 tonnes.",
-            "**Oil and gas tubes**: tubes depend on ONGC and Oil India tenders and exports; Q1 volume fell 14% on Chinese dumping and weak oil activity, with more low-margin line pipe sold. Management says it is in 'wait and watch' on tubes.",
-            "**Guidance**: FY27 volume up at least 15% overall, castings 15%+, steel 1–1.1 lakh tonnes, tubes +10%; a medium-term aspiration of ₹14,000cr revenue (about twice FY26) with 3 lakh tonnes of castings and 3.5–4 lakh tonnes of tubes in three to four years.",
+            "**Tractor and truck demand**: castings are the growth engine, with Q2 FY27 volume up 20% and all three foundries fully loaded through October, though management sees possible small dips in tractor demand. Capacity rises from Rajpura (25,000 to 40–45,000 tonnes within about eight months, later 70,000) and the Solapur large-castings line, towards 2.5 lakh tonnes of castings capacity, which management says falls short of customer commitments above 3 lakh tonnes (November 2026).",
+            "**Pig iron prices**: the MD blames pig iron for four poor years; prices rose further in Q2 FY27 (₹43,054 a tonne, up 12.4%), helped by one 31,000-tonne export cargo; management says it will stay focused on India.",
+            "**Oil and gas tubes**: tubes depend on ONGC and Oil India tenders and exports; Q2 FY27 volume was down 2% and prices only 1.6% higher, with oil-and-gas and export orders weak as projects slipped. Anti-dumping duty on Chinese tubes was extended five years.",
+            "**Guidance**: FY27 volume up at least 15% overall, castings 15%+, steel 1–1.1 lakh tonnes, tubes 'some growth' after a weak first half, with more than 1 lakh tonnes expected in H2 (November 2026); a medium-term aspiration of ₹14,000cr revenue (about twice FY26) with 3 lakh tonnes of castings and 3.5–4 lakh tonnes of tubes in three to four years.",
             "**Value added**: more machined castings, large castings and premium tube couplings, which earn more a tonne."
         ],
         "inputs": "**Imported coking coal** (it keeps about three months' stock) and **iron ore** (partly from its own Bharath mine) for pig iron; its own pig iron and **scrap** for castings and steel; **power, LPG and fuel**, which jumped after the Middle East war. Materials were 57% of FY26 sales; power cost was 9.3% of revenue in Q1 FY27 against 6.2% a year earlier.",
@@ -837,8 +837,8 @@ const profiles: BusinessProfile[] = [
         "position": "**One of India's leading foundry-grade pig iron makers (22–25% share) and castings makers (19–20%)**, by management's count (ICRA). Capacities: about 6.1 lakh tonnes of pig iron, 1.7 lakh tonnes of castings at Koppal and Solapur plus 28,000 at Rajpura, 3.5 lakh tonnes of steel and 3.71 lakh tonnes of tubes (ICRA), so the tube mills ran at roughly half capacity in FY26.",
         "money": "Screener shows **net debt of about ₹914cr** at March 2026 (borrowings ₹1,036cr less ₹122cr of cash and bank balances in the annual report), about 1.1 times operating profit; standalone gross debt was ₹1,156cr at June 2026. ICRA rates it AA (Stable). Free cash was positive in four of the last five years (₹494cr in FY26). Spending now steps up: ₹600–700cr in FY27 and **₹3,000–3,500cr over four years** for the Koppal steel plant, the tube expander mill, a pellet plant and mine, and the Hiriyur furnace upgrade; the board approved raising debentures in May 2026. Contingent liabilities include **₹331cr of Karnataka forest development fee**, won in the High Court and awaiting a Supreme Court order, plus ₹66cr of income-tax claims. FY26 profit of ₹507cr includes about ₹141cr of deferred tax recognised on merging Oliver Engineering and Adicca. Promoters hold **50.78%**, down from 56.4% after the 2024 ISMT merger; no pledge found. Dividend yield about 1.3%.",
         "watch": [
-            "The margin moving above 12.5% as price increases land and the solar and wind plants cut power costs.",
-            "Tube volumes and the oil-well order mix recovering after Q1's 14% fall.",
+            "The margin recovering from 10.9% in Q2 FY27 as castings price rises arrive a quarter late and the remaining windmills are commissioned.",
+            "Tubes topping 1 lakh tonnes in H2 FY27, as management expects, and tube prices and margins improving as new orders carry higher prices.",
             "The Supreme Court order on the ₹331cr forest fee, and how the ₹3,000–3,500cr project plan is paid for."
         ],
         charts: ironSteelCharts["Kirloskar Ferrous"],

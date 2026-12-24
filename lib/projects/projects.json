@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "projects": [
   {
    "id": "azad-engineering-dedicated-plants-ramp",
@@ -3561,9 +3561,15 @@
    "what": "Vanillin plant switched from methyl to ethyl vanillin; 6,000-tonne capacity, running at 20–30%; costs about ₹7cr a month whatever it makes",
    "adds": "about 7% margin on vanillin at 3,000 tonnes",
    "status": "ramping",
-   "source": "Q1 FY27 call (11 Aug 2026): about 3,000 tonnes estimated for FY27 (cut from 3,600–4,000)",
-   "updatedOn": "2026-09-29",
-   "capacityAdd": "No new capacity: filling the existing 6,000 t plant from 20–30% use; about 7% margin at 3,000 t"
+   "source": "Q2 FY27 call (2026-11-03)",
+   "updatedOn": "2026-12-24",
+   "capacityAdd": "No new capacity: filling the existing 6,000 t plant from 20–30% use; about 7% margin at 3,000 t",
+   "revisions": [
+    {
+     "on": "2026-11-03",
+     "text": "Management now targets about 1,000 tonnes a quarter from Q4 FY27 after only 358 tonnes in Q2; the earlier FY27 figure of about 3,000 tonnes was not repeated."
+    }
+   ]
   },
   {
    "id": "camlin-fine-diphenol",
@@ -3572,8 +3578,14 @@
    "name": "Dahej diphenol plant",
    "what": "Hydroquinone and catechol plant shut since May 2026 on high phenol costs; restart or repurpose as a multipurpose plant",
    "status": "on hold",
-   "source": "Q1 FY27 call (11 Aug 2026): decision by Q3",
-   "updatedOn": "2026-09-29"
+   "source": "Q2 FY27 call (2026-11-03)",
+   "updatedOn": "2026-12-24",
+   "revisions": [
+    {
+     "on": "2026-11-03",
+     "text": "No restart date: in November 2026 management saw no visibility of a restart; earlier, a restart-or-repurpose decision was due by Q3 FY27."
+    }
+   ]
   },
   {
    "id": "navin-fluorine-intl-r32",
@@ -4742,8 +4754,15 @@
    "cost": "Rest of the ₹900–1,000cr total mining capex (about ₹200cr this year if it starts)",
    "expectedStart": "Q1 FY28",
    "status": "planned",
-   "source": "Q1 FY27 call (Aug 2026): land in 5–6 months, start in 9–10 months",
-   "updatedOn": "2026-09-29"
+   "source": "Q2 FY27 call (2026-11-16)",
+   "updatedOn": "2026-12-24",
+   "adds": "About ₹300cr of revenue in FY28 if it starts in Q1 FY28",
+   "revisions": [
+    {
+     "on": "2026-11-16",
+     "text": "Cost now another ₹400–500cr once it starts, expected in four to five months from November 2026; earlier about ₹200cr this year from the rest of the ₹900–1,000cr total."
+    }
+   ]
   },
   {
    "id": "dilip-buildcon-siarmal-chp",
@@ -4987,8 +5006,14 @@
    "cost": "part of about ₹450cr programme",
    "expectedStart": "Q3 FY27",
    "status": "building",
-   "source": "Sector note and Q1 FY27 call; the washer start has slipped",
-   "updatedOn": "2026-09-29"
+   "source": "Q2 FY27 call (2026-10-30)",
+   "updatedOn": "2026-12-24",
+   "revisions": [
+    {
+     "on": "2026-10-30",
+     "text": "Mass production now from December 2026, after pilot runs end in November; earlier expected around October 2026."
+    }
+   ]
   },
   {
    "id": "epack-durable-andhra",
@@ -7760,9 +7785,9 @@
    "name": "Guwahati hospital",
    "what": "650-bed super-speciality hospital on land already bought in Guwahati (raised from 400-plus beds in July 2026); in design and approvals",
    "cost": "about ₹970cr",
-   "status": "planned",
-   "source": "Q1 FY27 call (Jul 2026): design and approvals under way; revenue mostly from FY30",
-   "updatedOn": "2026-10-23",
+   "status": "building",
+   "source": "Q2 FY27 call (2026-11-04)",
+   "updatedOn": "2026-12-24",
    "capacityAdd": "+650 beds (+17% on 3,737)"
   },
   {
@@ -7786,9 +7811,15 @@
    "what": "Leased Pitampura (Delhi) hospital and a 400-bed build-to-suit hospital in Varanasi, both in approvals and planning",
    "cost": "₹1,770cr of future Pitampura lease payments, off the balance sheet",
    "status": "planned",
-   "source": "Q4 FY26 call (May 2026) and the FY26 annual report",
-   "updatedOn": "2026-09-29",
-   "capacityAdd": "Varanasi 400 beds (+11%) under a build-to-suit lease; Pitampura size not given"
+   "source": "Q2 FY27 call (2026-11-04)",
+   "updatedOn": "2026-12-24",
+   "capacityAdd": "Varanasi 400 beds (+11%) under a build-to-suit lease; Pitampura size not given",
+   "revisions": [
+    {
+     "on": "2026-11-04",
+     "text": "Pitampura is now behind the plan given last quarter while revised drawings and approvals are sought (November 2026); Varanasi drawings have been submitted for approval."
+    }
+   ]
   },
   {
    "id": "dr-agarwal-s-health-care-60-centres",
@@ -15258,8 +15289,14 @@
    "expectedStart": "Q2 FY27",
    "adds": "₹70–80cr a year of power savings, less than first planned after new limits on green-power hours",
    "status": "building",
-   "source": "Q1 FY27 call (Aug 2026): solar in commissioning; all to be commissioned in the June–September quarters",
-   "updatedOn": "2026-11-07"
+   "source": "Q2 FY27 call (2026-11-02)",
+   "updatedOn": "2026-12-24",
+   "revisions": [
+    {
+     "on": "2026-11-02",
+     "text": "Only the 35 MW Solapur solar plant was commissioned by November 2026, not all windmills yet; both were earlier due from Q2 FY27."
+    }
+   ]
   },
   {
    "id": "kirloskar-ferrous-solapur-2part",
@@ -15270,8 +15307,14 @@
    "expectedStart": "Q3 FY27",
    "adds": "+15,000 t a year of large castings",
    "status": "building",
-   "source": "Q1 FY27 call (Aug 2026): completion 'by October'; Q1 presentation says Q3 FY27",
-   "updatedOn": "2026-11-07"
+   "source": "Q2 FY27 call (2026-11-02)",
+   "updatedOn": "2026-12-24",
+   "revisions": [
+    {
+     "on": "2026-11-02",
+     "text": "Full operation now expected by January 2027 (Q4 FY27), earlier Q3 FY27, with meaningful volume only in FY28."
+    }
+   ]
   },
   {
    "id": "kirloskar-ferrous-rajpura",
@@ -15338,8 +15381,14 @@
    "what": "Steelmaking at Koppal from a mini blast furnace, to supply blooms to Baramati and lift external steel sales to about 2,40,000 t; all government clearances in hand",
    "adds": "external alloy-steel sales to about 2,40,000 t (85,644 t in FY26)",
    "status": "planned",
-   "source": "Q1 FY27 call (Aug 2026): next stage 'within next 2, 3 months', then commissioned within 2 years",
-   "updatedOn": "2026-11-07"
+   "source": "Q2 FY27 call (2026-11-02)",
+   "updatedOn": "2026-12-24",
+   "revisions": [
+    {
+     "on": "2026-11-02",
+     "text": "Delayed by local and technology issues: technology partners tied up and equipment being ordered; full start expected two to three months from November 2026, then about 20 months to build, against an earlier plan of about two years."
+    }
+   ]
   },
   {
    "id": "kirloskar-ferrous-expander-mill",
@@ -15348,9 +15397,9 @@
    "name": "Baramati expander mill",
    "what": "Expander mill to make large seamless tubes (up to 18 inches across), part of taking tubes to 3.5–4 lakh t a year",
    "adds": "tubes to 3.5–4 lakh t a year in 3–4 years (1,88,704 t sold in FY26)",
-   "status": "planned",
-   "source": "Q1 FY27 call (Aug 2026): a 20–22 month programme, at the start; sector note: about two years away",
-   "updatedOn": "2026-11-07"
+   "status": "building",
+   "source": "Q2 FY27 call (2026-11-02)",
+   "updatedOn": "2026-12-24"
   },
   {
    "id": "kirloskar-ferrous-koppal-pellet-mines",
@@ -17671,6 +17720,20 @@
    "status": "building",
    "source": "Q2 FY27 presentation and call (16 Nov 2026)",
    "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "kirloskar-ferrous-small-piercing-mills-at",
+   "company": "Kirloskar Ferrous",
+   "sector": "Iron and Steel",
+   "name": "Small piercing mills at Ahilyanagar",
+   "what": "Small piercing mills at the Ahilyanagar tube plant to add capacity for smaller seamless tubes and widen the product range",
+   "cost": "?",
+   "expectedStart": "?",
+   "adds": "?",
+   "capacityAdd": "?",
+   "status": "building",
+   "source": "Q2 FY27 call (2026-11-02)",
+   "updatedOn": "2026-12-24"
   }
  ]
 }
