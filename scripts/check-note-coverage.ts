@@ -58,8 +58,8 @@ async function main() {
             coverage.push({ company: co.name, sector: co.sector, subject: `Not in the ${co.sector} note`, why: `Add a company section to the ${co.sector} note (or write the note if the sector has none).` });
         }
     }
-    // An AGM or special call held after the note was written: the weekly review works its news into the card.
-    // Results calls are worked in by the night job (scripts/refresh-cards.ts), which retries until each is done.
+    // An AGM or special call held after the note was written: the night job works its news into the card
+    // (refresh-cards.ts --news) and closes the entry. Results calls are worked in by the night job (scripts/refresh-cards.ts), which retries until each is done.
     const transcripts = await prisma.transcript.findMany({
         where: { company: { isVisible: true }, quarter: { q: 'GEN' } },
         select: { sourceEventDate: true, createdAt: true, quarter: { select: { name: true, q: true } }, company: { select: { name: true, sector: true } } },

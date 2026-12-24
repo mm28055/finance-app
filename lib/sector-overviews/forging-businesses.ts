@@ -228,7 +228,7 @@ const profiles: BusinessProfile[] = [
         "moat": "One melt shop that can switch between rolls, castings and bars keeps the plant full, and long relationships with 1,800 customers help. It is still a small player, much of its revenue is commodity-like bars, and its edge in new rolls depends on Unit 3 working.",
         "salesDrivers": [
             "**Mix**: high-value share from 58% to about 70% over time; EBITDA per tonne rose from about ₹9,100 to ₹11,500 in FY26 and ₹13,500 in Q1 FY27.",
-            "**Capacity**: melt shop at 94% and rolling mill at 87.5%; Unit 3 due in Q1 FY28; melting capacity has doubled every three to four years.",
+            "**Capacity**: melt shop at 94% and rolling mill at 87.5%; Unit 3 due in Q1 FY28; machining for rolls and castings is 100% full, and a ₹25cr addition approved in December 2026 lifts it 50% by December 2027; melting capacity has doubled every three to four years.",
             "**Steel and power capex**: India's steel capacity push needs rolls; thermal power customers show orders to 2035.",
             "**Defence**: prototype orders from BDL and NPCIL; meaningful revenue expected from FY28.",
             "**Scrap prices**: range-bound in Q1 FY27."

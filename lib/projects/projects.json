@@ -1622,10 +1622,16 @@
    "what": "About 11 acres at Supa (between Pune and Aurangabad) bought for about ₹17–18cr, to combine the Pune plants and add casting, forging and stamping on one 10-acre shop floor; to be built slowly in phases",
    "cost": "FY27 capex only ₹15–20cr; ₹86.5cr of new equity raised in September 2026",
    "adds": "peak revenue of ₹700–800cr at full use",
-   "status": "planned",
-   "source": "Q4 FY26 call (May 2026) and note",
-   "updatedOn": "2026-10-23",
-   "capacityAdd": "₹700–800cr of peak revenue, more than its four or five current plants together"
+   "status": "building",
+   "source": "exchange filing, 2026-12-17",
+   "updatedOn": "2026-12-24",
+   "capacityAdd": "₹700–800cr of peak revenue, more than its four or five current plants together",
+   "revisions": [
+    {
+     "on": "2026-12-17",
+     "text": "Foundation stone laid on 18 December 2026; Phase 1 is now put at about ₹50cr, invested over time; earlier only FY27 capex of ₹15–20cr was given."
+    }
+   ]
   },
   {
    "id": "rico-auto-industries-hosur",
@@ -7264,9 +7270,9 @@
    "cost": "rest of about ₹62cr of capex (₹24cr already spent on the first batch)",
    "expectedStart": "H2 FY27",
    "adds": "maximum turnover of about ₹325cr on total capacity",
-   "status": "building",
-   "source": "H2 FY26 call (May 2026) said full production by Q2; August offer document moved four lines to January 2027",
-   "updatedOn": "2026-09-29",
+   "status": "started",
+   "source": "exchange filing, 2026-12-16",
+   "updatedOn": "2026-12-24",
    "capacityAdd": "+250 million pieces a year (+29% on 869 million); maximum turnover about ₹325cr"
   },
   {
@@ -9528,9 +9534,15 @@
    "expectedStart": "Q2 FY27",
    "adds": "about 150,000 tonnes and ₹1,300–1,350cr of revenue in FY27; ₹1,700–1,750cr in FY28",
    "status": "building",
-   "source": "Q1 FY27 call (Jul 2026): commissioning Q2 FY27, after July 2026 promised in May",
-   "updatedOn": "2026-09-29",
-   "capacityAdd": "+150,000 t, colour coating from 86,000 to 236,000 t a year (+174%)"
+   "source": "exchange filing, 2026-12-16",
+   "updatedOn": "2026-12-24",
+   "capacityAdd": "+150,000 t, colour coating from 86,000 to 236,000 t a year (+174%)",
+   "revisions": [
+    {
+     "on": "2026-12-16",
+     "text": "Commissioning now targeted for Q3 FY27, earlier Q2 FY27."
+    }
+   ]
   },
   {
    "id": "manaksia-coated-metals-alu-zinc",
@@ -10009,9 +10021,9 @@
    "cost": "about ₹325cr (₹218cr spent by June 2026)",
    "expectedStart": "Q3 FY27",
    "adds": "own ore for the pellet plants; market ore buying to fall to zero in FY28",
-   "status": "started",
-   "source": "Consent-to-operate filing, 22 Dec 2026 (NSE): plant completed, consent received 21 Dec 2026, trial production starting, full 6 Mt by March 2027 and full cost benefit from mid-FY28; Q1 FY27 call (Aug 2026) for cost and spend",
-   "updatedOn": "2026-12-23",
+   "status": "ramping",
+   "source": "exchange filing, 2026-12-22",
+   "updatedOn": "2026-12-24",
    "capacityAdd": "Ore crushing and upgrading from 0.72 to 6 Mt a year (about eightfold), matching the 6 Mt Ari Dongri mine permit"
   },
   {
@@ -11179,13 +11191,17 @@
    "name": "New IV bag line",
    "what": "New bag line built and waiting for US FDA approval",
    "adds": "FY27 growth could beat 15% if approved on time",
-   "status": "building",
-   "source": "Q2 FY27 call (Nov 2026); Q1 FY27 call (Aug 2026)",
-   "updatedOn": "2026-11-15",
+   "status": "started",
+   "source": "exchange filing, 2026-12-19",
+   "updatedOn": "2026-12-24",
    "revisions": [
     {
      "on": "2026-11-15",
      "text": "Q2 FY27 call (6 Nov 2026): the line is still awaiting its US FDA inspection, so approval missed the August–September expectation; no new date given"
+    },
+    {
+     "on": "2026-12-19",
+     "text": "FDA approval came on 10 December 2026 (Q3 FY27), earlier expected by August–September 2026 (Q2 FY27)."
     }
    ]
   },
@@ -11443,9 +11459,16 @@
    "name": "New Baddi tablet plant",
    "what": "Another oral manufacturing plant at Baddi as utilisation nears its 55–60% practical peak",
    "expectedStart": "Q4 FY27",
-   "status": "building",
-   "source": "Q1 FY27 call: live by end of FY27; cost not given",
-   "updatedOn": "2026-09-29"
+   "status": "ramping",
+   "source": "exchange filing, 2026-12-19",
+   "updatedOn": "2026-12-24",
+   "adds": "100 crore tablets and capsules a year now, rising to 700 crore by the end of Q2 FY28",
+   "revisions": [
+    {
+     "on": "2026-12-19",
+     "text": "Commercial production began on 19 December 2026 (Q3 FY27), earlier than the Q4 FY27 recorded; capacity rises from 100 crore to 700 crore units a year by the end of Q2 FY28."
+    }
+   ]
   },
   {
    "id": "akums-drugs-oriflame",
@@ -12241,8 +12264,9 @@
    "what": "New plant in Abu Dhabi for pens aimed at Europe (semaglutide opens there in 2028), insulin and later markets; 50–55% of capacity has commitments or indications",
    "expectedStart": "Q4 FY28",
    "status": "building",
-   "source": "Q2 FY27 call (30 Oct 2026, BSE transcript): ready by the end of FY28; Q1 FY27 call (Aug 2026)",
-   "updatedOn": "2026-11-25"
+   "source": "exchange filing, 2026-12-17",
+   "updatedOn": "2026-12-24",
+   "adds": "Capacity for 150 million injection devices a year; Shaily's largest healthcare plant and its regional headquarters (December 2026 filing)"
   },
   {
    "id": "shaily-engg-plastic-south-plant",
@@ -13003,9 +13027,9 @@
    "cost": "Not given; borrowing rose from about ₹103cr to about ₹450cr by June and held there in September; it will rise with this lot",
    "expectedStart": "Q3 FY27",
    "adds": "More rentable capacity; the first lot helped lift the monthly run-rate from ₹37.4cr (March) to ₹71.8cr (June)",
-   "status": "building",
-   "source": "Q2 FY27 call (16 Oct 2026): expected to go live 'this quarter'; no contract decided for it yet. Q1 FY27 call (Jul 2026): 'next couple of months'",
-   "updatedOn": "2026-10-23",
+   "status": "started",
+   "source": "exchange filing, 2026-12-17",
+   "updatedOn": "2026-12-24",
    "capacityAdd": "+1,024 B200 GPUs, about +20% on ~5,100 GPUs (doubles its B200s)"
   },
   {
@@ -13046,8 +13070,9 @@
    "what": "A larger acquisition to grow in developed markets, now in third-party due diligence",
    "expectedStart": "Q4 FY27",
    "status": "planned",
-   "source": "Q1 FY27 call (Aug 2026): 'by early 2027', slipped from calendar 2026",
-   "updatedOn": "2026-09-29"
+   "source": "exchange filing, 2026-12-20",
+   "updatedOn": "2026-12-24",
+   "cost": "~$420m equity value (Perion Network, all cash)"
   },
   {
    "id": "black-box-2s",
@@ -13348,9 +13373,16 @@
    "what": "A 4 GW cell and module plant, moved from Andhra Pradesh to West Bengal; land not yet in hand",
    "cost": "Not given; CRISIL's plan for the first 2 GW carries ₹1,241cr of debt",
    "status": "planned",
-   "source": "Q1 FY27 call; sector note",
-   "updatedOn": "2026-09-29",
-   "capacityAdd": "+4 GW of cells and +4 GW of modules (cells about 4x today's 1.35 GW; modules about 8x today's 550 MW)"
+   "source": "exchange filing and press, 2026-12-18, 2026-12-19",
+   "updatedOn": "2026-12-24",
+   "capacityAdd": "+4 GW of cells and +4 GW of modules (cells about 4x today's 1.35 GW; modules about 8x today's 550 MW)",
+   "adds": "First phase: 2 GW of integrated TOPCon cells by December 2027",
+   "revisions": [
+    {
+     "on": "2026-12-19",
+     "text": "India Ratings now dates the first 2 GW to December 2027, against about mid-2027 earlier."
+    }
+   ]
   },
   {
    "id": "solex-energy-cells",

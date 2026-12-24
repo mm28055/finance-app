@@ -515,7 +515,7 @@ const profiles: BusinessProfile[] = [
         "customers": [
             "**Infrastructure contractors**: named clients include Larsen & Toubro, Tata Projects, Afcons, J Kumar Infraprojects, Capacit'e Infraprojects and Megha Engineering.",
             "**Property developers**: Wadhwa Group (a ₹650cr-GDV DaaS mandate in Q1 FY27; the CEO is its former COO), Piramal Realty, Godrej, Shapoorji Pallonji and others, for materials and DaaS.",
-            "**Concentration**: about 3,400 customers and 82% of revenue from repeat buyers, but the **top 10 are 45–47% of sales** (Q2 FY27 call), spread across many projects; it has two long-term supply contracts, about ₹800cr with a large EPC contractor and ₹500–600cr over five years with another and the largest single customer was 18% in the nine months to December 2024 (RHP)."
+            "**Concentration**: about 3,400 customers and 82% of revenue from repeat buyers, but the **top 10 are 45–47% of sales** (Q2 FY27 call), spread across many projects; it has an ₹800cr five-year supply deal with Capacit'e Infraprojects, plus a second Capacit'e deal announced in December 2026, worth an estimated ₹350cr-plus over 29 months, to supply a government housing project in Amaravati starting Q4 FY27. It also has a ₹500–600cr five-year deal with another contractor and the largest single customer was 18% in the nine months to December 2024 (RHP)."
         ],
         "difficulty": {
             "level": "Medium",

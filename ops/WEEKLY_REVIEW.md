@@ -1,4 +1,4 @@
-# Weekly review (run by a scheduled Claude session every Sunday and Wednesday, 9am India time)
+# Weekly review (run by a scheduled Claude session every Sunday, 9am India time)
 
 You are keeping the sector notes of this investment dashboard (Next.js; notes in `lib/sector-overviews/`) current
 for the owner, a non-technical long-term investor in Indian listed companies. Daily GitHub jobs already update prices,
@@ -18,18 +18,24 @@ and say so in the log. Follow-ups that branch already handled are then done; do 
 Before you edit anything, also run `npx tsx scripts/check-notes.ts` once on the untouched checkout and keep its list
 of problems: those were already on master and are not yours (see section 3).
 
-Two inputs: the open follow-ups in `lib/corporate-actions/needs-attention.json` (entries WITHOUT a `handled` field),
-and the week's material filings in `lib/filings/filings.json` and market news in `lib/news/news.json` (dated after the last
-entry in `ops/weekly-log.md`).
-If both are empty, stop: change nothing, commit nothing.
+One input: the open follow-ups in `lib/corporate-actions/needs-attention.json` (entries WITHOUT a `handled` field).
+If there are none, stop: change nothing, commit nothing.
+
+**Filings, news, AGMs and special calls are the night job's work, not yours (owner, 24 Dec 2026).** Each night
+`scripts/refresh-cards.ts --news` reads the new ones and updates the cards, projects, capacity and management records
+where something is out of date. There is no filings pass and no news pass any more, even if this run's prompt mentions
+filings. Correct the job's work only where you find it wrong. Two small checks remain: an executive whose `changes` note
+gives a last day that has now passed but who is still under `people` (remove them), and a new `people` entry with an empty `bio`
+(add a sourced one, and set `family`).
 
 Order of work (at most 40 follow-ups per run; the rest wait for the next run — say how many are left in the log. After every
 10 handled, run the section-3 checks, commit and push, so a run that stops early loses nothing; end the subject of the
 last commit of every push except the run's final one with ` [hold]`, so the site is rebuilt only once per run):
 1. Renames and sector moves (quick).
-2. Shareholding, demergers, new AGMs / special calls.
-3. The filings pass (below).
-4. The news pass (below).
+2. Shareholding, demergers and new listings.
+3. New companies and sector moves that need a card.
+4. The "Waiting: " entries whose condition is met.
+5. The two management checks above.
 
 **Only edit what the site shows (owner, 16 Dec 2026).** The sector page shows only the charts and the company cards
 (since 12 Nov 2026), so leave each note's main-page text alone: the standfirst, the numbered sections, the `verdicts`
@@ -49,7 +55,7 @@ For each entry, by its `subject`/`why`:
   pictures and "What we were watching" from each new results call, retries what it missed on later nights, and settles its own
   doubts with a third reading. Skip any open "New results call", "Checkpoint met/missed", "Checkpoints to judge", "Card verdict" or
   "Capacity picture to redraw" entry left from before. Correct the job's work only where you find it wrong.
-- **New AGM / special call**: add any new guidance, targets or plans to the company's section (dated).
+- **New AGM / special call**: the night job reads these and closes the entry. Skip any still open.
 - **Call drift: …** (old entries only; the check was retired on 16 Dec 2026): mark handled with `"handled": "Calls removed"`, nothing else.
 - **Shareholding** (promoter holding fell 5+ points, or pledges jumped 20+ points): find out why from NSE filings
   (promoter sale, share issue/dilution, merger, pledge for a loan …). Work it into the company's risks or watch items
@@ -112,30 +118,6 @@ add that needs a new note section you had no room for, a data source failing for
 after the 40-entry limit for a week of runs, a question only the owner can answer. Each item: `id` (short slug),
 `text` (one plain sentence, what to do), `addedOn`, and `notBefore` if it only applies from a date. Remove items that
 are done or no longer apply. Do not add sector season-refresh items: the write-up is hidden (charts only).
-
-**Filings pass.** For each filing of the week that changes the investment case of a company covered by a note — a
-large order against sales, a fund-raise or dilution, a CEO/CFO/MD exit, a rating change, an acquisition or disposal,
-promoter selling or pledging, a regulatory or legal outcome — first search the note and its `-businesses.ts` card for
-the company and correct whatever the filing has made wrong or out of date (an order total, "plans to list" once listed,
-"expected by Q3" once it has happened, a watch item it settles, a pending checkpoint it settles). Then, only if it
-matters to the investment case, mention it once in the card where it naturally belongs. Watch items are a forward-looking list: rewrite them (drop what is settled, add what is still to watch);
-never tack a news sentence onto the end of one, and never paste the same news into every section. Change the verdict
-only if clearly warranted. Ignore routine items (small promoter trades, routine appointments). No needs-attention
-entry is needed for these; list them in the log.
-
-**News pass.** `lib/news/news.json` (read only; the evening job writes it) holds, per company, sharp one-day price
-moves with the reason found and market or policy events that directly affect it (a regulator's rule, a duty, a ban, a
-scheme). Read each entry with `"dot": true` dated after the last log entry, for a company a note covers, and decide
-first whether it is VERY IMPORTANT: it changes the investment case, i.e. it permanently moves a large part of the
-company's sales, margin or right to operate (commission caps on a distributor's whole revenue, a ban, a duty that
-resets an industry's prices), or it settles something the note was waiting for. Most entries are not: an ordinary
-price move, a one-off order or dividend, a modest duty or scheme, a fund buying. For those change nothing in the
-note and do not touch the verdict; just count them in the log. Only for a very important one: confirm it against the
-official order, circular or notification before relying on it (news can be early or wrong; a draft is not a final
-rule), correct what it makes out of date, mention it once where it belongs, add or settle a checkpoint if it creates
-a testable expectation (e.g. "final commission caps notified by Q4 FY27"), and reconsider the verdict, changing it only
-if clearly warranted. A price move whose reason is a company filing is already covered by the filings pass. Ignore
-entries with `"dot": false` (no clear reason found). List what you did in the log.
 
 **No results pass (owner, 23 Dec 2026).** Do not check the entries in `lib/results/results.json` or add `reviewed` to
 them, even if this run's prompt mentions results without a `reviewed` field. Opus now writes the overnight view in the

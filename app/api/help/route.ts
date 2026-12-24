@@ -24,7 +24,9 @@ const GUIDE: { title: string; items: [string, string][] }[] = [
             ['Calls', 'New call transcripts fetched and analysed by Gemini Neon: score, highlights, guidance (which sets the name colour).'],
             ['AGMs and special calls', 'Claude reads the transcript and marks it positive, neutral or concerning, with one line on what changed since the last results call (Gemini as backup). Shown in Filings.'],
             ['Results', 'Numbers from Screener; Claude writes the first view (ahead, in line, behind) in the calendar (Gemini as backup). The figures are checked against Screener again a few days later.'],
-            ['What we were watching', 'For each new results call, Claude judges what was due from the transcript, tags targets management raised, cut, delayed or kept, and adds what to watch next quarter. A second Claude reading must agree (Gemini as backup); doubtful ones go to Claude’s review.'],
+            ['What we were watching', 'For each new results call, Claude judges what was due from the transcript, tags targets management raised, cut, delayed or kept, and adds what to watch next quarter. A second Claude reading must agree (Gemini as backup); a third reading settles doubtful ones.'],
+            ['Cards from calls', 'Claude updates the business card, capacity, projects and capacity picture from each new results call. Calls left over are done the next night.'],
+            ['Cards from filings and news', 'Claude picks the few filings, news items, AGMs and special calls that make a card, project or management record out of date, and updates only those.'],
         ],
     },
     {
@@ -34,22 +36,15 @@ const GUIDE: { title: string; items: [string, string][] }[] = [
         ],
     },
     {
-        title: 'Sunday and Wednesday, 9am',
+        title: 'Sunday, 9am',
         items: [
-            ['Claude’s review', 'Goes through everything since the last review: calls, filings, news. Updates the notes, the expectations and management.'],
-            ['What we were watching', 'Claude settles the ones the nightly reading was unsure of, weighs the settled ones in the company’s view, and adds new ones from new calls.'],
-        ],
-    },
-    {
-        title: 'Friday, 9am (results season, until 15 Nov)',
-        items: [
-            ['Claude’s review', 'An extra review, the same as Sunday and Wednesday, while results come in fast.'],
+            ['Claude’s review', 'Company changes (renames, sector moves, demergers, cards for new companies), why a promoter’s holding fell sharply, and stories we are waiting on.'],
         ],
     },
     {
         title: 'Every quarter',
         items: [
-            ['Results season', 'About six weeks of results and calls, handled each evening and in the reviews.'],
+            ['Results season', 'About six weeks of results and calls, handled each night.'],
             ['Note refresh', 'Once most of a sector’s calls are in, Claude refreshes that sector note (in a session with you).'],
         ],
     },

@@ -15,6 +15,11 @@
  * A verdict line the two readings disagree on, and only that, gets a third reading; unless it plainly backs a change,
  * the old line stays. Nothing is passed to the weekly review. Calls done: lib/sector-overviews/cards-refreshed.json.
  *
+ * --news (24 Dec 2026, the reviews did this before) does the same from the day's filings, news, AGMs and special calls. One
+ * question first picks the few that make something on a card wrong or out of date; only those companies are read. Also
+ * keeps lib/management up to date. Items looked at are listed in lib/sector-overviews/news-worked.json.
+ *
+ *   npx tsx scripts/refresh-cards.ts --news [--from=2026-12-15 --to=2026-12-22]
  *   npx tsx scripts/refresh-cards.ts --parallel=5 --minutes=60          (starts no new call after an hour)
  *   npx tsx scripts/refresh-cards.ts --company="Nocil,CEAT" --local     (transcripts from .local-transcripts/)
  */
@@ -29,9 +34,14 @@ import { strayNumbers, passageOf } from '../lib/quote-check';
 import { readLocalTranscripts } from '../lib/local-transcripts';
 import { dueRank, type Checkpoint } from '../lib/checkpoints';
 import { figuresFor, type Figures } from '../lib/checkpoints/figures';
+import { NSE_UA } from '../lib/filings/nse';
+// @ts-ignore - pdf-parse ships no types
+import pdfParse from 'pdf-parse';
+import type { Management } from '../lib/management/types';
 import type { Capacity, Project, ProjectStatus } from '../lib/projects/types';
 
 const F = {
+    worked: 'lib/sector-overviews/news-worked.json', management: 'lib/management/management.json',
     done: 'lib/sector-overviews/cards-refreshed.json', capacity: 'lib/projects/capacity.json', projects: 'lib/projects/projects.json',
     checkpoints: 'lib/checkpoints/checkpoints.json', attention: 'lib/corporate-actions/needs-attention.json',
 };
@@ -50,12 +60,16 @@ const QUARTER = /^Q[1-4] FY\d{2}$/, DUE = /^([QH])([1-4]) FY(\d{2})$/;
 const STATUSES = new Set<ProjectStatus>(['planned', 'building', 'started', 'ramping', 'on hold', 'dropped']);
 const CAP_FIELDS = ['today', 'utilisation', 'fullUse', 'capexStatus'] as const;
 
-interface Call { company: string; companyId: string; sector: string; quarter: string; callDate: string | null }
+interface Call { company: string; companyId: string; sector: string; quarter: string; callDate: string | null; management?: string; news?: { ids: string[]; urls: string[]; text: string; label: string } }
 interface Edit { path: string; old: string; new: string; quote: string; source?: string }
 interface CapEdit { field: typeof CAP_FIELDS[number]; new: string; quote: string }
 interface ProjEdit { id: string; status?: string; revision?: string; cost?: string; adds?: string; quote: string }
 interface NewProject { name: string; what: string; cost?: string; expectedStart?: string; adds?: string; capacityAdd?: string; status: string; quote: string; milestones?: { text: string; due: string }[] }
-interface Answer { card?: Edit[]; capacity?: CapEdit[]; projects?: ProjEdit[]; newProjects?: NewProject[] }
+interface Answer { card?: Edit[]; capacity?: CapEdit[]; projects?: ProjEdit[]; newProjects?: NewProject[]; management?: ManagementEdit[] }
+interface ManagementEdit { action: string; name: string; role?: string; since?: string; bio?: string; note: string; effective?: string; quote: string }
+/** What the update rests on, in words. */
+const after = (c: Call) => (c.news ? `new filings or news (${c.news.label})` : `its ${c.quarter} results call (${c.callDate || 'date not given'})`);
+const sourceName = (c: Call) => (c.news ? c.news.label : `${c.quarter} call${c.callDate ? ` (${c.callDate})` : ''}`);
 interface Verdicts { checks?: { n: number; keep: boolean; new?: string; why?: string }[] }
 
 class LimitReached extends Error { }
@@ -73,10 +87,17 @@ async function ask<T>(p: string): Promise<T> {
     throw last;
 }
 
+/** Put in front of the rules when the source is the day's filings and news. */
+const NEWS_RULES = `Here "this call" means the new items above. This card is not a news feed, and the Filings page already shows them all, so be strict. Change the card only where a new item makes something on it wrong or out of date ("plans to list" once listed, an order total, a "watch" item it settles), or plainly changes the investment case. No edit, or one or two, is normal. Never add a sentence just to mention the news. Leave out non-binding MoUs, unless the card already speaks of that plan and it is now wrong. A press report that no filing confirms is written as a report ("reported in November 2026, not yet confirmed").
+
+"management": [{"action", "name", "role", "since", "bio", "effective", "note", "quote"}], only when the items say that a chairman, MD, CEO, CFO or whole-time director joins, leaves or changes role. "action": "join", "leave" or "role". "role": the title held after the change. "since": month and year. "bio": for "join", one to three sentences from the item only, or empty. "effective": YYYY-MM-DD if given. "note": one short sentence with the date ("CFO A. Rao resigned, last day 31 December 2026"). Otherwise leave the list out. Not independent directors, company secretaries or business heads.
+
+`;
+
 const YEARS = 'Indian financial years end in March: FY27 is April 2026 to March 2027, so Q1 = Apr–Jun, Q2 = Jul–Sep, Q3 = Oct–Dec, Q4 = Jan–Mar.';
 
 function prompt(c: Call, text: string, card: { path: string; text: string }[], cap: Capacity | undefined, projects: Project[], stones: Checkpoint[], figures: string, filings: string): string {
-    return `You keep the business card of ${c.company} (India) up to date for a long-term investor who is not a finance professional. Its ${c.quarter} results call was held on ${c.callDate || 'a date not given'}. Today is ${today}. ${YEARS}
+    return `You keep the business card of ${c.company} (India) up to date for a long-term investor who is not a finance professional. ${c.news ? 'New exchange filings, news, or an AGM or special call have come in; they are given below.' : `Its ${c.quarter} results call was held on ${c.callDate || 'a date not given'}.`} Today is ${today}. ${YEARS}
 
 THE CARD NOW (each line is a field path, then its text)
 ${card.map(t => `${t.path}: ${t.text}`).join('\n')}
@@ -93,12 +114,15 @@ ${figures || 'None on file.'}
 EXCHANGE FILINGS SINCE THE QUARTER ENDED
 ${filings || 'None recorded.'}
 
-CALL TRANSCRIPT
+${c.news ? `THE EXECUTIVES ON RECORD
+${c.management || 'No record kept.'}
+
+WHAT IS NEW` : 'CALL TRANSCRIPT'}
 ${text.slice(0, 170000)}
 
-END OF TRANSCRIPT
+END OF ${c.news ? 'WHAT IS NEW' : 'TRANSCRIPT'}
 
-Update only what this call has made out of date, wrong or clearly incomplete. Leave alone everything that still holds: a card with few changes is normal, and an empty list is a good answer. Most calls need 3 to 8 card edits. Return JSON:
+${c.news ? NEWS_RULES : ''}Update only what this call has made out of date, wrong or clearly incomplete. Leave alone everything that still holds: a card with few changes is normal, and an empty list is a good answer. Most calls need 3 to 8 card edits. Return JSON:
 
 "card": [{"path", "old", "new", "quote", "source"}]
   "path": the field path exactly as above. "old": the outdated words, copied exactly from that field (a whole sentence or clause, long enough to occur once). "new": what stands in their place, so that the field still reads as one piece of writing.
@@ -119,10 +143,10 @@ In every "new" text: plain English, short sentences, British spelling, ₹ and c
 }
 
 /** The card, capacity and project changes as one numbered list for the second reader. */
-interface Item { kind: 'card' | 'capacity' | 'project' | 'new'; label: string; before: string; after: string; passage: string; stray: number[]; apply: (text: string) => void }
+interface Item { kind: 'card' | 'capacity' | 'project' | 'new' | 'management'; label: string; before: string; after: string; passage: string; stray: number[]; apply: (text: string) => void }
 
 async function secondRead(c: Call, items: Item[], figures: string, projects: Project[]): Promise<{ keep: Map<number, string | null>; why: Map<number, string> }> {
-    const p = `You check a colleague's updates to an investor's notes on ${c.company} (India) after its ${c.quarter} results call (${c.callDate || 'date not given'}). Today is ${today}. ${YEARS}
+    const p = `You check a colleague's updates to an investor's notes on ${c.company} (India) after ${after(c)}. Today is ${today}. ${YEARS}${c.news ? ' The notes are not a news feed: drop an update that only adds a piece of news, or that is small for a company this size, unless something on the card was wrong or out of date without it. A press report that no filing confirms must be worded as one.' : ''}
 
 FILED FIGURES (₹ crore, whole company; operating margin leaves out other income)
 ${figures || 'None.'}
@@ -133,7 +157,7 @@ ${projects.map(x => `${x.name}: ${x.what}`).join('\n') || 'None.'}
 For each update, read the passage and decide for yourself whether every fact in "After" is right: the number, its unit, the period, the part of the business it covers, and who said it (management's own claim or guidance is written as one; an analyst's unconfirmed number is not used). Check that nothing still true was lost from "Before", that it reads well in its place, and that a non-specialist would understand it.
 keep: true if right. If a small rewording makes it right, keep: true with "new": the whole corrected After text. keep: false if the passage does not support it, it changes nothing that matters, or it could mislead.
 For a new project: keep only if management has committed to it, it is material to a company this size, and it is not one already tracked under another name.
-For a "**Verdict:**" line: keep only if the change in the case is plain from the passage.
+${items.some(i => i.kind === 'management') ? 'For an executive record: this is the list of who holds the top posts, not the card, so the rule about news does not apply. Keep it if the passage shows the person, the post and the dates are right and the post is chairman, MD, CEO, CFO, a finance head or a whole-time director.\n' : ''}For a "**Verdict:**" line: keep only if the change in the case is plain from the passage.
 ${items.map((it, i) => `\n${i + 1}. ${it.label}\n   Before: ${it.before || '(empty)'}\n   After: ${it.after}\n   ${it.stray.length ? `CAREFUL: ${it.stray.join(', ')} not found in the passage or the call; drop or correct unless plainly worked out from it.\n   ` : ''}Passage: ${it.passage}`).join('\n')}
 
 JSON only: {"checks": [{"n", "keep", "new": only if reworded, "why": at most 15 words}]}`;
@@ -145,15 +169,15 @@ JSON only: {"checks": [{"n", "keep", "new": only if reworded, "why": at most 15 
 
 /** Only for a verdict line the two readings disagree on. Returns the wording to use, or null to keep the old line. */
 async function thirdRead(c: Call, it: Item, objection: string, text: string, figures: string): Promise<string | null> {
-    const p = `The one-line verdict on ${c.company} (India) in an investor's notes may need to change after its ${c.quarter} results call (${c.callDate || 'date not given'}). One reader proposed a new line, a second objected. You decide. Today is ${today}. ${YEARS}
+    const p = `The one-line verdict on ${c.company} (India) in an investor's notes may need to change after ${after(c)}. One reader proposed a new line, a second objected. You decide. Today is ${today}. ${YEARS}
 
 FILED FIGURES (₹ crore, whole company; operating margin leaves out other income)
 ${figures || 'None.'}
 
-CALL TRANSCRIPT
+${c.news ? 'WHAT IS NEW' : 'CALL TRANSCRIPT'}
 ${text.slice(0, 170000)}
 
-END OF TRANSCRIPT
+END OF ${c.news ? 'WHAT IS NEW' : 'TRANSCRIPT'}
 
 THE LINE NOW: ${it.before}
 PROPOSED: ${it.after}
@@ -164,6 +188,93 @@ Change the line only if this call has plainly changed the investment case or mad
 JSON only: {"change": true or false, "new": the text that replaces THE LINE NOW, only if change is true}`;
     const v = await ask<{ change?: boolean; new?: string }>(p);
     return v.change && v.new?.trim() ? v.new.trim() : null;
+}
+
+const cut = (s: string | undefined, n: number) => { const t = (s || '').replace(/\s+/g, ' ').trim(); return t.length > n ? `${t.slice(0, n)}…` : t; };
+const managementOf = (company: string) => read<{ companies: Management[] }>(F.management).companies.find(m => key(m.company) === key(company));
+
+async function filingText(url: string | undefined): Promise<string> {
+    if (!url || !/nseindia|bseindia/.test(url)) return '';
+    try {
+        const res = await fetch(url, { headers: { 'User-Agent': NSE_UA }, signal: AbortSignal.timeout(30000) });
+        return res.ok ? ((await pdfParse(Buffer.from(await res.arrayBuffer()))).text || '').replace(/\s+/g, ' ').slice(0, 15000) : '';
+    } catch { return ''; }
+}
+
+// The PDF reader prints thousands of font warnings, which bury the log.
+const print = console.log;
+console.log = (...x: unknown[]) => { if (!/^Warning: /.test(String(x[0]))) print(...x); };
+
+interface NewsItem { id: string; company: string; date: string; line: string; url?: string; gen?: { companyId: string; quarter: string } }
+
+/** The filings, news, AGMs and special calls not looked at yet, and which of them make something on a card out of date. */
+async function pickNews(companies: { id: string; name: string; sector: string; financials: { revenue: unknown; quarter: { name: string } }[] }[], worked: Record<string, string>): Promise<{ calls: Call[]; left: string[] }> {
+    const from = arg('from') || new Date(Date.now() - 14 * 86400000).toISOString().slice(0, 10), to = arg('to') || '9999';
+    const again = !!arg('from');
+    const byName = new Map(companies.filter(c => !/^(misc|zportfolio)$/i.test(c.sector.trim()) && (!arg('company') || arg('company')!.split(',').map(key).includes(key(c.name)))).map(c => [key(c.name), c]));
+    const fresh = (id: string, company: string, date: string) => byName.has(key(company)) && date >= from && date <= to && (again || !worked[id]);
+    const items: NewsItem[] = [];
+    for (const f of read<{ filings: { company: string; date: string; category: string; headline: string; summary: string; url: string }[] }>('lib/filings/filings.json').filings)
+        if (fresh(`${f.company}|${f.url}|${f.headline.slice(0, 40)}`, f.company, f.date)) items.push({ id: `${f.company}|${f.url}|${f.headline.slice(0, 40)}`, company: f.company, date: f.date, url: f.url, line: `Exchange filing, ${f.date} (${f.category}): ${f.headline}. ${f.summary}` });
+    for (const n of read<{ items: { id: string; company: string; date: string; headline: string; summary: string; source?: string; dot?: boolean; reason?: string }[] }>('lib/news/news.json').items)
+        if (n.dot && n.reason !== 'filing' && fresh(n.id, n.company, n.date)) items.push({ id: n.id, company: n.company, date: n.date, line: `Press, ${n.date}${n.source ? ` (${n.source})` : ''}: ${n.headline} ${n.summary}` });
+    const reads = read<{ reads: Record<string, { change: string }> }>('lib/calls-read/reads.json').reads;
+    const gen = await prisma.transcript.findMany({ where: { quarter: { q: 'GEN' }, rawText: { not: null }, sourceEventDate: { gte: new Date(Date.now() - 45 * 86400000) } }, select: { companyId: true, sourceEventDate: true, quarter: { select: { name: true } }, company: { select: { name: true } } } });
+    for (const g of gen) {
+        const name = g.company.name.trim(), id = `${name}|${g.quarter.name}`, date = g.sourceEventDate!.toISOString().slice(0, 10);
+        const r = reads[`${g.company.name}|${g.quarter.name}`];
+        if (r && byName.has(key(name)) && (again ? date >= from && date <= to : !worked[id])) items.push({ id, company: name, date, line: `${g.quarter.name}, transcript in: ${r.change}`, gen: { companyId: g.companyId, quarter: g.quarter.name } });
+    }
+    if (!items.length) return { calls: [], left: [] };
+
+    const names = [...new Set(items.map(i => key(i.company)))];
+    const picked = new Set<number>();
+    // At most 40 companies to a question, so each is weighed properly.
+    for (let k = 0; k < names.length; k += 40) {
+        const group = names.slice(k, k + 40);
+        const p = `Today is ${today}. An investor keeps a card on each of these Indian companies. New exchange filings, press reports, AGMs and special calls have come in. Pick only the items that need the card or its records changed. ${YEARS}
+
+Pick an item when it:
+- makes a statement on the card wrong or out of date, or settles something the card says to watch;
+- plainly changes the investment case (a large acquisition or sale, a fund-raise with real dilution, a rating cut, a rule or legal outcome that hits a large part of sales, an order that is large against yearly sales and moves the order book the card quotes);
+- starts, delays, cancels or announces a material plant or project;
+- brings in, removes or changes the role of a chairman, MD, CEO, CFO or whole-time director, unless the Executives line below already shows it (a mention on the card is not enough);
+- is an AGM or special call where management gave new guidance, targets or plans.
+Do not pick non-binding MoUs and letters of intent (with a state government, for example), ordinary orders, small share trades and pledges, small tax or penalty orders, rating reaffirmations, routine appointments, ordinary price moves, or anything the card already says. Most items should not be picked.
+
+${group.map(n => {
+    const c = byName.get(n)!, b = businessFor(c.name.trim()), cap = read<{ capacity: Capacity[] }>(F.capacity).capacity.find(x => key(x.company) === n);
+    const pr = read<{ projects: Project[] }>(F.projects).projects.filter(x => key(x.company) === n);
+    const sales = c.financials.filter(f => /^Q\d FY2[67]$/.test(f.quarter.name) && f.revenue).sort((x, y) => dueRank(y.quarter.name) - dueRank(x.quarter.name)).slice(0, 4).reduce((s, f) => s + Number(f.revenue), 0);
+    return `## ${c.name.trim()} (sales over the last four quarters about ₹${Math.round(sales)}cr)
+Card: ${b ? cut([...(b.profile.inShort || []), `Customers: ${JSON.stringify(b.profile.customers ?? '')}`, `Money: ${JSON.stringify(b.profile.money ?? '')}`, ...(b.profile.watch || []).map(w => `Watch: ${w}`)].join(' '), 3200) : 'none'}
+Capacity: ${cap ? cut(`${cap.today || ''} ${cap.capexStatus || ''}`, 500) : 'none'}
+Projects: ${pr.map(x => `${x.name} (${x.status}, start ${x.expectedStart || '?'}, cost ${x.cost || '?'})`).join('; ') || 'none'}
+Executives: ${(managementOf(c.name)?.people || []).map(m => `${m.name}, ${m.role}`).join('; ') || 'none'}${managementOf(c.name)?.changes ? ` (${managementOf(c.name)!.changes})` : ''}
+New items:
+${items.map((it, i) => (key(it.company) === n ? `[${i}] ${it.line}` : '')).filter(Boolean).join('\n')}`;
+}).join('\n\n')}
+
+JSON only: {"pick": [{"i": item number, "why": at most 15 words}]}`;
+        const r = await ask<{ pick?: { i: number; why?: string }[] }>(p);
+        for (const x of r.pick || []) if (items[Number(x.i)]) { picked.add(Number(x.i)); console.log(`   picked: ${items[Number(x.i)].company} | ${cut(items[Number(x.i)].line, 150)} | ${x.why}`); }
+    }
+    const calls: Call[] = [];
+    for (const n of names) {
+        const mine = items.filter((it, i) => picked.has(i) && key(it.company) === n);
+        if (!mine.length) continue;
+        const c = byName.get(n)!, parts: string[] = [];
+        for (const it of mine) {
+            const full = it.gen ? (await prisma.transcript.findFirst({ where: { companyId: it.gen.companyId, quarter: { name: it.gen.quarter }, rawText: { not: null } }, select: { rawText: true } }))?.rawText || '' : await filingText(it.url);
+            parts.push(`### ${it.line}${full ? `\nFULL TEXT\n${full}` : ''}`);
+        }
+        const latest = c.financials.filter(f => QUARTER.test(f.quarter.name) && f.revenue).map(f => f.quarter.name).sort((x, y) => dueRank(y) - dueRank(x))[0];
+        const dates = [...new Set(mine.map(m => m.date))].sort();
+        const label = [...new Set(mine.map(m => (m.gen ? m.gen.quarter : /^Press/.test(m.line) ? 'press' : 'exchange filing')))].join(' and ') + (mine.every(m => m.gen) ? '' : `, ${dates.join(', ')}`);
+        calls.push({ company: c.name.trim(), companyId: c.id, sector: c.sector, quarter: latest || 'Q2 FY27', callDate: dates[dates.length - 1], news: { ids: mine.map(m => m.id), urls: mine.map(m => m.url || '').filter(u => /nseindia|bseindia/.test(u)), text: parts.join('\n\n'), label } });
+    }
+    console.log(`${items.length} new filings, news items and special calls; ${picked.size} picked, for ${calls.length} companies`);
+    return { calls, left: items.filter((_, i) => !picked.has(i)).map(i => i.id) };
 }
 
 async function main() {
@@ -179,7 +290,20 @@ async function main() {
 
     // Each company's newest results call, if its card has not been brought up to it.
     let calls: Call[], textOf: (c: Call) => Promise<string>;
-    if (local) {
+    const news = process.argv.includes('--news');
+    const worked: Record<string, string> = fs.existsSync(abs(F.worked)) ? read(F.worked) : {};
+    // Kept a little longer than the longest look back, so nothing is looked at twice.
+    const saveWorked = (ids: string[]) => {
+        for (const id of ids) worked[id] = today;
+        const old = new Date(Date.now() - 60 * 86400000).toISOString().slice(0, 10);
+        write(F.worked, Object.fromEntries(Object.entries(worked).filter(([, d]) => d >= old).sort()));
+    };
+    if (news) {
+        let got: { calls: Call[]; left: string[] };
+        try { got = await pickNews(companies, worked); } catch (e) { console.log(`Not looked at tonight, left for the next night: ${(e as Error).message}`); await prisma.$disconnect(); return; }
+        calls = got.calls; textOf = async c => c.news!.text;
+        if (got.left.length) saveWorked(got.left);
+    } else if (local) {
         const loc = readLocalTranscripts();
         calls = loc.filter(c => QUARTER.test(c.quarter) && byId.has(c.companyId)).map(c => ({ company: byId.get(c.companyId)!.name.trim(), companyId: c.companyId, sector: byId.get(c.companyId)!.sector, quarter: c.quarter, callDate: c.callDate }));
         const texts = new Map(loc.map(c => [`${c.companyId}|${c.quarter}`, c.text]));
@@ -192,20 +316,21 @@ async function main() {
     const newest = new Map<string, Call>();
     for (const c of calls) if (!newest.has(c.companyId) || dueRank(c.quarter) > dueRank(newest.get(c.companyId)!.quarter)) newest.set(c.companyId, c);
     const todo = [...newest.values()]
-        .filter(c => !/^(misc|zportfolio)$/i.test(c.sector.trim()) && (only ? only.includes(key(c.company)) : dueRank(done[c.company] || '') < dueRank(c.quarter)))
+        .filter(c => !/^(misc|zportfolio)$/i.test(c.sector.trim()) && (only ? only.includes(key(c.company)) : news || dueRank(done[c.company] || '') < dueRank(c.quarter)))
         .filter(c => only || !c.callDate || Date.parse(c.callDate) > Date.now() - 75 * 86400000)
         .sort((a, b) => (a.callDate || '').localeCompare(b.callDate || '')).slice(0, Number(arg('limit') || 60));
-    console.log(`${todo.length} calls to work into cards`);
+    console.log(news ? `${todo.length} companies to update` : `${todo.length} calls to work into cards`);
 
     // Everything below is written company by company, one at a time, so a run cut short keeps what it did.
     let ok = 0, failed = 0, stop = false, third = 0;
     const until = Date.now() + Number(arg('minutes') || 600) * 60000;
-    const tally = { card: 0, capacity: 0, project: 0, new: 0, dropped: 0 };
+    const tally = { card: 0, capacity: 0, project: 0, new: 0, management: 0, dropped: 0 };
 
     const work = async (c: Call) => {
         const text = await textOf(c);
         const src = cardSource(c.company), biz = businessFor(c.company);
-        if (text.length < 3000 || !src || !biz) { console.log(`\n## ${c.company}: ${src ? 'transcript too short' : 'no card yet'}, left`); return; }
+        if (c.news && (!src || !biz)) { console.log(`\n## ${c.company}: no card yet, left`); saveWorked(c.news.ids); return; }
+        if ((!c.news && text.length < 3000) || !src || !biz) { console.log(`\n## ${c.company}: ${src ? 'transcript too short' : 'no card yet'}, left`); return; }
         const mine = <T extends { company: string }>(l: T[]) => l.filter(x => key(x.company) === key(c.company));
         const cap = mine(read<{ capacity: Capacity[] }>(F.capacity).capacity)[0];
         const projects = mine(read<{ projects: Project[] }>(F.projects).projects);
@@ -219,6 +344,8 @@ async function main() {
         const filings = mine(filingsAll).filter(f => f.date >= from).slice(0, 25).map(f => `${f.date}: ${f.headline}. ${f.summary}`).join('\n');
         const everything = `${text}\n${figures}\n${filings}\n${c.quarter} ${today}`;
 
+        const staff = c.news ? managementOf(c.company) : undefined;
+        if (c.news) c.management = staff ? `${staff.people.map(m => `${m.name}, ${m.role}, since ${m.since || '?'}`).join('\n')}${staff.changes ? `\nChanges noted: ${staff.changes}` : ''}` : undefined;
         const a = await ask<Answer>(prompt(c, text, src.texts, cap, projects, stones, figures, filings));
 
         const log: string[] = [], items: Item[] = [];
@@ -254,7 +381,7 @@ async function main() {
             if (!ps) { drop(`capacity ${e.field}`, 'quote not found'); continue; }
             items.push({
                 kind: 'capacity', label: `Capacity record, ${e.field}`, before: cap[e.field] || '', after: e.new, passage: `<<<${ps}>>>`, stray: strayNumbers(e.new, `${cap[e.field]}\n${everything}`, `${e.quote}\n${cap[e.field]}`),
-                apply: t => { capNew = { ...(capNew || cap), [e.field]: t, source: `${c.quarter} call${c.callDate ? ` (${c.callDate})` : ''}; earlier: ${cap.source.replace(/; earlier: .*$/, '')}` }; tally.capacity++; log.push(`   capacity ${e.field}\n      - ${cap[e.field] || '(empty)'}\n      + ${t}`); },
+                apply: t => { capNew = { ...(capNew || cap), [e.field]: t, source: `${sourceName(c)}; earlier: ${cap.source.replace(/; earlier: .*$/, '')}` }; tally.capacity++; log.push(`   capacity ${e.field}\n      - ${cap[e.field] || '(empty)'}\n      + ${t}`); },
             });
         }
         for (const e of a.projects || []) {
@@ -275,7 +402,7 @@ async function main() {
                     if (cost) p.cost = cost;
                     if (adds) p.adds = adds;
                     if (e.revision) p.revisions = [...(p.revisions || []), { on: c.callDate || today, text: t }];
-                    p.source = `${c.quarter} call${c.callDate ? ` (${c.callDate})` : ''}`; p.updatedOn = today;
+                    p.source = sourceName(c); p.updatedOn = today;
                     projChanged = true; tally.project++; log.push(`   project ${p.id}: ${[rest, e.revision && t].filter(Boolean).join('; ')}`);
                 },
             });
@@ -292,8 +419,32 @@ async function main() {
                 apply: () => {
                     let id = `${slug(c.company)}-${slug(e.name).split('-').slice(0, 4).join('-')}`;
                     while (projects.some(p => p.id === id) || newOnes.some(o => o.p.id === id)) id += '-2';
-                    const p: Project = { id, company: projects[0]?.company ?? cap?.company ?? c.company, sector: projects[0]?.sector ?? cap?.sector ?? c.sector, name: e.name, what: e.what, ...(e.cost ? { cost: e.cost } : {}), ...(e.expectedStart ? { expectedStart: e.expectedStart } : {}), ...(e.adds ? { adds: e.adds } : {}), ...(e.capacityAdd ? { capacityAdd: e.capacityAdd } : {}), status: e.status as ProjectStatus, source: `${c.quarter} call${c.callDate ? ` (${c.callDate})` : ''}`, updatedOn: today };
+                    const p: Project = { id, company: projects[0]?.company ?? cap?.company ?? c.company, sector: projects[0]?.sector ?? cap?.sector ?? c.sector, name: e.name, what: e.what, ...(e.cost ? { cost: e.cost } : {}), ...(e.expectedStart ? { expectedStart: e.expectedStart } : {}), ...(e.adds ? { adds: e.adds } : {}), ...(e.capacityAdd ? { capacityAdd: e.capacityAdd } : {}), status: e.status as ProjectStatus, source: sourceName(c), updatedOn: today };
                     newOnes.push({ p, stones: ms }); tally.new++; log.push(`   NEW PROJECT ${line}`);
+                },
+            });
+        }
+
+        let staffNew: Management | undefined;
+        if (staff) for (const e of a.management || []) {
+            const ps = passage(e.quote), what = `management ${e.name}: ${e.note}`;
+            if (!e.name || !e.note || !['join', 'leave', 'role'].includes(e.action)) continue;
+            if (!ps) { drop(what, 'quote not found'); continue; }
+            const same = (n: string) => { const w = (s: string) => s.toLowerCase().replace(/\b(mr|mrs|ms|dr|shri|smt)\b\.?/g, '').match(/[a-z]{3,}/g) as string[] | null || []; const x = w(n), y = w(e.name); return x.length > 0 && x.filter(t => y.includes(t)).length >= Math.min(2, x.length, y.length); };
+            items.push({
+                kind: 'management', label: 'Executive record (keep or drop only; do not reword)', before: staff.people.filter(m => same(m.name)).map(m => `${m.name}, ${m.role}`).join('; ') || 'not on record',
+                after: `${{ join: 'Joins the list', leave: 'Leaves the list', role: 'New role' }[e.action]}: ${e.name}, ${e.role || ''}${e.since ? `, since ${e.since}` : ''}. ${e.note} ${e.bio || ''}`, passage: `<<<${ps}>>>`, stray: strayNumbers(`${e.note} ${e.bio || ''}`, everything, e.quote),
+                apply: () => {
+                    const s: Management = staffNew || { ...staff, people: [...staff.people] };
+                    const at = s.people.findIndex(m => same(m.name)), started = !e.effective || e.effective <= today;
+                    // Someone who has not left or started yet stays as they are; the note tells of it.
+                    if (e.action === 'leave' && at >= 0 && started) s.people.splice(at, 1);
+                    else if (e.action === 'role' && at >= 0 && e.role && started) s.people[at] = { ...s.people[at], role: e.role };
+                    else if (e.action === 'join' && at < 0 && e.role) s.people.push({ name: e.name, role: e.role, since: e.since || '', family: false, bio: e.bio || '' } as Management['people'][number]);
+                    // Newest first; the oldest whole sentences go once it grows long.
+                    s.changes = [e.note.trim(), s.changes].filter(Boolean).join(' ').slice(0, 700).replace(/^([\s\S]{699}[\s\S]*)$/, t => t.slice(0, t.lastIndexOf('. ') + 1)); s.updatedOn = today;
+                    s.sources = [...new Set([...s.sources, ...c.news!.urls])];
+                    staffNew = s; tally.management++; log.push(`   ${what}`);
                 },
             });
         }
@@ -309,10 +460,10 @@ async function main() {
             items.forEach((it, i) => {
                 const v = keep.get(i);
                 if (v === null || v === undefined) {
-                    drop(`${it.label} "${it.after.slice(0, 90)}"`, 'the second reading did not agree');
+                    drop(`${it.label} "${it.after.slice(0, 90)}"`, `the second reading did not agree${why.get(i) ? ` (${why.get(i)})` : ''}`);
                     return;
                 }
-                const final = v && it.kind !== 'new' ? v : it.after;
+                const final = v && it.kind !== 'new' && it.kind !== 'management' ? v : it.after;
                 // The figures are tested again on the final wording, reworded or not.
                 const stray = strayNumbers(final, `${it.before}\n${everything}`, `${it.passage}\n${figures}\n${it.before}`);
                 if (stray.length) return drop(`${it.label} "${final.slice(0, 90)}"`, `figures not in the call: ${stray.join(', ')}`);
@@ -333,9 +484,10 @@ async function main() {
             for (const o of newOnes) o.stones.forEach((m, i) => s.checkpoints.push({ id: `${o.p.id}-m${i + 1}`, company: o.p.company, sector: o.p.sector, text: m.text, due: m.due, createdOn: today, status: 'pending', project: o.p.id, promise: true } as Checkpoint));
             write(F.checkpoints, s);
         }
-        done[c.company] = c.quarter;
-        write(F.done, Object.fromEntries(Object.entries(done).sort()));
-        console.log(`\n## ${c.company} (${c.quarter})${log.length ? '' : ': nothing to change'}\n${log.join('\n')}`);
+        if (staffNew) { const s = read<{ updated: string; companies: Management[] }>(F.management); s.companies = s.companies.map(x => key(x.company) === key(c.company) ? staffNew! : x); s.updated = today; write(F.management, s); }
+        if (c.news) saveWorked(c.news.ids);
+        else { done[c.company] = c.quarter; write(F.done, Object.fromEntries(Object.entries(done).sort())); }
+        console.log(`\n## ${c.company} (${c.news ? c.news.label : c.quarter})${log.length ? '' : ': nothing to change'}\n${log.join('\n')}`);
         ok++;
     };
 
@@ -355,10 +507,11 @@ async function main() {
     for (const e of list) {
         const q = e.subject.match(/^New results call: (Q[1-4] FY\d{2})$/)?.[1];
         if (q && !e.handled && dueRank(done[e.company.trim()] || '') >= dueRank(q)) { e.handled = `${today}: Worked into the card by the night job`; closed++; }
+        if (news && !e.handled && worked[`${e.company.trim()}|${e.subject.replace(/^New /, '')}`]) { e.handled = `${today}: Read by the night job; the card was changed only if something on it was out of date`; closed++; }
     }
     if (closed) write(F.attention, list);
 
-    console.log(`\n${ok} calls worked in, ${failed} failed, ${todo.length - ok - failed} left for the next night or skipped. Edits: ${tally.card} card, ${tally.capacity} capacity, ${tally.project} project, ${tally.new} new projects; ${tally.dropped} dropped. Third readings: ${third}. Opus answers: ${answers}.`);
+    console.log(`\n${ok} ${news ? 'companies' : 'calls'} worked in, ${failed} failed, ${todo.length - ok - failed} left for the next night or skipped. Edits: ${tally.card} card, ${tally.capacity} capacity, ${tally.project} project, ${tally.new} new projects, ${tally.management} executive; ${tally.dropped} dropped. Third readings: ${third}. Opus answers: ${answers}.`);
     await prisma.$disconnect();
 }
 
