@@ -282,3 +282,15 @@ model SiteVisit {
   @@index([createdAt])
   @@index([visitorId])
 }
+
+// Saved digests of the owner's investing newsletters. Private: read only by a signed-in session
+// (app/api/newsletters), closed to Supabase's public API, and left out of scripts/backup-db.ts
+// because that backup is public. `data` has the shape in lib/newsletters.ts.
+model NewsletterDigest {
+  id         String   @id @default(uuid())
+  periodFrom DateTime @db.Date
+  periodTo   DateTime @unique @db.Date
+  data       Json
+  createdAt  DateTime @default(now()) @db.Timestamptz(6)
+  updatedAt  DateTime @default(now()) @db.Timestamptz(6)
+}

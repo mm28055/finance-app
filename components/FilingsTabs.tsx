@@ -4,6 +4,8 @@ import { FilingsFeed } from './FilingsFeed';
 import { ResultsFeed, CallsFeed, type ResultRow, type CallRow } from './ResultsCallsFeeds';
 import { PortfolioFeed, type Holding } from './PortfolioFeed';
 import { EventsCalendar } from './EventsCalendar';
+import { NewslettersFeed } from './NewslettersFeed';
+import { useAdmin } from '@/context/AdminContext';
 
 type Rows = React.ComponentProps<typeof FilingsFeed>['filings'];
 type Tab = 'portfolio' | 'filings' | 'calendar' | 'news' | 'results' | 'calls';
@@ -13,6 +15,9 @@ type Lists = {
     calendar: { updated: string; today: string; events: React.ComponentProps<typeof EventsCalendar>['events'] };
 };
 type Loaded = { [K in Tab]?: Lists[K] };
+// Newsletters is the owner's own tab: shown only when signed in, and it loads its own list, so
+// nothing from it is kept in the shared cache below.
+type Shown = Tab | 'newsletters';
 
 // What has been loaded so far on this visit, kept outside the component so the panel shows it at once
 // when it is opened again or on another company, while a fresh copy loads.
@@ -29,14 +34,16 @@ export function FilingsTabs({ active = true, onLoaded, initialTab = 'filings', i
     /** Open on one company (from its row's marker). */ initialCompany?: string;
     /** Makes company names in Results and Calls find the company on the dashboard. */ onCompany?: (company: string) => void;
 }) {
-    const [tab, setTab] = React.useState<Tab>(initialTab);
+    const { isAdminMode } = useAdmin();
+    const [chosen, setTab] = React.useState<Shown>(initialTab);
+    const tab: Shown = chosen === 'newsletters' && !isAdminMode ? 'filings' : chosen;
     const [data, setData] = React.useState<Loaded>(() => ({ ...cache }));
     const [failed, setFailed] = React.useState<Partial<Record<Tab, boolean>>>({});
     // The tabs asked for since the panel was last opened.
     const asked = React.useRef(new Set<Tab>());
     React.useEffect(() => {
         if (!active) { asked.current.clear(); return; }
-        if (asked.current.has(tab)) return;
+        if (tab === 'newsletters' || asked.current.has(tab)) return;
         asked.current.add(tab);
         setFailed(f => ({ ...f, [tab]: false }));
         fetch(tab === 'calendar' ? '/api/calendar' : `/api/filings?part=${tab}`)
@@ -49,7 +56,7 @@ export function FilingsTabs({ active = true, onLoaded, initialTab = 'filings', i
             .catch(() => { asked.current.delete(tab); setFailed(f => ({ ...f, [tab]: true })); });
     }, [tab, active, onLoaded]);
     // Tabs opened so far stay mounted, so each keeps its own filters when you switch.
-    const [visited, setVisited] = React.useState<Tab[]>([initialTab]);
+    const [visited, setVisited] = React.useState<Shown[]>([initialTab]);
     if (!visited.includes(tab)) setVisited([...visited, tab]);
     const pane = <K extends Tab>(k: K, draw: (d: Lists[K]) => React.ReactNode) => {
         if (!visited.includes(k)) return null;
@@ -73,7 +80,8 @@ export function FilingsTabs({ active = true, onLoaded, initialTab = 'filings', i
         return () => ro.disconnect();
     }, []);
     const tabClass = (active: boolean) => `px-3 max-md:px-[5px] py-2 text-xs max-md:text-[11px] font-semibold border-b-2 whitespace-nowrap shrink-0 ${active ? 'text-[#4A7AAF] border-[#6B9FCC]' : 'text-gray-400 border-transparent hover:text-gray-600'}`;
-    const tabs: [Tab, string][] = [['filings', 'Filings'], ['news', 'Market & Policy'], ['portfolio', 'Portfolio'], ['results', 'Results'], ['calls', 'Calls'], ['calendar', 'Calendar']];
+    const tabs: [Shown, string][] = [['filings', 'Filings'], ['news', 'Market & Policy'], ['portfolio', 'Portfolio'], ['results', 'Results'], ['calls', 'Calls'], ['calendar', 'Calendar'],
+        ...(isAdminMode ? [['newsletters', 'Newsletters'] as [Shown, string]] : [])];
     return (
         // The tab bar sits 16px above the top when stuck (its top padding hidden), hence barH - 16.
         <div style={{ '--filters-top': `${barH - 16 + 8}px` } as React.CSSProperties}>
@@ -99,6 +107,7 @@ export function FilingsTabs({ active = true, onLoaded, initialTab = 'filings', i
             {pane('news', d => <FilingsFeed filings={d.news} kind="news" initialCompany={initialCompany} />)}
             {pane('results', d => <ResultsFeed results={d.results} onCompany={onCompany} />)}
             {pane('calls', d => <CallsFeed calls={d.calls} onCompany={onCompany} />)}
+            {isAdminMode && visited.includes('newsletters') && <div hidden={tab !== 'newsletters'}><NewslettersFeed active={active} /></div>}
         </div>
     );
 }
