@@ -1,47 +1,6 @@
 {
- "updated": "2026-12-23T20:26:07.376Z",
+ "updated": "2026-12-24T20:28:37.385Z",
  "events": [
-  {
-   "company": "Anawil Wire",
-   "sector": "Electrical Equipment",
-   "kind": "call",
-   "date": "2026-11-09",
-   "time": "12:00 pm",
-   "url": "https://nsearchives.nseindia.com/corporate/ANAWIL_04112026185410_NSE_INTIMATION.pdf"
-  },
-  {
-   "company": "Data Patterns (India)",
-   "sector": "Defence",
-   "kind": "call",
-   "date": "2026-11-09",
-   "time": "11:00 am",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/Datapatterns_03112026183300_IntimationofAnalystsmeet09Nov2026.pdf"
-  },
-  {
-   "company": "Olectra Greentech",
-   "sector": "Vehicles",
-   "kind": "results",
-   "date": "2026-11-09",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2007_WebXMLFile_20261104_154834678.xml"
-  },
-  {
-   "company": "Park Medi World",
-   "sector": "Hospitals",
-   "kind": "results",
-   "date": "2026-11-09",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_25783_WebXMLFile_20261104_111135534.xml"
-  },
-  {
-   "company": "Whirlpool India",
-   "sector": "Consumer Durables",
-   "kind": "results",
-   "date": "2026-11-09",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_3038_WebXMLFile_20261104_165318656.xml"
-  },
   {
    "company": "Avanti Feeds",
    "sector": "Food Products",
@@ -2472,6 +2431,14 @@
    "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_21749_WebXMLFile_20261222_104836362.xml"
   },
   {
+   "company": "CEAT",
+   "sector": "Tyres",
+   "kind": "results",
+   "date": "2027-01-14",
+   "quarter": "Q3 FY27",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2711_WebXMLFile_20261224_162409566.xml"
+  },
+  {
    "company": "HDFC Bank",
    "sector": "Finance",
    "kind": "results",
@@ -2526,6 +2493,31 @@
    "date": "2027-01-28",
    "quarter": "Q3 FY27",
    "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_1328_WebXMLFile_20261223_170906819.xml"
+  },
+  {
+   "company": "Dr Lal PathLabs",
+   "sector": "Healthcare Diagnostic",
+   "kind": "results",
+   "date": "2027-02-02",
+   "quarter": "Q3 FY27",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_13310_WebXMLFile_20261224_163331818.xml"
+  },
+  {
+   "company": "Fractal Analytics",
+   "sector": "Software",
+   "kind": "results",
+   "date": "2027-02-03",
+   "quarter": "Q3 FY27",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_26732_WebXMLFile_20261224_132243537.xml"
+  },
+  {
+   "company": "Fractal Analytics",
+   "sector": "Software",
+   "kind": "call",
+   "date": "2027-02-04",
+   "time": "8:00 am",
+   "quarter": "Q3 FY27",
+   "url": "https://nsearchives.nseindia.in/corporate/FRACTAL_24122026133446_BM_Intimation_Earnings_call.pdf"
   }
  ]
 }
