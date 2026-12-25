@@ -673,10 +673,6 @@ export function MetricsGrid({ series, verdicts, labels }: {
                         </>
                     )}
                 </div>
-                <div className="flex items-center gap-1.5">
-                    <span className="w-3.5 h-2.5 rounded-[2px] border border-gray-200" style={{ backgroundImage: GAP_BG }} />
-                    <span>Not stated — left blank, not estimated</span>
-                </div>
                 {Object.keys(s.updateNotes || {}).length > 0 && (
                     <div className="flex items-center gap-1.5">
                         <span className="w-[7px] h-[7px] rounded-full" style={{ background: UPDATE_DOT }} />
