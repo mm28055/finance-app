@@ -26,7 +26,7 @@ export interface LiveFigures {
     b: string[]; borrow: N[]; cash: N[]; inv: N[]; block: N[]; equity: N[]; assets: N[];
 }
 
-export interface LiveStore { updated: string; companies: Record<string, LiveFigures> }
+export interface LiveStore { updated: string; /** What went wrong in the last run, shown by the dashboard chip; absent when it was clean. */ problem?: string; companies: Record<string, LiveFigures> }
 
 /** One company's order book from its latest results call (scripts/sync-order-books.ts), keyed by its name in the note. */
 export interface OrderBook {

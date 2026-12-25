@@ -11,6 +11,9 @@
  *   - otherwise once a week,
  * at most --limit companies a night (default 250), results first, then the longest unread.
  *
+ * A blank never replaces a saved figure (lib/sector-overviews/keep-figures.ts). If Screener keeps
+ * refusing, or the same row goes missing across companies, the run fails and the dashboard chip says so.
+ *
  *   npx tsx scripts/sync-sector-charts.ts                 (due companies)
  *   npx tsx scripts/sync-sector-charts.ts --all           (every company, ~2 hours)
  *   npx tsx scripts/sync-sector-charts.ts "Data Patterns" (named companies only)
@@ -21,6 +24,7 @@ import path from 'path';
 import { prisma } from '../lib/prisma';
 import { allSectorOverviews } from '../lib/sector-overviews';
 import { noteCompanies, type LiveFigures, type LiveStore } from '../lib/sector-overviews/live-metrics';
+import { keepFigures, missingRows } from '../lib/sector-overviews/keep-figures';
 import { resolveScreenerUrl } from '../lib/sync-service';
 import { screenerTable, screenerCompanyId, onlyStandalone } from '../lib/screener-page';
 
@@ -109,7 +113,7 @@ function figures(html: string, url: string, view: LiveFigures['view'], cash: Rec
         const d = (s: string) => Date.parse(`1 ${s}`);
         return Math.round((d(q.cols.at(-1)!) - d(q.cols.at(-2)!)) / (30 * DAY)) >= 5;
     })();
-    const equity = bs.row('Equity Capital').map((v, i) => { const r = bs.row('Reserves')[i]; return v === null && r === null ? null : (v ?? 0) + (r ?? 0); });
+    const equity = bs.row('Equity Capital').map((v, i) => { const r = bs.row('Reserves')[i]; return v === null || r === null ? null : v + r; });
     const has = (vals: (number | null)[]) => vals.some(v => v !== null);
     const gnpa = q.row('Gross NPA'), nnpa = q.row('Net NPA');
     return {
@@ -236,11 +240,13 @@ async function main() {
     const failed: string[] = [], unmatched: string[] = [];
     // A run of failures means Screener has started refusing us: pause once, then stop and leave the
     // rest for the next night (unread companies are first in line then).
-    let streak = 0, paused = false;
+    let streak = 0, paused = false, stopped = false;
+    const had = new Map<string, number>(), lost = new Map<string, number>();
+    const count = (m: Map<string, number>, rows: string[]) => rows.forEach(r => m.set(r, (m.get(r) || 0) + 1));
     for (const job of todo) {
         streak = failed.length - failedBefore;
         if (streak >= 10 && !paused) { console.log('  10 failures in a row: pausing 5 minutes'); paused = true; await new Promise(r => setTimeout(r, 300000)); }
-        if (streak >= 20) { console.log('  Screener keeps refusing: stopping here.'); break; }
+        if (streak >= 20) { console.log('  Screener keeps refusing: stopping here.'); stopped = true; break; }
         const co = byName.get(job.key);
         if (!co) { unmatched.push(job.name); continue; }
         try {
@@ -255,11 +261,15 @@ async function main() {
             const investing = id ? await schedule(id, 'Cash from Investing Activity', 'cash-flow', cons) : {};
             const f = figures(chosen.html, chosen.url, chosen.view, other['Cash Equivalents'] || {}, investing['Fixed assets purchased'] || {});
             if (!f.y.length && !f.q.length) { failed.push(`${job.name} (no figures on the page)`); continue; }
+            const kept = keepFigures(old, f);
+            count(had, kept.had);
+            count(lost, kept.lost);
+            if (!kept.figures) { failed.push(`${job.name} (a table is missing from the page)`); continue; }
             // The results whose quarter is now on the page: its latest quarter ended within ~100 days before the results date.
             const res = lastResults.get(job.key);
             const latestQ = Date.parse(`1 ${f.q.at(-1) || ''}`);
             const got = res && Number.isFinite(latestQ) && Date.parse(res) - latestQ < 100 * DAY ? res : old?.got;
-            store.companies[job.key] = { ...f, at: t, ...(got ? { got } : {}) };
+            store.companies[job.key] = { ...kept.figures, at: t, ...(got ? { got } : {}) };
             done++;
             failedBefore = failed.length;
             if (done % 20 === 0) { save(); console.log(`  ${done}/${todo.length}`); }
@@ -267,11 +277,23 @@ async function main() {
             failed.push(`${job.name} (${(e as Error).message})`);
         }
     }
+    const gone = missingRows(had, lost);
+    if (failed.length - failedBefore >= 20) stopped = true;
+    const problem = stopped ? `stopped early: Screener pages could not be read (${done} read, ${failed.length} failed)`
+        : gone.length ? `could not find these rows on Screener: ${gone.join(', ')}`
+        : failed.length > 40 || (!done && failed.length >= 5) ? `could not read ${failed.length} of ${todo.length} companies`
+        : '';
+    // Shown by the dashboard chip until a scheduled run that read enough pages to judge comes back clean.
+    if (!NAMES.length) {
+        if (problem) store.problem = problem;
+        else if (done >= 5) delete store.problem;
+    }
     save();
     flagUngrouped();
     console.log(`Read ${done}. Not in the company list: ${unmatched.length}${unmatched.length ? ` — ${unmatched.join(', ')}` : ''}.`);
     console.log(`Failed: ${failed.length}${failed.length ? ` — ${failed.join('; ')}` : ''}.`);
-    if (failed.length > 40) process.exitCode = 1;
+    if (lost.size) console.log(`Rows missing from a page, saved figures kept: ${[...lost].map(([r, n]) => `${r} (${n} of ${had.get(r)})`).join(', ')}.`);
+    if (problem) { console.error(`BROKEN: the run ${problem}.`); process.exitCode = 1; }
 }
 
 main().catch(e => { console.error(e); process.exitCode = 1; }).finally(() => prisma.$disconnect());

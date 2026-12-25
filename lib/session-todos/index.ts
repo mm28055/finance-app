@@ -10,6 +10,7 @@ import filingsStore from '../filings/filings.json';
 import newsStore from '../news/news.json';
 import nights from '../claude-nights.json';
 import themesRead from '../themes/read.json';
+import chartFigures from '../sector-overviews/live-metrics.json';
 
 export interface SessionTodo { id: string; text: string; addedOn?: string; notBefore?: string }
 
@@ -49,6 +50,13 @@ async function jobHealth(): Promise<SessionTodo[]> {
     // Market news and "why it moved" run inside the filings job (first run 1 Oct 2026).
     const newsRan = Date.parse((newsStore as { updated?: string }).updated || '') || 0;
     if (dueFilings && dueFilings >= Date.parse('2026-10-01T14:30:00Z') && newsRan < dueFilings) out.push({ id: 'health-news', text: `⚠ The evening news check has not saved since ${newsRan ? fmt(newsRan) : 'ever'}: price moves and market or policy news are not coming in. Check the "Market news" step of "Daily Filings Digest" on GitHub Actions.` });
+
+    // The sector charts' figures: read from Screener after the 7am job, every day.
+    const charts = chartFigures as unknown as { updated?: string; problem?: string };
+    const chartsRan = Date.parse(charts.updated || '') || 0;
+    const dueCharts = lastDue([0, 1, 2, 3, 4, 5, 6], 7, 15);
+    if (charts.problem) out.push({ id: 'health-charts', text: `⚠ The sector charts job ${charts.problem}. The charts keep their last good figures. Check "Sector Charts" on GitHub Actions.` });
+    else if (dueCharts && chartsRan < dueCharts) out.push({ id: 'health-charts', text: `⚠ The sector charts job has not saved since ${chartsRan ? fmt(chartsRan) : 'ever'}: the charts are not picking up new results. Check "Sector Charts" on GitHub Actions.` });
 
     // The review runs early on Sunday (GitHub Actions, first run 27 Dec 2026) and always leaves an entry in the record.
     const dueReview = lastDue([0], 2, 15);
