@@ -119,7 +119,7 @@ function figures(html: string, url: string, view: LiveFigures['view'], cash: Rec
     return {
         url, view,
         ...(sixMonths ? { half: true } : {}),
-        q: q.cols, qSales: q.row('Sales', 'Revenue'), qOp: q.row('Operating Profit', 'Financing Profit'),
+        q: q.cols, qSales: q.row('Sales', 'Revenue'), qOp: q.row('Operating Profit', 'Financing Profit'), qNp: q.row('Net Profit'),
         ...(has(gnpa) ? { qGnpa: gnpa } : {}), ...(has(nnpa) ? { qNnpa: nnpa } : {}),
         y: pl.cols, sales: pl.row('Sales', 'Revenue'), op: pl.row('Operating Profit', 'Financing Profit'), np: pl.row('Net Profit'), interest: pl.row('Interest'),
         ocf: align(cf, 'Cash from Operating'), fcf: align(cf, 'Free Cash Flow'),

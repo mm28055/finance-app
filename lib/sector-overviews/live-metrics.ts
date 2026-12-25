@@ -19,7 +19,7 @@ export interface LiveFigures {
     got?: string;
     /** Half-yearly reporter (SME): the quarter columns are half-years. */
     half?: boolean;
-    q: string[]; qSales: N[]; qOp: N[]; qGnpa?: N[]; qNnpa?: N[];
+    q: string[]; qSales: N[]; qOp: N[]; qNp?: N[]; qGnpa?: N[]; qNnpa?: N[];
     y: string[]; sales: N[]; op: N[]; np: N[]; interest: N[]; ocf: N[];
     /** Screener's free cash flow; `capex` (fixed assets purchased) is preferred where read. */
     fcf: N[]; capex?: N[]; roce: N[]; roe: N[]; ccc: N[];
@@ -195,7 +195,7 @@ function build(f: LiveFigures, company: string): Built {
         return m;
     };
     const quarters = new Map([
-        ['sales', qs(f.qSales)], ['op', qs(f.qOp)], ['gnpa', qs(f.qGnpa)], ['nnpa', qs(f.qNnpa)],
+        ['sales', qs(f.qSales)], ['op', qs(f.qOp)], ['np', qs(f.qNp)], ['gnpa', qs(f.qGnpa)], ['nnpa', qs(f.qNnpa)],
     ]);
     const cashLike = INVESTMENTS_AS_CASH.has(keyOf(company));
     const borrow = bs(f.borrow), cash = bs(f.cash), inv = bs(f.inv);
@@ -260,6 +260,7 @@ const QUARTERLY: Record<string, Calc> = {
     opm: (b, p) => { const s = qv(b, 'sales', p), o = qv(b, 'op', p); return s === undefined || o === undefined || s <= 0 ? null : round((o / s) * 100); },
     growth: (b, p) => { const now = qv(b, 'sales', p), then = qv(b, 'sales', prevQuarter(p, 4)); return now === undefined || then === undefined || then <= 0 ? null : round((now / then - 1) * 100); },
     opGrowth: (b, p) => { const now = qv(b, 'op', p), then = qv(b, 'op', prevQuarter(p, 4)); return now === undefined || then === undefined || then <= 0 ? null : round((now / then - 1) * 100); },
+    npm: (b, p) => ratio(qv(b, 'np', p), qv(b, 'sales', p), 100, 1),
     gnpa: (b, p) => { const v = qv(b, 'gnpa', p); return v === undefined ? null : round(v, 2); },
     nnpa: (b, p) => { const v = qv(b, 'nnpa', p); return v === undefined ? null : round(v, 2); },
 };
@@ -286,6 +287,7 @@ YEARLY.turn = YEARLY.turnover;
 
 /** Full-year versions of the quarterly measures, for the grid's Quarterly / Yearly switch. */
 const YEARLY_ALT: Record<string, Calc> = {
+    npm: YEARLY.npm,
     opm: (b, p) => { const s = yv(b, 'sales', p), o = yv(b, 'op', p); return s === undefined || o === undefined || s <= 0 ? null : round((o / s) * 100); },
     growth: (b, p) => { const now = yv(b, 'sales', p), then = yv(b, 'sales', prevY(p)); return now === undefined || then === undefined || then <= 0 ? null : round((now / then - 1) * 100); },
     opGrowth: (b, p) => { const now = yv(b, 'op', p), then = yv(b, 'op', prevY(p)); return now === undefined || then === undefined || then <= 0 ? null : round((now / then - 1) * 100); },
@@ -297,7 +299,7 @@ const YEARLY_ALT: Record<string, Calc> = {
  */
 const EXTRAS: MetricSeries[] = [
     { key: 'opGrowth', label: 'Operating profit growth, year on year', unit: '%', periods: ['Q1'], scale: 'diverging', source: '', values: {} },
-    { key: 'npm', label: 'Net profit margin by year', unit: '%', periods: ['FY'], scale: 'sequential', source: '', values: {} },
+    { key: 'npm', label: 'Net profit margin by quarter', unit: '%', periods: ['Q1'], scale: 'sequential', source: '', values: {} },
     { key: 'roe', label: 'Return on equity by year', unit: '%', periods: ['FY'], scale: 'sequential', source: '', values: {} },
     { key: 'turnover', label: 'Sales per ₹1 of fixed assets', unit: 'x', periods: ['FY'], scale: 'sequential', source: '', values: {} },
 ];

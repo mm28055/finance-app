@@ -11,7 +11,7 @@ const INFO: Record<string, ChartInfo> = {
     growth: { group: 'Growth', short: 'Revenue', how: 'Sales this quarter ÷ sales in the same quarter a year earlier, minus 1.', howYearly: 'Sales this year ÷ sales the year before, minus 1.' },
     opGrowth: { group: 'Growth', short: 'Op. profit', how: 'Operating profit this quarter ÷ operating profit in the same quarter a year earlier, minus 1. Blank if the earlier quarter was a loss.', howYearly: 'Operating profit this year ÷ operating profit the year before, minus 1. Blank if the earlier year was a loss.' },
     opm: { group: 'Margins', short: 'Operating', how: 'Operating profit ÷ sales. Operating profit is before depreciation, interest, tax and other income.' },
-    npm: { group: 'Margins', short: 'Net', how: 'Net profit ÷ sales, for the full year.' },
+    npm: { group: 'Margins', short: 'Net', how: 'Net profit ÷ sales, for the quarter. One-off gains, write-offs and tax changes can move it.', howYearly: 'Net profit ÷ sales, for the full year.' },
     margin: { group: 'Margins', short: 'Lending', how: 'Income minus interest paid, ÷ average total assets for the year.' },
     roce: { group: 'Returns', short: 'Capital', how: 'Profit before interest and tax ÷ capital employed (net worth plus borrowings). Screener’s own yearly figure.' },
     roe: { group: 'Returns', short: 'Equity', how: 'Net profit ÷ average net worth (start and end of the year).' },
