@@ -123,6 +123,11 @@ jobs:
         continue-on-error: true
         run: npm install -g @anthropic-ai/claude-code
 
+      # A step cut off by its time limit leaves changed files behind, and a pull is refused while there are any: every later
+      # step then failed to save, and the cards step threw its night's work away (25 Dec 2026). Now they are set aside and put back.
+      - name: Let later steps save after one is cut short
+        run: git config --global rebase.autoStash true
+
       - name: Read and summarise the last two days of filings
         if: ${{ !inputs.resume_at }}
         run: >-
@@ -264,9 +269,9 @@ jobs:
       - name: Judge expectations from the new calls
         if: ${{ !cancelled() }}
         continue-on-error: true
-        timeout-minutes: 45
+        timeout-minutes: 65
         run: |
-          npx tsx scripts/judge-checkpoints.ts --parallel=6
+          npx tsx scripts/judge-checkpoints.ts --parallel=6 --minutes=50
           if git diff --quiet lib/checkpoints lib/corporate-actions lib/results lib/sector-overviews/order-books.json lib/sector-overviews/chart-hovers-live.json; then
             echo "No expectations changed."
             exit 0

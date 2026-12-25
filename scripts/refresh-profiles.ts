@@ -58,7 +58,7 @@ async function main() {
                     short = b.prompt;
                     return geminiProfile.generateContent(b.prompt);
                 } };
-                const writer = claudeFirst(gemini, { model: SONNET, hold: true, timeoutMs: 420000 });
+                const writer = claudeFirst(gemini, { model: SONNET, hold: true, waitWeek: true, timeoutMs: 420000 });
                 const ask = async (p: string) => { short = ''; return String((await writer.generateContent(p)).response.text()).trim(); };
                 const note = revise ? claudeProfileNote(d.old, built.newOpening) : '';
                 let text = await ask(built.prompt + note), by = '', problem = wrong(text, short || built.prompt);

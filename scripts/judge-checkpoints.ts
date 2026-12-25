@@ -157,7 +157,7 @@ const gemini = (model: typeof geminiLight) => ({
     generateContent: (p: string) => model.generateContent({ contents: [{ role: 'user', parts: [{ text: p }] }], generationConfig: { temperature: 0.1, responseMimeType: 'application/json' } }),
 });
 /** Opus on the owner's Claude plan, with Gemini as backup. */
-const reader = claudeFirst(gemini(geminiLight), { hold: true }), checker = claudeFirst(gemini(geminiDeep), { hold: true });
+const reader = claudeFirst(gemini(geminiLight), { hold: true, timeoutMs: 420000 }), checker = claudeFirst(gemini(geminiDeep), { hold: true, timeoutMs: 420000 });
 
 async function ask<T = Answer>(p: string, model = reader): Promise<T> {
     let last: unknown;
@@ -473,6 +473,8 @@ async function main() {
         }
         done[c.company] = c.quarter;
     };
+    // A run that is out of time stops by itself, so that what it did is still saved to the site.
+    const until = Date.now() + Number(arg('minutes') || 600) * 60000;
     const queue = [...todo];
     const save = () => {
         if (!todo.length) return;
@@ -494,7 +496,7 @@ async function main() {
         if (arg('log')) fs.writeFileSync(arg('log')!, logs.join('\n'));
     };
     await Promise.all(Array.from({ length: Number(arg('parallel') || 4) }, async () => {
-        for (let c = queue.shift(); c; c = queue.shift()) {
+        for (let c = queue.shift(); c && Date.now() < until; c = queue.shift()) {
             try { await work(c); } catch (e) { failed++; console.log(`   ${c.company}: failed (${(e as Error).message?.slice(0, 200)})`); }
             if (++n % 10 === 0) { save(); console.log(`   ${n}/${todo.length}`); }
         }

@@ -94,7 +94,7 @@ jobs:
         continue-on-error: true
         timeout-minutes: 45
         run: |
-          npx tsx scripts/judge-checkpoints.ts --parallel=8
+          npx tsx scripts/judge-checkpoints.ts --parallel=8 --minutes=35
           if git diff --quiet lib/checkpoints lib/corporate-actions lib/results lib/sector-overviews/order-books.json lib/sector-overviews/chart-hovers-live.json; then
             echo "No expectations changed."
             exit 0

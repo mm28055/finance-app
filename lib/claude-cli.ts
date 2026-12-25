@@ -53,6 +53,8 @@ export function readFailure(message: string, info?: LimitInfo): Error {
 }
 
 let weekNow: [number, number] | undefined, weekAsked: Promise<unknown> | undefined, pauseNoted = false;
+/** Claude has said that the weekly limit is used up. */
+let weekOut = '';
 /** The newest reading of the weekly limit, from this step or an earlier one tonight; none once that week has reset. */
 function weekReading(): [number, number] | undefined {
     if (!weekNow && process.env.CLAUDE_LOG && fs.existsSync(process.env.CLAUDE_LOG)) {
@@ -71,8 +73,8 @@ export async function weekPause(): Promise<string> {
     if (!cap || !claudeAvailable()) return '';
     if (!weekReading()) await (weekAsked ??= askClaude('Reply with the word ok.', SONNET, 60000).catch(() => ''));
     const now = weekReading();
-    if (!now || now[0] * 100 < cap) return '';
-    const why = `${Math.round(now[0] * 100)}% of the weekly limit used, paused from ${cap}% until ${new Date(now[1] * 1000 + 5.5 * 3600000).toISOString().slice(0, 16).replace('T', ' ')} IST`;
+    if (!weekOut && (!now || now[0] * 100 < cap)) return '';
+    const why = weekOut || !now ? `weekly limit used up: ${weekOut}` : `${Math.round(now[0] * 100)}% of the weekly limit used, paused from ${cap}% until ${new Date(now[1] * 1000 + 5.5 * 3600000).toISOString().slice(0, 16).replace('T', ' ')} IST`;
     if (!pauseNoted) { pauseNoted = true; record('paused', why); console.log(`   Paused: ${why}`); }
     return why;
 }
@@ -85,7 +87,11 @@ export async function askClaude(prompt: string, model = OPUS, timeoutMs = 180000
         if (!text.trim()) throw new Error('empty answer');
         record('claude', undefined, undefined, use);
         return text;
-    } catch (e: any) { record('failed', e.message, e instanceof ClaudeLimit ? e.resets : undefined, use); throw e; }
+    } catch (e: any) {
+        if (e instanceof ClaudeLimit && !e.resets) weekOut = e.message;
+        record('failed', e.message, e instanceof ClaudeLimit ? e.resets : undefined, use);
+        throw e;
+    }
 }
 
 function runClaude(prompt: string, model: string, timeoutMs: number, search: boolean, use: Use): Promise<string> {
@@ -144,8 +150,9 @@ let on = claudeAvailable(), failsInRow = 0, lastWhy = 'no Claude token', held = 
  * Claude fails on. After two failures in a row (usually the plan's limit) the rest of the run goes to Gemini.
  * With `hold`, where CLAUDE_HOLD=1 (the 8pm job), a 5-hour limit stops the questions instead (HeldForLater): the
  * catch-up run asks Claude again, and there Gemini does stand in.
+ * With `waitWeek` (Profiles) a used-up weekly limit does not go to Gemini either: the work waits for the reset.
  */
-export function claudeFirst(fallback: TextModel, opts: { model?: string; search?: boolean; hold?: boolean; timeoutMs?: number } = {}): TextModel {
+export function claudeFirst(fallback: TextModel, opts: { model?: string; search?: boolean; hold?: boolean; waitWeek?: boolean; timeoutMs?: number } = {}): TextModel {
     return {
         async generateContent(prompt: string) {
             const wait = () => { record('held', held); return new HeldForLater(`left for the catch-up run: ${held}`); };
@@ -157,6 +164,7 @@ export function claudeFirst(fallback: TextModel, opts: { model?: string; search?
                     return { response: { text: () => text }, by: 'claude' as const };
                 } catch (e: any) {
                     lastWhy = e.message;
+                    if (opts.waitWeek && e instanceof ClaudeLimit && !e.resets) throw new HeldForLater(`left until the weekly limit resets: ${e.message}`);
                     if (opts.hold && process.env.CLAUDE_HOLD === '1' && e instanceof ClaudeLimit && e.resets) { held = e.message; throw wait(); }
                     console.warn(`  Claude failed (${e.message}) — Gemini takes this one`);
                     if (++failsInRow >= 2 && on) { on = false; console.warn('  Claude failed twice in a row — Gemini for the rest of the run'); }
