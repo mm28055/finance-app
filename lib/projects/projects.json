@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "projects": [
   {
    "id": "azad-engineering-dedicated-plants-ramp",
@@ -17867,6 +17867,20 @@
    "status": "planned",
    "source": "exchange filing, 2026-12-23",
    "updatedOn": "2026-12-25"
+  },
+  {
+   "id": "wework-india-hyderabad-managed-office-for",
+   "company": "WeWork India",
+   "sector": "Commercial Services",
+   "name": "Hyderabad managed office for Amgen (Phoenix Equinox)",
+   "what": "About 3.14 lakh sq ft across five floors in two towers, leased in Hyderabad and to be fitted out and run for Amgen under a 31-month agreement worth ₹464.2cr, excluding taxes.",
+   "cost": "About ₹144cr, funded from the company's own cash and/or debt",
+   "expectedStart": "Handovers in three phases, 15 February to 1 July 2027",
+   "adds": "About 4,256 desks; ₹464.2cr of contract value over 31 months",
+   "capacityAdd": "About 4,256 desks (3.14 lakh sq ft) in Hyderabad",
+   "status": "planned",
+   "source": "exchange filing, 2026-12-25",
+   "updatedOn": "2026-12-26"
   }
  ]
 }

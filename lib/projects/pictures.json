@@ -1712,20 +1712,18 @@
   },
   {
    "company": "Aequs",
-   "fingerprint": "3f0bff0797234d7b",
-   "checkedOn": "2026-10-23",
    "lines": {
-    "heading": "How full the consumer plants are (Q1 FY27)",
+    "heading": "How full the consumer plants are (Q2 FY27)",
     "items": [
      {
       "name": "Consumer",
       "size": "Hubballi (electronics casings, toys, cookware)",
-      "usedPct": 22,
+      "usedPct": 17,
       "marker": {
        "pct": 45,
        "label": "target 40–50% by Q4 FY27 (dashed at the 45% midpoint)"
       },
-      "note": "Q4 FY26 call had said 23% then, aiming for 40–50% by year-end. Sales rose 16% in the quarter at the same use"
+      "note": "Fell from about 22% in Q1 FY27; on the Q2 FY27 call (1 Nov 2026) management still targeted 40–50%. Q4 FY26 call had said 23%. Sales rose 16% in Q1 FY27 at about the same use as then"
      }
     ]
    },
@@ -1734,7 +1732,7 @@
     "items": [
      {
       "name": "Consumer capacity, Hubballi",
-      "sub": "₹830cr of consumer plant already in place; new capacity for new programmes, some of it only if use rises",
+      "sub": "₹830cr of consumer plant already in place; new capacity for new programmes, some of it only if use rises. EBITDA break-even by Q4 FY27 withdrawn on 1 Nov 2026, no new date",
       "right": "about ₹500cr in FY27",
       "status": "ramping",
       "projectId": "aequs-hubballi-consumer"
@@ -1761,6 +1759,11 @@
      "when": "Jul 2026",
      "tone": "done",
      "text": "15-year Safran contract for complete A320 wheels at Belagavi, plus two new aerostructure customers; aerospace capex may be brought forward and consumer capex trimmed, keeping ₹660cr"
+    },
+    {
+     "when": "Nov 2026",
+     "tone": "done",
+     "text": "Q2 FY27 call (1 Nov 2026): consumer use down to 17%, the 40–50% target kept; Q4 FY27 break-even date withdrawn, with no new date"
     },
     {
      "when": "Q4 FY27",
@@ -1792,10 +1795,12 @@
     "Aerospace runs at about 70% (an analyst's figure on the Q1 FY27 call, not disputed but not given by management); management said it can run up to 75% comfortably, beyond that more capex is needed, and it is adding about a machine a week",
     "Capex funded by debt and internal cash; a $150m raise was flagged for the five-year plan, none planned this year. Promoter trust to put in up to ₹650cr through warrants (board approval 25 Sep 2026)"
    ],
-   "source": "Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026), Safran agreements 12 Oct 2026 and warrant approval 25 Sep 2026 (NSE), and sector note",
+   "source": "Q2 FY27 call (1 Nov 2026), Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026), Safran agreements 12 Oct 2026 and warrant approval 25 Sep 2026 (NSE), and sector note",
    "recheck": {
     "changes": []
-   }
+   },
+   "fingerprint": "2516e61765f6ed3b",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "Aeroflex Industries",
@@ -1993,66 +1998,40 @@
   },
   {
    "company": "Aether Industries",
-   "fingerprint": "1aec00efa0861f53",
-   "checkedOn": "2026-10-23",
    "lines": {
     "heading": "How full each site is (Q1 FY27)",
     "items": [
      {
       "name": "Site 2",
       "size": "capacity not given",
-      "usedPct": 74,
-      "note": "75% in Q4 FY26"
+      "usedPct": 74
      },
      {
       "name": "Site 3",
       "size": "capacity not given",
-      "usedPct": 69,
-      "note": "70% in Q4 FY26"
+      "usedPct": 69
      },
      {
       "name": "Site 4 (dedicated to Baker Hughes)",
       "size": "capacity not given",
       "usedPct": 59,
-      "note": "55% in Q4 FY26; still scaling on the long-term contract"
+      "note": "still scaling on the long-term contract"
      }
     ]
    },
-   "adds": [
-    {
-     "heading": "What Site 5 (Magnum), Panoli adds: production blocks, in phases to 2030",
-     "projectId": "aether-industries-panoli",
-     "bars": [
-      {
-       "name": "Production blocks at Site 5",
-       "sub": "to 16 blocks by 2030",
-       "base": 4,
-       "add": 12,
-       "baseLabel": "built 4 (May 2026)",
-       "addLabel": "+12 blocks",
-       "right": "+300%"
-      }
-     ],
-     "notes": [
-      "At full use, an asset turn of 1.5–1.75 on ₹2,200–2,300cr, about ₹3,300–4,000cr of revenue a year (our arithmetic on management's figures)",
-      "Phase 1 running; 3 new products (pharma, agrochemical, material science) began commercial sales, revenue from Q2 FY27. A 45 t a month semiconductor-chemicals line (3 streams of 15 t) is due from end-September",
-      "Q4 FY26 call: 2 of the 4 built blocks ready to run, groundwork started on 4 more; a 15-acre Site 5 Plus plot bought for 4 more blocks, 20 in all"
-     ]
-    }
-   ],
    "money": {
-    "heading": "FY27 capex ₹300–350cr (₹94cr in Q1 FY27), mainly Site 5 and the new R&D site; ₹383.8cr spent in FY26",
+    "heading": "FY27 capex ₹300–350cr (₹94cr in Q1 FY27), for Panoli and the new R&D site",
     "items": [
      {
       "name": "Site 5 (Magnum), Panoli",
-      "sub": "16 blocks in phases",
-      "right": "₹2,200–2,300cr by 2030",
+      "sub": "mega-site with 16 production blocks built in phases; Phase 1 running, started selling in Q2 FY27",
+      "right": "₹2,200–2,300cr in phases to 2030",
       "status": "ramping",
       "projectId": "aether-industries-panoli"
      },
      {
       "name": "New R&D site",
-      "sub": "about 15 new labs (5 of them engineering labs), close to 160 fume hoods in all; about twice today's research strength, for contract research",
+      "sub": "new R&D building with about 15 new labs (5 engineering labs) and 140–160 fume hoods in all; about twice today's research strength, for contract research",
       "right": "cost not given",
       "status": "building",
       "projectId": "aether-industries-rd-site"
@@ -2070,17 +2049,18 @@
     {
      "when": "Feb 2026",
      "tone": "done",
-     "text": "Site 3++ (Milliken block) commissioned; deliveries to Milliken from April–May, ramping faster than planned"
-    },
-    {
-     "when": "Q1 FY27",
-     "tone": "done",
-     "text": "Site 5 Phase 1 operational and selling; interim R&D expansion done (2 labs, 18 fume hoods, a 400 MHz NMR)"
+     "text": "Site 3++ (Milliken block) commissioned; ramping faster than planned"
     },
     {
      "when": "Q2 FY27",
+     "tone": "done",
+     "text": "Site 5 Phase 1 started selling"
+    },
+    {
+     "when": "From end-Sep 2026",
      "tone": "next",
-     "text": "Site 5 products start adding to revenue; 45 t a month semiconductor-chemicals line due from end-September"
+     "text": "45 t a month semiconductor-chemicals line due",
+     "sub": "start not yet confirmed"
     },
     {
      "when": "Q2 FY28",
@@ -2088,18 +2068,20 @@
      "milestones": [
       "aether-industries-rd-site-m1"
      ],
-     "sub": "Q1 FY27 call: on track for FY28, around 15 new labs and close to 160 fume hoods in all (Q4 FY26 call said Q2 FY28, 15 new labs and almost 140 fume hoods)"
+     "sub": "Date from the Q4 FY26 call (May 2026); Q1 FY27 call keeps FY28"
     },
     {
      "when": "By 2030",
      "tone": "later",
-     "text": "Site 5 fully built, 16 blocks; the new semiconductor product (400 t capacity to start) to grow three times"
+     "text": "Site 5 fully built, 16 blocks"
     }
    ],
    "notes": [
-    "Q4 FY26 call: Site 5 and the R&D expansion still need about ₹1,500–1,600cr over the next 4 years"
+    "At full use, an asset turn of 1.5–1.75 on ₹2,200–2,300cr, about ₹3,300–4,000cr of revenue a year (our arithmetic on management's figures)"
    ],
-   "source": "Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026) and sector note"
+   "source": "Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026) and sector note",
+   "fingerprint": "7d449809f3fca7b3",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "AGI Greenpac",
@@ -2226,8 +2208,6 @@
   },
   {
    "company": "AIA Engineering",
-   "fingerprint": "894a46c0d55b7a8e",
-   "checkedOn": "2026-10-23",
    "lines": {
     "heading": "How full the plants are (Q1 FY27)",
     "items": [
@@ -2293,7 +2273,7 @@
      },
      {
       "name": "Hybrid solar-wind power",
-      "sub": "100 MW rated, group captive; about 20 crore units a year against 30 crore used. Bar is the balancing capex only; the project's full cost isn't given",
+      "sub": "100 MW rated, group captive; about 20 crore units a year against 30 crore used (about two-thirds of its power). Bar is the balancing capex only; the project's full cost isn't given",
       "total": 30,
       "spent": 30,
       "right": "about ₹30cr balancing capex, spent in Q1 FY27",
@@ -2306,18 +2286,18 @@
     {
      "when": "FY26",
      "tone": "done",
-     "text": "About ₹130cr of capex; brownfield near Ahmedabad paused with plants about 55% used"
+     "text": "Brownfield near Ahmedabad paused with plants about 55% used"
     },
     {
      "when": "Q1 FY27",
      "tone": "done",
-     "text": "Hybrid power project finished with about ₹30cr of balancing capex; 'it has just become operational very recently'. FY27 capex guidance raised to at least ₹350–400cr for the corporate house and land",
-     "sub": "Q4 FY26 call had guided ₹100–150cr of FY27 capex (maintenance plus the power balance); exact figure promised in Q2"
+     "text": "Hybrid power project finished with about ₹30cr of balancing capex; 'it has just become operational very recently'. FY27 capex of ₹350–400cr, mostly for the corporate house and land",
+     "sub": "The rest is ₹30cr to finish hybrid power, and maintenance"
     },
     {
      "when": "FY27–FY28",
      "tone": "next",
-     "text": "Corporate house built: more than ₹170cr this year, the rest next year"
+     "text": "Corporate house: ₹170–200cr for the office over the two years"
     },
     {
      "when": "Not set",
@@ -2327,15 +2307,11 @@
     }
    ],
    "notes": [
-    "Full use: about ₹6,000cr of sales at 350,000 t (75% use), at FY26's ₹4,420cr on 258,000 t",
-    "Own renewable power to cover 60–65% of needs, at about ₹5–5.5 a unit, a saving of about ₹1.5 a unit"
+    "Full use: about ₹6,000cr of sales at 350,000 t (75% use), at FY26's ₹4,420cr on 258,000 t"
    ],
    "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
-   "recheck": {
-    "changes": [
-     "No change: already checked against the official May and Aug 2026 transcripts; spot-check of 4,36,000 t, 2,58,000 t, 64,644 t, 70–75%, 50,000–75,000 t in 6 months to 1 year, 100,000 t Ghana/China, ₹30cr balancing capex, 30 vs 20 crore units, ₹350–400cr with ₹170cr+ and ₹50–100cr confirms"
-    ]
-   }
+   "fingerprint": "54c11da829b2a6c6",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "Aimtron",
@@ -2406,8 +2382,6 @@
   },
   {
    "company": "Airfloa Rail Techno.",
-   "fingerprint": "17d13bdc1545b632",
-   "checkedOn": "2026-10-23",
    "lines": {
     "heading": "How full the plants are (H2 FY26)",
     "items": [
@@ -2418,7 +2392,7 @@
       "usedLabel": "about 90% used",
       "tight": true,
       "tightLabel": "near full; cannot make ₹600cr+ of sales",
-      "note": "The Nov 2025 call had said about 85%. Second shift fully in use since December 2025; channel partners fill the gap meanwhile"
+      "note": "The Nov 2025 call had said about 85%. Channel partners are used meanwhile"
      }
     ]
    },
@@ -2426,8 +2400,8 @@
     "items": [
      {
       "name": "14-acre plant",
-      "sub": "on a bank term loan; ₹20–30cr to start (Nov 2025 call)",
-      "right": "₹30–35cr in FY27",
+      "sub": "₹20–30cr to start; cost from the sector note",
+      "right": "₹30–35cr, plant by end-FY27",
       "status": "building",
       "projectId": "airfloa-rail-techno-14-acre"
      },
@@ -2443,14 +2417,10 @@
    },
    "timeline": [
     {
-     "when": "Dec 2025",
+     "when": "Nov 2025",
      "tone": "done",
-     "text": "Second shift fully running at the existing plants"
-    },
-    {
-     "when": "Q1 FY27",
-     "tone": "done",
-     "text": "Land for the 14-acre plant in hand; building to start on a term loan"
+     "text": "Land for the 14-acre plant being paid for",
+     "sub": "As said on the H1 FY26 call"
     },
     {
      "when": "Sep 2026",
@@ -2464,15 +2434,16 @@
      "milestones": [
       "airfloa-rail-techno-14-acre-m1"
      ],
-     "sub": "50,000 sq ft first, then 1 lakh sq ft; later up to 3–4 lakh sq ft of sheds. Little help to FY27 sales, a big support from FY28"
+     "sub": "Due by end of FY27; 50,000 sq ft first, then 1 lakh sq ft"
     }
    ],
    "notes": [
-    "The 14-acre plant separates metro from main-line coach work and is meant to about double today's capacity; it lets sales grow beyond the ₹500–600cr today's plants can make, toward the ₹1,000cr they cannot reach",
-    "Rented units move to the new plant (saving ₹20–25 lakh a month of rent), leaving two units in all",
-    "FY27 sales target about ₹500cr; an equity raise may be needed for FY28"
+    "The 14-acre plant is a second, bigger plant that separates metro from main-line coach work; it lets sales grow beyond the ₹500–600cr today's plants can make, adding capacity toward the ₹500–1,000cr range they cannot reach",
+    "FY27 sales target about ₹500cr"
    ],
-   "source": "H2 FY26 call (Jun 2026), H1 FY26 call (Nov 2025) and sector note"
+   "source": "Sector note, H2 FY26 call (Jun 2026) and H1 FY26 call (Nov 2025)",
+   "fingerprint": "33e4deaf6671be95",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "Ajanta Pharma",
@@ -5805,8 +5776,6 @@
   },
   {
    "company": "AXISCADES Technologies",
-   "fingerprint": "4f37cb9542970587",
-   "checkedOn": "2026-10-23",
    "money": {
     "heading": "About ₹1,600cr of facilities plus ₹600cr for acquisitions, from the Akkodis sale (short-term bridge debt meanwhile); plant and equipment rose ₹40cr in Q1 FY27",
     "items": [
@@ -5820,10 +5789,10 @@
      },
      {
       "name": "Missile Atmanirbhar Complex (MAC), Hyderabad",
-      "sub": "missile subsystems and strategic electronics on about 8.2 acres",
+      "sub": "missile self-reliance complex on 8.28 acres",
       "total": 300,
       "spent": 40,
-      "right": "₹40cr of about ₹300cr paid (the full land cost)",
+      "right": "₹40cr of about ₹300cr paid (for land)",
       "status": "building",
       "projectId": "axiscades-technologies-hyderabad-missile"
      },
@@ -5836,9 +5805,9 @@
      },
      {
       "name": "Aerospace machining acquisition (Cloud Wave)",
-      "sub": "90% of Cloud Wave Technologies, a precision aerospace maker with ₹121cr of FY26 sales, closed 11 Sep; taken to be the deal described on the Q1 FY27 call; funded by ₹200cr of 12.5% debentures",
+      "sub": "90% of Cloud Wave Technologies, to start high-value manufacturing; closed 11 Sep; taken to be the deal described on the Q1 FY27 call",
       "total": 234,
-      "right": "₹234cr, part of ₹600cr for acquisitions",
+      "right": "₹234cr, part of about ₹600cr for acquisitions",
       "status": "started",
       "projectId": "axiscades-technologies-aero-acquisition"
      }
@@ -5854,7 +5823,7 @@
      "when": "Jul 2026",
      "tone": "done",
      "text": "Ground broken at the Hyderabad missile complex; construction begun",
-     "sub": "Land (about 8.2 acres) fully paid for, about ₹40cr. The same call later said MAC construction is 'just going to start quite soon'"
+     "sub": "Early July. Land (8.28 acres) paid for, about ₹40cr. The same call later said MAC construction is 'just going to start quite soon'"
     },
     {
      "when": "11 Sep 2026",
@@ -5862,28 +5831,29 @@
      "milestones": [
       "axiscades-technologies-aero-acquisition-m1"
      ],
-     "sub": "Cloud Wave Technologies: 90% for ₹234cr (NSE). The Q1 FY27 call had put it at about ₹180cr of FY27 sales; the Q4 FY26 call had said manufacturing from Q3 FY27"
+     "sub": "The Q1 FY27 call had reported an offer and advanced due diligence on a firm with about ₹180cr of revenue, closing targeted in Q2; the Q4 FY26 call had said manufacturing from Q3 FY27"
     },
     {
      "when": "Q4 FY27",
      "tone": "next",
-     "text": "DAC and the Hyderabad complex ready for full manufacturing",
-     "sub": "Q4 FY26 call ('ready by year-end'); the Q1 FY27 call gave no new date"
+     "text": "DAC ready",
+     "sub": "Q4 FY26 call ('ready by end-FY27'); the Q1 FY27 call said construction is under way"
     },
     {
      "when": "No date",
      "tone": "maybe",
-     "text": "Centre for Advanced Manufacturing: 240,000 sq ft on 20 acres in Devanahalli, a few km from DAC and DAL; land allocation in progress; cost not given"
+     "text": "Separate Centre for Advanced Manufacturing: 240,000 sq ft planned at Devanahalli, near DAC; cost not given"
     }
    ],
    "notes": [
-    "Engineering services are being sold to Akkodis (US$237m, about ₹2,256cr): about ₹190cr of post-tax cash targeted by 31 Aug 2026 and a further ₹525cr by 30 Nov 2026 (management trying to bring that forward to September); later inflows in FY28 and FY29, with capex timed to them",
-    "14 Oct 2026: a US step-down subsidiary agreed to buy ITSJ's precision engineering and electronics business for up to $7m (NSE)"
+    "Engineering services are being sold to Akkodis; the sale funds the facilities and acquisitions"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), Cloud Wave purchase 11 Sep and ITSJ deal 14 Oct 2026 (NSE), and sector note",
+   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), Cloud Wave purchase 11 Sep 2026 and sector note",
    "recheck": {
     "changes": []
-   }
+   },
+   "fingerprint": "7248ef72e4a1ca1a",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "Bajaj Healthcare",
@@ -9920,8 +9890,6 @@
   },
   {
    "company": "Data Patterns (India)",
-   "fingerprint": "dfbaf86bc9e82fb1",
-   "checkedOn": "2026-10-23",
    "money": {
     "items": [
      {
@@ -9951,12 +9919,8 @@
     "What the expansion adds: nine more floors of factory space plus clean rooms and test lines (no output figure given)"
    ],
    "source": "Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026) and sector note",
-   "recheck": {
-    "changes": [
-     "Capex: the garbled '150' in the AI copy is, in the official transcript, the CFO's '₹150–200cr minimum'; \"presentation says ₹150cr\" replaced by that (two new corrections)",
-     "Kept the correction removing the wrongly added \"board approval 22 Oct 2026\"; its quote now cites the official transcript's 31 July 2026 call date"
-    ]
-   }
+   "fingerprint": "5cafc643c8c900f1",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "DCW",
@@ -10073,8 +10037,6 @@
   },
   {
    "company": "DDev Plastiks",
-   "fingerprint": "816ceca0e53065b0",
-   "checkedOn": "2026-11-18",
    "lines": {
     "heading": "How full each line is (H1 FY27)",
     "items": [
@@ -10087,7 +10049,7 @@
        "pct": 70,
        "label": "FY27 target 2,31,000 t = about 70% of the 3,34,400 t due by March (dashed)"
       },
-      "note": "66% in Q1 and 77% in FY26 on 2,01,370 t; the dip is the new Bhiwadi plant starting up. 1,02,000 t sold in H1"
+      "note": "66% in Q1 and 77% in FY26; the dip is the new Bhiwadi plant starting up"
      },
      {
       "name": "Bhiwadi XLPE plant",
@@ -10098,7 +10060,7 @@
        "pct": 50,
        "label": "about 50% by March 2027 (dashed)"
       },
-      "note": "20–25% in Q1; the Aug 2026 call had said about 50% on average for FY27; fully used in FY28, management says"
+      "note": "20–25% in Q1; the Aug 2026 call had said about 50% on average for FY27, changed in Nov 2026 to about 50% by the end of FY27"
      },
      {
       "name": "HFFR (flame-retardant)",
@@ -10152,7 +10114,7 @@
       }
      ],
      "notes": [
-      "Also a medium-voltage compound plant in the East (by end of FY27 or Q1 FY28) and a new site near Vapi to consolidate products from crowded plants; their own sizes are not given"
+      "Also a medium-voltage compound plant in the East and a new Vapi site; their own sizes are not given"
      ]
     }
    ],
@@ -10175,7 +10137,7 @@
      },
      {
       "name": "Battery-storage assembly, 1 GWh",
-      "sub": "containers from imported cells; site moved from Gujarat (Ahmedabad) to West Bengal; under construction",
+      "sub": "containers from imported cells; site moved from Gujarat to West Bengal; under construction",
       "right": "₹150–200cr incl. working capital",
       "status": "building",
       "projectId": "ddev-plastiks-bess"
@@ -10187,7 +10149,7 @@
      "when": "Q1 FY27",
      "tone": "done",
      "text": "Bhiwadi opened late April 2026 and ran at 20–25% in its first quarter; total capacity 3,16,400 t, of which XLPE 2,14,500 t",
-     "sub": "Q4 FY26 call had said 48,000 t from April at ₹80cr"
+     "sub": "The Bhiwadi cost of about ₹80cr is from the Q4 FY26 call"
     },
     {
      "when": "Q2 FY27",
@@ -10197,7 +10159,7 @@
     {
      "when": "Q4 FY27",
      "tone": "next",
-     "text": "Capacity to 3,34,400 t: HFFR doubled to 20,000 t; medium-voltage plant in the East by end of FY27 or Q1 FY28",
+     "text": "Capacity to 3,34,400 t: HFFR doubled to 20,000 t; medium-voltage plant in the East and new Vapi site",
      "milestones": [
       "ddev-plastiks-bhiwadi-m1"
      ]
@@ -10210,32 +10172,26 @@
     {
      "when": "Q4 FY28",
      "tone": "later",
-     "text": "Bhiwadi fully used during FY28",
      "milestones": [
       "ddev-plastiks-bess-m1"
      ],
-     "sub": "The Aug 2026 call had said battery storage may be delayed a couple of quarters by the move to West Bengal, and for the 1 GWh business to consider mid-FY29; the Q4 FY26 call had targeted 1 GWh and ₹800–900cr of sales in FY28 at 10%+ margin"
+     "sub": "The Aug 2026 call had said battery storage may be delayed by a couple of quarters, and for the 1 GWh business to consider mid-FY29"
     },
     {
-     "when": "By FY30",
+     "when": "Long term",
      "tone": "maybe",
-     "text": "Battery storage towards 5 GWh in phases (about ₹2,000–2,500cr of sales); cable compounds towards ₹5,000cr of sales"
+     "text": "Battery storage: 5 GWh long-term plan (Q4 FY26 call)"
     }
    ],
    "notes": [
     "Rest of capacity is PVC, semiconductive and other compounds",
     "About ₹4,600cr of sales at full use, scaling FY26's ₹2,948cr on 2,01,370 t to today's capacity (FY27 target 2,31,000 t is about 73% of today's capacity)",
-    "Battery storage: about ₹800–900cr of sales per GWh, at 6–8% margin in phase one (supply model); management says EPC and system-integration work can add a few points at each stage later. Management changed this in Aug 2026: may be delayed a couple of quarters by the move to West Bengal, and the margin guide cut from the 10%+ for FY28 guided in May 2026. Management changed this again in Nov 2026: start around Q1 FY28 after reviewing West Bengal's new incentive policy",
-    "FY27 total of about ₹175cr includes battery-storage spending (₹150–175cr in the Aug 2026 call); the Q4 FY26 call also said about ₹175cr for FY27, of which about ₹70cr toward battery storage"
+    "Battery storage: about ₹800–900cr of sales per GWh, at 6–8% margin in phase one. Management changed this in Aug 2026: may be delayed by a couple of quarters, and the margin guide cut. Management changed this again in Nov 2026: start around Q1 FY28 while it reviews West Bengal's new incentive policy",
+    "FY27 total of about ₹175cr includes battery-storage spending; the Q4 FY26 call had also said about ₹175cr for FY27, including about ₹70cr for battery storage"
    ],
    "source": "Q2 FY27 call (13 Nov 2026), Q1 FY27 call (11 Aug 2026), Q4 FY26 call (26 May 2026) and sector note",
-   "recheck": {
-    "changes": [
-     "Removed \"opening remarks had said ₹125cr for FY27\": the official Q4 FY26 transcript says ₹175cr there too (the ₹125cr was an AI-copy error); the kept correction to the FY27 programme's source now says so",
-     "Battery storage: \"a quarter or two\" delay now \"a couple of quarters\", and mid-FY29 for the 1 GWh business added (new correction; the Q4 FY28 milestone date may now be early)",
-     "Kept corrections now quote the official transcripts"
-    ]
-   }
+   "fingerprint": "b5e8ae6a90fd00d0",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "DEE Development",
@@ -20168,8 +20124,6 @@
   },
   {
    "company": "Jubilant Ingrevia",
-   "fingerprint": "a912d4c95ef4dea7",
-   "checkedOn": "2026-10-23",
    "lines": {
     "heading": "How full each line is (Q1 FY27)",
     "items": [
@@ -20213,7 +20167,7 @@
      },
      {
       "name": "Bharuch agro-CDMO plant",
-      "sub": "built in 14 months for a $300m agrochemical contract over five years",
+      "sub": "built in 14 months for a $300m agrochemical contract; customer paused volumes; contract amended December 2026: payments of up to $58.5m by May 2030, and the plant is free to make other products",
       "right": "capitalised March 2026; cost not given",
       "status": "ramping",
       "projectId": "jubilant-ingrevia-bharuch-cdmo"
@@ -20229,7 +20183,12 @@
     {
      "when": "Q1 FY27",
      "tone": "done",
-     "text": "Customer asked for a temporary pause on the agro contract after raw material prices jumped; the contract fully protects Jubilant for shortfalls, and the plant still made a profit in Q1"
+     "text": "Customer asked for a temporary pause on the agro contract after raw material prices jumped; the contract then made Jubilant whole for shortfalls, and the plant still made a profit in Q1"
+    },
+    {
+     "when": "Q3 FY27",
+     "tone": "done",
+     "text": "Agro contract amended in December 2026: payments of up to $58.5m by May 2030, with freedom to use the Bharuch plant for other products"
     },
     {
      "when": "Q3 FY27",
@@ -20238,7 +20197,7 @@
       "jubilant-ingrevia-gajraula-mpp-m1",
       "jubilant-ingrevia-bharuch-cdmo-m1"
      ],
-     "sub": "Q1 FY27 call: Gajraula on track for commissioning by end of calendar 2026; customer's volume plans for the agro contract not yet final"
+     "sub": "Gajraula commissioning due by December 2026; on 27 October 2026 management kept it on track for year-end. Agro volumes checkpoint was set before the contract was amended"
     },
     {
      "when": "Q4 FY27",
@@ -20247,13 +20206,15 @@
       "jubilant-ingrevia-gajraula-mpp-m2",
       "jubilant-ingrevia-niacinamide-m1"
      ],
-     "sub": "Gajraula production in Q4 (Q4 FY26 call). Niacinamide: 70%-plus hoped for by the end of this year"
+     "sub": "Gajraula production in Q4. Niacinamide: 70%-plus hoped for by the end of this year"
     }
    ],
    "notes": [
     "Also acetyls and nutrition plants at Gajraula, Bharuch and Nira"
    ],
-   "source": "Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026) and sector note"
+   "source": "Exchange filing (22 Dec 2026); earlier Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026) and sector note",
+   "fingerprint": "ad8160b3efa336e9",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "Jubilant Pharmova",
@@ -24312,10 +24273,8 @@
   },
   {
    "company": "Mayur Uniquoters",
-   "fingerprint": "0ff6d6ace71f679c",
-   "checkedOn": "2026-11-11",
    "lines": {
-    "heading": "How full the coating lines are (Q1 FY27; unchanged in Q2)",
+    "heading": "How full the coating lines are (Q1 FY27)",
     "items": [
      {
       "name": "Coating lines, Jaipur",
@@ -24328,7 +24287,7 @@
    },
    "adds": [
     {
-     "heading": "What the new Jaipur coating line adds (production now hoped for in Q1 FY28; first promised for end-2026)",
+     "heading": "What the new Jaipur coating line adds (production now hoped for in Q1 FY28)",
      "projectId": "mayur-uniquoters-coating-line",
      "bars": [
       {
@@ -24338,7 +24297,7 @@
        "add": 5,
        "baseLabel": "today about 35 lakh m",
        "addLabel": "+5 lakh m",
-       "right": "about +14%"
+       "right": "about +15%"
       }
      ],
      "notes": [
@@ -24360,7 +24319,7 @@
      },
      {
       "name": "Overseas plant",
-      "sub": "for car-maker customers; if abroad, then Mexico; a new South India plant is also being considered",
+      "sub": "for car-maker customers, in North America or elsewhere; location not chosen because of US tariffs and the West Asia war; if abroad, then Mexico; a new South India plant is also being considered",
       "right": "about ₹250–300cr, on hold",
       "status": "on hold",
       "projectId": "mayur-uniquoters-overseas-plant"
@@ -24374,7 +24333,7 @@
      "milestones": [
       "mayur-uniquoters-coating-line-m1"
      ],
-     "sub": "The Q1 FY27 call date (February–March 2027); installation now starts in this quarter. The Q4 FY26 call (May 2026) had said by the end of calendar 2026"
+     "sub": "The earlier date (February–March 2027), since moved; installation now starts in this quarter"
     },
     {
      "when": "Q1 FY28",
@@ -24382,7 +24341,7 @@
      "milestones": [
       "mayur-uniquoters-coating-line-m2"
      ],
-     "sub": "Q2 FY27 call (Nov 2026): 'hopefully it will start in Q1'"
+     "sub": "Q2 FY27 call (Nov 2026): production 'hopefully' in this quarter"
     },
     {
      "when": "Not decided",
@@ -24395,7 +24354,9 @@
     "India's largest organised synthetic-leather capacity; makes its own knitted base fabric",
     "About ₹1,250cr of sales a year at full use (35 lakh metres a month at about ₹300 a metre)"
    ],
-   "source": "Q2 FY27 call (Nov 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note"
+   "source": "Q2 FY27 call (Nov 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
+   "fingerprint": "ccbe5c10091d5bf8",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "Medplus",
@@ -27002,10 +26963,8 @@
   },
   {
    "company": "Orchid Pharma",
-   "fingerprint": "f3997068205bca7e",
-   "checkedOn": "2026-11-07",
    "money": {
-    "heading": "Both projects finish in FY27, with all their capex spent this year; little capex planned after that",
+    "heading": "Both projects are due to finish in FY27; little capex planned after FY27",
     "items": [
      {
       "name": "7-ACA fermentation plant, Jammu",
@@ -27018,7 +26977,7 @@
      {
       "name": "Cefiderocol and sterile fill-finish plant",
       "sub": "for India and GARDP's 135-country access programme; fill-finish later for US sterile cephalosporin injectables",
-      "right": "$20–25m (Aug 2026 call); the fill-finish part about ₹50cr (May 2026 call)",
+      "right": "$20–25m (Aug 2026 call); the fill-finish part about ₹50cr, mostly filing and development (May 2026 call)",
       "status": "building",
       "projectId": "orchid-pharma-cefiderocol"
      }
@@ -27031,7 +26990,7 @@
      "milestones": [
       "orchid-pharma-cefiderocol-m1"
      ],
-     "sub": "Commissioning by December 2026; some equipment rerouted from China through Italy without changing the date"
+     "sub": "Commissioning targeted for December 2026, date kept (17 Nov 2026); some equipment rerouted from China through Italy without changing the date"
     },
     {
      "when": "Q4 FY27",
@@ -27039,13 +26998,7 @@
      "milestones": [
       "orchid-pharma-7aca-m1"
      ],
-     "text": "Cefiderocol validation and first batches, January–March 2027",
-     "sub": "7-ACA: a scale-up of about 800 times from the pilot plant; Q4 FY26 call said commissioning in Q1 CY2027"
-    },
-    {
-     "when": "FY28",
-     "tone": "later",
-     "text": "7-ACA adds to sales from FY28; long term 80% for own use and 20% sold, cutting costs across its cephalosporin range"
+     "text": "Cefiderocol validation after commissioning, and inauguration in January 2027 (17 Nov 2026)"
     },
     {
      "when": "Q3 FY28",
@@ -27054,7 +27007,7 @@
       "orchid-pharma-cefiderocol-m2",
       "orchid-pharma-cefiderocol-m3"
      ],
-     "sub": "6–9 months after the plant is ready, if the regulator waives a clinical trial. The first approval milestone was stored as Q2 FY28; the Aug 2026 call says Q3 FY28. Q4 FY26 call had said launch in Q2 or Q3 CY2027"
+     "sub": "First cefiderocol sales follow approval, 6–9 months after the plant is ready, if a clinical trial is waived. Note of 7 Nov 2026: the first approval milestone was stored as Q2 FY28; the Aug 2026 call says Q3 FY28"
     },
     {
      "when": "Q4 FY28",
@@ -27062,14 +27015,17 @@
      "milestones": [
       "orchid-pharma-7aca-m2"
      ],
-     "sub": "80–100% use by the end of the first year; management warns it may take longer"
+     "sub": "Management warns it may take longer"
     }
    ],
    "notes": [
     "Chennai-area cephalosporin API plants, including one of three US FDA-approved sterile cephalosporin plants worldwide",
-    "The cefiderocol plant is built for 1m vials, 'quite a good capacity'; no more capacity needed soon (no % given)"
+    "The cefiderocol plant is built for 1m vials, 'quite a good capacity'; no more capacity needed soon (no % given)",
+    "7-ACA: long term 80% for own use and 20% sold, lowering costs across its cephalosporin range"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note"
+   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
+   "fingerprint": "b0713cd84c91a5c6",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "Oriana Power",
@@ -30825,8 +30781,6 @@
   },
   {
    "company": "Rossell Techsys",
-   "fingerprint": "81f17aa05da66e2a",
-   "checkedOn": "2026-10-23",
    "money": {
     "items": [
      {
@@ -30843,7 +30797,7 @@
     {
      "when": "Feb 2026",
      "tone": "done",
-     "text": "20,000 sq ft extension at the Bengaluru plant ready within weeks; lease of a 210,000 sq ft building planned from 1 April 2026"
+     "text": "20,000 sq ft extension at the Bengaluru plant ready within weeks; lease of a 210,000 sq ft building planned from April 2026"
     },
     {
      "when": "May 2026",
@@ -30853,17 +30807,23 @@
     {
      "when": "Sep–Oct 2026",
      "tone": "done",
-     "text": "Board approved a ₹300cr preferential issue to SBI Mutual Fund at ₹1,166 a share (about 6.4% dilution); the May call had planned a QIP instead",
+     "text": "Board approved a ₹300cr preferential issue to SBI Mutual Fund; the May call had planned a QIP instead",
      "sub": "Board 18 Sep; shareholder vote set for 15 Oct 2026"
+    },
+    {
+     "when": "Nov 2026",
+     "tone": "done",
+     "text": "Leased facility inaugurated",
+     "sub": "Update of 6 Nov 2026: operations expected to start early in Q3 FY27, earlier than planned"
     },
     {
      "when": "Q4 FY27",
      "tone": "next",
-     "text": "Due in H2 FY27",
+     "text": "Listed start date; the 6 Nov 2026 update pointed to early Q3 FY27",
      "milestones": [
       "rossell-techsys-leased-facility-m1"
      ],
-     "sub": "Was meant for April 2026"
+     "sub": "Was meant for April 2026, later due in H2 FY27"
     },
     {
      "when": "2028–29",
@@ -30875,13 +30835,17 @@
     "Today: harness and electronics plant in Bengaluru (with a 20,000 sq ft extension) and a small US facility, being refurbished for a customer",
     "The fund-raise is for 'growth enablement infrastructure': capacity expansion, operational infrastructure and working capital (Q4 FY26 call, when it was planned as a QIP)"
    ],
-   "source": "Q4 FY26 call (May 2026), Q3 FY26 call (Feb 2026), preferential issue board outcome 18 Sep 2026 and EGM notice 22 Sep 2026 (NSE), and sector note",
+   "source": "Update dated 6 Nov 2026, Q4 FY26 call (May 2026), Q3 FY26 call (Feb 2026) and sector note",
    "recheck": {
     "changes": [
      "Restored the dropped use-of-funds note, in the official May 2026 transcript words: capacity expansion, operational infrastructure and working capital",
-     "Official text confirms 210,000 sq ft leased next door, revenue comparable to the existing facility, space and semiconductor moving there, phase two in 2028–29, US facility refurbishment; ₹67cr and H2 FY27 stay from stored facts"
+     "Official text confirms 210,000 sq ft leased next door, revenue comparable to the existing facility, space and semiconductor moving there, phase two in 2028–29, US facility refurbishment; ₹67cr and H2 FY27 stay from stored facts",
+     "Added the 6 Nov 2026 update: leased facility inaugurated, operations expected early in Q3 FY27; the stored start and checkpoint date remain Q4 FY27",
+     "Removed the issue price and dilution figures, which are not in the current facts"
     ]
-   }
+   },
+   "fingerprint": "a18754e804ffd2aa",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "Royal Orchid Hotels",
@@ -32540,8 +32504,6 @@
   },
   {
    "company": "Sansera Engineering",
-   "fingerprint": "b6d80df366c9ca83",
-   "checkedOn": "2026-10-23",
    "adds": [
     {
      "heading": "What the new 80,000 sq ft hangar adds to aerospace, defence and semiconductor (ADS) capacity (from Q3 FY27, slowly)",
@@ -32558,8 +32520,7 @@
       }
      ],
      "notes": [
-      "Base plan by FY31: about ₹3,500cr of ADS revenue capacity — existing plant and hangar ₹1,400–1,500cr, a dedicated defence facility about ₹500cr over five years, and a 100,000–110,000 sq ft build-to-suit building within 500 m another ₹1,500cr",
-      "ADS assets turn over about 2–2.25 times a year at peak"
+      "ADS asset turn is about 2x; the May 2026 ADS capex guide had cited 2–2.25x"
      ],
      "caveat": "Management gives a range of ₹1,400–1,500cr for the existing plant with the hangar; the green bar is worked out to the midpoint. The ₹600cr base is the current plant's size at full use"
     }
@@ -32569,7 +32530,7 @@
     "items": [
      {
       "name": "ADS hangar",
-      "sub": "lines installed and validated by customers here; defence work moving to its own facility",
+      "sub": "next to the ADS plant; lines installed and validated by customers here; defence work moving to its own facility",
       "right": "part of about ₹250cr of ADS capex guided in May",
       "status": "building",
       "projectId": "sansera-engineering-ads-hangar"
@@ -32583,14 +32544,14 @@
      },
      {
       "name": "Auto forging and machining",
-      "sub": "crankshafts and connecting rods at Pantnagar (Plant 6) and Manesar (Plant 4); xEV machining in a new multistorey building at Bengaluru Plant 2",
+      "sub": "extra crankshaft and connecting-rod forging and machining at Pantnagar (Plant 6) and Manesar (Plant 4); xEV machining at Bengaluru Plant 2",
       "right": "part of about ₹500cr of FY27 capex",
       "status": "building",
       "projectId": "sansera-engineering-auto-capacity"
      },
      {
       "name": "ADS land near Bengaluru airport",
-      "sub": "about 10 acres near the aerospace park, for when nearby sites fill up",
+      "sub": "about 10 acres near the international airport and aerospace park, for when nearby sites fill up; no revenue figure given",
       "right": "cost not given; board approved May 2026",
       "status": "planned",
       "projectId": "sansera-engineering-airport-land"
@@ -32611,41 +32572,34 @@
     {
      "when": "Q1 FY27",
      "tone": "done",
-     "text": "Surface-treatment unit inaugurated; ₹134cr of capex; confirmed ADS orders of ₹5,700cr to be delivered by FY31",
-     "sub": "Q4 FY26 call had given a ₹4,500cr backlog"
+     "text": "Surface-treatment unit inaugurated; ₹134cr of capex; ADS order book of ₹5,700cr",
+     "sub": "Q4 FY26 call had given a ₹4,500cr backlog. The August 2026 call expected the hangar to be commissioned in a month or two, then line validation, and NADCAP approval also in a month or two"
     },
     {
      "when": "Q3 FY27",
      "tone": "next",
-     "text": "ADS and auto projects begin coming on stream; new building adds revenue slowly through Q3–Q4 as first-article checks clear; ADS revenue ₹550–600cr in FY27",
+     "text": "ADS and auto projects begin coming on stream; new building adds revenue slowly through Q3–Q4 as customers validate lines; ADS revenue ₹550–600cr in FY27",
+     "sub": "On 6 Nov 2026 management kept the hangar date: \"Aerospace facility with expanded bay fully operational by Q3 FY27.\"",
      "milestones": [
       "sansera-engineering-ads-hangar-m1",
       "sansera-engineering-surface-treatment-m1"
      ]
     },
     {
-     "when": "Mid-2027",
-     "tone": "maybe",
-     "text": "100,000 sq ft build-to-suit building near the plant, about 10 months after talks close (were due to close in August 2026)"
-    },
-    {
      "when": "About Aug 2027",
      "tone": "next",
-     "text": "Current ADS and auto projects complete, within a year of the August 2026 call"
-    },
-    {
-     "when": "By FY31",
-     "tone": "later",
-     "text": "About ₹3,500cr of ADS revenue capacity in the base plan"
+     "text": "Auto forging and machining expansion complete, phased with customer validations, within a year of the August 2026 call"
     }
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
-   "recheck": {
-    "changes": [
-     "No change. ₹134cr Q1 capex: not in either official transcript (the calls give no Q1 capex; the only 134 is ₹134 million of other income), but the deep research note cites the Q1 FY27 investor presentation p.8 for it (₹134cr, 72% plant and machinery, with a use split), so it is kept as stored, sourced to the presentation",
-     "Official text confirms FY26 capex ₹5,097 million (₹510cr) and FY27 similar, ₹1,400–1,500cr, ~₹500cr defence, ₹3,500cr by FY31, capex not updated"
-    ]
-   }
+   "notes": [
+    "The about ₹250cr of ADS capex guided in May 2026 was for the then ₹4,500cr backlog; the order book is now ₹5,700cr and the capex figure has not been updated",
+    "FY27 capex also covers a separate defence plant",
+    "A build-to-suit facility is under discussion. The building discussed on the Q1 FY27 call is a separate site within 500 m of the existing plant, not the airport land",
+    "The airport land plan was not updated on the Q1 FY27 call"
+   ],
+   "source": "Management update (6 Nov 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
+   "fingerprint": "4b9e6d674c9244a9",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "Saregama India",
@@ -35948,14 +35902,12 @@
   },
   {
    "company": "Steamhouse India",
-   "fingerprint": "3aab069ec477750e",
-   "checkedOn": "2026-10-23",
    "lines": {
     "heading": "How full the boilers are (overall Q1 FY27; each plant from the prospectus)",
     "items": [
      {
       "name": "Overall",
-      "size": "345 t of steam an hour, seven boilers",
+      "size": "345 t of steam an hour, seven boilers (six owned, one leased)",
       "usedPct": 41.4,
       "usedLabel": "41.4% used",
       "marker": {
@@ -35989,8 +35941,7 @@
       "name": "Sarigam",
       "size": "60 t an hour",
       "usedPct": 13,
-      "usedLabel": "about 13% used",
-      "note": "A big customer was missed at the start; better in FY27 so far, with two or three large customers in talks (Q1 FY27 call)"
+      "usedLabel": "about 13% used"
      },
      {
       "name": "Panoli",
@@ -36017,8 +35968,7 @@
      ],
      "notes": [
       "30 t an hour each: Jhagadia on coal (second-hand equipment), Nandesari-2 on refuse-derived fuel and farm waste, Vapi-3 on farm waste, refuse fuel or light oil, Pirana (Ahmedabad) on municipal-waste fuel for the city corporation",
-      "105 t an hour of 'green' capacity once done; funded earlier through debt and debentures",
-      "New boilers are expected to start at about 50% use (Q1 FY27 call)"
+      "105 t an hour of 'green' capacity once done"
      ]
     },
     {
@@ -36059,7 +36009,7 @@
     }
    ],
    "money": {
-    "heading": "About ₹230cr still to spend: about ₹60cr to finish the four boilers and ₹170cr for Tarapur and the IPO boilers over 15–18 months",
+    "heading": "About ₹230cr still to spend, including about ₹60cr to finish the four FY27 boilers",
     "items": [
      {
       "name": "Four FY27 boilers",
@@ -36089,7 +36039,7 @@
      },
      {
       "name": "Una bulk-drug park plant",
-      "sub": "300 t an hour with 30 MW co-generation; Steamhouse builds it, then runs it 25 years for a 9% revenue share to the park",
+      "sub": "Himachal Pradesh: 300 t an hour with 30 MW co-generation; Steamhouse builds it, then runs it for 25 years; the park company takes a 9% revenue share",
       "right": "₹311cr contract incl. GST, paid by the park company; no capex by Steamhouse",
       "status": "planned",
       "projectId": "steamhouse-india-una-bulk-drug-park"
@@ -36130,7 +36080,7 @@
     {
      "when": "About late 2028",
      "tone": "maybe",
-     "text": "Una plant built over about 24 months, if signed; then operating income at an expected 8–10% margin"
+     "text": "Una plant built over about 24 months, if signed; building revenue first, then operating income at an expected 8–10% margin"
     }
    ],
    "notes": [
@@ -36138,10 +36088,8 @@
     "Sales at full use not disclosed in rupees; existing plants add 5–10% volume a year as they fill"
    ],
    "source": "Q1 FY27 call and presentation (Oct 2026), prospectus (Sep 2026) and Outlook Business (28 Sep 2026)",
-   "recheck": {
-    "changes": [],
-    "note": "Official transcript confirms 41.40% in Q1 FY27, 345 to 705 TPH, about 70% tied up, 330 days at 80%, ₹170cr over 15–18 months, Tarapur Q4 FY28, four plants live this year, 60–65% optimum with new plants starting about 50%, Sarigam missed customer, Una ₹311cr with 9% revenue share and 8–10% margin, 5–10% volume growth"
-   }
+   "fingerprint": "d68273b9967d7f9f",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "Steel Strips Wheels",
@@ -36336,8 +36284,6 @@
   },
   {
    "company": "Steelcast",
-   "fingerprint": "74839745e2fc2473",
-   "checkedOn": "2026-11-22",
    "lines": {
     "heading": "How full the foundry is (Q2 FY27)",
     "items": [
@@ -36370,7 +36316,7 @@
       }
      ],
      "notes": [
-      "Board-approved greenfield foundry for castings of 5–1,000 kg, built because the existing plant is heading to 90% use; the first 8,500 t is put at about ₹300cr of sales at peak",
+      "Board-approved greenfield foundry for castings of 5–1,000 kg, built because the existing plant is heading to 90% use; the first 8,500 t is put at about ₹300cr of sales at peak (no figure yet for the extra 3,250 t)",
       "Management changed this on 13 Nov 2026: 3,250 t added (₹31cr) for heavier castings up to about 3.5 tonnes (from 2.5 tonnes), for construction, mining and earthmoving; was 8,500 t by 31 March 2028"
      ]
     }
@@ -36404,11 +36350,6 @@
      "sub": "The Q4 FY26 call had the hybrid plant due by June 2026; 9.5 MW of renewable power already running"
     },
     {
-     "when": "FY28",
-     "tone": "later",
-     "text": "Land being bought for about 6 MW more renewable power for today's plant and 15 MW for the new one (aim: 80% captive)"
-    },
-    {
      "when": "Q4 FY28",
      "tone": "later",
      "milestones": [
@@ -36419,10 +36360,15 @@
     {
      "when": "FY29",
      "tone": "later",
-     "text": "Today's plant at about 90% use; aim to double FY26 sales (₹423cr) on it"
+     "text": "Today's plant at about 90% use; aim to double FY26 sales on it"
     }
    ],
-   "source": "Q2 FY27 call (13 Nov 2026), Q1 FY27 call (Jul 2026), Q4 FY26 call (Jun 2026) and sector note"
+   "notes": [
+    "About 6 MW more renewable power for today's plant and 15 MW for the new one is being planned"
+   ],
+   "source": "Q2 FY27 call (13 Nov 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call and sector note",
+   "fingerprint": "c5bc5d851f623cbb",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "Sterling Tools",
@@ -36893,45 +36839,11 @@
   },
   {
    "company": "Subros",
-   "fingerprint": "3822d05033f22c9a",
-   "checkedOn": "2026-10-30",
-   "adds": [
-    {
-     "heading": "What the Kharkhoda plant adds (production began October 2026; phase 2 not dated)",
-     "projectId": "subros-kharkhoda",
-     "bars": [
-      {
-       "name": "Car AC (HVAC) units, phase 1",
-       "sub": "to about 30.75 lakh a year",
-       "base": 26,
-       "add": 4.75,
-       "baseLabel": "today about 26 lakh",
-       "addLabel": "+4.75 lakh",
-       "right": "about +18%"
-      },
-      {
-       "name": "Car AC (HVAC) units, both phases",
-       "sub": "to about 35.5 lakh a year",
-       "base": 26,
-       "add": 9.5,
-       "baseLabel": "today about 26 lakh",
-       "addLabel": "+9.5 lakh",
-       "right": "about +37%"
-      }
-     ],
-     "notes": [
-      "Next to Maruti's new Sonipat/Kharkhoda factory: supplies Brezza, Vitara and later Kharkhoda models",
-      "Lines at full use (90–95%) in about 2 years; about ₹200–250cr of sales a year then (May call)",
-      "The start filing (28 Oct 2026) gives 4.5 lakh units a year of HVAC and hoses and tubes, against 4.75 lakh in the plan"
-     ],
-     "caveat": "Today's 26 lakh is spread over nine plants (May 2026). Other capacity: hose and tube 23 lakh, compressors 22 lakh, heat exchangers 24–25 lakh"
-    }
-   ],
    "money": {
     "items": [
      {
       "name": "Kharkhoda plant",
-      "sub": "on approved long-term loans",
+      "sub": "Greenfield air-conditioning plant next to Maruti's new Sonipat/Kharkhoda factory; on approved long-term loans",
       "total": 150,
       "right": "₹150cr",
       "status": "started",
@@ -36939,7 +36851,7 @@
      },
      {
       "name": "Electric compressor plant, Gujarat",
-      "sub": "3 variants for Maruti's electric and hybrid cars, plus more ICE compressor capacity; on approved long-term loans",
+      "sub": "Greenfield plant; 3 variants for Maruti's electric and hybrid cars, plus more ICE compressor capacity; on approved long-term loans",
       "total": 175,
       "right": "about ₹175cr",
       "status": "building",
@@ -36954,7 +36866,7 @@
      "milestones": [
       "subros-kharkhoda-m1"
      ],
-     "sub": "Started 28 Oct 2026 (filing); the May call had promised the end of Q2, a quarter earlier"
+     "sub": "Commercial production began (filing, 28 Oct 2026); the Q1 FY27 call had given Q3 FY27"
     },
     {
      "when": "Q4 FY27",
@@ -36962,15 +36874,15 @@
      "milestones": [
       "subros-e-compressor-m1"
      ],
-     "sub": "Then vehicle validation and customer trials (May call)"
+     "sub": "Equipment ready by March 2027 (May 2026 call)"
     },
     {
      "when": "Q3 FY28",
-     "tone": "later",
+     "tone": "next",
      "milestones": [
       "subros-e-compressor-m2"
      ],
-     "sub": "First SOP November 2027; starts as CKD assembly with 80–85% imported parts"
+     "sub": "First SOP November 2027; starts as CKD assembly"
     },
     {
      "when": "Q4 FY28",
@@ -36978,46 +36890,45 @@
      "milestones": [
       "subros-e-compressor-m3"
      ],
-     "sub": "February 2028; localisation rising to about 70% in later phases"
+     "sub": "February 2028; 70% local in later stages"
     },
     {
      "when": "Not set",
      "tone": "maybe",
-     "text": "A western plant for Maruti's new Gujarat factory, at feasibility stage"
+     "text": "A western plant for Maruti's Gujarat factory, under study"
     }
    ],
    "notes": [
+    "Today: car air-conditioning and compressor plants, including Noida (compressors); no unit capacity given",
     "Noida compressor plant fully used; the Gujarat plant adds ICE compressor capacity too",
-    "Electric compressor: 3.5 to 4 times the compressor content per car on electric models; about ₹250cr a year of sales at peak over a roughly 7-year programme (₹1,200cr Maruti order, May call)"
+    "Kharkhoda makes 4.5 lakh units a year of HVAC and hoses and tubes (filing, 28 Oct 2026). The plan had given 4.75 lakh AC units a year in phase 1, and 9.5 lakh with phase 2",
+    "Kharkhoda supplies Brezza, Vitara and later Kharkhoda models; lines at full use in about 2 years",
+    "Electric compressor: 3.5 to 4 times the compressor content per car on electric models"
    ],
-   "source": "Kharkhoda filing (28 Oct 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note"
+   "source": "Kharkhoda filing (28 Oct 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
+   "fingerprint": "71d8894288d49bae",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "Sudeep Pharma",
-   "fingerprint": "776ba84695a56ba2",
-   "checkedOn": "2026-11-08",
    "lines": {
-    "heading": "How full each business's plants are (Q4 FY26 call, May 2026)",
+    "heading": "How full each line is (as last reported, Q4 FY26 and Q1 FY27)",
     "items": [
      {
-      "name": "Pharma, food and nutrition",
-      "size": "existing plants (about 72,000 t a year of mineral ingredients in all)",
-      "usedPct": 67.5,
-      "usedLabel": "65–70% used",
-      "marker": {
-       "pct": 72.5,
-       "label": "best level 70–75% (dashed at the 72.5% midpoint)"
-      },
+      "name": "Phosphates",
+      "size": "size not given",
+      "usedPct": 100,
+      "usedLabel": "full",
       "tight": true,
       "tightLabel": "phosphates full",
-      "note": "Q1 FY27 call: phosphate demand is above capacity"
+      "note": "Demand is above capacity"
      },
      {
       "name": "Specialty ingredients",
       "size": "size not given",
       "usedPct": 37.5,
       "usedLabel": "35–40% used",
-      "note": "The LPG shortage cut use to a third in April and under half in early May 2026"
+      "note": "The LPG shortage cut use to under half in April–May 2026"
      }
     ]
    },
@@ -37037,27 +36948,35 @@
       }
      ],
      "notes": [
-      "About half for more phosphates, the rest for bisglycinates, gluconates and citrates",
-      "Business can reach ₹1,000–1,200cr of revenue without more capex once it fills (excluding battery materials)"
+      "For phosphates, bisglycinates, gluconates and citrates",
+      "Business can reach ₹1,000–1,200cr of revenue without more capex once the new plant fills"
      ]
     }
    ],
    "money": {
-    "heading": "Core capex about ₹25cr in FY27 (about ₹10cr to finish the greenfield plant, ₹15cr upkeep)",
+    "heading": "Core capex about ₹25cr in FY27",
     "items": [
      {
       "name": "New greenfield ingredients plant",
-      "sub": "51,200 t a year at Nandesari; approved for food and nutrition, Gujarat FDA approval received 26 Oct 2026, customer audits pending",
+      "sub": "51,200 t a year at Nandesari; approved for food and nutrition, Gujarat FDA approval received 26 Oct 2026, customer audits under way",
       "total": 150,
-      "right": "about ₹150cr; ₹80cr spent in FY26, about ₹10cr left to finish in FY27",
+      "right": "about ₹150cr",
       "status": "building",
       "projectId": "sudeep-pharma-greenfield"
      },
      {
       "name": "Battery-materials plant, Dahej (Phase 1)",
-      "sub": "Sudeep Advanced Materials: 25,000 t a year of battery-grade iron phosphate, a new business; Phases 1–3 make 100,000 t and the site can hold 200,000 t",
-      "right": "Phase 1 cost not given on its own (₹300cr was an analyst's figure); about ₹600cr for all 100,000 t",
+      "sub": "Sudeep Advanced Materials: 25,000 t a year of battery-grade materials, a new business; Phases 1–3 make 100,000 t and the site can hold 200,000 t. Under construction; production expected by June 2027",
+      "right": "about ₹600cr for all 100,000 t; Phase 1 cost not given on its own, but it costs more than later phases as it includes land and Phase 2 infrastructure",
       "status": "building",
+      "projectId": "sudeep-pharma-battery"
+     },
+     {
+      "name": "Proposed battery-materials investment (Gujarat MoU)",
+      "sub": "December 2026 MoU: 200,000 t, in phases",
+      "total": 1200,
+      "right": "proposed ₹1,200cr",
+      "status": "study",
       "projectId": "sudeep-pharma-battery"
      }
     ]
@@ -37066,16 +36985,15 @@
     {
      "when": "Q1 FY27",
      "tone": "done",
-     "text": "Greenfield plant approved for food and nutrition; five customers (three Indian, two global) auditing it"
+     "text": "Greenfield plant approved for food and nutrition; customers auditing it"
     },
     {
      "when": "Q2 FY27",
-     "tone": "next",
-     "text": "Battery plant's major long-lead equipment due by October",
+     "tone": "done",
      "milestones": [
       "sudeep-pharma-greenfield-m1"
      ],
-     "sub": "Q1 FY27 call: FDA approval and customer approvals expected this quarter. The Gujarat FDA approval came on 26 Oct 2026 (filing), a few weeks late; commercial supplies expected in H2 FY27"
+     "sub": "Q1 FY27 call had expected FDA and customer approvals this quarter. The Gujarat FDA approval came on 26 Oct 2026 (filing), a few weeks late; commercial supplies expected in H2 FY27"
     },
     {
      "when": "Q3 FY27",
@@ -37084,7 +37002,7 @@
       "sudeep-pharma-greenfield-m2",
       "sudeep-pharma-battery-m1"
      ],
-     "sub": "Q1 FY27 call: two binding battery offtake deals expected 'later this year'. Large nutrition customers approved in Q2, with commercial revenue from Q3 (Q2 FY27 call)"
+     "sub": "Q1 FY27 call had expected the battery offtake deals 'later this year'; the Q2 FY27 call moved the update to Q4 FY27. Large nutrition customers approved in Q2, with commercial revenue from Q3 (Q2 FY27 call)"
     },
     {
      "when": "Q4 FY27",
@@ -37096,28 +37014,33 @@
     },
     {
      "when": "Q1 FY28",
-     "tone": "later",
+     "tone": "next",
      "milestones": [
       "sudeep-pharma-battery-m2"
      ],
-     "sub": "Phase 1 commercial operations from April 2027, unchanged in the Q2 FY27 call (29 Oct 2026)"
+     "sub": "Phase 1 production now expected by June 2027 (filing of 16 Dec 2026); earlier April 2027, which the Q2 FY27 call had left unchanged"
     },
     {
      "when": "FY28",
      "tone": "later",
-     "text": "Greenfield plant about a third used; full use usually in year three"
+     "text": "Greenfield plant about a third used"
     },
     {
-     "when": "Under study",
+     "when": "Proposed",
      "tone": "maybe",
-     "text": "Battery materials beyond 100,000 t to 200,000 t at the same Dahej site, depending on offtakes; about ₹1,600–1,800cr of revenue at 100,000 t"
+     "text": "Gujarat MoU (December 2026): proposed ₹1,200cr investment for 200,000 t of battery materials, in phases",
+     "sub": "The Dahej site can hold 200,000 t; going beyond 100,000 t there depends on offtakes"
     }
    ],
    "notes": [
-    "Five plants: four in Gujarat, one in Ireland",
-    "Management changed this (29 Oct 2026): the binding battery offtake update moved from 'later this year' to Q4 FY27"
+    "Five plants: four in Gujarat, one in Ireland, with about 72,000 t a year of mineral ingredients",
+    "Management changed this (filing of 16 Dec 2026): battery Phase 1 production is expected by June 2027, against April 2027 earlier",
+    "Management changed this (Q2 FY27 call, 29 Oct 2026): the binding battery offtake update moved from 'later this year' to Q4 FY27",
+    "Q2 FY27 call (29 Oct 2026): talks for battery capacity beyond 100,000 t were moving faster than expected"
    ],
-   "source": "Q2 FY27 call (29 Oct 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note; filing of 26 Oct 2026"
+   "source": "Exchange filing of 16 Dec 2026; earlier: Q2 FY27 call (29 Oct 2026), filing of 26 Oct 2026, Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
+   "fingerprint": "e03d01ea1e980e14",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "Sumitomo Chemical India",
@@ -39344,8 +39267,6 @@
   },
   {
    "company": "Time Technoplast",
-   "fingerprint": "a1de8b4dd4a235e7",
-   "checkedOn": "2026-11-18",
    "lines": {
     "heading": "How full the plants are (Q2 FY27)",
     "items": [
@@ -39397,7 +39318,8 @@
       }
      ],
      "notes": [
-      "Fully automated plant at Mora near Vapi; the PESO audit of the new plant is done and Daman and Silvassa composite equipment will move there (Q2 FY27 call). Composites (LPG and CNG) expected to grow from about ₹600cr to ₹800–900cr this year (raised from over ₹750cr); ₹430cr in H1"
+      "Fully automated plant at Mora near Vapi; the PESO audit of the new plant is done and Daman and Silvassa composite equipment will move there (Q2 FY27 call). Composites (LPG and CNG) expected to grow from about ₹600cr to ₹800–900cr this year (raised from over ₹750cr); ₹430cr in H1",
+      "Management changed this on 18 Nov 2026 (Q2 FY27 call of 6 Nov): composites now estimated at ₹800–900cr in FY27, about ₹2,500cr in three years"
      ]
     }
    ],
@@ -39406,7 +39328,7 @@
     "items": [
      {
       "name": "FY27 new plants",
-      "sub": "PE pipe unit at Sanand; packaging and PE pipes at Cuttack; packaging at Chiplun; a packaging plant in Dammam, Saudi Arabia; more captive recycling units in North and South India",
+      "sub": "PE pipe unit at Sanand; packaging and PE pipes at Cuttack; packaging at Chiplun; a packaging plant in Dammam, Saudi Arabia; more captive recycling units in North and South India (India plants run at about 80%)",
       "right": "part of FY27 capex (₹75cr in Q1, ₹47cr of it on IBCs and composites)",
       "status": "building",
       "projectId": "time-technoplast-fy27-plants"
@@ -39432,11 +39354,6 @@
      "text": "Georgia expansion at the fifth US plant completed (Q1 FY27 call)"
     },
     {
-     "when": "Sep 2026",
-     "tone": "done",
-     "text": "New ₹24cr Bhilad packaging plant (6,000 t a year) starts production; about ₹100cr of sales a year at 90% use"
-    },
-    {
      "when": "Q2 FY27",
      "tone": "done",
      "text": "PESO audit of the new Mora plant completed; TPL Plastech starts making IBCs at its Bhuj drum plant (about ₹100cr of sales potential in three years)"
@@ -39453,14 +39370,16 @@
     {
      "when": "From FY28",
      "tone": "later",
-     "text": "Capex up to ₹250cr a year for maintenance and brownfield, for 15% growth (Q1 FY27 call had said ₹200–250cr)"
+     "text": "Capex up to ₹250cr a year for maintenance and brownfield"
     }
    ],
    "notes": [
     "Silvassa IBC plant 150,000 a year, Mora CNG cascade plant 1,080 cascades a year and Bhilad recycling 12,000 t are among many packaging, pipe and composite plants in India and abroad",
     "Expansion starts when a plant stays above 90% used for six months"
    ],
-   "source": "Q2 FY27 call (Nov 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), Bhilad plant start 17 Sep 2026 (NSE) and sector note"
+   "source": "Q2 FY27 call (Nov 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
+   "fingerprint": "4322db234e8e367b",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "Timken India",
@@ -40361,8 +40280,6 @@
   },
   {
    "company": "Unimech Aerospace",
-   "fingerprint": "f153c031765f1d9f",
-   "checkedOn": "2026-10-23",
    "lines": {
     "heading": "How full the plants are (Q1 FY27)",
     "items": [
@@ -40398,6 +40315,13 @@
       "right": "about $10m; ₹39.4cr first tranche paid 1 Oct 2026, a second equal tranche later",
       "status": "building",
       "projectId": "unimech-aerospace-saudi-jv"
+     },
+     {
+      "name": "Semiconductor plant, Bengaluru",
+      "sub": "250,000 sq ft; will more than double precision parts space. No completion date given",
+      "total": 320,
+      "right": "₹320cr; work began December 2026",
+      "status": "building"
      }
     ]
    },
@@ -40423,6 +40347,12 @@
      "text": "₹39.4cr (SAR 15.3m) put into the Saudi venture for 51%, first of two equal tranches; total planned equity SAR 60m (NSE)"
     },
     {
+     "when": "Dec 2026",
+     "tone": "done",
+     "text": "Work began on the ₹320cr semiconductor plant in Bengaluru",
+     "sub": "250,000 sq ft; no completion date given"
+    },
+    {
      "when": "Q4 FY27",
      "tone": "next",
      "milestones": [
@@ -40438,13 +40368,14 @@
     }
    ],
    "notes": [
-    "No big core capex planned for FY27, but Q1 FY27 call says some capacity spending is being brought forward as qualification programmes turn into serial orders",
     "New since the stored facts: AS9100 aerospace certification started for the Vizag (Hobel) plant, target Q4 FY27 (Q1 FY27 call)"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), Saudi joint-venture investment filings 1 Oct 2026 (NSE) and sector note",
+   "source": "Exchange filing 17 Dec 2026; earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), Saudi joint-venture investment filings 1 Oct 2026 (NSE) and sector note",
    "recheck": {
     "changes": []
-   }
+   },
+   "fingerprint": "48f6a3f5d11df9bd",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "United Heat Transfer",
@@ -41521,8 +41452,6 @@
   },
   {
    "company": "Vilas Transcore",
-   "fingerprint": "e23e79359f09e1ff",
-   "checkedOn": "2026-10-23",
    "lines": {
     "heading": "How full the lamination line is (Q1 FY27)",
     "items": [
@@ -41534,8 +41463,7 @@
       "marker": {
        "pct": 83,
        "label": "FY27 target 25,000–30,000 t (dashed at 30,000 t)"
-      },
-      "note": "19,500 t in FY26"
+      }
      }
     ]
    },
@@ -41555,8 +41483,8 @@
       }
      ],
      "notes": [
-      "Unit 3 also added radiators (7,200 t a year) and nanocrystalline cores (240 t a year, May call)",
-      "FY26 lamination volume grew about 64% year on year, to 19,500 t; Q1 FY27 volume 6,550 t"
+      "Unit 3 also added radiators (7,200 t a year) and nanocrystalline cores",
+      "FY26 volume up about 64% year on year; Q1 FY27 volume 6,550 t"
      ]
     }
    ],
@@ -41589,8 +41517,7 @@
     {
      "when": "H1 FY27",
      "tone": "done",
-     "text": "Copper plant started ahead of schedule; approvals and customer registrations under way. Radiators about 3,000 t targeted this year",
-     "sub": "May call had planned trial production by end-September and sales from October"
+     "text": "Copper plant started ahead of schedule; approvals and customer registrations under way. Radiators about 3,000 t targeted this year"
     },
     {
      "when": "H2 FY27",
@@ -41599,7 +41526,7 @@
       "vilas-transcore-copper-m1",
       "vilas-transcore-unit3-m1"
      ],
-     "sub": "Copper cut from ₹100–120cr; FY27 revenue cut from ₹750–800cr"
+     "sub": "Management changed this on 6 Nov 2026: H2 FY27 copper sales target cut to ₹45cr due to lengthy customer approvals (was about ₹80cr in the first six months, itself cut from ₹100–120cr). FY27 revenue guidance cut further to ₹620–660cr from ₹680cr (earlier ₹750–800cr)"
     },
     {
      "when": "Not set",
@@ -41611,7 +41538,9 @@
    "notes": [
     "Three Vadodara plants on 5 lakh sq ft"
    ],
-   "source": "Q1 FY27 call (Sep 2026), Q4 FY26 call (May 2026) and sector note"
+   "source": "Management revisions of 6 Nov 2026, Q1 FY27 call (Sep 2026), Q4 FY26 call (May 2026) and sector note",
+   "fingerprint": "2da9d2b38b8f2c0d",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "Vimta Labs",
@@ -41791,14 +41720,12 @@
   },
   {
    "company": "Vinyas Innovativ",
-   "fingerprint": "c9d0cd73ceadcbdd",
-   "checkedOn": "2026-10-23",
    "lines": {
     "heading": "How full the plant will be once the new space is in (May 2026)",
     "items": [
      {
       "name": "Overall",
-      "size": "about ₹2,000–2,100cr of sales a year at full use, almost 4x FY26 revenue of ₹518cr (management)",
+      "size": "about ₹2,000–2,100cr of sales a year at full use, almost 4x current revenue (management, May 2026)",
       "usedPct": 37.5,
       "usedLabel": "35–40% used",
       "note": "High-mix, low-volume defence work will not run at peak use"
@@ -41820,29 +41747,31 @@
    "timeline": [
     {
      "when": "H1 FY27",
-     "tone": "next",
+     "tone": "done",
      "milestones": [
       "vinyas-innovativ-expansion-25k-m1"
      ],
-     "sub": "Capacity expected about 2–3 months after the 29 May 2026 call, i.e. about Aug–Sep 2026; no update seen by 23 Oct. Customers then qualify the new lines"
+     "sub": "Original target, missed. The May 2026 plan was to finish the expansion about Aug–Sep 2026"
+    },
+    {
+     "when": "End of FY27",
+     "tone": "next",
+     "text": "25,000 sq ft space now expected, after a delay",
+     "sub": "Customers then qualify the new lines"
     },
     {
      "when": "After that",
      "tone": "later",
-     "text": "Filling the new space at about 25–30% growth a year; no big capex planned"
+     "text": "Filling the new space; no big capex planned"
     }
    ],
    "notes": [
     "SMT board-assembly lines, each good for ₹500–600cr of sales, plus cable, electro-mechanical and system-integration areas",
-    "The expansion takes total capacity to about ₹2,000–2,100cr of sales, almost 4 times FY26 revenue of ₹518cr; management does not aim to reach peak use (high-mix, low-volume defence work)"
+    "The expansion takes total capacity to about ₹2,000–2,100cr of sales, almost 4 times current revenue as of May 2026; management does not aim to reach peak use (high-mix, low-volume defence work)"
    ],
-   "source": "H2 FY26 call (29 May 2026, official NSE transcript) and sector note",
-   "recheck": {
-    "changes": [
-     "Restored figures the check had dropped, now confirmed in the official 29 May 2026 transcript: FY26 revenue ₹518cr (size label and note), 25–30% growth a year (later stop), capacity in about 2–3 months (H1 FY27 stop)",
-     "Source-date correction re-quoted from the official filing (call held 29 May 2026)"
-    ]
-   }
+   "source": "H2 FY26 call (May 2026) and sector note",
+   "fingerprint": "ee874f9f3d74bf1d",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "Virtuoso Optoelectro",
@@ -42490,8 +42419,6 @@
   },
   {
    "company": "WeWork India",
-   "fingerprint": "4856c9057e95d159",
-   "checkedOn": "2026-10-23",
    "lines": {
     "heading": "How full the centres are (Q1 FY27)",
     "items": [
@@ -42524,7 +42451,7 @@
    },
    "adds": [
     {
-     "heading": "What signed leases and LOIs add (about 22,000 desks in H1 FY27; 10.3m sq ft and about 1.55 lakh desks by March 2027; the rest after)",
+     "heading": "What signed leases and LOIs add (about 18,400 desks added in H1 FY27 and 4,500 more in October; 1.50–1.55 lakh desks expected by March 2027; the rest after)",
      "projectId": "wework-india-fy27-desks",
      "bars": [
       {
@@ -42532,25 +42459,27 @@
        "sub": "to about 12m sq ft contracted",
        "base": 9.1,
        "add": 2.9,
-       "baseLabel": "today 9.1m sq ft",
+       "baseLabel": "June 2026: 9.1m sq ft",
        "addLabel": "+2.9m sq ft",
        "right": "+32%"
       },
       {
        "name": "Desks",
        "sub": "to about 1.79 lakh",
-       "base": 1.34,
-       "add": 0.44,
-       "baseLabel": "today 1.34 lakh",
-       "addLabel": "+0.44 lakh (about 44,000)",
-       "right": "about +33%"
+       "base": 1.45,
+       "add": 0.34,
+       "baseLabel": "September: about 1.45 lakh",
+       "addLabel": "about +0.34 lakh",
+       "right": "about +23%"
       }
      ],
      "notes": [
-      "Managed offices, already sold to a client, open full: almost 6,000 of the roughly 20,000 desks due by October, and nearly 7,000 of Q2's openings (Q1 FY27 call); in May the share was put at over 40% of the 14,000 desks then due in Q1",
+      "Q1 FY27 call: about 44,000 desks locked in, 32% more capacity than the about 1.34 lakh desks at June",
+      "Q1 FY27 call had planned about 22,000 desks to open in H1 FY27",
+      "Managed offices, already sold to a client, open full: almost 6,000 of the roughly 20,000 desks then due by October, and nearly 7,000 of Q2's openings (Q1 FY27 call); in May the share was put at over 40% of the 14,000 desks then due in Q1",
       "FY28 and FY29 supply already in negotiation"
      ],
-     "caveat": "Desk figures don't quite add up: 133,600 desks + nearly 44,000 is about 177,600, but the company says about 179,000"
+     "caveat": "Desk figures don't quite add up: about 1.34 lakh desks at June + about 44,000 is about 1.78 lakh, but the company says about 1.79 lakh"
     }
    ],
    "money": {
@@ -42561,6 +42490,14 @@
       "right": "₹500–600cr in FY27; ₹188cr spent in Q1",
       "status": "building",
       "projectId": "wework-india-fy27-desks"
+     },
+     {
+      "name": "Hyderabad managed office for Amgen",
+      "sub": "Phoenix Equinox; funded from the company's own cash and/or debt",
+      "total": 144,
+      "right": "About ₹144cr",
+      "status": "planned",
+      "projectId": "wework-india-hyderabad-managed-office-for"
      }
     ]
    },
@@ -42571,18 +42508,34 @@
      "text": "About half a million sq ft (about 7,000 desks) opened in the quarter; almost 6,000 more desks opened in July, before the 17 Jul call"
     },
     {
+     "when": "Q2 FY27",
+     "tone": "done",
+     "text": "About 1.45 lakh desks at September (Q2 FY27 call)"
+    },
+    {
      "when": "Q3 FY27",
-     "tone": "next",
+     "tone": "done",
      "milestones": [
       "wework-india-fy27-desks-m1"
      ],
+     "text": "Amgen managed office in Hyderabad reported in an exchange filing (25 Dec 2026)",
      "sub": "Q1 FY27 call: about 20,000 more desks open by October"
     },
     {
      "when": "Q4 FY27",
      "tone": "next",
      "milestones": [
-      "wework-india-fy27-desks-m2"
+      "wework-india-fy27-desks-m2",
+      "wework-india-hyderabad-managed-office-for-m1",
+      "wework-india-hyderabad-managed-office-for-m2"
+     ],
+     "sub": "Management cut the desk target on the Q2 FY27 call (4 Nov 2026): 1.50–1.55 lakh desks expected by March 2027"
+    },
+    {
+     "when": "Q2 FY28",
+     "tone": "next",
+     "milestones": [
+      "wework-india-hyderabad-managed-office-for-m3"
      ]
     },
     {
@@ -42592,15 +42545,13 @@
     }
    ],
    "notes": [
-    "Bengaluru is the largest market: 30 centres and about 52,000 desks"
+    "Bengaluru is the largest market: 30 centres and about 52,000 desks",
+    "Hyderabad (Phoenix Equinox): about 3.14 lakh sq ft across five floors in two towers, about 4,256 desks, leased to be fitted out and run for Amgen",
+    "Amgen agreement: 31 months, worth ₹464.2cr excluding taxes; handovers planned in three phases from 15 February to 1 July 2027"
    ],
-   "source": "Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026) and sector note",
-   "recheck": {
-    "changes": [
-     "Managed-office note now leads with the Q1 FY27 call (almost 6,000 of ~20,000 desks due by October; nearly 7,000 in Q2), with May's 'over 40%' as dated history; matching correction added to the project text, which credited the 40% to the Q1 call",
-     "Q1 FY27 stop: the official text says almost 6,000 desks opened in July (not that all 6,000 were managed offices); wording fixed"
-    ]
-   }
+   "source": "Exchange filing (25 Dec 2026), Q2 FY27 call (Nov 2026), Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026) and sector note",
+   "fingerprint": "0344d3115d7f0507",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "Wheels India",
@@ -43547,8 +43498,6 @@
   },
   {
    "company": "Apsis Aerocom",
-   "fingerprint": "07ec4a135e684711",
-   "checkedOn": "2026-11-07",
    "lines": {
     "heading": "How full the plant is (June 2026)",
     "items": [
@@ -43558,8 +43507,7 @@
       "usedPct": 100,
       "usedLabel": "fully used (MD)",
       "tight": true,
-      "tightLabel": "turning work away",
-      "note": "Order book ₹40.5cr and a pipeline above ₹100cr, of which it usually wins about 30%"
+      "tightLabel": "turning work away"
      }
     ]
    },
@@ -43599,11 +43547,11 @@
    "timeline": [
     {
      "when": "Q2 FY27",
-     "tone": "next",
+     "tone": "done",
      "milestones": [
       "apsis-aerocom-unit-2-m1"
      ],
-     "sub": "The June call's opening remarks said July or tentatively August; no start announced yet"
+     "sub": "Started 14 August 2026; the June call's opening remarks had said July or tentatively August"
     },
     {
      "when": "Q3 FY27",
@@ -43630,7 +43578,14 @@
      "text": "Goal of ₹500cr of revenue a year"
     }
    ],
-   "source": "H2 FY26 call (5 Jun 2026) and sector note"
+   "notes": [
+    "Unit 2 is a precision-machining plant at the Hitech Defence and Aerospace Park, Devanahalli, near Bengaluru airport",
+    "Imported machines from Europe and Japan have 6–10 month lead times",
+    "The delayed start already cost FY26 margin (rent, power and staff without revenue)"
+   ],
+   "source": "H2 FY26 call (5 Jun 2026) and sector note",
+   "fingerprint": "d2a996bb3a85e451",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "Arisinfra Solutions",
@@ -44496,19 +44451,17 @@
   },
   {
    "company": "Horizon Industrial Parks",
-   "fingerprint": "fd591bcf146e6007",
-   "checkedOn": "2026-11-07",
    "lines": {
     "heading": "How full the parks are (Q2 FY27)",
     "items": [
      {
       "name": "Stabilised parks",
-      "size": "about 31.5 mn sq ft completed",
+      "size": "about 31.5 mn sq ft completed (October 2026)",
       "usedPct": 94,
       "usedLabel": "about 94% let",
       "tight": true,
       "tightLabel": "nearly full",
-      "note": "Was 95% before this year's deliveries; a little over 1 mn sq ft of new space not yet let, usually let within 6–9 months"
+      "note": "Was 95% before the new deliveries; a little over 1 mn sq ft of newly delivered space not yet let"
      }
     ]
    },
@@ -44528,7 +44481,9 @@
       }
      ],
      "notes": [
-      "2.7 mn sq ft delivered in H1 (1.8 mn in Q2); FY27 leasing target 6.5 mn sq ft, 4.4 mn done in H1 (1.2 mn of it re-let at 12% higher rents)"
+      "New warehouses and factory buildings on owned land, about two-thirds built before leases are signed",
+      "2.7 mn sq ft delivered in H1 (six buildings; 1.8 mn sq ft in Q2), on track for 6 mn sq ft; FY27 leasing target 6.5 mn sq ft, 4.4 mn done in H1",
+      "Incremental rents about ₹30–35 a sq ft a month on big parks; 11–12% yield on cost"
      ],
      "caveat": "28.5 + 6 is about 34.5 mn sq ft; management says 'nearly 35'"
     },
@@ -44538,7 +44493,7 @@
      "bars": [
       {
        "name": "In-city centres",
-       "sub": "17 sites with 6.9 mn sq ft in all",
+       "sub": "17 sites with 6.9 mn sq ft in all, in seven cities",
        "base": 0.79,
        "add": 6,
        "baseLabel": "operating about 0.79 mn sq ft (May 2026)",
@@ -44547,16 +44502,24 @@
       }
      ],
      "notes": [
-      "About ₹4,500 a sq ft to build; rents 2.5–3 times big parks (about ₹70–75 a sq ft a month); 13–14% yield on cost after CWC's revenue share; up to about 25% of revenue when complete"
+      "Multi-storey logistics buildings inside cities for quick commerce and last-mile delivery; leasing talks at Pimpri (Pune) are advanced",
+      "About ₹4,500 a sq ft to build; rents 2.5–3 times big parks (about ₹70–75 a sq ft a month); 13–14% yield on cost after CWC's revenue share; management says up to about 25% of revenue when complete"
      ],
-     "caveat": "13 of the sites are on CWC land whose tender is challenged in the Delhi High Court; the case is pending and building continues"
+     "caveat": "13 of the sites are on Central Warehousing Corporation (CWC) land under a 45-year revenue-share concession. The CWC tender is challenged in the Delhi High Court; the case is pending and building continues"
     }
    ],
    "timeline": [
     {
      "when": "H1 FY27",
      "tone": "done",
-     "text": "2.7 mn sq ft delivered and 4.4 mn sq ft leased; IPO money cut net debt to ₹2,765cr by September",
+     "text": "2.7 mn sq ft delivered and 4.4 mn sq ft leased",
+     "milestones": []
+    },
+    {
+     "when": "Q3 FY27",
+     "tone": "done",
+     "text": "December 2026: board approved buying out the remaining minority stakes in eight park subsidiaries (20%) and Onirique Builders (49%), plus all of HIP Green Energy",
+     "sub": "Agreements still to be signed",
      "milestones": []
     },
     {
@@ -44575,17 +44538,20 @@
      ]
     },
     {
-     "when": "In 4–5 years",
+     "when": "Later",
      "tone": "maybe",
-     "text": "Remaining owned land (about 29 mn sq ft) built out, doubling the large-park footprint",
+     "text": "About 29 mn sq ft more can be built on owned land",
      "milestones": []
     }
    ],
    "notes": [
-    "Contracted rent run-rate about ₹1,004cr a year in October 2026 (about ₹970cr at June), with about 2 mn sq ft of pre-commitments to deliver over 3–4 quarters",
-    "Planned capex ₹1,500–2,000cr over three years (prospectus), a third from own cash; acquisitions to restart within a quarter or two; about 40 MW of rooftop solar so far at 18–20% yield"
+    "46 assets in 10 markets, on 2,300 acres of fully paid land",
+    "Contracted rent run-rate about ₹1,004cr a year in October 2026 (₹967–970cr at June), on 94% stabilised occupancy and about 2 mn sq ft of pre-commitments",
+    "Planned capex ₹1,500–2,000cr over three years (prospectus), with new buildings mostly financed by construction loans; acquisitions to restart within a quarter or two"
    ],
-   "source": "Q2 FY27 call (Oct 2026), Q1 FY27 call (Sep 2026) and sector note"
+   "source": "Exchange filing, 2026-12-22; earlier: Q2 FY27 call (Oct 2026), Q1 FY27 call (Sep 2026) and sector note",
+   "fingerprint": "ab98665b2535279d",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "Hy-Tech Engineers",
@@ -48621,7 +48587,6 @@
   },
   {
    "company": "Sigma Advanced Systems",
-   "checkedOn": "2026-11-10",
    "lines": {
     "heading": "How full the Indian plants are (Q2 FY27)",
     "items": [
@@ -48673,7 +48638,7 @@
      },
      {
       "name": "Acquisitions",
-      "sub": "companies with about $100–150m (roughly ₹850–1,300cr) of revenue each in the UK, Europe or the US, EBITDA-positive only; new equity by QIP, preferential, rights or other routes, roughly 17% more shares at the November price",
+      "sub": "companies with about $100–150m (roughly ₹850–1,300cr) of revenue each in the UK, Europe or the US, EBITDA-positive only, to win new aircraft and engine customers and move work to India (as with Nasmyth and Bromford); number of deals not decided; new equity by QIP, preferential, rights or other routes, roughly 17% more shares at the November price",
       "right": "up to ₹3,000cr",
       "status": "planned",
       "projectId": "sigma-advanced-systems-acquisitions"
@@ -48685,7 +48650,7 @@
      "when": "Q2 FY27",
      "tone": "done",
      "text": "Sri City production started (September 2026), first parts shipped to Sigma UK and first Rolls-Royce source-change steps done",
-     "sub": "The Q1 FY27 presentation (17 Aug 2026) had said Q3 FY27"
+     "sub": "The Q1 FY27 presentation (17 Aug 2026) had reported operational readiness and a Q3 FY27 start; on 10 Sep 2026 the start was slightly ahead of that"
     },
     {
      "when": "Q3 FY27",
@@ -48717,11 +48682,11 @@
     "About £8–9m went into the UK plants (machines, automation and working capital); management says capex already made covers the next few years, and growth beyond that is planned through acquisitions"
    ],
    "source": "Q2 FY27 call (6 Nov 2026), Q2 FY27 presentation, press release of 10 Sep 2026, Q1 FY27 presentation (Aug 2026), board outcome of 6 Nov 2026",
-   "fingerprint": "b533e4ebd2d85d51"
+   "fingerprint": "d974538fd303d37b",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "Tonbo Imaging",
-   "checkedOn": "2026-11-10",
    "money": {
     "heading": "The one big project and how it is funded",
     "items": [
@@ -48765,7 +48730,8 @@
     "A third product line, called an option rather than short-term revenue: letters of intent for 11 units (5 Indian Navy as a minimum order, 6 for a European customer); quoted price about ₹200cr a system in India and about $25m abroad"
    ],
    "source": "Q2 FY27 call (6 Nov 2026), investor presentation (Nov 2026), RHP (Oct 2026), Q2 FY27 results",
-   "fingerprint": "738d0f322e3978c6"
+   "fingerprint": "4f2f40ac8b53ef26",
+   "checkedOn": "2026-12-26"
   },
   {
    "company": "Fidel Softech",

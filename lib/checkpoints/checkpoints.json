@@ -74299,6 +74299,39 @@
    "project": "kaynes-technology-pcb",
    "createdOn": "2026-12-25",
    "status": "pending"
+  },
+  {
+   "id": "wework-india-hyderabad-managed-office-for-m1",
+   "company": "WeWork India",
+   "sector": "Commercial Services",
+   "text": "Phase 1 handover, 1,23,231 sq ft (15 February 2027)",
+   "due": "Q4 FY27",
+   "createdOn": "2026-12-26",
+   "status": "pending",
+   "project": "wework-india-hyderabad-managed-office-for",
+   "promise": true
+  },
+  {
+   "id": "wework-india-hyderabad-managed-office-for-m2",
+   "company": "WeWork India",
+   "sector": "Commercial Services",
+   "text": "Phase 2 handover, 53,424 sq ft (22 March 2027)",
+   "due": "Q4 FY27",
+   "createdOn": "2026-12-26",
+   "status": "pending",
+   "project": "wework-india-hyderabad-managed-office-for",
+   "promise": true
+  },
+  {
+   "id": "wework-india-hyderabad-managed-office-for-m3",
+   "company": "WeWork India",
+   "sector": "Commercial Services",
+   "text": "Phase 3 handover, 1,36,978 sq ft (1 July 2027)",
+   "due": "Q2 FY28",
+   "createdOn": "2026-12-26",
+   "status": "pending",
+   "project": "wework-india-hyderabad-managed-office-for",
+   "promise": true
   }
  ]
 }
