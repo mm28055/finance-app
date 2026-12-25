@@ -1,71 +1,6 @@
 {
- "updated": "2026-12-24T20:28:37.385Z",
+ "updated": "2026-12-25T20:13:21.155Z",
  "events": [
-  {
-   "company": "Avanti Feeds",
-   "sector": "Food Products",
-   "kind": "results",
-   "date": "2026-11-10",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_11876_WebXMLFile_20261026_183346994.xml"
-  },
-  {
-   "company": "Fujiyama Power Systems",
-   "sector": "Solar PV Cells EPC",
-   "kind": "call",
-   "date": "2026-11-10",
-   "time": "12:00 pm",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/UTLSOLAR2024_04112026111228_NSE_BSE_Conference_Call_10_11_2026.pdf"
-  },
-  {
-   "company": "Hind Rectifiers",
-   "sector": "Industrial - Railway",
-   "kind": "results",
-   "date": "2026-11-10",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2481_WebXMLFile_20261103_123407715.xml"
-  },
-  {
-   "company": "Matrimony.com",
-   "sector": "Platform Cos",
-   "kind": "results",
-   "date": "2026-11-10",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_15475_WebXMLFile_20261029_152734633.xml"
-  },
-  {
-   "company": "Midwest",
-   "sector": "Mining & Metals Recycle",
-   "kind": "results",
-   "date": "2026-11-10",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_24639_WebXMLFile_20261104_152313434.xml"
-  },
-  {
-   "company": "Rentomojo",
-   "sector": "Platform Cos",
-   "kind": "results",
-   "date": "2026-11-10",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_28271_WebXMLFile_20261104_165506886.xml"
-  },
-  {
-   "company": "Suraksha Diagnostic",
-   "sector": "Healthcare Diagnostic",
-   "kind": "results",
-   "date": "2026-11-10",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_24149_WebXMLFile_20261105_152155140.xml"
-  },
-  {
-   "company": "Titagarh Railsystems",
-   "sector": "Industrial - Railway",
-   "kind": "results",
-   "date": "2026-11-10",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2744_WebXMLFile_20261105_215638217.xml"
-  },
   {
    "company": "Glottis",
    "sector": "Logistics",
@@ -2479,6 +2414,14 @@
    "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_1885_WebXMLFile_20261222_164318927.xml"
   },
   {
+   "company": "Medplus",
+   "sector": "Retail",
+   "kind": "results",
+   "date": "2027-01-28",
+   "quarter": "Q3 FY27",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_19887_WebXMLFile_20261225_165028405.xml"
+  },
+  {
    "company": "Navin Fluorine Intl",
    "sector": "Chemicals",
    "kind": "results",
@@ -2518,6 +2461,22 @@
    "time": "8:00 am",
    "quarter": "Q3 FY27",
    "url": "https://nsearchives.nseindia.in/corporate/FRACTAL_24122026133446_BM_Intimation_Earnings_call.pdf"
+  },
+  {
+   "company": "Amara Raja Energy",
+   "sector": "Auto Related",
+   "kind": "results",
+   "date": "2027-02-05",
+   "quarter": "Q3 FY27",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_421_WebXMLFile_20261225_175312724.xml"
+  },
+  {
+   "company": "BASF India",
+   "sector": "Chemicals",
+   "kind": "results",
+   "date": "2027-02-10",
+   "quarter": "Q3 FY27",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_203_WebXMLFile_20261225_145304515.xml"
   }
  ]
 }
