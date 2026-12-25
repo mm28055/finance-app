@@ -2,7 +2,8 @@
 
 import React, { useEffect, useState } from 'react';
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import localFont from "next/font/local";
+import "./fonts/inter.css";
 import "./globals.css";
 // Trigger Vercel Rebuild - Database Migration Update
 import { Sidebar } from "@/components/Sidebar";
@@ -14,10 +15,18 @@ import { Toaster } from 'sonner';
 import { Menu } from 'lucide-react';
 import { VisitorCounter } from "@/components/VisitorCounter";
 
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
-  variable: "--font-inter"
+// The font's files sit in app/fonts, so building the site never needs Google (a failed fetch stopped
+// the 25 Dec 2026 publish).
+const inter = localFont({
+  src: "./fonts/inter-latin.woff2",
+  weight: "300 600",
+  variable: "--font-inter",
+  adjustFontFallback: false,
+  fallback: ["Inter More", "Inter Fallback"],
+  declarations: [{
+    prop: "unicode-range",
+    value: "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+  }],
 });
 
 import { Providers } from "@/components/Providers";
