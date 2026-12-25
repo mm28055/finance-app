@@ -80,10 +80,16 @@ export function generalDocLabel(name: string, hintText?: string | null): string 
     return `${kind === 'AGM' ? 'AGM' : 'Special call'} · ${parseInt(m[2], 10)} ${m[3]} ${m[4]}`;
 }
 
-/** Short form for tooltips: "AGM, 23 Sep" / "special call, 5 Sep". */
+/** 1st, 2nd, 3rd, 11th, 30th. */
+export function ordinal(n: number): string {
+    const s = n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th';
+    return `${n}${s}`;
+}
+
+/** Short form for tooltips: "AGM, Sep 23rd, 26" / "special call, Sep 5th, 26". */
 export function generalDocSource(name: string, hintText?: string | null): string | null {
     const m = (name || '').trim().match(SLOT_RE);
     if (!m) return null;
     const kind = generalKindFromName(name) || generalKindFromText(hintText);
-    return `${kind === 'AGM' ? 'AGM' : 'special call'}, ${parseInt(m[2], 10)} ${m[3]}`;
+    return `${kind === 'AGM' ? 'AGM' : 'special call'}, ${m[3]} ${ordinal(parseInt(m[2], 10))}, ${m[4].slice(2)}`;
 }

@@ -8,6 +8,7 @@ import remarkGfm from 'remark-gfm';
 import type { CompanyFinancials } from './FinancialMatrix';
 import { useHoverOpen } from '@/lib/hover-open';
 import { isDeltaHeading } from '@/lib/brief-sections';
+import { ordinal } from '@/lib/doc-label';
 
 /** Tables inside a call brief: names on the left, figures lined up on the right, clear gaps between columns.
  *  The model's own column alignment (the `style` it carries) is dropped so every brief looks the same. */
@@ -429,8 +430,8 @@ export function AnalysisPanel({
                             }`}
                         title={item.quarter}
                     >
-                        {/* "Q1 FY27" reads "Q1 27", and "Special call · 25 Sep 2026" reads "Special · 25 Sep" (full name on hover), to keep the row short. */}
-                        {item.quarter.replace(/\bFY(\d\d)\b/, '$1').replace(/^Special call · /, 'Special · ').replace(/^((?:Special|AGM) · \d{1,2} \w{3}) \d{4}$/, '$1')}
+                        {/* "Q1 FY27" reads "Q1 27", and "Special call · 25 Sep 2026" reads "Special · Sep 25th, 26" (the owner's format, 25 Dec 2026). */}
+                        {item.quarter.replace(/\bFY(\d\d)\b/, '$1').replace(/^(Special|AGM)(?: call)? · (\d{1,2}) (\w{3}) \d\d(\d\d)$/, (_, kind, d, mon, yy) => `${kind} · ${mon} ${ordinal(+d)}, ${yy}`)}
                     </button>
                 ))}
 
