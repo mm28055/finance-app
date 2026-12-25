@@ -149,7 +149,7 @@ export interface SectorData {
 }
 
 // `toolbarExtras` (help, session list, Filings, transcript counts) sits on the search row, to its right.
-export const SectorList = ({ sectors, noteIndex, toolbarExtras }: { sectors: SectorData[]; noteIndex: NoteIndex; toolbarExtras?: React.ReactNode }) => {
+export const SectorList = ({ sectors, noteIndex, hiddenNames, toolbarExtras }: { sectors: SectorData[]; noteIndex: NoteIndex; hiddenNames?: string[]; toolbarExtras?: React.ReactNode }) => {
     // Keep the card servers awake while the page is open, so cards open without a wake-up delay.
     useEffect(() => {
         warmCardRoutes();
@@ -520,6 +520,7 @@ export const SectorList = ({ sectors, noteIndex, toolbarExtras }: { sectors: Sec
                     count={s.companies.length}
                     companies={s.companies}
                     allCompanies={allCompanies}
+                    hiddenNames={hiddenNames}
                     defaultOpen={searchQuery.length > 0 || convictionFilter !== 'ALL' || guidanceOnly || scoreBand !== null || bigMoveOnly || holdingOnly || !!activeTag || !!activeTheme}
                 >
                     {(() => {

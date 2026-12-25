@@ -22,11 +22,13 @@ interface SectorSectionProps {
     companies?: EnrichedCompany[];
     /** Every company on the dashboard, for notes that discuss a company since moved elsewhere. */
     allCompanies?: EnrichedCompany[];
+    /** Companies the sector charts leave out (hidden, while "Show hidden" is off). */
+    hiddenNames?: string[];
     children: React.ReactNode;
     defaultOpen?: boolean;
 }
 
-export function SectorSection({ name, hasNote = false, count, companies = [], allCompanies, children, defaultOpen = false }: SectorSectionProps) {
+export function SectorSection({ name, hasNote = false, count, companies = [], allCompanies, hiddenNames, children, defaultOpen = false }: SectorSectionProps) {
     // ZPortfolio opens, and shows its buttons, only when signed in (owner's request, 24 Dec 2026).
     const { isAdminMode } = useAdmin();
     const label = sectorLabel(name);
@@ -160,7 +162,7 @@ export function SectorSection({ name, hasNote = false, count, companies = [], al
             {/* Sector Overview */}
             {isOpen && panel === 'overview' && hasNote && (
                 overview ? (
-                    <SectorOverview overview={overview} companies={companies} lookup={allCompanies} />
+                    <SectorOverview overview={overview} companies={companies} lookup={allCompanies} hiddenNames={hiddenNames} />
                 ) : (
                     <div className="ml-5 max-md:ml-0 mb-2 px-4 py-6 bg-white border border-gray-200 rounded-xl text-xs text-gray-400">
                         {overviewFailed ? (

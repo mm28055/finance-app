@@ -27,6 +27,8 @@ export default async function Home() {
       return { ...s, companies, stats: { ...s.stats, companies: companies.length } };
     })
     .filter(s => s.companies.length > 0);
+  // The sector charts come from the notes, not from this list, so they need the names to leave out.
+  const hiddenNames = showHidden ? [] : allSectors.flatMap(s => s.companies.filter(isHiddenCo).map(c => c.name));
 
   return (
     <main className="min-h-screen bg-[#FAFBFC] p-6 pt-0 max-md:p-3">
@@ -36,6 +38,7 @@ export default async function Home() {
         <SectorList
           sectors={sectorList}
           noteIndex={noteIndex()}
+          hiddenNames={hiddenNames}
           toolbarExtras={
             <>
               <SessionTodos todos={todos} />

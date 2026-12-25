@@ -643,15 +643,39 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
 }
 
 /**
+ * The note without the hidden companies (lib/hidden): out of the company list, and out of the chart
+ * figures too, so the colour scale is set only by the companies on show.
+ */
+function withoutHidden(note: SectorOverviewData, hidden: Set<string>): SectorOverviewData {
+    const shown = (company: string) => !hidden.has(company.trim().toLowerCase());
+    const keep = <T,>(values: Record<string, T>) => Object.fromEntries(Object.entries(values).filter(([c]) => shown(c)));
+    return {
+        ...note,
+        verdicts: note.verdicts.filter(v => shown(v.company)),
+        metrics: note.metrics?.map(m => ({
+            ...m,
+            values: keep(m.values),
+            yearly: m.yearly && { ...m.yearly, values: keep(m.yearly.values) },
+        })),
+        buckets: note.buckets?.map(b => ({ ...b, note: withoutHidden(b.note, hidden) })).filter(b => b.note.verdicts.length > 0),
+    };
+}
+
+/**
  * Large sectors are split into a few business-model groups ("buckets"), each a
  * complete note with its own two tabs. The page shows one tab per group above
  * the note; a plain sector renders its single note directly.
  */
-export function SectorOverview({ overview, companies, lookup }: {
+export function SectorOverview({ overview: fullNote, companies, lookup, hiddenNames }: {
     overview: SectorOverviewData;
     companies: EnrichedCompany[];
     lookup?: EnrichedCompany[];
+    /** Companies to leave out of the charts (hidden, while "Show hidden" is off). */
+    hiddenNames?: string[];
 }) {
+    const overview = React.useMemo(() => hiddenNames?.length
+        ? withoutHidden(fullNote, new Set(hiddenNames.map(n => n.trim().toLowerCase())))
+        : fullNote, [fullNote, hiddenNames]);
     const buckets = overview.buckets;
     const [active, setActive] = React.useState(0);
     if (!buckets?.length) return <SingleSectorOverview overview={overview} companies={companies} lookup={lookup} />;
