@@ -9,7 +9,7 @@ const near = (a: number, b: number) => Math.abs(a - b) <= Math.max(0.051, Math.a
 
 /**
  * Numbers in `text` that are neither in `known` nor simple arithmetic on two figures of `close` (the passage or facts
- * the text rests on): a sum, a difference, a share, a rate of growth, or lakh/million/billion to crore.
+ * the text rests on): a known figure rounded (482 for 481.8), a sum, a difference, a share, a rate of growth, or lakh/million/billion to crore.
  */
 export function strayNumbers(text: string, known: string, close: string): number[] {
     const have = numbersIn(known), base = [...new Set(numbersIn(close))].slice(0, 150);
@@ -22,7 +22,8 @@ export function strayNumbers(text: string, known: string, close: string): number
         }
         return false;
     };
-    return [...new Set(numbersIn(text))].filter(n => !set.has(n) && !derived(n));
+    const rounded = (n: number) => have.some(h => near(n, h) && Number(h.toFixed(String(n).split('.')[1]?.length || 0)) === n);
+    return [...new Set(numbersIn(text))].filter(n => !set.has(n) && !rounded(n) && !derived(n));
 }
 
 /** The stretch of the source around a quote, or '' when the quote is not there. */
