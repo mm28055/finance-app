@@ -125,6 +125,7 @@ function figures(html: string, url: string, view: LiveFigures['view'], cash: Rec
         ocf: align(cf, 'Cash from Operating'), fcf: align(cf, 'Free Cash Flow'),
         // Spending on fixed assets, as the notes measured it (Screener's "Fixed assets purchased").
         capex: pl.cols.map(c => { const v = num(bought[c]); return v === null ? null : -v; }),
+        dep: pl.row('Depreciation'),
         roce: align(ra, 'ROCE'), roe: align(ra, 'ROE'), ccc: align(ra, 'Cash Conversion Cycle'),
         b: bs.cols, borrow: bs.row('Borrowings', 'Borrowing'), cash: bs.cols.map(c => num(cash[c])), inv: bs.row('Investments'),
         block: bs.row('Fixed Assets', 'Net Block'), equity, assets: bs.row('Total Assets'),

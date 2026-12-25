@@ -23,6 +23,8 @@ export interface LiveFigures {
     y: string[]; sales: N[]; op: N[]; np: N[]; interest: N[]; ocf: N[];
     /** Screener's free cash flow; `capex` (fixed assets purchased) is preferred where read. */
     fcf: N[]; capex?: N[]; roce: N[]; roe: N[]; ccc: N[];
+    /** Depreciation for the year. */
+    dep?: N[];
     b: string[]; borrow: N[]; cash: N[]; inv: N[]; block: N[]; equity: N[]; assets: N[];
 }
 
@@ -211,7 +213,7 @@ function build(f: LiveFigures, company: string): Built {
     const netDebt = new Map<string, number>();
     borrow.forEach((b, k) => netDebt.set(k, b - (cash.get(k) ?? 0) - (cashLike ? inv.get(k) ?? 0 : 0)));
     const years = new Map([
-        ['sales', ys(f.sales)], ['op', ys(f.op)], ['np', ys(f.np)], ['interest', ys(f.interest)], ['ocf', ocf], ['fcf', fcf], ['capex', capex],
+        ['sales', ys(f.sales)], ['op', ys(f.op)], ['np', ys(f.np)], ['interest', ys(f.interest)], ['ocf', ocf], ['fcf', fcf], ['capex', capex], ['dep', ys(f.dep)],
         ['roce', ys(f.roce)], ['roe', ys(f.roe)], ['ccc', ys(f.ccc)],
         ['netDebt', netDebt], ['block', bs(f.block)], ['equity', bs(f.equity)], ['assets', bs(f.assets)],
     ]);
@@ -256,6 +258,15 @@ const avg = (b: Built, row: string, p: string) => {
     return now === undefined ? undefined : then === undefined ? now : (now + then) / 2;
 };
 
+/**
+ * A year's spending on fixed assets and depreciation, or null where the ratio would mislead: depreciation that
+ * rounds to nothing, or spending of exactly zero beside real depreciation (Screener has it under another line).
+ */
+const spendAndWear = (b: Built, p: string) => {
+    const capex = yv(b, 'capex', p), dep = yv(b, 'dep', p);
+    return capex === undefined || !dep || dep < 0 || (capex === 0 && dep >= 5) ? null : { capex, dep };
+};
+
 const QUARTERLY: Record<string, Calc> = {
     opm: (b, p) => { const s = qv(b, 'sales', p), o = qv(b, 'op', p); return s === undefined || o === undefined || s <= 0 ? null : round((o / s) * 100); },
     growth: (b, p) => { const now = qv(b, 'sales', p), then = qv(b, 'sales', prevQuarter(p, 4)); return now === undefined || then === undefined || then <= 0 ? null : round((now / then - 1) * 100); },
@@ -271,6 +282,7 @@ const YEARLY: Record<string, Calc> = {
     cash: (b, p) => { const op = yv(b, 'op', p); return op === undefined || op <= 0 ? null : ratio(yv(b, 'ocf', p), op); },
     fcf: (b, p) => ratio(yv(b, 'fcf', p), yv(b, 'sales', p), 100, 1),
     capex: (b, p) => ratio(yv(b, 'capex', p), yv(b, 'sales', p), 100, 1),
+    capexDep: (b, p) => { const v = spendAndWear(b, p); return v ? ratio(v.capex, v.dep, 1, 1) : null; },
     turnover: (b, p) => ratio(yv(b, 'sales', p), yv(b, 'block', p), 1, 1),
     leverage: (b, p, lender) => {
         if (lender) return ratio(yv(b, 'assets', p), yv(b, 'equity', p), 1, 1);
@@ -302,6 +314,7 @@ const EXTRAS: MetricSeries[] = [
     { key: 'npm', label: 'Net profit margin by quarter', unit: '%', periods: ['Q1'], scale: 'sequential', source: '', values: {} },
     { key: 'roe', label: 'Return on equity by year', unit: '%', periods: ['FY'], scale: 'sequential', source: '', values: {} },
     { key: 'turnover', label: 'Sales per ₹1 of fixed assets', unit: 'x', periods: ['FY'], scale: 'sequential', source: '', values: {} },
+    { key: 'capexDep', label: 'Capex ÷ depreciation', unit: 'x', periods: ['FY', '5 yrs'], scale: 'sequential', source: '', values: {} },
 ];
 const yearlyLabel = (label: string) => label.replace(/\s+by quarter$/i, ' by year').replace(/,\s*year on year$/i, ' by year');
 
@@ -321,6 +334,11 @@ const TOTALS: Record<string, (b: Built, years: string[]) => N> = {
         let x = 0, s = 0, n = 0;
         for (const y of ys) { const a = yv(b, 'capex', y), c = yv(b, 'sales', y); if (a !== undefined && c !== undefined) { x += a; s += c; n++; } }
         return n >= 3 && s > 0 ? round((x / s) * 100, 1) : null;
+    },
+    capexDep: (b, ys) => {
+        let x = 0, d = 0, n = 0;
+        for (const y of ys) { const v = spendAndWear(b, y); if (v) { x += v.capex; d += v.dep; n++; } }
+        return n >= 3 && d > 0 ? round(x / d, 1) : null;
     },
 };
 

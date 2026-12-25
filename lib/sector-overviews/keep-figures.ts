@@ -11,7 +11,7 @@ const TABLES = {
     q: { qSales: 'quarterly sales', qOp: 'quarterly operating profit', qGnpa: 'gross NPA', qNnpa: 'net NPA' },
     y: {
         sales: 'yearly sales', op: 'yearly operating profit', np: 'net profit', interest: 'interest', ocf: 'operating cash flow',
-        fcf: 'free cash flow', capex: 'fixed assets purchased', roce: 'ROCE', roe: 'ROE', ccc: 'cash conversion cycle',
+        fcf: 'free cash flow', capex: 'fixed assets purchased', dep: 'depreciation', roce: 'ROCE', roe: 'ROE', ccc: 'cash conversion cycle',
     },
     b: { borrow: 'borrowings', cash: 'cash', inv: 'investments', block: 'fixed assets', equity: 'equity', assets: 'total assets' },
 } as const;

@@ -33,7 +33,7 @@ export function chartedCompanies(): Map<string, Charted> {
         for (const v of view?.metrics?.length ? view.verdicts : []) {
             const k = v.company.trim().toLowerCase();
             if (out.has(k)) continue;
-            const series = view!.metrics!.filter(m => m.key !== 'orderCover' && m.values[v.company]?.some(x => x !== null && x !== undefined));
+            const series = view!.metrics!.filter(m => m.key !== 'orderCover' && m.key !== 'capexDep' && m.values[v.company]?.some(x => x !== null && x !== undefined));
             if (series.length) out.set(k, { company: v.company, series });
         }
     }

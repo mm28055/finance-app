@@ -21,6 +21,7 @@ const INFO: Record<string, ChartInfo> = {
     cash: { group: 'Cash and debt', short: 'Cash conversion', how: 'Cash from operations ÷ operating profit. “5 yrs” divides the five-year totals.' },
     fcf: { group: 'Cash and debt', short: 'Free cash', how: 'Cash from operations minus spending on fixed assets, ÷ sales. “5 yrs” divides the five-year totals.' },
     capex: { group: 'Cash and debt', short: 'Capex', how: 'Spending on fixed assets ÷ sales. “5 yrs” divides the five-year totals.' },
+    capexDep: { group: 'Cash and debt', short: 'Capex/depreciation', how: 'Spending on fixed assets ÷ depreciation for the year. Around 1x is roughly upkeep; 2x or more usually means expansion. “5 yrs” divides the five-year totals. Can look low just after a big plant opens, and high where old plants are mostly written off.' },
     leverage: { group: 'Cash and debt', short: 'Net debt', how: 'Borrowings minus cash, ÷ operating profit for the year. Where a company parks spare cash in investments, those count as cash. Below zero means more cash than debt.' },
     gnpa: { group: 'Bad loans', short: 'Gross', how: 'Bad loans ÷ total loans, as the lender reports it.' },
     nnpa: { group: 'Bad loans', short: 'Net', how: 'Bad loans minus money already set aside for them, ÷ loans, as the lender reports it.' },
