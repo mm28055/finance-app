@@ -1,6 +1,6 @@
 /**
  * Writes up each AGM and special call, the way Gemini writes up a results call: same prompt, same sections,
- * same place on the site. Claude (Opus, on the owner's plan) does it from the stored transcript; Gemini only
+ * same place on the site. Claude (Sonnet, on the owner's plan) does it from the stored transcript; Gemini only
  * stands in when Claude cannot be reached (25 Dec 2026, the owner's rule: Gemini writes results calls only).
  *
  * Nothing is queued: any AGM or special call without a write-up is due, and one that fails is due again the
@@ -12,7 +12,7 @@
 import 'dotenv/config';
 import { prisma } from '../lib/prisma';
 import { geminiBrief } from '../lib/gemini';
-import { claudeAvailable, claudeFirst, claudeTally } from '../lib/claude-cli';
+import { SONNET, claudeAvailable, claudeFirst, claudeTally } from '../lib/claude-cli';
 import { processTranscript } from '../lib/sync-service';
 import { parseAnalysisText } from '../lib/ai-analyst';
 import { afterCallAnalysis } from '../lib/call-batch';
@@ -75,7 +75,7 @@ async function main() {
     console.log(`${todo.length} AGMs and special calls to write up. ${claudeAvailable() ? 'Claude first.' : 'Claude is not available: Gemini.'}`);
 
     const stopAt = Date.now() + Number(arg('minutes') || 45) * 60000;
-    const writer = claudeFirst(geminiBrief, { hold: true, timeoutMs: 480000 });
+    const writer = claudeFirst(geminiBrief, { model: SONNET, hold: true, timeoutMs: 480000 });
     let saved = 0, failed = 0;
     const work = async () => {
         for (let t = todo.shift(); t; t = todo.shift()) {

@@ -1,6 +1,6 @@
 /**
  * A three-way read on each AGM and special call — positive, neutral or concerning — and one line on
- * what changed since the company's last results call. Written by Claude (Opus) in the 8pm job, from the
+ * what changed since the company's last results call. Written by Claude (Sonnet) in the 8pm job, from the
  * call's own transcript and the last results call's analysis, for calls without a read yet (Gemini Helium
  * when Claude cannot be reached; the 7am job catches up any call the night missed). Shown only in the Filings
  * panel's Calls tab (AGMs and special calls), never on the company row or card. Never touches the
@@ -14,15 +14,15 @@ import fs from 'fs';
 import path from 'path';
 import { prisma } from '../lib/prisma';
 import { geminiDeep } from '../lib/gemini';
-import { claudeFirst, claudeTally } from '../lib/claude-cli';
+import { SONNET, claudeFirst, claudeTally } from '../lib/claude-cli';
 import { generalSlotDate } from '../lib/doc-label';
 import type { CallRead, CallReadsStore } from '../lib/calls-read/types';
 
 const FILE = path.join(process.cwd(), 'lib/calls-read/reads.json');
 const arg = (n: string) => process.argv.find(a => a.startsWith(`--${n}=`))?.split('=').slice(1).join('=');
 const todayIst = () => new Date(Date.now() + 5.5 * 3600000).toISOString().slice(0, 10);
-/** Opus on the owner's Claude plan, with Gemini Helium as backup. */
-const reader = claudeFirst({ generateContent: (p: string) => geminiDeep.generateContent({ contents: [{ role: 'user', parts: [{ text: p }] }], generationConfig: { temperature: 0.2 } }) }, { hold: true, timeoutMs: 420000 });
+/** Sonnet (Opus until 25 Dec 2026) on the owner's Claude plan, with Gemini Helium as backup. */
+const reader = claudeFirst({ generateContent: (p: string) => geminiDeep.generateContent({ contents: [{ role: 'user', parts: [{ text: p }] }], generationConfig: { temperature: 0.2 } }) }, { model: SONNET, hold: true, timeoutMs: 420000 });
 const ask = async (prompt: string): Promise<string> => (await reader.generateContent(prompt)).response.text();
 
 async function main() {
