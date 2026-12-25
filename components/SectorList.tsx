@@ -1,11 +1,11 @@
 "use client";
-import React, { useState, useMemo, useEffect, useRef } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import { warmCardRoutes } from '@/lib/card-prefetch';
 import { CompanyRow } from './CompanyRow';
 import type { CompanyFinancials } from './FinancialMatrix';
 import { AnalysisResult } from '@/lib/ai-analyst';
 import { SectorSection } from './SectorSection';
-import { ChevronUp, Search } from 'lucide-react';
+import { ChevronDown, ChevronUp, Search } from 'lucide-react';
 import { meetsGuidanceThreshold, GUIDANCE_GROWTH_THRESHOLD } from '@/lib/guidance';
 import { isPortfolioSector } from '@/lib/portfolio';
 import { useTags } from '@/context/TagsContext';
@@ -197,20 +197,13 @@ export const SectorList = ({ sectors, noteIndex, hiddenNames, toolbarExtras }: {
     const [byBusiness, setByBusiness] = useState(false);
     useEffect(() => { if (localStorage.getItem('dashboard-by-business') === '1') setByBusiness(true); }, []);
     const toggleByBusiness = () => setByBusiness(v => { localStorage.setItem('dashboard-by-business', v ? '0' : '1'); return !v; });
-    // The whole toolbar can be minimised to a slim strip with just a search button. Remembered on this device.
+    // The whole toolbar can be minimised to a slim strip with just the search box. Remembered on this device.
     const [toolbarHidden, setToolbarHidden] = useState(false);
     useEffect(() => { try { setToolbarHidden(localStorage.getItem('dashboard-toolbar-hidden') === '1'); } catch { /* storage unavailable */ } }, []);
-    const searchInput = useRef<HTMLInputElement>(null);
-    const focusSearch = useRef(false);
     const minimiseToolbar = (hidden: boolean) => {
-        focusSearch.current = !hidden;
         setToolbarHidden(hidden);
         try { localStorage.setItem('dashboard-toolbar-hidden', hidden ? '1' : '0'); } catch { /* storage unavailable */ }
     };
-    // Opened from the search button: the cursor goes straight into the search box.
-    useEffect(() => {
-        if (!toolbarHidden && focusSearch.current) { focusSearch.current = false; searchInput.current?.focus({ preventScroll: true }); }
-    }, [toolbarHidden]);
     // A sector's companies split into its note's groups, in the note's order; companies the note
     // does not cover come last. Null when the sector has no groups.
     const groupCompanies = (sector: string, companies: EnrichedCompany[]) => {
@@ -374,27 +367,42 @@ export const SectorList = ({ sectors, noteIndex, hiddenNames, toolbarExtras }: {
         return <div className="text-gray-400 text-center py-10 text-sm">No companies found.</div>;
     }
 
+    // The same search box sits in the full toolbar and in the minimised strip.
+    const searchBox = (
+        <div className="relative flex-1 min-w-0">
+            <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
+            <input
+                type="text"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder={`Search ${totalCompanies} companies`}
+                className="w-full pl-10 max-md:pl-9 pr-4 max-md:pr-2 py-2 bg-gray-50 border border-gray-200 rounded-lg text-sm text-gray-700 placeholder:text-gray-400 focus:outline-none focus:border-[#A5C4E2] focus:ring-2 focus:ring-[#D4E5F7] transition-all"
+            />
+        </div>
+    );
+
     return (
         <div className="space-y-4">
-            {/* Toolbar minimised: only the search button, plus a reminder when a search or filter is still on */}
+            {/* Toolbar minimised: only the search box, plus a reminder when a search or filter is still on */}
             {toolbarHidden ? (
             <div className="sticky max-md:static top-0 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60 z-30 py-1 -mx-2 px-3 border-b border-gray-100 mb-2 flex items-center gap-2">
-                <button
-                    onClick={() => minimiseToolbar(false)}
-                    title="Show search and filters"
-                    aria-label="Show search and filters"
-                    className="p-1.5 rounded-lg border border-gray-200 bg-white text-gray-500 hover:border-[#6B9FCC] hover:text-[#4A7AAF] transition-colors"
-                ><Search className="w-4 h-4" /></button>
+                {searchBox}
                 {(anyFilter || searchQuery.trim()) && (
                     <>
-                        <span className="text-[10px] font-medium text-gray-600">{searchQuery.trim() ? `"${searchQuery.trim()}"` : 'Filter on'} · {countCompanies(filteredSectors)} of {totalCompanies} companies</span>
+                        <span className="shrink-0 text-[10px] font-medium text-gray-600" aria-live="polite">{anyFilter && 'Filter on · '}{countCompanies(filteredSectors)}<span className="max-md:hidden"> of {totalCompanies} companies</span></span>
                         <button
                             onClick={() => { clearFilters(); setSearchQuery(''); }}
                             title="Clear the search and every filter"
-                            className="px-2 py-0.5 text-[10px] font-medium rounded border bg-white text-gray-600 border-gray-300 hover:border-gray-400 hover:text-gray-800 transition-all"
+                            className="shrink-0 px-2 py-0.5 text-[10px] font-medium rounded border bg-white text-gray-600 border-gray-300 hover:border-gray-400 hover:text-gray-800 transition-all"
                         >✕ Clear</button>
                     </>
                 )}
+                <button
+                    onClick={() => minimiseToolbar(false)}
+                    title="Show all filters"
+                    aria-label="Show all filters"
+                    className="shrink-0 p-0.5 rounded text-gray-400 hover:text-gray-700 hover:bg-gray-100 transition-colors"
+                ><ChevronDown className="w-3.5 h-3.5" /></button>
             </div>
             ) : (
             /* Toolbar: Search + Sort + Conviction Filter */
@@ -406,17 +414,7 @@ export const SectorList = ({ sectors, noteIndex, hiddenNames, toolbarExtras }: {
                             {toolbarExtras}
                         </div>
                     )}
-                    <div className="relative flex-1 min-w-0">
-                        <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
-                        <input
-                            ref={searchInput}
-                            type="text"
-                            value={searchQuery}
-                            onChange={(e) => setSearchQuery(e.target.value)}
-                            placeholder={`Search ${totalCompanies} companies`}
-                            className="w-full pl-10 max-md:pl-9 pr-4 max-md:pr-2 py-2 bg-gray-50 border border-gray-200 rounded-lg text-sm text-gray-700 placeholder:text-gray-400 focus:outline-none focus:border-[#A5C4E2] focus:ring-2 focus:ring-[#D4E5F7] transition-all"
-                        />
-                    </div>
+                    {searchBox}
                     <div className="flex items-center flex-shrink-0 bg-gray-50 border border-gray-200 p-1 rounded-lg">
                         <button
                             onClick={() => setSortBy('marketCap')}
@@ -528,7 +526,7 @@ export const SectorList = ({ sectors, noteIndex, hiddenNames, toolbarExtras }: {
                 </div>
                 <button
                     onClick={() => minimiseToolbar(true)}
-                    title="Minimise to just a search button"
+                    title="Minimise to just the search box"
                     aria-label="Minimise search and filters"
                     className="shrink-0 p-0.5 rounded text-gray-400 hover:text-gray-700 hover:bg-gray-100 transition-colors"
                 ><ChevronUp className="w-3.5 h-3.5" /></button>
