@@ -66,5 +66,56 @@
     "failed": 0
    }
   }
+ },
+ {
+  "ended": "2026-12-26 01:47",
+  "ok": true,
+  "plan": {
+   "fiveHour": {
+    "used": 11,
+    "at": 11
+   },
+   "week": {
+    "used": 1,
+    "at": 83
+   }
+  },
+  "steps": {
+   "Filings": {
+    "claude": 36,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 23
+   },
+   "News and share moves": {
+    "claude": 13,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 17
+   },
+   "Dates": {
+    "claude": 1,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 0
+   },
+   "Cards from filings and news": {
+    "claude": 11,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 13
+   },
+   "Capacity pictures": {
+    "claude": 25,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 47
+   }
+  }
  }
 ]
