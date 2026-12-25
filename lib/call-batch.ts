@@ -13,6 +13,7 @@
  *        finished by the morning.
  * Since 24 Dec 2026 the profiles are no longer sent as a batch: Claude writes them at the end of the 8pm
  * job (scripts/refresh-profiles.ts), with Gemini as backup. Batches already sent are still collected.
+ * Results calls only since 25 Dec 2026: Claude writes up AGMs and special calls (scripts/write-special-calls.ts).
  * Pending batches are kept in SystemConfig (CALL_BATCHES, PROFILE_BATCHES). If a batch fails or
  * expires, or an answer cannot be read, that item is done live instead, so nothing is dropped.
  */

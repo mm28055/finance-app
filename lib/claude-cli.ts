@@ -106,14 +106,14 @@ let on = claudeAvailable(), failsInRow = 0, lastWhy = 'no Claude token', held = 
  * With `hold`, where CLAUDE_HOLD=1 (the 8pm job), a 5-hour limit stops the questions instead (HeldForLater): the
  * catch-up run asks Claude again, and there Gemini does stand in.
  */
-export function claudeFirst(fallback: TextModel, opts: { search?: boolean; hold?: boolean } = {}): TextModel {
+export function claudeFirst(fallback: TextModel, opts: { search?: boolean; hold?: boolean; timeoutMs?: number } = {}): TextModel {
     return {
         async generateContent(prompt: string) {
             const wait = () => { record('held', held); return new HeldForLater(`left for the catch-up run: ${held}`); };
             if (held && opts.hold) throw wait();
             if (on) {
                 try {
-                    const text = await askClaude(prompt, OPUS, opts.search ? 420000 : 180000, opts.search);
+                    const text = await askClaude(prompt, OPUS, opts.timeoutMs ?? (opts.search ? 420000 : 180000), opts.search);
                     failsInRow = 0; claudeTally.claude++;
                     return { response: { text: () => text }, by: 'claude' as const };
                 } catch (e: any) {

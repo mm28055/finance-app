@@ -120,6 +120,24 @@ function parseJson(text: string): ExtractedGuidance | null {
     }
 }
 
+/** Added to a brief's prompt so the writer gives the guidance figure in the same answer (key "guidance"). */
+export const GUIDANCE_ADDENDUM = (company: string, quarter: string, lastYear: string | null) => `
+
+---
+**ALSO: GUIDANCE READ**
+After writing the investor_brief, read it as described below and add the result to your JSON
+under a third key, "guidance". The "BRIEF" referred to is the investor_brief you just wrote.
+
+${PROMPT(company, quarter, '(the investor_brief above)', lastYear).replace(/\nBRIEF\n[\s\S]*$/, '')}
+
+FINAL RESPONSE FORMAT
+{
+  "structured_data": { ... },
+  "investor_brief": "...",
+  "guidance": { "growth_min": ..., "growth_max": ..., "fy": ..., "basis": ..., "quote": ... }
+}
+`;
+
 export { PROMPT as GUIDANCE_PROMPT, parseJson as parseGuidanceJson };
 
 /**

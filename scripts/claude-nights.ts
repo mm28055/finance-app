@@ -19,7 +19,7 @@ const FILE = path.join(process.cwd(), 'lib', 'claude-nights.json'), KEEP = 150;
 const NAMES: Record<string, string> = {
     'sync-filings': 'Filings', 'sync-market-news': 'News and share moves', 'sync-events': 'Dates', 'sync-results': 'Results first view',
     'judge-checkpoints': 'What we were watching', 'sync-call-reads': 'AGMs and special calls', 'refresh-cards --news': 'Cards from filings and news',
-    'refresh-cards': 'Cards from calls', redraw: 'Capacity pictures', 'refresh-profiles': 'Profiles', 'weekly-review': 'Sunday review', 'refresh-themes': 'Themes',
+    'refresh-cards': 'Cards from calls', redraw: 'Capacity pictures', 'refresh-profiles': 'Profiles', 'write-special-calls': 'AGM and special call write-ups', 'weekly-review': 'Sunday review', 'refresh-themes': 'Themes',
 };
 
 const log = process.env.CLAUDE_LOG;

@@ -77,7 +77,8 @@ jobs:
 
       # Call transcripts filed on NSE (and, for companies NSE does not list, on Screener) over the
       # last seven days: results calls go to their quarter, AGMs and special calls to their own slots.
-      # The transcripts are stored now and their analyses sent to Gemini's batch mode (half price),
+      # The transcripts are stored now and the results calls' analyses sent to Gemini's batch mode (half price;
+      # Claude writes up the AGMs and special calls near the end of this job),
       # which the 7am job (collect-call-batches.yml) saves; this step first saves the profile
       # refreshes the 7am job sent, and any call batch Google had not finished by the morning.
       # Runs FIRST: from 3 to 6 Nov 2026 the filings digest took over 3 hours, the job hit its time
@@ -354,6 +355,23 @@ jobs:
           DIRECT_URL: ${{ secrets.DIRECT_URL }}
           GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
           GOOGLE_AI_KEYS: ${{ secrets.GOOGLE_AI_KEYS }}
+
+      # The write-up of each AGM and special call, by Claude from the transcript stored at the top of this job
+      # (25 Dec 2026, the owner's rule: Gemini writes up results calls only). After the cards and profiles, so they
+      # have first use of the plan; calls not reached are due again the next night. Never fails the job.
+      - name: Write up AGMs and special calls
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        timeout-minutes: 55
+        run: npx tsx scripts/write-special-calls.ts --parallel=4 --minutes=45
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DIRECT_URL: ${{ secrets.DIRECT_URL }}
+          GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
+          GOOGLE_AI_KEYS: ${{ secrets.GOOGLE_AI_KEYS }}
+          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
 
       # Who answered tonight, step by step, and why Gemini stood in or work was left (24 Dec 2026, the owner asked).
       # Kept in lib/claude-nights.json; a Claude session reads it and tells him. Never fails the job.

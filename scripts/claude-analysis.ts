@@ -27,7 +27,7 @@ import path from 'path';
 import { prisma } from '../lib/prisma';
 import { processTranscript } from '../lib/sync-service';
 import { parseAnalysisText } from '../lib/ai-analyst';
-import { GUIDANCE_PROMPT, parseGuidanceJson, lastYearRevenue } from '../lib/guidance-extract';
+import { GUIDANCE_ADDENDUM, parseGuidanceJson, lastYearRevenue } from '../lib/guidance-extract';
 import { buildProfilePrompt, saveProfile } from '../lib/profile-service';
 import { GENERAL_Q, quarterScore } from '../lib/quarters';
 
@@ -37,23 +37,6 @@ const redo = process.argv.includes('--redo');
 if (!dir) throw new Error('--dir=<folder> is required');
 
 interface Item { kind: 'analysis' | 'profile'; id: string; company: string; quarter: string; prompt: string; answer: string }
-
-const GUIDANCE_ADDENDUM = (company: string, quarter: string, lastYear: string | null) => `
-
----
-**ALSO: GUIDANCE READ**
-After writing the investor_brief, read it as described below and add the result to your JSON
-under a third key, "guidance". The "BRIEF" referred to is the investor_brief you just wrote.
-
-${GUIDANCE_PROMPT(company, quarter, '(the investor_brief above)', lastYear).replace(/\nBRIEF\n[\s\S]*$/, '')}
-
-FINAL RESPONSE FORMAT
-{
-  "structured_data": { ... },
-  "investor_brief": "...",
-  "guidance": { "growth_min": ..., "growth_max": ..., "fy": ..., "basis": ..., "quote": ... }
-}
-`;
 
 async function exportPrompts() {
     const only = (arg('only') || '').split(',').map(s => s.trim()).filter(Boolean);

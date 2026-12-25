@@ -319,6 +319,13 @@ export async function processTranscript(transcriptId: string, opts: ProcessOptio
         return { success: true, status: 'SKIPPED_EXISTING' };
     }
 
+    // AGMs and special calls are written up by Claude at night (scripts/write-special-calls.ts), never by Gemini
+    // from here; the transcript waits with hasAnalysis false (25 Dec 2026, the owner's rule: Gemini writes results calls only).
+    if (transcript.quarter.q === GENERAL_Q && !opts.aiResult && !opts.promptOnly) {
+        console.log(`  -> [Left for Claude] ${transcript.company.name} ${transcript.quarter.name} is written up in the night job.`);
+        return { success: false, error: 'left for Claude in the night job' };
+    }
+
     // 1. Extract Text from PDF if necessary
     let textToAnalyze = transcript.rawText;
     if (!textToAnalyze && transcript.fileUrl) {
@@ -380,7 +387,12 @@ export async function processTranscript(transcriptId: string, opts: ProcessOptio
         }
     };
     const prevQInfo = getPrevQuarterInfo(transcript.quarter.q, transcript.quarter.year);
-    const prevQuarter = await prisma.quarter.findFirst({
+    // An AGM or special call is compared with the last results call held before it.
+    const lastResults = transcript.quarter.q !== GENERAL_Q ? null : (await prisma.transcript.findMany({
+        where: { companyId: transcript.companyId, quarter: { q: { not: GENERAL_Q } }, ...(transcript.sourceEventDate ? { sourceEventDate: { lt: transcript.sourceEventDate } } : {}) },
+        select: { quarter: true },
+    })).map(t => t.quarter).sort((x, y) => y.year - x.year || y.q.localeCompare(x.q))[0];
+    const prevQuarter = transcript.quarter.q === GENERAL_Q ? lastResults : await prisma.quarter.findFirst({
         where: {
             year: prevQInfo.year,
             q: prevQInfo.q

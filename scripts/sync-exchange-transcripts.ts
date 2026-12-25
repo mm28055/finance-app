@@ -42,7 +42,8 @@
  *   results call  the quarter's earnings call              -> "Q1 FY27" slot
  *   special call  anything else (investor/analyst day,     -> "Special call <date>"
  *                 business-update or acquisition call, ...)
- * AGM and special-call slots are General slots (Quarter.q = 'GEN'): analysed in
+ * AGM and special-call slots are General slots (Quarter.q = 'GEN'): written up by
+ * Claude in scripts/write-special-calls.ts, not here (25 Dec 2026); analysed in
  * full, kept out of scores and quarter tabs, labelled by kind on the site.
  *
  * Nothing already held is touched: a document is skipped when the company
@@ -589,13 +590,16 @@ async function main() {
                 await prisma.transcript.update({ where: { id: same.id }, data: { rawText: text, filePath: d.url, fileUrl: d.url, hasAnalysis: false } });
                 const item: BatchItem = { transcriptId: same.id, companyId: d.co.id, company: d.co.name, slot: same.quarter.name, results: same.quarter.q !== GENERAL_Q, noPrune };
                 if (storeOnly) { log(d, TYPE_LABEL[type], same.quarter.name, 'replaced the audio-made transcript (analysis left)', extra); return; }
+                if (!item.results) { log(d, TYPE_LABEL[type], same.quarter.name, 'replaced the audio-made transcript, write-up left for Claude tonight', extra); return; }
                 if (batch) { queued.push(item); log(d, TYPE_LABEL[type], same.quarter.name, 'replaced the audio-made transcript, analysis sent to batch', extra); return; }
                 const r = await processTranscript(same.id);
                 log(d, TYPE_LABEL[type], same.quarter.name, r?.success ? 'replaced the audio-made transcript and re-analysed' : `replaced the audio-made transcript, analysis failed (${(r as any)?.error})`, extra);
                 return;
             }
             // A row this feed stored earlier whose analysis did not finish is retried.
-            if (!same.hasAnalysis && same.filePath === d.url && !dryRun && !storeOnly && batch) {
+            if (!same.hasAnalysis && same.quarter.q === GENERAL_Q) {
+                log(d, TYPE_LABEL[type], same.quarter.name, 'already held, write-up left for Claude tonight', extra);
+            } else if (!same.hasAnalysis && same.filePath === d.url && !dryRun && !storeOnly && batch) {
                 if (inBatch.has(same.id) || queued.some(i => i.transcriptId === same.id)) {
                     log(d, TYPE_LABEL[type], same.quarter.name, 'analysis waiting in batch', extra);
                 } else {
@@ -660,6 +664,8 @@ async function main() {
             stored++;
             if (storeOnly) { log(d, typeLabel, slot, 'stored (analysis left for scripts/claude-analysis.ts)', extra); return; }
             const item: BatchItem = { transcriptId: id, companyId: d.co.id, company: d.co.name, slot, results: !kind, noPrune };
+            // Gemini writes up results calls only; Claude takes these (scripts/write-special-calls.ts, 25 Dec 2026).
+            if (kind) { log(d, typeLabel, slot, `stored, write-up left for Claude tonight${why ? ` (${why})` : ''}`, extra); return; }
             if (batch) { queued.push(item); log(d, typeLabel, slot, `stored, analysis sent to batch${why ? ` (${why})` : ''}`, extra); return; }
             const r = await processTranscript(id);
             if (!r?.success) { log(d, typeLabel, slot, `stored, analysis failed (${(r as any)?.error})`, extra); return; }
