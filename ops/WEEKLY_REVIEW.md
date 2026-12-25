@@ -123,7 +123,7 @@ after the 40-entry limit for a week of runs, a question only the owner can answe
 are done or no longer apply. Do not add sector season-refresh items: the write-up is hidden (charts only).
 
 **No results pass (owner, 23 Dec 2026).** Do not check the entries in `lib/results/results.json` or add `reviewed` to
-them, even if this run's prompt mentions results without a `reviewed` field. Opus now writes the overnight view in the
+them, even if this run's prompt mentions results without a `reviewed` field. Claude now writes the overnight view in the
 8pm job, which also reads the figures again a few days later. Use the file only as a source while updating a company
 after its new results call; if you find a wrong figure or verdict there in passing, correct it in place and log it.
 

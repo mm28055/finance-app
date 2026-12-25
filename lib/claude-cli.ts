@@ -15,8 +15,8 @@ import path from 'path';
 
 /** Named in full: plain "opus" gave Opus 5.5 on an older command line (24 Dec 2026). Change it here for every job. */
 export const OPUS = 'claude-opus-5-6';
-/** Half the price of Opus. Since 25 Dec 2026 (the owner's split) Sonnet keeps the site up to date: filings, news, dates, cards,
- *  capacity and Profiles. Opus judges: "What we were watching", results, AGMs and special calls, the Sunday review, Themes. */
+/** Half the price of Opus. Since 25 Dec 2026 (the owner's split) Sonnet keeps the site up to date: filings, news, dates, results
+ *  views, cards, capacity and Profiles. Opus judges: "What we were watching", AGMs and special calls, the Sunday review, Themes. */
 export const SONNET = 'claude-sonnet-5-6';
 
 const SYSTEM = 'You answer exactly as the user message asks. When it asks for JSON, reply with the JSON only.';

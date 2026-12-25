@@ -201,7 +201,7 @@ jobs:
 
       # The day's results figures and view, before the slow transcript step: on a busy night
       # (28 Oct, 53 results) the job hit its time cap during transcripts and no results were saved.
-      # The second pass after transcripts only adds call notes. Opus writes the view, and figures are read
+      # The second pass after transcripts only adds call notes. Sonnet writes the view, and figures are read
       # again a few days later (23 Dec 2026), which replaced the weekly review's check of every result.
       - name: Results figures and the overnight view (first pass)
         if: ${{ !cancelled() && !inputs.resume_at }}

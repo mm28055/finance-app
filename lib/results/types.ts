@@ -43,7 +43,7 @@ export interface QuarterResult {
     other?: string;
     /** When the figures were compared with Screener again, a few days after the results. */
     rechecked?: string;
-    /** The overnight view (Opus since 23 Dec 2026, Gemini as backup), judged against guidance, the note and the tracked expectations. */
+    /** The overnight view (Claude since 23 Dec 2026, Gemini as backup), judged against guidance, the note and the tracked expectations. */
     take?: { verdict: ResultVerdict; /** The main points, shown first. */ points?: string[]; /** The points as one paragraph (older entries: the whole view). */ text: string; checks: ResultCheck[]; on: string; /** Who wrote it; the night job rewrites Gemini's when Claude is back. */ by?: 'claude' | 'gemini' };
     /** What the earnings call added: Claude writes it from the transcript the night the call is read (scripts/judge-checkpoints.ts, since 24 Dec 2026), or from the call's analysis where that night missed it. */
     call?: { text: string; on: string; by?: 'claude' | 'gemini' };

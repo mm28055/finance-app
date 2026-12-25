@@ -2,7 +2,7 @@
  * Results the night they come out: for every company whose results date (lib/events/events.json)
  * fell in the last few days, read the quarter's figures from Screener's quarterly table (revenue,
  * operating profit, margin, net profit, against the same quarter last year and the quarter before),
- * write a short view on them (Claude Opus in the 8pm job, Gemini as backup; judged against the last call's guidance, the sector note and
+ * write a short view on them (Claude Sonnet in the 8pm job, Gemini as backup; judged against the last call's guidance, the sector note and
  * the expectations tracked for that quarter). What the call added is normally written by
  * scripts/judge-checkpoints.ts, from the transcript; a result still without it once the call has been
  * analysed gets it here (Claude in the 8pm job, Gemini in the 7am one). Writes lib/results/results.json; the calendar shows it under the results date.
@@ -13,7 +13,7 @@
  *
  * Four days or more after the results the 8pm job reads the figures again: where Screener has changed them
  * (a consolidated table added, a late correction) they are replaced and the view is written again.
- * Views Gemini had to write are rewritten by Opus the next night it can be reached.
+ * Views Gemini had to write are rewritten by Claude the next night it can be reached.
  *
  * Screener usually has the new quarter within a few hours of the filing; a company it has not got
  * yet is simply tried again the next night. Never touches the database.
@@ -22,7 +22,7 @@ import fs from 'fs';
 import path from 'path';
 import { prisma } from '../lib/prisma';
 import { geminiLight } from '../lib/gemini';
-import { claudeAvailable, claudeFirst, claudeTally } from '../lib/claude-cli';
+import { SONNET, claudeAvailable, claudeFirst, claudeTally } from '../lib/claude-cli';
 import { screenerPageUrl, fetchScreenerPage, screenerTable, type ScreenerTable } from '../lib/screener-page';
 import { businessFor } from '../lib/sector-overviews';
 import type { CompanyEvent } from '../lib/events/types';
@@ -36,8 +36,8 @@ const EVENTS = path.join(process.cwd(), 'lib/events/events.json');
 const CHECKPOINTS = path.join(process.cwd(), 'lib/checkpoints/checkpoints.json');
 
 const sleep = (ms: number) => new Promise(r => setTimeout(r, ms));
-/** The view is a judgement: Opus on the owner's Claude plan, with Gemini as backup (at a low temperature, so the same result gets the same verdict if it is ever written again). */
-const judge = claudeFirst({ generateContent: (p: string) => geminiLight.generateContent({ contents: [{ role: 'user', parts: [{ text: p }] }], generationConfig: { temperature: 0.2 } }) });
+/** The view: Sonnet on the owner's Claude plan (Opus until 25 Dec 2026), with Gemini as backup (at a low temperature, so the same result gets the same verdict if it is ever written again). */
+const judge = claudeFirst({ generateContent: (p: string) => geminiLight.generateContent({ contents: [{ role: 'user', parts: [{ text: p }] }], generationConfig: { temperature: 0.2 } }) }, { model: SONNET });
 const todayIst = () => new Date(Date.now() + 5.5 * 3600000).toISOString().slice(0, 10);
 const daysAgo = (n: number) => { const d = new Date(todayIst() + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() - n); return d.toISOString().slice(0, 10); };
 
