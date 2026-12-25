@@ -9,7 +9,7 @@
  */
 import 'dotenv/config';
 import fs from 'fs';
-import { OPUS, askClaude, claudeAvailable } from '../../lib/claude-cli';
+import { OPUS, askClaude, claudeAvailable, weekPause } from '../../lib/claude-cli';
 import { PICTURES, projectsFor, capacityFor, pictureFingerprint, type CapacityPictureData } from '../../lib/projects';
 import { checkpointsFor } from '../../lib/checkpoints';
 import { strayNumbers } from '../../lib/quote-check';
@@ -97,6 +97,7 @@ Change only what the new facts change, and keep the rest of the picture as it wa
     const queue = [...todo];
     await Promise.all(Array.from({ length: Number(arg('parallel') || 4) }, async () => {
         for (let p = queue.shift(); p && fails < 3 && Date.now() < until; p = queue.shift()) {
+            if (await weekPause()) { fails = 99; break; }
             try { await draw(p); fails = 0; } catch (e) { fails = /limit/i.test((e as Error).message) ? 99 : fails + 1; console.log(`   ${p.company}: failed (${(e as Error).message.slice(0, 200)})`); }
         }
     }));

@@ -11,13 +11,14 @@
  * and the weekly limit, read from Claude's own figure after each answer. Anything else done on the plan in those
  * hours is in it too, and the first answer is not. `share` is a step's part of the run's Claude work, in percent.
  *
+ * "paused" says that a step stopped because the weekly limit was 70% used (weekPause in lib/claude-cli.ts); its work waits for the reset.
  * "held" counts questions left for the catch-up run, which writes an entry of its own (CATCH_UP=1).
  */
 import fs from 'fs';
 import path from 'path';
 import type { Use } from '../lib/claude-cli';
 
-interface Step { claude: number; gemini: number; failed: number; held?: number; share?: number; why?: string[] }
+interface Step { claude: number; gemini: number; failed: number; held?: number; paused?: number; share?: number; why?: string[] }
 /** Percent of the limit used by the run, and how full it stood at the end. */
 interface Used { used: number; at: number }
 interface Night { ended: string; ok: boolean; catchUp?: boolean; plan?: { fiveHour?: Used; week?: Used }; steps: Record<string, Step> }
@@ -30,7 +31,7 @@ const NAMES: Record<string, string> = {
 };
 
 const log = process.env.CLAUDE_LOG;
-const lines: ({ job: string; by: 'claude' | 'gemini' | 'failed' | 'held'; why?: string; resets?: string } & Use)[] = [];
+const lines: ({ job: string; by: 'claude' | 'gemini' | 'failed' | 'held' | 'paused'; why?: string; resets?: string } & Use)[] = [];
 for (const line of log && fs.existsSync(log) ? fs.readFileSync(log, 'utf8').split('\n').filter(Boolean) : []) try { lines.push(JSON.parse(line)); } catch { /* a cut-off line */ }
 
 /** Points of a limit used over the run. Answers come in out of order and the limit may reset midway, so each window counts by its fullest. */
@@ -53,7 +54,7 @@ if (process.argv.includes('--resume-at')) {
         console.log(`${n.ended}${n.catchUp ? ' (catch-up run)' : ''} ${n.ok ? 'all by Claude' : 'some tries failed or went to Gemini'}`);
         const p = n.plan, say = (name: string, u?: Used) => u ? `${name} ${u.used} points used, ${u.at}% full at the end` : '';
         if (p) console.log(`   Plan: ${[say('5-hour limit', p.fiveHour), say('weekly limit', p.week)].filter(Boolean).join('; ')}`);
-        for (const [s, v] of Object.entries(n.steps)) console.log(`   ${s}: Claude ${v.claude}${v.share !== undefined ? ` (${v.share}% of the work)` : ''}, Gemini ${v.gemini}, failed tries ${v.failed}${v.held ? `, left for the catch-up run ${v.held}` : ''}${v.why ? ` (${v.why.join(' | ')})` : ''}`);
+        for (const [s, v] of Object.entries(n.steps)) console.log(`   ${s}: Claude ${v.claude}${v.share !== undefined ? ` (${v.share}% of the work)` : ''}, Gemini ${v.gemini}, failed tries ${v.failed}${v.held ? `, left for the catch-up run ${v.held}` : ''}${v.paused ? ', paused for the week' : ''}${v.why ? ` (${v.why.join(' | ')})` : ''}`);
     }
 } else {
     const steps: Record<string, Step> = {};

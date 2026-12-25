@@ -3,7 +3,8 @@
  * plan) writes it from the stored profile and the call's write-up; Gemini Helium takes what Claude cannot
  * (24 Dec 2026; before that Gemini did it through its batch mode, sent at midday and saved at night).
  *
- * Runs last in the 8pm job, so the cards have first use of the plan. Nothing is queued: any company with
+ * Runs last in the 8pm job, so everything else has first use of the plan. Once 70% of the weekly limit is used
+ * (CLAUDE_WEEK_CAP) profiles wait for the weekly reset, and do not go to Gemini (25 Dec 2026, the owner's rule). Nothing is queued: any company with
  * a call newer than its profile's quarter is due, and one that fails is simply due again the next night.
  * Calls stored before START are left out: the owner decided on 16 Dec 2026 that profiles still behind
  * after the Q2 FY27 season wait for their Q3 call.
@@ -12,7 +13,7 @@
  */
 import 'dotenv/config';
 import { prisma } from '../lib/prisma';
-import { claudeAvailable, claudeFirst, claudeTally } from '../lib/claude-cli';
+import { claudeAvailable, claudeFirst, claudeTally, weekPause } from '../lib/claude-cli';
 import { geminiProfile } from '../lib/gemini';
 import { buildProfilePrompt, claudeProfileNote, profileProblem, saveProfile } from '../lib/profile-service';
 import { quarterScore, GENERAL_Q } from '../lib/quarters';
@@ -46,7 +47,7 @@ async function main() {
     let saved = 0, failed = 0;
     const work = async () => {
         for (let d = todo.shift(); d; d = todo.shift()) {
-            if (Date.now() > stopAt) { todo.unshift(d); return; }
+            if (Date.now() > stopAt || await weekPause()) { todo.unshift(d); return; }
             try {
                 const built = await buildProfilePrompt(d.id, d.quarter);
                 if ('reason' in built) { console.log(`   ${d.name} ${d.quarter}: not refreshed (${built.reason})`); continue; }

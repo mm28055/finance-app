@@ -26,7 +26,7 @@ export const claudeAvailable = () => !!process.env.CLAUDE_CODE_OAUTH_TOKEN || pr
 export interface Use { cost?: number; five?: [number, number]; week?: [number, number] }
 
 /** One line per answer for the night's record (scripts/claude-nights.ts); only where CLAUDE_LOG names a file. */
-function record(by: 'claude' | 'failed' | 'gemini' | 'held', why?: string, resets?: string, use: Use = {}) {
+function record(by: 'claude' | 'failed' | 'gemini' | 'held' | 'paused', why?: string, resets?: string, use: Use = {}) {
     if (!process.env.CLAUDE_LOG) return;
     const job = path.basename(process.argv[1] || '', '.ts') + (process.argv.includes('--news') ? ' --news' : '');
     try { fs.appendFileSync(process.env.CLAUDE_LOG, JSON.stringify({ job, by, ...(why ? { why: why.replace(/\S+@\S+/g, '').replace(/\s+/g, ' ').trim().slice(0, 160) } : {}), ...(resets ? { resets } : {}), ...use }) + '\n'); } catch { /* the record never stops a job */ }
@@ -47,6 +47,31 @@ export function readFailure(message: string, info?: LimitInfo): Error {
     if (!short) return new ClaudeLimit(msg);
     const FIVE_HOURS = 5 * 3600000, at = info?.resetsAt ? info.resetsAt * 1000 : 0;
     return new ClaudeLimit(msg, new Date(at && at < Date.now() + FIVE_HOURS + 600000 ? at : Date.now() + FIVE_HOURS).toISOString());
+}
+
+let weekNow: [number, number] | undefined, weekAsked: Promise<unknown> | undefined, pauseNoted = false;
+/** The newest reading of the weekly limit, from this step or an earlier one tonight; none once that week has reset. */
+function weekReading(): [number, number] | undefined {
+    if (!weekNow && process.env.CLAUDE_LOG && fs.existsSync(process.env.CLAUDE_LOG)) {
+        for (const line of fs.readFileSync(process.env.CLAUDE_LOG, 'utf8').split('\n')) try { weekNow = (JSON.parse(line) as Use).week || weekNow; } catch { /* a cut-off line */ }
+    }
+    return weekNow && weekNow[1] * 1000 > Date.now() ? weekNow : undefined;
+}
+/**
+ * For the work that can wait (cards, capacity pictures, Profiles): says why to stop when CLAUDE_WEEK_CAP percent of
+ * the plan's weekly limit is used, whoever used it, or '' to go on. The rest of the week is kept for the filings, news,
+ * results, "What we were watching", special calls and the owner (25 Dec 2026, his rule). Asked before each company, so
+ * one already begun is finished. Without a reading tonight, one tiny question gets it.
+ */
+export async function weekPause(): Promise<string> {
+    const cap = Number(process.env.CLAUDE_WEEK_CAP || 0);
+    if (!cap || !claudeAvailable()) return '';
+    if (!weekReading()) await (weekAsked ??= askClaude('Reply with the word ok.', OPUS, 60000).catch(() => ''));
+    const now = weekReading();
+    if (!now || now[0] * 100 < cap) return '';
+    const why = `${Math.round(now[0] * 100)}% of the weekly limit used, paused from ${cap}% until ${new Date(now[1] * 1000 + 5.5 * 3600000).toISOString().slice(0, 16).replace('T', ' ')} IST`;
+    if (!pauseNoted) { pauseNoted = true; record('paused', why); console.log(`   Paused: ${why}`); }
+    return why;
 }
 
 /** `search` lets Claude look things up on the web (nothing else: no files, no commands). */
@@ -97,6 +122,7 @@ function runClaude(prompt: string, model: string, timeoutMs: number, search: boo
             use.cost = j?.total_cost_usd;
             use.five = full(info?.unifiedWindows?.five_hour);
             use.week = full(info?.unifiedWindows?.seven_day);
+            if (use.week) weekNow = use.week;
             if (!j || j.is_error || code !== 0) return reject(readFailure(String(j?.result || err || (j ? '' : out) || `exit ${code}`), info));
             resolve(String(j.result || ''));
         });

@@ -12,6 +12,7 @@
  *      scripts/pictures/redraw.ts then redraws the capacity pictures.
  *
  * Claude only, no Gemini: when the plan's limit is reached the run stops, and the calls left are read the next night.
+ * It also stops once 70% of the weekly limit is used (CLAUDE_WEEK_CAP) and goes on after the weekly reset.
  * A verdict line the two readings disagree on, and only that, gets a third reading; unless it plainly backs a change,
  * the old line stays. Nothing is passed to the weekly review. Calls done: lib/sector-overviews/cards-refreshed.json.
  *
@@ -27,7 +28,7 @@ import 'dotenv/config';
 import fs from 'fs';
 import path from 'path';
 import { prisma } from '../lib/prisma';
-import { OPUS, askClaude, claudeAvailable } from '../lib/claude-cli';
+import { OPUS, askClaude, claudeAvailable, weekPause } from '../lib/claude-cli';
 import { businessFor } from '../lib/sector-overviews';
 import { cardSource, writeCard } from '../lib/card-source';
 import { strayNumbers, passageOf } from '../lib/quote-check';
@@ -279,6 +280,7 @@ JSON only: {"pick": [{"i": item number, "why": at most 15 words}]}`;
 
 async function main() {
     if (!claudeAvailable()) { console.log('No Claude token here: nothing read (cards are written by Claude only).'); await prisma.$disconnect(); return; }
+    if (await weekPause()) { console.log('Nothing read tonight; it all waits.'); await prisma.$disconnect(); return; }
     const local = process.argv.includes('--local'), only = arg('company')?.split(',').map(key);
     const done: Record<string, string> = fs.existsSync(abs(F.done)) ? read(F.done) : {};
     const filingsAll = read<{ filings: { company: string; date: string; headline: string; summary: string }[] }>('lib/filings/filings.json').filings;
@@ -494,6 +496,7 @@ async function main() {
     const queue = [...todo];
     await Promise.all(Array.from({ length: Number(arg('parallel') || 4) }, async () => {
         for (let c = queue.shift(); c && !stop && Date.now() < until; c = queue.shift()) {
+            if (await weekPause()) { stop = true; break; }
             try { await work(c); } catch (e) {
                 if (e instanceof LimitReached) { stop = true; console.log(`   Stopped: ${e.message}`); break; }
                 failed++; console.log(`   ${c.company}: failed (${(e as Error).message?.slice(0, 200)})`);

@@ -59,6 +59,9 @@ jobs:
       # At the 5-hour limit, leave the judgement work for the catch-up run. In that run itself Gemini stands in.
       CLAUDE_HOLD: ${{ !inputs.resume_at && '1' || '' }}
       CATCH_UP: ${{ inputs.resume_at && '1' || '' }}
+      # Cards, capacity pictures and Profiles stop once this much of Claude's weekly limit is used, and go on after the
+      # weekly reset: the rest is for the steps before them and for the owner (25 Dec 2026, his rule).
+      CLAUDE_WEEK_CAP: '70'
 
     steps:
       - name: Checkout code
@@ -307,11 +310,28 @@ jobs:
           GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
           GOOGLE_AI_KEYS: ${{ secrets.GOOGLE_AI_KEYS }}
 
+      # The write-up of each AGM and special call, by Claude from the transcript stored at the top of this job
+      # (25 Dec 2026, the owner's rule: Gemini writes up results calls only). Before the cards and Profiles,
+      # which can wait; calls not reached are due again the next night. Never fails the job.
+      - name: Write up AGMs and special calls
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        timeout-minutes: 55
+        run: npx tsx scripts/write-special-calls.ts --parallel=4 --minutes=45
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          DIRECT_URL: ${{ secrets.DIRECT_URL }}
+          GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
+          GOOGLE_AI_KEYS: ${{ secrets.GOOGLE_AI_KEYS }}
+          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+
       # The company's business card, capacity record and projects, brought up to date from each new results
       # call, then the capacity pictures those changes made out of date (24 Dec 2026; the weekly review did
       # this before and fell hundreds of calls behind in results season). Opus reads and checks, with no Gemini
       # backup: calls left when the plan's limit is reached are read the next night. Runs after the
-      # expectations, whose moved plant dates the pictures show, and last of all, as it uses most of the plan. Never fails the job.
+      # expectations, whose moved plant dates the pictures show, and after everything that cannot wait, as it uses most of the plan. Never fails the job.
       # First, the day's filings, news, AGMs and special calls: one question picks the few that make a card, project or
       # executive record out of date, and only those companies are updated (24 Dec 2026; the reviews did this before).
       - name: Cards and capacity from the new calls
@@ -355,23 +375,6 @@ jobs:
           DIRECT_URL: ${{ secrets.DIRECT_URL }}
           GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
           GOOGLE_AI_KEYS: ${{ secrets.GOOGLE_AI_KEYS }}
-
-      # The write-up of each AGM and special call, by Claude from the transcript stored at the top of this job
-      # (25 Dec 2026, the owner's rule: Gemini writes up results calls only). After the cards and profiles, so they
-      # have first use of the plan; calls not reached are due again the next night. Never fails the job.
-      - name: Write up AGMs and special calls
-        if: ${{ !cancelled() }}
-        continue-on-error: true
-        timeout-minutes: 55
-        run: npx tsx scripts/write-special-calls.ts --parallel=4 --minutes=45
-        env:
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
-          DIRECT_URL: ${{ secrets.DIRECT_URL }}
-          GOOGLE_AI_KEY: ${{ secrets.GOOGLE_AI_KEY }}
-          GOOGLE_AI_KEYS: ${{ secrets.GOOGLE_AI_KEYS }}
-          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
-          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
 
       # Who answered tonight, step by step, and why Gemini stood in or work was left (24 Dec 2026, the owner asked).
       # Kept in lib/claude-nights.json; a Claude session reads it and tells him. Never fails the job.
