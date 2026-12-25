@@ -63,6 +63,23 @@ export function GeneralNotesList({ onNavigate }: GeneralNotesListProps) {
                     </p>
                 )}
 
+                {isDrafting && (
+                    <div className="px-1 py-1">
+                        <input
+                            ref={draftRef}
+                            value={draftName ?? ""}
+                            onChange={(e) => setDraftName(e.target.value)}
+                            onBlur={submitDraft}
+                            onKeyDown={(e) => {
+                                if (e.key === 'Enter') submitDraft();
+                                if (e.key === 'Escape') setDraftName(null);
+                            }}
+                            placeholder="Note name…"
+                            className={inputClass}
+                        />
+                    </div>
+                )}
+
                 {generalNotes.map(note => {
                     const isActive = isOpen && activeNote?.scope === 'GENERAL' && activeNote.key === note.key;
 
@@ -140,23 +157,6 @@ export function GeneralNotesList({ onNavigate }: GeneralNotesListProps) {
                         </div>
                     );
                 })}
-
-                {isDrafting && (
-                    <div className="px-1 py-1">
-                        <input
-                            ref={draftRef}
-                            value={draftName ?? ""}
-                            onChange={(e) => setDraftName(e.target.value)}
-                            onBlur={submitDraft}
-                            onKeyDown={(e) => {
-                                if (e.key === 'Enter') submitDraft();
-                                if (e.key === 'Escape') setDraftName(null);
-                            }}
-                            placeholder="Note name…"
-                            className={inputClass}
-                        />
-                    </div>
-                )}
             </div>
         </div>
     );

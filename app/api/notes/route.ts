@@ -29,7 +29,7 @@ export async function GET(req: NextRequest) {
             const notes = await prisma.note.findMany({
                 where: { scope },
                 select: { key: true, title: true, updatedAt: true },
-                orderBy: { createdAt: 'asc' }
+                orderBy: { createdAt: 'desc' } // newest note first
             });
             return NextResponse.json({
                 notes: notes.map(n => ({

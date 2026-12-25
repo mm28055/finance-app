@@ -72,7 +72,7 @@ export function NotesProvider({ children }: { children: React.ReactNode }) {
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ scope: 'GENERAL', key, title: name, content: "" })
         });
-        setGeneralNotes(prev => [...prev, { key, title: name }]);
+        setGeneralNotes(prev => [{ key, title: name }, ...prev]);
         setActiveNote({ scope: 'GENERAL', key, title: name });
         setIsOpen(true);
     }, []);
