@@ -21,11 +21,15 @@ const SYSTEM = 'You answer exactly as the user message asks. When it asks for JS
 /** True when this machine can reach Claude: a plan token is set (CI), or CLAUDE_FILINGS=1 locally. */
 export const claudeAvailable = () => !!process.env.CLAUDE_CODE_OAUTH_TOKEN || process.env.CLAUDE_FILINGS === '1';
 
+/** What one answer took: its list price (only to compare steps; the plan is not billed by it), and how full the
+ *  plan's limits stood just after it: [part used 0-1, when that window resets]. */
+export interface Use { cost?: number; five?: [number, number]; week?: [number, number] }
+
 /** One line per answer for the night's record (scripts/claude-nights.ts); only where CLAUDE_LOG names a file. */
-function record(by: 'claude' | 'failed' | 'gemini' | 'held', why?: string, resets?: string) {
+function record(by: 'claude' | 'failed' | 'gemini' | 'held', why?: string, resets?: string, use: Use = {}) {
     if (!process.env.CLAUDE_LOG) return;
     const job = path.basename(process.argv[1] || '', '.ts') + (process.argv.includes('--news') ? ' --news' : '');
-    try { fs.appendFileSync(process.env.CLAUDE_LOG, JSON.stringify({ job, by, ...(why ? { why: why.replace(/\S+@\S+/g, '').replace(/\s+/g, ' ').trim().slice(0, 160) } : {}), ...(resets ? { resets } : {}) }) + '\n'); } catch { /* the record never stops a job */ }
+    try { fs.appendFileSync(process.env.CLAUDE_LOG, JSON.stringify({ job, by, ...(why ? { why: why.replace(/\S+@\S+/g, '').replace(/\s+/g, ' ').trim().slice(0, 160) } : {}), ...(resets ? { resets } : {}), ...use }) + '\n'); } catch { /* the record never stops a job */ }
 }
 
 /** The plan's limit is reached. `resets` is set only for the 5-hour limit: a weekly one is not worth waiting for. */
@@ -33,7 +37,8 @@ export class ClaudeLimit extends Error { constructor(message: string, public res
 /** Thrown instead of asking Gemini: this work waits for the catch-up run. */
 export class HeldForLater extends Error { }
 
-interface LimitInfo { status?: string; resetsAt?: number; rateLimitType?: string }
+interface LimitWindow { utilization?: number; resetsAt?: number }
+interface LimitInfo { status?: string; resetsAt?: number; rateLimitType?: string; unifiedWindows?: { five_hour?: LimitWindow; seven_day?: LimitWindow } }
 /** Reads a failure: the plan's limit (and when it resets), or something else. Exported for the test. */
 export function readFailure(message: string, info?: LimitInfo): Error {
     const msg = message.slice(0, 300), rejected = info?.status === 'rejected';
@@ -46,15 +51,16 @@ export function readFailure(message: string, info?: LimitInfo): Error {
 
 /** `search` lets Claude look things up on the web (nothing else: no files, no commands). */
 export async function askClaude(prompt: string, model = OPUS, timeoutMs = 180000, search = false): Promise<string> {
+    const use: Use = {};
     try {
-        const text = await runClaude(prompt, model, timeoutMs, search);
+        const text = await runClaude(prompt, model, timeoutMs, search, use);
         if (!text.trim()) throw new Error('empty answer');
-        record('claude');
+        record('claude', undefined, undefined, use);
         return text;
-    } catch (e: any) { record('failed', e.message, e instanceof ClaudeLimit ? e.resets : undefined); throw e; }
+    } catch (e: any) { record('failed', e.message, e instanceof ClaudeLimit ? e.resets : undefined, use); throw e; }
 }
 
-function runClaude(prompt: string, model: string, timeoutMs: number, search: boolean): Promise<string> {
+function runClaude(prompt: string, model: string, timeoutMs: number, search: boolean, use: Use): Promise<string> {
     return new Promise((resolve, reject) => {
         const args = ['-p', '--model', model, '--output-format', 'stream-json', '--verbose', '--tools', search ? 'WebSearch' : '',
             ...(search ? ['--allowedTools', 'WebSearch'] : []), '--system-prompt', SYSTEM,
@@ -78,7 +84,7 @@ function runClaude(prompt: string, model: string, timeoutMs: number, search: boo
         child.on('close', code => {
             clearTimeout(timer);
             // One JSON message a line: the answer is the "result" one, and the limit's state comes in its own.
-            let j: { is_error?: boolean; result?: string } | undefined, info: LimitInfo | undefined;
+            let j: { is_error?: boolean; result?: string; total_cost_usd?: number } | undefined, info: LimitInfo | undefined;
             for (const line of out.split('\n')) {
                 if (!line.startsWith('{')) continue;
                 try {
@@ -87,6 +93,10 @@ function runClaude(prompt: string, model: string, timeoutMs: number, search: boo
                     else if (m.type === 'rate_limit_event') info = m.rate_limit_info;
                 } catch { /* a cut-off line */ }
             }
+            const full = (w?: LimitWindow): [number, number] | undefined => typeof w?.utilization === 'number' && w.resetsAt ? [w.utilization, w.resetsAt] : undefined;
+            use.cost = j?.total_cost_usd;
+            use.five = full(info?.unifiedWindows?.five_hour);
+            use.week = full(info?.unifiedWindows?.seven_day);
             if (!j || j.is_error || code !== 0) return reject(readFailure(String(j?.result || err || (j ? '' : out) || `exit ${code}`), info));
             resolve(String(j.result || ''));
         });
