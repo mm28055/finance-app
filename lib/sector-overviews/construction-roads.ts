@@ -253,6 +253,30 @@ export const constructionRoads: SectorOverview = {
                 'Dilip Buildcon': 'Standalone capex is under ₹100cr a year; the rest is coal-mine development and project companies.',
             },
         },
+        {
+            key: 'orderCover',
+            more: true,
+            label: 'Order book ÷ yearly sales',
+            unit: 'x',
+            periods: ['Latest'],
+            scale: 'sequential',
+            source: 'Latest order book from the results calls (Q2 FY27) ÷ sales over the last four quarters (Screener).',
+            note: 'Years of work already booked. Projects waiting for a start date count in the order book but earn nothing yet.',
+            values: {
+                'IRB Infra.Devl.': [null],
+                'Welspun Enterp': [4.9],
+                'GR Infraprojects': [2.5],
+                'Ceigall India': [5.2],
+                'KNR Constructions': [6.2],
+                'Dilip Buildcon': [3.6],
+                'PNC Infratech': [3.1],
+                'H.G. Infra Engg.': [2.8],
+                'Ashoka Buildcon': [2.4],
+            },
+            cellNotes: {
+                'IRB Infra.Devl.': 'Left blank: of the ₹43,400cr given at the Q2 FY27 call, only about ₹1,200cr is construction. The rest is road upkeep spread over many years.',
+            },
+        },
     ],
 
     moat: {

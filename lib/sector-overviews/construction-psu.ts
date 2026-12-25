@@ -196,6 +196,22 @@ export const constructionPsu: SectorOverview = {
                 'NBCC': "Fixed assets rose from ₹185cr (March 2024) to ₹614cr (March 2026) after NBCC bought a tower in its own Bharat Business Park project at Sarojini Nagar, paid for in instalments.",
             },
         },
+        {
+            key: 'orderCover',
+            more: true,
+            label: 'Order book ÷ yearly sales',
+            unit: 'x',
+            periods: ['Latest'],
+            scale: 'sequential',
+            source: 'Latest order book from the results calls (Q2 FY27) ÷ sales over the last four quarters (Screener).',
+            note: 'Years of work already booked. The project managers book the full cost of projects they only oversee, so a large figure can mean little profit.',
+            values: {
+                'Engineers India': [5.4],
+                'NBCC': [9.5],
+                'Rites': [3.8],
+                'Ircon Intl.': [2.2],
+            },
+        },
     ],
 
     moat: {

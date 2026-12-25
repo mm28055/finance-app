@@ -183,6 +183,22 @@ export const constructionBuildings: SectorOverview = {
             cellNotes: {
             },
         },
+        {
+            key: 'orderCover',
+            more: true,
+            label: 'Order book ÷ yearly sales',
+            unit: 'x',
+            periods: ['Latest'],
+            scale: 'sequential',
+            source: 'Latest order book from the results calls (Q2 FY27) ÷ sales over the last four quarters (Screener).',
+            note: 'Years of work already booked.',
+            values: {
+                'Ahluwalia Contr.': [3.9],
+                'Capacite Infraproj.': [4.7],
+                'PSP Projects': [3.3],
+                'Glass Wall Systems': [2.2],
+            },
+        },
     ],
 
     moat: {

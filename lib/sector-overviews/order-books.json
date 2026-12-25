@@ -280,6 +280,151 @@
    "cr": 2100,
    "quarter": "Q1 FY27",
    "checked": "Q2 FY27"
+  },
+  "Engineers India": {
+   "cr": 20421,
+   "quarter": "Q2 FY27",
+   "caveat": "Mostly consultancy (about 75% at Q2 FY27); the rest is turnkey projects."
+  },
+  "NBCC": {
+   "cr": 126000,
+   "quarter": "Q2 FY27",
+   "caveat": "Much of it has yet to be awarded to contractors, so it is years from becoming sales; an analyst on the Q2 FY27 call put the awarded part at ₹33,000cr."
+  },
+  "Rites": {
+   "cr": 9450,
+   "quarter": "Q1 FY27",
+   "caveat": "About half is turnkey work, where the full project cost passes through sales.",
+   "checked": "Q2 FY27"
+  },
+  "Ircon Intl.": {
+   "cr": 21296,
+   "quarter": "Q2 FY27"
+  },
+  "Welspun Enterp": {
+   "cr": 18700,
+   "quarter": "Q2 FY27",
+   "caveat": "Includes long-term operation and maintenance of water plants."
+  },
+  "GR Infraprojects": {
+   "cr": 24577,
+   "quarter": "Q2 FY27",
+   "caveat": "Counts projects still waiting for a start date."
+  },
+  "Ceigall India": {
+   "cr": 22681,
+   "quarter": "Q2 FY27",
+   "caveat": "Includes its own power transmission and solar projects."
+  },
+  "KNR Constructions": {
+   "cr": 16355,
+   "quarter": "Q2 FY27",
+   "caveat": "Includes long mining contracts (42% at Q2 FY27), which run longer than the roads."
+  },
+  "Dilip Buildcon": {
+   "cr": 33081,
+   "quarter": "Q2 FY27",
+   "caveat": "Counts only the next three years of its coal-mining contracts."
+  },
+  "PNC Infratech": {
+   "cr": 18000,
+   "quarter": "Q2 FY27",
+   "caveat": "Includes coal mining (16% at Q2 FY27); leaves out its battery storage project."
+  },
+  "H.G. Infra Engg.": {
+   "cr": 13685,
+   "quarter": "Q2 FY27"
+  },
+  "Ashoka Buildcon": {
+   "cr": 15964,
+   "quarter": "Q2 FY27",
+   "caveat": "As at the quarter end; leaves out orders won since."
+  },
+  "J Kumar Infra": {
+   "cr": 22711,
+   "quarter": "Q2 FY27"
+  },
+  "Power Mech Proj.": {
+   "cr": 17486,
+   "quarter": "Q2 FY27",
+   "basis": "the executable order book, leaving out the long-dated mining (MDO) contracts",
+   "caveat": "Leaves out long-dated coal-mining contracts (₹39,243cr at Q2 FY27)."
+  },
+  "NCC": {
+   "cr": 80167,
+   "quarter": "Q2 FY27",
+   "caveat": "Includes subsidiaries and mining (about 15% at Q2 FY27)."
+  },
+  "GPT Infraprojects": {
+   "cr": 5373,
+   "quarter": "Q2 FY27",
+   "caveat": "Includes concrete sleepers and railway signalling."
+  },
+  "Cemindia Projects": {
+   "cr": 32715,
+   "quarter": "Q2 FY27",
+   "caveat": "The Q2 FY27 figure includes October wins. A little over half was from the Adani group."
+  },
+  "Patel Engineering": {
+   "cr": 13546,
+   "quarter": "Q2 FY27"
+  },
+  "Afcons Infra": {
+   "cr": 47000,
+   "quarter": "Q2 FY27",
+   "caveat": "The Q2 FY27 figure includes orders won after September (₹43,836cr at the quarter end). Orders where it is only the lowest bidder are left out."
+  },
+  "SPML Infra": {
+   "cr": 5056,
+   "quarter": "Q2 FY27",
+   "caveat": "Includes older, low-margin work (about ₹1,161cr at Q2 FY27)."
+  },
+  "E to E Transportation": {
+   "cr": 1200,
+   "quarter": "Q2 FY27",
+   "caveat": "The order book includes GST and sales do not, so the figure is somewhat overstated."
+  },
+  "LCC Projects": {
+   "cr": 8154,
+   "quarter": "Q2 FY27",
+   "caveat": "Leaves out orders where it is only the lowest bidder."
+  },
+  "Ahluwalia Contr.": {
+   "cr": 19627.9,
+   "quarter": "Q2 FY27"
+  },
+  "Capacite Infraproj.": {
+   "cr": 13013,
+   "quarter": "Q2 FY27"
+  },
+  "PSP Projects": {
+   "cr": 12872,
+   "quarter": "Q2 FY27",
+   "caveat": "Mostly from the Adani group (about 72% at Q2 FY27)."
+  },
+  "Glass Wall Systems": {
+   "cr": 957,
+   "quarter": "Q2 FY27"
+  },
+  "EPack Prefab Techno.": {
+   "cr": 1462,
+   "quarter": "Q2 FY27",
+   "caveat": "Steel buildings are delivered in months, so under a year of sales is normal."
+  },
+  "M & B Engineer.": {
+   "cr": 1109,
+   "quarter": "Q2 FY27",
+   "caveat": "Steel buildings are delivered in months, so under a year of sales is normal."
+  },
+  "Interarch Building": {
+   "cr": 2000,
+   "quarter": "Q2 FY27",
+   "caveat": "The company says “over ₹2,000cr” at Q2 FY27. Steel buildings are delivered in months, so about a year of sales is normal."
+  },
+  "Pace Digitek": {
+   "cr": 10735,
+   "quarter": "Q2 FY27",
+   "caveat": "The Q2 FY27 figure leaves out the ₹2,691cr NTPC battery order."
   }
  },
  "checked": {

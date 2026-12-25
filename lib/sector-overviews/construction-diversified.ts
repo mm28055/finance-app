@@ -251,6 +251,28 @@ export const constructionDiversified: SectorOverview = {
                 'Afcons Infra': "The company gives FY26 capex of ₹1,069cr, mostly tunnel-boring machines for the Mumbai–Ahmedabad high-speed rail tunnel; the cash paid in the year, shown here, was lower.",
             },
         },
+        {
+            key: 'orderCover',
+            more: true,
+            label: 'Order book ÷ yearly sales',
+            unit: 'x',
+            periods: ['Latest'],
+            scale: 'sequential',
+            source: 'Latest order book from the results calls (Q2 FY27) ÷ sales over the last four quarters (Screener).',
+            note: 'Years of work already booked.',
+            values: {
+                'J Kumar Infra': [3.8],
+                'Power Mech Proj.': [2.6],
+                'NCC': [3.5],
+                'GPT Infraprojects': [4.2],
+                'Cemindia Projects': [3.0],
+                'Patel Engineering': [2.6],
+                'Afcons Infra': [4.3],
+                'SPML Infra': [4.9],
+                'E to E Transportation': [2.8],
+                'LCC Projects': [2.1],
+            },
+        },
     ],
 
     moat: {

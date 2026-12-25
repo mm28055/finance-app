@@ -185,6 +185,26 @@ export const constructionEnergy: SectorOverview = {
                 'Pennar Industries': 'FY26 includes buying a structural-steel plant in Alabama (about US$14m), a robotic welding line in the US and a new plant at Raebareli.',
             },
         },
+        {
+            key: 'orderCover',
+            more: true,
+            label: 'Order book ÷ yearly sales',
+            unit: 'x',
+            periods: ['Latest'],
+            scale: 'sequential',
+            source: 'Latest order book from the results calls (Q2 FY27) ÷ sales over the last four quarters (Screener).',
+            note: 'Years of work already booked. Steel-building makers deliver in months, so a low figure is normal for them.',
+            values: {
+                'EPack Prefab Techno.': [0.9],
+                'M & B Engineer.': [0.8],
+                'Interarch Building': [1.0],
+                'Pennar Industries': [null],
+                'Pace Digitek': [3.5],
+            },
+            cellNotes: {
+                'Pennar Industries': 'Left blank: the company gives order books for some units only, not a total.',
+            },
+        },
     ],
 
     moat: {
