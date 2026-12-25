@@ -77,8 +77,8 @@ interface Row {
 /** Tallest a chart card gets; a longer bar list scrolls inside it. */
 const CARD_MAX = 440;
 
-function ChartCard({ title, subtitle, children, height }: {
-    title: string; subtitle: string; children: React.ReactNode; height: number;
+function ChartCard({ title, subtitle, children, height, footer }: {
+    title: string; subtitle: string; children: React.ReactNode; height: number; footer?: React.ReactNode;
 }) {
     const visible = Math.min(height, CARD_MAX);
     return (
@@ -88,6 +88,7 @@ function ChartCard({ title, subtitle, children, height }: {
             <div style={{ height: visible, overflowY: height > visible ? 'auto' : undefined, overflowX: 'hidden' }}>
                 <div style={{ height }}>{children}</div>
             </div>
+            {footer}
         </div>
     );
 }
@@ -407,24 +408,11 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
                         {overview.title} — Sector Overview
                     </h2>
                 </div>
-                <p className="text-xs text-gray-500 mt-1.5 max-w-2xl leading-relaxed">
-                    Charts from filed results; they update by themselves the morning after each company reports.
-                </p>
             </div>
             <div className="text-[10px] text-gray-400 text-right flex-shrink-0 leading-relaxed">
                 <div>Latest quarter <span className="text-gray-600 font-medium">{overview.chartsAsOf ?? overview.asOfQuarter}</span></div>
                 <div>{overview.verdicts.length} companies</div>
             </div>
-        </div>
-
-        {/* Stance legend */}
-        <div className="flex flex-wrap gap-x-4 gap-y-1.5 mt-3 pt-3 border-t border-gray-100">
-            {usedStances.map(s => (
-                <div key={s} className="flex items-center gap-1.5">
-                    <span className={`w-2 h-2 rounded-full ${STANCE_CONFIG[s].dot}`} />
-                    <span className="text-[10px] font-semibold text-gray-600">{STANCE_CONFIG[s].label}</span>
-                </div>
-            ))}
         </div>
     </div>
         </>
@@ -435,6 +423,16 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
             title="Where the margins are"
             subtitle={`EBITDA margin, latest reported quarter (${overview.chartsAsOf ?? overview.asOfQuarter} for most).`}
             height={Math.max(220, marginData.length * 24 + 30)}
+            footer={
+                <div className="flex flex-wrap gap-x-3 gap-y-1 mt-2 pt-2 border-t border-gray-100">
+                    {usedStances.map(s => (
+                        <div key={s} className="flex items-center gap-1">
+                            <span className={`w-1.5 h-1.5 rounded-full ${STANCE_CONFIG[s].dot}`} />
+                            <span className="text-[9.5px] text-gray-500">{STANCE_CONFIG[s].label}</span>
+                        </div>
+                    ))}
+                </div>
+            }
         >
             <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={marginData} layout="vertical" margin={{ top: 0, right: 34, left: 0, bottom: 0 }}>
@@ -490,9 +488,11 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
     // caveats sit behind one closed toggle under them.
     const renderFolded = (sec: typeof overview.sections[number], toggle: string) => (
         <section key={sec.heading}>
-            <h3 className="text-xs font-semibold text-[#4A7AAF] uppercase tracking-wide mb-2">
-                {sec.embed === 'metrics' ? 'Charts' : sec.heading.replace(/^\d+\.\s*/, '')}
-            </h3>
+            {sec.embed !== 'metrics' && (
+                <h3 className="text-xs font-semibold text-[#4A7AAF] uppercase tracking-wide mb-2">
+                    {sec.heading.replace(/^\d+\.\s*/, '')}
+                </h3>
+            )}
             {renderEmbed(sec)}
             {(sec.body.length > 0 || (sec.points?.length ?? 0) > 0) && (
                 <details className="mt-3 max-w-3xl">

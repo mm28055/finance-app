@@ -482,18 +482,6 @@ export function MetricsGrid({ series, verdicts, labels }: {
         };
     }, [s]);
 
-    const gaps = React.useMemo(() => {
-        const none: string[] = [];
-        let count = 0;
-        if (!s) return { none, count };
-        verdicts.forEach(v => {
-            const row = s.values[v.company];
-            if (!row || row.every(x => x === null || x === undefined)) none.push(labels.get(v.company) ?? v.company);
-            else count += row.filter(x => x === null || x === undefined).length;
-        });
-        return { none, count };
-    }, [s, verdicts, labels]);
-
     const show = (e: React.SyntheticEvent<HTMLElement>, company: string, period: string, value: number | null) => {
         const wrap = wrapRef.current;
         if (!wrap) return;
@@ -519,7 +507,7 @@ export function MetricsGrid({ series, verdicts, labels }: {
     if (!s) return null;
 
     return (
-        <div className="mt-3">
+        <div>
             {/* Every chart one click away, in labelled groups; hover says how the figure is worked out */}
             <div ref={buttonsRef} className="relative mb-3">
                 <div className="flex flex-wrap gap-x-4 gap-y-2" role="tablist" aria-label="Charts">
@@ -655,7 +643,7 @@ export function MetricsGrid({ series, verdicts, labels }: {
                 )}
             </div>
 
-            {/* Legend, source and gaps */}
+            {/* Colour scale; where the figures come from is on hover */}
             <div className="flex flex-wrap items-center gap-x-4 gap-y-1 mt-2 text-[10px] text-gray-500">
                 <div className="flex items-center gap-1.5">
                     {s.scale === 'diverging' ? (
@@ -679,14 +667,10 @@ export function MetricsGrid({ series, verdicts, labels }: {
                     <span className="w-3.5 h-2.5 rounded-[2px] border border-gray-200" style={{ backgroundImage: GAP_BG }} />
                     <span>Not stated — left blank, not estimated</span>
                 </div>
+                <span tabIndex={0} className="text-gray-400 cursor-help underline decoration-dotted underline-offset-2" title={[s.source, s.note].filter(Boolean).join(' ')}>
+                    Source
+                </span>
             </div>
-            <p className="text-[10px] text-gray-400 mt-1 leading-relaxed">
-                <span className="text-gray-500">Source:</span> {s.source}
-                {s.note ? ` ${s.note}` : ''}
-                {(s.periodNotes && Object.keys(s.periodNotes).length > 0) || (s.cellNotes && Object.keys(s.cellNotes).length > 0) ? ' A dot in a square, or a star by a name, means there is a note: hover to read it.' : ''}
-                {gaps.none.length > 0 && ` No figures for: ${gaps.none.join(', ')}.`}
-                {gaps.count > 0 && ` ${gaps.count} further cell${gaps.count === 1 ? '' : 's'} not stated.`}
-            </p>
         </div>
     );
 }
