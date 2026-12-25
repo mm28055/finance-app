@@ -22,6 +22,7 @@ import {
     fairPe,
     HOLD_YEARS,
 } from '@/lib/sector-overviews/shared';
+import { chartGroups } from '@/lib/sector-overviews/chart-info';
 import { EnrichedCompany } from './SectorList';
 import { displayCase } from '@/lib/display-name';
 
@@ -429,11 +430,23 @@ export function MetricsGrid({ series, verdicts, labels }: {
     verdicts: CompanyVerdict[];
     labels: Map<string, string>;
 }) {
-    const [active, setActive] = React.useState(0);
+    const [active, setActive] = React.useState('opm');
     const [byYear, setByYear] = React.useState(false);
     const [hover, setHover] = React.useState<Hover | null>(null);
     const wrapRef = React.useRef<HTMLDivElement>(null);
-    const base = series[Math.min(active, series.length - 1)];
+    const base = series.find(m => m.key === active) ?? series[0];
+    const buttonGroups = React.useMemo(() => chartGroups(series), [series]);
+    // How a chart's figure is worked out, shown while its button is hovered.
+    const [tip, setTip] = React.useState<{ left: number; top: number; key: string } | null>(null);
+    const buttonsRef = React.useRef<HTMLDivElement>(null);
+    const showTip = (e: React.SyntheticEvent<HTMLElement>, key: string) => {
+        const wrap = buttonsRef.current;
+        if (!wrap) return;
+        const r = e.currentTarget.getBoundingClientRect(), w = wrap.getBoundingClientRect();
+        const half = 140;
+        setTip({ key, left: Math.min(Math.max(r.left - w.left + r.width / 2, half), Math.max(half, w.width - half)), top: r.bottom - w.top + 6 });
+    };
+    const tipItem = tip && buttonGroups.flatMap(g => g.items).find(x => x.series.key === tip.key);
     // A quarterly measure with a full-year version shows that version when "Yearly" is picked.
     const s: MetricSeries | undefined = React.useMemo(() => base && byYear && base.yearly
         ? { ...base, ...base.yearly, periodNotes: undefined }
@@ -507,37 +520,68 @@ export function MetricsGrid({ series, verdicts, labels }: {
 
     return (
         <div className="mt-3">
-            {/* One row of metric switches above the grid */}
-            <div className="flex flex-wrap gap-1.5 mb-2.5" role="tablist">
-                {series.map((m, i) => (
-                    <button
-                        key={m.key}
-                        role="tab"
-                        aria-selected={i === active}
-                        onClick={() => { setActive(i); setHover(null); }}
-                        className={`text-[10.5px] px-2.5 py-1 rounded-md border transition-colors ${i === active
-                            ? 'bg-[#4A7AAF] border-[#4A7AAF] text-white font-semibold'
-                            : 'bg-white border-gray-200 text-gray-600 hover:border-[#A5C4E2]'}`}
-                    >
-                        {byYear && m.yearly ? m.yearly.label : m.label}
-                    </button>
-                ))}
-            </div>
-            {base?.yearly && (
-                <div className="inline-flex mb-2.5 rounded-md border border-gray-200 overflow-hidden text-[10.5px]" role="group" aria-label="Period">
-                    {[false, true].map(y => (
-                        <button
-                            key={String(y)}
-                            type="button"
-                            aria-pressed={byYear === y}
-                            onClick={() => { setByYear(y); setHover(null); }}
-                            className={`px-2.5 py-1 transition-colors ${byYear === y ? 'bg-[#EAF2FB] text-[#4A7AAF] font-semibold' : 'bg-white text-gray-500 hover:text-gray-700'}`}
-                        >
-                            {y ? 'Yearly' : 'Quarterly'}
-                        </button>
+            {/* Every chart one click away, in labelled groups; hover says how the figure is worked out */}
+            <div ref={buttonsRef} className="relative mb-3">
+                <div className="flex flex-wrap gap-x-4 gap-y-2" role="tablist" aria-label="Charts">
+                    {buttonGroups.map(g => (
+                        <div key={g.group} role="presentation" className="flex flex-wrap items-center gap-1">
+                            <span className="text-[10px] text-gray-400 mr-0.5 whitespace-nowrap">{g.group}</span>
+                            {g.items.map(({ series: m, info }) => (
+                                <button
+                                    key={m.key}
+                                    role="tab"
+                                    aria-selected={m.key === base?.key}
+                                    aria-label={m.label}
+                                    aria-describedby={tip?.key === m.key ? 'chart-how' : undefined}
+                                    onClick={() => { setActive(m.key); setHover(null); }}
+                                    onMouseEnter={e => showTip(e, m.key)}
+                                    onMouseLeave={() => setTip(null)}
+                                    onFocus={e => showTip(e, m.key)}
+                                    onBlur={() => setTip(null)}
+                                    className={`text-[10.5px] px-2 py-1 rounded-md border transition-colors whitespace-nowrap ${m.key === base?.key
+                                        ? 'bg-[#4A7AAF] border-[#4A7AAF] text-white font-semibold'
+                                        : 'bg-white border-gray-200 text-gray-600 hover:border-[#A5C4E2]'}`}
+                                >
+                                    {info.short}
+                                </button>
+                            ))}
+                        </div>
                     ))}
                 </div>
-            )}
+                {tip && tipItem && (
+                    <div
+                        id="chart-how"
+                        role="tooltip"
+                        className="absolute z-30 pointer-events-none bg-white border border-gray-200 rounded-lg shadow-md px-2.5 py-1.5 -translate-x-1/2 w-max max-w-[280px]"
+                        style={{ left: tip.left, top: tip.top }}
+                    >
+                        <div className="text-[11px] font-semibold text-gray-900">{byYear && tipItem.series.yearly ? tipItem.series.yearly.label : tipItem.series.label}</div>
+                        <div className="text-[10.5px] text-gray-500 mt-0.5 leading-snug">
+                            {byYear && tipItem.series.yearly ? tipItem.info.howYearly ?? tipItem.info.how : tipItem.info.how}
+                        </div>
+                    </div>
+                )}
+            </div>
+
+            {/* The chart's full name, with the period switch where it has both views */}
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 mb-2 min-h-[26px]">
+                <h4 className="text-[12px] font-semibold text-gray-700">{s.label}</h4>
+                {base?.yearly && (
+                    <div className="inline-flex rounded-md border border-gray-200 overflow-hidden text-[10.5px]" role="group" aria-label="Period">
+                        {[false, true].map(y => (
+                            <button
+                                key={String(y)}
+                                type="button"
+                                aria-pressed={byYear === y}
+                                onClick={() => { setByYear(y); setHover(null); }}
+                                className={`px-2.5 py-1 transition-colors ${byYear === y ? 'bg-[#EAF2FB] text-[#4A7AAF] font-semibold' : 'bg-white text-gray-500 hover:text-gray-700'}`}
+                            >
+                                {y ? 'Yearly' : 'Quarterly'}
+                            </button>
+                        ))}
+                    </div>
+                )}
+            </div>
 
             <div ref={wrapRef} className="relative">
                 <div ref={scrollRef} className="overflow-x-auto border border-gray-200 rounded-lg" onMouseLeave={() => setHover(null)}>

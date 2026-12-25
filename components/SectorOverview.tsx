@@ -491,7 +491,7 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
     const renderFolded = (sec: typeof overview.sections[number], toggle: string) => (
         <section key={sec.heading}>
             <h3 className="text-xs font-semibold text-[#4A7AAF] uppercase tracking-wide mb-2">
-                {sec.heading.replace(/^\d+\.\s*/, '')}
+                {sec.embed === 'metrics' ? 'Charts' : sec.heading.replace(/^\d+\.\s*/, '')}
             </h3>
             {renderEmbed(sec)}
             {(sec.body.length > 0 || (sec.points?.length ?? 0) > 0) && (
