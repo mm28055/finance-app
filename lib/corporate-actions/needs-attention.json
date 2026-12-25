@@ -12230,5 +12230,20 @@
     "why": "Special call 21 Dec 2026 (held after the note was written). Add any new guidance, targets or plans to this company's section.",
     "addedOn": "2026-12-23",
     "handled": "2026-12-25: Read by the night job; the card was changed only if something on it was out of date"
+  },
+  {
+    "company": "Yatharth Hospital",
+    "sector": "Hospitals",
+    "exDate": null,
+    "subject": "Shareholding Dec 2026",
+    "why": "Promoter holding fell 6.6 pts (55.8% in Sep 2026 → 49.1% in Dec 2026) — find out why (sale, dilution, pledge) and update the sector note",
+    "addedOn": "2026-12-25"
+  },
+  {
+    "company": "Narayana Hrudayalaya",
+    "sector": "Hospitals",
+    "subject": "New Special call 21 Dec 2026",
+    "why": "Special call 21 Dec 2026 (held after the note was written). Add any new guidance, targets or plans to this company's section.",
+    "addedOn": "2026-12-25"
   }
 ]
