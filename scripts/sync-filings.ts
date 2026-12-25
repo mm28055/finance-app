@@ -31,7 +31,7 @@ import path from 'path';
 import pdfParse from 'pdf-parse';
 import { prisma } from '../lib/prisma';
 import { geminiDeep, geminiScreen, geminiLight } from '../lib/gemini';
-import { askClaude, claudeAvailable, claudeFirst } from '../lib/claude-cli';
+import { SONNET, askClaude, claudeAvailable, claudeFirst } from '../lib/claude-cli';
 import { classifyImpact } from '../lib/filings/impact';
 import { nseAnnouncements, nseInsiderFilings, nsePitDisclosure, parseNseDate, NSE_UA, type PitTrade } from '../lib/filings/nse';
 import { nseSymbolForIsin } from '../lib/corporate-actions/nse-lists';
@@ -333,7 +333,7 @@ function factsFor(e: PitEvent): string {
     ].filter(Boolean).join('\n');
 }
 
-const tradeWriter = claudeFirst(geminiLight);
+const tradeWriter = claudeFirst(geminiLight, { model: SONNET });
 async function summariseTrade(e: PitEvent, headline: string): Promise<string> {
     const prompt = `You write for a private investor in Indian stocks. Company: ${e.company.name} (sector: ${e.company.sector}).
 An insider-trading disclosure (SEBI PIT Regulation 7(2)) shows:
@@ -381,7 +381,7 @@ Reply with JSON only:
  "headline": "one plain-English line, under 90 characters, with the key number",
  "summary": "two or three short sentences: what happened, with exact figures from the filing, and why it matters (for example, size versus yearly sales). For ANY share issue, warrant or preferential allotment, state the dilution (percent more shares and percent dilution to existing holders, using the share count above) and the issue price versus the current share price. Never invent numbers; if a figure is not in the text, leave it out."}`;
 
-// Since 8 Nov 2026 Claude (Opus, on the owner's Claude plan) makes the call and writes the headline
+// Since 8 Nov 2026 Claude (Sonnet since 25 Dec 2026, on the owner's Claude plan) makes the call and writes the headline
 // and summary; on Gemini this was about ₹2,300 a month. If Claude fails twice in a row (usually the
 // plan's limit), the rest of the night goes to Gemini Helium: medium thinking, and high only when that fails twice,
 // so a filing is never dropped.
@@ -390,7 +390,7 @@ async function judge(c: any, a: any, text: string) {
     const parse = (raw: string) => JSON.parse(raw.slice(raw.indexOf('{'), raw.lastIndexOf('}') + 1));
     if (claude.on) {
         try {
-            const v = parse(await askClaude(PROMPT(c, a, text)));
+            const v = parse(await askClaude(PROMPT(c, a, text), SONNET));
             claude.failsInRow = 0; claude.used++;
             return v;
         } catch (e: any) {

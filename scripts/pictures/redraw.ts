@@ -1,7 +1,7 @@
 /**
  * Redraws the capacity pictures whose facts have changed (new results call, a plant date moved), so the card does not
  * sit on the text version until someone gets to it. Runs in the 8pm job after refresh-cards.ts (24 Dec 2026).
- * Opus redraws from the stored facts alone, by the rules in ops/CAPACITY_PICTURES.md; a picture is saved only when it
+ * Sonnet redraws from the stored facts alone, by the rules in ops/CAPACITY_PICTURES.md; a picture is saved only when it
  * passes every check in check.ts and carries no figure that is not in the facts. One that fails stays as text and
  * is tried again on later nights, after the others, up to five nights on the same facts (pictures-failed.json).
  *
@@ -9,7 +9,7 @@
  */
 import 'dotenv/config';
 import fs from 'fs';
-import { OPUS, askClaude, claudeAvailable, weekPause } from '../../lib/claude-cli';
+import { SONNET, askClaude, claudeAvailable, weekPause } from '../../lib/claude-cli';
 import { PICTURES, projectsFor, capacityFor, pictureFingerprint, type CapacityPictureData } from '../../lib/projects';
 import { checkpointsFor } from '../../lib/checkpoints';
 import { strayNumbers } from '../../lib/quote-check';
@@ -71,7 +71,7 @@ ${rules}
 Change only what the new facts change, and keep the rest of the picture as it was drawn. Never keep a figure from the old picture that the facts now contradict. "source" names the facts' newest source. Leave out "fingerprint" and "checkedOn". Return the whole picture as JSON only.`;
         let ask = base, problems: string[] = [];
         for (let i = 0; i < 3; i++) {
-            const t = await askClaude(ask, OPUS, 420000);
+            const t = await askClaude(ask, SONNET, 420000);
             let p: CapacityPictureData;
             try { p = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)); } catch { problems = ['the answer was not valid JSON']; continue; }
             p = { ...p, company: old.company, fingerprint: print(old.company), checkedOn: today };

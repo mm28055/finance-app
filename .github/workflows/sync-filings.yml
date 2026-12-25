@@ -329,7 +329,7 @@ jobs:
 
       # The company's business card, capacity record and projects, brought up to date from each new results
       # call, then the capacity pictures those changes made out of date (24 Dec 2026; the weekly review did
-      # this before and fell hundreds of calls behind in results season). Opus reads and checks, with no Gemini
+      # this before and fell hundreds of calls behind in results season). Sonnet reads and checks (Opus until 25 Dec 2026), with no Gemini
       # backup: calls left when the plan's limit is reached are read the next night. Runs after the
       # expectations, whose moved plant dates the pictures show, and after everything that cannot wait, as it uses most of the plan. Never fails the job.
       # First, the day's filings, news, AGMs and special calls: one question picks the few that make a card, project or
@@ -362,8 +362,8 @@ jobs:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           DIRECT_URL: ${{ secrets.DIRECT_URL }}
 
-      # The PROFILE tab of each company whose call write-up was saved at midday (24 Dec 2026; Gemini's batch mode
-      # did this before). After the cards, so they have first use of the plan; Gemini takes what Claude cannot.
+      # The PROFILE tab of each company with a new results call: Sonnet reads the whole call (25 Dec 2026), so it need not
+      # wait for the midday write-up. After the cards, so they have first use of the plan; Gemini takes what Claude cannot.
       - name: Profiles from the new calls
         if: ${{ !cancelled() }}
         continue-on-error: true

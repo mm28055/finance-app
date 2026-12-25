@@ -3,10 +3,10 @@
  * Runs in the 8pm job after judge-checkpoints.ts, once per call (built 24 Dec 2026; the weekly review did this
  * before and could not keep up in results season: 469 of 720 Q2 calls were never worked in).
  *
- *   1. Opus reads the call beside the card, the capacity record and the projects, and proposes small edits:
+ *   1. Sonnet reads the call beside the card, the capacity record and the projects, and proposes small edits:
  *      the outdated words and what replaces them, each with the passage it rests on.
  *   2. An edit is dropped unless its passage is in the transcript or filings and its figures are given there.
- *   3. A second Opus reading, shown only the passages, keeps, rewords or drops each edit.
+ *   3. A second question to Sonnet, shown only the passages, keeps, rewords or drops each edit.
  *   4. The rest is written: the card (lib/sector-overviews/*-businesses.ts), lib/projects/capacity.json,
  *      lib/projects/projects.json, and new project milestones in checkpoints.json.
  *      scripts/pictures/redraw.ts then redraws the capacity pictures.
@@ -28,7 +28,7 @@ import 'dotenv/config';
 import fs from 'fs';
 import path from 'path';
 import { prisma } from '../lib/prisma';
-import { OPUS, askClaude, claudeAvailable, weekPause } from '../lib/claude-cli';
+import { SONNET, askClaude, claudeAvailable, weekPause } from '../lib/claude-cli';
 import { businessFor } from '../lib/sector-overviews';
 import { cardSource, writeCard } from '../lib/card-source';
 import { strayNumbers, passageOf } from '../lib/quote-check';
@@ -75,13 +75,13 @@ interface Verdicts { checks?: { n: number; keep: boolean; new?: string; why?: st
 
 class LimitReached extends Error { }
 let failsInRow = 0, answers = 0;
-/** Opus only. Two calls failing in a row for any reason but a slow answer means the plan's limit. */
+/** Sonnet only (Opus until 25 Dec 2026). Two calls failing in a row for any reason but a slow answer means the plan's limit. */
 async function ask<T>(p: string): Promise<T> {
     let last: unknown;
     for (let i = 0; i < 2; i++) {
         if (failsInRow >= 4) throw new LimitReached('Claude is not answering (the plan\'s limit?)');
         let t: string;
-        try { t = await askClaude(p, OPUS, 420000); failsInRow = 0; answers++; }
+        try { t = await askClaude(p, SONNET, 420000); failsInRow = 0; answers++; }
         catch (e) { last = e; failsInRow++; if (/limit/i.test((e as Error).message)) { failsInRow = 99; throw new LimitReached((e as Error).message); } await new Promise(r => setTimeout(r, 5000)); continue; }
         try { return JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)) as T; } catch (e) { last = e; }
     }
@@ -514,7 +514,7 @@ async function main() {
     }
     if (closed) write(F.attention, list);
 
-    console.log(`\n${ok} ${news ? 'companies' : 'calls'} worked in, ${failed} failed, ${todo.length - ok - failed} left for the next night or skipped. Edits: ${tally.card} card, ${tally.capacity} capacity, ${tally.project} project, ${tally.new} new projects, ${tally.management} executive; ${tally.dropped} dropped. Third readings: ${third}. Opus answers: ${answers}.`);
+    console.log(`\n${ok} ${news ? 'companies' : 'calls'} worked in, ${failed} failed, ${todo.length - ok - failed} left for the next night or skipped. Edits: ${tally.card} card, ${tally.capacity} capacity, ${tally.project} project, ${tally.new} new projects, ${tally.management} executive; ${tally.dropped} dropped. Third readings: ${third}. Sonnet answers: ${answers}.`);
     await prisma.$disconnect();
 }
 

@@ -17,7 +17,7 @@
  *    A mover still unexplained gets one web search for what news reports gave as the cause. With no
  *    clear cause the entry says so and is recorded quietly (no dot).
  *
- * Writes lib/news/news.json (kept a year) and lib/news/seen.json (links already screened). Claude (Opus, on the owner's plan)
+ * Writes lib/news/news.json (kept a year) and lib/news/seen.json (links already screened). Claude (Sonnet, on the owner's plan)
  * does the screening, the judgements and the web searches since 23 Dec 2026; Gemini Helium is the fallback.
  */
 import 'dotenv/config';
@@ -25,7 +25,7 @@ import fs from 'fs';
 import path from 'path';
 import { prisma } from '../lib/prisma';
 import { geminiLight, geminiScreen, geminiSearch } from '../lib/gemini';
-import { claudeFirst, claudeTally } from '../lib/claude-cli';
+import { SONNET, claudeFirst, claudeTally } from '../lib/claude-cli';
 import { businessFor } from '../lib/sector-overviews';
 import { nseDay, nseDeals, dailyHeadlines, companyHeadlines, TRUSTED, type DayRow, type Headline } from '../lib/news/sources';
 import { MOVE_PCT, NEWS_KEEP_DAYS, type NewsItem } from '../lib/news/types';
@@ -37,7 +37,7 @@ const SEEN = path.join(__dirname, '..', 'lib', 'news', 'seen.json');
 const FILINGS = path.join(__dirname, '..', 'lib', 'filings', 'filings.json');
 const DEALS_URL = 'https://www.nseindia.com/report-detail/display-bulk-and-block-deals';
 
-const light = claudeFirst(geminiLight), screen = claudeFirst(geminiScreen), search = claudeFirst(geminiSearch, { search: true });
+const light = claudeFirst(geminiLight, { model: SONNET }), screen = claudeFirst(geminiScreen, { model: SONNET }), search = claudeFirst(geminiSearch, { model: SONNET, search: true });
 
 interface Store { updated: string; movesDate: string; items: NewsItem[] }
 interface Co { name: string; sector: string; isin: string | null; marketCap: number | null }

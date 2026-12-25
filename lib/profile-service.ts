@@ -157,6 +157,8 @@ function buildRevisePrompt(opts: {
     // Only when the quarter has no write-up. The write-up comes from this same call, so also
     // sending the transcript paid for a second full read of it (dropped Nov 2026 to save cost).
     transcriptText?: string;
+    /** The whole call instead of the write-up (25 Dec 2026: far fewer mistakes than from the write-up). */
+    fullCall?: string;
     /** 'write': replace the old-style first paragraph; 'keep': it is already the new kind; none: before NEW_OPENING_FROM. */
     opening?: 'write' | 'keep';
     cardFacts?: string;
@@ -179,7 +181,7 @@ RULES:
 - Update any stale figures (revenue mix, capacity, order book, guidance) to this quarter's numbers.
 - No direct quotes — weave management commentary in naturally.
 - Do NOT add a changelog, a "what changed" section, revision notes, or any meta commentary. Return the profile itself.
-- LENGTH: the existing profile has ${words} words; yours must be about the same and never over ${ceiling}. For every new detail, cut or shorten one from last quarter that it supersedes. Do not add a detail just because the write-up has it.
+- LENGTH: the existing profile has ${words} words; yours must be about the same and never over ${ceiling}. For every new detail, cut or shorten one from last quarter that it supersedes.${opts.fullCall ? '' : ' Do not add a detail just because the write-up has it.'}
 ${opts.opening === 'write' ? `
 THE FIRST PARAGRAPH (the one exception to the rules above):
 - Throw away the first paragraph of the Executive Summary and write a new one. ${OPENING_RULES}
@@ -192,8 +194,11 @@ ${opts.existingProfile}
 
 --- NEW QUARTER: ${opts.quarterName} ---
 
-ANALYST WRITE-UP FOR THIS QUARTER:
-${opts.analysisText}
+${opts.fullCall ? `FULL TRANSCRIPT OF THE RESULTS CALL (the only source for the new quarter):
+${opts.fullCall}
+
+END OF TRANSCRIPT` : `ANALYST WRITE-UP FOR THIS QUARTER:
+${opts.analysisText}`}
 
 ${opts.transcriptText ? `EARNINGS CALL TRANSCRIPT FOR THIS QUARTER:\n${opts.transcriptText.slice(0, 25000)}\n` : ''}${opts.cardFacts ? `\nCHECKED FACTS ABOUT THE BUSINESS (for the first paragraph only):\n${opts.cardFacts}\n` : ''}
 OUTPUT FORMAT (Markdown):
@@ -332,7 +337,7 @@ export async function updateCompanyProfile(
 export async function buildProfilePrompt(
     companyId: string,
     quarterName: string,
-    opts: { force?: boolean; newOpening?: boolean } = {} // newOpening: try the new first paragraph on an earlier quarter
+    opts: { force?: boolean; newOpening?: boolean; fullCall?: boolean } = {} // newOpening: try the new first paragraph on an earlier quarter; fullCall: from the whole transcript, not the write-up
 ): Promise<{ prompt: string; mode: ProfileMode; newOpening: boolean } | { reason: string }> {
     const company = await prisma.company.findUnique({
         where: { id: companyId },
@@ -397,12 +402,13 @@ export async function buildProfilePrompt(
             analysisText: analysisContext(analysis),
             opening,
             cardFacts: opening && [cardFacts, letterhead].filter(Boolean).join('\n'),
-            transcriptText: analysis?.investorBrief ? undefined : target.rawText
+            transcriptText: opts.fullCall || analysis?.investorBrief ? undefined : target.rawText,
+            fullCall: opts.fullCall ? target.rawText.slice(0, 170000) : undefined
         });
     } else {
         const investorData = await loadInvestorData(company.ticker, company.name.trim(), quarterName);
         const transcriptContext = transcripts
-            .map(t => `--- TRANSCRIPT (${t.quarter.name}) ---\n${t.rawText?.slice(0, 20000)}...`)
+            .map(t => `--- TRANSCRIPT (${t.quarter.name}) ---\n${t.rawText?.slice(0, opts.fullCall && t === target ? 170000 : 20000)}...`)
             .join('\n\n');
         prompt = buildCreatePrompt({
             name: company.name.trim(),

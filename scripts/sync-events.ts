@@ -12,7 +12,7 @@
  *    kept only when it announces the earnings call for a quarter's results, with its date and time.
  *
  * Writes lib/events/events.json (past events kept 45 days) and lib/events/seen.json (notices read).
- * Companies listed only on BSE are not covered. Claude (Opus) reads the notices
+ * Companies listed only on BSE are not covered. Claude (Sonnet) reads the notices
  * since 23 Dec 2026, with Gemini Helium as the fallback.
  */
 import 'dotenv/config';
@@ -21,14 +21,14 @@ import path from 'path';
 import pdfParse from 'pdf-parse';
 import { prisma } from '../lib/prisma';
 import { geminiLight } from '../lib/gemini';
-import { claudeFirst, claudeTally } from '../lib/claude-cli';
+import { SONNET, claudeFirst, claudeTally } from '../lib/claude-cli';
 import { nseAnnouncements, nseBoardMeetings, NSE_UA } from '../lib/filings/nse';
 import { EVENTS_KEEP_DAYS, type CompanyEvent } from '../lib/events/types';
 
 const FILE = path.join(__dirname, '..', 'lib', 'events', 'events.json');
 const SEEN = path.join(__dirname, '..', 'lib', 'events', 'seen.json');
 const arg = (k: string) => process.argv.find(a => a.startsWith(`--${k}=`))?.split('=')[1];
-const reader = claudeFirst(geminiLight);
+const reader = claudeFirst(geminiLight, { model: SONNET });
 const DRY = process.argv.includes('--dry');
 const sleep = (ms: number) => new Promise(r => setTimeout(r, ms));
 

@@ -11,6 +11,7 @@
  * and the weekly limit, read from Claude's own figure after each answer. Anything else done on the plan in those
  * hours is in it too, and the first answer is not. `share` is a step's part of the run's Claude work, in percent.
  *
+ * `model` is which Claude answered: opus or sonnet (25 Dec 2026).
  * "paused" says that a step stopped because the weekly limit was 90% used (weekPause in lib/claude-cli.ts); its work waits for the reset.
  * "held" counts questions left for the catch-up run, which writes an entry of its own (CATCH_UP=1).
  */
@@ -18,7 +19,7 @@ import fs from 'fs';
 import path from 'path';
 import type { Use } from '../lib/claude-cli';
 
-interface Step { claude: number; gemini: number; failed: number; held?: number; paused?: number; share?: number; why?: string[] }
+interface Step { claude: number; gemini: number; failed: number; model?: string; held?: number; paused?: number; share?: number; why?: string[] }
 /** Percent of the limit used by the run, and how full it stood at the end. */
 interface Used { used: number; at: number }
 interface Night { ended: string; ok: boolean; catchUp?: boolean; plan?: { fiveHour?: Used; week?: Used }; steps: Record<string, Step> }
@@ -54,13 +55,15 @@ if (process.argv.includes('--resume-at')) {
         console.log(`${n.ended}${n.catchUp ? ' (catch-up run)' : ''} ${n.ok ? 'all by Claude' : 'some tries failed or went to Gemini'}`);
         const p = n.plan, say = (name: string, u?: Used) => u ? `${name} ${u.used} points used, ${u.at}% full at the end` : '';
         if (p) console.log(`   Plan: ${[say('5-hour limit', p.fiveHour), say('weekly limit', p.week)].filter(Boolean).join('; ')}`);
-        for (const [s, v] of Object.entries(n.steps)) console.log(`   ${s}: Claude ${v.claude}${v.share !== undefined ? ` (${v.share}% of the work)` : ''}, Gemini ${v.gemini}, failed tries ${v.failed}${v.held ? `, left for the catch-up run ${v.held}` : ''}${v.paused ? ', paused for the week' : ''}${v.why ? ` (${v.why.join(' | ')})` : ''}`);
+        for (const [s, v] of Object.entries(n.steps)) console.log(`   ${s}: Claude${v.model ? ` (${v.model})` : ''} ${v.claude}${v.share !== undefined ? ` (${v.share}% of the work)` : ''}, Gemini ${v.gemini}, failed tries ${v.failed}${v.held ? `, left for the catch-up run ${v.held}` : ''}${v.paused ? ', paused for the week' : ''}${v.why ? ` (${v.why.join(' | ')})` : ''}`);
     }
 } else {
     const steps: Record<string, Step> = {};
     for (const x of lines) {
         const s = (steps[NAMES[x.job] || x.job] ??= { claude: 0, gemini: 0, failed: 0 });
         s[x.by] = (s[x.by] || 0) + 1;
+        const m = x.model?.match(/opus|sonnet/)?.[0];
+        if (m && !s.model?.includes(m)) s.model = s.model ? `${s.model} and ${m}` : m;
         if (x.why && !s.why?.includes(x.why) && (s.why?.length || 0) < 4) s.why = [...(s.why || []), x.why];
     }
     const cost = (xs: typeof lines) => xs.reduce((a, x) => a + (x.cost || 0), 0), total = cost(lines);

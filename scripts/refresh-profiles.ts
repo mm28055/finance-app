@@ -1,7 +1,8 @@
 /**
- * Brings each company's PROFILE tab up to date after a new results call. Claude (Opus, on the owner's
- * plan) writes it from the stored profile and the call's write-up; Gemini Helium takes what Claude cannot
- * (24 Dec 2026; before that Gemini did it through its batch mode, sent at midday and saved at night).
+ * Brings each company's PROFILE tab up to date after a new results call. Claude (Sonnet, on the
+ * owner's plan) writes it from the stored profile and the whole call, the same night the call is stored (25 Dec 2026; in the
+ * test this made far fewer mistakes than writing from the call's write-up). Gemini Helium takes what Claude cannot, from the
+ * write-up Gemini saves around midday; without one yet, the company is due again the next night.
  *
  * Runs last in the 8pm job, so everything else has first use of the plan. Once 90% of the weekly limit is used
  * (CLAUDE_WEEK_CAP) profiles wait for the weekly reset, and do not go to Gemini (25 Dec 2026, the owner's rule). Nothing is queued: any company with
@@ -13,7 +14,7 @@
  */
 import 'dotenv/config';
 import { prisma } from '../lib/prisma';
-import { claudeAvailable, claudeFirst, claudeTally, weekPause } from '../lib/claude-cli';
+import { SONNET, claudeAvailable, claudeFirst, claudeTally, weekPause } from '../lib/claude-cli';
 import { geminiProfile } from '../lib/gemini';
 import { buildProfilePrompt, claudeProfileNote, profileProblem, saveProfile } from '../lib/profile-service';
 import { quarterScore, GENERAL_Q } from '../lib/quarters';
@@ -28,41 +29,47 @@ async function main() {
         select: { companyId: true, quarter: { select: { name: true } }, company: { select: { name: true, businessProfile: true, profileQuarter: true } } },
     });
     const due = new Map<string, { id: string; name: string; quarter: string; old: string }>();
-    let waiting = 0;
     for (const c of calls) {
         const q = c.quarter.name, had = due.get(c.companyId);
         if (c.company.profileQuarter && quarterScore(q) <= quarterScore(c.company.profileQuarter)) continue;
         if (had && quarterScore(had.quarter) >= quarterScore(q)) continue;
-        // The profile is written from the call's write-up, which Gemini saves around midday.
-        const done = await prisma.analysis.findFirst({ where: { companyId: c.companyId, quarter: { name: q }, investorBrief: { not: null } }, select: { id: true } });
-        if (!done) { waiting++; continue; }
         due.set(c.companyId, { id: c.companyId, name: c.company.name.trim(), quarter: q, old: (c.company.businessProfile || '').trim() });
     }
     const todo = [...due.values()];
-    console.log(`${todo.length} profiles to refresh, ${waiting} calls without a write-up yet. ${claudeAvailable() ? 'Claude first.' : 'Claude is not available: Gemini.'}`);
+    console.log(`${todo.length} profiles to refresh. ${claudeAvailable() ? 'Claude first.' : 'Claude is not available: Gemini.'}`);
     if (process.argv.includes('--dry-run')) { for (const d of todo) console.log(`   ${d.name} ${d.quarter}`); return; }
 
     const stopAt = Date.now() + Number(arg('minutes') || 25) * 60000;
-    const writer = claudeFirst(geminiProfile, { hold: true });
     let saved = 0, failed = 0;
     const work = async () => {
         for (let d = todo.shift(); d; d = todo.shift()) {
             if (Date.now() > stopAt || await weekPause()) { todo.unshift(d); return; }
             try {
-                const built = await buildProfilePrompt(d.id, d.quarter);
+                const built = await buildProfilePrompt(d.id, d.quarter, { fullCall: true });
                 if ('reason' in built) { console.log(`   ${d.name} ${d.quarter}: not refreshed (${built.reason})`); continue; }
-                const revise = built.mode === 'revise';
-                let text = String((await writer.generateContent(built.prompt + (revise ? claudeProfileNote(d.old, built.newOpening) : ''))).response.text()).trim(), by = '';
-                const wrong = (t: string) => revise ? profileProblem(d.old, t, built.newOpening ? built.prompt : undefined) : '';
-                let problem = wrong(text);
-                if (problem && built.newOpening) { // one more try by the same writer, told what was wrong
-                    text = String((await writer.generateContent(`${built.prompt}${claudeProfileNote(d.old, true)}\nAn earlier answer was turned down because it ${problem}. Avoid that.\n`)).response.text()).trim();
-                    problem = wrong(text);
+                const company = d, revise = built.mode === 'revise';
+                const wrong = (t: string, prompt = built.prompt) => revise ? profileProblem(company.old, t, built.newOpening ? prompt : undefined) : '';
+                // Gemini writes from its own write-up of the call, which is a tenth of the reading.
+                let short = '';
+                const gemini = { generateContent: async () => {
+                    const done = await prisma.analysis.findFirst({ where: { companyId: company.id, quarter: { name: company.quarter }, investorBrief: { not: null } }, select: { id: true } });
+                    const b = done ? await buildProfilePrompt(company.id, company.quarter) : { reason: 'Claude could not, and Gemini has no write-up to work from yet' };
+                    if ('reason' in b) throw new Error(b.reason);
+                    short = b.prompt;
+                    return geminiProfile.generateContent(b.prompt);
+                } };
+                const writer = claudeFirst(gemini, { model: SONNET, hold: true, timeoutMs: 420000 });
+                const ask = async (p: string) => { short = ''; return String((await writer.generateContent(p)).response.text()).trim(); };
+                const note = revise ? claudeProfileNote(d.old, built.newOpening) : '';
+                let text = await ask(built.prompt + note), by = '', problem = wrong(text, short || built.prompt);
+                if (problem) { // one more try by the same writer, told what was wrong
+                    text = await ask(`${built.prompt}${note}\nAn earlier answer was turned down because it ${problem}. Avoid that.\n`);
+                    problem = wrong(text, short || built.prompt);
                 }
                 if (problem) {
-                    text = String((await geminiProfile.generateContent(built.prompt)).response.text()).trim();
+                    text = String((await gemini.generateContent()).response.text()).trim();
                     by = ` by Gemini, as the answer before it ${problem}`;
-                    if (wrong(text)) throw new Error(`Gemini's answer ${wrong(text)}; old profile kept`);
+                    if (wrong(text, short)) throw new Error(`Gemini's answer ${wrong(text, short)}; old profile kept`);
                 }
                 const chars = await saveProfile(d.id, d.quarter, text);
                 saved++;

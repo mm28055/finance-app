@@ -15,6 +15,9 @@ import path from 'path';
 
 /** Named in full: plain "opus" gave Opus 5.5 on an older command line (24 Dec 2026). Change it here for every job. */
 export const OPUS = 'claude-opus-5-6';
+/** Half the price of Opus. Since 25 Dec 2026 (the owner's split) Sonnet keeps the site up to date: filings, news, dates, cards,
+ *  capacity and Profiles. Opus judges: "What we were watching", results, AGMs and special calls, the Sunday review, Themes. */
+export const SONNET = 'claude-sonnet-5-6';
 
 const SYSTEM = 'You answer exactly as the user message asks. When it asks for JSON, reply with the JSON only.';
 
@@ -23,7 +26,7 @@ export const claudeAvailable = () => !!process.env.CLAUDE_CODE_OAUTH_TOKEN || pr
 
 /** What one answer took: its list price (only to compare steps; the plan is not billed by it), and how full the
  *  plan's limits stood just after it: [part used 0-1, when that window resets]. */
-export interface Use { cost?: number; five?: [number, number]; week?: [number, number] }
+export interface Use { model?: string; cost?: number; five?: [number, number]; week?: [number, number] }
 
 /** One line per answer for the night's record (scripts/claude-nights.ts); only where CLAUDE_LOG names a file. */
 function record(by: 'claude' | 'failed' | 'gemini' | 'held' | 'paused', why?: string, resets?: string, use: Use = {}) {
@@ -66,7 +69,7 @@ function weekReading(): [number, number] | undefined {
 export async function weekPause(): Promise<string> {
     const cap = Number(process.env.CLAUDE_WEEK_CAP || 0);
     if (!cap || !claudeAvailable()) return '';
-    if (!weekReading()) await (weekAsked ??= askClaude('Reply with the word ok.', OPUS, 60000).catch(() => ''));
+    if (!weekReading()) await (weekAsked ??= askClaude('Reply with the word ok.', SONNET, 60000).catch(() => ''));
     const now = weekReading();
     if (!now || now[0] * 100 < cap) return '';
     const why = `${Math.round(now[0] * 100)}% of the weekly limit used, paused from ${cap}% until ${new Date(now[1] * 1000 + 5.5 * 3600000).toISOString().slice(0, 16).replace('T', ' ')} IST`;
@@ -76,7 +79,7 @@ export async function weekPause(): Promise<string> {
 
 /** `search` lets Claude look things up on the web (nothing else: no files, no commands). */
 export async function askClaude(prompt: string, model = OPUS, timeoutMs = 180000, search = false): Promise<string> {
-    const use: Use = {};
+    const use: Use = { model };
     try {
         const text = await runClaude(prompt, model, timeoutMs, search, use);
         if (!text.trim()) throw new Error('empty answer');
@@ -137,19 +140,19 @@ export const claudeTally = { claude: 0, gemini: 0 };
 let on = claudeAvailable(), failsInRow = 0, lastWhy = 'no Claude token', held = '';
 
 /**
- * Stands in for a Gemini model: Claude (Opus) answers, and the given Gemini model takes any question
+ * Stands in for a Gemini model: Claude (Opus, or `model`) answers, and the given Gemini model takes any question
  * Claude fails on. After two failures in a row (usually the plan's limit) the rest of the run goes to Gemini.
  * With `hold`, where CLAUDE_HOLD=1 (the 8pm job), a 5-hour limit stops the questions instead (HeldForLater): the
  * catch-up run asks Claude again, and there Gemini does stand in.
  */
-export function claudeFirst(fallback: TextModel, opts: { search?: boolean; hold?: boolean; timeoutMs?: number } = {}): TextModel {
+export function claudeFirst(fallback: TextModel, opts: { model?: string; search?: boolean; hold?: boolean; timeoutMs?: number } = {}): TextModel {
     return {
         async generateContent(prompt: string) {
             const wait = () => { record('held', held); return new HeldForLater(`left for the catch-up run: ${held}`); };
             if (held && opts.hold) throw wait();
             if (on) {
                 try {
-                    const text = await askClaude(prompt, OPUS, opts.timeoutMs ?? (opts.search ? 420000 : 180000), opts.search);
+                    const text = await askClaude(prompt, opts.model ?? OPUS, opts.timeoutMs ?? (opts.search ? 420000 : 180000), opts.search);
                     failsInRow = 0; claudeTally.claude++;
                     return { response: { text: () => text }, by: 'claude' as const };
                 } catch (e: any) {
