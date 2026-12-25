@@ -91,7 +91,7 @@ export const CompanyRow = ({ company, colorTheme = { bg: 'bg-[#D4E5F7]', text: '
     const [localConviction, setLocalConviction] = useState<ConvictionLevel | null>(
         (company.conviction as ConvictionLevel) || null
     );
-    const [inPortfolio, setInPortfolio] = useState(Boolean(company.inPortfolio));
+    const inPortfolio = Boolean(company.inPortfolio);
     const [isHidden, setIsHidden] = useState(Boolean(company.hidden));
     const router = useRouter();
 
@@ -283,24 +283,6 @@ export const CompanyRow = ({ company, colorTheme = { bg: 'bg-[#D4E5F7]', text: '
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ id: company.id, conviction: next })
         }).catch(console.error);
-    };
-
-    const handlePortfolioClick = (e: React.MouseEvent) => {
-        e.stopPropagation();
-        const next = !inPortfolio;
-        setInPortfolio(next);
-        fetch('/api/companies', {
-            method: 'PUT',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ id: company.id, inPortfolio: next })
-        })
-            .then((res) => {
-                if (!res.ok) throw new Error(`Save failed (${res.status})`);
-                // ZPortfolio is assembled on the server; refetch so the row
-                // joins or leaves that section.
-                router.refresh();
-            })
-            .catch((err) => { console.error(err); setInPortfolio(!next); });
     };
 
     // Hide from the everyday view (lib/hidden), or bring back. Tracking carries on either way.
@@ -522,18 +504,11 @@ export const CompanyRow = ({ company, colorTheme = { bg: 'bg-[#D4E5F7]', text: '
                                 <span className="text-[10px] text-gray-200 hover:text-gray-400 transition-colors leading-none">●</span>
                             )}
                         </button>
-                        {/* Held marker — always shown when held, clickable in edit mode */}
-                        {(inPortfolio || isAdminMode) && (
-                            <button
-                                onClick={handlePortfolioClick}
-                                disabled={!isAdminMode}
-                                title={inPortfolio
-                                    ? `In your portfolio${isAdminMode ? ' — click to remove' : ''}`
-                                    : 'Click to add to your portfolio'}
-                                className={`flex-shrink-0 ${isAdminMode ? '' : 'cursor-default'}`}
-                            >
-                                <Briefcase className={`w-3 h-3 ${inPortfolio ? 'text-[#4A7AAF]' : 'text-gray-200 hover:text-gray-400'}`} />
-                            </button>
+                        {/* Held marker only: Manish asks for companies to be added or removed in chat (25 Dec 2026) */}
+                        {inPortfolio && (
+                            <span title="In your portfolio" className="flex-shrink-0">
+                                <Briefcase className="w-3 h-3 text-[#4A7AAF]" />
+                            </span>
                         )}
                         {/* Hide marker — shown on hidden companies (seen only with "Show hidden" on), clickable in edit mode */}
                         {(isHidden || isAdminMode) && (
