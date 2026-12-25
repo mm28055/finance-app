@@ -423,7 +423,10 @@ function fmtMetric(v: number, unit: MetricSeries['unit']) {
     return `${Math.round(v)}`;
 }
 
-interface Hover { left: number; top: number; company: string; period: string; value: number | null; note?: string }
+/** Marks a square with news from a call held after that year was filed. */
+const UPDATE_DOT = '#F59E0B';
+
+interface Hover { left: number; top: number; company: string; period: string; value: number | null; note?: string; update?: string }
 
 export function MetricsGrid({ series, verdicts, labels }: {
     series: MetricSeries[];
@@ -449,7 +452,7 @@ export function MetricsGrid({ series, verdicts, labels }: {
     const tipItem = tip && buttonGroups.flatMap(g => g.items).find(x => x.series.key === tip.key);
     // A quarterly measure with a full-year version shows that version when "Yearly" is picked.
     const s: MetricSeries | undefined = React.useMemo(() => base && byYear && base.yearly
-        ? { ...base, ...base.yearly, periodNotes: undefined }
+        ? { ...base, ...base.yearly, periodNotes: undefined, updateNotes: undefined }
         : base, [base, byYear]);
 
     // Rows follow the snapshot grouping: segment by segment, best-ranked first.
@@ -494,6 +497,7 @@ export function MetricsGrid({ series, verdicts, labels }: {
             top: r.top - w.top,
             company, period, value,
             note: [s!.periodNotes?.[company]?.[period], s!.cellNotes?.[company]].filter(Boolean).join(' ') || undefined,
+            update: s!.updateNotes?.[company]?.period === period ? s!.updateNotes[company].text : undefined,
         });
     };
 
@@ -617,6 +621,7 @@ export function MetricsGrid({ series, verdicts, labels }: {
                                                         >
                                                             {missing ? '—' : fmtMetric(val, s.unit)}
                                                             {s.periodNotes?.[v.company]?.[p] && <span aria-hidden className="absolute top-[3px] right-[3px] w-[6px] h-[6px] rounded-full" style={{ background: !missing && c!.dark ? '#FFFFFF' : '#1F2937' }} />}
+                                                            {s.updateNotes?.[v.company]?.period === p && <span aria-hidden className="absolute top-[2px] left-[2px] w-[8px] h-[8px] rounded-full border border-white" style={{ background: UPDATE_DOT }} />}
                                                         </td>
                                                     );
                                                 })}
@@ -639,6 +644,11 @@ export function MetricsGrid({ series, verdicts, labels }: {
                         </div>
                         <div className="text-[10px] text-gray-500">{displayCase(hover.company)} · {hover.period}</div>
                         {hover.note && <div className="text-[10px] text-gray-400 mt-0.5 leading-snug">{hover.note}</div>}
+                        {hover.update && (
+                            <div className="text-[10px] text-gray-600 mt-1 leading-snug">
+                                <span aria-hidden className="inline-block w-[6px] h-[6px] rounded-full mr-1 align-middle" style={{ background: UPDATE_DOT }} />{hover.update}
+                            </div>
+                        )}
                     </div>
                 )}
             </div>
@@ -667,6 +677,12 @@ export function MetricsGrid({ series, verdicts, labels }: {
                     <span className="w-3.5 h-2.5 rounded-[2px] border border-gray-200" style={{ backgroundImage: GAP_BG }} />
                     <span>Not stated — left blank, not estimated</span>
                 </div>
+                {Object.keys(s.updateNotes || {}).length > 0 && (
+                    <div className="flex items-center gap-1.5">
+                        <span className="w-[7px] h-[7px] rounded-full" style={{ background: UPDATE_DOT }} />
+                        <span>Said on a call since the year end</span>
+                    </div>
+                )}
                 <span tabIndex={0} className="text-gray-400 cursor-help underline decoration-dotted underline-offset-2" title={[s.source, s.note].filter(Boolean).join(' ')}>
                     Source
                 </span>

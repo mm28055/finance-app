@@ -84,8 +84,18 @@ const LIVE = liveStore as unknown as LiveStore;
  * (scripts/sync-sector-charts.ts). The written analysis and the company profiles stay in the
  * note files but are not sent.
  */
-// Notes taken from the old write-ups, with the nightly ones (scripts/sync-chart-hovers.ts) over them.
+// Notes taken from the old write-ups, with the nightly ones (chart-hover-notes.ts) over them.
 const HOVERS: HoverNotes = combineHovers(chartHovers as unknown as HoverNotes, (chartHoversLive as unknown as LiveHovers).notes || {});
+const UPDATES = (chartHoversLive as unknown as LiveHovers).updates || {};
+
+/** A mid-year update sits on the company's latest filed year, and goes once the year it was about is filed. */
+function updateOn(m: MetricSeries, company: string): { period: string; text: string } | undefined {
+    const u = UPDATES[company]?.[m.key];
+    if (!u) return undefined;
+    const filed = m.periods.filter((p, i) => /^FY\d{2}$/.test(p) && (m.values[company]?.[i] ?? null) !== null);
+    const period = filed[filed.length - 1];
+    return period && Number(period.slice(2)) < Number(u.quarter.slice(-2)) ? { period, text: `${u.quarter} call: ${u.text}` } : undefined;
+}
 
 /**
  * The chart grid's notes: the paragraph under each chart is dropped, and the hover notes
@@ -95,7 +105,10 @@ function withHovers(metrics: MetricSeries[] | undefined): MetricSeries[] | undef
     return metrics?.map(m => {
         const cellNotes: Record<string, string> = {};
         const periodNotes: Record<string, Record<string, string>> = {};
+        const updateNotes: NonNullable<MetricSeries['updateNotes']> = {};
         for (const company of Object.keys(m.values)) {
+            const u = updateOn(m, company);
+            if (u) updateNotes[company] = u;
             const h = HOVERS[company]?.[m.key];
             if (!h) continue;
             for (const [period, text] of Object.entries(h)) {
@@ -104,7 +117,7 @@ function withHovers(metrics: MetricSeries[] | undefined): MetricSeries[] | undef
             }
         }
         // Order book cover carries its own notes, which say which call each figure is from.
-        return { ...m, note: undefined, cellNotes: m.key === 'orderCover' ? { ...cellNotes, ...m.cellNotes } : cellNotes, periodNotes };
+        return { ...m, note: undefined, cellNotes: m.key === 'orderCover' ? { ...cellNotes, ...m.cellNotes } : cellNotes, periodNotes, updateNotes };
     });
 }
 
@@ -177,6 +190,7 @@ function mergeMetrics(lists: MetricSeries[][]): MetricSeries[] {
             else if (s.yearly) have.yearly = { ...s.yearly, values: { ...s.yearly.values } };
             if (s.cellNotes) have.cellNotes = { ...(have.cellNotes || {}), ...s.cellNotes };
             if (s.periodNotes) have.periodNotes = { ...(have.periodNotes || {}), ...s.periodNotes };
+            if (s.updateNotes) have.updateNotes = { ...(have.updateNotes || {}), ...s.updateNotes };
             have.more = have.more && s.more;
         }
     }

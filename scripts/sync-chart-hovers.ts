@@ -1,4 +1,7 @@
 /**
+ * NO LONGER SCHEDULED (25 Dec 2026): Claude writes these notes from the full call, in scripts/judge-checkpoints.ts.
+ * Kept for a run by hand. What follows describes how it worked.
+ *
  * Hover notes for the sector pages' chart grid, kept up to date each results season.
  *
  * For every company on a sector page whose newest filed quarter (from the chart figures that
@@ -24,6 +27,7 @@ import { geminiLight } from '../lib/gemini';
 import { allSectorOverviews, getSectorCharts } from '../lib/sector-overviews';
 import type { MetricSeries } from '../lib/sector-overviews/types';
 import type { LiveHovers } from '../lib/sector-overviews/live-hovers';
+import { pruneHovers } from '../lib/sector-overviews/chart-hover-notes';
 
 const FILE = path.join(process.cwd(), 'lib', 'sector-overviews', 'chart-hovers-live.json');
 const args = process.argv.slice(2);
@@ -194,10 +198,7 @@ async function main() {
 
 function save(store: LiveHovers, prune = true) {
     if (!prune) { fs.writeFileSync(FILE, JSON.stringify(store, null, 1) + '\n'); return; }
-    // Notes for quarters no longer on any chart are dropped, so the file does not grow for ever.
-    const keepQ = new Set<string>();
-    for (const o of allSectorOverviews()) for (const m of getSectorCharts(o.sector)?.metrics || []) m.periods.forEach(p => keepQ.add(p));
-    for (const c of Object.values(store.notes)) for (const s of Object.values(c)) for (const p of Object.keys(s)) if (!keepQ.has(p)) delete s[p];
+    pruneHovers(store);
     fs.writeFileSync(FILE, JSON.stringify(store, null, 1) + '\n');
 }
 

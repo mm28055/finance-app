@@ -213,6 +213,8 @@ export interface MetricSeries {
     cellNotes?: Record<string, string>;
     /** Company name → column label → why that one figure looks as it does, shown on hover over the cell. */
     periodNotes?: Record<string, Record<string, string>>;
+    /** Full-year charts: company → what a later quarter's call said has changed, shown on its latest filed year. */
+    updateNotes?: Record<string, { period: string; text: string }>;
 }
 
 export type MoatGrade = 'A' | 'B' | 'C' | 'D' | '-';

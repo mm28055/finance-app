@@ -95,13 +95,13 @@ jobs:
         timeout-minutes: 45
         run: |
           npx tsx scripts/judge-checkpoints.ts --parallel=8
-          if git diff --quiet lib/checkpoints lib/corporate-actions lib/results lib/sector-overviews/order-books.json; then
+          if git diff --quiet lib/checkpoints lib/corporate-actions lib/results lib/sector-overviews/order-books.json lib/sector-overviews/chart-hovers-live.json; then
             echo "No expectations changed."
             exit 0
           fi
           git config user.name "filings-bot"
           git config user.email "filings-bot@users.noreply.github.com"
-          git add lib/checkpoints/checkpoints.json lib/checkpoints/calls-judged.json lib/corporate-actions/needs-attention.json lib/results/results.json lib/sector-overviews/order-books.json
+          git add lib/checkpoints/checkpoints.json lib/checkpoints/calls-judged.json lib/corporate-actions/needs-attention.json lib/results/results.json lib/sector-overviews/order-books.json lib/sector-overviews/chart-hovers-live.json
           git commit -m "Judge expectations from the new calls (morning)"
           git pull --rebase || { git rebase --abort; git reset --hard origin/master; exit 1; }
           git push
