@@ -561,23 +561,22 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
         </section>
     );
 
-    // The sector page: the margin and quality-vs-price charts, the chart grid and the valuation
-    // section. The written analysis and the company profiles are not shown (the profiles are on
-    // each company's card).
+    // The sector page: the chart grid, then the margin and quality-vs-price charts. The written
+    // analysis and the company profiles are not shown (the profiles are on each company's card).
     if (overview.format === 'ranked') {
         const shown = overview.sections.filter(sec => sec.embed === 'metrics');
         return (
             <div className="ml-5 mb-3 bg-white border border-gray-200 rounded-xl shadow-sm overflow-hidden animate-in slide-in-from-top-1 duration-150">
                 {masthead}
-                <div className="px-5 py-4 border-b border-gray-100 flex gap-3 flex-col lg:flex-row">
-                    {marginCard}
-                    {scatterCard}
-                </div>
                 {shown.length > 0 && (
-                    <div className="px-5 py-4 space-y-7">
+                    <div className="px-5 py-4 space-y-7 border-b border-gray-100">
                         {shown.map(renderSection)}
                     </div>
                 )}
+                <div className="px-5 py-4 flex gap-3 flex-col lg:flex-row">
+                    {marginCard}
+                    {scatterCard}
+                </div>
             </div>
         );
     }
