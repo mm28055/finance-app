@@ -1,11 +1,11 @@
 "use client";
-import React, { useState, useMemo, useEffect } from 'react';
+import React, { useState, useMemo, useEffect, useRef } from 'react';
 import { warmCardRoutes } from '@/lib/card-prefetch';
 import { CompanyRow } from './CompanyRow';
 import type { CompanyFinancials } from './FinancialMatrix';
 import { AnalysisResult } from '@/lib/ai-analyst';
 import { SectorSection } from './SectorSection';
-import { Search } from 'lucide-react';
+import { ChevronUp, Search } from 'lucide-react';
 import { meetsGuidanceThreshold, GUIDANCE_GROWTH_THRESHOLD } from '@/lib/guidance';
 import { isPortfolioSector } from '@/lib/portfolio';
 import { useTags } from '@/context/TagsContext';
@@ -197,6 +197,20 @@ export const SectorList = ({ sectors, noteIndex, hiddenNames, toolbarExtras }: {
     const [byBusiness, setByBusiness] = useState(false);
     useEffect(() => { if (localStorage.getItem('dashboard-by-business') === '1') setByBusiness(true); }, []);
     const toggleByBusiness = () => setByBusiness(v => { localStorage.setItem('dashboard-by-business', v ? '0' : '1'); return !v; });
+    // The whole toolbar can be minimised to a slim strip with just a search button. Remembered on this device.
+    const [toolbarHidden, setToolbarHidden] = useState(false);
+    useEffect(() => { try { setToolbarHidden(localStorage.getItem('dashboard-toolbar-hidden') === '1'); } catch { /* storage unavailable */ } }, []);
+    const searchInput = useRef<HTMLInputElement>(null);
+    const focusSearch = useRef(false);
+    const minimiseToolbar = (hidden: boolean) => {
+        focusSearch.current = !hidden;
+        setToolbarHidden(hidden);
+        try { localStorage.setItem('dashboard-toolbar-hidden', hidden ? '1' : '0'); } catch { /* storage unavailable */ }
+    };
+    // Opened from the search button: the cursor goes straight into the search box.
+    useEffect(() => {
+        if (!toolbarHidden && focusSearch.current) { focusSearch.current = false; searchInput.current?.focus({ preventScroll: true }); }
+    }, [toolbarHidden]);
     // A sector's companies split into its note's groups, in the note's order; companies the note
     // does not cover come last. Null when the sector has no groups.
     const groupCompanies = (sector: string, companies: EnrichedCompany[]) => {
@@ -362,7 +376,28 @@ export const SectorList = ({ sectors, noteIndex, hiddenNames, toolbarExtras }: {
 
     return (
         <div className="space-y-4">
-            {/* Toolbar: Search + Sort + Conviction Filter */}
+            {/* Toolbar minimised: only the search button, plus a reminder when a search or filter is still on */}
+            {toolbarHidden ? (
+            <div className="sticky max-md:static top-0 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60 z-30 py-1 -mx-2 px-3 border-b border-gray-100 mb-2 flex items-center gap-2">
+                <button
+                    onClick={() => minimiseToolbar(false)}
+                    title="Show search and filters"
+                    aria-label="Show search and filters"
+                    className="p-1.5 rounded-lg border border-gray-200 bg-white text-gray-500 hover:border-[#6B9FCC] hover:text-[#4A7AAF] transition-colors"
+                ><Search className="w-4 h-4" /></button>
+                {(anyFilter || searchQuery.trim()) && (
+                    <>
+                        <span className="text-[10px] font-medium text-gray-600">{searchQuery.trim() ? `"${searchQuery.trim()}"` : 'Filter on'} · {countCompanies(filteredSectors)} of {totalCompanies} companies</span>
+                        <button
+                            onClick={() => { clearFilters(); setSearchQuery(''); }}
+                            title="Clear the search and every filter"
+                            className="px-2 py-0.5 text-[10px] font-medium rounded border bg-white text-gray-600 border-gray-300 hover:border-gray-400 hover:text-gray-800 transition-all"
+                        >✕ Clear</button>
+                    </>
+                )}
+            </div>
+            ) : (
+            /* Toolbar: Search + Sort + Conviction Filter */
             <div className="sticky max-md:static top-0 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60 z-30 py-2.5 md:h-[96px] justify-center -mx-2 px-3 border-b border-gray-100 shadow-sm mb-4 flex flex-col gap-2">
                 {/* Row 1: Search + Sort + page cards; on a phone the cards take their own line above */}
                 <div className="flex gap-3 items-center max-md:gap-2 max-md:flex-wrap">
@@ -374,6 +409,7 @@ export const SectorList = ({ sectors, noteIndex, hiddenNames, toolbarExtras }: {
                     <div className="relative flex-1 min-w-0">
                         <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
                         <input
+                            ref={searchInput}
                             type="text"
                             value={searchQuery}
                             onChange={(e) => setSearchQuery(e.target.value)}
@@ -401,8 +437,9 @@ export const SectorList = ({ sectors, noteIndex, hiddenNames, toolbarExtras }: {
                     >By business</button>
                 </div>
 
-                {/* Row 2: Conviction Filter, and the other filters; one line that slides sideways when it does not fit, with the count and Clear kept in view at the right */}
-                <div className="flex items-center gap-1.5 [&>*]:shrink-0 [&>*]:whitespace-nowrap overflow-x-auto overscroll-x-contain max-md:-mx-3 max-md:px-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+                {/* Row 2: Conviction Filter, and the other filters; one line that slides sideways when it does not fit, with the count and Clear kept in view at the right. The minimise button stays at the far right */}
+                <div className="flex items-center gap-1.5">
+                <div className="flex-1 min-w-0 flex items-center gap-1.5 [&>*]:shrink-0 [&>*]:whitespace-nowrap overflow-x-auto overscroll-x-contain max-md:-ml-3 max-md:pl-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
                     <span className="text-[10px] font-medium text-gray-500">Conviction</span>
                     {(['ALL', 'HIGH', 'MEDIUM', 'LOW'] as const).map(f => {
                         const active = convictionFilter === f;
@@ -479,7 +516,7 @@ export const SectorList = ({ sectors, noteIndex, hiddenNames, toolbarExtras }: {
                         {THEMES.themes.map(t => <option key={t.key} value={t.key}>{t.label} ({t.companies.length})</option>)}
                     </select>
                     {anyFilter && (
-                        <div className="sticky right-0 max-md:-right-3 flex items-center gap-1.5 bg-white pl-2 max-md:pr-3">
+                        <div className="sticky right-0 flex items-center gap-1.5 bg-white pl-2">
                             <span className="text-[10px] font-medium text-gray-600" aria-live="polite">{countCompanies(filteredSectors)}<span className="max-md:hidden"> of {totalCompanies} companies</span></span>
                             <button
                                 onClick={clearFilters}
@@ -489,7 +526,15 @@ export const SectorList = ({ sectors, noteIndex, hiddenNames, toolbarExtras }: {
                         </div>
                     )}
                 </div>
+                <button
+                    onClick={() => minimiseToolbar(true)}
+                    title="Minimise to just a search button"
+                    aria-label="Minimise search and filters"
+                    className="shrink-0 p-0.5 rounded text-gray-400 hover:text-gray-700 hover:bg-gray-100 transition-colors"
+                ><ChevronUp className="w-3.5 h-3.5" /></button>
+                </div>
             </div>
+            )}
 
             {activeTheme && (
                 <div className="-mt-2 mb-2 rounded-lg border border-[#C9DCEF] bg-[#F3F8FD] px-3 py-2.5 text-[11.5px] text-gray-700 leading-relaxed">
