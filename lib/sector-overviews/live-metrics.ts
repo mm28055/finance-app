@@ -203,17 +203,18 @@ function build(f: LiveFigures, company: string): Built {
     const borrow = bs(f.borrow), cash = bs(f.cash), inv = bs(f.inv);
     // Spending on fixed assets and free cash flow: from "Fixed assets purchased" where read, else Screener's own free cash flow.
     const ocf = ys(f.ocf), bought = ys(f.capex), screenerFcf = ys(f.fcf);
-    const capex = new Map<string, number>(), fcf = new Map<string, number>();
+    const capex = new Map<string, number>(), fcf = new Map<string, number>(), dep = ys(f.dep);
     ocf.forEach((o, k) => {
         const c = bought.get(k) ?? (screenerFcf.has(k) ? o - screenerFcf.get(k)! : undefined);
-        if (c === undefined) return;
+        // Exactly zero beside real depreciation: Screener has the spending under another line, so both stay blank.
+        if (c === undefined || (bought.get(k) === 0 && (dep.get(k) ?? 0) >= 5)) return;
         capex.set(k, c);
         fcf.set(k, o - c);
     });
     const netDebt = new Map<string, number>();
     borrow.forEach((b, k) => netDebt.set(k, b - (cash.get(k) ?? 0) - (cashLike ? inv.get(k) ?? 0 : 0)));
     const years = new Map([
-        ['sales', ys(f.sales)], ['op', ys(f.op)], ['np', ys(f.np)], ['interest', ys(f.interest)], ['ocf', ocf], ['fcf', fcf], ['capex', capex], ['dep', ys(f.dep)],
+        ['sales', ys(f.sales)], ['op', ys(f.op)], ['np', ys(f.np)], ['interest', ys(f.interest)], ['ocf', ocf], ['fcf', fcf], ['capex', capex], ['dep', dep],
         ['roce', ys(f.roce)], ['roe', ys(f.roe)], ['ccc', ys(f.ccc)],
         ['netDebt', netDebt], ['block', bs(f.block)], ['equity', bs(f.equity)], ['assets', bs(f.assets)],
     ]);
