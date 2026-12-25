@@ -338,7 +338,7 @@ jobs:
       # backup: calls left when the plan's limit is reached are read the next night. Runs after the
       # expectations, whose moved plant dates the pictures show, and after everything that cannot wait, as it uses most of the plan. Never fails the job.
       # First, the day's filings, news, AGMs and special calls: one question picks the few that make a card, project or
-      # executive record out of date, and only those companies are updated (24 Dec 2026; the reviews did this before).
+      # executive record out of date, or settle or move something in "What we were watching" (25 Dec 2026), and only those companies are updated.
       - name: Cards and capacity from the new calls
         if: ${{ !cancelled() }}
         continue-on-error: true

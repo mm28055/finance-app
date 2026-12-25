@@ -25,8 +25,8 @@ export interface Checkpoint {
     actual?: string;          // "15.2%", "₹412cr", or a short phrase for judged ones
     resolvedOn?: string;
     /** auto: the evening job, from filed figures; call: the morning job, from the call transcript and filings;
-     *  review / session: Claude. */
-    resolvedBy?: 'auto' | 'call' | 'review' | 'session';
+     *  news: the night job, from a filing, news item, AGM or special call; review / session: Claude. */
+    resolvedBy?: 'auto' | 'call' | 'news' | 'review' | 'session';
     /** The words (from the call or a filing) a 'call' judgement rests on. Not shown; kept so it can be checked. */
     evidence?: string;
     outcome?: string;         // one line: what followed (e.g. "Moved to own")

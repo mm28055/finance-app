@@ -104,7 +104,7 @@ ${list.map(line).join('\n') || 'None.'}
 FIGURES FILED (₹ crore, whole company; operating margin leaves out other income)
 ${figures || 'None on file.'}
 
-EXCHANGE FILINGS SINCE THE QUARTER ENDED
+EXCHANGE FILINGS SINCE THE PREVIOUS RESULTS CALL
 ${filings || 'None recorded.'}
 
 THE INVESTMENT CASE ON OUR CARD
@@ -195,7 +195,7 @@ FILED FIGURES (₹ crore, whole company; operating margin leaves out other incom
 ${figures || 'None.'}
 
 FILINGS SINCE
-${filings.slice(0, 6000) || 'None.'}
+${filings.slice(0, 12000) || 'None.'}
 
 A. EXPECTATIONS TO JUDGE. For each, read the passage and decide for yourself: "met", "partly" (close: within about 1 point or 10%, or one of two parts done), "missed" (date passed and not done, fell short, or pushed back) or "unproven" (the passage does not settle this exact expectation: wrong period, wrong part of the business, another measure, or only implied). Something done within about six weeks after its due date counts as met, not missed.
 ${judged.map((it, k) => `${k + 1}. [due ${list[it.n - 1].due}] ${list[it.n - 1].text}${formatTarget(list[it.n - 1]) ? ` (target ${formatTarget(list[it.n - 1])})` : ''}\n   Colleague's finding: ${it.actual || ''}. ${it.outcome || ''}\n   Passage: ${passage(it)}`).join('\n') || 'None.'}
@@ -240,7 +240,7 @@ FILED FIGURES (₹ crore, whole company; operating margin leaves out other incom
 ${figures || 'None.'}
 
 FILINGS SINCE
-${filings.slice(0, 8000) || 'None.'}
+${filings.slice(0, 12000) || 'None.'}
 
 CALL TRANSCRIPT
 ${call.text.slice(0, 170000)}
@@ -265,8 +265,9 @@ JSON only: {"items": [{"n", "status", "actual", "outcome", "quote", "source"}]}`
 /** The results entry of a call's quarter (half-yearly reporters file H1 where the call says Q2). */
 const resultOf = (rs: QuarterResult[], c: { company: string; quarter: string }) => rs.find(r => key(r.company) === key(c.company) && (r.quarter === c.quarter || r.quarter === c.quarter.replace(/^Q2/, 'H1').replace(/^Q4/, 'H2')));
 
-/** Applies one call's answer to the store. Returns lines for the log. */
-export function applyAnswer(all: Checkpoint[], call: Call, list: Checkpoint[], a: Answer, fig: FigureLookup, filingsText: string): string[] {
+/** Applies one call's answer to the store. Returns lines for the log. `news` names the source when the answer rests on filings
+ *  or news between calls (scripts/refresh-cards.ts --news) and not on a results call. */
+export function applyAnswer(all: Checkpoint[], call: Pick<Call, 'company' | 'sector' | 'quarter' | 'callDate' | 'text'>, list: Checkpoint[], a: Answer, fig: FigureLookup, filingsText: string, news?: string): string[] {
     const log: string[] = [];
     const src = sourceOf(call.text + ' \n ' + filingsText);
     const nq = nextQuarter(call.quarter);
@@ -296,8 +297,8 @@ export function applyAnswer(all: Checkpoint[], call: Call, list: Checkpoint[], a
             c.actual = short(it.actual, 120) || undefined;
             c.outcome = short(it.outcome, 260) || undefined;
             c.resolvedOn = today;
-            c.resolvedBy = 'call';
-            c.evidence = it.source === 'figures' ? 'filed figures' : `${call.quarter} ${it.source || 'call'}: ${short(it.quote, 400)}`;
+            c.resolvedBy = news ? 'news' : 'call';
+            c.evidence = it.source === 'figures' ? 'filed figures' : `${news || `${call.quarter} ${it.source || 'call'}`}: ${short(it.quote, 400)}`;
             delete c.silentOn;
             log.push(`${c.status.toUpperCase()} ${c.id} | ${c.text} → ${c.actual} | ${c.outcome} | ${c.evidence}`);
         } else if (isDue && it.status !== 'differs') {
@@ -340,7 +341,7 @@ export function applyAnswer(all: Checkpoint[], call: Call, list: Checkpoint[], a
         }
         const t = ch.newTarget;
         if (moved && t?.text && t.due && DUE.test(t.due) && dueRank(t.due) > dueRank(call.quarter) && !all.some(x => x.replaces === c.id && x.status === 'pending') && !repeats(t.text, t.due, c.id)) {
-            add({ text: short(t.text, 200), due: t.due, ...numeric(t), replaces: c.id, promise: true, source: 'call', ...(c.project ? { project: c.project } : {}) });
+            add({ text: short(t.text, 200), due: t.due, ...numeric(t), replaces: c.id, promise: true, source: news ? 'news' : 'call', ...(c.project ? { project: c.project } : {}) });
         }
     }
 
@@ -416,6 +417,10 @@ async function main() {
         // An old call added late: its next quarter is already over, so its tests would be stale on arrival.
         .filter(c => only || local || !c.callDate || Date.parse(c.callDate) > Date.now() - 75 * 86400000)
         .sort((a, b) => a.company.localeCompare(b.company)).slice(0, Number(arg('limit') || 1e9));
+    // Filings count from the company's previous results call, so none made between that call and the quarter's end is missed (25 Dec 2026).
+    const held = await prisma.transcript.findMany({ where: { companyId: { in: todo.map(c => c.companyId) }, sourceEventDate: { not: null }, quarter: { q: { not: 'GEN' } } }, select: { companyId: true, sourceEventDate: true, quarter: { select: { name: true } } } });
+    const previousCall = (c: Omit<Call, 'text'>) => held.filter(h => h.companyId === c.companyId && DUE.test(h.quarter.name) && dueRank(h.quarter.name) < dueRank(c.quarter))
+        .sort((x, y) => dueRank(y.quarter.name) - dueRank(x.quarter.name))[0]?.sourceEventDate?.toISOString().slice(0, 10);
     console.log(`${todo.length} calls to read (${todo.filter(c => !tracked.has(key(c.company))).length} companies without expectations yet)`);
 
     const answers: Record<string, unknown> = {};
@@ -432,8 +437,9 @@ async function main() {
         const figures = [y - 1, y].flatMap(fy => [1, 2, 3, 4].map(k => `Q${k} FY${fy}`)).map(q => [q, fig(q)] as const).filter(([, f]) => f?.revenue)
             .map(([q, f]) => `${q}: revenue ${f!.revenue}${f!.ebitda !== null ? `, operating profit ${f!.ebitda} (${((f!.ebitda / f!.revenue!) * 100).toFixed(1)}%)` : ''}`).join('\n')
             + (res.find(r => r.quarter === c.quarter)?.rows.filter(r => r.label === 'Net profit').map(r => `\n${c.quarter} net profit ${r.now} (year ago ${r.yearAgo}, previous quarter ${r.prev})`).join('') || '');
-        const from = `${2000 + y - (/^Q4/.test(c.quarter) ? 0 : 1)}-${{ Q1: '07', Q2: '10', Q3: '01', Q4: '04' }[c.quarter.slice(0, 2)]}-01`.replace(/^(\d{4})-01/, (_, yy) => `${Number(yy) + 1}-01`);
-        const fl = filings.filter(f => key(f.company) === key(c.company) && f.date >= from).slice(0, 25).map(f => `${f.date}: ${f.headline}. ${f.summary}`).join('\n');
+        const ended = `${2000 + y - (/^Q4/.test(c.quarter) ? 0 : 1)}-${{ Q1: '07', Q2: '10', Q3: '01', Q4: '04' }[c.quarter.slice(0, 2)]}-01`.replace(/^(\d{4})-01/, (_, yy) => `${Number(yy) + 1}-01`);
+        const before = previousCall(c), from = before && before < ended ? before : ended;
+        const fl = filings.filter(f => key(f.company) === key(c.company) && f.date >= from).slice(0, 40).map(f => `${f.date}: ${f.headline}. ${f.summary}`).join('\n');
         const biz = businessFor(c.company);
         const card = biz ? [...(biz.profile.inShort || []), ...(biz.profile.watch || []).map(w => `Watch: ${w}`)].join('\n').slice(0, 5000) : '';
         const list = store.checkpoints.filter(x => key(x.company) === key(c.company));

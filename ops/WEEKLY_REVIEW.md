@@ -22,7 +22,7 @@ One input: the open follow-ups in `lib/corporate-actions/needs-attention.json` (
 If there are none but "Waiting: " ones, check those and do the two management checks below. If nothing at all needs changing, change nothing and commit nothing.
 
 **Filings, news, AGMs and special calls are the night job's work, not yours (owner, 24 Dec 2026).** Each night
-`scripts/refresh-cards.ts --news` reads the new ones and updates the cards, projects, capacity and management records
+`scripts/refresh-cards.ts --news` reads the new ones and updates the cards, projects, capacity, management records and "What we were watching"
 where something is out of date. There is no filings pass and no news pass any more, even if this run's prompt mentions
 filings. Correct the job's work only where you find it wrong. Two small checks remain: an executive whose `changes` note
 gives a last day that has now passed but who is still under `people` (remove them), and a new `people` entry with an empty `bio`

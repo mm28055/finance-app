@@ -37,7 +37,7 @@ function Row({ c }: { c: ScoreRow }) {
                     {c.project ? 'Project milestone · ' : ''}{c.sector}
                     {c.actual ? ` · actual ${c.actual}` : ''}
                     {target ? ` · expected ${target}` : ''}
-                    {c.resolvedBy ? ` · judged ${c.resolvedBy === 'auto' ? 'from filed results' : c.resolvedBy === 'call' ? 'from the call' : 'in review'}` : ''}
+                    {c.resolvedBy ? ` · judged ${c.resolvedBy === 'auto' ? 'from filed results' : c.resolvedBy === 'call' ? 'from the call' : c.resolvedBy === 'news' ? 'from a filing or news' : 'in review'}` : ''}
                     {c.outcome ? ` · ${c.outcome}` : ''}
                 </p>
                 {c.status === 'pending' && c.silentOn && <p className="text-[10px] text-amber-700 mt-0.5">Not answered in the {c.silentOn} results or call</p>}

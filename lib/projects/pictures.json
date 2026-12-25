@@ -21222,25 +21222,23 @@
   {
    "company": "Kaynes Technology",
    "money": {
-    "heading": "FY27 spending planned on the two new plants, and Q1 spend",
+    "heading": "FY27 spending planned on the two new plants",
     "items": [
      {
       "name": "Chip-packaging (OSAT) plant, Sanand",
-      "sub": "Kaynes Semicon; ₹473cr spent in FY26",
+      "sub": "Kaynes Semicon chip assembly and test; ₹473cr spent in FY26",
       "total": 300,
-      "right": "about ₹90cr of about ₹300cr spent in Q1 FY27",
+      "right": "about ₹300cr more in FY27",
       "status": "building",
-      "projectId": "kaynes-technology-osat",
-      "spent": 90
+      "projectId": "kaynes-technology-osat"
      },
      {
       "name": "Circuit-board plant (Kaynes Circuits)",
-      "sub": "₹324cr spent in FY26",
+      "sub": "Bare circuit boards; ₹324cr spent in FY26",
       "total": 300,
-      "right": "about ₹90cr of about ₹300cr spent in Q1 FY27",
+      "right": "about ₹300cr more in FY27",
       "status": "building",
-      "projectId": "kaynes-technology-pcb",
-      "spent": 90
+      "projectId": "kaynes-technology-pcb"
      }
     ]
    },
@@ -21257,37 +21255,32 @@
      "milestones": [
       "kaynes-technology-osat-m1"
      ],
-     "sub": "Chip-packaging revenue started by November 2026, a quarter later than the May call had said (Q2)"
+     "sub": "Chip-packaging revenue started by November 2026; the plant's start had slipped a quarter to Q3"
     },
     {
      "when": "Q4 FY27",
      "tone": "next",
      "milestones": [
       "kaynes-technology-pcb-m1",
+      "kaynes-technology-q4fy27-4",
       "kaynes-technology-osat-m2"
      ],
-     "sub": "Management changed the board plant's start on 24 December 2026: now Q4 FY27, earlier Q3 (still Q3 on 16 November 2026; the May call had said Q2). One large global customer has asked for the whole board capacity. The revenue figure was cut earlier from the May call's ₹300–400cr of boards plus ₹250–300cr of chips (₹550–700cr)"
+     "sub": "Management changed the board plant's start on 24 December 2026: commercial production now Q4 FY27, earlier Q3 (still Q3 on 16 November 2026). One large global customer has asked for the whole board capacity. The FY27 chip and board revenue figure was cut earlier from ₹550–700cr"
     },
     {
      "when": "Over five years",
      "tone": "later",
-     "text": "₹2,500cr of chip-packaging revenue visibility"
+     "text": "₹2,500cr of chip-packaging revenue visibility",
+     "sub": "Chip-packaging unit capacity not given"
     }
    ],
    "notes": [
     "EMS plants in Mysuru and elsewhere, August Electronics abroad, the Sanand OSAT plant and a bare-board plant, which the company said in December 2026 is ready for production but not yet selling commercially; capacity not given in units",
     "How full the plants run is not given; management says EMS capacity is available",
-    "FY27 capex about ₹850cr: ₹300cr OSAT, ₹300cr boards, ₹250cr EMS; ₹230cr spent in Q1. About ₹4,700cr over three years, about 55% from grants",
-    "₹170cr of OSAT government subsidy received by July 2026 (Aug call)"
+    "FY27 capex about ₹850cr: ₹300cr OSAT, ₹300cr boards, ₹250cr EMS; ₹230cr spent in Q1. About ₹4,700cr over three years, about 55% from grants"
    ],
    "source": "Exchange filing, 24 December 2026; earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
-   "recheck": {
-    "changes": [
-     "Restored the Q1 FY27 spend of about ₹90cr each on the OSAT and board plants (official Aug transcript: 'about INR90 plus INR90, INR180 plus INR50, INR230 crores'); money bars now show it against the ₹300cr plans",
-     "Restored from the official transcripts: ₹170cr OSAT subsidy received by July, OSAT Unit 1 fully operational by May, and the May split (₹300–400cr boards, ₹250–300cr chips) behind the ₹550–700cr"
-    ]
-   },
-   "fingerprint": "090c608dadec4519",
+   "fingerprint": "77b3c992292a1b22",
    "checkedOn": "2026-12-25"
   },
   {
@@ -35855,8 +35848,6 @@
   },
   {
    "company": "Standard Glass",
-   "fingerprint": "0cbe1586cbe6e0b0",
-   "checkedOn": "2026-10-23",
    "lines": {
     "heading": "How full the Hyderabad plants are (May 2026)",
     "items": [
@@ -35865,13 +35856,13 @@
       "size": "today's size not given; about ₹2,000cr of sales once automated",
       "usedPct": 75,
       "usedLabel": "70–80% used",
-      "note": "Robots and automatic welding and polishing machines add about 30% more room: ₹40cr spent in FY26, ₹35–40cr more planned"
+      "note": "Glass-lined and process-equipment plants, being automated to about ₹2,000cr of sales capacity"
      }
     ]
    },
    "adds": [
     {
-     "heading": "What the 36-acre campus adds (half from 1 April 2027, the rest from 1 April 2028)",
+     "heading": "What the 36-acre campus adds (half from 1 April 2027, all within two years as of May 2026)",
      "projectId": "standard-glass-36-acre",
      "bars": [
       {
@@ -35913,7 +35904,7 @@
     {
      "when": "Q3 FY27",
      "tone": "next",
-     "text": "GScale 4 lakh sq ft data-centre skid factory: first 2 lakh sq ft in operation from November, machines arriving by mid-September; another 2 lakh sq ft by December",
+     "text": "GScale 4 lakh sq ft data-centre skid factory. Management changed this: the Aug 2026 call had machines arriving mid-September and operations in November; on 5 Nov 2026 operations were expected in December 2026; on 3 Dec 2026 this was delayed to January 2027",
      "milestones": [
       "standard-glass-gscale-m1"
      ]
@@ -35922,9 +35913,10 @@
      "when": "Q4 FY27",
      "tone": "next",
      "milestones": [
+      "standard-glass-q4fy27-2",
       "standard-glass-gscale-m2"
      ],
-     "sub": "About ₹250cr of GScale revenue guided for FY27; no named firm orders yet"
+     "sub": "On 5 Nov 2026 management was targeting more than ₹250cr of GScale revenue in Q4 FY27; the Aug 2026 call had guided ₹250cr for FY27, with no named firm orders then"
     },
     {
      "when": "Q1 FY28",
@@ -35950,7 +35942,9 @@
    "notes": [
     "GScale: power and cooling skids for data centres"
    ],
-   "source": "Q4 FY26 call (May 2026), Q1 FY27 call (Aug 2026) and sector note"
+   "source": "Management update of 3 Dec 2026, update of 5 Nov 2026, Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
+   "fingerprint": "777fa3ea5bf25582",
+   "checkedOn": "2026-12-25"
   },
   {
    "company": "Steamhouse India",

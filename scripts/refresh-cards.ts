@@ -19,8 +19,12 @@
  * --news (24 Dec 2026, the reviews did this before) does the same from the day's filings, news, AGMs and special calls. One
  * question first picks the few that make something on a card wrong or out of date; only those companies are read. Also
  * keeps lib/management up to date. Items looked at are listed in lib/sector-overviews/news-worked.json.
+ * The same reading marks "What we were watching" (25 Dec 2026): an expectation the news settles is judged, and one whose date or
+ * target management moved is tagged and its new target tracked. The second reading must agree; if not, it waits for the next call.
+ * Figures from the results are left to scripts/check-checkpoints.ts. --watching asks only about the expectations (for catching up).
  *
  *   npx tsx scripts/refresh-cards.ts --news [--from=2026-12-15 --to=2026-12-22]
+ *   npx tsx scripts/refresh-cards.ts --news --watching --from=2026-12-01
  *   npx tsx scripts/refresh-cards.ts --parallel=5 --minutes=60          (starts no new call after an hour)
  *   npx tsx scripts/refresh-cards.ts --company="Nocil,CEAT" --local     (transcripts from .local-transcripts/)
  */
@@ -33,7 +37,8 @@ import { businessFor } from '../lib/sector-overviews';
 import { cardSource, writeCard } from '../lib/card-source';
 import { strayNumbers, passageOf } from '../lib/quote-check';
 import { readLocalTranscripts } from '../lib/local-transcripts';
-import { dueRank, type Checkpoint } from '../lib/checkpoints';
+import { dueRank, formatTarget, type Checkpoint } from '../lib/checkpoints';
+import { applyAnswer } from './judge-checkpoints';
 import { figuresFor, type Figures } from '../lib/checkpoints/figures';
 import { NSE_UA } from '../lib/filings/nse';
 // @ts-ignore - pdf-parse ships no types
@@ -66,7 +71,10 @@ interface Edit { path: string; old: string; new: string; quote: string; source?:
 interface CapEdit { field: typeof CAP_FIELDS[number]; new: string; quote: string }
 interface ProjEdit { id: string; status?: string; revision?: string; cost?: string; adds?: string; quote: string }
 interface NewProject { name: string; what: string; cost?: string; expectedStart?: string; adds?: string; capacityAdd?: string; status: string; quote: string; milestones?: { text: string; due: string }[] }
-interface Answer { card?: Edit[]; capacity?: CapEdit[]; projects?: ProjEdit[]; newProjects?: NewProject[]; management?: ManagementEdit[] }
+interface Answer { card?: Edit[]; capacity?: CapEdit[]; projects?: ProjEdit[]; newProjects?: NewProject[]; management?: ManagementEdit[]; settled?: Settled[]; moved?: Moved[] }
+/** An expectation of "What we were watching" that the news settles, or whose date or target it moves. */
+interface Settled { n: number; status: string; actual?: string; outcome?: string; quote?: string }
+interface Moved { n: number; kind: string; text?: string; quote?: string; newTarget?: { text: string; due?: string; metric?: string | null; op?: string | null; target?: number | null } | null }
 interface ManagementEdit { action: string; name: string; role?: string; since?: string; bio?: string; note: string; effective?: string; quote: string }
 /** What the update rests on, in words. */
 const after = (c: Call) => (c.news ? `new filings or news (${c.news.label})` : `its ${c.quarter} results call (${c.callDate || 'date not given'})`);
@@ -88,16 +96,52 @@ async function ask<T>(p: string): Promise<T> {
     throw last;
 }
 
+/** What is still open on a company's scorecard; what the job works out itself from full-year guidance is left out. */
+const openStones = (company: string) => read<{ checkpoints: Checkpoint[] }>(F.checkpoints).checkpoints.filter(x => key(x.company) === key(company) && x.status === 'pending' && x.source !== 'pace');
+/** Settled by the evening job from the filed results, never from news. */
+const byFigures = (c: Checkpoint) => !!(c.metric && c.op);
+const stoneLine = (c: Checkpoint) => `[due ${c.due}, written ${c.createdOn}${byFigures(c) ? ', settled later from filed results' : ''}] ${c.text}${formatTarget(c) ? ` (target ${formatTarget(c)})` : ''}${(c.revisions || []).map(r => ` {management since, noted ${r.on}: ${r.text}}`).join('')}`;
+
+const WATCH_RULES = `"settled": [{"n", "status", "actual", "outcome", "quote"}], for a line under EXPECTATIONS BEING WATCHED that a new item plainly settles. Usually none.
+  "status": "met" (it happened, or was done within about six weeks of the due date), "missed" (the due date has passed and it was not done, or it can no longer happen: cancelled, refused, dropped) or "partly" (one of two parts is done and the item shows the rest will not come by the due date). Before the due date a delay is not "missed": put it under "moved". If only a part is done and the rest may still come in time, leave the line out.
+  Judge the exact thing asked: the same plant, product, customer, amount, stage and period. An approval is not a start, a start is not a ramp-up or first sales, an order won is not revenue, a non-binding MoU settles nothing, and a different project of the same company settles nothing. Something merely related, or likely, is left out. Where the line only asks for a plant to start, a first phase that is running is "met"; give its size.
+  Every fact in "actual" and "outcome" must be in the new item itself: nothing taken from the card or the other lines, and never a mention of the card or scorecard. For "partly", the new item must show both the part done and the part not done. Never a line marked "settled later from filed results".
+  "actual": the fact with its date, at most 12 words. "outcome": one plain sentence, at most 25 words, on what it means or what is still to come. No advice to buy or sell. "quote": the exact words from the new item, 8–40 words, one continuous passage.
+"moved": [{"n", "kind", "text", "quote", "newTarget"}], for a line whose very date or target the company itself moved in a new item. Usually none. "kind": "raised", "cut", "delayed", "earlier", "dropped" or "changed" (another measure or scope). Not a mere repeat, and not one already noted in {}.
+  "text": what the company now says, at most 18 words, with the figure or date. "quote": as above.
+  "newTarget": {"text": at most 20 words, "due": written like "Q4 FY27" (Q4 FY27 = January to March 2027, or the full year FY27), "metric": null, "op": null, "target": null}; null if a line already tracks it, you gave it under another line, or there is no new date or figure. For a whole-company figure from the filed results only: "metric" one of "revenueYoY", "ebitdaMargin", "patYoY" (quarter, %), "revenue", "ebitda", "pat", "orderBook" (₹ crore), "fyRevenueGrowth", "fyEbitdaMargin" (full year, %), "op" ">=" or "<=", "target" the number.
+`;
+
+/** The catch-up question: only the expectations. */
+function watchPrompt(c: Call, text: string, stones: Checkpoint[]): string {
+    return `You keep a scorecard of expectations for a long-term investor in ${c.company} (India), who is not a finance professional. New exchange filings, news, or an AGM or special call have come in. Today is ${today}. ${YEARS}
+
+EXPECTATIONS BEING WATCHED
+${stones.map((s, i) => `${i + 1}. ${stoneLine(s)}`).join('\n')}
+
+WHAT IS NEW
+${text.slice(0, 170000)}
+
+END OF WHAT IS NEW
+
+Return JSON with two lists; both are often empty.
+
+${WATCH_RULES}
+Plain English, British spelling, ₹ and cr. Every number must be in the new items. JSON only.`;
+}
+
 /** Put in front of the rules when the source is the day's filings and news. */
 const NEWS_RULES = `Here "this call" means the new items above. This card is not a news feed, and the Filings page already shows them all, so be strict. Change the card only where a new item makes something on it wrong or out of date ("plans to list" once listed, an order total, a "watch" item it settles), or plainly changes the investment case. No edit, or one or two, is normal. Never add a sentence just to mention the news. Leave out non-binding MoUs, unless the card already speaks of that plan and it is now wrong. A press report that no filing confirms is written as a report ("reported in November 2026, not yet confirmed").
 
 "management": [{"action", "name", "role", "since", "bio", "effective", "note", "quote"}], only when the items say that a chairman, MD, CEO, CFO or whole-time director joins, leaves or changes role. "action": "join", "leave" or "role". "role": the title held after the change. "since": month and year. "bio": for "join", one to three sentences from the item only, or empty. "effective": YYYY-MM-DD if given. "note": one short sentence with the date ("CFO A. Rao resigned, last day 31 December 2026"). Otherwise leave the list out. Not independent directors, company secretaries or business heads.
 
+These two lists are for the scorecard, not the card, so the strict rule above does not apply to them:
+${WATCH_RULES}
 `;
 
 const YEARS = 'Indian financial years end in March: FY27 is April 2026 to March 2027, so Q1 = Apr–Jun, Q2 = Jul–Sep, Q3 = Oct–Dec, Q4 = Jan–Mar.';
 
-function prompt(c: Call, text: string, card: { path: string; text: string }[], cap: Capacity | undefined, projects: Project[], stones: Checkpoint[], figures: string, filings: string): string {
+function prompt(c: Call, text: string, card: { path: string; text: string }[], cap: Capacity | undefined, projects: Project[], stones: Checkpoint[], figures: string, filings: string, open: Checkpoint[]): string {
     return `You keep the business card of ${c.company} (India) up to date for a long-term investor who is not a finance professional. ${c.news ? 'New exchange filings, news, or an AGM or special call have come in; they are given below.' : `Its ${c.quarter} results call was held on ${c.callDate || 'a date not given'}.`} Today is ${today}. ${YEARS}
 
 THE CARD NOW (each line is a field path, then its text)
@@ -117,6 +161,9 @@ ${filings || 'None recorded.'}
 
 ${c.news ? `THE EXECUTIVES ON RECORD
 ${c.management || 'No record kept.'}
+
+EXPECTATIONS BEING WATCHED
+${open.map((s, i) => `${i + 1}. ${stoneLine(s)}`).join('\n') || 'None.'}
 
 WHAT IS NEW` : 'CALL TRANSCRIPT'}
 ${text.slice(0, 170000)}
@@ -144,7 +191,7 @@ In every "new" text: plain English, short sentences, British spelling, ₹ and c
 }
 
 /** The card, capacity and project changes as one numbered list for the second reader. */
-interface Item { kind: 'card' | 'capacity' | 'project' | 'new' | 'management'; label: string; before: string; after: string; passage: string; stray: number[]; apply: (text: string) => void }
+interface Item { kind: 'card' | 'capacity' | 'project' | 'new' | 'management' | 'watch'; label: string; before: string; after: string; passage: string; stray: number[]; apply: (text: string) => void }
 
 async function secondRead(c: Call, items: Item[], figures: string, projects: Project[]): Promise<{ keep: Map<number, string | null>; why: Map<number, string> }> {
     const p = `You check a colleague's updates to an investor's notes on ${c.company} (India) after ${after(c)}. Today is ${today}. ${YEARS}${c.news ? ' The notes are not a news feed: drop an update that only adds a piece of news, or that is small for a company this size, unless something on the card was wrong or out of date without it. A press report that no filing confirms must be worded as one.' : ''}
@@ -158,7 +205,7 @@ ${projects.map(x => `${x.name}: ${x.what}`).join('\n') || 'None.'}
 For each update, read the passage and decide for yourself whether every fact in "After" is right: the number, its unit, the period, the part of the business it covers, and who said it (management's own claim or guidance is written as one; an analyst's unconfirmed number is not used). Check that nothing still true was lost from "Before", that it reads well in its place, and that a non-specialist would understand it.
 keep: true if right. If a small rewording makes it right, keep: true with "new": the whole corrected After text. keep: false if the passage does not support it, it changes nothing that matters, or it could mislead.
 For a new project: keep only if management has committed to it, it is material to a company this size, and it is not one already tracked under another name.
-${items.some(i => i.kind === 'management') ? 'For an executive record: this is the list of who holds the top posts, not the card, so the rule about news does not apply. Keep it if the passage shows the person, the post and the dates are right and the post is chairman, MD, CEO, CFO, a finance head or a whole-time director.\n' : ''}For a "**Verdict:**" line: keep only if the change in the case is plain from the passage.
+${items.some(i => i.kind === 'management') ? 'For an executive record: this is the list of who holds the top posts, not the card, so the rule about news does not apply. Keep it if the passage shows the person, the post and the dates are right and the post is chairman, MD, CEO, CFO, a finance head or a whole-time director.\n' : ''}${items.some(i => i.kind === 'watch') ? 'For an expectation: this is a scorecard, not the card, so the rule about news does not apply. Decide for yourself from the passage alone. Keep it only if the passage settles, or moves the date or target of, that exact expectation: the same plant, product, customer, amount, stage and period. An approval is not a start, a start is not a ramp-up or first sales, an order won is not revenue, and a non-binding MoU settles nothing. Where the line only asks for a plant to start, a first phase that is running does settle it as met, as long as "After" gives its size. Drop it if it is only implied, likely or related, or if a fact in "After" is not in the passage.\n' : ''}For a "**Verdict:**" line: keep only if the change in the case is plain from the passage.
 ${items.map((it, i) => `\n${i + 1}. ${it.label}\n   Before: ${it.before || '(empty)'}\n   After: ${it.after}\n   ${it.stray.length ? `CAREFUL: ${it.stray.join(', ')} not found in the passage or the call; drop or correct unless plainly worked out from it.\n   ` : ''}Passage: ${it.passage}`).join('\n')}
 
 JSON only: {"checks": [{"n", "keep", "new": only if reworded, "why": at most 15 words}]}`;
@@ -211,9 +258,11 @@ interface NewsItem { id: string; company: string; date: string; line: string; ur
 /** The filings, news, AGMs and special calls not looked at yet, and which of them make something on a card out of date. */
 async function pickNews(companies: { id: string; name: string; sector: string; financials: { revenue: unknown; quarter: { name: string } }[] }[], worked: Record<string, string>): Promise<{ calls: Call[]; left: string[] }> {
     const from = arg('from') || new Date(Date.now() - 14 * 86400000).toISOString().slice(0, 10), to = arg('to') || '9999';
-    const again = !!arg('from');
+    const again = !!arg('from'), watching = process.argv.includes('--watching');
     const byName = new Map(companies.filter(c => !/^(misc|zportfolio)$/i.test(c.sector.trim()) && (!arg('company') || arg('company')!.split(',').map(key).includes(key(c.name)))).map(c => [key(c.name), c]));
-    const fresh = (id: string, company: string, date: string) => byName.has(key(company)) && date >= from && date <= to && (again || !worked[id]);
+    const open = new Map([...byName.keys()].map(n => [n, [] as Checkpoint[]]));
+    for (const s of read<{ checkpoints: Checkpoint[] }>(F.checkpoints).checkpoints) if (s.status === 'pending' && s.source !== 'pace') open.get(key(s.company))?.push(s);
+    const fresh = (id: string, company: string, date: string) => byName.has(key(company)) && (!watching || open.get(key(company))!.length > 0) && date >= from && date <= to && (again || !worked[id]);
     const items: NewsItem[] = [];
     for (const f of read<{ filings: { company: string; date: string; category: string; headline: string; summary: string; url: string }[] }>('lib/filings/filings.json').filings)
         if (fresh(`${f.company}|${f.url}|${f.headline.slice(0, 40)}`, f.company, f.date)) items.push({ id: `${f.company}|${f.url}|${f.headline.slice(0, 40)}`, company: f.company, date: f.date, url: f.url, line: `Exchange filing, ${f.date} (${f.category}): ${f.headline}. ${f.summary}` });
@@ -224,7 +273,7 @@ async function pickNews(companies: { id: string; name: string; sector: string; f
     for (const g of gen) {
         const name = g.company.name.trim(), id = `${name}|${g.quarter.name}`, date = g.sourceEventDate!.toISOString().slice(0, 10);
         const r = reads[`${g.company.name}|${g.quarter.name}`];
-        if (r && byName.has(key(name)) && (again ? date >= from && date <= to : !worked[id])) items.push({ id, company: name, date, line: `${g.quarter.name}, transcript in: ${r.change}`, gen: { companyId: g.companyId, quarter: g.quarter.name } });
+        if (r && byName.has(key(name)) && (!watching || open.get(key(name))!.length > 0) && (again ? date >= from && date <= to : !worked[id])) items.push({ id, company: name, date, line: `${g.quarter.name}, transcript in: ${r.change}`, gen: { companyId: g.companyId, quarter: g.quarter.name } });
     }
     if (!items.length) return { calls: [], left: [] };
 
@@ -233,12 +282,23 @@ async function pickNews(companies: { id: string; name: string; sector: string; f
     // At most 40 companies to a question, so each is weighed properly.
     for (let k = 0; k < names.length; k += 40) {
         const group = names.slice(k, k + 40);
-        const p = `Today is ${today}. An investor keeps a card on each of these Indian companies. New exchange filings, press reports, AGMs and special calls have come in. Pick only the items that need the card or its records changed. ${YEARS}
+        const p = watching ? `Today is ${today}. An investor watches a list of expectations for each of these Indian companies. New exchange filings, press reports, AGMs and special calls have come in. Pick only the items that settle one of the company's expectations (it happened, or it can no longer happen) or in which the company moved the date or target of one. ${YEARS}
+
+The item must be about the very thing expected: the same plant, product, customer, deal or figure. Do not pick items that are only related. Most items should not be picked.
+
+${group.map(n => `## ${byName.get(n)!.name.trim()}
+Expectations:
+${open.get(n)!.map(s => `- ${stoneLine(s)}`).join('\n')}
+New items:
+${items.map((it, i) => (key(it.company) === n ? `[${i}] ${it.line}` : '')).filter(Boolean).join('\n')}`).join('\n\n')}
+
+JSON only: {"pick": [{"i": item number, "why": at most 15 words}]}` : `Today is ${today}. An investor keeps a card on each of these Indian companies. New exchange filings, press reports, AGMs and special calls have come in. Pick only the items that need the card or its records changed. ${YEARS}
 
 Pick an item when it:
 - makes a statement on the card wrong or out of date, or settles something the card says to watch;
 - plainly changes the investment case (a large acquisition or sale, a fund-raise with real dilution, a rating cut, a rule or legal outcome that hits a large part of sales, an order that is large against yearly sales and moves the order book the card quotes);
 - starts, delays, cancels or announces a material plant or project;
+- settles one of the lines under Expectations (that very thing happened, or can no longer happen), or moves its date or target;
 - brings in, removes or changes the role of a chairman, MD, CEO, CFO or whole-time director, unless the Executives line below already shows it (a mention on the card is not enough);
 - is an AGM or special call where management gave new guidance, targets or plans.
 Do not pick non-binding MoUs and letters of intent (with a state government, for example), ordinary orders, small share trades and pledges, small tax or penalty orders, rating reaffirmations, routine appointments, ordinary price moves, or anything the card already says. Most items should not be picked.
@@ -252,6 +312,7 @@ Card: ${b ? cut([...(b.profile.inShort || []), `Customers: ${JSON.stringify(b.pr
 Capacity: ${cap ? cut(`${cap.today || ''} ${cap.capexStatus || ''}`, 500) : 'none'}
 Projects: ${pr.map(x => `${x.name} (${x.status}, start ${x.expectedStart || '?'}, cost ${x.cost || '?'})`).join('; ') || 'none'}
 Executives: ${(managementOf(c.name)?.people || []).map(m => `${m.name}, ${m.role}`).join('; ') || 'none'}${managementOf(c.name)?.changes ? ` (${managementOf(c.name)!.changes})` : ''}
+Expectations: ${cut(open.get(n)!.filter(s => !byFigures(s)).sort((x, y) => dueRank(x.due) - dueRank(y.due)).map(s => `[${s.due}] ${s.text}`).join('; '), 1500) || 'none'}
 New items:
 ${items.map((it, i) => (key(it.company) === n ? `[${i}] ${it.line}` : '')).filter(Boolean).join('\n')}`;
 }).join('\n\n')}
@@ -292,10 +353,11 @@ async function main() {
 
     // Each company's newest results call, if its card has not been brought up to it.
     let calls: Call[], textOf: (c: Call) => Promise<string>;
-    const news = process.argv.includes('--news');
+    const news = process.argv.includes('--news'), watching = news && process.argv.includes('--watching');
     const worked: Record<string, string> = fs.existsSync(abs(F.worked)) ? read(F.worked) : {};
     // Kept a little longer than the longest look back, so nothing is looked at twice.
     const saveWorked = (ids: string[]) => {
+        if (watching) return;   // the cards have not been looked at
         for (const id of ids) worked[id] = today;
         const old = new Date(Date.now() - 60 * 86400000).toISOString().slice(0, 10);
         write(F.worked, Object.fromEntries(Object.entries(worked).filter(([, d]) => d >= old).sort()));
@@ -326,7 +388,7 @@ async function main() {
     // Everything below is written company by company, one at a time, so a run cut short keeps what it did.
     let ok = 0, failed = 0, stop = false, third = 0;
     const until = Date.now() + Number(arg('minutes') || 600) * 60000;
-    const tally = { card: 0, capacity: 0, project: 0, new: 0, management: 0, dropped: 0 };
+    const tally = { card: 0, capacity: 0, project: 0, new: 0, management: 0, watch: 0, dropped: 0 };
 
     const work = async (c: Call) => {
         const text = await textOf(c);
@@ -348,7 +410,9 @@ async function main() {
 
         const staff = c.news ? managementOf(c.company) : undefined;
         if (c.news) c.management = staff ? `${staff.people.map(m => `${m.name}, ${m.role}, since ${m.since || '?'}`).join('\n')}${staff.changes ? `\nChanges noted: ${staff.changes}` : ''}` : undefined;
-        const a = await ask<Answer>(prompt(c, text, src.texts, cap, projects, stones, figures, filings));
+        const open = c.news ? openStones(c.company) : [];
+        const a = await ask<Answer>(watching ? watchPrompt(c, text, open) : prompt(c, text, src.texts, cap, projects, stones, figures, filings, open));
+        if (watching) { delete a.card; delete a.capacity; delete a.projects; delete a.newProjects; delete a.management; }
 
         const log: string[] = [], items: Item[] = [];
         const drop = (what: string, why: string) => { tally.dropped++; log.push(`   dropped ${what}: ${why}`); };
@@ -451,6 +515,23 @@ async function main() {
             });
         }
 
+        // "What we were watching": what the news settles, and dates or targets the company moved.
+        const settled: Settled[] = [], moved: Moved[] = [];
+        if (c.news) for (const e of [...(a.settled || []).map(x => ({ ...x, moves: undefined as Moved | undefined })), ...(a.moved || []).map(x => ({ n: x.n, status: x.kind, actual: '', outcome: x.text, quote: x.quote, moves: x }))]) {
+            const s = open[Number(e.n) - 1], m = e.moves;
+            if (!s || !e.outcome || !(m ? ['raised', 'cut', 'delayed', 'earlier', 'dropped', 'changed'] : ['met', 'partly', 'missed']).includes(e.status)) continue;
+            const what = `expectation ${s.id} ${e.status}`;
+            if (!m && byFigures(s)) { drop(what, 'settled from the filed results'); continue; }
+            const ps = passageOf(text, e.quote);
+            if (!ps) { drop(what, 'quote not found'); continue; }
+            const now = m ? `${e.status}: ${e.outcome}${m.newTarget?.text ? ` New target, due ${m.newTarget.due}: ${m.newTarget.text}` : ''}` : `${e.status}: ${e.actual || ''}. ${e.outcome}`;
+            items.push({
+                kind: 'watch', label: m ? 'Expectation, date or target moved (keep or drop only; do not reword)' : 'Expectation settled (keep or drop only; do not reword)', before: stoneLine(s), after: now,
+                passage: `<<<${ps}>>>`, stray: strayNumbers(now, `${stoneLine(s)}\n${everything}`, `${e.quote}\n${s.text}`),
+                apply: () => { if (m) moved.push(m); else settled.push(e); },
+            });
+        }
+
         if (items.length) {
             const { keep, why } = await secondRead(c, items, figures, projects);
             for (const [i, it] of items.entries()) if (/\*\*Verdict:\*\*/.test(it.before + it.after) && (keep.get(i) ?? null) === null) {
@@ -465,7 +546,7 @@ async function main() {
                     drop(`${it.label} "${it.after.slice(0, 90)}"`, `the second reading did not agree${why.get(i) ? ` (${why.get(i)})` : ''}`);
                     return;
                 }
-                const final = v && it.kind !== 'new' && it.kind !== 'management' ? v : it.after;
+                const final = v && it.kind !== 'new' && it.kind !== 'management' && it.kind !== 'watch' ? v : it.after;
                 // The figures are tested again on the final wording, reworded or not.
                 const stray = strayNumbers(final, `${it.before}\n${everything}`, `${it.passage}\n${figures}\n${it.before}`);
                 if (stray.length) return drop(`${it.label} "${final.slice(0, 90)}"`, `figures not in the call: ${stray.join(', ')}`);
@@ -485,6 +566,15 @@ async function main() {
             const s = read<{ updated: string; checkpoints: Checkpoint[] }>(F.checkpoints);
             for (const o of newOnes) o.stones.forEach((m, i) => s.checkpoints.push({ id: `${o.p.id}-m${i + 1}`, company: o.p.company, sector: o.p.sector, text: m.text, due: m.due, createdOn: today, status: 'pending', project: o.p.id, promise: true } as Checkpoint));
             write(F.checkpoints, s);
+        }
+        if (settled.length || moved.length) {
+            const s = read<{ updated: string; checkpoints: Checkpoint[] }>(F.checkpoints);
+            const list = open.map(o => s.checkpoints.find(x => x.id === o.id)!);
+            const lines = applyAnswer(s.checkpoints, { ...c, text }, list, { items: settled.map(x => ({ ...x, source: 'news' })), changes: moved as never }, () => undefined, '', c.news!.label);
+            // Already so before we began to watch it: shown, but not counted in the record.
+            for (const x of settled) { const o = list[Number(x.n) - 1]; if (o.resolvedBy === 'news' && c.callDate && c.callDate < o.createdOn) o.correction = true; }
+            s.updated = today; write(F.checkpoints, s);
+            tally.watch += settled.length + moved.length; log.push(...lines.map(l => `   WATCHING ${l}`));
         }
         if (staffNew) { const s = read<{ updated: string; companies: Management[] }>(F.management); s.companies = s.companies.map(x => key(x.company) === key(c.company) ? staffNew! : x); s.updated = today; write(F.management, s); }
         if (c.news) saveWorked(c.news.ids);
@@ -510,11 +600,11 @@ async function main() {
     for (const e of list) {
         const q = e.subject.match(/^New results call: (Q[1-4] FY\d{2})$/)?.[1];
         if (q && !e.handled && dueRank(done[e.company.trim()] || '') >= dueRank(q)) { e.handled = `${today}: Worked into the card by the night job`; closed++; }
-        if (news && !e.handled && worked[`${e.company.trim()}|${e.subject.replace(/^New /, '')}`]) { e.handled = `${today}: Read by the night job; the card was changed only if something on it was out of date`; closed++; }
+        if (news && !watching && !e.handled && worked[`${e.company.trim()}|${e.subject.replace(/^New /, '')}`]) { e.handled = `${today}: Read by the night job; the card was changed only if something on it was out of date`; closed++; }
     }
     if (closed) write(F.attention, list);
 
-    console.log(`\n${ok} ${news ? 'companies' : 'calls'} worked in, ${failed} failed, ${todo.length - ok - failed} left for the next night or skipped. Edits: ${tally.card} card, ${tally.capacity} capacity, ${tally.project} project, ${tally.new} new projects, ${tally.management} executive; ${tally.dropped} dropped. Third readings: ${third}. Sonnet answers: ${answers}.`);
+    console.log(`\n${ok} ${news ? 'companies' : 'calls'} worked in, ${failed} failed, ${todo.length - ok - failed} left for the next night or skipped. Edits: ${tally.card} card, ${tally.capacity} capacity, ${tally.project} project, ${tally.new} new projects, ${tally.management} executive, ${tally.watch} expectations; ${tally.dropped} dropped. Third readings: ${third}. Sonnet answers: ${answers}.`);
     await prisma.$disconnect();
 }
 

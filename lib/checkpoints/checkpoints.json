@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "checkpoints": [
   {
    "id": "krishna-defence-and-allied-industries-q3fy27-1",
@@ -4069,6 +4069,11 @@
      "on": "2026-10-30",
      "kind": "kept",
      "text": "Trial runs in November and December followed by line qualification are on target"
+    },
+    {
+     "on": "2026-12-23",
+     "kind": "delayed",
+     "text": "Jamshedpur rail bearing components (cup and cone) commercial production now expected January–March 2027."
     }
    ]
   },
@@ -13308,7 +13313,14 @@
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
    "status": "pending",
-   "promise": true
+   "promise": true,
+   "revisions": [
+    {
+     "on": "2026-12-24",
+     "kind": "delayed",
+     "text": "Circuit-board commercial rollout is scheduled during Q4 FY2027; the plant is ready for production."
+    }
+   ]
   },
   {
    "id": "kaynes-technology-q4fy27-1",
@@ -33306,7 +33318,14 @@
    "createdOn": "2026-09-29",
    "status": "pending",
    "project": "timken-india-jamshedpur-rail",
-   "promise": true
+   "promise": true,
+   "revisions": [
+    {
+     "on": "2026-12-23",
+     "kind": "delayed",
+     "text": "Jamshedpur rail bearing components commercial production now expected January–March 2027."
+    }
+   ]
   },
   {
    "id": "rr-kabel-ltd-rrise-m1",
@@ -37334,6 +37353,11 @@
      "on": "2026-11-16",
      "kind": "kept",
      "text": "PCB Unit 1 to start generating revenue in Q3 FY27."
+    },
+    {
+     "on": "2026-12-24",
+     "kind": "delayed",
+     "text": "Commercial rollout of the new PCB plant is now scheduled during Q4 FY2027."
     }
    ]
   },
@@ -39545,6 +39569,11 @@
      "on": "2026-11-05",
      "kind": "kept",
      "text": "GScale operations expected to commence in December 2026"
+    },
+    {
+     "on": "2026-12-03",
+     "kind": "delayed",
+     "text": "GScale's Hyderabad factory is now expected to start operations in January 2027."
     }
    ]
   },
@@ -45210,7 +45239,14 @@
    "createdOn": "2026-10-07",
    "status": "pending",
    "source": "business-shift",
-   "promise": true
+   "promise": true,
+   "revisions": [
+    {
+     "on": "2026-12-24",
+     "kind": "delayed",
+     "text": "The new PCB plant's commercial rollout is scheduled during Q4 FY2027."
+    }
+   ]
   },
   {
    "id": "kaynes-technology-shift-2",
@@ -51078,6 +51114,11 @@
      "on": "2026-10-15",
      "kind": "kept",
      "text": "H2 FY27 revenue growth above 30%"
+    },
+    {
+     "on": "2026-12-24",
+     "kind": "cut",
+     "text": "FY27 revenue growth outlook cut to 20–25% from 25–30%, after 30.2% in H1."
     }
    ]
   },
@@ -52734,7 +52775,7 @@
    "text": "Hathras tubular battery plant in commercial operation (Q3 FY27, board filing of 25 Aug 2026)",
    "due": "Q3 FY27",
    "createdOn": "2026-11-07",
-   "status": "pending",
+   "status": "met",
    "project": "fujiyama-power-systems-hathras",
    "promise": true,
    "revisions": [
@@ -52743,7 +52784,12 @@
      "kind": "kept",
      "text": "New 1 GW Hathras tubular battery plant expected commissioned in the coming quarter"
     }
-   ]
+   ],
+   "actual": "0.5 GWh of planned 1 GWh commissioned at Hathras, 23 December 2026",
+   "outcome": "In-house tubular battery production has restarted, but no date is given for the rest, and Bawal's damaged capacity was 1.3 GWh.",
+   "resolvedOn": "2026-12-25",
+   "resolvedBy": "news",
+   "evidence": "exchange filing, 2026-12-23: In the first phase, the Company has commissioned an annual tubular battery manufacturing capacity of 0.5 GWh, out of the total proposed capacity of 1 GWh"
   },
   {
    "id": "fujiyama-power-systems-topcon-m1",
@@ -60135,9 +60181,14 @@
    "ifMissed": "Deepens quality scrutiny following the Jaggaiahpet OAI classification",
    "promise": false,
    "source": "call",
-   "evidence": "Q2 FY27 call: we are hoping to hear over the next one month to 45 days, or maybe one to three months, on how the FDA classifies the facility.",
+   "evidence": "exchange filing, 2026-12-18: The USFDA has now determined that the inspection classification of this facility is “Official Action Indicated” (OAI).",
    "createdOn": "2026-12-23",
-   "status": "pending"
+   "status": "missed",
+   "actual": "17 December 2026: USFDA classed Jaggaiahpet API plant Official Action Indicated",
+   "outcome": "The plant is still operating; its US sales were under 2% of the company's FY2025-26 consolidated revenue.",
+   "resolvedOn": "2026-12-25",
+   "resolvedBy": "news",
+   "correction": true
   },
   {
    "id": "cosmic-crf-q1fy28-1",
@@ -74195,6 +74246,59 @@
    "status": "pending",
    "project": "sambhv-steel-tubes-coated-products-expansion-at",
    "promise": true
+  },
+  {
+   "id": "standard-glass-q4fy27-2",
+   "company": "Standard Glass",
+   "sector": "Industrials",
+   "text": "GScale's Hyderabad factory starts operations in January 2027",
+   "due": "Q4 FY27",
+   "replaces": "standard-glass-gscale-m1",
+   "promise": true,
+   "source": "news",
+   "project": "standard-glass-gscale",
+   "createdOn": "2026-12-25",
+   "status": "pending"
+  },
+  {
+   "id": "timken-india-q4fy27-1",
+   "company": "Timken India",
+   "sector": "Bearings",
+   "text": "Jamshedpur rail bearing components (cup and cone) capacity starts commercial production",
+   "due": "Q4 FY27",
+   "replaces": "timken-india-q3fy27-1",
+   "promise": true,
+   "source": "news",
+   "createdOn": "2026-12-25",
+   "status": "pending"
+  },
+  {
+   "id": "cyient-dlm-q4fy27-3",
+   "company": "Cyient DLM",
+   "sector": "Aerospace",
+   "text": "FY27 revenue growth of at least 20%, the low end of the revised 20–25% outlook",
+   "due": "Q4 FY27",
+   "metric": "fyRevenueGrowth",
+   "op": ">=",
+   "target": 20,
+   "replaces": "cyient-dlm-q4fy27-1",
+   "promise": true,
+   "source": "news",
+   "createdOn": "2026-12-25",
+   "status": "pending"
+  },
+  {
+   "id": "kaynes-technology-q4fy27-4",
+   "company": "Kaynes Technology",
+   "sector": "EMS & Electronics",
+   "text": "Commercial rollout of the new PCB plant",
+   "due": "Q4 FY27",
+   "replaces": "kaynes-technology-pcb-m1",
+   "promise": true,
+   "source": "news",
+   "project": "kaynes-technology-pcb",
+   "createdOn": "2026-12-25",
+   "status": "pending"
   }
  ]
 }
