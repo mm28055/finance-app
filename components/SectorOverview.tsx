@@ -643,11 +643,10 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
 }
 
 /**
- * The note without the hidden companies (lib/hidden): out of the company list, and out of the chart
+ * The note with only the companies `shown` allows: the rest leave the company list, and the chart
  * figures too, so the colour scale is set only by the companies on show.
  */
-function withoutHidden(note: SectorOverviewData, hidden: Set<string>): SectorOverviewData {
-    const shown = (company: string) => !hidden.has(company.trim().toLowerCase());
+function onlyShown(note: SectorOverviewData, shown: (company: string) => boolean): SectorOverviewData {
     const keep = <T,>(values: Record<string, T>) => Object.fromEntries(Object.entries(values).filter(([c]) => shown(c)));
     return {
         ...note,
@@ -657,7 +656,7 @@ function withoutHidden(note: SectorOverviewData, hidden: Set<string>): SectorOve
             values: keep(m.values),
             yearly: m.yearly && { ...m.yearly, values: keep(m.yearly.values) },
         })),
-        buckets: note.buckets?.map(b => ({ ...b, note: withoutHidden(b.note, hidden) })).filter(b => b.note.verdicts.length > 0),
+        buckets: note.buckets?.map(b => ({ ...b, note: onlyShown(b.note, shown) })).filter(b => b.note.verdicts.length > 0),
     };
 }
 
@@ -673,9 +672,14 @@ export function SectorOverview({ overview: fullNote, companies, lookup, hiddenNa
     /** Companies to leave out of the charts (hidden, while "Show hidden" is off). */
     hiddenNames?: string[];
 }) {
-    const overview = React.useMemo(() => hiddenNames?.length
-        ? withoutHidden(fullNote, new Set(hiddenNames.map(n => n.trim().toLowerCase())))
-        : fullNote, [fullNote, hiddenNames]);
+    // A company removed from the database stays written in the note but leaves the charts (and
+    // returns if it is added back). `lookup` is every company in the database, whatever its sector.
+    const overview = React.useMemo(() => {
+        const key = (n: string) => n.trim().toLowerCase();
+        const hidden = new Set((hiddenNames || []).map(key));
+        const listed = new Set((lookup || []).map(c => key(c.name)));
+        return onlyShown(fullNote, company => !hidden.has(key(company)) && (!listed.size || listed.has(key(company))));
+    }, [fullNote, hiddenNames, lookup]);
     const buckets = overview.buckets;
     const [active, setActive] = React.useState(0);
     if (!buckets?.length) return <SingleSectorOverview overview={overview} companies={companies} lookup={lookup} />;
