@@ -106,6 +106,7 @@ function withHovers(metrics: MetricSeries[] | undefined): MetricSeries[] | undef
         const cellNotes: Record<string, string> = {};
         const periodNotes: Record<string, Record<string, string>> = {};
         const updateNotes: NonNullable<MetricSeries['updateNotes']> = {};
+        const yearNotes: Record<string, Record<string, string>> = {};
         for (const company of Object.keys(m.values)) {
             const u = updateOn(m, company);
             if (u) updateNotes[company] = u;
@@ -114,10 +115,12 @@ function withHovers(metrics: MetricSeries[] | undefined): MetricSeries[] | undef
             for (const [period, text] of Object.entries(h)) {
                 if (period === '*') cellNotes[company] = text;
                 else if (m.periods.includes(period)) (periodNotes[company] ||= {})[period] = text;
+                // Full-year notes of a quarterly chart, for its "Yearly" view.
+                else if (m.yearly?.periods.includes(period)) (yearNotes[company] ||= {})[period] = text;
             }
         }
         // Order book cover carries its own notes, which say which call each figure is from.
-        return { ...m, note: undefined, cellNotes: m.key === 'orderCover' ? { ...cellNotes, ...m.cellNotes } : cellNotes, periodNotes, updateNotes };
+        return { ...m, note: undefined, cellNotes: m.key === 'orderCover' ? { ...cellNotes, ...m.cellNotes } : cellNotes, periodNotes, updateNotes, ...(m.yearly ? { yearly: { ...m.yearly, periodNotes: yearNotes } } : {}) };
     });
 }
 
@@ -186,7 +189,7 @@ function mergeMetrics(lists: MetricSeries[][]): MetricSeries[] {
             have.periods = merged.periods;
             have.values = merged.values;
             // The full-year version too, so every group's companies appear under "Yearly".
-            if (have.yearly && s.yearly) have.yearly = { ...have.yearly, ...mergeGrid(have.yearly, s.yearly) };
+            if (have.yearly && s.yearly) have.yearly = { ...have.yearly, ...mergeGrid(have.yearly, s.yearly), periodNotes: { ...have.yearly.periodNotes, ...s.yearly.periodNotes } };
             else if (s.yearly) have.yearly = { ...s.yearly, values: { ...s.yearly.values } };
             if (s.cellNotes) have.cellNotes = { ...(have.cellNotes || {}), ...s.cellNotes };
             if (s.periodNotes) have.periodNotes = { ...(have.periodNotes || {}), ...s.periodNotes };

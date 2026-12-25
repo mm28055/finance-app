@@ -452,7 +452,7 @@ export function MetricsGrid({ series, verdicts, labels }: {
     const tipItem = tip && buttonGroups.flatMap(g => g.items).find(x => x.series.key === tip.key);
     // A quarterly measure with a full-year version shows that version when "Yearly" is picked.
     const s: MetricSeries | undefined = React.useMemo(() => base && byYear && base.yearly
-        ? { ...base, ...base.yearly, periodNotes: undefined, updateNotes: undefined }
+        ? { ...base, ...base.yearly, periodNotes: base.yearly.periodNotes, updateNotes: undefined }
         : base, [base, byYear]);
 
     // Rows follow the snapshot grouping: segment by segment, best-ranked first.

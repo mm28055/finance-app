@@ -12,7 +12,8 @@ import type { MetricSeries } from './types';
 export const HOVERS_FILE = path.join(process.cwd(), 'lib', 'sector-overviews', 'chart-hovers-live.json');
 export const readHovers = (): LiveHovers => JSON.parse(fs.readFileSync(HOVERS_FILE, 'utf8'));
 
-const BANNED = /\b(buy|sell|own it|avoid|wait|watch ?list|upgrade|downgrade|top pick|investors should)\b/i;
+/** Share advice. Ordinary business words (products that sell, a plant upgrade, a company bought) are fine. */
+const BANNED = /\b(?:(?:buy|sell|hold|avoid|own|accumulate) (?:the |this |its )?(?:stock|shares?)\b|own it|watch ?list|top pick|investors should|(?:stock|shares?) (?:is|are|looks?) (?:cheap|expensive|attractive))/i;
 /** The year-end charts a mid-year update can sit on, and what belongs there. */
 const UPDATES: Record<string, string> = {
     leverage: 'debt, net debt or cash balance: repaid, raised, turned net cash, money raised from shareholders',
@@ -50,6 +51,12 @@ function squares(c: Charted, quarter: string): { cells: { series: string; period
         .map(m => ({ m, period: isYearly(m) ? fy : quarter }))
         .filter(x => !blank(x.m, x.period) || !x.m.periods.includes(x.period))
         .map(x => ({ series: x.m.key, period: x.period }));
+    // After Q4, the full year of a quarterly chart too: its "Yearly" view.
+    if (q4) for (const m of c.series) {
+        if (isYearly(m) || !m.yearly) continue;
+        const i = m.yearly.periods.indexOf(fy);
+        if (i < 0 || (m.yearly.values[c.company]?.[i] ?? null) !== null) cells.push({ series: m.key, period: fy });
+    }
     // A lender's "leverage" is assets ÷ net worth, not debt.
     const updates = q4 ? [] : c.series.filter(m => UPDATES[m.key] && isYearly(m) && !/^Assets/.test(m.label));
     return { cells, updates };
@@ -59,16 +66,18 @@ function squares(c: Charted, quarter: string): { cells: { series: string; period
 export function hoverQuestion(c: Charted, quarter: string): string {
     const { cells, updates } = squares(c, quarter);
     const unit = (m: MetricSeries) => (m.unit === '%' ? '%' : m.unit === 'x' ? 'x' : m.unit === 'days' ? ' days' : ' cr');
-    const row = (m: MetricSeries) => `- ${m.key} (${m.label}): ${m.periods.map((p, i) => { const v = m.values[c.company]?.[i]; return `${p} ${v === null || v === undefined ? 'not filed' : v + unit(m)}`; }).join(', ')}`;
+    const figures = (m: MetricSeries, g: { periods: string[]; values: MetricSeries['values'] }) => g.periods.map((p, i) => { const v = g.values[c.company]?.[i]; return `${p} ${v === null || v === undefined ? 'not filed' : v + unit(m)}`; }).join(', ');
+    const q4 = quarter.startsWith('Q4');
+    const row = (m: MetricSeries) => `- ${m.key} (${m.label}): ${figures(m, m)}${q4 && m.yearly ? `; full years: ${figures(m, m.yearly)}` : ''}`;
     const used = c.series.filter(m => cells.some(x => x.series === m.key) || updates.includes(m));
     if (!used.length) return '';
     return `
 "hovers": short notes for our chart grid, read by a non-technical investor who points at one square. The charts for this company:
 ${used.map(row).join('\n')}
 {"notes": [{"series", "period", "text", "quote"}], "updates": [{"series", "text", "quote"}]}.
-  "notes": squares to consider: ${cells.map(x => `${x.series} ${x.period}`).join('; ') || 'none'}. Write one ONLY if the square needs explaining and management gives the reason on this call: a sharp move against the quarter before or a year earlier, a one-off gain or loss, an acquisition or demerger, a cost shock, prices passed on, new-plant start-up costs, a delayed or lumpy order, a seasonal pattern. Most squares need none. Give the reason; do not restate the square's own figure.
+  "notes": squares to consider: ${cells.map(x => `${x.series} ${x.period}`).join('; ') || 'none'}. Write one ONLY if the square needs explaining and management gives the reason on this call: a sharp move against the quarter before or a year earlier, a one-off gain or loss, an acquisition or demerger, a cost shock, prices passed on, new-plant start-up costs, a delayed or lumpy order, a seasonal pattern. Most squares need none. Give the reason; do not restate the square's own figure.${q4 ? ` An ${quarter.slice(-4)} square is the WHOLE year against the year before: give what management says drove the full year, never a reason that belongs only to the last quarter, and leave the square out if the call explains only the quarter.` : ''}
   "updates": ${updates.length ? `what this call said has changed since the last full year, on charts that only have full-year figures. Only for: ${updates.map(m => `${m.key} (${UPDATES[m.key]})`).join('; ')}. At most one per chart, whole company only, and put each fact on the one chart it fits best. Only something that has already happened and is a real change, with a figure or a clear reason; give the earlier level too where the call does. Not plans, targets, guidance, hopes, ordinary running figures or "comfortable" positions. Most calls give none or one.` : 'always an empty list this time.'}
-  Each text: at most 30 words, one or two short sentences, plain British English, ₹ and cr, facts and figures only as given on the call, no advice, no opinion, no forecast. Do not name the call or the quarter it was held for: we add that. "quote": the exact words it rests on, 8–50 words, one continuous passage, containing the main figure used.
+  Each text: at most 30 words, one or two short sentences, plain British English, ₹ and cr, facts and figures only as given on the call, no advice, no opinion, no forecast. Do not name the call or the quarter it was held for: we add that. "quote": the exact words it rests on, 8–50 words, one continuous passage, containing the main figure used. Quote management's own words, not an analyst's question.
 `;
 }
 
