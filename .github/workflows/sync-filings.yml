@@ -61,7 +61,7 @@ jobs:
       CATCH_UP: ${{ inputs.resume_at && '1' || '' }}
       # Cards, capacity pictures and Profiles stop once this much of Claude's weekly limit is used, and go on after the
       # weekly reset: the rest is for the steps before them and for the owner (25 Dec 2026, his rule).
-      CLAUDE_WEEK_CAP: '70'
+      CLAUDE_WEEK_CAP: '90'
 
     steps:
       - name: Checkout code

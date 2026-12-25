@@ -11,7 +11,7 @@
  * and the weekly limit, read from Claude's own figure after each answer. Anything else done on the plan in those
  * hours is in it too, and the first answer is not. `share` is a step's part of the run's Claude work, in percent.
  *
- * "paused" says that a step stopped because the weekly limit was 70% used (weekPause in lib/claude-cli.ts); its work waits for the reset.
+ * "paused" says that a step stopped because the weekly limit was 90% used (weekPause in lib/claude-cli.ts); its work waits for the reset.
  * "held" counts questions left for the catch-up run, which writes an entry of its own (CATCH_UP=1).
  */
 import fs from 'fs';

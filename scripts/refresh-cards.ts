@@ -12,7 +12,7 @@
  *      scripts/pictures/redraw.ts then redraws the capacity pictures.
  *
  * Claude only, no Gemini: when the plan's limit is reached the run stops, and the calls left are read the next night.
- * It also stops once 70% of the weekly limit is used (CLAUDE_WEEK_CAP) and goes on after the weekly reset.
+ * It also stops once 90% of the weekly limit is used (CLAUDE_WEEK_CAP) and goes on after the weekly reset.
  * A verdict line the two readings disagree on, and only that, gets a third reading; unless it plainly backs a change,
  * the old line stays. Nothing is passed to the weekly review. Calls done: lib/sector-overviews/cards-refreshed.json.
  *
