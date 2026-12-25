@@ -98,6 +98,26 @@ export function ValuationHistory({ companyId, embedded = false, marketCap = null
         const a = points.find(p => p.date === d1), b = points.find(p => p.date === d2);
         if (a && b && a.value !== 0) picked = { a, b, pct: ((b.value - a.value) / Math.abs(a.value)) * 100 };
     }
+    // The date under the pointer, worked out from its position (points are evenly spaced), so a
+    // drag reaches the same dates in either direction, at any speed, and right up to both ends.
+    // 44 is the y-axis width and 8 the right margin of the chart below.
+    const dateAt = (e: React.MouseEvent<HTMLDivElement>) => {
+        const box = e.currentTarget.getBoundingClientRect();
+        const scale = box.width / (e.currentTarget.offsetWidth || box.width); // the site shows pages slightly zoomed out
+        const left = box.left + 44 * scale, right = box.right - 8 * scale;
+        const share = Math.min(1, Math.max(0, (e.clientX - left) / (right - left)));
+        return points[Math.round(share * (points.length - 1))].date;
+    };
+    const dragTo = (e: React.MouseEvent<HTMLDivElement>) => {
+        if (!dragging.current) return;
+        const to = dateAt(e);
+        setSel(s => (s ? { ...s, to } : s));
+    };
+    const endDrag = (e: React.MouseEvent<HTMLDivElement>) => {
+        dragTo(e);
+        dragging.current = false;
+        setSel(s => (s && s.from === s.to ? null : s));
+    };
     const shortDate = (d: string) => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: '2-digit' });
 
     let verdict = '';
@@ -139,13 +159,11 @@ export function ValuationHistory({ companyId, embedded = false, marketCap = null
             {Array.isArray(all) && points.length < 2 && <div className="h-20 flex items-center justify-center text-[11px] text-gray-400">Not enough history for this period.</div>}
             {Array.isArray(all) && points.length >= 2 && (
                 <>
-                    <div className="h-44 select-none cursor-crosshair [&_*]:outline-none" title="Drag across the chart to see the change between two dates">
+                    <div className="h-44 select-none cursor-crosshair [&_*]:outline-none" title="Drag across the chart to see the change between two dates"
+                        onMouseDown={e => { if (e.button !== 0) return; const d = dateAt(e); dragging.current = true; setSel({ from: d, to: d }); }}
+                        onMouseMove={dragTo} onMouseUp={endDrag} onMouseLeave={endDrag}>
                         <ResponsiveContainer width="100%" height="100%">
-                            <LineChart data={points} margin={{ top: 4, right: 8, left: 0, bottom: 0 }}
-                                onMouseDown={(e: any) => { if (e?.activeLabel) { dragging.current = true; setSel({ from: String(e.activeLabel), to: String(e.activeLabel) }); } }}
-                                onMouseMove={(e: any) => { if (dragging.current && e?.activeLabel) setSel(s => (s ? { ...s, to: String(e.activeLabel) } : s)); }}
-                                onMouseUp={() => { dragging.current = false; setSel(s => (s && s.from === s.to ? null : s)); }}
-                                onMouseLeave={() => { dragging.current = false; }}>
+                            <LineChart data={points} margin={{ top: 4, right: 8, left: 0, bottom: 0 }}>
                                 <XAxis dataKey="date" tickFormatter={monthYear} tick={{ fontSize: 9, fill: '#9CA3AF' }} minTickGap={40} axisLine={false} tickLine={false} />
                                 <YAxis tick={{ fontSize: 9, fill: '#9CA3AF' }} width={44} axisLine={false} tickLine={false}
                                     tickFormatter={(v: number) => (metric === 'price' ? (v >= 1000 ? `${Number((v / 1000).toFixed(1))}k` : String(Math.round(v))) : `${v}x`)}
@@ -155,7 +173,10 @@ export function ValuationHistory({ companyId, embedded = false, marketCap = null
                                     const v = Number(payload[0].value);
                                     const now = price && price > 0 ? price : latest;
                                     const showMore = metric === 'price' && v > 0 && now;
-                                    const pct = showMore ? (now! / v - 1) * 100 : null;
+                                    // At either end of a dragged stretch, show the change across the stretch (the
+                                    // same whichever way it was dragged), not the move from that day to today.
+                                    const stretch = picked && (dragging.current || label === picked.a.date || label === picked.b.date) ? picked : null;
+                                    const pct = stretch ? stretch.pct : showMore ? (now! / v - 1) * 100 : null;
                                     const mcap = showMore && marketCap && marketCap > 0 ? marketCap * v / now! : null;
                                     return (
                                         <div className="bg-white rounded-lg border border-gray-200 px-2 py-1 text-[11px] leading-snug shadow-sm">
@@ -165,7 +186,7 @@ export function ValuationHistory({ companyId, embedded = false, marketCap = null
                                                 <span className="text-[#4A7AAF]">{metric === 'price' ? '' : `${tab.label} `}{fmt(v, metric)}</span>
                                                 {mcap !== null && <span className="text-gray-600"> · ₹{Math.round(mcap).toLocaleString('en-IN')}cr</span>}
                                             </div>
-                                            {pct !== null && <div className={pct >= 0 ? 'text-[#1F7A45]' : 'text-[#6B3FA0]'}>{pct >= 0 ? '+' : ''}{Math.abs(pct) >= 100 ? pct.toFixed(0) : pct.toFixed(1)}%</div>}
+                                            {pct !== null && <div className={pct >= 0 ? 'text-[#1F7A45]' : 'text-[#6B3FA0]'}>{pct >= 0 ? '+' : ''}{Math.abs(pct) >= 100 ? pct.toFixed(0) : pct.toFixed(1)}%{stretch && <span className="text-gray-600"> · {shortDate(stretch.a.date)} to {shortDate(stretch.b.date)}</span>}</div>}
                                         </div>
                                     );
                                 }} />
