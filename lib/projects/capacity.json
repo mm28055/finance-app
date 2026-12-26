@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-27",
  "capacity": [
   {
    "company": "Krishna Defence & Allied Industries",
@@ -1067,11 +1067,11 @@
   {
    "company": "Tanfac Industries",
    "sector": "Chemicals",
-   "today": "One Cuddalore site of about 1,35,000 t total: anhydrous HF 29,700 t (doubled Oct 2024 for ~₹100cr), solar-grade acid 20,000 t, specialty fluorides about 5,000 t, sulphuric acid 1,00,000 t",
+   "today": "One Cuddalore site of about 1,35,000 t total: anhydrous HF 29,700 t (doubled Oct 2024 for ~₹100cr), solar-grade acid 20,000 t, specialty fluorides about 5,000 t, sulphuric acid 1,00,000 t. In addition, Phase-I of the new 20,000 t R-32 plant began commercial operations in December 2026 (Phase-I size not disclosed)",
    "utilisation": "Solar-grade acid running full; fluorides about 50% in Q1 FY27 (41% in FY26); record HF output in FY26",
    "fullUse": "Not given for today's plants (FY26 revenue ₹711cr)",
-   "capexStatus": "₹390cr, 20,000 t R-32 plant due end-Dec 2026 (about ₹100cr spent by June); then about ₹300cr on solar acid, more HF and electronic-grade HF; ₹1,500–1,700cr over four years",
-   "source": "Q1 FY27 call (27 Jul 2026), Q4 FY26 call (May 2026) and sector note"
+   "capexStatus": "₹390cr, 20,000 t R-32 plant: Phase-I in commercial operation December 2026, remaining capacity to follow in phases (about ₹100cr spent by June); then about ₹300cr on solar acid, more HF and electronic-grade HF; ₹1,500–1,700cr over four years",
+   "source": "exchange filing, 2026-12-26; earlier: Q1 FY27 call (27 Jul 2026), Q4 FY26 call (May 2026) and sector note"
   },
   {
    "company": "Stallion India Fluor",
@@ -2181,10 +2181,10 @@
   {
    "company": "PG Electroplast",
    "sector": "EMS & Electronics",
-   "today": "Room-AC capacity of about 4.5 million a year (including Supa); new 1.8 million washing-machine plant at Greater Noida; moulding plants being consolidated at Salarpur (Rajasthan)",
+   "today": "Room-AC capacity of about 4.5 million a year (including Supa); new 1.8 million washing-machine plant at Greater Noida; moulding plants being consolidated at Salarpur (Rajasthan). Trial production began on 26 December 2026 for refrigerators at Sri City (1.2 million a year) and compressors at Supa (2 million a year)",
    "utilisation": "Not given for FY26 (management: hard to say); the March LPG shortage cost about ₹300cr of AC production",
-   "capexStatus": "About ₹400cr in FY27 on the refrigerator plant, compressor line and washing-machine expansion, then 1.5–2 years without big capex",
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note"
+   "capexStatus": "About ₹400cr in FY27 on the refrigerator plant, compressor line and washing-machine expansion, then 1.5–2 years without big capex. A 26 December 2026 filing separately estimates investment of ₹1,305cr over 5–6 years at the Sri City refrigerator unit and ₹400cr over 2–3 years at the Supa compressor unit, without saying how this fits the earlier plan.",
+   "source": "exchange filing, 2026-12-26; earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note"
   },
   {
    "company": "Amber Enterprises",
@@ -4966,10 +4966,10 @@
   {
    "company": "Insolation Energy",
    "sector": "Solar PV Cells EPC",
-   "today": "5.5 GW of modules across its INA 1–3 plants (the latest 1.5 GW line added Dec 2025); about 40 MW of its own KUSUM solar plants running",
+   "today": "5.5 GW of modules across its INA 1–3 plants (the latest 1.5 GW line added Dec 2025), but the INA-2 factory in Jaipur, which mainly makes Mono PERC panels (an older technology), has been temporarily halted since a fire on 25 December 2026, with no restart date given; the company says its other factories are unaffected. About 40 MW of its own KUSUM solar plants running",
    "utilisation": "About 2.5–3 GW of output targeted in FY27, including panels with bought-in DCR cells (roughly 45–55% of 5.5 GW); the Feb call had said 300 MW a month",
    "capexStatus": "FY27 capex about ₹2,500cr: 4.5 GW cell plant at Narmadapuram (about ₹1,500cr, first output Dec 2026) and about ₹1,000cr of KUSUM plants; frame unit; 4.5 GW wafer plant planned",
-   "source": "Q4 FY26 and Q3 FY26 calls; sector note"
+   "source": "exchange filing, 2026-12-26; earlier: Q4 FY26 and Q3 FY26 calls; sector note"
   },
   {
    "company": "Saatvik Green",

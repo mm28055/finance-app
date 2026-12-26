@@ -261,7 +261,7 @@ const profiles: BusinessProfile[] = [
             { name: 'Air conditioners', text: "Room ACs for brands; 69% of Q1 FY27 revenue." },
             { name: 'Washing machines and coolers', text: "Semi- and fully automatic washing machines (a new 1.8 million-unit plant), and air coolers." },
             { name: 'Plastic parts and electronics', text: "Moulded plastic parts and job-work electronics; LED TVs through a joint venture (Goodworth)." },
-            { name: 'Coming', text: "Refrigerators (1.2 million units) and compressors (2 million units) from late 2026." },
+            { name: 'Coming', text: "Refrigerators (1.2 million a year) and AC compressors (2 million a year). Trial production began on 26 December 2026." },
         ],
         revenueText: "In Q1 FY27, **air conditioners were 69% of revenue**, plastic parts 14%, washing machines 10%, electronics 5% and coolers 1% (my calculation from figures on the call).",
         mixes: [
@@ -280,7 +280,7 @@ const profiles: BusinessProfile[] = [
         competitors: [{ name: 'Amber, Epack Durable, Dixon', note: 'Other appliance contract makers.' }, { name: 'Brands making in-house', note: 'Large brands keep some production in their own plants.' }],
         position: "**One of India's two largest appliance contract makers**, with the broadest range under one roof.",
         money: "Net debt about ₹208cr at FY26 (Screener); by June 2026, ₹491cr of cash against ₹417cr of debt, so net cash of only about ₹74cr. Inventory was still above ₹1,000cr in June against the under-₹900cr it had promised in May; management now calls it strategic stock against import curbs. Promoters hold **43%**, down from 49% in March 2025.",
-        watch: ["The compressor plant from December.", "The next summer season.", "Per-unit margins recovering."],
+        watch: ["Compressors and refrigerators moving from trial runs to commercial production; management had guided to compressor mass production in January–February 2027.", "The next summer season.", "Per-unit margins recovering."],
         charts: emsElectronicsCharts['PG Electroplast'],
     },
     {

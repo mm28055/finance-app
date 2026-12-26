@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "projects": [
   {
    "id": "azad-engineering-dedicated-plants-ramp",
@@ -3743,10 +3743,16 @@
    "cost": "₹390cr (about ₹100cr spent by June 2026)",
    "expectedStart": "Q3 FY27",
    "adds": "about ₹900–1,000cr of sales; 80–85% use in FY28",
-   "status": "building",
-   "source": "Q1 FY27 call (27 Jul 2026): commissioning end-Q3 FY27 (December); note: firing late November, full output mid-Feb 2027. Quota not yet allocated",
-   "updatedOn": "2026-09-29",
-   "capacityAdd": "+20,000 t R-32 a year (new product); about ₹900–1,000cr of sales at full use, more than today's ₹711cr revenue"
+   "status": "started",
+   "source": "exchange filing, 2026-12-26",
+   "updatedOn": "2026-12-27",
+   "capacityAdd": "+20,000 t R-32 a year (new product); about ₹900–1,000cr of sales at full use, more than today's ₹711cr revenue",
+   "revisions": [
+    {
+     "on": "2026-12-26",
+     "text": "Phase-I (size not disclosed) in commercial operation December 2026, with the rest to follow in undated phases; the earlier plan was a plant start in Q3 FY27."
+    }
+   ]
   },
   {
    "id": "tanfac-industries-hf-expansion",
@@ -6478,10 +6484,11 @@
    "name": "Rotary compressor plant, Supa",
    "what": "2 million compressors a year in phase 1 (4 million in phase 2); machines ordered and the anchor customer committed",
    "expectedStart": "Q4 FY27",
-   "status": "building",
-   "source": "Q1 FY27 call (Aug 2026): online Oct–Nov, mass production Dec–Jan",
-   "updatedOn": "2026-09-29",
-   "capacityAdd": "2 million rotary compressors a year in phase 1, 4 million in phase 2 (new product; none made today)"
+   "status": "started",
+   "source": "exchange filing, 2026-12-26",
+   "updatedOn": "2026-12-27",
+   "capacityAdd": "2 million rotary compressors a year in phase 1, 4 million in phase 2 (new product; none made today)",
+   "cost": "₹400cr over 2–3 years"
   },
   {
    "id": "pg-electroplast-fridge-sricity",
@@ -6491,10 +6498,11 @@
    "what": "1.2 million refrigerators a year, starting with direct-cool and side-by-side models; the anchor customer has committed 30–35% of capacity",
    "expectedStart": "Q4 FY27",
    "adds": "a meaningful revenue stream from FY28",
-   "status": "building",
-   "source": "Q1 FY27 call (Aug 2026)",
-   "updatedOn": "2026-09-29",
-   "capacityAdd": "1.2 million refrigerators a year (new product line); anchor customer committed 30–35%"
+   "status": "started",
+   "source": "exchange filing, 2026-12-26",
+   "updatedOn": "2026-12-27",
+   "capacityAdd": "1.2 million refrigerators a year (new product line); anchor customer committed 30–35%",
+   "cost": "₹1,305cr over 5–6 years"
   },
   {
    "id": "pg-electroplast-washing-noida",

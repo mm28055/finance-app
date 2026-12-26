@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-27",
  "checkpoints": [
   {
    "id": "krishna-defence-and-allied-industries-q3fy27-1",
@@ -13362,7 +13362,7 @@
    "text": "Compressor line started in December–January",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
+   "status": "met",
    "revisions": [
     {
      "on": "2026-11-08",
@@ -13370,7 +13370,12 @@
      "kind": "delayed"
     }
    ],
-   "promise": true
+   "promise": true,
+   "actual": "Compressor trial production began at Supa on 26 December 2026.",
+   "outcome": "The line has started on trial; the filing gives a capacity of 2 million compressors a year.",
+   "resolvedOn": "2026-12-27",
+   "resolvedBy": "news",
+   "evidence": "exchange filing, 2026-12-26: has commenced manufacturing of Refrigerator and AC Compressors at its newly established facility in PGTL Sri City, Andra Pradesh and NGM Supa, Maharashtra, respectively."
   },
   {
    "id": "pg-electroplast-q4fy27-2",
@@ -37419,9 +37424,14 @@
    "text": "Compressor plant comes online",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
+   "status": "met",
    "project": "pg-electroplast-compressor",
-   "promise": true
+   "promise": true,
+   "actual": "Supa compressor plant began trial production on 26 December 2026.",
+   "outcome": "The plant is running on a trial basis, with stated capacity of 2 million compressors a year.",
+   "resolvedOn": "2026-12-27",
+   "resolvedBy": "news",
+   "evidence": "exchange filing, 2026-12-26: has commenced manufacturing of Refrigerator and AC Compressors at its newly established facility in PGTL Sri City, Andra Pradesh and NGM Supa, Maharashtra, respectively."
   },
   {
    "id": "pg-electroplast-compressor-m2",
