@@ -4,7 +4,7 @@
  * test this made far fewer mistakes than writing from the call's write-up). Gemini Helium takes what Claude cannot, from the
  * write-up Gemini saves around midday; without one yet, the company is due again the next night.
  *
- * Runs last in the 8pm job, so everything else has first use of the plan. Once 90% of the weekly limit is used
+ * Runs last in the 8pm job, so everything else has first use of the plan. Once 95% of the weekly limit is used
  * (CLAUDE_WEEK_CAP) profiles wait for the weekly reset, and do not go to Gemini (25 Dec 2026, the owner's rule). Nothing is queued: any company with
  * a call newer than its profile's quarter is due, and one that fails is simply due again the next night.
  * Calls stored before START are left out: the owner decided on 16 Dec 2026 that profiles still behind
