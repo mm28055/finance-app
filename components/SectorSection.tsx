@@ -105,8 +105,8 @@ export function SectorSection({ name, hasNote = false, count, companies = [], al
                     </span>
                 </span>
 
-                <span className="w-20 shrink-0 max-md:w-auto max-md:whitespace-nowrap text-[10px] text-gray-400 font-medium tabular-nums">
-                    {count} companies
+                <span className="w-6 shrink-0 text-right max-md:w-auto text-[10px] text-gray-400 font-medium tabular-nums" title={`${count} ${count === 1 ? 'company' : 'companies'}`}>
+                    {count}
                 </span>
 
                 {/* Actions */}
