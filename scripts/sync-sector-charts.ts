@@ -120,8 +120,9 @@ function figures(html: string, url: string, view: LiveFigures['view'], cash: Rec
         url, view,
         ...(sixMonths ? { half: true } : {}),
         q: q.cols, qSales: q.row('Sales', 'Revenue'), qOp: q.row('Operating Profit', 'Financing Profit'), qNp: q.row('Net Profit'),
+        qOi: q.row('Other Income'), qInt: q.row('Interest'), qDep: q.row('Depreciation'), qPbt: q.row('Profit before tax'),
         ...(has(gnpa) ? { qGnpa: gnpa } : {}), ...(has(nnpa) ? { qNnpa: nnpa } : {}),
-        y: pl.cols, sales: pl.row('Sales', 'Revenue'), op: pl.row('Operating Profit', 'Financing Profit'), np: pl.row('Net Profit'), interest: pl.row('Interest'),
+        y: pl.cols, sales: pl.row('Sales', 'Revenue'), op: pl.row('Operating Profit', 'Financing Profit'), np: pl.row('Net Profit'), interest: pl.row('Interest'), oi: pl.row('Other Income'), pbt: pl.row('Profit before tax'),
         ocf: align(cf, 'Cash from Operating'), fcf: align(cf, 'Free Cash Flow'),
         // Spending on fixed assets, as the notes measured it (Screener's "Fixed assets purchased").
         capex: pl.cols.map(c => { const v = num(bought[c]); return v === null ? null : -v; }),

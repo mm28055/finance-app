@@ -104,9 +104,11 @@ function updateOn(m: MetricSeries, company: string): { period: string; text: str
 function withHovers(metrics: MetricSeries[] | undefined): MetricSeries[] | undefined {
     return metrics?.map(m => {
         const cellNotes: Record<string, string> = {};
-        const periodNotes: Record<string, Record<string, string>> = {};
+        // Net profit growth comes with its own notes (profit-gap.ts).
+        const copy = (n: MetricSeries['periodNotes']) => Object.fromEntries(Object.entries(n || {}).map(([c, x]) => [c, { ...x }]));
+        const periodNotes = copy(m.periodNotes);
         const updateNotes: NonNullable<MetricSeries['updateNotes']> = {};
-        const yearNotes: Record<string, Record<string, string>> = {};
+        const yearNotes = copy(m.yearly?.periodNotes);
         for (const company of Object.keys(m.values)) {
             const u = updateOn(m, company);
             if (u) updateNotes[company] = u;

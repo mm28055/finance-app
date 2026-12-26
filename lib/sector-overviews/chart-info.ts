@@ -10,6 +10,7 @@ interface ChartInfo { group: string; short: string; how: string; /** Wording for
 const INFO: Record<string, ChartInfo> = {
     growth: { group: 'Growth', short: 'Revenue', how: 'Sales this quarter ÷ sales in the same quarter a year earlier, minus 1.', howYearly: 'Sales this year ÷ sales the year before, minus 1.' },
     opGrowth: { group: 'Growth', short: 'Op. profit', how: 'Operating profit this quarter ÷ operating profit in the same quarter a year earlier, minus 1. Blank if the earlier quarter was a loss.', howYearly: 'Operating profit this year ÷ operating profit the year before, minus 1. Blank if the earlier year was a loss.' },
+    npGrowth: { group: 'Growth', short: 'Net profit', how: 'Net profit this quarter ÷ net profit in the same quarter a year earlier, minus 1. Blank if the earlier quarter was a loss. A dot marks a square with a note, such as why it grew much faster or slower than operating profit.', howYearly: 'Net profit this year ÷ net profit the year before, minus 1. Blank if the earlier year was a loss. A dot marks a square with a note, such as why it grew much faster or slower than operating profit.' },
     opm: { group: 'Margins', short: 'Operating', how: 'Operating profit ÷ sales. Operating profit is before depreciation, interest, tax and other income.' },
     npm: { group: 'Margins', short: 'Net', how: 'Net profit ÷ sales, for the quarter. One-off gains, write-offs and tax changes can move it.', howYearly: 'Net profit ÷ sales, for the full year.' },
     margin: { group: 'Margins', short: 'Lending', how: 'Income minus interest paid, ÷ average total assets for the year.' },
@@ -37,6 +38,7 @@ const GROUPS = ['Growth', 'Margins', 'Returns', 'Bad loans', 'Cash and debt', 'V
 export function chartInfo(s: MetricSeries): ChartInfo {
     // Lenders: "leverage" is assets against net worth, "growth" is income.
     if (s.key === 'leverage' && /^Assets/.test(s.label)) return { group: 'Debt', short: 'Assets/net worth', how: 'Total assets ÷ net worth at the year end. Higher means more of the lending is funded by borrowing.' };
+    if (s.key === 'npGrowth' && !s.periodNotes) return { ...INFO.npGrowth, how: INFO.npGrowth.how.replace(/ A dot .*/, ''), howYearly: INFO.npGrowth.howYearly!.replace(/ A dot .*/, '') };
     if (s.key === 'growth' && /^Income/.test(s.label)) return { group: 'Growth', short: 'Income', how: 'Income this quarter ÷ income in the same quarter a year earlier, minus 1.', howYearly: 'Income this year ÷ income the year before, minus 1.' };
     return INFO[s.key] ?? { group: 'Other', short: s.label, how: s.source };
 }

@@ -8,10 +8,12 @@ type N = number | null;
 
 /** Each table's period labels, and the figures lined up to them (named as on Screener, for the warning). */
 const TABLES = {
-    q: { qSales: 'quarterly sales', qOp: 'quarterly operating profit', qGnpa: 'gross NPA', qNnpa: 'net NPA' },
+    q: { qSales: 'quarterly sales', qOp: 'quarterly operating profit', qNp: 'quarterly net profit',
+        qOi: 'quarterly other income', qInt: 'quarterly interest', qDep: 'quarterly depreciation', qPbt: 'quarterly profit before tax', qGnpa: 'gross NPA', qNnpa: 'net NPA' },
     y: {
         sales: 'yearly sales', op: 'yearly operating profit', np: 'net profit', interest: 'interest', ocf: 'operating cash flow',
         fcf: 'free cash flow', capex: 'fixed assets purchased', dep: 'depreciation', roce: 'ROCE', roe: 'ROE', ccc: 'cash conversion cycle',
+        oi: 'other income', pbt: 'profit before tax',
     },
     b: { borrow: 'borrowings', cash: 'cash', inv: 'investments', block: 'fixed assets', equity: 'equity', assets: 'total assets' },
 } as const;
