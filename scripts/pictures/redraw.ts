@@ -5,7 +5,7 @@
  * passes every check in check.ts and carries no figure that is not in the facts. One that fails stays as text and
  * is tried again on later nights, after the others, up to five nights on the same facts (pictures-failed.json).
  *
- *   npx tsx scripts/pictures/redraw.ts [--limit=25] [--parallel=4] [--minutes=15] [--company="Nocil,CEAT"]
+ *   npx tsx scripts/pictures/redraw.ts [--limit=50] [--parallel=4] [--minutes=15] [--company="Nocil,CEAT"]
  */
 import 'dotenv/config';
 import fs from 'fs';
@@ -40,7 +40,7 @@ async function main() {
     // The most recently changed facts first; ones that already failed on these facts come last.
     const newest = (c: string) => projectsFor(c).map(p => p.updatedOn).concat(checkpointsFor(c).filter(x => x.project).map(x => x.createdOn)).sort().pop() || '';
     const todo = stale.filter(p => only || nights(p.company) < NIGHTS)
-        .sort((a, b) => nights(a.company) - nights(b.company) || newest(b.company).localeCompare(newest(a.company))).slice(0, Number(arg('limit') || 25));
+        .sort((a, b) => nights(a.company) - nights(b.company) || newest(b.company).localeCompare(newest(a.company))).slice(0, Number(arg('limit') || 50));
     console.log(`${stale.length} pictures out of date, ${todo.length} to redraw now`);
 
     let done = 0, bad = 0, fails = 0;
