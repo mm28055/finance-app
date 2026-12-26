@@ -113,7 +113,7 @@ export function promiseRecord(list: Checkpoint[]) {
     };
     const due = list.filter(c => c.promise && !c.correction && c.status !== 'pending' && !replacesCounted(c));
     const n = (s: CheckpointStatus) => due.filter(c => c.status === s).length;
-    return { total: due.length, met: n('met'), partly: n('partly'), missed: n('missed') };
+    return { total: due.length, met: n('met'), partly: n('partly'), missed: n('missed'), due };
 }
 
 export const PERCENT_METRICS = new Set<CheckpointMetric>(['revenueYoY', 'ebitdaMargin', 'patYoY', 'fyRevenueGrowth', 'fyEbitdaMargin']);

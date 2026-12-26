@@ -1,5 +1,5 @@
 "use client";
-import React from 'react';
+import React, { useState } from 'react';
 import { Eye, Factory } from 'lucide-react';
 import { type Checkpoint, dueRank, formatTarget, promiseRecord, splitSettled } from '@/lib/checkpoints/types';
 import { type Project, type Capacity, PROJECT_STATUS_LABEL } from '@/lib/projects/types';
@@ -67,17 +67,43 @@ function SectionTitle({ icon: Icon, children, right }: { icon: React.ElementType
 
 /** How often management has delivered what it said, from the commitments that have come due. */
 function Record({ list }: { list: Checkpoint[] }) {
+    const [open, setOpen] = useState(false);
     const r = promiseRecord(list);
     if (!r.total) return null;
     const score = (r.met + r.partly / 2) / r.total;
     // One or two results say little; no colour until there are three.
     const tone = r.total < 3 ? 'bg-gray-100 text-gray-600' : score >= 0.7 ? 'bg-emerald-50 text-emerald-700' : score >= 0.4 ? 'bg-amber-50 text-amber-700' : 'bg-rose-50 text-rose-700';
+    const short = r.due.filter(c => c.status === 'missed' || c.status === 'partly')
+        .sort((a, b) => Number(a.status === 'partly') - Number(b.status === 'partly') || dueRank(b.due) - dueRank(a.due));
     return (
-        <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-gray-500 mb-3"
+        <div className="mb-3">
+        <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-gray-500"
             title="Management's own guidance and dated commitments that have come due, including plant milestones. A target changed later counts once, by the original. Our own tests are not counted.">
             <span className={`px-1.5 py-px rounded text-[11px] font-semibold ${tone}`}>Management met {r.met} of {r.total} commitments</span>
-            {(r.partly > 0 || r.missed > 0) && <span>{[r.partly && `${r.partly} partly`, r.missed && `${r.missed} missed`].filter(Boolean).join(', ')}</span>}
-        </p>
+            {short.length > 0 && (
+                <button type="button" onClick={() => setOpen(o => !o)} aria-expanded={open} title={open ? 'Hide these' : 'Show which ones'}
+                    className="underline decoration-dotted underline-offset-2 hover:text-[#4A7AAF] cursor-pointer">
+                    {[r.partly && `${r.partly} partly`, r.missed && `${r.missed} missed`].filter(Boolean).join(', ')}
+                </button>
+            )}
+        </div>
+        {open && short.length > 0 && (
+            <ul className="mt-2 rounded-lg bg-[#F8FAFC] px-3 py-2.5 flex flex-col gap-2">
+                {short.map(c => {
+                    const target = formatTarget(c);
+                    return (
+                        <li key={c.id} className="text-xs text-gray-700 leading-snug">
+                            <span className={`mr-1.5 text-[10px] font-semibold ${STATUS_STYLE[c.status].cls}`}>{STATUS_STYLE[c.status].label}</span>
+                            {c.text}
+                            <span className="block text-[11px] text-gray-500 mt-0.5">
+                                Due {c.due}{target && `, target ${target}`}{(c.actual || c.outcome) && `: ${c.actual || c.outcome}`}
+                            </span>
+                        </li>
+                    );
+                })}
+            </ul>
+        )}
+        </div>
     );
 }
 
