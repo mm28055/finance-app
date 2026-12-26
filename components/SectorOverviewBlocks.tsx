@@ -406,12 +406,51 @@ function cellColour(v: number, s: MetricSeries, stats: { min: number; max: numbe
             return { bg: RED[i], dark: i >= RED.length - 1 };
         }
         const i = Math.min(BLUE.length - 1, Math.floor(t * BLUE.length));
-        return { bg: BLUE[i], dark: i >= 4 };
+        return { bg: BLUE[i], dark: i >= 3 };
     }
-    const span = stats.max - stats.min;
-    const t = span === 0 ? 0.5 : (v - stats.min) / span;
+    // A loss is never a pale blue: below zero is red, deeper for a bigger loss. (Not where lower is
+    // better: a negative cash cycle means customers pay before suppliers are paid.)
+    if (v < 0 && !s.lowerIsBetter) {
+        const i = v <= -25 ? 2 : v <= -10 ? 1 : 0;
+        return { bg: RED[i], dark: false };
+    }
+    const lo = s.lowerIsBetter ? stats.min : Math.max(0, stats.min);
+    const span = stats.max - lo;
+    const t = span <= 0 ? 0.5 : (v - lo) / span;
     const i = Math.min(BLUE.length - 1, Math.max(0, Math.floor(t * BLUE.length)));
-    return { bg: BLUE[i], dark: i >= 4 };
+    return { bg: BLUE[i], dark: i >= 3 };
+}
+
+/** The column a year before the newest one: "Q2 FY26" for "Q2 FY27", "FY25" for "FY26". */
+function yearBefore(period: string): string | null {
+    const m = period.match(/^(.*FY)(\d{2})$/);
+    return m ? `${m[1]}${String(Number(m[2]) - 1).padStart(2, '0')}` : null;
+}
+
+export interface YearChange { period: string; before: string; now: number; then: number; change: number }
+
+/**
+ * How far a company's newest figure has moved from the same period a year earlier. Null when the
+ * company has not filed the newest period, or has no figure a year before it.
+ */
+export function yearChange(s: Pick<MetricSeries, 'periods' | 'values'>, company: string): YearChange | null {
+    const dated = s.periods.filter(p => yearBefore(p) !== null);
+    const period = dated[dated.length - 1];
+    const before = period ? yearBefore(period) : null;
+    if (!period || !before || !s.periods.includes(before)) return null;
+    const now = s.values[company]?.[s.periods.indexOf(period)];
+    const then = s.values[company]?.[s.periods.indexOf(before)];
+    if (now === null || now === undefined || then === null || then === undefined) return null;
+    return { period, before, now, then, change: Math.round((now - then) * 100) / 100 };
+}
+
+/** "+11 pts", "−7 pts", "+0.4x", "−12 days". */
+export function fmtChange(v: number, unit: MetricSeries['unit']) {
+    const digits = unit === 'x' ? 1 : unit === 'days' || unit === 'cr' ? 0 : Number.isInteger(v) || Math.abs(v) >= 10 ? 0 : Math.abs(v) < 1 ? 2 : 1;
+    const n = Number(Math.abs(v).toFixed(digits));
+    if (n === 0) return unit === 'x' ? '0x' : '0';
+    const shown = unit === 'x' ? `${n.toFixed(1)}x` : unit === '%' ? `${n} pts` : unit === 'days' ? `${n} days` : `${n}`;
+    return `${v > 0 ? '+' : '−'}${shown}`;
 }
 
 function fmtMetric(v: number, unit: MetricSeries['unit']) {
@@ -484,6 +523,18 @@ export function MetricsGrid({ series, verdicts, labels }: {
             maxAbs: abs[Math.min(abs.length - 1, Math.round(0.95 * (abs.length - 1)))],
         };
     }, [s]);
+
+    // "vs last year": only where the grid has both ends of the comparison.
+    const changes = React.useMemo(() => new Map(verdicts.map(v => [v.company, s ? yearChange(s, v.company) : null])), [s, verdicts]);
+    const compared = [...changes.values()].find(Boolean) ?? null;
+    // Green is better, red is worse, so a fall in debt or in the cash cycle reads green. Capex and
+    // assets against net worth are neither good nor bad in themselves.
+    const neutral = !!s && (s.key === 'capex' || s.key === 'capexDep' || (s.key === 'leverage' && !s.invert));
+    const downIsGood = !!s && (!!s.lowerIsBetter || !!s.invert);
+    const shownRows = verdicts.map(v => v.company);
+    const hasLoss = !!s && s.scale === 'sequential' && !s.lowerIsBetter && shownRows.some(c => s.values[c]?.some(x => x !== null && x !== undefined && x < 0));
+    const hasDot = !!s && shownRows.some(c => s.periods.some(p => s.periodNotes?.[c]?.[p]));
+    const hasStar = !!s && shownRows.some(c => s.cellNotes?.[c]);
 
     const show = (e: React.SyntheticEvent<HTMLElement>, company: string, period: string, value: number | null) => {
         const wrap = wrapRef.current;
@@ -584,13 +635,16 @@ export function MetricsGrid({ series, verdicts, labels }: {
                                 {s.periods.map(p => (
                                     <th key={p} className="font-semibold text-gray-500 px-1 py-1 text-center min-w-[58px] whitespace-nowrap">{p}</th>
                                 ))}
+                                {compared && (
+                                    <th className="font-semibold text-gray-500 px-2 py-1 text-right min-w-[72px] whitespace-nowrap cursor-help" title={`${compared.period} against ${compared.before}`}>vs last year</th>
+                                )}
                             </tr>
                         </thead>
                         <tbody>
                             {groups.map(g => (
                                 <React.Fragment key={g.segment}>
                                     <tr>
-                                        <td colSpan={s.periods.length + 1} className="bg-white pt-2 pb-0.5 px-2 text-[9.5px] font-semibold uppercase tracking-wide text-[#6B9FCC]">
+                                        <td colSpan={s.periods.length + 1 + (compared ? 1 : 0)} className="bg-white pt-2 pb-0.5 px-2 text-[9.5px] font-semibold uppercase tracking-wide text-[#6B9FCC]">
                                             <span className="sticky left-2 inline-block">{g.segment}</span>
                                         </td>
                                     </tr>
@@ -625,6 +679,22 @@ export function MetricsGrid({ series, verdicts, labels }: {
                                                         </td>
                                                     );
                                                 })}
+                                                {compared && (() => {
+                                                    const d = changes.get(v.company);
+                                                    const text = d ? fmtChange(d.change, s.unit) : '—';
+                                                    // Net cash in both years: the ratio also moves when profit does, so it is not good or bad news.
+                                                    const bothCash = !!d && s.key === 'leverage' && !!s.invert && d.then < 0 && d.now < 0;
+                                                    const flat = !d || /^0/.test(text);
+                                                    const good = d ? (downIsGood ? d.change < 0 : d.change > 0) : false;
+                                                    return (
+                                                        <td
+                                                            className={`px-2 py-1 text-right tabular-nums whitespace-nowrap font-semibold ${flat ? 'text-gray-400' : neutral || bothCash ? 'text-gray-600' : good ? 'text-emerald-700' : 'text-red-600'}`}
+                                                            title={d ? `${d.before}: ${fmtMetric(d.then, s.unit)} → ${d.period}: ${fmtMetric(d.now, s.unit)}` : 'No figure for one of the two periods'}
+                                                        >
+                                                            {text}
+                                                        </td>
+                                                    );
+                                                })()}
                                             </tr>
                                         );
                                     })}
@@ -666,13 +736,28 @@ export function MetricsGrid({ series, verdicts, labels }: {
                         </>
                     ) : (
                         <>
-                            <span className="tabular-nums">≤{fmtMetric(stats.min, s.unit)}</span>
+                            {hasLoss && (
+                                <>
+                                    <span>Below zero</span>
+                                    {RED.slice(0, 3).reverse().map(c => <span key={c} className="w-3.5 h-2.5 rounded-[2px]" style={{ background: c }} />)}
+                                    <span className="w-1" />
+                                </>
+                            )}
+                            <span className="tabular-nums">≤{fmtMetric(s.lowerIsBetter ? stats.min : Math.max(0, stats.min), s.unit)}</span>
                             {BLUE.map(c => <span key={c} className="w-3.5 h-2.5 rounded-[2px]" style={{ background: c }} />)}
                             <span className="tabular-nums">≥{fmtMetric(stats.max, s.unit)}</span>
                             {s.lowerIsBetter && <span className="text-gray-400">(lower is better)</span>}
                         </>
                     )}
                 </div>
+                {hasDot && (
+                    <div className="flex items-center gap-1.5">
+                        <span className="w-[6px] h-[6px] rounded-full bg-gray-800" />
+                        <span className="w-3.5 h-2.5 rounded-[2px] flex items-center justify-center" style={{ background: BLUE[5] }}><span className="w-[5px] h-[5px] rounded-full bg-white" /></span>
+                        <span>Hover for the reason</span>
+                    </div>
+                )}
+                {hasStar && <span>* Hover for a note on the company</span>}
                 {Object.keys(s.updateNotes || {}).length > 0 && (
                     <div className="flex items-center gap-1.5">
                         <span className="w-[7px] h-[7px] rounded-full" style={{ background: UPDATE_DOT }} />

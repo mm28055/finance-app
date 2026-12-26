@@ -2,7 +2,8 @@
 import React from 'react';
 import {
     BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, Cell, LabelList,
-    ScatterChart, Scatter, ZAxis, ReferenceLine, CartesianGrid
+    ScatterChart, Scatter, ZAxis, ReferenceLine, CartesianGrid,
+    usePlotArea
 } from 'recharts';
 import { BookOpen } from 'lucide-react';
 import {
@@ -22,6 +23,8 @@ import {
     StancePill,
     DataTableView,
     MetricsGrid,
+    yearChange,
+    fmtChange,
 } from './SectorOverviewBlocks';
 
 const SUFFIXES = /\s+(Limited|Ltd|Laboratories|Lifesciences|Life Sciences|Industries|Pharmaceutic|Biosciences|Specialty|Biotech|Drugs|Pharmalabs|Pharmova|Pharma|Captab|Ingrevia|Labs|Healthcare|Research|Remedies|India)\.?$/i;
@@ -61,17 +64,86 @@ interface Row {
     verdict: CompanyVerdict;
     company?: EnrichedCompany;
     label: string;
-    margin: number | null;
     roce: number | null;
     pe: number | null;
     marketCap: number | null;
     growth: number | null;
     orderBook: number | null;
     ttmSales: number | null;
-    /** Scatter only: draw the label under the bubble to dodge a neighbour. */
-    labelBelow?: boolean;
-    /** Crowded charts: no name drawn (shown on hover). */
-    noLabel?: boolean;
+}
+
+const CHANGE_UP = '#059669';
+const CHANGE_DOWN = '#DC2626';
+
+/** Pixel radius of a bubble, from the area range given to the chart's ZAxis. */
+const BUBBLE_AREA: [number, number] = [36, 460];
+
+interface Box { x0: number; x1: number; y0: number; y1: number }
+const overlap = (a: Box, b: Box) =>
+    Math.max(0, Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0)) * Math.max(0, Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0));
+
+/**
+ * Names for the bubbles, placed once the chart's real size is known: each name takes the first
+ * free spot around its bubble (above, below, right, left, then further out with a thin line back).
+ * A name with no free spot is left off and shows on hover. Largest companies choose first.
+ */
+function BubbleNames({ points, xDomain, yDomain, xLine, yLine }: { points: Row[]; xDomain: [number, number]; yDomain: [number, number]; xLine: number | null; yLine: number | null }) {
+    const area = usePlotArea();
+    if (!area || !points.length) return null;
+    const xAt = (v: number) => area.x + ((v - xDomain[0]) / (xDomain[1] - xDomain[0])) * area.width;
+    // The P/E axis is a log scale, highest at the top.
+    const yAt = (v: number) => area.y + area.height - (Math.log(v / yDomain[0]) / Math.log(yDomain[1] / yDomain[0])) * area.height;
+    const caps = points.map(p => p.marketCap ?? 0);
+    const lo = Math.min(...caps), hi = Math.max(...caps);
+    const dots = points.map((p, i) => {
+        const size = hi === lo ? BUBBLE_AREA[0] : BUBBLE_AREA[0] + ((caps[i] - lo) / (hi - lo)) * (BUBBLE_AREA[1] - BUBBLE_AREA[0]);
+        return { p, x: xAt(p.roce!), y: yAt(p.pe!), r: Math.sqrt(size / Math.PI) + 1 };
+    });
+    const bubbles: Box[] = dots.map(d => ({ x0: d.x - d.r, x1: d.x + d.r, y0: d.y - d.r, y1: d.y + d.r }));
+    const taken: Box[] = [];
+    const H = 10;
+    const names: { key: string; text: string; x: number; y: number; line?: [number, number, number, number] }[] = [];
+    [...dots].sort((a, b) => (b.p.marketCap ?? 0) - (a.p.marketCap ?? 0)).forEach(d => {
+        const w = d.p.label.length * 4.5 + 4;
+        const near: [number, number][] = [
+            [d.x, d.y - d.r - H / 2 - 1], [d.x, d.y + d.r + H / 2 + 1],
+            [d.x + d.r + w / 2 + 1, d.y], [d.x - d.r - w / 2 - 1, d.y],
+        ];
+        const far: [number, number][] = [16, 28].flatMap(g => [
+            [d.x, d.y - d.r - g], [d.x, d.y + d.r + g],
+            [d.x + d.r + w / 2 + 4, d.y - g], [d.x + d.r + w / 2 + 4, d.y + g],
+            [d.x - d.r - w / 2 - 4, d.y - g], [d.x - d.r - w / 2 - 4, d.y + g],
+        ] as [number, number][]);
+        const spots = [...near, ...far];
+        const free = (offLines: boolean) => ([cx, cy]: [number, number]) => {
+            const b: Box = { x0: cx - w / 2, x1: cx + w / 2, y0: cy - H / 2, y1: cy + H / 2 };
+            if (b.x0 < area.x || b.x1 > area.x + area.width + 14 || b.y0 < area.y || b.y1 > area.y + area.height) return false;
+            if (offLines && ((xLine !== null && xAt(xLine) > b.x0 && xAt(xLine) < b.x1) || (yLine !== null && yAt(yLine) > b.y0 && yAt(yLine) < b.y1))) return false;
+            return ![...bubbles, ...taken].some(o => overlap(b, o) > 0);
+        };
+        // Beside the bubble and clear of the dashed lines if possible, then beside it, then further out.
+        let at = near.findIndex(free(true));
+        if (at < 0) at = near.findIndex(free(false));
+        if (at < 0) at = spots.findIndex(free(false));
+        if (at < 0) return;
+        const [cx, cy] = spots[at];
+        taken.push({ x0: cx - w / 2, x1: cx + w / 2, y0: cy - H / 2, y1: cy + H / 2 });
+        const side = cx > d.x + 1 ? 1 : cx < d.x - 1 ? -1 : 0;
+        names.push({
+            key: d.p.verdict.company, text: d.p.label, x: cx, y: cy,
+            line: at < near.length ? undefined : [d.x, d.y, side ? cx - side * (w / 2) : cx, side ? cy : cy + (cy < d.y ? H / 2 : -H / 2)],
+        });
+    });
+    return (
+        <g pointerEvents="none">
+            {names.map(n => (
+                <React.Fragment key={n.key}>
+                    {n.line && <line x1={n.line[0]} y1={n.line[1]} x2={n.line[2]} y2={n.line[3]} stroke="#9CA3AF" strokeWidth={0.6} />}
+                    <text x={n.x} y={n.y} dy={2.8} textAnchor="middle" style={{ fontSize: 8, fill: '#4B5563' }} stroke="#FAFBFC" strokeWidth={2.5} paintOrder="stroke">{n.text}</text>
+                </React.Fragment>
+            ))}
+        </g>
+    );
 }
 
 /** Tallest a chart card gets; a longer bar list scrolls inside it. */
@@ -212,26 +284,12 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
         return out;
     }, [overview.metrics, overview.valuation, overview.verdicts, byName]);
 
-    // The bar chart's margin: the company's latest filed quarter in the chart grid (rebuilt from
-    // Screener nightly), else the dashboard's stored quarter.
-    const latestMargin = React.useMemo(() => {
-        const opm = overview.metrics?.find(m => m.key === 'opm');
-        const out = new Map<string, number>();
-        if (!opm) return out;
-        for (const [company, vals] of Object.entries(opm.values)) {
-            const last = [...vals].reverse().find(x => x !== null && x !== undefined);
-            if (last !== undefined && last !== null) out.set(company, last);
-        }
-        return out;
-    }, [overview.metrics]);
-
     const rows: Row[] = React.useMemo(() => overview.verdicts.map(v => {
         const co = byName.get(v.company.trim().toLowerCase());
         return {
             verdict: v,
             company: co,
             label: labels.get(v.company) ?? shortName(v.company),
-            margin: latestMargin.get(v.company) ?? co?.financials?.ebitdaMargin?.currentQ ?? null,
             roce: co?.roce ?? null,
             pe: co?.peRatio ?? null,
             marketCap: co?.marketCap ?? null,
@@ -239,45 +297,41 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
             orderBook: co?.financials?.orderBook ?? null,
             ttmSales: co?.ttmSales ?? null,
         };
-    }), [overview.verdicts, byName, labels, latestMargin]);
+    }), [overview.verdicts, byName, labels]);
 
-    // A loss-maker's deep negative margin (e.g. -132%) would stretch the scale and
-    // squash every other bar into a sliver, so negative bars are drawn as a short
-    // stub; the label and hover still show the true figure.
-    const marginData = React.useMemo(() => {
-        const list = rows
-            .filter(r => r.margin !== null)
-            .sort((a, b) => (b.margin! - a.margin!));
-        const top = Math.max(10, ...list.map(r => r.margin!));
-        const floor = -top * 0.3;
-        return list.map(r => ({ ...r, shown: Math.max(r.margin!, floor) }));
-    }, [rows]);
-    const marginMin = Math.min(0, ...marginData.map(r => r.shown));
+    // Who gained and who lost: the newest quarter's operating margin against the same quarter a
+    // year earlier, in points (lenders: net interest margin by year). A swing far beyond the rest
+    // (from -300% to 16%) would squash every other bar, so long bars are cut at three times the
+    // typical move; the label and hover still show the true figure.
+    const marginSeries = overview.metrics?.find(m => m.key === 'opm') ?? overview.metrics?.find(m => m.key === 'margin');
+    const changeData = React.useMemo(() => {
+        if (!marginSeries) return [];
+        const list = rows.flatMap(r => {
+            const c = yearChange(marginSeries, r.verdict.company);
+            return c ? [{ ...r, ...c }] : [];
+        }).sort((a, b) => b.change - a.change);
+        const sizes = list.map(r => Math.abs(r.change)).sort((a, b) => a - b);
+        const cap = Math.max(marginSeries.key === 'opm' ? 5 : 0.5, 3 * (sizes[Math.floor(sizes.length * 0.75)] ?? 0));
+        return list.map(r => ({ ...r, shown: Math.max(-cap, Math.min(cap, r.change)) }));
+    }, [rows, marginSeries]);
+    const noChange = rows.filter(r => !changeData.some(c => c.verdict.company === r.verdict.company)).map(r => r.label);
+    const changeMin = Math.min(0, ...changeData.map(r => r.shown));
+    const changeMax = Math.max(0, ...changeData.map(r => r.shown));
 
-    // Several names sit almost on top of each other around 15% ROCE / 40x, so
-    // labels are flipped below the bubble when a near neighbour already took the
-    // space above it.
-    const scatterData = React.useMemo(() => {
-        const pts = rows
-            .filter(r => r.verdict.stance !== 'DELISTED' && r.roce !== null && r.pe !== null && r.pe > 0)
-            .sort((a, b) => a.roce! - b.roce!);
-        // A crowded chart names only its largest companies; the rest show on hover.
-        const named = pts.length > 20
-            ? new Set([...pts].sort((a, b) => (b.marketCap ?? 0) - (a.marketCap ?? 0)).slice(0, 15).map(p => p.verdict.company))
-            : null;
-        const placed: Row[] = [];
-        return pts.map(p => {
-            if (named && !named.has(p.verdict.company)) return { ...p, labelBelow: false, noLabel: true };
-            const crowded = placed.some(q =>
-                !q.labelBelow &&
-                Math.abs(q.roce! - p.roce!) < 3.2 &&
-                Math.max(q.pe!, p.pe!) / Math.min(q.pe!, p.pe!) < 1.45
-            );
-            const row = { ...p, labelBelow: crowded };
-            placed.push(row);
-            return row;
-        });
-    }, [rows]);
+    const scatterData = React.useMemo(() => rows
+        .filter(r => r.verdict.stance !== 'DELISTED' && r.roce !== null && r.pe !== null && r.pe > 0)
+        .sort((a, b) => (b.marketCap ?? 0) - (a.marketCap ?? 0)), [rows]);
+    // Companies the chart cannot place, named under it with the reason.
+    const offChart = (() => {
+        const out = rows.filter(r => r.verdict.stance !== 'DELISTED' && !scatterData.includes(r));
+        const loss = out.filter(r => (r.pe !== null && r.pe <= 0) || (r.pe === null && ((r.company?.board?.ttmPat ?? 0) < 0 || overview.valuation?.inputs[r.verdict.company]?.lossMaking)));
+        const rest = out.filter(r => !loss.includes(r));
+        return [
+            loss.length ? `Loss-making, so no P/E: ${loss.map(r => r.label).join(', ')}.` : '',
+            scatterData.length > 20 ? 'Hover over a bubble with no name to see which company it is.' : '',
+            rest.length ? `No P/E or return on capital: ${rest.map(r => r.label).join(', ')}.` : '',
+        ].filter(Boolean).join(' ');
+    })();
 
     const median = (xs: number[]) => {
         if (!xs.length) return null;
@@ -287,6 +341,14 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
     };
     const medRoce = median(scatterData.map(r => r.roce!));
     const medPe = median(scatterData.map(r => r.pe!));
+
+    // Round ends, so the last tick is not an odd figure like 19.2; a loss-making return shows left of zero.
+    const roces = scatterData.map(r => r.roce!);
+    const roceDomain: [number, number] = [Math.min(0, Math.floor(Math.min(0, ...roces) / 5) * 5), Math.max(10, Math.ceil((Math.max(0, ...roces) + 2) / 5) * 5)];
+    const roceSpan = roceDomain[1] - roceDomain[0];
+    const roceStep = roceSpan <= 30 ? 5 : roceSpan <= 60 ? 10 : roceSpan <= 120 ? 20 : 50;
+    const roceTicks: number[] = [];
+    for (let t = Math.ceil(roceDomain[0] / roceStep) * roceStep; t <= roceDomain[1]; t += roceStep) roceTicks.push(t);
 
     // The P/E axis follows the data: sectors run from single-digit cyclicals to
     // triple-digit stories, and a fixed range leaves one end unlabelled.
@@ -307,21 +369,36 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
         .sort((a, b) => b.cover - a.cover);
     const noBook = rows.filter(r => !((r.orderBook ?? 0) > 0)).map(r => r.label);
 
-    const usedStances = Array.from(new Set(overview.verdicts.map(v => v.stance)));
+    const usedStances = Array.from(new Set(scatterData.map(r => r.verdict.stance)));
 
-    const scatterHeight = Math.min(CARD_MAX, Math.max(220, marginData.length * 24 + 30));
+    const scatterHeight = Math.min(CARD_MAX, Math.max(220, changeData.length * 24 + 30));
     const scatterCard = (
     <ChartCard
         title="Quality vs price"
-        subtitle="Return on capital against P/E (log scale). Bubble size is market cap. Bottom-right is where you want to be."
+        subtitle="Return on capital against P/E (log scale). Bubble size is market cap, dashed lines are the sector's middle. Bottom-right is where you want to be."
         height={scatterHeight}
+        footer={
+            <div className="mt-2 pt-2 border-t border-gray-100">
+                <div className="flex flex-wrap gap-x-3 gap-y-1">
+                    {usedStances.map(s => (
+                        <div key={s} className="flex items-center gap-1">
+                            <span className={`w-1.5 h-1.5 rounded-full ${STANCE_CONFIG[s].dot}`} />
+                            <span className="text-[9.5px] text-gray-500">{STANCE_CONFIG[s].label}</span>
+                        </div>
+                    ))}
+                </div>
+                {offChart && <div className="text-[9.5px] text-gray-400 mt-1">{offChart}</div>}
+            </div>
+        }
     >
         <ResponsiveContainer width="100%" height="100%">
             <ScatterChart margin={{ top: 8, right: 16, left: -6, bottom: 18 }}>
                 <CartesianGrid stroke="#F3F4F6" />
                 <XAxis
                     type="number" dataKey="roce" name="ROCE"
-                    domain={[0, 'dataMax + 4']}
+                    domain={roceDomain}
+                    ticks={roceTicks}
+                    allowDataOverflow
                     tick={{ fontSize: 9, fill: '#9CA3AF' }}
                     tickLine={false}
                     label={{ value: 'Return on capital %', position: 'insideBottom', offset: -10, style: { fontSize: 9, fill: '#9CA3AF' } }}
@@ -335,7 +412,7 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
                     width={38}
                     label={{ value: 'P/E', angle: -90, position: 'insideLeft', offset: 14, style: { fontSize: 9, fill: '#9CA3AF' } }}
                 />
-                <ZAxis type="number" dataKey="marketCap" range={[36, 460]} />
+                <ZAxis type="number" dataKey="marketCap" range={BUBBLE_AREA} />
                 {medRoce !== null && (
                     <ReferenceLine x={medRoce} stroke="#D1D5DB" strokeDasharray="3 3" />
                 )}
@@ -368,29 +445,8 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
                             stroke={STANCE_CONFIG[r.verdict.stance].hex}
                         />
                     ))}
-                    <LabelList
-                        dataKey="label"
-                        content={(props: any) => {
-                            const { x, y, value, index } = props;
-                            if (x === undefined || y === undefined) return null;
-                            if (scatterData[index]?.noLabel) return null;
-                            const below = scatterData[index]?.labelBelow;
-                            return (
-                                <text
-                                    x={x}
-                                    y={y + (below ? 14 : -9)}
-                                    textAnchor="middle"
-                                    style={{ fontSize: 8, fill: '#6B7280' }}
-                                    stroke="#FAFBFC"
-                                    strokeWidth={2.5}
-                                    paintOrder="stroke"
-                                >
-                                    {value}
-                                </text>
-                            );
-                        }}
-                    />
                 </Scatter>
+                <BubbleNames points={scatterData} xDomain={roceDomain} yDomain={peDomain} xLine={medRoce} yLine={medPe} />
             </ScatterChart>
         </ResponsiveContainer>
     </ChartCard>
@@ -418,25 +474,20 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
         </>
     );
 
-    const marginCard = (
+    const pts = (v: number) => fmtChange(v, '%');
+    const marginName = marginSeries?.key === 'margin' ? 'Lending margin' : 'Operating margin';
+    const marginCard = changeData.length === 0 ? null : (
         <ChartCard
-            title="Where the margins are"
-            subtitle={`EBITDA margin, latest reported quarter (${overview.chartsAsOf ?? overview.asOfQuarter} for most).`}
-            height={Math.max(220, marginData.length * 24 + 30)}
-            footer={
-                <div className="flex flex-wrap gap-x-3 gap-y-1 mt-2 pt-2 border-t border-gray-100">
-                    {usedStances.map(s => (
-                        <div key={s} className="flex items-center gap-1">
-                            <span className={`w-1.5 h-1.5 rounded-full ${STANCE_CONFIG[s].dot}`} />
-                            <span className="text-[9.5px] text-gray-500">{STANCE_CONFIG[s].label}</span>
-                        </div>
-                    ))}
-                </div>
-            }
+            title="Whose margins moved"
+            subtitle={`${marginName}, ${changeData[0].period} against ${changeData[0].before}, in percentage points.`}
+            height={Math.max(220, changeData.length * 24 + 30)}
+            footer={noChange.length > 0 && (
+                <div className="text-[9.5px] text-gray-400 mt-2 pt-2 border-t border-gray-100">No figure for one of the two periods: {noChange.join(', ')}.</div>
+            )}
         >
             <ResponsiveContainer width="100%" height="100%">
-                <BarChart data={marginData} layout="vertical" margin={{ top: 0, right: 34, left: 0, bottom: 0 }}>
-                    <XAxis type="number" hide domain={[marginMin, 'dataMax + 8']} />
+                <BarChart data={changeData} layout="vertical" margin={{ top: 0, right: 48, left: 0, bottom: 0 }}>
+                    <XAxis type="number" hide domain={[changeMin, changeMax || 1]} />
                     <YAxis
                         type="category"
                         dataKey="label"
@@ -447,25 +498,31 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
                     />
                     <Tooltip
                         cursor={{ fill: '#F3F4F6' }}
-                        contentStyle={{ fontSize: 11, borderRadius: 8, border: '1px solid #E5E7EB' }}
-                        formatter={(_v: any, _n: any, item: any) => [`${Number(item?.payload?.margin).toFixed(1)}%`, 'EBITDA margin']}
+                        content={({ payload }: any) => {
+                            const p = payload?.[0]?.payload as (typeof changeData)[number] | undefined;
+                            if (!p) return null;
+                            return (
+                                <div className="bg-white border border-gray-200 rounded-lg shadow-sm px-2.5 py-2">
+                                    <div className="text-[11px] font-semibold text-gray-800">{displayCase(p.verdict.company)}</div>
+                                    <div className="text-[10px] text-gray-500 mt-0.5">{p.before}: {p.then}% → {p.period}: {p.now}% ({pts(p.change)})</div>
+                                </div>
+                            );
+                        }}
                     />
-                    <ReferenceLine x={0} stroke="#E5E7EB" />
-                    <Bar dataKey="shown" radius={[0, 3, 3, 0]} barSize={13} isAnimationActive={false}>
-                        {marginData.map((r, i) => (
-                            <Cell key={i} fill={STANCE_CONFIG[r.verdict.stance].hex} fillOpacity={0.85} />
+                    <ReferenceLine x={0} stroke="#D1D5DB" />
+                    <Bar dataKey="shown" barSize={13} isAnimationActive={false}>
+                        {changeData.map((r, i) => (
+                            <Cell key={i} fill={r.change < 0 ? CHANGE_DOWN : CHANGE_UP} fillOpacity={0.7} />
                         ))}
                         <LabelList
-                            dataKey="margin"
+                            dataKey="change"
                             content={(p: any) => {
-                                // Always just right of the zero line or the bar's end,
-                                // so a negative label never sits on top of the name.
-                                const x = Number(p.x), w = Number(p.width);
-                                const right = Math.max(x, x + w);
+                                // Right of the bar's end, or of the zero line for a fall, so it never sits on the name.
+                                const x = Number(p.x), w = Number(p.width), v = Number(p.value);
+                                const end = Math.max(x, x + w) + 4;
                                 return (
-                                    <text x={right + 4} y={Number(p.y) + Number(p.height) / 2} dy={3} fontSize={9}
-                                        fill={Number(p.value) < 0 ? '#DC2626' : '#9CA3AF'}>
-                                        {`${Number(p.value).toFixed(0)}%`}
+                                    <text x={end} y={Number(p.y) + Number(p.height) / 2} dy={3} fontSize={9} fill="#6B7280">
+                                        {pts(v)}
                                     </text>
                                 );
                             }}
