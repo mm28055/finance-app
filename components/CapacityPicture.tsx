@@ -135,7 +135,7 @@ function Milestone({ c }: { c: Checkpoint }) {
     return (
         <li className="flex items-start gap-1.5">
             <Icon className={`w-3.5 h-3.5 mt-px shrink-0 ${s.cls}`} />
-            <span className="text-[11px] text-gray-600 leading-snug">{c.text}{c.status !== 'pending' && <span className={`ml-1 font-semibold ${s.cls}`}>{s.label}</span>}{c.status === 'pending' && last && last.kind !== 'note' && <span className="ml-1" title={last.text}><RevisionTag kind={last.kind} /></span>}</span>
+            <span className="min-w-0 break-words text-[11px] text-gray-600 leading-snug">{c.text}{' '}{c.status !== 'pending' && <span className={`font-semibold ${s.cls}`}>{s.label}</span>}{c.status === 'pending' && last && last.kind !== 'note' && <span title={last.text}><RevisionTag kind={last.kind} /></span>}</span>
         </li>
     );
 }
@@ -225,7 +225,7 @@ export function CapacityPicture({ data, checkpoints }: { data: CapacityPictureDa
                             {stops.map(s => {
                                 const ms = (s.milestones || []).map(id => byId.get(id)).filter((c): c is Checkpoint => !!c);
                                 return (
-                                    <div key={s.when + (s.text || '')} className="min-w-0">
+                                    <div key={s.when + (s.text || '')} className="min-w-0 break-words">
                                         <div className="w-3 h-3 rounded-full mb-2 relative bg-white" style={DOT[s.tone]} />
                                         <p className="text-[12px] font-semibold text-gray-800 mb-1">{s.when}</p>
                                         {s.text && <p className="text-[11px] text-gray-600 leading-snug">{s.text}</p>}
