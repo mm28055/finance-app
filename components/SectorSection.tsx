@@ -100,7 +100,7 @@ export function SectorSection({ name, hasNote = false, count, companies = [], al
 
                 {/* Fixed-width columns, so the count and the buttons line up down the list as they do in the company rows */}
                 <span className="w-60 shrink-0 flex max-md:w-auto">
-                    <span className="truncate text-xs font-semibold text-[#4A7AAF] uppercase tracking-wide bg-[#D4E5F7] px-2.5 py-1 rounded-full" title={label}>
+                    <span className="truncate text-xs font-semibold text-[#4A7AAF] uppercase tracking-wide bg-[#D4E5F7] px-2.5 py-1 rounded-md" title={label}>
                         {label}
                     </span>
                 </span>
