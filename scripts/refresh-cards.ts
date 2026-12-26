@@ -5,6 +5,8 @@
  *
  *   1. Sonnet reads the call beside the card, the capacity record and the projects, and proposes small edits:
  *      the outdated words and what replaces them, each with the passage it rests on.
+ *      The bars (how sales split) move to the new quarter too, from the call or the results slides, since 26 Dec 2026 and
+ *      from the Q3 FY27 calls on (BARS_FROM); lib/card-bars.ts holds the checks a new bar must pass.
  *   2. An edit is dropped unless its passage is in the transcript or filings and its figures are given there.
  *   3. A second question to Sonnet, shown only the passages, keeps, rewords or drops each edit.
  *   4. The rest is written: the card (lib/sector-overviews/*-businesses.ts), lib/projects/capacity.json,
@@ -27,6 +29,7 @@
  *   npx tsx scripts/refresh-cards.ts --news --watching --from=2026-12-01
  *   npx tsx scripts/refresh-cards.ts --parallel=5 --minutes=60          (starts no new call after an hour)
  *   npx tsx scripts/refresh-cards.ts --company="Nocil,CEAT" --local     (transcripts from .local-transcripts/)
+ *   ... --bars                                                          (bars from an older quarter too; for trying it out)
  */
 import 'dotenv/config';
 import fs from 'fs';
@@ -34,7 +37,10 @@ import path from 'path';
 import { prisma } from '../lib/prisma';
 import { SONNET, askClaude, claudeAvailable, weekPause } from '../lib/claude-cli';
 import { businessFor } from '../lib/sector-overviews';
-import { cardSource, writeCard } from '../lib/card-source';
+import { cardSource, writeCard, type CardBar } from '../lib/card-source';
+import { BARS_FROM, barFault, barLine, moved as pointsMoved, periodsFor } from '../lib/card-bars';
+import { findCallSlides } from '../lib/call-slides';
+import { screenerCompanyPage } from '../lib/sync-service';
 import { strayNumbers, passageOf } from '../lib/quote-check';
 import { readLocalTranscripts } from '../lib/local-transcripts';
 import { dueRank, formatTarget, type Checkpoint } from '../lib/checkpoints';
@@ -71,7 +77,8 @@ interface Edit { path: string; old: string; new: string; quote: string; source?:
 interface CapEdit { field: typeof CAP_FIELDS[number]; new: string; quote: string }
 interface ProjEdit { id: string; status?: string; revision?: string; cost?: string; adds?: string; quote: string }
 interface NewProject { name: string; what: string; cost?: string; expectedStart?: string; adds?: string; capacityAdd?: string; status: string; quote: string; milestones?: { text: string; due: string }[] }
-interface Answer { card?: Edit[]; capacity?: CapEdit[]; projects?: ProjEdit[]; newProjects?: NewProject[]; management?: ManagementEdit[]; settled?: Settled[]; moved?: Moved[] }
+interface BarEdit { n: number; caption: string; parts: { label: string; share: number }[]; note?: string; quote: string }
+interface Answer { bars?: BarEdit[]; card?: Edit[]; capacity?: CapEdit[]; projects?: ProjEdit[]; newProjects?: NewProject[]; management?: ManagementEdit[]; settled?: Settled[]; moved?: Moved[] }
 /** An expectation of "What we were watching" that the news settles, or whose date or target it moves. */
 interface Settled { n: number; status: string; actual?: string; outcome?: string; quote?: string }
 interface Moved { n: number; kind: string; text?: string; quote?: string; newTarget?: { text: string; due?: string; metric?: string | null; op?: string | null; target?: number | null } | null }
@@ -141,13 +148,16 @@ ${WATCH_RULES}
 
 const YEARS = 'Indian financial years end in March: FY27 is April 2026 to March 2027, so Q1 = Apr–Jun, Q2 = Jul–Sep, Q3 = Oct–Dec, Q4 = Jan–Mar.';
 
-function prompt(c: Call, text: string, card: { path: string; text: string }[], cap: Capacity | undefined, projects: Project[], stones: Checkpoint[], figures: string, filings: string, open: Checkpoint[]): string {
+function prompt(c: Call, text: string, card: { path: string; text: string }[], cap: Capacity | undefined, projects: Project[], stones: Checkpoint[], figures: string, filings: string, open: Checkpoint[], bars: CardBar[], slides: string): string {
     return `You keep the business card of ${c.company} (India) up to date for a long-term investor who is not a finance professional. ${c.news ? 'New exchange filings, news, or an AGM or special call have come in; they are given below.' : `Its ${c.quarter} results call was held on ${c.callDate || 'a date not given'}.`} Today is ${today}. ${YEARS}
 
 THE CARD NOW (each line is a field path, then its text)
 ${card.map(t => `${t.path}: ${t.text}`).join('\n')}
 
-CAPACITY RECORD
+${bars.length ? `THE CARD'S BARS NOW
+${bars.map((b, i) => `${i + 1}. ${barLine(b)}`).join('\n')}
+
+` : ''}CAPACITY RECORD
 ${cap ? CAP_FIELDS.map(f => `${f}: ${cap[f] || '(empty)'}`).join('\n') + `\nsource: ${cap.source}` : 'None kept for this company.'}
 
 PLANTS AND PROJECTS TRACKED
@@ -170,7 +180,12 @@ ${text.slice(0, 170000)}
 
 END OF ${c.news ? 'WHAT IS NEW' : 'TRANSCRIPT'}
 
-${c.news ? NEWS_RULES : ''}Update only what this call has made out of date, wrong or clearly incomplete. Leave alone everything that still holds: a card with few changes is normal, and an empty list is a good answer. Most calls need 3 to 8 card edits. Return JSON:
+${slides ? `SLIDES OF THE RESULTS PRESENTATION (only those with splits)
+${slides}
+
+END OF SLIDES
+
+` : ''}${c.news ? NEWS_RULES : ''}Update only what this call has made out of date, wrong or clearly incomplete. Leave alone everything that still holds: a card with few changes is normal, and an empty list is a good answer. Most calls need 3 to 8 card edits. Return JSON:
 
 "card": [{"path", "old", "new", "quote", "source"}]
   "path": the field path exactly as above. "old": the outdated words, copied exactly from that field (a whole sentence or clause, long enough to occur once). "new": what stands in their place, so that the field still reads as one piece of writing.
@@ -181,7 +196,15 @@ ${c.news ? NEWS_RULES : ''}Update only what this call has made out of date, wron
   Keep any {word:KEY|text} placeholder exactly as it is. Never write a P/E, a price or a market value, nor any growth estimate of our own ("I expect 15% a year"): only what management guided to, named as theirs.
   "quote": the exact words from the transcript or filing it rests on, 8–50 words, one continuous passage. "source": "call", "filing" or "figures" (then leave quote empty).
 
-"capacity": [{"field": ${CAP_FIELDS.map(f => `"${f}"`).join(', ')}, "new": the whole new text of that field, "quote"}]. Only for a field whose facts changed: installed capacity, how full the plants run (name the quarter), what today's capacity can sell at full use, where the spending cycle stands. Keep every fact in the old text that still holds. ${cap ? '' : 'Return an empty list: no record is kept.'}
+${bars.length ? `"bars": [{"n", "caption", "parts": [{"label", "share"}], "note", "quote"}] for the bars numbered above. Move each one to the period of this call whenever the call or the slides give the same split again; an unchanged split still gets its new period. Leave a bar out when the new split is not given in full: never fill a gap from the old bar or by a guess.
+  Same split means the same thing measured in the same way: the same business, whole company or standalone, sales or profit or order book. The period may be ${periodsFor(c.quarter).slice(0, -3).join(' or ')} (for an order book or loans, the date they stand at, such as "${periodsFor(c.quarter)[2 + (c.quarter[1] === '1' ? -1 : 0)]}"). Where a bar shows a full year, prefer the longest period of this year that is given; otherwise prefer the quarter.
+  "caption": the old caption with only the period and the source in brackets changed ("(presentation)", "(company call)"). The period stands outside the brackets.
+  "parts": keep the old labels and their order where the company still reports the same lines, including lines the old bar put together (add them up again). Whole numbers unless the old bar has decimals. They must add up to 100, give or take 2.
+  Slide text is laid out as on the slide, with " | " between things side by side: a label and its figure may stand on lines next to each other. If you cannot tell which figure belongs to which label, or which period a chart shows, leave the bar out.
+  "note": the old note brought up to date, or empty if it no longer holds. "quote": the exact words from the slides or the call with the figures, 8–60 words, one continuous passage.
+  Where a text field above states the same shares, change it as well ("source": "slides" when it rests on a slide), so that the words and the bars agree.
+
+` : ''}"capacity": [{"field": ${CAP_FIELDS.map(f => `"${f}"`).join(', ')}, "new": the whole new text of that field, "quote"}]. Only for a field whose facts changed: installed capacity, how full the plants run (name the quarter), what today's capacity can sell at full use, where the spending cycle stands. Keep every fact in the old text that still holds. ${cap ? '' : 'Return an empty list: no record is kept.'}
 
 "projects": [{"id", "status", "revision", "cost", "adds", "quote"}] for tracked projects this call speaks about, only where something changed. "status": the new status (planned, building, started, ramping, on hold, dropped) or leave out. "revision": only when management moved the date, cost or size from what is recorded above: one sentence with the new and the old ("Commercial production now Q1 FY28, earlier Q3 FY27"). "cost" and "adds": only to fill in one that is "?".
 
@@ -191,7 +214,7 @@ In every "new" text: plain English, short sentences, British spelling, ₹ and c
 }
 
 /** The card, capacity and project changes as one numbered list for the second reader. */
-interface Item { kind: 'card' | 'capacity' | 'project' | 'new' | 'management' | 'watch'; label: string; before: string; after: string; passage: string; stray: number[]; apply: (text: string) => void }
+interface Item { kind: 'card' | 'bar' | 'capacity' | 'project' | 'new' | 'management' | 'watch'; label: string; before: string; after: string; passage: string; stray: number[]; apply: (text: string) => void }
 
 async function secondRead(c: Call, items: Item[], figures: string, projects: Project[]): Promise<{ keep: Map<number, string | null>; why: Map<number, string> }> {
     const p = `You check a colleague's updates to an investor's notes on ${c.company} (India) after ${after(c)}. Today is ${today}. ${YEARS}${c.news ? ' The notes are not a news feed: drop an update that only adds a piece of news, or that is small for a company this size, unless something on the card was wrong or out of date without it. A press report that no filing confirms must be worded as one.' : ''}
@@ -205,7 +228,7 @@ ${projects.map(x => `${x.name}: ${x.what}`).join('\n') || 'None.'}
 For each update, read the passage and decide for yourself whether every fact in "After" is right: the number, its unit, the period, the part of the business it covers, and who said it (management's own claim or guidance is written as one; an analyst's unconfirmed number is not used). Check that nothing still true was lost from "Before", that it reads well in its place, and that a non-specialist would understand it.
 keep: true if right. If a small rewording makes it right, keep: true with "new": the whole corrected After text. keep: false if the passage does not support it, it changes nothing that matters, or it could mislead.
 For a new project: keep only if management has committed to it, it is material to a company this size, and it is not one already tracked under another name.
-${items.some(i => i.kind === 'management') ? 'For an executive record: this is the list of who holds the top posts, not the card, so the rule about news does not apply. Keep it if the passage shows the person, the post and the dates are right and the post is chairman, MD, CEO, CFO, a finance head or a whole-time director.\n' : ''}${items.some(i => i.kind === 'watch') ? 'For an expectation: this is a scorecard, not the card, so the rule about news does not apply. Decide for yourself from the passage alone. Keep it only if the passage settles, or moves the date or target of, that exact expectation: the same plant, product, customer, amount, stage and period. An approval is not a start, a start is not a ramp-up or first sales, an order won is not revenue, and a non-binding MoU settles nothing. Where the line only asks for a plant to start, a first phase that is running does settle it as met, as long as "After" gives its size. Drop it if it is only implied, likely or related, or if a fact in "After" is not in the passage.\n' : ''}For a "**Verdict:**" line: keep only if the change in the case is plain from the passage.
+${items.some(i => i.kind === 'management') ? 'For an executive record: this is the list of who holds the top posts, not the card, so the rule about news does not apply. Keep it if the passage shows the person, the post and the dates are right and the post is chairman, MD, CEO, CFO, a finance head or a whole-time director.\n' : ''}${items.some(i => i.kind === 'watch') ? 'For an expectation: this is a scorecard, not the card, so the rule about news does not apply. Decide for yourself from the passage alone. Keep it only if the passage settles, or moves the date or target of, that exact expectation: the same plant, product, customer, amount, stage and period. An approval is not a start, a start is not a ramp-up or first sales, an order won is not revenue, and a non-binding MoU settles nothing. Where the line only asks for a plant to start, a first phase that is running does settle it as met, as long as "After" gives its size. Drop it if it is only implied, likely or related, or if a fact in "After" is not in the passage.\n' : ''}${items.some(i => i.kind === 'bar') ? 'For a bar: check each label against its figure on its own, the period, and that it is the same split as before (same business, same basis). In slide text " | " stands between things side by side, and a label may be on the line above or below its figure. An unchanged split with a new period is worth keeping. A remainder ("Others") may be worked out. Drop it if any pairing or the period is in doubt.\n' : ''}For a "**Verdict:**" line: keep only if the change in the case is plain from the passage.
 ${items.map((it, i) => `\n${i + 1}. ${it.label}\n   Before: ${it.before || '(empty)'}\n   After: ${it.after}\n   ${it.stray.length ? `CAREFUL: ${it.stray.join(', ')} not found in the passage or the call; drop or correct unless plainly worked out from it.\n   ` : ''}Passage: ${it.passage}`).join('\n')}
 
 JSON only: {"checks": [{"n", "keep", "new": only if reworded, "why": at most 15 words}]}`;
@@ -347,7 +370,7 @@ async function main() {
     const filingsAll = read<{ filings: { company: string; date: string; headline: string; summary: string }[] }>('lib/filings/filings.json').filings;
     const companies = await prisma.company.findMany({
         where: { isVisible: true },
-        select: { id: true, name: true, sector: true, financials: { select: { revenue: true, ebitda: true, pat: true, quarter: { select: { name: true } } } } },
+        select: { id: true, name: true, sector: true, isin: true, ticker: true, aliases: true, financials: { select: { revenue: true, ebitda: true, pat: true, quarter: { select: { name: true } } } } },
     });
     const byId = new Map(companies.map(c => [c.id, c]));
 
@@ -388,7 +411,7 @@ async function main() {
     // Everything below is written company by company, one at a time, so a run cut short keeps what it did.
     let ok = 0, failed = 0, stop = false, third = 0;
     const until = Date.now() + Number(arg('minutes') || 600) * 60000;
-    const tally = { card: 0, capacity: 0, project: 0, new: 0, management: 0, watch: 0, dropped: 0 };
+    const tally = { card: 0, bars: 0, capacity: 0, project: 0, new: 0, management: 0, watch: 0, dropped: 0 };
 
     const work = async (c: Call) => {
         const text = await textOf(c);
@@ -408,15 +431,20 @@ async function main() {
         const filings = mine(filingsAll).filter(f => f.date >= from).slice(0, 25).map(f => `${f.date}: ${f.headline}. ${f.summary}`).join('\n');
         const everything = `${text}\n${figures}\n${filings}\n${c.quarter} ${today}`;
 
+        // The bars, and the slides that give their new figures: only from the first quarter the owner asked for.
+        const bars = !c.news && (dueRank(c.quarter) >= dueRank(BARS_FROM) || process.argv.includes('--bars')) ? src.bars : [];
+        const co = byId.get(c.companyId)!;
+        const slides = bars.length && c.callDate ? (await findCallSlides(await screenerCompanyPage(co.isin, co.ticker, co.name, co.aliases), new Date(c.callDate), true))?.text || '' : '';
+
         const staff = c.news ? managementOf(c.company) : undefined;
         if (c.news) c.management = staff ? `${staff.people.map(m => `${m.name}, ${m.role}, since ${m.since || '?'}`).join('\n')}${staff.changes ? `\nChanges noted: ${staff.changes}` : ''}` : undefined;
         const open = c.news ? openStones(c.company) : [];
-        const a = await ask<Answer>(watching ? watchPrompt(c, text, open) : prompt(c, text, src.texts, cap, projects, stones, figures, filings, open));
+        const a = await ask<Answer>(watching ? watchPrompt(c, text, open) : prompt(c, text, src.texts, cap, projects, stones, figures, filings, open, bars, slides));
         if (watching) { delete a.card; delete a.capacity; delete a.projects; delete a.newProjects; delete a.management; }
 
         const log: string[] = [], items: Item[] = [];
         const drop = (what: string, why: string) => { tally.dropped++; log.push(`   dropped ${what}: ${why}`); };
-        const passage = (quote: string | undefined, source?: string) => source === 'figures' ? 'Rests on the filed figures above.' : passageOf(text, quote) || passageOf(filings, quote, 400, 900);
+        const passage = (quote: string | undefined, source?: string) => source === 'figures' ? 'Rests on the filed figures above.' : passageOf(text, quote) || passageOf(filings, quote, 400, 900) || passageOf(slides, quote);
         const texts = new Map(src.texts.map(t => [t.path, t.text]));
         const holders = (s: string) => (s.match(/\{\w+:[^}]*\}/g) || []).sort().join();
         let capNew: Capacity | undefined, projChanged = false;
@@ -429,7 +457,7 @@ async function main() {
             if (!ps) { drop(what, 'quote not found'); continue; }
             if (holders(e.old) !== holders(e.new)) { drop(what, 'live figure lost'); continue; }
             items.push({
-                kind: 'card', label: `Card, ${e.path}`, before: e.old, after: e.new, passage: `<<<${ps}>>>`, stray: strayNumbers(e.new, `${now}\n${everything}`, `${e.quote}\n${figures}\n${e.old}`),
+                kind: 'card', label: `Card, ${e.path}`, before: e.old, after: e.new, passage: `<<<${ps}>>>`, stray: strayNumbers(e.new, `${now}\n${everything}\n${slides}`, `${e.quote}\n${figures}\n${e.old}`),
                 apply: t => {
                     const cur = texts.get(e.path)!;
                     if (cur.split(e.old).length !== 2 || holders(e.old) !== holders(t)) return drop(what, 'overlaps another edit');
@@ -439,6 +467,22 @@ async function main() {
                     if (next.length > cur.length + 320) return drop(what, 'too long');
                     texts.set(e.path, next); tally.card++; log.push(`   ${e.path}\n      - ${e.old}\n      + ${t}`);
                 },
+            });
+        }
+        const barsNew = new Map<number, CardBar>();
+        for (const e of a.bars || []) {
+            const i = Number(e.n) - 1, old = bars[i];
+            if (!old || barsNew.has(i)) continue;
+            const now: CardBar = { caption: (e.caption || '').trim(), parts: (e.parts || []).map(p => ({ label: String(p.label || '').trim(), share: Number(p.share) })), ...(e.note?.trim() ? { note: e.note.trim() } : {}) };
+            const ps = passageOf(slides, e.quote) || passageOf(text, e.quote), what = `bar "${now.caption}"`;
+            if (!ps) { drop(what, 'quote not found'); continue; }
+            const fault = barFault(old, now, c.quarter, ps);
+            if (fault) { drop(what, fault); continue; }
+            const shift = Math.round(pointsMoved(old, now));
+            items.push({
+                kind: 'bar', label: `Bar (keep or drop only; do not reword)${shift >= 8 ? `. CAREFUL: ${shift} points moved between parts; be sure no two figures are swapped` : ''}`, before: barLine(old), after: barLine(now),
+                passage: `<<<${ps}>>>`, stray: strayNumbers(now.note || '', `${text}\n${slides}`, ps),
+                apply: () => { barsNew.set(i, now); tally.bars++; log.push(`   bar\n      - ${barLine(old)}\n      + ${barLine(now)}`); },
             });
         }
         if (cap) for (const e of a.capacity || []) {
@@ -546,9 +590,9 @@ async function main() {
                     drop(`${it.label} "${it.after.slice(0, 90)}"`, `the second reading did not agree${why.get(i) ? ` (${why.get(i)})` : ''}`);
                     return;
                 }
-                const final = v && it.kind !== 'new' && it.kind !== 'management' && it.kind !== 'watch' ? v : it.after;
+                const final = v && it.kind !== 'bar' && it.kind !== 'new' && it.kind !== 'management' && it.kind !== 'watch' ? v : it.after;
                 // The figures are tested again on the final wording, reworded or not.
-                const stray = strayNumbers(final, `${it.before}\n${everything}`, `${it.passage}\n${figures}\n${it.before}`);
+                const stray = it.kind === 'bar' ? it.stray : strayNumbers(final, `${it.before}\n${everything}\n${slides}`, `${it.passage}\n${figures}\n${it.before}`);
                 if (stray.length) return drop(`${it.label} "${final.slice(0, 90)}"`, `figures not in the call: ${stray.join(', ')}`);
                 it.apply(final);
             });
@@ -556,7 +600,7 @@ async function main() {
 
         // Written in one go, on fresh copies: other companies may have been saved meanwhile. No awaits from here on.
         const changed = new Map([...texts].filter(([p, t]) => src.texts.find(x => x.path === p)!.text !== t));
-        if (changed.size) writeCard(c.company, changed);
+        if (changed.size || barsNew.size) writeCard(c.company, changed, barsNew);
         if (capNew) { const s = read<{ updated: string; capacity: Capacity[] }>(F.capacity); s.capacity = s.capacity.map(x => key(x.company) === key(c.company) ? capNew! : x); s.updated = today; write(F.capacity, s); }
         if (projChanged || newOnes.length) {
             const s = read<{ updated: string; projects: Project[] }>(F.projects);
@@ -604,7 +648,7 @@ async function main() {
     }
     if (closed) write(F.attention, list);
 
-    console.log(`\n${ok} ${news ? 'companies' : 'calls'} worked in, ${failed} failed, ${todo.length - ok - failed} left for the next night or skipped. Edits: ${tally.card} card, ${tally.capacity} capacity, ${tally.project} project, ${tally.new} new projects, ${tally.management} executive, ${tally.watch} expectations; ${tally.dropped} dropped. Third readings: ${third}. Sonnet answers: ${answers}.`);
+    console.log(`\n${ok} ${news ? 'companies' : 'calls'} worked in, ${failed} failed, ${todo.length - ok - failed} left for the next night or skipped. Edits: ${tally.card} card, ${tally.bars} bars, ${tally.capacity} capacity, ${tally.project} project, ${tally.new} new projects, ${tally.management} executive, ${tally.watch} expectations; ${tally.dropped} dropped. Third readings: ${third}. Sonnet answers: ${answers}.`);
     await prisma.$disconnect();
 }
 

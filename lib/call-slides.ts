@@ -31,11 +31,36 @@ export function screenerDecks(html: string): { month: Date; url: string }[] {
     return out;
 }
 
+interface PdfPage { pageNumber: number; getTextContent(): Promise<{ items: { str: string; width: number; transform: number[] }[] }> }
+/** A page's text as it stands on the slide, line by line, so that a chart's label stays beside its figure. */
+async function pageAsLaidOut(page: PdfPage): Promise<string> {
+    const items = (await page.getTextContent()).items.filter(i => i.str.trim())
+        .map(i => ({ x: i.transform[4], y: i.transform[5], end: i.transform[4] + i.width, s: i.str.trim() })).sort((a, b) => b.y - a.y);
+    const lines: (typeof items)[] = [];
+    for (const i of items) { const l = lines[lines.length - 1]; if (l && l[0].y - i.y <= 4) l.push(i); else lines.push([i]); }
+    const text = lines.map(l => l.sort((a, b) => a.x - b.x).map((i, k) => (k ? (i.x - l[k - 1].end > 12 ? ' | ' : ' ') : '') + i.s).join('')).join('\n')
+        // Letter-spaced headings: "B O D Y   P A R T S" and "3 4 . 0 %".
+        .replace(/(?<!\S)\S(?: \S){2,}(?!\S)/g, t => (/[A-Za-z%]/.test(t) && !t.includes('|') ? t.replace(/ /g, '') : t));
+    return `\f=== SLIDE ${page.pageNumber}\n${text}`;
+}
+
+/** The slides that show how sales or orders split (percentages beside such words), in order, up to the usual length. */
+export function splitSlides(laidOut: string): string {
+    const pages = laidOut.split('\f').filter(p => p.trim()).map((text, at) => ({
+        text: text.trim(), at,
+        score: Math.min((text.match(/\d\s?%/g) || []).length, 12) * (/\b(mix|split|break-?\s?(up|down)|contribution|share of|segment|geograph|by (product|region|customer|business|vertical|industry)|revenue|sales|order book)/i.test(text) ? 1 : 0)
+            + (/\b(revenue|sales|order book|product|segment|customer|business|geograph\w*)\W+(\w+\W+){0,3}(mix|split|break-?\s?(up|down)|contribution)/i.test(text) ? 15 : 0),
+    })).filter(p => p.score > 1).sort((a, b) => b.score - a.score);
+    let left = MAX_CHARS;
+    return pages.filter(p => (left -= Math.min(p.text.length, 4000)) >= 0).sort((a, b) => a.at - b.at).map(p => p.text.slice(0, 4000)).join('\n\n');
+}
+
 /**
  * The deck listed in the call's month (or the month before or after, nearest first)
- * on the company's Screener page. Returns its link and text, or null.
+ * on the company's Screener page. Returns its link and text, or null. `laidOut` gives the
+ * slides that show splits, with labels and figures kept side by side (for the cards' bars).
  */
-export async function findCallSlides(screenerHtml: string | null, callDate: Date): Promise<{ url: string; text: string } | null> {
+export async function findCallSlides(screenerHtml: string | null, callDate: Date, laidOut = false): Promise<{ url: string; text: string } | null> {
     try {
         if (!screenerHtml) return null;
         const callMonth = Date.UTC(callDate.getUTCFullYear(), callDate.getUTCMonth(), 1);
@@ -44,11 +69,13 @@ export async function findCallSlides(screenerHtml: string | null, callDate: Date
             .filter(d => Math.abs(monthsOff(d.month)) <= 1)
             .sort((a, b) => Math.abs(monthsOff(a.month)) - Math.abs(monthsOff(b.month)));
         for (const d of decks.slice(0, 2)) {
-            const res = await fetch(d.url, { headers: { 'User-Agent': 'Mozilla/5.0' } });
+            const res = await fetch(d.url, { headers: { 'User-Agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(60000) });
             if (!res.ok || !/pdf/i.test(res.headers.get('content-type') || 'pdf')) continue;
-            const data = await pdf(Buffer.from(await res.arrayBuffer()));
+            const file = Buffer.from(await res.arrayBuffer());
+            const data = await pdf(file);
             const text = (data.text || '').replace(/\u0000/g, '').replace(/[ \t]+/g, ' ').replace(/\n{3,}/g, '\n\n').trim();
             if (text.length < 1500) continue; // a cover letter or a scanned deck with no text
+            if (laidOut) return { url: d.url, text: splitSlides((await pdf(file, { pagerender: pageAsLaidOut })).text || '') };
             return { url: d.url, text: text.slice(0, MAX_CHARS) };
         }
         return null;

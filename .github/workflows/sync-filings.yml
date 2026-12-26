@@ -333,7 +333,7 @@ jobs:
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
 
       # The company's business card, capacity record and projects, brought up to date from each new results
-      # call, then the capacity pictures those changes made out of date (24 Dec 2026; the weekly review did
+      # call (its bars too, with the results slides, from the Q3 FY27 calls on), then the capacity pictures those changes made out of date (24 Dec 2026; the weekly review did
       # this before and fell hundreds of calls behind in results season). Sonnet reads and checks (Opus until 25 Dec 2026), with no Gemini
       # backup: calls left when the plan's limit is reached are read the next night. Runs after the
       # expectations, whose moved plant dates the pictures show, and after everything that cannot wait, as it uses most of the plan. Never fails the job.
