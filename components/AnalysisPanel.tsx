@@ -26,6 +26,12 @@ const briefTable: Components = {
     ),
 };
 
+/** The delta report, or undefined when only a short "not applicable" line was stored (those run to under 300 characters, real reports to thousands). */
+const realDelta = (a?: AnalysisResult) => {
+    const text = a?.delta_analysis?.trim();
+    return text && text.length >= 300 ? text : undefined;
+};
+
 export function AnalysisPanel({
     analysis,
     quarterName,
@@ -241,7 +247,10 @@ export function AnalysisPanel({
         if (viewMode === "DELTA") {
             // Only the latest quarter keeps a delta report, so show that one whichever quarter was
             // last looked at (the pointer often crosses the older quarter tabs on its way here).
-            const delta = activeData?.delta_analysis || safeHistory.find(h => h.analysis?.delta_analysis)?.analysis?.delta_analysis;
+            // AGMs, special calls and first calls store a one-line "N/A - no previous transcript" instead of
+            // a report; without skipping those, crossing the AGM tab beside DELTA hid the real report.
+            const delta = realDelta(activeData)
+                || realDelta(safeHistory.find(h => /^[QH][1-4] FY\d{2}$/.test(h.quarter) && realDelta(h.analysis))?.analysis);
             return (
                 <div className="text-xs text-gray-700 leading-relaxed">
                     {delta ? (
