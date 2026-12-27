@@ -50,6 +50,7 @@ export function AnalysisPanel({
     newsUnseen = false,
     onNewsOpen,
     openNews = 0,
+    detailLoaded = true,
     tabsEnd
 }: {
     analysis?: AnalysisResult,
@@ -75,6 +76,8 @@ export function AnalysisPanel({
     onNewsOpen?: () => void,
     /** Goes up by one each time the row's "news" marker is clicked: show the NEWS tab. */
     openNews?: number,
+    /** False while only the dashboard's light copy is here: no analysis text yet, whether or not one exists. */
+    detailLoaded?: boolean,
     /** Shown at the right-hand end of the tab line (the owner's tags). */
     tabsEnd?: React.ReactNode
 }) {
@@ -301,7 +304,9 @@ export function AnalysisPanel({
             const hasCall = !!(item && 'pdfUrl' in item && item.pdfUrl);
             return (
                 <div className="flex items-center justify-center py-8 px-6 text-center text-gray-400 italic text-xs">
-                    {hasCall
+                    {!detailLoaded
+                        ? "Loading this company's details. If this stays, refresh the page."
+                        : hasCall
                         ? "The call transcript is in. Its analysis is being written and usually appears by 7am the next morning."
                         : "No call analysis for this quarter."}
                 </div>

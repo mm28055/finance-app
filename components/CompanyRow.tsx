@@ -840,6 +840,7 @@ export const CompanyRow = ({ company, colorTheme = { bg: 'bg-[#D4E5F7]', text: '
                                             newsUnseen={newsUnseen}
                                             onNewsOpen={markNewsSeen}
                                             openNews={openNews}
+                                            detailLoaded={Boolean(detail)}
                                             shift={effective.shift ? <BusinessShiftCard shift={effective.shift} /> : undefined}
                                         />
                                     </div>
