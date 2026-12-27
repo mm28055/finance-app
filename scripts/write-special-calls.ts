@@ -68,7 +68,8 @@ async function main() {
     const only = arg('only')?.toLowerCase();
     if (redo && !only) throw new Error('--redo needs --only="Company"');
     const todo = (await prisma.transcript.findMany({
-        where: { quarter: { q: GENERAL_Q }, ...(redo ? {} : { hasAnalysis: false }) },
+        // A row with neither text nor a file has nothing to write from (Somany's 29 Sep 2026 call: Tijori's page for it was empty).
+        where: { quarter: { q: GENERAL_Q }, OR: [{ rawText: { gt: '' } }, { fileUrl: { not: null } }], ...(redo ? {} : { hasAnalysis: false }) },
         select: { id: true, companyId: true, quarter: { select: { name: true } }, company: { select: { name: true } } },
         orderBy: { createdAt: 'desc' },
     })).filter(t => !only || t.company.name.toLowerCase().includes(only));

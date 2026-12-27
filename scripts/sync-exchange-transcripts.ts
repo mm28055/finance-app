@@ -82,6 +82,8 @@ interface Doc {
     co: Company;
     source: 'NSE' | 'SCREENER';
     url: string;
+    /** The same file beside the call's recording, tried when `url` does not open. */
+    alt?: string;
     filedOn: Date;          // upper bound for the call date
     subject: string;
     windowCheck: boolean;   // Screener entries are dated by month only: re-check the call date
@@ -136,18 +138,21 @@ function sameText(a: string, b: string): boolean {
     return n > 0 && hits / n >= 0.5;
 }
 
-async function fetchPdf(url: string): Promise<Buffer | null> {
+/** `why` collects what the site answered, for the log (a refusal and a dead link need different fixes). */
+async function fetchPdf(url: string, why?: string[]): Promise<Buffer | null> {
     try {
         const res = await fetch(url, { headers: { 'User-Agent': NSE_UA }, redirect: 'follow' });
         if (!res.ok) {
             // BSE keeps a new filing under AttachLive for its first days and moves it to
             // AttachHis later; Screener links go to AttachHis, which is a 404 until then
             // (20 Nov 2026: AXISCADES and Astra Microwave transcripts filed that week).
-            if (/\/AttachHis\//.test(url)) return fetchPdf(url.replace('/AttachHis/', '/AttachLive/'));
+            if (/\/AttachHis\//.test(url)) return fetchPdf(url.replace('/AttachHis/', '/AttachLive/'), why);
+            why?.push(String(res.status));
             return null;
         }
         return Buffer.from(await res.arrayBuffer());
-    } catch {
+    } catch (e: any) {
+        why?.push(e?.cause?.code || e?.message || 'no answer');
         return null;
     }
 }
@@ -319,8 +324,13 @@ async function pagePdfs(page: string, quarter: string, filedOn: Date): Promise<s
 
 /** Downloads and reads a document; follows a cover letter's link to the transcript PDF. */
 async function readDoc(d: Doc, keepBuffer: boolean) {
-    const buf = await fetchPdf(d.url);
-    if (!buf) { d.error = 'download failed'; return; }
+    const why: string[] = [];
+    let buf = await fetchPdf(d.url, why);
+    if (!buf && d.alt) {
+        buf = await fetchPdf(d.alt, why);
+        if (buf) d.url = d.alt; // the site's PDF icon must open the copy that works
+    }
+    if (!buf) { d.error = `download failed: ${why.join(', ')}`; return; }
     let text = '';
     try { text = String((await pdfParse(buf)).text || '').replace(/\u0000/g, ''); } catch { d.error = 'unreadable PDF'; return; }
     let body = buf;
@@ -394,11 +404,11 @@ async function screenerFetch(url: string, init?: RequestInit): Promise<Response>
 const MON = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
 
 /** Transcript links in a Screener company page's Concalls list, with the month they are filed under. */
-function screenerConcalls(html: string): { month: Date; url: string }[] {
+function screenerConcalls(html: string): { month: Date; url: string; alt?: string }[] {
     const at = html.indexOf('documents concalls');
     if (at === -1) return [];
     const section = html.slice(at, at + 200000);
-    const out: { month: Date; url: string }[] = [];
+    const out: { month: Date; url: string; alt?: string }[] = [];
     for (const li of section.match(/<li[\s\S]*?<\/li>/g) || []) {
         const label = li.match(/>\s*([A-Z][a-z]{2})\s+(\d{4})\s*</);
         const link = li.match(/<a[^>]+href="([^"]+)"[^>]*>\s*Transcript\s*<\/a>/i);
@@ -409,7 +419,11 @@ function screenerConcalls(html: string): { month: Date; url: string }[] {
         // BSE's viewer redirects to the archived file; store the file itself.
         const bse = url.match(/AnnPdfOpen\.aspx\?Pname=([^&]+\.pdf)/i);
         if (bse) url = `https://www.bseindia.com/xml-data/corpfiling/AttachHis/${bse[1]}`;
-        out.push({ month: new Date(Date.UTC(+label[2], mon, 1)), url });
+        // Nelcast's own links to its transcripts are dead, but the files sit in the folder its recordings
+        // open from (27 Dec 2026): the same file name there is the second try.
+        const rec = li.match(/href="([^"]+\/)[^"\/]+\.mp3[^"]*"/i);
+        const alt = !bse && rec ? rec[1].replace(/&amp;/g, '&') + url.split('/').pop() : undefined;
+        out.push({ month: new Date(Date.UTC(+label[2], mon, 1)), url, alt });
     }
     return out;
 }
@@ -438,7 +452,7 @@ async function screenerDocs(targets: ScreenerTarget[], note: (co: Company, actio
                 for (const c of hits) {
                     const monthEnd = Date.UTC(c.month.getUTCFullYear(), c.month.getUTCMonth() + 1, 0, 23, 59);
                     const filedOn = new Date(Math.min(monthEnd, r.to.getTime(), Date.now()));
-                    docs.push({ co, source: 'SCREENER', url: c.url, filedOn, subject: 'Screener concall transcript', windowCheck: r.windowCheck, windowFrom: r.from });
+                    docs.push({ co, source: 'SCREENER', url: c.url, alt: c.alt, filedOn, subject: 'Screener concall transcript', windowCheck: r.windowCheck, windowFrom: r.from });
                 }
             }
         } catch (e: any) {

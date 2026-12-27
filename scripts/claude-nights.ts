@@ -32,12 +32,13 @@ const NAMES: Record<string, string> = {
 };
 
 const log = process.env.CLAUDE_LOG;
-const lines: ({ job: string; by: 'claude' | 'gemini' | 'failed' | 'held' | 'paused'; why?: string; resets?: string } & Use)[] = [];
+const lines: ({ job: string; by: 'claude' | 'gemini' | 'failed' | 'held' | 'paused'; why?: string; resets?: string; reads?: Use[] } & Use)[] = [];
 for (const line of log && fs.existsSync(log) ? fs.readFileSync(log, 'utf8').split('\n').filter(Boolean) : []) try { lines.push(JSON.parse(line)); } catch { /* a cut-off line */ }
 
 /** Points of a limit used over the run. Answers come in out of order and the limit may reset midway, so each window counts by its fullest. */
 function used(key: 'five' | 'week'): Used | undefined {
-    const seen = lines.flatMap(l => l[key] ? [l[key]] : []);
+    // The Sunday review is one long answer with many readings (`reads`); every other line has one.
+    const seen = lines.flatMap(l => l.reads || [l]).flatMap(l => l[key] ? [l[key]] : []);
     if (!seen.length) return undefined;
     // Two readings of one window can differ by a few seconds in their reset time.
     const full = new Map<number, number>();
