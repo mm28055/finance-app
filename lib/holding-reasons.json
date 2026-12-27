@@ -1,6 +1,32 @@
 {
+  "Aarti Pharmalabs": {
+    "Sep 2026": "A sale: the promoter group sold about 3% in September 2026, most of it for ₹209cr."
+  },
+  "Aditya Infotech": {
+    "Mar 2026": "The promoters sold 2% in February 2026 to meet the 25% public holding rule.",
+    "Sep 2026": "The rest is new shares worth ₹1,500cr issued to institutions in September 2026."
+  },
+  "Aegis Logistics": {
+    "Nov 2026": "Not a sale: new shares worth ₹3,500cr were issued to institutions on 16 Nov 2026, so the promoters' share got smaller."
+  },
+  "Aimtron": {
+    "Sep 2026": "Not a sale: warrants were turned into new shares in steps through the year, so the promoters' share got smaller.",
+    "Nov 2026": "Not a sale: new shares worth ₹205cr were issued to investment funds in November 2026, so the promoters' share got smaller."
+  },
+  "Akzo Nobel": {
+    "Dec 2025": "A sale: the earlier owner sold about 9% in December 2025, as JSW Paints took over the company."
+  },
+  "Anondita Medicare": {
+    "Sep 2026": "Not a sale: the promoters did not buy their part of the September 2026 rights issue, so their share got smaller."
+  },
+  "Artemis Medicare": {
+    "Dec 2025": "Not a sale: the World Bank's investment arm (IFC) turned its debentures into new shares on 15 Nov 2025, so the promoters' share got smaller."
+  },
   "Aurum Proptech": {
     "Sep 2026": "Not a sale: new shares were issued to REA India on 29 Sep 2026 to pay for Housing.com, so the promoters' share got smaller."
+  },
+  "Avalon Tech": {
+    "Sep 2026": "A sale: co-promoter Bhaskar Srinivasan and his family trusts sold 6% on 30 Sep 2026."
   },
   "AXISCADES Technologies": {
     "Sep 2026": "A sale: Jupiter Capital sold 10.9% for ₹843cr on 28–29 Sep 2026."
@@ -14,6 +40,15 @@
   "Blue Jet Healthcare": {
     "Jul 2026": "Not a sale: new shares worth ₹800cr were issued to institutions in July 2026, so the promoters' share got smaller."
   },
+  "Borosil Renewables": {
+    "Aug 2026": "Not a sale: outside investors turned their warrants into new shares through the year, so the promoters' share got smaller."
+  },
+  "Capillary Technologies": {
+    "Sep 2026": "A sale: the promoter sold 4.1% in August 2026."
+  },
+  "Cemindia Projects": {
+    "Oct 2026": "Not a sale: new shares worth ₹1,400cr were issued to institutions in October 2026, so the promoters' share got smaller."
+  },
   "Craftsman Automation": {
     "Jun 2026": "Mostly new shares: a ₹2,000cr share issue in June 2026. The founder also sold 2% on 23 Jun."
   },
@@ -23,8 +58,15 @@
   "EPL": {
     "Sep 2026": "A sale: Blackstone sold its remaining 26.4% in September 2026."
   },
+  "Fredun Pharma": {
+    "Dec 2025": "Not a sale: new shares worth ₹80.5cr were issued to investors on 29 Dec 2025, so the promoters' share got smaller."
+  },
   "Gland Pharma": {
     "Sep 2026": "A sale: Fosun Pharma sold about 6% in September 2026. It still controls the company."
+  },
+  "GNG Electronics": {
+    "Jun 2026": "A sale: promoter Vidhi Khandelwal sold 3.9% for ₹175cr.",
+    "Sep 2026": "A sale: promoter Vidhi Khandelwal sold 3% for ₹231cr in September 2026."
   },
   "Hemant Surgical Inds": {
     "May 2026": "Not a sale: warrants were turned into new shares on 15 May 2026, so the promoters' share got smaller."
@@ -35,8 +77,17 @@
   "ICE Make Refrig.": {
     "Sep 2026": "Not a sale: new shares worth ₹190cr were issued to investors on 10 Sep 2026, so the promoters' share got smaller."
   },
+  "Interarch Building": {
+    "Dec 2026": "Not a sale: new shares worth ₹175cr were issued to institutions on 5 Dec 2026, so the promoters' share got smaller."
+  },
+  "Krishna Defence & Allied Industries": {
+    "Sep 2026": "A sale: the promoter family sold about 4.7% for ₹84cr around 30 Jun 2026."
+  },
   "KRN Heat Exchan": {
     "Jun 2026": "Mostly new shares: ₹350cr issued to institutions on 1 Jun 2026. The promoters also sold about 1.5% on 9 Jun."
+  },
+  "Madhya Bharat Agro Products": {
+    "Sep 2026": "Not a sale: new shares worth about ₹300cr were issued to investors in the September 2026 quarter, so the promoters' share got smaller."
   },
   "Manaksia Coated Metals": {
     "Nov 2026": "Not a sale: new shares worth about ₹150cr were issued to institutions on 5 Nov 2026, so the promoters' share got smaller."
@@ -44,20 +95,48 @@
   "Manba Finance": {
     "Nov 2026": "Not a sale: new shares were issued to outside investors on 6 Nov 2026, so the promoters' share got smaller."
   },
+  "Natco Pharma": {
+    "Oct 2026": "Not a sale: the promoters bought only part of their share of the October 2026 rights issue, so their share got smaller."
+  },
+  "Neogen Chemicals": {
+    "Sep 2026": "Not a sale: new shares worth ₹600cr were issued to institutions in September 2026, so the promoters' share got smaller."
+  },
   "Nephrocare Health": {
     "Sep 2026": "A sale: private-equity promoters sold about 5.5% in late September 2026, after the IPO lock-in ended."
+  },
+  "Netweb Technologies": {
+    "Mar 2026": "The four promoter directors sold about 4% in early 2026.",
+    "Sep 2026": "The rest is new shares worth ₹1,200cr issued to institutions in August 2026."
   },
   "NRB Bearing": {
     "Jun 2026": "A sale: a promoter trust sold about 6% in May and June 2026 to clear a pledge."
   },
+  "OBSC Perfection": {
+    "Mar 2026": "Not a sale: new shares worth ₹43cr were issued to investors on 6 Feb 2026, so the promoters' share got smaller.",
+    "Sep 2026": "Not a sale: new shares worth ₹86.5cr were issued to investors on 11 Sep 2026, so the promoters' share got smaller."
+  },
+  "OnEMI Technology": {
+    "Oct 2026": "Not a sale: new shares worth ₹832cr were issued to investors in October 2026, so the promoters' share got smaller."
+  },
   "Patil Automation": {
     "Oct 2026": "Not a sale: new shares were issued to outside investors on 23 Oct 2026, so the promoters' share got smaller."
   },
+  "Privi Speciality Che": {
+    "Dec 2025": "A sale: promoter company Vivira sold 9.3% for about ₹1,030cr at the end of December 2025."
+  },
   "Ratnaveer Precision": {
+    "Dec 2025": "Not a sale: new shares worth ₹185cr were also issued to institutions on 4 Dec 2025.",
     "Sep 2026": "Not a sale: the promoters did not buy their part of the September 2026 rights issue, so their share got smaller."
+  },
+  "Rossell Techsys": {
+    "Sep 2026": "A sale: the promoters sold 4.9% to Kotak Mutual Fund on 31 Jul 2026.",
+    "Nov 2026": "Not a sale: new shares worth ₹300cr were issued to SBI funds in November 2026, so the promoters' share got smaller."
   },
   "Rubicon Research": {
     "Sep 2026": "A sale: General Atlantic sold 8.4% for about ₹2,300cr on 26 Aug 2026."
+  },
+  "Sagility": {
+    "Dec 2025": "A sale: the promoter sold 16.4% in November 2025. It sold another 12% on 30 Oct 2026, which is not in these figures yet."
   },
   "Sequent Scientific": {
     "Sep 2026": "A sale: Carlyle sold about 10.9% for ₹1,259cr on 26 Aug 2026."
@@ -68,22 +147,51 @@
   "Skipper": {
     "Jul 2026": "Not a sale: new shares worth ₹433.5cr were issued to investors on 31 Jul 2026, so the promoters' share got smaller."
   },
+  "South West Pinnacle": {
+    "Jun 2026": "A sale: the promoters sold about 4% in the market in June 2026.",
+    "Sep 2026": "A sale: the promoters sold about 4% in the market in August and September 2026."
+  },
+  "Stallion India Fluor": {
+    "Mar 2026": "Mostly new shares: the promoters bought only a small part of the February 2026 rights issue. They also sold about 3% in October and November 2025."
+  },
+  "Tega Industries": {
+    "Dec 2025": "Not a sale: new shares worth ₹1,713cr were issued in late 2025 to help buy Molycop, and the promoters bought only a small part."
+  },
   "Tenneco Clean Air": {
     "Sep 2026": "A sale: two Tenneco group companies sold about 15% for ₹2,078.5cr in September 2026."
   },
   "Thyrocare Technologies": {
-    "Sep 2026": "A sale: the promoter, Docon, sold 9.9% for about ₹986cr on 13 Aug 2026."
+    "Sep 2026": "A sale: the promoter, Docon, sold 9.9% for about ₹986cr on 13 Aug 2026.",
+    "Dec 2025": "A sale: Docon also sold 10% for ₹668cr in October 2025."
+  },
+  "TIL": {
+    "Jun 2026": "Not a sale: the promoter bought only a small part of the April 2026 rights issue, so its share got smaller."
   },
   "United Heat Transfer": {
     "Oct 2026": "Not a sale: new shares were issued to 17 outside investors on 12 Oct 2026, so the promoters' share got smaller."
   },
+  "Vasa Denticity": {
+    "Dec 2025": "Mainly not a sale: two former members of the promoter group were moved to public shareholders in October 2025."
+  },
+  "Venus Pipes & Tubes": {
+    "Oct 2026": "Not a sale: new shares worth ₹372cr were issued to investors in October 2026, so the promoters' share got smaller."
+  },
   "Viceroy Hotels": {
     "Sep 2026": "Not a sale: new shares were offered only to public shareholders in September 2026, to meet the 25% public holding rule."
+  },
+  "Virtuoso Optoelectro": {
+    "Oct 2026": "Not a sale: new shares were issued to Malabar India Fund up to July 2026 and to other investors in October 2026, so the promoters' share got smaller."
+  },
+  "Whirlpool India": {
+    "Dec 2025": "A sale: the US parent sold about 11% in November 2025. It is now looking to sell the rest too."
   },
   "Xtranet Technologies": {
     "Sep 2026": "From the July 2026 IPO: the earlier figure is from before listing."
   },
   "Yatharth Hospital": {
     "Dec 2026": "Not a sale: new shares were issued to Advent on 11 Dec 2026, so the promoters' share got smaller."
+  },
+  "Zota Health Care": {
+    "Dec 2025": "Mostly new shares: ₹350cr issued to institutions in December 2025."
   }
 }
