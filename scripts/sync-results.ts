@@ -171,8 +171,6 @@ async function expectations(company: string, companyId: string, quarter: string)
     }
     const biz = businessFor(company);
     if (biz) {
-        const verdict = (biz.profile.inShort || []).find(s => /Verdict:/i.test(s));
-        if (verdict) lines.push(`Sector note's verdict: ${verdict}`);
         if (biz.verdict) lines.push(`Note's view: ${biz.verdict.view}\nWhat would break or make the case: ${biz.verdict.watch}`);
         if (biz.profile.watch?.length) lines.push(`Note's watch list: ${biz.profile.watch.join(' | ')}`);
         const g = biz.valuation?.myGrowth?.[biz.profile.company];

@@ -15,8 +15,7 @@
  *
  * Claude only, no Gemini: when the plan's limit is reached the run stops, and the calls left are read the next night.
  * It also stops once 95% of the weekly limit is used (CLAUDE_WEEK_CAP) and goes on after the weekly reset.
- * A verdict line the two readings disagree on, and only that, gets a third reading; unless it plainly backs a change,
- * the old line stays. Nothing is passed to the weekly review. Calls done: lib/sector-overviews/cards-refreshed.json.
+ * The cards' old verdict lines are hidden and no longer kept up (27 Dec 2026). Nothing is passed to the weekly review. Calls done: lib/sector-overviews/cards-refreshed.json.
  *
  * --news (24 Dec 2026, the reviews did this before) does the same from the day's filings, news, AGMs and special calls. One
  * question first picks the few that make something on a card wrong or out of date; only those companies are read. Also
@@ -37,6 +36,7 @@ import path from 'path';
 import { prisma } from '../lib/prisma';
 import { SONNET, askClaude, claudeAvailable, weekPause } from '../lib/claude-cli';
 import { businessFor } from '../lib/sector-overviews';
+import { withoutVerdict } from '../lib/sector-overviews/verdict-line';
 import { cardSource, writeCard, type CardBar } from '../lib/card-source';
 import { BARS_FROM, barFault, barLine, moved as pointsMoved, periodsFor } from '../lib/card-bars';
 import { findCallSlides } from '../lib/call-slides';
@@ -192,7 +192,6 @@ END OF SLIDES
   Worth changing: guidance (raised, cut, kept with a new figure), order book, margins and growth quoted for an older quarter, new or lost customers, products launched or approved, debt and cash, planned spending, dates that have passed or moved, a "watch" item that has been settled or replaced (put the next thing to watch in its place).
   Replace the older figure; do not add a second one beside it unless the comparison is the point ("up from 21% a year ago"). Keep "new" about as long as "old" (at most 25 words longer). Do not repeat one fact in several fields unless the old fact stood in each.
   Yearly figures (FY26 sales, five-year cash, costs as a share of sales) stay until the next annual results.
-  "inShort[...]" that starts "**Verdict:**": change it only when this call has plainly changed the investment case, and keep it one short plain reason. Never write own, follow, wait, pass, avoid, buy or sell as a label.
   Keep any {word:KEY|text} placeholder exactly as it is. Never write a P/E, a price or a market value, nor any growth estimate of our own ("I expect 15% a year"): only what management guided to, named as theirs.
   "quote": the exact words from the transcript or filing it rests on, 8–50 words, one continuous passage. "source": "call", "filing" or "figures" (then leave quote empty).
 
@@ -236,29 +235,6 @@ JSON only: {"checks": [{"n", "keep", "new": only if reworded, "why": at most 15 
     const keep = new Map<number, string | null>(), why = new Map<number, string>();
     for (const x of v.checks || []) { keep.set(Number(x.n) - 1, x.keep ? (x.new?.trim() || '') : null); why.set(Number(x.n) - 1, x.why || ''); }
     return { keep, why };
-}
-
-/** Only for a verdict line the two readings disagree on. Returns the wording to use, or null to keep the old line. */
-async function thirdRead(c: Call, it: Item, objection: string, text: string, figures: string): Promise<string | null> {
-    const p = `The one-line verdict on ${c.company} (India) in an investor's notes may need to change after ${after(c)}. One reader proposed a new line, a second objected. You decide. Today is ${today}. ${YEARS}
-
-FILED FIGURES (₹ crore, whole company; operating margin leaves out other income)
-${figures || 'None.'}
-
-${c.news ? 'WHAT IS NEW' : 'CALL TRANSCRIPT'}
-${text.slice(0, 170000)}
-
-END OF ${c.news ? 'WHAT IS NEW' : 'TRANSCRIPT'}
-
-THE LINE NOW: ${it.before}
-PROPOSED: ${it.after}
-THE OBJECTION: ${objection || 'none given'}
-
-Change the line only if this call has plainly changed the investment case or made the line untrue. If it is a matter of taste or degree, keep the old one. If you change it, write one short plain reason that rests on facts from this call; every number must be in the call or the figures. Keep any {word:KEY|text} placeholder exactly as it is. Never write own, follow, wait, pass, avoid, buy or sell as a label, nor a growth estimate of our own.
-
-JSON only: {"change": true or false, "new": the text that replaces THE LINE NOW, only if change is true}`;
-    const v = await ask<{ change?: boolean; new?: string }>(p);
-    return v.change && v.new?.trim() ? v.new.trim() : null;
 }
 
 const cut = (s: string | undefined, n: number) => { const t = (s || '').replace(/\s+/g, ' ').trim(); return t.length > n ? `${t.slice(0, n)}…` : t; };
@@ -331,7 +307,7 @@ ${group.map(n => {
     const pr = read<{ projects: Project[] }>(F.projects).projects.filter(x => key(x.company) === n);
     const sales = c.financials.filter(f => /^Q\d FY2[67]$/.test(f.quarter.name) && f.revenue).sort((x, y) => dueRank(y.quarter.name) - dueRank(x.quarter.name)).slice(0, 4).reduce((s, f) => s + Number(f.revenue), 0);
     return `## ${c.name.trim()} (sales over the last four quarters about ₹${Math.round(sales)}cr)
-Card: ${b ? cut([...(b.profile.inShort || []), `Customers: ${JSON.stringify(b.profile.customers ?? '')}`, `Money: ${JSON.stringify(b.profile.money ?? '')}`, ...(b.profile.watch || []).map(w => `Watch: ${w}`)].join(' '), 3200) : 'none'}
+Card: ${b ? cut([...withoutVerdict(b.profile.inShort), `Customers: ${JSON.stringify(b.profile.customers ?? '')}`, `Money: ${JSON.stringify(b.profile.money ?? '')}`, ...(b.profile.watch || []).map(w => `Watch: ${w}`)].join(' '), 3200) : 'none'}
 Capacity: ${cap ? cut(`${cap.today || ''} ${cap.capexStatus || ''}`, 500) : 'none'}
 Projects: ${pr.map(x => `${x.name} (${x.status}, start ${x.expectedStart || '?'}, cost ${x.cost || '?'})`).join('; ') || 'none'}
 Executives: ${(managementOf(c.name)?.people || []).map(m => `${m.name}, ${m.role}`).join('; ') || 'none'}${managementOf(c.name)?.changes ? ` (${managementOf(c.name)!.changes})` : ''}
@@ -409,7 +385,7 @@ async function main() {
     console.log(news ? `${todo.length} companies to update` : `${todo.length} calls to work into cards`);
 
     // Everything below is written company by company, one at a time, so a run cut short keeps what it did.
-    let ok = 0, failed = 0, stop = false, third = 0;
+    let ok = 0, failed = 0, stop = false;
     const until = Date.now() + Number(arg('minutes') || 600) * 60000;
     const tally = { card: 0, bars: 0, capacity: 0, project: 0, new: 0, management: 0, watch: 0, dropped: 0 };
 
@@ -461,7 +437,6 @@ async function main() {
                 apply: t => {
                     const cur = texts.get(e.path)!;
                     if (cur.split(e.old).length !== 2 || holders(e.old) !== holders(t)) return drop(what, 'overlaps another edit');
-                    if (/\*\*Verdict:\*\*.*\b(own|follow|wait|pass|avoid)\b\s*[:.]/i.test(t)) return drop(what, 'a call label');
                     const next = cur.replace(e.old, () => t);
                     if ((next.match(/\*\*/g) || []).length % 2) return drop(what, 'uneven bold marks');
                     if (next.length > cur.length + 320) return drop(what, 'too long');
@@ -578,12 +553,6 @@ async function main() {
 
         if (items.length) {
             const { keep, why } = await secondRead(c, items, figures, projects);
-            for (const [i, it] of items.entries()) if (/\*\*Verdict:\*\*/.test(it.before + it.after) && (keep.get(i) ?? null) === null) {
-                third++;
-                const settled = await thirdRead(c, it, why.get(i) || '', text, figures);
-                log.push(`   third reading on the verdict: ${settled ? 'changed' : 'old line kept'}`);
-                keep.set(i, settled);
-            }
             items.forEach((it, i) => {
                 const v = keep.get(i);
                 if (v === null || v === undefined) {
@@ -648,7 +617,7 @@ async function main() {
     }
     if (closed) write(F.attention, list);
 
-    console.log(`\n${ok} ${news ? 'companies' : 'calls'} worked in, ${failed} failed, ${todo.length - ok - failed} left for the next night or skipped. Edits: ${tally.card} card, ${tally.bars} bars, ${tally.capacity} capacity, ${tally.project} project, ${tally.new} new projects, ${tally.management} executive, ${tally.watch} expectations; ${tally.dropped} dropped. Third readings: ${third}. Sonnet answers: ${answers}.`);
+    console.log(`\n${ok} ${news ? 'companies' : 'calls'} worked in, ${failed} failed, ${todo.length - ok - failed} left for the next night or skipped. Edits: ${tally.card} card, ${tally.bars} bars, ${tally.capacity} capacity, ${tally.project} project, ${tally.new} new projects, ${tally.management} executive, ${tally.watch} expectations; ${tally.dropped} dropped. Sonnet answers: ${answers}.`);
     await prisma.$disconnect();
 }
 

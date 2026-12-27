@@ -54,7 +54,7 @@ Read the whole note first. Then integrate each company as if it had always been 
 
 ## 4. Tab 2 (`R/lib/sector-overviews/<note>-businesses.ts`)
 Add one `BusinessProfile` per company following `S/CARD_SPEC.md` exactly (charts: `<ChartsVar>['<exact name>']`),
-in the note's rank order, with the verdict line as `**Verdict:** <short reason>` (no own / follow / wait / pass / avoid label). Without a Tab 1 entry,
+in the note's rank order, with no verdict line (removed 27 Dec 2026) and no own / follow / wait / pass / avoid label. Without a Tab 1 entry,
 set the card's `segment` to the note's group it belongs in (copy one of the `segment` values used in the note's
 `verdicts` exactly, or give a new short group name if none fits): the sector page's charts place the company by it,
 and its figures appear there from the next morning's chart run. If the intro's

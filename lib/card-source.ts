@@ -6,6 +6,7 @@
 import fs from 'fs';
 import path from 'path';
 import ts from 'typescript';
+import { isVerdict } from './sector-overviews/verdict-line';
 
 const DIR = path.join(process.cwd(), 'lib', 'sector-overviews');
 const key = (s: string) => s.trim().toLowerCase();
@@ -51,6 +52,7 @@ export function cardSource(company: string): CardSource | undefined {
         if (!card) continue;
         const texts: CardText[] = [];
         const walk = (n: ts.Expression, at: string) => {
+            if (ts.isStringLiteralLike(n) && isVerdict(n.text)) return; // hidden since 27 Dec 2026, no longer kept up
             if (ts.isStringLiteralLike(n)) texts.push({ path: at, text: n.text, start: n.getStart(sf), end: n.getEnd() });
             else if (ts.isArrayLiteralExpression(n)) n.elements.forEach((e, i) => walk(e, `${at}[${i}]`));
             else if (ts.isObjectLiteralExpression(n)) for (const p of n.properties) if (ts.isPropertyAssignment(p) && nameOf(p) === 'text') walk(p.initializer, `${at}.text`);

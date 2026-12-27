@@ -40,7 +40,9 @@ last commit of every push except the run's final one with ` [hold]`, so the site
 **Only edit what the site shows (owner, 16 Dec 2026).** The sector page shows only the charts and the company cards
 (since 12 Nov 2026), so leave each note's main-page text alone: the standfirst, the numbered sections, the `verdicts`
 view/watch, the closing and the sources. Make every change in the company's Tab 2 card (`<note>-businesses.ts`: its
-facts, Good/Bad and `**Verdict:**` line), and in the shared records (checkpoints, projects, capacity, management).
+facts and Good/Bad), and in the shared records (checkpoints, projects, capacity, management).
+**No verdicts (owner, 27 Dec 2026).** The cards' `**Verdict:**` lines are hidden: do not check, change or write one, and give a
+new card none. The old lines stay in the files.
 **No growth estimates of our own (owner, 24 Dec 2026).** They were taken off the site: never write one ("I expect 15% a year"),
 never compare the price with one, and leave `myGrowth` and the `{mine:}` / `{label:}` placeholders alone. What management
 guided to, named as theirs, and what the price needs (`{need:}`) are fine. Wherever a step below says "the company's section", "view", "note" or "sector sections", read
@@ -52,8 +54,7 @@ For each entry, by its `subject`/`why`:
   name>)" the first time and by the new name after that. Keep the stored name as the key everywhere it is used as a
   key (verdict `company`, profile `company`, valuation inputs, chart keys, live placeholders) — only prose changes.
 - **Moved to the main board**: found just before this run from the exchanges' own lists, and the site's SME mark is already off. Search
-  the company's card, checkpoints and projects for "SME" and for any wait for this move, and correct what is now wrong (keep it short; it is
-  not a reason to change the verdict). Name the company in the log under **Moved from SME to the main board**, and say if it is hidden on the site.
+  the company's card, checkpoints and projects for "SME" and for any wait for this move, and correct what is now wrong (keep it short). Name the company in the log under **Moved from SME to the main board**, and say if it is hidden on the site.
 - **Results calls are the night job's work, not yours (owner, 24 Dec 2026).** It updates the card, capacity, projects,
   pictures and "What we were watching" from each new results call, retries what it missed on later nights, and settles its own
   doubts with a third reading. Skip any open "New results call", "Checkpoint met/missed", "Checkpoints to judge", "Card verdict" or
@@ -62,7 +63,7 @@ For each entry, by its `subject`/`why`:
 - **Call drift: …** (old entries only; the check was retired on 16 Dec 2026): mark handled with `"handled": "Calls removed"`, nothing else.
 - **Shareholding** (promoter holding fell 5+ points, or pledges jumped 20+ points): find out why from NSE filings
   (promoter sale, share issue/dilution, merger, pledge for a loan …). Work it into the company's risks or watch items
-  only if it matters (rewrite the item; never tack a sentence onto the end); change the verdict only if it clearly warrants it, and say why.
+  only if it matters (rewrite the item; never tack a sentence onto the end).
 - **Demerger** / new listing: update the company's section to describe the business as it now is; add a newly
   listed company only if the entry asks for it (it will already be on the dashboard in that sector).
 - **Moved sector** / **Not in the <sector> note**: follow `tools/notes/docs/ADD_COMPANY_BRIEF.md` (research, card data
@@ -125,7 +126,7 @@ are done or no longer apply. Do not add sector season-refresh items: the write-u
 **No results pass (owner, 23 Dec 2026).** Do not check the entries in `lib/results/results.json` or add `reviewed` to
 them, even if this run's prompt mentions results without a `reviewed` field. Claude now writes the overnight view in the
 8pm job, which also reads the figures again a few days later. Use the file only as a source while updating a company
-after its new results call; if you find a wrong figure or verdict there in passing, correct it in place and log it.
+after its new results call; if you find a wrong figure or view there in passing, correct it in place and log it.
 
 Then mark the entry done: add `"handled": "<YYYY-MM-DD>: <one line: what you found and did>"`. Never delete entries.
 
@@ -137,8 +138,7 @@ Then mark the entry done: add `"handled": "<YYYY-MM-DD>: <one line: what you fou
   When in doubt, leave the figure out and say it was not confirmed. Market shares and customer shares go in the
   card's `shares` field (always visible), not only in prose.
 - No own / follow / wait / pass / avoid calls (the owner removed them on 16 Dec 2026). Never write one, in a note, a
-  card's `**Verdict:**` line, a checkpoint or the log. The verdict line is a plain reason ("Not a buy until …",
-  "Worth owning in small size …"). Rank by how good the case is; `stance` says what kind of business it is.
+  card, a checkpoint or the log. Rank by how good the case is; `stance` says what kind of business it is.
 - Cash test (owner, 3 Oct 2026): judge cash on five years of operating cash against net profit (Screener, the years it
   shows), not one year. A buy needs at least half of profit arriving as cash. Under 25% over five years and still under
   25% last year, or under 50% with last year near zero or negative, makes it not a buy — unless the note states a
@@ -163,8 +163,7 @@ Then mark the entry done: add `"handled": "<YYYY-MM-DD>: <one line: what you fou
    you took before editing (section 1): those are not caused by this run and never block the push. Name them at the
    top of the log entry and still push to master. Only a problem your own edits added, and that you cannot fix, sends
    the run to a branch.
-3. Append a short entry to `ops/weekly-log.md`: the date, each entry handled (company — what changed), and any
-   verdict that changed (one-line reason). Plain English; the owner reads this.
+3. Append a short entry to `ops/weekly-log.md`: the date, each entry handled (company — what changed). Plain English; the owner reads this.
 4. Commit per note ("<Sector>: <what changed>"), plus one commit for needs-attention.json and the log; end every
    commit message with the line `Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>`.
 5. Push to `master` (the site publishes itself, unless the newest commit's message contains `[hold]`: the run's final

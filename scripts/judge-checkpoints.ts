@@ -34,6 +34,7 @@ import { prisma } from '../lib/prisma';
 import { geminiLight, geminiDeep } from '../lib/gemini';
 import { HeldForLater, claudeFirst, claudeTally } from '../lib/claude-cli';
 import { businessFor } from '../lib/sector-overviews';
+import { withoutVerdict } from '../lib/sector-overviews/verdict-line';
 import { readLocalTranscripts } from '../lib/local-transcripts';
 import { type Checkpoint, type CheckpointMetric, type RevisionKind, dueRank, formatTarget } from '../lib/checkpoints';
 import { orderBookCompanies, orderBookQuestion, provenOrderBook, readOrderBooks, writeOrderBooks, type OrderBookAnswer } from '../lib/sector-overviews/order-books';
@@ -441,7 +442,7 @@ async function main() {
         const before = previousCall(c), from = before && before < ended ? before : ended;
         const fl = filings.filter(f => key(f.company) === key(c.company) && f.date >= from).slice(0, 40).map(f => `${f.date}: ${f.headline}. ${f.summary}`).join('\n');
         const biz = businessFor(c.company);
-        const card = biz ? [...(biz.profile.inShort || []), ...(biz.profile.watch || []).map(w => `Watch: ${w}`)].join('\n').slice(0, 5000) : '';
+        const card = biz ? [...withoutVerdict(biz.profile.inShort), ...(biz.profile.watch || []).map(w => `Watch: ${w}`)].join('\n').slice(0, 5000) : '';
         const list = store.checkpoints.filter(x => key(x.company) === key(c.company));
         const entry = resultOf(results, c);
         const view = entry?.take ? `Verdict: ${entry.take.verdict}. ${entry.take.text}${entry.oneOff ? ` Caution: ${entry.oneOff}` : ''}` : '';

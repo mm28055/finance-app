@@ -14,7 +14,7 @@ multiples itself. You may say "the price needs more growth than I expect" etc.
 ```ts
 {
     company: '<exact name given>',
-    inShort: ["**<what it does, bold lead>** …", "**Good:** … **Bad:** … (or **Watch:** …)", "**Verdict:** <one short reason>"],
+    inShort: ["**<what it does, bold lead>** …", "**Good:** … **Bad:** … (or **Watch:** …)"],
     tagline: "<one line: what the business is>",
     revenue: '₹<latest filed FY sales>cr (FY26, consolidated|standalone)',
     products: [ { name: '<product/segment>', text: "<1–2 sentences>" }, … 3–5 items ],
@@ -39,7 +39,7 @@ multiples itself. You may say "the price needs more growth than I expect" etc.
 ```ts
 {
     company: 'Elecon Engg.Co',
-    inShort: ["**India's biggest industrial gearbox maker**, selling to steel, cement, power and sugar plants in India and abroad.", "**Good:** high returns, strong cash generation and ₹680cr of net cash. **Watch:** foreign rivals are cutting prices and margins have slipped from 24% to 21%.", "**Verdict: own.** The price roughly matches the growth I expect."],
+    inShort: ["**India's biggest industrial gearbox maker**, selling to steel, cement, power and sugar plants in India and abroad.", "**Good:** high returns, strong cash generation and ₹680cr of net cash. **Watch:** foreign rivals are cutting prices and margins have slipped from 24% to 21%."],
     tagline: "India's leading industrial gearbox maker, with a material-handling equipment business and assembly and sales companies abroad.",
     revenue: '₹2,366cr (FY26, consolidated)',
     products: [
@@ -68,7 +68,7 @@ multiples itself. You may say "the price needs more growth than I expect" etc.
 - Each bullet/field should be informative: a few lines, not a one-liner (except `watch`).
 - Bold (`**…**`) only the key phrase; keep `**` balanced.
 - Use double quotes for strings containing apostrophes; escape nothing else. Output must be valid TypeScript.
-- The inShort verdict line starts `**Verdict:**` followed by the reason. Never use own / follow / wait / pass / avoid as a label (removed 16 Dec 2026).
+- No verdict line in inShort (the owner removed verdicts on 27 Dec 2026), and never own / follow / wait / pass / avoid as a label.
 - Rule-of-thumb arithmetic: points = materials% ÷ 10, rounded; margin = the FY26 operating margin in the stats.
 - If materials are a small share (services, very high value-add), say the business is mostly insulated from materials and name what really drives its costs (staff, power).
 - For "What happened", the summary line gives `idx (start period, 100, end)` = India wholesale price index of the chosen input, and `m (start, end)` = operating margin at the same periods. Name the index in plain words (e.g. "India's circuit-board price index", "alloy and stainless steel bar prices").

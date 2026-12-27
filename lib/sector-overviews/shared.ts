@@ -9,6 +9,7 @@
 export * from './types';
 export * from './live-valuation';
 export * from './note-info';
+export * from './verdict-line';
 
 import type { BusinessProfile, CompanyVerdict, ValuationBlock } from './types';
 

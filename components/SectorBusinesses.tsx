@@ -5,7 +5,7 @@
  * is to make, and why customers stay. Grouped by segment in ranking order.
  */
 import React from 'react';
-import { BusinessProfile, CompanyVerdict, LiveValuation, MixPart, MOVE_FLAG, ProfileCharts, STANCE_CONFIG, ValuationBlock, liveValuation } from '@/lib/sector-overviews/shared';
+import { BusinessProfile, CompanyVerdict, LiveValuation, MixPart, ProfileCharts, STANCE_CONFIG, ValuationBlock, liveValuation, withoutVerdict } from '@/lib/sector-overviews/shared';
 import { RichText, StancePill, byRank } from './SectorOverviewBlocks';
 import type { EnrichedCompany } from './SectorList';
 import { displayCase } from '@/lib/display-name';
@@ -110,7 +110,7 @@ function Label({ children }: { children: React.ReactNode }) {
     return <div className="text-[10px] font-semibold uppercase tracking-wide text-[#4A7AAF] mb-1">{children}</div>;
 }
 
-// ── The card's short version: description, good/bad/watch and the verdict ────
+// ── The card's short version: description and good/bad/watch ────
 
 const SIDE_STYLE: Record<string, { head: string }> = {
     Good: { head: 'text-emerald-700' },
@@ -121,7 +121,6 @@ const SIDE_STYLE: Record<string, { head: string }> = {
 interface ShortVersion {
     description?: string;
     sides: { label: string; points: string[] }[];
-    reason?: string;
 }
 
 // Words that start a clause rather than a new item, so a comma before them is not a list break.
@@ -152,16 +151,10 @@ function splitPoints(text: string): string[] {
     }, []);
 }
 
-// Splits inShort's three bullets (a description; Good plus Bad or Watch; the Verdict) into parts.
+// Splits inShort's bullets (a description; Good plus Bad or Watch) into parts.
 function parseInShort(items: string[]): ShortVersion | null {
-    const verdictAt = items.findIndex(x => /\*\*Verdict:/i.test(x));
     const sidesAt = items.findIndex(x => /\*\*(Good|Bad|Watch):\*\*/.test(x));
-    if (verdictAt < 0 || sidesAt < 0) return null;
-
-    const v = items[verdictAt].match(/^\s*\*\*Verdict:([^*]*)\*\*\s*([\s\S]*)$/i);
-    if (!v) return null;
-    let reason = `${v[1].replace(/^[\s.,;:]+/, '')} ${v[2].replace(/^[\s.,;:]+/, '')}`.trim();
-    reason = reason.charAt(0).toUpperCase() + reason.slice(1);
+    if (sidesAt < 0) return null;
 
     const sides: ShortVersion['sides'] = [];
     const parts = items[sidesAt].split(/\*\*(Good|Bad|Watch):\*\*/);
@@ -172,17 +165,13 @@ function parseInShort(items: string[]): ShortVersion | null {
             .map(s => s.charAt(0).toUpperCase() + s.slice(1));
         if (points.length) sides.push({ label: parts[i], points });
     }
-    const description = items.find((_, i) => i !== verdictAt && i !== sidesAt);
-    return { description, sides, reason };
+    const description = items.find((_, i) => i !== sidesAt);
+    return { description, sides };
 }
 
 function ShortVersionBlock({ sv }: { sv: ShortVersion }) {
     return (
         <div className="mt-2.5 space-y-2">
-            <div className="rounded-md border px-3 py-2 flex flex-wrap sm:flex-nowrap items-start gap-2.5 bg-[#F3F7FC] border-[#DCE8F6]">
-                <span className="text-[11px] font-bold uppercase tracking-wide rounded px-2 py-0.5 flex-shrink-0 bg-[#4A7AAF] text-white">Verdict</span>
-                <p className="text-[12.5px] text-gray-700 leading-relaxed"><RichText text={sv.reason ?? ''} /></p>
-            </div>
             {sv.sides.length > 0 && (
                 <div className="space-y-2">
                     {sv.sides.map(side => {
@@ -425,7 +414,7 @@ function ProfitVsCash({ data }: { data: NonNullable<ProfileCharts['profitVsCash'
     );
 }
 
-function ProfileCard({ p, verdict, lv, writtenOn }: { p: BusinessProfile; verdict?: CompanyVerdict; lv?: LiveValuation | null; writtenOn?: string }) {
+function ProfileCard({ p, verdict, lv }: { p: BusinessProfile; verdict?: CompanyVerdict; lv?: LiveValuation | null }) {
     // P/E, EV/EBITDA and price-to-book follow today's price; the other key numbers come from the latest filed results.
     const stats = p.charts?.stats?.map(s => {
         if (!lv) return s;
@@ -434,8 +423,8 @@ function ProfileCard({ p, verdict, lv, writtenOn }: { p: BusinessProfile; verdic
         if (s.label === 'EV/EBITDA') return { ...s, label: 'EV/EBITDA (live)', value: lv.evEbitda === null ? 'n/m' : `${lv.evEbitda.toFixed(1)}x` };
         return s;
     });
-    const sv = p.inShort ? parseInShort(p.inShort) : null;
-    const moved = lv?.moved ?? null;
+    const inShort = withoutVerdict(p.inShort);
+    const sv = parseInShort(inShort);
     const hasCharts = !!(p.charts && (p.charts.costSplit || p.charts.marginVsInput || p.charts.profitVsCash));
     return (
         <article
@@ -451,10 +440,10 @@ function ProfileCard({ p, verdict, lv, writtenOn }: { p: BusinessProfile; verdic
             <p className="text-[12px] text-gray-500 mt-1.5 leading-relaxed"><RichText text={sv?.description ?? p.tagline} /></p>
 
             {/* Layer 1: the short version */}
-            {sv ? <ShortVersionBlock sv={sv} /> : p.inShort && (
+            {sv ? <ShortVersionBlock sv={sv} /> : inShort.length > 0 && (
                 <div className="mt-2.5 rounded-md bg-[#F3F7FC] border border-[#DCE8F6] px-3 py-2">
                     <div className="text-[10px] font-semibold uppercase tracking-wide text-[#4A7AAF] mb-1">In short</div>
-                    <Bullets items={p.inShort} />
+                    <Bullets items={inShort} />
                 </div>
             )}
 
@@ -469,12 +458,6 @@ function ProfileCard({ p, verdict, lv, writtenOn }: { p: BusinessProfile; verdic
                     {p.charts?.statsAsOf && <div className="self-end text-[9.5px] text-gray-400 pb-1">other figures as of {p.charts.statsAsOf}</div>}
                 </div>
             )}
-            {moved !== null && Math.abs(moved) > MOVE_FLAG && (
-                <p className="mt-1.5 text-[11px] text-[#9A5B00]">
-                    The price has moved {moved >= 0 ? 'up' : 'down'} {Math.abs(Math.round(moved * 100))}% since this note was written{writtenOn ? ` (${writtenOn})` : ''}; the verdict may need a fresh look.
-                </p>
-            )}
-
             {/* Layer 2: what it sells, where the money comes from, and the charts */}
             <div className="space-y-3 mt-3">
                 <section>
@@ -620,7 +603,6 @@ export function CompanyBusinessCard({ found, company }: {
             p={found.profile}
             verdict={found.verdict}
             lv={liveValuation(found.profile.company, found.valuation, company)}
-            writtenOn={found.valuation?.writtenOn}
         />
     );
 }
@@ -675,7 +657,6 @@ export function BusinessProfiles({ profiles, verdicts, valuation, byName }: {
                                 p={p}
                                 verdict={verdictOf.get(p.company)}
                                 lv={liveValuation(p.company, valuation, byName?.get(p.company.trim().toLowerCase()))}
-                                writtenOn={valuation?.writtenOn}
                             />
                         ))}
                     </div>
