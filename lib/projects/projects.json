@@ -1794,7 +1794,12 @@
    "status": "ramping",
    "source": "Q1 FY27 call (Aug 2026)",
    "updatedOn": "2026-10-23",
-   "revisions": "[{\"on\": \"2026-05-12\", \"text\": \"Start moved from April to June 2026 because of operational issues\"}]"
+   "revisions": [
+    {
+     "on": "2026-05-12",
+     "text": "Start moved from April to June 2026 because of operational issues"
+    }
+   ]
   },
   {
    "id": "sjs-enterprises-pune-chrome",
@@ -10214,7 +10219,12 @@
    "source": "Q4 FY26 call (Jun 2026), its latest; phase 1 slipped from Q1 FY27 to December 2026",
    "updatedOn": "2026-10-23",
    "capacityAdd": "About +50,000 kL in phase 1 (+17% at JNPT) and about +1.1–1.22 lakh kL in all (+43% at JNPT, about +30–35% for the company)",
-   "revisions": "7 Oct 2026: Sold with the liquid storage business (deal agreed 29 Sep 2026, ₹1,154cr to Cisternina Logistics); the company spends no more on the tanks and now builds them for the buyer under its EPC order"
+   "revisions": [
+    {
+     "on": "2026-10-07",
+     "text": "Sold with the liquid storage business (deal agreed 29 Sep 2026, ₹1,154cr to Cisternina Logistics); the company spends no more on the tanks and now builds them for the buyer under its EPC order"
+    }
+   ]
   },
   {
    "id": "asian-energy-services-mewar-indrora-wells",

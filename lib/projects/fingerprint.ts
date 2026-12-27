@@ -1,6 +1,7 @@
 // A short hash of the facts a capacity picture was drawn from: the capacity entry, the
 // company's projects (all fields but updatedOn and status-free milestones' ticks) and its
-// project milestones' wording. A picture whose fingerprint no longer matches is stale.
+// project milestones' wording. A picture whose fingerprint no longer matches is stale. The sector is left out (27 Dec
+// 2026): a company that only moved to another sector keeps its picture.
 import type { Capacity, Project } from './types';
 import type { Checkpoint } from '../checkpoints/types';
 
@@ -17,8 +18,8 @@ function hash(s: string): string {
 export function pictureFingerprint(capacity: Capacity | undefined, projects: Project[], checkpoints: Checkpoint[]): string {
     const ids = new Set(projects.map(p => p.id));
     const facts = {
-        capacity: capacity ? { ...capacity } : null,
-        projects: projects.map(({ updatedOn: _u, ...rest }) => rest),
+        capacity: capacity ? (({ sector: _s, ...rest }) => rest)(capacity) : null,
+        projects: projects.map(({ updatedOn: _u, sector: _s, ...rest }) => rest),
         milestones: checkpoints.filter(c => c.project && ids.has(c.project)).map(c => [c.id, c.project, c.text, c.due]),
     };
     return hash(JSON.stringify(facts));
