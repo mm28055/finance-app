@@ -1385,3 +1385,29 @@ No note changed on news alone.
 - **Everest Kanto corrected:** its CFO, Sanjiv Kapur, is not retiring. The board gave him three more years on 13 November, subject to a shareholder vote.
 - **Chennai Petroleum:** S.G. Venkatesh is covering the operations director's post since 1 November.
 - **Added 8 missing bios** from the companies' own filings: Laxmi Organic, Crompton, Hindware (two), RHI Magnesita, Inox Wind, JNK and TAC Security.
+
+## 27 December 2026 (Sunday)
+
+**Checks:** the type check is clean and the picture check shows no errors. The notes check lists the same 147 problems as before I edited anything: mostly companies with no verdict, companies not named in a closing, and live figures pointing at companies that moved sector. None came from this run. Pushed to master.
+
+**Follow-ups: 2 closed, 2 still open.** No stranded branches to rescue.
+
+**Closed:**
+- **Yatharth Hospital** (promoter holding 55.8% to 49.15%): this is dilution, not a sale.
+  - Advent International's company, Rasmalai Ltd, was allotted 1.30 crore new shares and 1.89 crore warrants on 11 December. About ₹1,750cr has come in, and the other ₹1,400cr comes only if it exercises the warrants within 18 months. Promoters would then hold about 42% (my arithmetic).
+  - I updated the card, the capacity entry and picture, and the management record (three new non-executive directors). The checkpoint on this money is met, but left out of the hit rate because it was written after the event.
+  - The market value shown on the dashboard (₹10,378cr) still uses the old share count. On the new count it is about ₹11,780cr. That figure comes from the daily job, so I did not change it.
+- **Action Construction Equipment (ACE) and TIL:** the rules for the ₹11,000cr construction-equipment incentive were notified on 24 December, and I read them in the gazette.
+  - They pay 13%, falling to 10%, of sales above the FY26 level, from FY29 to FY33. A maker must invest ₹200cr by March 2028 and ₹400cr by March 2032, not counting land and buildings.
+  - **ACE:** its ordinary pick-and-carry cranes and backhoe loaders are not on the list. Tower cranes, crawler cranes and larger truck cranes are. Its planned tower-crane factory is the likeliest fit, but it has not said whether it will apply.
+  - **TIL:** its reach stackers and larger truck cranes are covered, but the investment looks out of reach with ₹365cr of net debt.
+  - The detailed product specifications, the method for measuring FY26 sales and the list of participating states are still to come.
+  - BEML and others may also make listed machines (large excavators, dump trucks). I did not work through their cards.
+
+**Verdict line changed:** ACE. It said management would not put a number on growth, but the November call guided to 18–20% revenue growth for FY27. The line now says so. I also corrected the card's old dates for the KATO cranes (early FY28) and the tower-crane factory decision.
+
+**Still waiting:**
+- **Ganesh Benzoplast:** nothing filed since shareholders approved the sale on 7 December.
+- **UPI merchant fee:** the government told Parliament the 0.40% fee is finalised but on hold, with no start date (press report; I could not open the article itself).
+
+**Management records:** no one whose last day has passed since the 24 December review is still listed, and no bios are empty.
