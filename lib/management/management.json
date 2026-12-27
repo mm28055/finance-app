@@ -17709,7 +17709,7 @@
    "company": "Yatharth Hospital",
    "sector": "Hospitals",
    "style": "Promoter-run",
-   "styleNote": "Run by the Tyagi family that founded it. Dr Ajay Kumar Tyagi is Chairman and Whole-time Director, his brother Dr Kapil Kumar is MD, and his son Yatharth Tyagi is a Whole-time Director. A hired team (Group CEO, COO and CFO) runs day-to-day operations and finance. The wives of the two brothers are also large holders; promoters own about 55.8%.",
+   "styleNote": "Run by the Tyagi family that founded it. Dr Ajay Kumar Tyagi is Chairman and Whole-time Director, his brother Dr Kapil Kumar is MD, and his son Yatharth Tyagi is a Whole-time Director. A hired team (Group CEO, COO and CFO) runs day-to-day operations and finance. The wives of the two brothers are also large holders; promoters own 49.15% (December 2026), after new shares were issued to Advent International's Rasmalai Ltd.",
    "people": [
     {
      "name": "Dr Ajay Kumar Tyagi",
@@ -17767,13 +17767,14 @@
      "bio": "An IIT and IIM alumnus with more than 20 years across healthcare and other industries, focused on strategy, acquisitions, fund raising and investments. Before Yatharth he held leadership roles at Artemis Hospital, Max Healthcare, Bosch, Maruti Suzuki and a private equity firm. He replaced Neeraj Vinayak, who left in May 2025."
     }
    ],
-   "changes": "No executive changes since the FY26 annual report. Ramesh Krishnan (ex-CEO South Asia, Parkway Pantai) joined as an independent director in November 2025.",
+   "changes": "No executive changes since the FY26 annual report. On 11 December 2026 Atin Jain and Pankaj Patwari joined the board as non-executive nominees of Rasmalai Ltd (Advent International), and Dr Lloyd Nazareth (ex-Fortis, Narayana and Wockhardt) as an independent director, subject to a shareholder vote. Ramesh Krishnan (ex-CEO South Asia, Parkway Pantai) joined as an independent director in November 2025.",
    "sources": [
     "https://nsearchives.nseindia.com/annual_reports/AR_31328_YATHARTH_2025_2026_A_7583318_03092026215808.pdf",
     "https://www.yatharthhospitals.com/uploads/investors/annual-reports-2025-26.pdf",
-    "https://nsearchives.nseindia.com/corporate/xbrl/SHP_1695998_18072026013309_WEB.xml"
+    "https://nsearchives.nseindia.com/corporate/xbrl/SHP_1695998_18072026013309_WEB.xml",
+    "https://www.bseindia.com/xml-data/corpfiling/AttachHis/2280ec93-07d5-409b-b8b0-6e864b653273.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-27"
   },
   {
    "company": "Rainbow Children's Medicare",

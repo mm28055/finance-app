@@ -42822,8 +42822,8 @@
   },
   {
    "company": "Yatharth Hospital",
-   "fingerprint": "58114ff98b01fe17",
-   "checkedOn": "2026-11-07",
+   "fingerprint": "d3faad05f514e1f3",
+   "checkedOn": "2026-12-27",
    "lines": {
     "heading": "How full each hospital is (on beds in use; overall Q2 FY27, by hospital Q1 FY27)",
     "items": [
@@ -42993,7 +42993,12 @@
     {
      "when": "Sep–Oct 2026",
      "tone": "done",
-     "text": "Board approved a ₹3,150cr share and warrant issue to Rasmalai Ltd (Advent International) on 17 Sep, up to about 25% dilution (Advent about 24.9% on full conversion); shareholders' meeting 15 Oct; awaiting regulatory approvals (Nov)"
+     "text": "Board approved a ₹3,150cr share and warrant issue to Rasmalai Ltd (Advent International) on 17 Sep, up to about 25% dilution (Advent about 24.9% on full conversion); shareholders' meeting 15 Oct"
+    },
+    {
+     "when": "11 Dec 2026",
+     "tone": "done",
+     "text": "Shares and warrants allotted to Advent's Rasmalai: ₹1,750cr received; the other ₹1,400cr if it exercises the warrants within 18 months"
     },
     {
      "when": "Q4 FY27",
@@ -43044,7 +43049,7 @@
    "notes": [
     "Eight hospitals in Delhi NCR and UP"
    ],
-   "source": "Q2 FY27 presentation and press release (Nov 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), filings 17 and 22 Sep 2026 (NSE) and sector note"
+   "source": "Q2 FY27 presentation and press release (Nov 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), filings 17 and 22 Sep (NSE) and 11 Dec 2026 (BSE) and sector note"
   },
   {
    "company": "Zaggle Prepaid",

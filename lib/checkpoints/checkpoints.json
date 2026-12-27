@@ -73579,7 +73579,12 @@
    "source": "call",
    "evidence": "Q2 FY27 call: The first tranche will be INR1,750 crores, which will be received after the CCI approval this month.",
    "createdOn": "2026-12-23",
-   "status": "pending"
+   "status": "met",
+   "actual": "₹1,750cr received by 11 Dec 2026",
+   "outcome": "Competition Commission approval came on 10 November; shares and warrants were allotted on 11 December with ₹1,283cr for the shares and ₹467cr upfront on the warrants.",
+   "resolvedOn": "2026-12-27",
+   "resolvedBy": "review",
+   "correction": true
   },
   {
    "id": "ahluwalia-contr-q3fy27-3",
