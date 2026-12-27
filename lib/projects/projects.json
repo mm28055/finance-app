@@ -10970,7 +10970,7 @@
   {
    "id": "ngl-fine-chem-tarapur-phase2",
    "company": "NGL Fine-Chem",
-   "sector": "Pharma API",
+   "sector": "Pharma Others",
    "name": "Tarapur greenfield Phase II",
    "what": "Five clean rooms at the new Tarapur plant for regulated markets; Phase I (a validation clean room and an intermediate plant) already in use",
    "cost": "₹222cr (from ₹160cr, then ₹210cr); ₹84cr term loans and ₹138cr own cash",
@@ -11421,7 +11421,7 @@
   {
    "id": "aarti-pharmalabs-xanthine",
    "company": "Aarti Pharmalabs",
-   "sector": "Pharma CDMO",
+   "sector": "Pharma API",
    "name": "Caffeine (xanthine) expansion",
    "what": "Capacity raised from about 6,000 to 9,500 tonnes a year; new capacity now coming into use",
    "adds": "22–25% global market share",
@@ -11433,7 +11433,7 @@
   {
    "id": "aarti-pharmalabs-atali",
    "company": "Aarti Pharmalabs",
-   "sector": "Pharma CDMO",
+   "sector": "Pharma API",
    "name": "Atali site Phase 1",
    "what": "440 KL multipurpose contract-manufacturing block, past its start-up problems and fully running since about June 2026",
    "cost": "about ₹450cr for the Atali site",
@@ -11445,7 +11445,7 @@
   {
    "id": "aarti-pharmalabs-dedicated-block",
    "company": "Aarti Pharmalabs",
-   "sector": "Pharma CDMO",
+   "sector": "Pharma API",
    "name": "Dedicated contract block at Atali",
    "what": "Block tuned to a few repeat contract projects, freeing the multipurpose block for new work",
    "cost": "₹149cr (board approved)",
@@ -14626,7 +14626,7 @@
   {
    "id": "amanta-healthcare-steriport-line3",
    "company": "Amanta Healthcare",
-   "sector": "Pharma Others",
+   "sector": "Pharma",
    "name": "SteriPort Line 3",
    "what": "Third ISBM line for two-port polypropylene SteriPort IV bottles at Kheda, taking SteriPort capacity from 6.6 crore to 11.6 crore bottles a year",
    "cost": "₹90cr",
@@ -14640,7 +14640,7 @@
   {
    "id": "amanta-healthcare-svp-line",
    "company": "Amanta Healthcare",
-   "sector": "Pharma Others",
+   "sector": "Pharma",
    "name": "New small-volume (SVP) line",
    "what": "Blow-fill-seal line for inhalation solutions, preservative-free eye drops and diluents, mostly for export to the UK, EU, Australia and Canada",
    "cost": "about ₹30cr",
@@ -14996,7 +14996,7 @@
   {
    "id": "influx-healthtech-nutra-plant",
    "company": "Influx Healthtech",
-   "sector": "Pharma Others",
+   "sector": "Pharma CDMO",
    "name": "New 75,000 sq ft nutraceutical plant",
    "what": "Ground-plus-four-floor nutraceutical CDMO plant in Palghar with automatic lines for large clients, built to GMP with upgraded HVAC, aiming for US FDA standards; room to add more machines later",
    "cost": "not given in full; ₹10cr of IPO money moved to it for the larger building",
@@ -15010,7 +15010,7 @@
   {
    "id": "influx-healthtech-olahey-beverages",
    "company": "Influx Healthtech",
-   "sector": "Pharma Others",
+   "sector": "Pharma CDMO",
    "name": "Olahey ready-to-drink beverage lines",
    "what": "Canning, carbonated and Tetra Pak lines (about 10,000 bottles an hour) for functional drinks and retort-based liquid protein, in the new subsidiary Olahey Wellness",
    "expectedStart": "Q2 FY27",

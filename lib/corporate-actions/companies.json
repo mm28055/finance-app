@@ -4980,7 +4980,7 @@
   },
   {
    "name": "NGL Fine-Chem",
-   "sector": "Pharma API",
+   "sector": "Pharma Others",
    "ticker": "NGLFINE",
    "isin": "INE887E01022",
    "price": 3083,
@@ -5052,7 +5052,7 @@
   },
   {
    "name": "Aarti Pharmalabs",
-   "sector": "Pharma CDMO",
+   "sector": "Pharma API",
    "ticker": "Aarti Pharmalabs",
    "isin": "INE0LRU01027",
    "price": 1215.6,
@@ -5196,7 +5196,7 @@
   },
   {
    "name": "Amanta Healthcare",
-   "sector": "Pharma Others",
+   "sector": "Pharma",
    "ticker": "AMANTA",
    "isin": "INE084K01015",
    "price": 182.32,
@@ -5223,7 +5223,7 @@
   },
   {
    "name": "Influx Healthtech",
-   "sector": "Pharma Others",
+   "sector": "Pharma CDMO",
    "ticker": "INFLUX",
    "isin": "INE0MYZ01012",
    "price": 270,

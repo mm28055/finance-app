@@ -10,7 +10,6 @@ const FY = ['FY22', 'FY23', 'FY24', 'FY25', 'FY26'];
 const INNOV = 'Innovator CDMOs — make new drugs for pharma and biotech';
 const STERILE = 'Sterile and drug-device makers — paid for scarce capacity';
 const CONVERT = 'Formulation contract makers — paid a conversion fee';
-const CHEM = 'Ingredient makers building contract manufacturing';
 
 export const pharmaCdmo: SectorOverview = {
     sector: 'Pharma CDMO',
@@ -36,12 +35,11 @@ export const pharmaCdmo: SectorOverview = {
             'Akums Drugs': 17,
             'Innova Captab': 18,
             'Windlas Biotech': 18,
-            'Aarti Pharmalabs': 12,
             'Syngene International': 15,
         },
     },
     standfirst:
-        "Fourteen companies that make someone else's medicine under contract, sorted into four different businesses before anything is compared. Innovator CDMOs are paid for science and include both the best and the worst businesses here. Sterile and device makers are paid for capacity that takes years to build. Formulation contract makers are paid a fee for making tablets for Indian brand owners. The chemical company, Aarti Pharmalabs, earns most of its profit from ingredients. Syngene joined from Healthcare on 21 December 2026; Aether and Jubilant Ingrevia moved to Chemicals and Senores to Pharma the same day. This edition rests on both of each company's latest earnings calls, its FY26 annual report (auditor's remarks, related parties, contingent liabilities) and its latest credit rating, and those documents changed two calls: Cohance moves to avoid on governance, and Gland's estimate rises with its guidance.",
+        "Thirteen companies that make someone else's medicine under contract, sorted into three different businesses before anything is compared. Innovator CDMOs are paid for science and include both the best and the worst businesses here. Sterile and device makers are paid for capacity that takes years to build. Formulation contract makers are paid a fee for making tablets for Indian brand owners. Syngene joined from Healthcare on 21 December 2026; Aether and Jubilant Ingrevia moved to Chemicals and Senores to Pharma the same day. On 27 December 2026 Aarti Pharmalabs (mostly caffeine and generic ingredients) moved to Pharma API and Influx Healthtech (a contract maker of supplements) joined from Pharma Others. This edition rests on both of each company's latest earnings calls, its FY26 annual report (auditor's remarks, related parties, contingent liabilities) and its latest credit rating, and those documents changed two calls: Cohance moves to avoid on governance, and Gland's estimate rises with its guidance.",
     lastUpdated: '2026-09-28',
     asOfQuarter: 'Q1 FY27',
 
@@ -67,7 +65,6 @@ export const pharmaCdmo: SectorOverview = {
                 'Akums Drugs': [13, 9, 13, 13, 15],
                 'Innova Captab': [15, 14, 15, 15, 16],
                 'Windlas Biotech': [13, 13, 10, 11, 11],
-                'Aarti Pharmalabs': [24, 18, 24, 19, 25],
                 'Syngene International': [24, 22, 23, 29, 12],
             },
             cellNotes: {
@@ -98,14 +95,12 @@ export const pharmaCdmo: SectorOverview = {
                 'Akums Drugs': [1, -2, 15, 10, 14],
                 'Innova Captab': [20, 20, 42, 42, 34],
                 'Windlas Biotech': [20, 19, 20, 17, 18],
-                'Aarti Pharmalabs': [-31, -9, -20, 3, 39],
                 'Syngene International': [11, 2, -3, 2, -16],
             },
             cellNotes: {
                 'Syngene International': "Q1 FY27 fell 16% after Zoetis stopped taking Librela (about $50 million of revenue). Guidance is now a single-digit decline for FY27.",
                 'Gland Pharma': 'Q1 FY27: 15% in constant currency (company).',
                 'Piramal Pharma': 'Q1 FY27: currency added about 9–10% (company).',
-                'Aarti Pharmalabs': 'Q1 FY27: caffeine-family (xanthine) products were 57% of standalone revenue, at war-inflated prices; contract work was 7%.',
                 'Innova Captab': 'Q1 FY27: volume +22%; the new Jammu plant contributed ₹107cr.',
             },
         },
@@ -131,7 +126,6 @@ export const pharmaCdmo: SectorOverview = {
                 'Akums Drugs': [-16, 22, 2, 16, 15],
                 'Innova Captab': [31, 24, 19, 15, 15],
                 'Windlas Biotech': [15, 14, 18, 17, 16],
-                'Aarti Pharmalabs': [19, 16, 17, 17, 11],
                 'Syngene International': [13, 15, 15, 13, 10],
             },
             cellNotes: {
@@ -162,7 +156,6 @@ export const pharmaCdmo: SectorOverview = {
                 'Akums Drugs': [109, 111, 87, 74, 89],
                 'Innova Captab': [87, 77, 75, 101, 82],
                 'Windlas Biotech': [81, 69, 15, 14, -24],
-                'Aarti Pharmalabs': [264, 166, 197, 204, 251],
                 'Syngene International': [45, 92, 40, -23, -32],
             },
             cellNotes: {
@@ -192,7 +185,6 @@ export const pharmaCdmo: SectorOverview = {
                 'Akums Drugs': [null, 60, null, 100, 226, null],
                 'Innova Captab': [61, 59, 95, 34, 48, 57],
                 'Windlas Biotech': [17, 102, 140, 72, 100, 90],
-                'Aarti Pharmalabs': [-21, 73, 56, 71, 71, 57],
                 'Syngene International': [78, 87, 102, 112, 99, 97],
             },
             cellNotes: {
@@ -224,7 +216,6 @@ export const pharmaCdmo: SectorOverview = {
                 'Akums Drugs': [-6.2, -4.2, 4.5, 4.7, 21.8, 4.8],
                 'Innova Captab': [-2.6, -1.3, -13.0, -8.7, 3.0, -4.1],
                 'Windlas Biotech': [-1.3, -1.9, 11.3, 2.1, 4.1, 3.3],
-                'Aarti Pharmalabs': [-15.4, 6.7, 0.9, -5.4, -10.2, -3.8],
                 'Syngene International': [4.0, 9.6, 15.2, 10.9, 14.6, 11.3],
             },
             cellNotes: {
@@ -254,7 +245,6 @@ export const pharmaCdmo: SectorOverview = {
                 'Akums Drugs': [null, 1.6, 2.3, -1.0, -2.9],
                 'Innova Captab': [2.1, 1.9, 1.0, 1.5, 1.4],
                 'Windlas Biotech': [-3.3, -2.1, -2.6, -2.2, -2.2],
-                'Aarti Pharmalabs': [1.2, 0.6, 0.7, 0.9, 2.0],
                 'Syngene International': [-0.7, -0.7, -0.5, -0.8, -1.2],
             },
         },
@@ -280,7 +270,6 @@ export const pharmaCdmo: SectorOverview = {
                 'Akums Drugs': [7.0, 9.0, 7.4, 6.6, 5.3, 7.0],
                 'Innova Captab': [10.0, 8.5, 26.5, 13.8, 4.2, 12.1],
                 'Windlas Biotech': [3.2, 13.8, 6.0, 6.8, 7.5, 7.5],
-                'Aarti Pharmalabs': [11.8, 6.2, 10.7, 21.0, 24.6, 15.1],
                 'Syngene International': [18.3, 16.2, 14.6, 21.1, 9.8, 15.9],
             },
             cellNotes: {
@@ -309,7 +298,6 @@ export const pharmaCdmo: SectorOverview = {
                 'Akums Drugs': [3.6, 3.3, 3.5, 2.9, 3.0],
                 'Innova Captab': [4.4, 5.1, 3.0, 1.5, 1.9],
                 'Windlas Biotech': [5.1, 4.7, 3.5, 3.4, 4.2],
-                'Aarti Pharmalabs': [1.5, 2.1, 1.8, 1.9, 1.3],
             },
         },
     ],
@@ -347,8 +335,6 @@ export const pharmaCdmo: SectorOverview = {
                 grades: { sci: { grade: 'D', note: 'R&D 0.7–1% of revenue' }, lock: { grade: 'C', note: 'Customers can move work' }, scarce: { grade: 'C', note: 'Penem, beta-lactam, cephalosporin lines' }, reg: { grade: 'B', note: 'PIC/S approval for Jammu' }, breadth: { grade: 'B', note: 'Contract and own brands' } } },
             { company: 'Windlas Biotech', trend: 'stable', trendNote: 'Contract revenue +34% in Q2 FY27 (+29% in Q1); trade generics lost codeine cough syrups and is rebuilding; Plant 6 commercial from 28 Sep 2026.',
                 grades: { sci: { grade: 'D', note: 'Formulation development' }, lock: { grade: 'B', note: '14 consecutive record quarters' }, scarce: { grade: 'C', note: 'Injectables line new' }, reg: { grade: 'B', note: 'No issue raised' }, breadth: { grade: 'B', note: 'Many Indian brand owners' } } },
-            { company: 'Aarti Pharmalabs', trend: 'stable', trendNote: 'Among the world’s two or three largest caffeine-family (xanthine) makers; contract projects up from 21 to 37 in three years, but customers flat at about 22.',
-                grades: { sci: { grade: 'C', note: 'Small molecules; peptides in R&D only' }, lock: { grade: 'B', note: '37 commercial contract projects' }, scarce: { grade: 'C', note: 'Multipurpose capacity' }, reg: { grade: 'B', note: 'Two FDA-approved intermediate sites' }, breadth: { grade: 'C', note: 'Xanthine 57% of Q1' } } },
         ],
     },
 
@@ -733,37 +719,31 @@ export const pharmaCdmo: SectorOverview = {
             watch: 'Line 2 ramping up and Line 3 running by the start of FY28; operating cash turning positive (−₹19cr in H1 FY27); the Prestige arbitration.',
         },
         {
-            company: 'Aarti Pharmalabs', rank: 9, stance: 'CYCLICAL', segment: CHEM,
-            what: "Mostly a maker of caffeine and related xanthines (57% of Q1 standalone revenue), plus generic APIs and a contract business for innovators (7% of Q1).",
-            view: "**A caffeine company with a contract option.** Q1 grew 39% on caffeine prices management expects to fall back about halfway. FY26 profit fell 36%, borrowings rose to ₹754cr, return on capital fell to 11%, and its auditor highlighted a missed forward contract that cost ₹29.7cr. The contract business did ₹37cr in Q1 and about ₹79cr in Q2 against a 40–50% growth guide, kept on 29 Oct 2026; Q2 revenue rose 46% at a 22% margin. But H1 operating cash was only ₹30cr and borrowings rose to about ₹836cr at September (filing). The price needs about {need:Aarti Pharmalabs|20}% a year against my ~12%. 30 Oct 2026: the CFO resigned and the auditor flagged a contested ₹59.5cr stamp-duty demand from a past demerger; stays wait.",
-            watch: 'Contract revenue of ₹350cr-plus in the last three quarters; caffeine prices; borrowings (about ₹836cr at September) as Atali Block 2 is built for H2 FY28; any further promoter selling after promoter-group members sold 2.8% of the company in September.',
-        },
-        {
-            company: 'Piramal Pharma', rank: 10, stance: 'TURNAROUND', segment: INNOV,
+            company: 'Piramal Pharma', rank: 9, stance: 'TURNAROUND', segment: INNOV,
             what: "A global contract developer and manufacturer (about 52% of Q1 revenue) with sites in India, the US, the UK and Canada, plus hospital generics and Indian consumer brands.",
             view: "**Good assets, no returns yet.** Q1 revenue rose 17% and the company margin 400 basis points, but 9–10 points of growth was currency and it still lost money after tax. Net debt is about 3.6–4.3 times operating profit, above CARE's downgrade line, Carlyle's 18% stake is pledged, and Morpeth drew seven FDA observations. On 27 October 2026 it raised its FY27 revenue growth outlook to 19–20%, with 'meaningfully higher profitability'. No growth estimate until it earns.",
             watch: 'The FY27 margin clearing 16% with net debt below 3 times EBITDA; Morpeth closing without escalation; overseas site utilisation.',
         },
         {
-            company: 'Jubilant Pharmova', rank: 11, stance: 'TURNAROUND', segment: STERILE,
+            company: 'Jubilant Pharmova', rank: 10, stance: 'TURNAROUND', segment: STERILE,
             what: "Radiopharmaceuticals, allergy treatments, sterile fill-and-finish at Spokane (US) and Montreal (Canada), discovery research, APIs and generics.",
             view: "**Spokane is working; Montreal is not.** Spokane revenue rose 48% in FY26 at a 27% margin and Line 3 should reach peak revenue 18–24 months early. But Montreal is under an FDA warning letter and lost about ₹72cr in Q1 alone, starving radiopharma of its best-margin kits, and net debt rose to ₹2,338cr at June (company). The price needs about {need:Jubilant Pharmova|22}% a year against my ~12%.",
             watch: 'H2 margin at 17–18%; FDA approvals for Line 3 products; the MIBG filing in H2 FY27.',
         },
         {
-            company: 'Cohance Lifesciences', rank: 12, stance: 'AVOID', segment: INNOV,
+            company: 'Cohance Lifesciences', rank: 11, stance: 'AVOID', segment: INNOV,
             what: "Formerly Suven Pharmaceuticals, controlled by Advent International: small-molecule contract manufacturing, conjugate payloads (NJ Bio, US), oligonucleotide building blocks, niche APIs and chemicals.",
             view: "**Now a governance problem as well as a business one.** Q1 revenue fell 23% at a 2.2% adjusted margin, and return on capital has fallen from 41% to 6%. On top of that, the promoter has pledged 94.6% of its stake, Crisil cut its rating to BB ‘issuer not cooperating’ before withdrawing it, the auditors reported a suspected fraud, the CFO left, and four sites carry FDA findings. On 6 Nov 2026 the Telangana pollution board ordered its Suryapet site shut after a worker died in an accident; on 8 Dec it lifted the closure for three months on conditions, and manufacturing resumes within the permitted scope. The price needs about {need:Cohance Lifesciences|40}% a year against my ~10%.",
             watch: 'The Suryapet site keeping its permission beyond the three-month reprieve of 8 Dec 2026, and what the month-long shutdown cost; its plan due by December 2026; the second destocked molecule reordering; clean FDA outcomes and any change in the promoter pledge.',
         },
         {
-            company: 'Dishman Carbogen (Carbogen Amcis)', rank: 13, stance: 'AVOID', segment: INNOV,
+            company: 'Dishman Carbogen (Carbogen Amcis)', rank: 12, stance: 'AVOID', segment: INNOV,
             what: "Contract development and manufacturing through Swiss-based Carbogen Amcis and Indian sites, plus cholesterol and vitamin D products, with about ₹4,800cr of goodwill.",
             view: "**A real conjugate franchise trapped in a weak balance sheet.** FY26 operating profit of ₹566cr was eaten by depreciation and ₹174cr of interest, Q1 lost ₹58cr when one order slipped, and FY27 growth was cut to single digits. Its auditor flagged a breached covenant, India Ratings downgraded it, and its fix is a promoter loan of up to CHF 200m that has slipped a quarter. No growth estimate.",
             watch: 'The promoter loan arriving and interest falling below the ₹35–40cr a quarter management expects without it; covenant waivers closed; net debt below CHF 140m.',
         },
         {
-            company: 'Syngene International', rank: 14, stance: 'TURNAROUND', segment: INNOV,
+            company: 'Syngene International', rank: 13, stance: 'TURNAROUND', segment: INNOV,
             what: "India's largest listed contract research, development and manufacturing company for drug makers, with about 400 clients and plants in Bengaluru, Hyderabad, Mangaluru and Baltimore; 52.6% owned by Biocon.",
             view: "**A turnaround with a strong balance sheet.** It holds ₹1,541cr of net cash by its own June count (₹1,116cr on Screener), is rated AA+ and has BMS signed to 2035. But dollar revenue has been flat for three years, Q1 revenue fell 16% after losing Librela, FY27 guidance was cut within 90 days, return on capital is down to 10%, and the CEO, general counsel and an independent director have left; on 27 October 2026 the CFO resigned too (staying until at least the end of Q3) as Q2 revenue fell 9% to ₹833cr. The price needs about {need:Syngene International|24–25}% a year against my ~15% from a depressed base.",
             watch: 'H2 margin reaching 27–30% (CRISIL’s trigger is 25%); named manufacturing wins at Bayview; no further guidance cuts.',

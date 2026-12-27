@@ -2,6 +2,163 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const pharmaOthersCharts: Record<string, ProfileCharts> = {
+    "NGL Fine-Chem": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 48
+                },
+                {
+                    "label": "Power and factory costs",
+                    "share": 18
+                },
+                {
+                    "label": "Staff",
+                    "share": 13
+                },
+                {
+                    "label": "Other costs",
+                    "share": 5
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 16
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Acetic acid (a common chemical input) price",
+            "periods": [
+                "Q1 FY24",
+                "Q2 FY24",
+                "Q3 FY24",
+                "Q4 FY24",
+                "Q1 FY25",
+                "Q2 FY25",
+                "Q3 FY25",
+                "Q4 FY25",
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q3 FY26",
+                "Q4 FY26",
+                "Q1 FY27"
+            ],
+            "margin": [
+                14.1,
+                17.5,
+                15.9,
+                16.0,
+                9.9,
+                12.9,
+                5.6,
+                6.3,
+                10.6,
+                14.2,
+                17.2,
+                14.1,
+                16.5
+            ],
+            "index": [
+                100,
+                101,
+                104,
+                104,
+                98,
+                94,
+                91,
+                93,
+                92,
+                88,
+                87,
+                94,
+                107
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                68.0,
+                35.0,
+                54.0,
+                35.0,
+                80.0
+            ],
+            "ocf": [
+                14.0,
+                35.0,
+                20.0,
+                32.0,
+                43.0
+            ],
+            "fcf": [
+                -42.0,
+                4.0,
+                -9.0,
+                -42.0,
+                -47.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "29.5x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "21.5x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹118cr",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "53%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "16%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                74,
+                95
+            ],
+            "inventoryDays": [
+                137,
+                106
+            ],
+            "payableDays": [
+                91,
+                97
+            ],
+            "cycleDays": [
+                120,
+                104
+            ],
+            "absorbed5y": -110,
+            "receivables5y": -93,
+            "inventory5y": -32,
+            "payables5y": 36
+        }
+    },
     "Sudeep Pharma": {
         "costSplit": {
             "year": "FY26",
@@ -990,219 +1147,16 @@ export const pharmaOthersCharts: Record<string, ProfileCharts> = {
             "note": "Only four years are filed."
         }
     },
-    "Amanta Healthcare": {
-        "stats": [
-            {
-                "label": "P/E",
-                "value": "40.7x"
-            },
-            {
-                "label": "EV/EBITDA",
-                "value": "13.0x",
-                "note": "Market value plus net debt, ÷ operating profit over the last year."
-            },
-            {
-                "label": "Net debt",
-                "value": "₹151cr",
-                "note": "Borrowings minus cash and fixed deposits, March 2026."
-            },
-            {
-                "label": "Operating margin FY26",
-                "value": "21%"
-            },
-            {
-                "label": "Capacity use",
-                "value": "96%",
-                "note": "Across LVP, SVP and SteriPort lines, FY26 (annual report)."
-            }
-        ],
-        "statsAsOf": "21 Oct 2026",
-        "costSplit": {
-            "year": "FY26",
-            "parts": [
-                {
-                    "label": "Materials",
-                    "share": 34
-                },
-                {
-                    "label": "Staff",
-                    "share": 15
-                },
-                {
-                    "label": "Other costs (incl. power)",
-                    "share": 30
-                },
-                {
-                    "label": "Operating profit",
-                    "share": 21
-                }
-            ],
-            "note": "From the FY26 P&L in the Q1 FY27 investor presentation; materials include bought-in goods and changes in stock."
-        },
-        "workingCapital": {
-            "fromYear": "FY22",
-            "toYear": "FY26",
-            "debtorDays": [
-                73,
-                55
-            ],
-            "inventoryDays": [
-                338,
-                530
-            ],
-            "payableDays": [
-                185,
-                230
-            ],
-            "cycleDays": [
-                226,
-                354
-            ],
-            "absorbed5y": null,
-            "receivables5y": null,
-            "inventory5y": null,
-            "payables5y": null
-        },
-        "profitVsCash": {
-            "years": [
-                "FY22",
-                "FY23",
-                "FY24",
-                "FY25",
-                "FY26"
-            ],
-            "ebitda": [
-                52,
-                53,
-                58,
-                60,
-                60
-            ],
-            "ocf": [
-                62,
-                43,
-                58,
-                47,
-                48
-            ],
-            "fcf": [
-                52,
-                36,
-                46,
-                26,
-                -32
-            ],
-            "note": "FY26 free cash is negative because of the new SteriPort, SVP and solar capex."
-        }
-    },
-    "Influx Healthtech": {
-        "stats": [
-            {
-                "label": "P/E",
-                "value": "32.2x"
-            },
-            {
-                "label": "EV/EBITDA",
-                "value": "19.8x",
-                "note": "Market value minus net cash, ÷ operating profit over the last two half-years."
-            },
-            {
-                "label": "Net cash",
-                "value": "₹25cr",
-                "note": "No borrowings; cash as stated by the company for March 2026."
-            },
-            {
-                "label": "Operating margin FY26",
-                "value": "20%"
-            },
-            {
-                "label": "Top 10 clients",
-                "value": "49%",
-                "note": "Share of revenue per the investor presentation, as an analyst quoted it on the call; the MD put his top 10–20 clients at 30–40%."
-            }
-        ],
-        "statsAsOf": "21 Oct 2026",
-        "costSplit": {
-            "year": "FY26",
-            "parts": [
-                {
-                    "label": "Materials",
-                    "share": 59
-                },
-                {
-                    "label": "Staff",
-                    "share": 8
-                },
-                {
-                    "label": "Other costs",
-                    "share": 13
-                },
-                {
-                    "label": "Operating profit",
-                    "share": 20
-                }
-            ],
-            "note": "FY26 P&L, annual report. Materials include changes in stock."
-        },
-        "workingCapital": {
-            "fromYear": "FY22",
-            "toYear": "FY26",
-            "debtorDays": [
-                64,
-                84
-            ],
-            "inventoryDays": [
-                14,
-                98
-            ],
-            "payableDays": [
-                88,
-                118
-            ],
-            "cycleDays": [
-                -10,
-                64
-            ],
-            "absorbed5y": null,
-            "receivables5y": null,
-            "inventory5y": null,
-            "payables5y": null
-        },
-        "profitVsCash": {
-            "years": [
-                "FY22",
-                "FY23",
-                "FY24",
-                "FY25",
-                "FY26"
-            ],
-            "ebitda": [
-                6,
-                11,
-                17,
-                21,
-                30
-            ],
-            "ocf": [
-                4,
-                7,
-                9,
-                7,
-                4
-            ],
-            "fcf": [
-                1,
-                2,
-                1,
-                -1,
-                -21
-            ]
-        }
-    }
 };
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const pharmaOthersValuationInputs: Record<string, ValuationInput> = {
+    "NGL Fine-Chem": {
+        "netDebt": 118,
+        "ttmEbitda": 84.0,
+        "mcapAtWriting": 1687.0,
+        "peAtWriting": 29.5
+    },
     "Sudeep Pharma": {
         "netDebt": 35,
         "ttmEbitda": 233.0,
@@ -1257,16 +1211,4 @@ export const pharmaOthersValuationInputs: Record<string, ValuationInput> = {
         "mcapAtWriting": 510,
         "peAtWriting": 20.3
     },
-    "Amanta Healthcare": {
-        "netDebt": 151,
-        "ttmEbitda": 59.5,
-        "mcapAtWriting": 624,
-        "peAtWriting": 40.7
-    },
-    "Influx Healthtech": {
-        "netDebt": -25,
-        "ttmEbitda": 29.9,
-        "mcapAtWriting": 616,
-        "peAtWriting": 32.2
-    }
 };

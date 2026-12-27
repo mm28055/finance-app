@@ -21993,7 +21993,7 @@
   {
    "id": "ngl-fine-chem-q2fy27-1",
    "company": "NGL Fine-Chem",
-   "sector": "Pharma API",
+   "sector": "Pharma Others",
    "text": "Revenue above ₹150cr a quarter, the level management says it needs to stabilise (Q1: ₹139cr)",
    "metric": "revenue",
    "op": ">=",
@@ -22010,7 +22010,7 @@
   {
    "id": "ngl-fine-chem-q2fy27-2",
    "company": "NGL Fine-Chem",
-   "sector": "Pharma API",
+   "sector": "Pharma Others",
    "text": "Operating margin holding inside the guided 15–18% as Phase 2 costs start",
    "metric": "ebitdaMargin",
    "op": ">=",
@@ -22027,7 +22027,7 @@
   {
    "id": "ngl-fine-chem-q2fy27-3",
    "company": "NGL Fine-Chem",
-   "sector": "Pharma API",
+   "sector": "Pharma Others",
    "text": "Three pending European certificates approved",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -22668,7 +22668,7 @@
   {
    "id": "aarti-pharmalabs-q4fy27-1",
    "company": "Aarti Pharmalabs",
-   "sector": "Pharma CDMO",
+   "sector": "Pharma API",
    "text": "Contract revenue of ₹350cr-plus over the last three quarters (40–50% growth for the year, H2-heavy)",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
@@ -22685,7 +22685,7 @@
   {
    "id": "aarti-pharmalabs-q2fy27-1",
    "company": "Aarti Pharmalabs",
-   "sector": "Pharma CDMO",
+   "sector": "Pharma API",
    "text": "Borrowings (₹754cr) contained as Atali Block 2 is built",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -41736,7 +41736,7 @@
   {
    "id": "ngl-fine-chem-tarapur-phase2-m1",
    "company": "NGL Fine-Chem",
-   "sector": "Pharma API",
+   "sector": "Pharma Others",
    "text": "Phase II commissioned",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
@@ -41752,7 +41752,7 @@
   {
    "id": "ngl-fine-chem-tarapur-phase2-m2",
    "company": "NGL Fine-Chem",
-   "sector": "Pharma API",
+   "sector": "Pharma Others",
    "text": "Commercial production from Phase II (H2 FY27)",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
@@ -42062,7 +42062,7 @@
   {
    "id": "aarti-pharmalabs-xanthine-m1",
    "company": "Aarti Pharmalabs",
-   "sector": "Pharma CDMO",
+   "sector": "Pharma API",
    "text": "Caffeine capacity above 80% used",
    "due": "Q4 FY28",
    "createdOn": "2026-09-29",
@@ -49637,7 +49637,7 @@
   {
    "id": "amanta-q2fy27-1",
    "company": "Amanta Healthcare",
-   "sector": "Pharma Others",
+   "sector": "Pharma",
    "text": "SteriPort Line 3 (5.4 crore more bottles a year) in commercial production from late August 2026 after the state FDA inspection, four to five months later than first planned; management said Q2 would gain only September's output",
    "due": "Q2 FY27",
    "ifMet": "The main FY27 growth engine is running",
@@ -49654,7 +49654,7 @@
   {
    "id": "amanta-q4fy27-1",
    "company": "Amanta Healthcare",
-   "sector": "Pharma Others",
+   "sector": "Pharma",
    "text": "FY27 revenue of about ₹370cr (about 28% growth on ₹288cr), with roughly ₹70cr coming from the new SteriPort line in its first seven months",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -49676,7 +49676,7 @@
   {
    "id": "amanta-q4fy27-2",
    "company": "Amanta Healthcare",
-   "sector": "Pharma Others",
+   "sector": "Pharma",
    "text": "FY27 EBITDA margin of 25–26% (plus or minus a point), from operating leverage and ₹9cr a year of solar savings; the company's figure includes other income (FY26: about 22% on its basis, 21% on Screener's)",
    "metric": "fyEbitdaMargin",
    "op": ">=",
@@ -49691,7 +49691,7 @@
   {
    "id": "amanta-q4fy27-3",
    "company": "Amanta Healthcare",
-   "sector": "Pharma Others",
+   "sector": "Pharma",
    "text": "New small-volume (SVP) line for inhalation, eye-drop and diluent exports commercial by February–March 2027, after factory acceptance in the US in November",
    "due": "Q4 FY27",
    "ifMet": "The export growth leg for FY28 is in place",
@@ -49711,7 +49711,7 @@
   {
    "id": "influx-h1fy27-1",
    "company": "Influx Healthtech",
-   "sector": "Pharma Others",
+   "sector": "Pharma CDMO",
    "text": "The new 75,000 sq ft nutraceutical plant (2.5 times today's capacity) and the Olahey ready-to-drink beverage plant ready and applying for licences by July–August 2026, as the MD said on 22 May",
    "due": "H1 FY27",
    "ifMet": "The capacity behind the ₹450–500cr FY29 target is in place",
@@ -49728,7 +49728,7 @@
   {
    "id": "influx-q4fy27-1",
    "company": "Influx Healthtech",
-   "sector": "Pharma Others",
+   "sector": "Pharma CDMO",
    "text": "FY27 revenue growth of at least 25% (the 'minimum' of the 25–30% guide; ₹183cr or more on FY26's ₹147cr), with ₹40–50cr hoped for from the new plant in H2",
    "metric": "fyRevenueGrowth",
    "op": ">=",
@@ -49750,7 +49750,7 @@
   {
    "id": "influx-q4fy27-2",
    "company": "Influx Healthtech",
-   "sector": "Pharma Others",
+   "sector": "Pharma CDMO",
    "text": "FY27 EBITDA margin of 20–22%, as guided (FY26: 20.3%, the same basis as Screener's, excluding other income), with net margin near 14%",
    "metric": "fyEbitdaMargin",
    "op": "between",
@@ -52542,7 +52542,7 @@
   {
    "id": "amanta-healthcare-steriport-line3-m1",
    "company": "Amanta Healthcare",
-   "sector": "Pharma Others",
+   "sector": "Pharma",
    "text": "SteriPort Line 3 at full use in FY28, worth about ₹110–120cr of revenue a year (company guides FY28 revenue about ₹425cr with all lines live)",
    "due": "Q4 FY28",
    "createdOn": "2026-11-07",
@@ -52560,7 +52560,7 @@
   {
    "id": "amanta-healthcare-svp-line-m1",
    "company": "Amanta Healthcare",
-   "sector": "Pharma Others",
+   "sector": "Pharma",
    "text": "Factory acceptance of the SVP line at the maker in the US (November 2026)",
    "due": "Q3 FY27",
    "createdOn": "2026-11-07",
@@ -53015,7 +53015,7 @@
   {
    "id": "influx-healthtech-nutra-plant-m1",
    "company": "Influx Healthtech",
-   "sector": "Pharma Others",
+   "sector": "Pharma CDMO",
    "text": "New nutraceutical plant operational, licences applied for (August 2026, per the 10 July update)",
    "due": "Q2 FY27",
    "createdOn": "2026-11-07",
@@ -53031,7 +53031,7 @@
   {
    "id": "influx-healthtech-nutra-plant-m2",
    "company": "Influx Healthtech",
-   "sector": "Pharma Others",
+   "sector": "Pharma CDMO",
    "text": "New plant brings in ₹40–50cr of revenue in H2 FY27",
    "due": "Q4 FY27",
    "createdOn": "2026-11-07",
@@ -53049,7 +53049,7 @@
   {
    "id": "influx-healthtech-nutra-plant-m3",
    "company": "Influx Healthtech",
-   "sector": "Pharma Others",
+   "sector": "Pharma CDMO",
    "text": "Revenue of ₹450–500cr by FY29 as the new plant fills (a three-year plan, said May 2026)",
    "due": "Q4 FY29",
    "createdOn": "2026-11-07",
@@ -53067,7 +53067,7 @@
   {
    "id": "influx-healthtech-olahey-beverages-m1",
    "company": "Influx Healthtech",
-   "sector": "Pharma Others",
+   "sector": "Pharma CDMO",
    "text": "Olahey beverage lines ready and licence applied for (around August 2026)",
    "due": "Q2 FY27",
    "createdOn": "2026-11-07",
@@ -57601,7 +57601,7 @@
   {
    "id": "aarti-pharmalabs-q3fy27-1",
    "company": "Aarti Pharmalabs",
-   "sector": "Pharma CDMO",
+   "sector": "Pharma API",
    "text": "Full capitalization of Atali Phase 1 and Phase 1B assets completed in Q3 FY27",
    "due": "Q3 FY27",
    "ifMet": "CDMO capacity additions stay on track to support second-half ramp-up",
@@ -58359,7 +58359,7 @@
   {
    "id": "amanta-healthcare-q4fy27-1",
    "company": "Amanta Healthcare",
-   "sector": "Pharma Others",
+   "sector": "Pharma",
    "text": "SteriPort Line 3 contributes about ₹60cr to FY27 revenue",
    "due": "Q4 FY27",
    "replaces": "amanta-q4fy27-1",
@@ -58371,7 +58371,7 @@
   {
    "id": "amanta-healthcare-q1fy28-1",
    "company": "Amanta Healthcare",
-   "sector": "Pharma Others",
+   "sector": "Pharma",
    "text": "Expanded SVP facility commercial in Q1 FY28",
    "due": "Q1 FY28",
    "replaces": "amanta-q4fy27-3",
@@ -58383,7 +58383,7 @@
   {
    "id": "amanta-healthcare-q3fy27-1",
    "company": "Amanta Healthcare",
-   "sector": "Pharma Others",
+   "sector": "Pharma",
    "text": "Factory acceptance of the SVP line in the US completed (13–19 December 2026)",
    "due": "Q3 FY27",
    "replaces": "amanta-healthcare-svp-line-m1",
@@ -58395,7 +58395,7 @@
   {
    "id": "amanta-healthcare-q3fy27-2",
    "company": "Amanta Healthcare",
-   "sector": "Pharma Others",
+   "sector": "Pharma",
    "text": "SteriPort Line 3 reaches full (100%) capacity utilization by 20 November 2026 (running at ~55% in early November)",
    "due": "Q3 FY27",
    "ifMet": "confirms swift ramp-up to support projected H2 FY27 revenue growth",
@@ -63982,7 +63982,7 @@
   {
    "id": "influx-healthtech-q4fy27-1",
    "company": "Influx Healthtech",
-   "sector": "Pharma Others",
+   "sector": "Pharma CDMO",
    "text": "New plant contributes ₹20–25cr of revenue in H2 FY27",
    "due": "Q4 FY27",
    "replaces": "influx-healthtech-nutra-plant-m2",
@@ -67096,7 +67096,7 @@
   {
    "id": "ngl-fine-chem-q3fy27-1",
    "company": "NGL Fine-Chem",
-   "sector": "Pharma API",
+   "sector": "Pharma Others",
    "text": "US sponsor customer submits regulatory filings by December 2026 to trigger USFDA plant audit",
    "due": "Q3 FY27",
    "ifMet": "Triggers scheduling of NGL's first USFDA facility inspection.",

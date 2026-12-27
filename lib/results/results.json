@@ -12481,7 +12481,7 @@
   },
   {
    "company": "NGL Fine-Chem",
-   "sector": "Pharma API",
+   "sector": "Pharma Others",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-11-06",
    "readOn": "2026-11-07",
@@ -23010,7 +23010,7 @@
   },
   {
    "company": "Influx Healthtech",
-   "sector": "Pharma Others",
+   "sector": "Pharma CDMO",
    "quarter": "H1 FY27",
    "resultsDate": "2026-11-04",
    "readOn": "2026-11-06",
@@ -26794,7 +26794,7 @@
   },
   {
    "company": "Amanta Healthcare",
-   "sector": "Pharma Others",
+   "sector": "Pharma",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-11-03",
    "readOn": "2026-11-04",
@@ -43430,7 +43430,7 @@
   },
   {
    "company": "Aarti Pharmalabs",
-   "sector": "Pharma CDMO",
+   "sector": "Pharma API",
    "quarter": "Q2 FY27",
    "resultsDate": "2026-10-28",
    "readOn": "2026-10-30",

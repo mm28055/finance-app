@@ -25,11 +25,11 @@ const intro: OverviewSection[] = [
             },
             {
                 label: 'Animal health',
-                text: "Medicines and ingredients for livestock and pets, plus human drug ingredients after a merger (Sequent, now Viyash); poultry and animal vaccines (Hester); and blood-test machines and the reagents they use (Q-Line).",
+                text: "Medicines and ingredients for livestock and pets, plus human drug ingredients after a merger (Sequent, now Viyash); poultry and animal vaccines (Hester); and ingredients for animal medicines (NGL).",
             },
             {
                 label: 'Care for patients',
-                text: "Ayurvedic hospitals and clinics treating liver, kidney and lifestyle diseases (Jeena Sikho), and Davaindia, a chain of pharmacies selling its own low-priced generic medicines (Zota).",
+                text: "Ayurvedic hospitals and clinics treating liver, kidney and lifestyle diseases (Jeena Sikho, KRM).",
             },
         ],
     },
@@ -43,8 +43,8 @@ const intro: OverviewSection[] = [
                 columns: ['Model', 'Who', 'How the price is set', 'How fast the cash comes'],
                 rows: [
                     ['**Ingredients for manufacturers**', 'Sudeep, Accent, Sigachi, Advanced Enzyme, Hexagon, Sequent', 'Contracts with drug and food makers, once the ingredient is approved in their product', 'Normal credit; long production cycles tie up stock'],
-                    ['**Farmers, vets and labs**', 'Hester, Q-Line, Sequent', 'Price lists and government tenders', 'Slow for government buyers'],
-                    ['**Patients directly**', 'Jeena Sikho, Zota', 'The clinic or store sets the price; patients pay on the spot', 'Fast, but new clinics and stores cost money up front'],
+                    ['**Farmers, vets and animal-medicine makers**', 'Hester, NGL, Sequent', 'Price lists and government tenders', 'Slow for government buyers'],
+                    ['**Patients directly**', 'Jeena Sikho, KRM', 'The clinic sets the price; patients pay on the spot', 'Fast, but new clinics cost money up front'],
                 ],
             },
         ],
@@ -349,207 +349,35 @@ const profiles: BusinessProfile[] = [
         charts: pharmaOthersCharts["KRM Ayurveda"],
     },
     {
-        "company": "Amanta Healthcare",
-        "segment": "Contract and hospital-product makers",
-        "inShort": [
-            "**A Gujarat maker of IV fluids and other sterile liquids in plastic bottles**, led by SteriPort, a polypropylene IV bottle it says holds 50–60% of its niche, plus small-volume eye drops, inhalation solutions and diluents mostly for export.",
-            "**Good:** plants run at about 96% and a new SteriPort line nearly doubles that platform's capacity from September 2026; 84–119% of operating profit has turned into cash in each of the last five years. **Bad:** revenue has barely grown (₹280cr in FY24, ₹288cr in FY26), return on capital is only 11–12%, net debt is about ₹151cr even after the IPO, and everything is made at one site.",
-            "**Verdict:** At about 41 times earnings the price assumes the new lines lift margins to 25%; I want to see the new SteriPort line selling and the margin rise first."
+        company: 'NGL Fine-Chem',
+        inShort: ["**Makes active ingredients for animal medicines**, mostly dewormers and anti-parasite drugs for farm animals, sold largely in unregulated markets in India, Asia and Latin America.", "**Good:** revenue up 36% in FY26 and the margin back to 16–17% after a price war. **Bad:** about 60 Indian and Chinese rivals, a new plant that cost 31% more than planned and came a quarter late, borrowings of ₹123cr against a promised ₹95cr cap, and free cash flow negative in four of five years.", "**Verdict:** The recovery is real, but the MD does not expect 20%-plus margins for two to three years."],
+        tagline: "A veterinary API maker trying to move from price-driven unregulated markets into regulated US and European supply.",
+        revenue: '₹501cr (FY26, consolidated)',
+        products: [
+            { name: 'Dewormers (anthelmintics)', text: "Treat worms in cattle, sheep and poultry. Volume comes from farm animals: as the MD put it, a cow weighs 1,000 kilos and a dog 40, so a cow needs far more medicine." },
+            { name: 'Antiprotozoals', text: "Treat single-cell parasites in livestock and poultry; one of its two founding therapy groups." },
+            { name: 'Tick and flea drugs (ectoparasiticides)', text: "Includes Fluralaner, a pet tick drug that came off patent in 2025 and which NGL now sells; it has also developed Afoxolaner ahead of that drug's patent expiry in 2–2.5 years." },
+            { name: 'Intermediates and other products', text: "About 45 active ingredients in all, up from about 20 three years ago, plus intermediates, phosphorus supplements and two human APIs." },
         ],
-        "tagline": "An Ahmedabad-based maker of IV fluids, injectable formulations, diluents, eye drops and respiratory solutions in plastic containers, with one plant at Hariyala, Kheda, listed in September 2025.",
-        "revenue": "₹288cr (FY26, standalone)",
-        "products": [
-            {
-                "name": "SteriPort IV bottles",
-                "text": "Two-port polypropylene bottles made by injection stretch blow moulding (ISBM), which it says it brought to India first, used in intensive care, cancer, children's and anaesthesia care; about 44% of revenue. Capacity 6.6 crore bottles at 91% use, rising to about 12 crore with Line 3."
-            },
-            {
-                "name": "Conventional IV fluids and infusion formulations (LVP)",
-                "text": "Saline, dextrose, Ringer lactate and infusions such as paracetamol, ciprofloxacin, metronidazole and fluconazole in blow-fill-seal and single-port bottles; 5.7 crore units of capacity."
-            },
-            {
-                "name": "Small-volume parenterals (SVP)",
-                "text": "Diluents (water for injection), injections, eye drops, nebuliser solutions and irrigation fluids in 2–100 ml blow-fill-seal packs; about 20% of FY26 revenue at a 22–27% margin, 90% exported, more than 60% of that to advanced markets such as the UK and Ireland. A new line is due in Q4 FY27."
-            }
+        revenueText: "**Animal APIs were 95% of Q1 FY27 revenue.** The company does not publish a split by market; most sales go to unregulated markets in India, Asia-Pacific and Latin America, with Europe small and the US not yet started. **Top 10 customers were 38% of Q1 FY27 sales (29% in Q4) and top 10 products 68%**, so concentration is rising. Management aims for ₹150cr-plus a quarter; Q1 FY27 was ₹139cr (+34%).",
+        mixes: [
+            { caption: 'Revenue by business, Q1 FY27 (company)', parts: [{ label: 'Animal APIs', share: 95 }, { label: 'Other', share: 5 }] },
         ],
-        "revenueText": "By therapy, **fluid therapy was 63% of revenue**, formulations 17%, diluents and injectables 9%, eye drops 2%, respiratory 5% and irrigation 5%. **About 68% of revenue is domestic**, sold as branded generics to hospitals through 320+ distributors, and 32% exported to 21 countries, with 47 products registered in 120 jurisdictions. SteriPort is about 42–44% of revenue. Q1 FY27 revenue was ₹69cr, up 5%, on unchanged capacity.",
-        "mixes": [
-            {
-                "caption": "Revenue by therapy, FY26 (company presentation)",
-                "parts": [
-                    {
-                        "label": "Fluid therapy (IV fluids)",
-                        "share": 63
-                    },
-                    {
-                        "label": "Formulations",
-                        "share": 17
-                    },
-                    {
-                        "label": "Diluents and injectables",
-                        "share": 9
-                    },
-                    {
-                        "label": "Respiratory",
-                        "share": 5
-                    },
-                    {
-                        "label": "Irrigation",
-                        "share": 5
-                    },
-                    {
-                        "label": "Ophthalmic",
-                        "share": 2
-                    }
-                ],
-                "note": "Shares as shown in the presentation; they add to 101 because of rounding."
-            },
-            {
-                "caption": "Domestic vs export, FY26 (annual report)",
-                "parts": [
-                    {
-                        "label": "India",
-                        "share": 68
-                    },
-                    {
-                        "label": "Exports",
-                        "share": 32
-                    }
-                ]
-            }
+        customers: ["**Veterinary formulators in India, Asia, Latin America and Africa**, buying on orders and some fixed-price contracts. It added 47 customer registrations in one quarter, counting each country separately.", "**European animal-health companies**, served under 3 approved European certificates (CEPs), with 3 more expected by end-2026.", "**US formulators (not yet)**: 5 US veterinary master files are filed and 6 more planned. The world's five largest animal-health companies are not yet customers."],
+        difficulty: { level: 'Medium', text: "Veterinary ingredients are simpler than niche human APIs, and unregulated buyers ask for little paperwork, which is why about 20 Indian and 40 Chinese makers compete. Regulated markets are harder: each product needs a master file (a confidential dossier telling regulators how it is made), and the plant must pass US FDA and European inspections." },
+        moat: "In unregulated markets little stops a buyer switching to a cheaper Chinese supplier. Once a US or European customer names NGL in its approval, switching needs a refiling, but that moat is still being built.",
+        salesDrivers: ["**Chinese pricing**: Chinese makers set the price. They held prices in March–April despite higher costs, then started raising them from May, which the MD called “a big relief”.", "**Range and reach**: about 45 ingredients (9–10 added a year) and better penetration in Latin America drove FY26's 36% growth.", "**Capacity**: Phase 1 is 70–80% used and NGL outsources about 20% of its intermediates. Phase 2 at Tarapur (five clean rooms) commissions in early Q2 FY27, with commercial output from H2 and ₹350–400cr of peak revenue over 3–4 years.", "**Regulatory approvals**: Europe from the second half of FY27 and the US from FY28, depending on when a customer files and the FDA inspects. Management expects regulated sales to earn 3–5 points more margin."],
+        inputs: "**Chemical intermediates and solvents**, part made in-house and about 20% of intermediate needs outsourced. Materials were 48% of sales in FY26 and have been 47–51% for five years. Power and factory costs were 18%.",
+        costEffect: "**Partly passed on, with a lag.** Part of its sales are on fixed-price contracts, so the Q4 FY26 jump in freight and raw-material costs could not be passed on at once; partial price increases went through in Q1 FY27. **Rule of thumb:** a 10% rise in material costs not passed on would cut the margin by about 5 points (16% to 11%). **What happened:** its real inputs have no Indian price index, so the chart uses India's acetic-acid price index as a stand-in for chemical inputs; it rose about 7% from Q1 FY24 to Q1 FY27, while the margin moved from 14% to 17%. The real driver was Chinese oversupply: selling prices fell through 2024–25 and the margin dropped to about 6% in the second half of FY25, then recovered with volume and firmer prices.",
+        competitors: [
+            { name: 'Chinese veterinary API makers (about 40)', note: 'Set prices in most of its products and hold large capacity; the MD says oversupply will take years to clear.' },
+            { name: 'Indian veterinary API makers (about 20), such as Sequent Scientific', note: 'Compete in the same unregulated markets; competition is “the same” as before, per the MD.' },
+            { name: 'Established US and European suppliers', note: 'Regulated buyers usually already have two suppliers; NGL pitches itself as a non-Chinese extra source.' },
         ],
-        "customers": [
-            "**Indian hospitals**, especially intensive-care, cancer, children's and anaesthesia departments, reached through 320+ distributors and stockists and about 100 sales staff.",
-            "**Export buyers in the UK and Ireland** (more than 20 years of presence) and in emerging markets such as the Philippines, Cambodia, Sudan and Zimbabwe; earlier it sold diluents in Australia and Canada.",
-            "**Product-partnering customers** in South Korea, Thailand and other markets."
-        ],
-        "difficulty": {
-            "level": "Medium",
-            "text": "Sterile liquids need aseptic plants, long quarantine and validation, and regulatory approvals, and ISBM bottles need specialised machines. But IV fluids are a commodity with many Indian makers, and the advanced-market ambitions need new PIC/S approvals."
-        },
-        "moat": "A head start in polypropylene SteriPort bottles that hospital specialists prefer, a brand built over 30 years, and plants running near full. The weakness is price competition from large multinationals and Indian rivals in basic IV fluids, and dependence on one site and one product platform.",
-        "salesDrivers": [
-            "**Capacity**: SteriPort Line 3 (₹90cr) adds about ₹110–120cr of annual revenue at full use within 12 months; the SVP line (₹30cr) starts in Q4 FY27.",
-            "**Guidance**: FY27 revenue about ₹370cr and FY28 about ₹425cr, with a 25–26% EBITDA margin (about ₹116cr in FY28) and interest of ₹21cr in FY27 and ₹18–19cr in FY28.",
-            "**Solar power**: a 10.8 MW captive plant (₹34.8cr, mostly debt) commissioned in June 2026 saves about ₹9cr a year.",
-            "**Product pipeline**: 20 inhalation, eye-drop and diluent products for the UK, EU, Australia and Canada; the first inhalation product launches around mid-September 2026.",
-            "**Polymer prices** and hospital demand; the domestic SteriPort market has no regulatory hurdles."
-        ],
-        "inputs": "**Plastics are the main input**: LDPE (27.5% of purchases), two-port closures (18.5%) and polypropylene (12.5%), plus drug ingredients, WFI and power. The top 10 suppliers provide 76% of materials. Materials were about 34% of FY26 sales.",
-        "costEffect": "**Passed on with a lag of a quarter or two.** In 2026 polymer prices jumped 70–80% for about two months; the hit was about ₹2.25 a bottle, and it raised prices by about ₹1.50, which it expects to hold even as polymer eases. **Rule of thumb:** a 10% rise in material costs not passed on would cut the margin by about 3 points (21% to 18%). **What happened:** the operating margin has stayed between 19% and 26% every quarter since mid-2024 and was 21% in Q1 FY27.",
-        "competitors": [
-            {
-                "name": "Otsuka (Japan) and Fresenius Kabi (Germany)",
-                "note": "Multinationals active in plastic IV containers with special features; the main competition for SteriPort in hospitals."
-            },
-            {
-                "name": "B. Braun",
-                "note": "Strong but mainly in major cities."
-            },
-            {
-                "name": "Aculife and other Indian IV-fluid makers",
-                "note": "Regional presence; compete mostly on price in basic fluids."
-            }
-        ],
-        "position": "**By its own account, 50–60% of India's polypropylene IV bottle market**, with plants running at about 96% across LVP, SVP and SteriPort lines.",
-        "money": "Screener shows **₹244cr of borrowings** at March 2026 against about ₹93cr of cash and fixed deposits (annual report), so **net debt of about ₹151cr**, after a ₹126cr all-new-share IPO in September 2025 that funds the new lines; it also repaid redeemable preference shares in September 2025. Debt-to-equity fell from 3.4 in FY23 to 1.06 in FY26, and management expects to cut debt by ₹30–35cr a year. **Over FY22–FY26 it turned ₹283cr of operating profit into ₹258cr of operating cash**, though free cash was −₹32cr in FY26 because of capex. Stock is high at about 530 days on Screener's measure, partly because sterile goods sit in quarantine for 15–30 days. Promoters hold **63.80%**.",
-        "watch": [
-            "SteriPort Line 3 selling out within a year, as promised.",
-            "The EBITDA margin moving toward 25% in H2 FY27.",
-            "Net debt falling by ₹30–35cr a year."
-        ],
-        charts: pharmaOthersCharts["Amanta Healthcare"],
-    },
-    {
-        "company": "Influx Healthtech",
-        "segment": "Contract and hospital-product makers",
-        "inShort": [
-            "**An SME-listed contract manufacturer in Palghar, near Mumbai, that makes nutraceuticals** (tablets, capsules, powders, gummies, protein bars), plus cosmetics, Ayurvedic, pet-care and home-care products, for 718 brand owners such as Novus Lifesciences.",
-            "**Good:** FY26 revenue up 40% to ₹147cr at a 20% margin, no debt, about ₹25cr of cash and a plant 2.5 times larger coming. **Bad:** operating cash flow was only ₹4cr in FY26 against ₹30cr of operating profit, the top 10 clients take about half of sales, and the founder family rents premises to the company, sold it ₹2.19cr of assets and is linked to a packaging supplier.",
-            "**Verdict:** The growth is real and the price (about 32 times earnings) is not extreme, but I want H1 FY27 to show the new plant running and profit turning back into cash."
-        ],
-        "tagline": "A Mumbai-based contract developer and manufacturer (CDMO) of nutraceuticals, cosmetics, Ayurvedic, pet-care and home-care products, started as a small plant in 2003 and listed on NSE Emerge in June 2025.",
-        "revenue": "₹147cr (FY26, standalone)",
-        "products": [
-            {
-                "name": "Nutraceuticals",
-                "text": "Tablets and powders (about 30% of revenue), capsules (15–20%), gummies (15–20%), protein and snack bars (demand more than doubled), plant protein powders and a single-dose 'Quick Snap' format; ₹131cr in FY26, up 40%. Plant runs at about 72%."
-            },
-            {
-                "name": "Cosmetics",
-                "text": "Creams, lotions and aerosols for brands such as SkinInspired; ₹7.4cr in FY26, up 16%, at a 40%+ gross margin; plant about 55% used."
-            },
-            {
-                "name": "Ayurvedic, veterinary and home care",
-                "text": "Ayurvedic products ₹6.1cr (up 89%); pet supplements and food plus home care ₹1.4cr; a 1,000 kg-an-hour pet-food extrusion line has been ordered."
-            },
-            {
-                "name": "Ready-to-drink beverages (new)",
-                "text": "A new subsidiary, Olahey Wellness, is building canning, carbonated and Tetra Pak lines (about 10,000 bottles an hour) for functional drinks and retort-based liquid protein."
-            }
-        ],
-        "revenueText": "**Nutraceuticals were ₹131cr (89%) of FY26 revenue**, cosmetics ₹7.4cr (5%), Ayurvedic ₹6.1cr (4%) and veterinary and home care ₹1.4cr (1%). It served 718 clients with 98% retention and about 3,400 products, but **the top 10 clients gave about 49% of revenue** (investor presentation); Novus Lifesciences is the largest and Octavius second. Exports are about 15–20%, growing 10–15% a year, with approvals in Tanzania and Nigeria and a new UAE office. Revenue was ₹80.1cr in H2 FY26, up 41%.",
-        "mixes": [
-            {
-                "caption": "Revenue by segment, FY26 (company call)",
-                "parts": [
-                    {
-                        "label": "Nutraceuticals",
-                        "share": 89
-                    },
-                    {
-                        "label": "Cosmetics",
-                        "share": 5
-                    },
-                    {
-                        "label": "Ayurvedic",
-                        "share": 4
-                    },
-                    {
-                        "label": "Veterinary and home care",
-                        "share": 1
-                    }
-                ],
-                "note": "Shares computed from the segment revenues the MD gave; they add to 99 because of rounding."
-            }
-        ],
-        "customers": [
-            "**Supplement and wellness brands** (D2C and established), led by Novus Lifesciences and Octavius, with newer clients such as Nykaa (apple cider vinegar), Aristo and Khandelwal Labs; it makes protein brands sold on Amazon such as Plantigo.",
-            "**Cosmetic brands**, including SkinInspired.",
-            "**Export distributors** in Africa (Tanzania, Nigeria, Kenya) and the UAE; no government business."
-        ],
-        "difficulty": {
-            "level": "Low",
-            "text": "Contract manufacturing of supplements and cosmetics needs GMP plants and food (FSSAI) licences, not patents or complex chemistry, and many Indian firms do it. Its edge is breadth: thousands of SKUs, small and large batch sizes, and in-house regulatory, design and printing services."
-        },
-        "moat": "Breadth and service keep 98% of clients, and small clients that grow (as Novus did) become big ones. But clients can move production, big clients squeeze margins, and there are no long-term contracts, only three-to-twelve-month forecasts.",
-        "salesDrivers": [
-            "**Guidance**: at least 25–30% revenue growth in FY27 (the MD aims for 30–40%), EBITDA margin of 20–22% and net margin near 14%; ₹450–500cr of revenue by FY29.",
-            "**New nutraceutical plant**: 75,000 sq ft, 2.5 times current capacity, due July–August 2026, adding ₹40–50cr in H2 FY27 and aiming for US FDA 21 CFR standards.",
-            "**Clients' growth**: big clients such as Novus are waiting for the new plant to expand abroad; protein bars and gummies are growing fastest.",
-            "**Exports**: product registrations in Tanzania (14–15 products), Nigeria and Kenya, and a UAE office.",
-            "**New lines**: RTD beverages (Olahey) and pet food extrusion."
-        ],
-        "inputs": "**Vitamins, minerals, proteins, herbal extracts, gelatin and solvents, plus packaging (foils, PVC, laminates, bottles).** Materials were 59% of FY26 sales and staff 8%; some packaging is bought from a related company (₹3.15cr in FY26).",
-        "costEffect": "**Passed on through cost-plus pricing, with a lag of a few months.** In H2 FY26 packaging and solvent costs rose with the war and gross margin fell from about 44% in H1 to 39% in H2; bigger clients also pay lower margins. **Rule of thumb:** a 10% rise in material costs not passed on would cut the margin by about 6 points (20% to 14%). **What happened:** the operating margin rose from 11% in FY22 to 20% in FY25–FY26, but slipped to 19% in H2 FY26 from 22% in H1 as staff were hired ahead of the new plant.",
-        "competitors": [
-            {
-                "name": "Large Indian nutraceutical contract makers",
-                "note": "Several bigger CDMOs compete for the same brand owners; management names none."
-            },
-            {
-                "name": "Brands making in-house",
-                "note": "Larger brands can build their own plants or move to cheaper suppliers."
-            }
-        ],
-        "position": "**A small but fast-growing Indian supplement contract manufacturer**, with four plants in Palghar and 718 clients; nutraceutical capacity about 72% used before the new plant.",
-        "money": "**No debt and about ₹25cr of cash** at March 2026 (company), after a ₹58.6cr SME IPO at ₹96 a share in June 2025 (₹48cr new money, ₹10.6cr sold by the MD). FY26 capex was ₹25cr; ₹13.8cr of IPO capex money had been used by March 2026. **Over FY22–FY26 it turned ₹85cr of operating profit into ₹31cr of operating cash (36%)**, and only ₹4cr in FY26 as receivables and inventory rose; free cash was −₹21cr. Management says no debt or new equity is needed. Promoters hold **73.53%**.",
-        "watch": [
-            "The new plant licensed and producing, and H2 FY27 revenue showing its ₹40–50cr.",
-            "Operating cash flow recovering from ₹4cr in FY26.",
-            "Related-party payments (rent, assets, packaging) not growing."
-        ],
-        charts: pharmaOthersCharts["Influx Healthtech"],
+        position: "**A mid-sized Indian veterinary API maker** with about 45 products; its top 10 customers rose to 38% of sales in Q1 FY27. Phase 1 of its new plant runs at 70–80%.",
+        money: "Screener shows **₹118cr of net debt** (₹123cr of borrowings less ₹5cr of cash), up from ₹34cr in FY24 and above the ₹95cr “worst case” management gave in November 2025; it also holds ₹39cr of investments. Rated BBB+ by CRISIL and ICRA. Phase 2 capex rose from ₹160cr to ₹210cr (higher metal prices and more automation), with ₹182.75cr spent by March 2026. Ongoing capex is about ₹15–20cr a year, and a brownfield expansion is planned for FY28. No equity raised. Promoters hold **72.5%**, little changed from 73.1%. In FY26 the company and its promoters paid SEBI about ₹67 lakh to settle wrong shareholding disclosures from 2002 to 2019, and its two executive directors' profit commissions rose 2.6 times.",
+        watch: ["A US customer filing that triggers the FDA inspection.", "The margin holding inside 15–18% as Phase 2 costs start.", "Borrowings falling once Phase 2 is paid for."],
+        charts: pharmaOthersCharts['NGL Fine-Chem'],
     },
 ];
 

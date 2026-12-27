@@ -2,6 +2,111 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const pharmaCharts: Record<string, ProfileCharts> = {
+    "Amanta Healthcare": {
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "40.7x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "13.0x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹151cr",
+                "note": "Borrowings minus cash and fixed deposits, March 2026."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "21%"
+            },
+            {
+                "label": "Capacity use",
+                "value": "96%",
+                "note": "Across LVP, SVP and SteriPort lines, FY26 (annual report)."
+            }
+        ],
+        "statsAsOf": "21 Oct 2026",
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 34
+                },
+                {
+                    "label": "Staff",
+                    "share": 15
+                },
+                {
+                    "label": "Other costs (incl. power)",
+                    "share": 30
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 21
+                }
+            ],
+            "note": "From the FY26 P&L in the Q1 FY27 investor presentation; materials include bought-in goods and changes in stock."
+        },
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                73,
+                55
+            ],
+            "inventoryDays": [
+                338,
+                530
+            ],
+            "payableDays": [
+                185,
+                230
+            ],
+            "cycleDays": [
+                226,
+                354
+            ],
+            "absorbed5y": null,
+            "receivables5y": null,
+            "inventory5y": null,
+            "payables5y": null
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                52,
+                53,
+                58,
+                60,
+                60
+            ],
+            "ocf": [
+                62,
+                43,
+                58,
+                47,
+                48
+            ],
+            "fcf": [
+                52,
+                36,
+                46,
+                26,
+                -32
+            ],
+            "note": "FY26 free cash is negative because of the new SteriPort, SVP and solar capex."
+        }
+    },
     "Emcure Pharma": {
         "costSplit": {
             "year": "FY26",
@@ -3790,6 +3895,12 @@ export const pharmaCharts: Record<string, ProfileCharts> = {
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const pharmaValuationInputs: Record<string, ValuationInput> = {
+    "Amanta Healthcare": {
+        "netDebt": 151,
+        "ttmEbitda": 59.5,
+        "mcapAtWriting": 624,
+        "peAtWriting": 40.7
+    },
     "Emcure Pharma": {
         "netDebt": 1373,
         "ttmEbitda": 1980.0,

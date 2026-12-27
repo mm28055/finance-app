@@ -826,6 +826,118 @@ const profiles: BusinessProfile[] = [
         watch: ["Operating cash staying positive as sales grow.", "Launches from the 35 approved but unlaunched products.", "Zoraya starting US sales in September–October."],
         charts: pharmaCharts['Senores Pharmaceutic'],
     },
+    {
+        "company": "Amanta Healthcare",
+        "segment": "Specialists and contract makers",
+        "inShort": [
+            "**A Gujarat maker of IV fluids and other sterile liquids in plastic bottles**, led by SteriPort, a polypropylene IV bottle it says holds 50–60% of its niche, plus small-volume eye drops, inhalation solutions and diluents mostly for export.",
+            "**Good:** plants run at about 96% and a new SteriPort line nearly doubles that platform's capacity from September 2026; 84–119% of operating profit has turned into cash in each of the last five years. **Bad:** revenue has barely grown (₹280cr in FY24, ₹288cr in FY26), return on capital is only 11–12%, net debt is about ₹151cr even after the IPO, and everything is made at one site.",
+            "**Verdict:** At about 41 times earnings the price assumes the new lines lift margins to 25%; I want to see the new SteriPort line selling and the margin rise first."
+        ],
+        "tagline": "An Ahmedabad-based maker of IV fluids, injectable formulations, diluents, eye drops and respiratory solutions in plastic containers, with one plant at Hariyala, Kheda, listed in September 2025.",
+        "revenue": "₹288cr (FY26, standalone)",
+        "products": [
+            {
+                "name": "SteriPort IV bottles",
+                "text": "Two-port polypropylene bottles made by injection stretch blow moulding (ISBM), which it says it brought to India first, used in intensive care, cancer, children's and anaesthesia care; about 44% of revenue. Capacity 6.6 crore bottles at 91% use, rising to about 12 crore with Line 3."
+            },
+            {
+                "name": "Conventional IV fluids and infusion formulations (LVP)",
+                "text": "Saline, dextrose, Ringer lactate and infusions such as paracetamol, ciprofloxacin, metronidazole and fluconazole in blow-fill-seal and single-port bottles; 5.7 crore units of capacity."
+            },
+            {
+                "name": "Small-volume parenterals (SVP)",
+                "text": "Diluents (water for injection), injections, eye drops, nebuliser solutions and irrigation fluids in 2–100 ml blow-fill-seal packs; about 20% of FY26 revenue at a 22–27% margin, 90% exported, more than 60% of that to advanced markets such as the UK and Ireland. A new line is due in Q4 FY27."
+            }
+        ],
+        "revenueText": "By therapy, **fluid therapy was 63% of revenue**, formulations 17%, diluents and injectables 9%, eye drops 2%, respiratory 5% and irrigation 5%. **About 68% of revenue is domestic**, sold as branded generics to hospitals through 320+ distributors, and 32% exported to 21 countries, with 47 products registered in 120 jurisdictions. SteriPort is about 42–44% of revenue. Q1 FY27 revenue was ₹69cr, up 5%, on unchanged capacity.",
+        "mixes": [
+            {
+                "caption": "Revenue by therapy, FY26 (company presentation)",
+                "parts": [
+                    {
+                        "label": "Fluid therapy (IV fluids)",
+                        "share": 63
+                    },
+                    {
+                        "label": "Formulations",
+                        "share": 17
+                    },
+                    {
+                        "label": "Diluents and injectables",
+                        "share": 9
+                    },
+                    {
+                        "label": "Respiratory",
+                        "share": 5
+                    },
+                    {
+                        "label": "Irrigation",
+                        "share": 5
+                    },
+                    {
+                        "label": "Ophthalmic",
+                        "share": 2
+                    }
+                ],
+                "note": "Shares as shown in the presentation; they add to 101 because of rounding."
+            },
+            {
+                "caption": "Domestic vs export, FY26 (annual report)",
+                "parts": [
+                    {
+                        "label": "India",
+                        "share": 68
+                    },
+                    {
+                        "label": "Exports",
+                        "share": 32
+                    }
+                ]
+            }
+        ],
+        "customers": [
+            "**Indian hospitals**, especially intensive-care, cancer, children's and anaesthesia departments, reached through 320+ distributors and stockists and about 100 sales staff.",
+            "**Export buyers in the UK and Ireland** (more than 20 years of presence) and in emerging markets such as the Philippines, Cambodia, Sudan and Zimbabwe; earlier it sold diluents in Australia and Canada.",
+            "**Product-partnering customers** in South Korea, Thailand and other markets."
+        ],
+        "difficulty": {
+            "level": "Medium",
+            "text": "Sterile liquids need aseptic plants, long quarantine and validation, and regulatory approvals, and ISBM bottles need specialised machines. But IV fluids are a commodity with many Indian makers, and the advanced-market ambitions need new PIC/S approvals."
+        },
+        "moat": "A head start in polypropylene SteriPort bottles that hospital specialists prefer, a brand built over 30 years, and plants running near full. The weakness is price competition from large multinationals and Indian rivals in basic IV fluids, and dependence on one site and one product platform.",
+        "salesDrivers": [
+            "**Capacity**: SteriPort Line 3 (₹90cr) adds about ₹110–120cr of annual revenue at full use within 12 months; the SVP line (₹30cr) starts in Q4 FY27.",
+            "**Guidance**: FY27 revenue about ₹370cr and FY28 about ₹425cr, with a 25–26% EBITDA margin (about ₹116cr in FY28) and interest of ₹21cr in FY27 and ₹18–19cr in FY28.",
+            "**Solar power**: a 10.8 MW captive plant (₹34.8cr, mostly debt) commissioned in June 2026 saves about ₹9cr a year.",
+            "**Product pipeline**: 20 inhalation, eye-drop and diluent products for the UK, EU, Australia and Canada; the first inhalation product launches around mid-September 2026.",
+            "**Polymer prices** and hospital demand; the domestic SteriPort market has no regulatory hurdles."
+        ],
+        "inputs": "**Plastics are the main input**: LDPE (27.5% of purchases), two-port closures (18.5%) and polypropylene (12.5%), plus drug ingredients, WFI and power. The top 10 suppliers provide 76% of materials. Materials were about 34% of FY26 sales.",
+        "costEffect": "**Passed on with a lag of a quarter or two.** In 2026 polymer prices jumped 70–80% for about two months; the hit was about ₹2.25 a bottle, and it raised prices by about ₹1.50, which it expects to hold even as polymer eases. **Rule of thumb:** a 10% rise in material costs not passed on would cut the margin by about 3 points (21% to 18%). **What happened:** the operating margin has stayed between 19% and 26% every quarter since mid-2024 and was 21% in Q1 FY27.",
+        "competitors": [
+            {
+                "name": "Otsuka (Japan) and Fresenius Kabi (Germany)",
+                "note": "Multinationals active in plastic IV containers with special features; the main competition for SteriPort in hospitals."
+            },
+            {
+                "name": "B. Braun",
+                "note": "Strong but mainly in major cities."
+            },
+            {
+                "name": "Aculife and other Indian IV-fluid makers",
+                "note": "Regional presence; compete mostly on price in basic fluids."
+            }
+        ],
+        "position": "**By its own account, 50–60% of India's polypropylene IV bottle market**, with plants running at about 96% across LVP, SVP and SteriPort lines.",
+        "money": "Screener shows **₹244cr of borrowings** at March 2026 against about ₹93cr of cash and fixed deposits (annual report), so **net debt of about ₹151cr**, after a ₹126cr all-new-share IPO in September 2025 that funds the new lines; it also repaid redeemable preference shares in September 2025. Debt-to-equity fell from 3.4 in FY23 to 1.06 in FY26, and management expects to cut debt by ₹30–35cr a year. **Over FY22–FY26 it turned ₹283cr of operating profit into ₹258cr of operating cash**, though free cash was −₹32cr in FY26 because of capex. Stock is high at about 530 days on Screener's measure, partly because sterile goods sit in quarantine for 15–30 days. Promoters hold **63.80%**.",
+        "watch": [
+            "SteriPort Line 3 selling out within a year, as promised.",
+            "The EBITDA margin moving toward 25% in H2 FY27.",
+            "Net debt falling by ₹30–35cr a year."
+        ],
+        charts: pharmaCharts["Amanta Healthcare"],
+    },
 ];
 
 export const pharmaBusinesses = { intro, profiles };

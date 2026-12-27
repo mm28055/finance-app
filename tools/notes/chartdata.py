@@ -227,12 +227,12 @@ CONFIG = {
         'Pyramid Technoplast': ('PYRAMID_s', None, PE, False),
     },
     'pharma-api': {
+        'Aarti Pharmalabs': ('AARTIPHARM', None, ACETIC, False),
         'Orchid Pharma': ('ORCHPHARMA', None, ACETIC, False),
         'Alivus Life Sciences': ('ALIVUS', None, ACETIC, True),
         'Concord Biotech': ('CONCORDBIO', None, ACETIC, True),
         'Supriya Lifescience': ('SUPRIYA', None, ACETIC, True),
         'Shilpa Medicare': ('SHILPAMED', None, ACETIC, False),
-        'NGL Fine-Chem': ('NGLFINE', None, ACETIC, False),
         'Acutaas Chemicals': ('ACUTAAS', None, ACETIC, True),
         'Blue Jet Healthcare': ('BLUEJET', None, ACETIC, True),
         'Shree Ganesh Remed.': ('SGRL', None, ACETIC, False),
@@ -255,7 +255,6 @@ CONFIG = {
         'Akums Drugs': ('AKUMS', None, ACETIC, False),
         'Innova Captab': ('INNOVACAP', None, ACETIC, False),
         'Windlas Biotech': ('WINDLAS', 'WINDLAS_s', ACETIC, True),
-        'Aarti Pharmalabs': ('AARTIPHARM', None, ACETIC, False),
     },
     'rubber': {
         'Apcotex Inds': ('APCOTEXIND_s', None, SYNRUBBER, True),
@@ -399,6 +398,7 @@ CONFIG = {
         'Australian Prem': ('APS', None, None, False),
     },
     'pharma-others': {
+        'NGL Fine-Chem': ('NGLFINE', None, ACETIC, False),
         'Sudeep Pharma': ('SUDEEPPHRM', None, None, True),
         'Sequent Scientific': ('VIYASH', None, ACETIC, False),
         'Jeena Sikho Lifecare': ('JSLL', None, None, True),

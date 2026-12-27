@@ -31,10 +31,11 @@ export const pharmaOthers: SectorOverview = {
             'Sudeep Pharma': 18,
             'Hester Biosciences': 12,
             'Sigachi Industries': 10,
+            'NGL Fine-Chem': 15,
         },
     },
     standfirst:
-        "Eight health businesses that are not mainstream drug makers. Five supply ingredients to drug and food makers: Sudeep (mineral excipients and nutrients), Accent Microcell and Sigachi (cellulose tablet binders), Advanced Enzyme (enzymes and probiotics) and Hexagon (vitamin premixes and nutrition foods). Two work in animal health: Sequent (animal medicines and drug ingredients, now renamed Viyash Scientific) and Hester (poultry and goat vaccines). One serves patients directly: Jeena Sikho runs Ayurvedic hospitals. Zota Health Care moved to Retail and Q-Line Biotech to Healthcare on 21 December 2026. This note draws on both recent earnings calls, the FY26 annual reports and the rating agencies' reports for every company; every chart uses filed results. **The markets these companies sell into grow 6–10% a year, while most of their share prices assume 15–30%.**",
+        "Nine health businesses that are not mainstream drug makers. Five supply ingredients to drug and food makers: Sudeep (mineral excipients and nutrients), Accent Microcell and Sigachi (cellulose tablet binders), Advanced Enzyme (enzymes and probiotics) and Hexagon (vitamin premixes and nutrition foods). Three work in animal health: Sequent (animal medicines and drug ingredients, now renamed Viyash Scientific), Hester (poultry and goat vaccines) and NGL Fine-Chem (animal-medicine ingredients). One serves patients directly: Jeena Sikho runs Ayurvedic hospitals. Zota Health Care moved to Retail and Q-Line Biotech to Healthcare on 21 December 2026. On 27 December 2026 NGL Fine-Chem joined from Pharma API, Influx Healthtech moved to Pharma CDMO and Amanta Healthcare to Pharma. This note draws on both recent earnings calls, the FY26 annual reports and the rating agencies' reports for every company; every chart uses filed results. **The markets these companies sell into grow 6–10% a year, while most of their share prices assume 15–30%.**",
     lastUpdated: '2026-09-23',
     asOfQuarter: 'Q1 FY27',
 
@@ -57,6 +58,7 @@ export const pharmaOthers: SectorOverview = {
                 'Sudeep Pharma': [35, 34, 35, 35, 35],
                 'Hester Biosciences': [27, 17, 23, 34, 30],
                 'Sigachi Industries': [19, 7, 5, 13, 14],
+                'NGL Fine-Chem': [11, 14, 17, 14, 17],
             },
             cellNotes: {
                 'Hexagon Nutrition': 'Q2 FY26 not filed.',
@@ -79,6 +81,7 @@ export const pharmaOthers: SectorOverview = {
                 'Sudeep Pharma': [null, 9, 48, 15, 26],
                 'Hester Biosciences': [2, -15, 22, 22, -8],
                 'Sigachi Industries': [34, -12, -16, -5, -5],
+                'NGL Fine-Chem': [14, 29, 44, 57, 34],
             },
             cellNotes: {
                 'Sequent Scientific': 'Figures of 100% or more compare the merged company with the old Sequent alone, so they show the merger, not growth. Q1 FY27 (+19%, ₹946cr against ₹792cr) compares like with like.',
@@ -103,6 +106,7 @@ export const pharmaOthers: SectorOverview = {
                 'Sudeep Pharma': [36, 33, 49, 36, 28],
                 'Hester Biosciences': [14, 9, 9, 10, 15],
                 'Sigachi Industries': [28, 20, 17, 16, 6],
+                'NGL Fine-Chem': [34, 12, 20, 10, 19],
             },
         },
         {
@@ -123,6 +127,7 @@ export const pharmaOthers: SectorOverview = {
                 'Sudeep Pharma': [142, 145, 150, 298, 372],
                 'Hester Biosciences': [409, 367, 284, 255, 318],
                 'Sigachi Industries': [149, 165, 180, 234, 193],
+                'NGL Fine-Chem': [120, 93, 83, 81, 104],
             },
         },
         {
@@ -142,6 +147,7 @@ export const pharmaOthers: SectorOverview = {
                 'Sudeep Pharma': [-4, 53, 36, 26, 31, 30],
                 'Hester Biosciences': [15, 47, 89, 105, 74, 67],
                 'Sigachi Industries': [11, 49, 17, 27, -80, 9],
+                'NGL Fine-Chem': [21, 100, 37, 91, 54, 53],
             },
             cellNotes: {
             },
@@ -164,6 +170,7 @@ export const pharmaOthers: SectorOverview = {
                 'Sudeep Pharma': [-22.4, 0.2, 3.1, -3.0, -7.5, -5.3],
                 'Hester Biosciences': [-36.9, -20.2, 7.7, 14.3, 13.9, -1.8],
                 'Sigachi Industries': [-7.2, -23.8, -18.0, -3.3, -18.4, -13.9],
+                'NGL Fine-Chem': [-13.2, 1.4, -2.7, -11.4, -9.4, -7.5],
             },
         },
         {
@@ -185,6 +192,7 @@ export const pharmaOthers: SectorOverview = {
                 'Sudeep Pharma': [0.9, 0.8, 0.3, 0.5, 0.2],
                 'Hester Biosciences': [3.4, 5.1, 4.2, 3.3, 2.2],
                 'Sigachi Industries': [-0.6, 0.6, 1.2, 0.7, 2.5],
+                'NGL Fine-Chem': [0.4, 0.5, 0.6, 2.1, 1.5],
             },
             cellNotes: {
                 'Sequent Scientific': 'FY23 operating profit was almost nil, so the ratio spiked.',
@@ -209,6 +217,7 @@ export const pharmaOthers: SectorOverview = {
                 'Sudeep Pharma': [21.6, 11.0, 11.3, 12.7, 18.4, 14.9],
                 'Hester Biosciences': [40.7, 29.2, 8.0, 6.6, 5.4, 16.3],
                 'Sigachi Industries': [9.6, 33.4, 21.3, 8.8, 9.4, 15.5],
+                'NGL Fine-Chem': [17.6, 11.2, 8.6, 20.1, 18.0, 15.5],
             },
         },
         {
@@ -229,6 +238,7 @@ export const pharmaOthers: SectorOverview = {
                 'Sudeep Pharma': [2.5, 2.7, 2.5, 2.7, 1.9],
                 'Hester Biosciences': [1.0, 1.0, 1.3, 1.3, 0.8],
                 'Sigachi Industries': [4.7, 2.5, 1.6, 1.3, 1.5],
+                'NGL Fine-Chem': [3.6, 3.2, 3.9, 2.6, 3.1],
             },
         },
     ],
@@ -630,6 +640,12 @@ export const pharmaOthers: SectorOverview = {
             what: "Makes microcrystalline cellulose excipients, mostly exported, plus some drug ingredients and plant-maintenance services; recovering from the fatal 2025 explosion at its Hyderabad plant.",
             view: "**A damaged business with a funding gap.** Margin back to 13.6% on better prices, but revenue fell 5% in Q1, new capacity slipped to FY28, and FY27 guidance needs about ₹180cr a quarter against ₹121cr. The MD was arrested, promoters have pledged 28% of their shares, and shareholders rejected the ₹290cr fundraise. The price needs about {need:Sigachi Industries|25}% a year against my ~10%.",
             watch: 'Insurance money actually received; a funding plan after the failed vote; any guidance cut or pledge invocation.',
+        },
+        {
+            company: 'NGL Fine-Chem', rank: 9, stance: 'CYCLICAL', segment: ANIMAL,
+            what: "Veterinary active ingredients, mostly dewormers and anti-parasite drugs for farm animals, sold largely into unregulated markets, with European and US registrations under way.",
+            view: "**Recovering from a price war that has not ended.** FY26 revenue +36% and the margin back to about 16%, but management expects Q1's 16.7% to moderate, its new plant cost 31% more and came a quarter late, and borrowings reached ₹123cr against a promised ₹95cr cap. The price needs about {need:NGL Fine-Chem|18}% a year against my ~15%.",
+            watch: 'A US customer filing that triggers the FDA audit; three European certificates approved; revenue above ₹150cr a quarter with the margin inside 15–18%.',
         },
     ],
 

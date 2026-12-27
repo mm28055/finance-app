@@ -29,16 +29,12 @@ const intro: OverviewSection[] = [
             },
             {
                 label: 'Tablets and capsules for brand owners',
-                text: "Everyday medicines made for Indian pharma companies that sell them under their own brands (Akums, Innova, Windlas), and US generics made on approvals Senores owns.",
-            },
-            {
-                label: 'Chemicals with a contract arm',
-                text: "Specialty chemicals made under exclusive contracts (Aether), pyridines, vitamins and acetyls (Jubilant Ingrevia), and caffeine and related products (Aarti Pharmalabs), each with a growing business making molecules for pharma and agrochemical companies.",
+                text: "Everyday medicines made for Indian pharma companies that sell them under their own brands (Akums, Innova, Windlas), and supplements made for other brands (Influx).",
             },
         ],
     },
     {
-        heading: 'Four ways of selling',
+        heading: 'Three ways of selling',
         body: [
             "Who the customer is decides how the price is set and how fast the cash comes in.",
         ],
@@ -48,8 +44,7 @@ const intro: OverviewSection[] = [
                 rows: [
                     ['**Global pharma and biotech**', 'Anthem, Sai, Neuland, Piramal, Cohance, Dishman', 'Per project for development; long supply contracts once a drug is approved', 'Advances on some projects; lumpy deliveries'],
                     ['**Partners buying sterile capacity**', 'Gland, OneSource, Jubilant Pharmova', 'Multi-year contracts and profit shares', 'Slow: long qualification, then steady'],
-                    ['**Indian brand owners**', 'Akums, Innova, Windlas', 'Cost plus a conversion fee; materials passed through', 'Normal credit terms'],
-                    ['**Chemical and generic buyers**', 'Aether, Jubilant Ingrevia, Aarti Pharmalabs, Senores', 'Market prices, plus take-or-pay contracts for some', 'Varies; inventory-heavy at Aether'],
+                    ['**Indian brand owners**', 'Akums, Innova, Windlas, Influx', 'Cost plus a conversion fee; materials passed through', 'Normal credit terms'],
                 ],
             },
         ],
@@ -430,37 +425,6 @@ const profiles: BusinessProfile[] = [
         charts: pharmaCdmoCharts['Windlas Biotech'],
     },
     {
-        company: 'Aarti Pharmalabs',
-        inShort: ["**Mostly a caffeine maker**: caffeine and related xanthines (for drinks and supplements) were 57% of Q1 FY27 standalone revenue. It also makes generic active ingredients (APIs) and intermediates, and has a contract (CDMO) arm making ingredients for new drugs.", "**Good:** one of the world's two or three largest xanthine makers, with 37 commercial contract projects. **Bad:** Q1's 25% margin came from war-inflated caffeine prices that are already easing, contract work was only 7% of Q1 (13% of Q2, about ₹79cr, as it nearly doubled), borrowings rose from ₹215cr to ₹754cr and on to about ₹836cr at September 2026 (filing) as H1 operating cash was only ₹30cr, and a missed forward contract cost ₹29.7cr (an auditor's emphasis of matter).", "**Verdict:** I would wait for the contract business to deliver the second half it promises."],
-        tagline: "A caffeine (xanthine) and generic-API maker, demerged from Aarti Industries in 2022, building a contract-manufacturing business for innovator drug companies.",
-        revenue: '₹1,819cr (FY26, consolidated)',
-        products: [
-            { name: 'Xanthines (caffeine family)', text: "Caffeine and related products sold to drink and supplement makers, mostly abroad. ₹305cr in Q1 FY27; capacity is rising from about 6,000 to 9,500 tonnes a year, and management expects ₹900–1,000cr this year." },
-            { name: 'Generic APIs and intermediates', text: "Ingredients for blood-pressure, steroid, diabetes and cancer drugs, sold to generic makers; about ₹160–165cr a quarter. The top 10 products are 60–70% of API sales." },
-            { name: 'Contract manufacturing (CDMO)', text: "Small-molecule ingredients for innovator drugs, usually joining as a drug moves from mid- to late-stage trials. 37 commercial projects, up from 21 three years ago; peptides and oligonucleotides are only in R&D." },
-            { name: 'Trading and other', text: "Scrap sales and group buying of solvents; about 6% of revenue, with little profit." },
-        ],
-        revenueText: "On a standalone basis, **xanthines were 57% of Q1 FY27 revenue**, APIs and intermediates 30%, **contract work 7%** and trading and other 6%. Contract work swings a lot: it was a record ₹155cr in Q4 FY26, about 29% of that quarter, and is guided to grow 40–50% in FY27, mostly in the second half. Exports were about 79% in the quarter.",
-        mixes: [
-            { caption: 'Revenue by business, Q1 FY27 (standalone, company)', parts: [{ label: 'Xanthines', share: 57 }, { label: 'APIs and intermediates', share: 30 }, { label: 'Contract manufacturing', share: 7 }, { label: 'Trading and other', share: 6 }] },
-        ],
-        customers: ["**Global drink and supplement makers** buying caffeine; large customers have price pass-through arrangements, the rest buy at spot prices.", "**Generic drug makers** in regulated and less regulated markets, for APIs and intermediates.", "**Innovator drug companies** in Europe, the US and Japan for contract work; its sites are approved by these customers, and two are US FDA-approved for intermediates."],
-        difficulty: { level: 'Medium', text: "Caffeine is a volume business against large Chinese producers, where cost and backward integration matter more than know-how. APIs need regulatory filings, and contract work needs innovator audits, but Aarti focuses on manufacturing later-stage small molecules rather than hard early-stage science." },
-        moat: "Backward integration into key starting materials, inherited from the Aarti group, gives a cost edge, and scale in caffeine makes it a supplier big customers must use. The weakness is that caffeine and API prices are set by the market, and contract revenue is lumpy.",
-        salesDrivers: ["**Caffeine prices**: China removed export rebates and cut production quotas (lasting), while the war raised raw-material costs (temporary); management splits the price rise about 50:50, and prices were already down from the May–June peak.", "**Caffeine volumes**: new capacity should be over 80% used by the end of next year, for a 22–25% global share.", "**Contract growth**: 40–50% guided for FY27, weighted to H2; the ₹1,000cr contract-revenue target has moved to FY29–FY30.", "**APIs**: a 1.5-month shutdown to expand the steroid block cut Q1; management expects ₹170–190cr a quarter, with new launches under price pressure.", "**New plant costs**: Atali Block 1 and the new caffeine site now add costs before their revenue arrives."],
-        inputs: "**Chemical raw materials and solvents** for caffeine and API synthesis, many priced off West Asian supply; power and factory costs were 17% of sales. Materials were 46% of sales in FY26.",
-        costEffect: "**Mostly passed on, with a lag.** Large caffeine customers have price pass-through arrangements, spot prices follow the market, and new API launches face price pressure. **Rule of thumb:** a 10% rise in material costs not passed on would cut the margin by about 5 points (20% to 15%). **What happened:** India's acetic-acid price index is a loose guide to its chemical and solvent inputs. It drifted down to 87 by Q3 FY26, then jumped to 107 in Q1 FY27 as the war lifted chemical prices, 7% above Q1 FY24. The margin went from 18.6% to 25.4%, swinging between 17% and 26% in between with caffeine prices and the timing of contract shipments. In Q1 FY27 raw materials rose 50–100% with the war, but caffeine prices rose faster, and stock bought earlier at lower prices helped. Management expects that to normalise and guides a 22–25% standalone margin for FY27.",
-        competitors: [
-            { name: 'Chinese xanthine makers', note: '80–90% of its caffeine competition; production quotas and the loss of export rebates have raised their prices.' },
-            { name: 'Indian generic API makers', note: 'Compete on price in the same molecules; launches bring sharp price cuts.' },
-            { name: 'Innovator CDMOs (Sai, Neuland, Anthem)', note: 'Do more early-stage science at higher gross margins (70–85%); Aarti earns about 60–65% gross margin on commercial small-molecule supply.' },
-        ],
-        position: "**Among the world's two or three largest xanthine (caffeine-family) makers** (management has said both), with capacity now above 9,500 tonnes, and a small but growing contract manufacturer with 37 commercial projects.",
-        money: "Screener puts net debt at **₹744cr**; borrowings rose from ₹215cr in FY23 to ₹754cr in FY26. After ₹450cr on the Atali site, the board approved ₹149cr for a dedicated contract block starting near the end of FY28; management expects this contract capacity to earn yearly revenue of only about its own cost. 57% of five years' operating profit arrived as cash, and the cash cycle was 251 days in FY26. In October 2026 the CFO, Piyush Lakhani, resigned (Vibha Thakkar, ex-NOCIL, replaces him), and the auditor's report on the half-year flagged a ₹59.5cr stamp-duty and penalty demand from a past demerger, which the company is contesting. **Audit remarks**: a forward currency contract was left out of its valuations, so a ₹29.7cr loss was booked in FY26 (the auditor's emphasis of matter), and the auditor could not verify the edit log of its accounting database. It places a ₹15cr deposit with, and pays licence fees to, promoter-group Valiant Organics. Promoters held **42.9%** (46.3% in September 2023) before promoter-group members sold about 2.8% more on the market in September 2026, for ₹209cr at about ₹819 a share. Rashesh Gogri becomes MD on 1 October 2026, with Hetal Gogri Gala moving to whole-time director.",
-        watch: ["Contract revenue growing 40–50% for the year, most of it in the second half.", "Caffeine prices as the war premium fades.", "Borrowings as Atali and the new block are built."],
-        charts: pharmaCdmoCharts['Aarti Pharmalabs'],
-    },
-    {
         company: 'Syngene International',
         inShort: ["**India's largest listed contract research and manufacturing company for drug makers**, doing discovery chemistry and biology and making drug ingredients and biologics for about 400 clients; 52.6% owned by Biocon.", "**Good:** about ₹1,500–1,800cr of net cash, an AA+ rating, and its BMS research centre signed to 2035. **Bad:** dollar revenue has been flat for three years, Q1 FY27 revenue fell 16% after losing one big product (Librela), FY27 guidance was cut within 90 days, the CEO and general counsel have left, two customers were 37% of FY26 revenue, and sales to firms linked to its directors rose from ₹82cr to ₹209cr.", "**Verdict:** A turnaround that has not yet shown up in the numbers, and the price already assumes it will."],
         tagline: "An Indian contract research, development and manufacturing company (CRDMO) that drug companies pay to discover, develop and make medicines for them.",
@@ -487,6 +451,97 @@ const profiles: BusinessProfile[] = [
         money: "Screener shows **₹1,116cr of net cash**; the company put net cash at ₹1,800cr at March 2026 and ₹1,541cr at June 2026, the fall being seasonal as customer advances are used up. CRISIL rates it AA+. Capex was heavy in past years (over ₹1,000cr sat in unfinished projects at March 2026) and about ₹70cr in Q1 FY27; Bayview will not be counted as in use until FY28. It carries ₹531cr of disputed tax claims. Promoter Biocon holds **52.6%**, down from 54.8% in September 2023; no pledge.",
         watch: ["H2 FY27 margin reaching 27–30%.", "Named manufacturing wins at Bayview.", "No further guidance cuts or senior exits.", "Sales to director-linked firms, and the revenue its auditor flagged as booked before goods ship."],
         charts: pharmaCdmoCharts['Syngene International'],
+    },
+    {
+        "company": "Influx Healthtech",
+        "segment": "Formulation contract makers — paid a conversion fee",
+        "inShort": [
+            "**An SME-listed contract manufacturer in Palghar, near Mumbai, that makes nutraceuticals** (tablets, capsules, powders, gummies, protein bars), plus cosmetics, Ayurvedic, pet-care and home-care products, for 718 brand owners such as Novus Lifesciences.",
+            "**Good:** FY26 revenue up 40% to ₹147cr at a 20% margin, no debt, about ₹25cr of cash and a plant 2.5 times larger coming. **Bad:** operating cash flow was only ₹4cr in FY26 against ₹30cr of operating profit, the top 10 clients take about half of sales, and the founder family rents premises to the company, sold it ₹2.19cr of assets and is linked to a packaging supplier.",
+            "**Verdict:** The growth is real and the price (about 32 times earnings) is not extreme, but I want H1 FY27 to show the new plant running and profit turning back into cash."
+        ],
+        "tagline": "A Mumbai-based contract developer and manufacturer (CDMO) of nutraceuticals, cosmetics, Ayurvedic, pet-care and home-care products, started as a small plant in 2003 and listed on NSE Emerge in June 2025.",
+        "revenue": "₹147cr (FY26, standalone)",
+        "products": [
+            {
+                "name": "Nutraceuticals",
+                "text": "Tablets and powders (about 30% of revenue), capsules (15–20%), gummies (15–20%), protein and snack bars (demand more than doubled), plant protein powders and a single-dose 'Quick Snap' format; ₹131cr in FY26, up 40%. Plant runs at about 72%."
+            },
+            {
+                "name": "Cosmetics",
+                "text": "Creams, lotions and aerosols for brands such as SkinInspired; ₹7.4cr in FY26, up 16%, at a 40%+ gross margin; plant about 55% used."
+            },
+            {
+                "name": "Ayurvedic, veterinary and home care",
+                "text": "Ayurvedic products ₹6.1cr (up 89%); pet supplements and food plus home care ₹1.4cr; a 1,000 kg-an-hour pet-food extrusion line has been ordered."
+            },
+            {
+                "name": "Ready-to-drink beverages (new)",
+                "text": "A new subsidiary, Olahey Wellness, is building canning, carbonated and Tetra Pak lines (about 10,000 bottles an hour) for functional drinks and retort-based liquid protein."
+            }
+        ],
+        "revenueText": "**Nutraceuticals were ₹131cr (89%) of FY26 revenue**, cosmetics ₹7.4cr (5%), Ayurvedic ₹6.1cr (4%) and veterinary and home care ₹1.4cr (1%). It served 718 clients with 98% retention and about 3,400 products, but **the top 10 clients gave about 49% of revenue** (investor presentation); Novus Lifesciences is the largest and Octavius second. Exports are about 15–20%, growing 10–15% a year, with approvals in Tanzania and Nigeria and a new UAE office. Revenue was ₹80.1cr in H2 FY26, up 41%.",
+        "mixes": [
+            {
+                "caption": "Revenue by segment, FY26 (company call)",
+                "parts": [
+                    {
+                        "label": "Nutraceuticals",
+                        "share": 89
+                    },
+                    {
+                        "label": "Cosmetics",
+                        "share": 5
+                    },
+                    {
+                        "label": "Ayurvedic",
+                        "share": 4
+                    },
+                    {
+                        "label": "Veterinary and home care",
+                        "share": 1
+                    }
+                ],
+                "note": "Shares computed from the segment revenues the MD gave; they add to 99 because of rounding."
+            }
+        ],
+        "customers": [
+            "**Supplement and wellness brands** (D2C and established), led by Novus Lifesciences and Octavius, with newer clients such as Nykaa (apple cider vinegar), Aristo and Khandelwal Labs; it makes protein brands sold on Amazon such as Plantigo.",
+            "**Cosmetic brands**, including SkinInspired.",
+            "**Export distributors** in Africa (Tanzania, Nigeria, Kenya) and the UAE; no government business."
+        ],
+        "difficulty": {
+            "level": "Low",
+            "text": "Contract manufacturing of supplements and cosmetics needs GMP plants and food (FSSAI) licences, not patents or complex chemistry, and many Indian firms do it. Its edge is breadth: thousands of SKUs, small and large batch sizes, and in-house regulatory, design and printing services."
+        },
+        "moat": "Breadth and service keep 98% of clients, and small clients that grow (as Novus did) become big ones. But clients can move production, big clients squeeze margins, and there are no long-term contracts, only three-to-twelve-month forecasts.",
+        "salesDrivers": [
+            "**Guidance**: at least 25–30% revenue growth in FY27 (the MD aims for 30–40%), EBITDA margin of 20–22% and net margin near 14%; ₹450–500cr of revenue by FY29.",
+            "**New nutraceutical plant**: 75,000 sq ft, 2.5 times current capacity, due July–August 2026, adding ₹40–50cr in H2 FY27 and aiming for US FDA 21 CFR standards.",
+            "**Clients' growth**: big clients such as Novus are waiting for the new plant to expand abroad; protein bars and gummies are growing fastest.",
+            "**Exports**: product registrations in Tanzania (14–15 products), Nigeria and Kenya, and a UAE office.",
+            "**New lines**: RTD beverages (Olahey) and pet food extrusion."
+        ],
+        "inputs": "**Vitamins, minerals, proteins, herbal extracts, gelatin and solvents, plus packaging (foils, PVC, laminates, bottles).** Materials were 59% of FY26 sales and staff 8%; some packaging is bought from a related company (₹3.15cr in FY26).",
+        "costEffect": "**Passed on through cost-plus pricing, with a lag of a few months.** In H2 FY26 packaging and solvent costs rose with the war and gross margin fell from about 44% in H1 to 39% in H2; bigger clients also pay lower margins. **Rule of thumb:** a 10% rise in material costs not passed on would cut the margin by about 6 points (20% to 14%). **What happened:** the operating margin rose from 11% in FY22 to 20% in FY25–FY26, but slipped to 19% in H2 FY26 from 22% in H1 as staff were hired ahead of the new plant.",
+        "competitors": [
+            {
+                "name": "Large Indian nutraceutical contract makers",
+                "note": "Several bigger CDMOs compete for the same brand owners; management names none."
+            },
+            {
+                "name": "Brands making in-house",
+                "note": "Larger brands can build their own plants or move to cheaper suppliers."
+            }
+        ],
+        "position": "**A small but fast-growing Indian supplement contract manufacturer**, with four plants in Palghar and 718 clients; nutraceutical capacity about 72% used before the new plant.",
+        "money": "**No debt and about ₹25cr of cash** at March 2026 (company), after a ₹58.6cr SME IPO at ₹96 a share in June 2025 (₹48cr new money, ₹10.6cr sold by the MD). FY26 capex was ₹25cr; ₹13.8cr of IPO capex money had been used by March 2026. **Over FY22–FY26 it turned ₹85cr of operating profit into ₹31cr of operating cash (36%)**, and only ₹4cr in FY26 as receivables and inventory rose; free cash was −₹21cr. Management says no debt or new equity is needed. Promoters hold **73.53%**.",
+        "watch": [
+            "The new plant licensed and producing, and H2 FY27 revenue showing its ₹40–50cr.",
+            "Operating cash flow recovering from ₹4cr in FY26.",
+            "Related-party payments (rent, assets, packaging) not growing."
+        ],
+        charts: pharmaCdmoCharts["Influx Healthtech"],
     },
 ];
 

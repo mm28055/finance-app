@@ -2,6 +2,163 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const pharmaApiCharts: Record<string, ProfileCharts> = {
+    "Aarti Pharmalabs": {
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 46
+                },
+                {
+                    "label": "Power and factory costs",
+                    "share": 17
+                },
+                {
+                    "label": "Staff",
+                    "share": 10
+                },
+                {
+                    "label": "Other costs",
+                    "share": 7
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 20
+                }
+            ],
+            "note": "Filed expense split (Screener). Materials include changes in stock."
+        },
+        "marginVsInput": {
+            "input": "Acetic acid (a common chemical input) price",
+            "periods": [
+                "Q1 FY24",
+                "Q2 FY24",
+                "Q3 FY24",
+                "Q4 FY24",
+                "Q1 FY25",
+                "Q2 FY25",
+                "Q3 FY25",
+                "Q4 FY25",
+                "Q1 FY26",
+                "Q2 FY26",
+                "Q3 FY26",
+                "Q4 FY26",
+                "Q1 FY27"
+            ],
+            "margin": [
+                18.6,
+                20.0,
+                21.4,
+                23.3,
+                17.3,
+                20.5,
+                24.0,
+                25.9,
+                24.1,
+                17.7,
+                23.6,
+                19.4,
+                25.4
+            ],
+            "index": [
+                100,
+                101,
+                104,
+                104,
+                98,
+                94,
+                91,
+                93,
+                92,
+                88,
+                87,
+                94,
+                107
+            ],
+            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                207.0,
+                342.0,
+                386.0,
+                466.0,
+                369.0
+            ],
+            "ocf": [
+                -44.0,
+                250.0,
+                216.0,
+                330.0,
+                262.0
+            ],
+            "fcf": [
+                -185.0,
+                130.0,
+                17.0,
+                -114.0,
+                -186.0
+            ]
+        },
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "35.6x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "19.7x",
+                "note": "Market value plus net debt, ÷ operating profit over the last year."
+            },
+            {
+                "label": "Net debt",
+                "value": "₹744cr",
+                "note": "Borrowings including leases, minus cash, latest year end."
+            },
+            {
+                "label": "Cash conversion, 5 yrs",
+                "value": "57%",
+                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "20%"
+            }
+        ],
+        "statsAsOf": "23 Sep 2026",
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                115,
+                117
+            ],
+            "inventoryDays": [
+                272,
+                280
+            ],
+            "payableDays": [
+                123,
+                146
+            ],
+            "cycleDays": [
+                264,
+                251
+            ],
+            "absorbed5y": -577,
+            "receivables5y": -445,
+            "inventory5y": -249,
+            "payables5y": 114
+        }
+    },
     "Alivus Life Sciences": {
         "costSplit": {
             "year": "FY26",
@@ -628,163 +785,6 @@ export const pharmaApiCharts: Record<string, ProfileCharts> = {
             "receivables5y": -301,
             "inventory5y": -103,
             "payables5y": 81
-        }
-    },
-    "NGL Fine-Chem": {
-        "costSplit": {
-            "year": "FY26",
-            "parts": [
-                {
-                    "label": "Materials",
-                    "share": 48
-                },
-                {
-                    "label": "Power and factory costs",
-                    "share": 18
-                },
-                {
-                    "label": "Staff",
-                    "share": 13
-                },
-                {
-                    "label": "Other costs",
-                    "share": 5
-                },
-                {
-                    "label": "Operating profit",
-                    "share": 16
-                }
-            ],
-            "note": "Filed expense split (Screener). Materials include changes in stock."
-        },
-        "marginVsInput": {
-            "input": "Acetic acid (a common chemical input) price",
-            "periods": [
-                "Q1 FY24",
-                "Q2 FY24",
-                "Q3 FY24",
-                "Q4 FY24",
-                "Q1 FY25",
-                "Q2 FY25",
-                "Q3 FY25",
-                "Q4 FY25",
-                "Q1 FY26",
-                "Q2 FY26",
-                "Q3 FY26",
-                "Q4 FY26",
-                "Q1 FY27"
-            ],
-            "margin": [
-                14.1,
-                17.5,
-                15.9,
-                16.0,
-                9.9,
-                12.9,
-                5.6,
-                6.3,
-                10.6,
-                14.2,
-                17.2,
-                14.1,
-                16.5
-            ],
-            "index": [
-                100,
-                101,
-                104,
-                104,
-                98,
-                94,
-                91,
-                93,
-                92,
-                88,
-                87,
-                94,
-                107
-            ],
-            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
-        },
-        "profitVsCash": {
-            "years": [
-                "FY22",
-                "FY23",
-                "FY24",
-                "FY25",
-                "FY26"
-            ],
-            "ebitda": [
-                68.0,
-                35.0,
-                54.0,
-                35.0,
-                80.0
-            ],
-            "ocf": [
-                14.0,
-                35.0,
-                20.0,
-                32.0,
-                43.0
-            ],
-            "fcf": [
-                -42.0,
-                4.0,
-                -9.0,
-                -42.0,
-                -47.0
-            ]
-        },
-        "stats": [
-            {
-                "label": "P/E",
-                "value": "29.5x"
-            },
-            {
-                "label": "EV/EBITDA",
-                "value": "21.5x",
-                "note": "Market value plus net debt, ÷ operating profit over the last year."
-            },
-            {
-                "label": "Net debt",
-                "value": "₹118cr",
-                "note": "Borrowings including leases, minus cash, latest year end."
-            },
-            {
-                "label": "Cash conversion, 5 yrs",
-                "value": "53%",
-                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
-            },
-            {
-                "label": "Operating margin FY26",
-                "value": "16%"
-            }
-        ],
-        "statsAsOf": "23 Sep 2026",
-        "workingCapital": {
-            "fromYear": "FY22",
-            "toYear": "FY26",
-            "debtorDays": [
-                74,
-                95
-            ],
-            "inventoryDays": [
-                137,
-                106
-            ],
-            "payableDays": [
-                91,
-                97
-            ],
-            "cycleDays": [
-                120,
-                104
-            ],
-            "absorbed5y": -110,
-            "receivables5y": -93,
-            "inventory5y": -32,
-            "payables5y": 36
         }
     },
     "Acutaas Chemicals": {
@@ -2356,6 +2356,12 @@ export const pharmaApiCharts: Record<string, ProfileCharts> = {
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const pharmaApiValuationInputs: Record<string, ValuationInput> = {
+    "Aarti Pharmalabs": {
+        "netDebt": 744,
+        "ttmEbitda": 426.0,
+        "mcapAtWriting": 7662.0,
+        "peAtWriting": 35.6
+    },
     "Alivus Life Sciences": {
         "netDebt": -725,
         "ttmEbitda": 837.0,
@@ -2379,12 +2385,6 @@ export const pharmaApiValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 479.0,
         "mcapAtWriting": 20958.0,
         "peAtWriting": 73.7
-    },
-    "NGL Fine-Chem": {
-        "netDebt": 118,
-        "ttmEbitda": 84.0,
-        "mcapAtWriting": 1687.0,
-        "peAtWriting": 29.5
     },
     "Acutaas Chemicals": {
         "netDebt": -189,

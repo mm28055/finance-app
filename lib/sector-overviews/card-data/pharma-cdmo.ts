@@ -2,6 +2,110 @@ import { ProfileCharts, ValuationInput } from '../types';
 
 // Generated from filed figures (Screener) and the India wholesale price index. Do not edit by hand.
 export const pharmaCdmoCharts: Record<string, ProfileCharts> = {
+    "Influx Healthtech": {
+        "stats": [
+            {
+                "label": "P/E",
+                "value": "32.2x"
+            },
+            {
+                "label": "EV/EBITDA",
+                "value": "19.8x",
+                "note": "Market value minus net cash, ÷ operating profit over the last two half-years."
+            },
+            {
+                "label": "Net cash",
+                "value": "₹25cr",
+                "note": "No borrowings; cash as stated by the company for March 2026."
+            },
+            {
+                "label": "Operating margin FY26",
+                "value": "20%"
+            },
+            {
+                "label": "Top 10 clients",
+                "value": "49%",
+                "note": "Share of revenue per the investor presentation, as an analyst quoted it on the call; the MD put his top 10–20 clients at 30–40%."
+            }
+        ],
+        "statsAsOf": "21 Oct 2026",
+        "costSplit": {
+            "year": "FY26",
+            "parts": [
+                {
+                    "label": "Materials",
+                    "share": 59
+                },
+                {
+                    "label": "Staff",
+                    "share": 8
+                },
+                {
+                    "label": "Other costs",
+                    "share": 13
+                },
+                {
+                    "label": "Operating profit",
+                    "share": 20
+                }
+            ],
+            "note": "FY26 P&L, annual report. Materials include changes in stock."
+        },
+        "workingCapital": {
+            "fromYear": "FY22",
+            "toYear": "FY26",
+            "debtorDays": [
+                64,
+                84
+            ],
+            "inventoryDays": [
+                14,
+                98
+            ],
+            "payableDays": [
+                88,
+                118
+            ],
+            "cycleDays": [
+                -10,
+                64
+            ],
+            "absorbed5y": null,
+            "receivables5y": null,
+            "inventory5y": null,
+            "payables5y": null
+        },
+        "profitVsCash": {
+            "years": [
+                "FY22",
+                "FY23",
+                "FY24",
+                "FY25",
+                "FY26"
+            ],
+            "ebitda": [
+                6,
+                11,
+                17,
+                21,
+                30
+            ],
+            "ocf": [
+                4,
+                7,
+                9,
+                7,
+                4
+            ],
+            "fcf": [
+                1,
+                2,
+                1,
+                -1,
+                -21
+            ]
+        }
+    },
     "Anthem Biosciences": {
         "costSplit": {
             "year": "FY26",
@@ -1865,163 +1969,6 @@ export const pharmaCdmoCharts: Record<string, ProfileCharts> = {
             "payables5y": 189
         }
     },
-    "Aarti Pharmalabs": {
-        "costSplit": {
-            "year": "FY26",
-            "parts": [
-                {
-                    "label": "Materials",
-                    "share": 46
-                },
-                {
-                    "label": "Power and factory costs",
-                    "share": 17
-                },
-                {
-                    "label": "Staff",
-                    "share": 10
-                },
-                {
-                    "label": "Other costs",
-                    "share": 7
-                },
-                {
-                    "label": "Operating profit",
-                    "share": 20
-                }
-            ],
-            "note": "Filed expense split (Screener). Materials include changes in stock."
-        },
-        "marginVsInput": {
-            "input": "Acetic acid (a common chemical input) price",
-            "periods": [
-                "Q1 FY24",
-                "Q2 FY24",
-                "Q3 FY24",
-                "Q4 FY24",
-                "Q1 FY25",
-                "Q2 FY25",
-                "Q3 FY25",
-                "Q4 FY25",
-                "Q1 FY26",
-                "Q2 FY26",
-                "Q3 FY26",
-                "Q4 FY26",
-                "Q1 FY27"
-            ],
-            "margin": [
-                18.6,
-                20.0,
-                21.4,
-                23.3,
-                17.3,
-                20.5,
-                24.0,
-                25.9,
-                24.1,
-                17.7,
-                23.6,
-                19.4,
-                25.4
-            ],
-            "index": [
-                100,
-                101,
-                104,
-                104,
-                98,
-                94,
-                91,
-                93,
-                92,
-                88,
-                87,
-                94,
-                107
-            ],
-            "note": "Margin: filed results. Price: India wholesale price index for the item (Office of Economic Adviser), quarterly average."
-        },
-        "profitVsCash": {
-            "years": [
-                "FY22",
-                "FY23",
-                "FY24",
-                "FY25",
-                "FY26"
-            ],
-            "ebitda": [
-                207.0,
-                342.0,
-                386.0,
-                466.0,
-                369.0
-            ],
-            "ocf": [
-                -44.0,
-                250.0,
-                216.0,
-                330.0,
-                262.0
-            ],
-            "fcf": [
-                -185.0,
-                130.0,
-                17.0,
-                -114.0,
-                -186.0
-            ]
-        },
-        "stats": [
-            {
-                "label": "P/E",
-                "value": "35.6x"
-            },
-            {
-                "label": "EV/EBITDA",
-                "value": "19.7x",
-                "note": "Market value plus net debt, ÷ operating profit over the last year."
-            },
-            {
-                "label": "Net debt",
-                "value": "₹744cr",
-                "note": "Borrowings including leases, minus cash, latest year end."
-            },
-            {
-                "label": "Cash conversion, 5 yrs",
-                "value": "57%",
-                "note": "Operating cash ÷ operating profit over five years; 70–80% is healthy."
-            },
-            {
-                "label": "Operating margin FY26",
-                "value": "20%"
-            }
-        ],
-        "statsAsOf": "23 Sep 2026",
-        "workingCapital": {
-            "fromYear": "FY22",
-            "toYear": "FY26",
-            "debtorDays": [
-                115,
-                117
-            ],
-            "inventoryDays": [
-                272,
-                280
-            ],
-            "payableDays": [
-                123,
-                146
-            ],
-            "cycleDays": [
-                264,
-                251
-            ],
-            "absorbed5y": -577,
-            "receivables5y": -445,
-            "inventory5y": -249,
-            "payables5y": 114
-        }
-    },
     "Syngene International": {
         "costSplit": {
             "year": "FY26",
@@ -2134,6 +2081,12 @@ export const pharmaCdmoCharts: Record<string, ProfileCharts> = {
 
 // Fixed valuation inputs as of the note date; market value and P/E are live on the page.
 export const pharmaCdmoValuationInputs: Record<string, ValuationInput> = {
+    "Influx Healthtech": {
+        "netDebt": -25,
+        "ttmEbitda": 29.9,
+        "mcapAtWriting": 616,
+        "peAtWriting": 32.2
+    },
     "Anthem Biosciences": {
         "netDebt": -1228,
         "ttmEbitda": 793.0,
@@ -2205,12 +2158,6 @@ export const pharmaCdmoValuationInputs: Record<string, ValuationInput> = {
         "ttmEbitda": 105.0,
         "mcapAtWriting": 2326.0,
         "peAtWriting": 35.0
-    },
-    "Aarti Pharmalabs": {
-        "netDebt": 744,
-        "ttmEbitda": 426.0,
-        "mcapAtWriting": 7662.0,
-        "peAtWriting": 35.6
     },
     "Syngene International": {
         "netDebt": -1116,
