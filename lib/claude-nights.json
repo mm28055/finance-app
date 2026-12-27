@@ -168,5 +168,16 @@
     "share": 44
    }
   }
+ },
+ {
+  "ended": "2026-12-27 06:13",
+  "ok": true,
+  "steps": {
+   "Sunday review": {
+    "claude": 1,
+    "gemini": 0,
+    "failed": 0
+   }
+  }
  }
 ]
