@@ -108,6 +108,12 @@
   "q": "GEN"
  },
  {
+  "id": "293dc27d-42d1-4309-9ae4-56e679a9628a",
+  "name": "Special call 21 Dec 2026",
+  "year": 2027,
+  "q": "GEN"
+ },
+ {
   "id": "29525c98-21ae-447b-a97a-4944adc2689f",
   "name": "Q1 FY27",
   "year": 2027,
@@ -428,6 +434,12 @@
  {
   "id": "d88e6efb-e050-401e-a5f1-69eace4882b7",
   "name": "General 16 Jun 2026",
+  "year": 2027,
+  "q": "GEN"
+ },
+ {
+  "id": "d8cac2df-fb08-4dd8-a98c-2ffd4b499c11",
+  "name": "Special call 14 Dec 2026",
   "year": 2027,
   "q": "GEN"
  },
