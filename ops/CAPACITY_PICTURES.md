@@ -8,11 +8,15 @@ the text version until the picture is redrawn.
 
 ## Keeping them current
 
-Since 24 Dec 2026 the 8pm job redraws out-of-date pictures by itself (`scripts/pictures/redraw.ts`, Sonnet, saved only when
-every check passes). The steps below are for the weekly review: after its own edits. A picture the job fails on is tried again on later nights.
+Since 24 Dec 2026 the 8pm job brings out-of-date pictures up to date by itself (`scripts/pictures/redraw.ts`, Sonnet). Since
+27 Dec 2026 it makes small edits only (`lib/projects/picture-update.ts`): it compares the facts now with the facts the picture
+was drawn from (`lib/projects/pictures-facts.json`, kept by the scripts, never edited by hand) and changes only the lines
+those changes touch. An edit that loses a detail no new fact replaces is refused. Pictures hold details from company
+documents that the stored facts do not have, so never redraw one from the facts alone. A sector move alone changes nothing.
+The steps below are for the weekly review: after its own edits. A picture the job fails on is tried again on later nights.
 
 After editing a company's capacity, projects or project milestones, redraw its picture in the same run:
-1. Edit its entry in `lib/projects/pictures.json` by the rules below (every changed fact, every new milestone placed).
+1. Edit its entry in `lib/projects/pictures.json` by the rules below (every changed fact, every new milestone placed), leaving every other line as it is.
 2. `npx tsx scripts/pictures/stamp.ts "<Company>"` — stamps the new fingerprint and runs the checks.
 3. Clear every ERROR it prints. A company with nothing numeric to draw has no entry (text stays).
 

@@ -1,42 +1,38 @@
 /**
- * Redraws the capacity pictures whose facts have changed (new results call, a plant date moved), so the card does not
- * sit on the text version until someone gets to it. Runs in the 8pm job after refresh-cards.ts (24 Dec 2026).
- * Sonnet redraws from the stored facts alone, by the rules in ops/CAPACITY_PICTURES.md; a picture is saved only when it
- * passes every check in check.ts and carries no figure that is not in the facts. One that fails stays as text and
- * is tried again on later nights, after the others, up to five nights on the same facts (pictures-failed.json).
+ * Brings the capacity pictures whose facts have changed (new results call, a plant date moved) up to date, so the card does
+ * not sit on the text version until someone gets to it. Runs in the 8pm job after refresh-cards.ts (24 Dec 2026).
+ * Sonnet names small edits for the changed facts only (lib/projects/picture-update.ts, 27 Dec 2026; before that it wrote the
+ * whole picture again and lost correct details). A picture is saved only when it passes every check there. One that fails stays
+ * as text and is tried again on later nights, after the others, up to five nights on the same facts (pictures-failed.json).
  *
  *   npx tsx scripts/pictures/redraw.ts [--limit=50] [--parallel=4] [--minutes=15] [--company="Nocil,CEAT"]
  */
 import 'dotenv/config';
 import fs from 'fs';
-import { SONNET, askClaude, claudeAvailable, weekPause } from '../../lib/claude-cli';
-import { PICTURES, projectsFor, capacityFor, pictureFingerprint, type CapacityPictureData } from '../../lib/projects';
+import { claudeAvailable, weekPause } from '../../lib/claude-cli';
+import { PICTURES, projectsFor, type CapacityPictureData } from '../../lib/projects';
 import { checkpointsFor } from '../../lib/checkpoints';
-import { strayNumbers } from '../../lib/quote-check';
-import { checkPicture } from './check';
+import { factsNow, printNow, readFacts, updatePicture, writeFacts } from '../../lib/projects/picture-update';
 
 const PIC = 'lib/projects/pictures.json', FAILED = 'lib/projects/pictures-failed.json', NIGHTS = 5;
 const arg = (n: string) => process.argv.find(a => a.startsWith(`--${n}=`))?.split('=').slice(1).join('=');
 const today = new Date(Date.now() + 5.5 * 3600000).toISOString().slice(0, 10);
 const key = (s: string) => s.trim().toLowerCase();
 
-const factsOf = (company: string) => {
-    const projects = projectsFor(company), ids = new Set(projects.map(p => p.id));
-    return { capacity: capacityFor(company), projects, milestones: checkpointsFor(company).filter(c => c.project && ids.has(c.project)) };
-};
-const print = (company: string) => pictureFingerprint(capacityFor(company), projectsFor(company), checkpointsFor(company));
-
 async function main() {
+    // Keep the facts behind every picture that is current, however it was drawn: the next redraw needs them.
+    const kept = readFacts();
+    const missing = PICTURES.filter(p => p.fingerprint === printNow(p.company) && kept[p.company]?.fingerprint !== p.fingerprint);
+    for (const p of missing) kept[p.company] = { fingerprint: p.fingerprint, facts: factsNow(p.company) };
+    if (missing.length) writeFacts(kept);
+
     if (!claudeAvailable()) { console.log('No Claude token here: nothing redrawn.'); return; }
     // Tries so far on the facts as they stand; new facts start the count again.
     const failed: Record<string, { fingerprint: string; nights: number; why: string }> = fs.existsSync(FAILED) ? JSON.parse(fs.readFileSync(FAILED, 'utf8')) : {};
-    const nights = (c: string) => (failed[c]?.fingerprint === print(c) ? failed[c].nights : 0);
+    const nights = (c: string) => (failed[c]?.fingerprint === printNow(c) ? failed[c].nights : 0);
     const saveFailed = () => fs.writeFileSync(FAILED, JSON.stringify(Object.fromEntries(Object.entries(failed).sort()), null, 1) + '\n');
     const only = arg('company')?.split(',').map(key);
-    const rules = fs.readFileSync('ops/CAPACITY_PICTURES.md', 'utf8').split('## Drawing rules')[1];
-    const types = fs.readFileSync('lib/projects/types.ts', 'utf8');
-    const shape = types.slice(types.indexOf('export interface CapacityPictureData'));
-    const stale = PICTURES.filter(p => p.fingerprint !== print(p.company) && (!only || only.includes(key(p.company))));
+    const stale = PICTURES.filter(p => p.fingerprint !== printNow(p.company) && (!only || only.includes(key(p.company))));
     // The most recently changed facts first; ones that already failed on these facts come last.
     const newest = (c: string) => projectsFor(c).map(p => p.updatedOn).concat(checkpointsFor(c).filter(x => x.project).map(x => x.createdOn)).sort().pop() || '';
     const todo = stale.filter(p => only || nights(p.company) < NIGHTS)
@@ -46,52 +42,20 @@ async function main() {
     let done = 0, bad = 0, fails = 0;
     const until = Date.now() + Number(arg('minutes') || 600) * 60000;
     const draw = async (old: CapacityPictureData) => {
-        const facts = factsOf(old.company);
-        const factText = JSON.stringify({
-            capacity: facts.capacity, projects: facts.projects,
-            milestones: facts.milestones.map(m => ({ id: m.id, project: m.project, text: m.text, due: m.due, status: m.status, actual: m.actual, revisions: m.revisions })),
-        }, null, 1);
-        const { fingerprint: _f, checkedOn: _c, ...shown } = old;
-        const base = `Today is ${today}. Indian financial years end in March: Q3 FY27 is October to December 2026.
-
-A company's capacity and expansion plans are drawn on an investor's page as bars and a timeline. The facts for ${old.company} have changed, so its picture must be brought up to date.
-
-THE FACTS NOW (the only source; every number in the picture comes from here)
-${factText}
-
-THE PICTURE DRAWN FROM THE OLDER FACTS
-${JSON.stringify(shown, null, 1)}
-
-THE FORMAT (TypeScript)
-${shape}
-
-THE RULES
-${rules}
-
-Change only what the new facts change, and keep the rest of the picture as it was drawn. Never keep a figure from the old picture that the facts now contradict. "source" names the facts' newest source. Leave out "fingerprint" and "checkedOn". Return the whole picture as JSON only.`;
-        let ask = base, problems: string[] = [];
-        for (let i = 0; i < 3; i++) {
-            const t = await askClaude(ask, SONNET, 420000);
-            let p: CapacityPictureData;
-            try { p = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)); } catch { problems = ['the answer was not valid JSON']; continue; }
-            p = { ...p, company: old.company, fingerprint: print(old.company), checkedOn: today };
-            const { source: _s, fingerprint: _x, checkedOn: _y, ...drawn } = p;
-            // Older wording may rest on arithmetic a person checked when the picture was first drawn.
-            const words = JSON.stringify(drawn).replace(/"(?:projectId|company)":"[^"]*"/g, '').replace(/"milestones":\[[^\]]*\]/g, '');
-            const stray = strayNumbers(words, `${factText}\n${JSON.stringify(shown)}`, factText);
-            problems = [...checkPicture(p).errors, ...(stray.length ? [`these figures are not in the facts: ${stray.join(', ')}`] : [])];
-            if (!problems.length) {
-                const store = JSON.parse(fs.readFileSync(PIC, 'utf8')) as { pictures: CapacityPictureData[] };
-                store.pictures = store.pictures.map(x => key(x.company) === key(old.company) ? p : x);
-                fs.writeFileSync(PIC, JSON.stringify(store, null, 1) + '\n');
-                if (failed[old.company]) { delete failed[old.company]; saveFailed(); }
-                done++; console.log(`   ${old.company}: redrawn${i ? ` (try ${i + 1})` : ''}`);
-                return;
-            }
-            ask = `${base}\n\nYOUR LAST TRY\n${JSON.stringify(drawn)}\n\nIt was refused for these reasons. Correct them:\n${problems.join('\n')}`;
+        const c = old.company, was = kept[c]?.fingerprint === old.fingerprint ? kept[c].facts : undefined;
+        const r = await updatePicture(old, was, today);
+        if (r.picture) {
+            const store = JSON.parse(fs.readFileSync(PIC, 'utf8')) as { pictures: CapacityPictureData[] };
+            store.pictures = store.pictures.map(x => key(x.company) === key(c) ? r.picture! : x);
+            fs.writeFileSync(PIC, JSON.stringify(store, null, 1) + '\n');
+            kept[c] = { fingerprint: r.picture.fingerprint, facts: factsNow(c) };
+            writeFacts(kept);
+            if (failed[c]) { delete failed[c]; saveFailed(); }
+            done++; console.log(`   ${c}: updated${r.tries > 1 ? ` (try ${r.tries})` : ''}`);
+            return;
         }
-        bad++; console.log(`   ${old.company}: left as text (${problems.join('; ').slice(0, 300)})`);
-        failed[old.company] = { fingerprint: print(old.company), nights: nights(old.company) + 1, why: problems.join('; ').slice(0, 400) };
+        bad++; console.log(`   ${c}: left as text (${r.problems.join('; ').slice(0, 300)})`);
+        failed[c] = { fingerprint: printNow(c), nights: nights(c) + 1, why: r.problems.join('; ').slice(0, 400) };
         saveFailed();
     };
     const queue = [...todo];
