@@ -722,14 +722,12 @@
   "SEAMEC": "Q2 FY27",
   "BLS Polymers": "Q2 FY27",
   "Orient Cables": "Q2 FY27",
-  "Lumino Industries": "Q2 FY27"
+  "Lumino Industries": "Q2 FY27",
+  "Nelcast": "Q2 FY27",
+  "Pennar Industries": "Q2 FY27"
  },
  "pending": {
   "OBSC Perfection": {
-   "quarter": "Q2 FY27",
-   "since": "2026-12-23"
-  },
-  "Nelcast": {
    "quarter": "Q2 FY27",
    "since": "2026-12-23"
   },
@@ -786,10 +784,6 @@
    "since": "2026-12-23"
   },
   "Tanla Platforms": {
-   "quarter": "Q2 FY27",
-   "since": "2026-12-23"
-  },
-  "Pennar Industries": {
    "quarter": "Q2 FY27",
    "since": "2026-12-23"
   },
@@ -4680,6 +4674,30 @@
    },
    "growth": {
     "Q2 FY27": "Growth accelerated as manufacturing revenue jumped 39% year on year to ₹460cr, while EPC rose 13% to ₹201cr."
+   }
+  },
+  "Nelcast": {
+   "opm": {
+    "Q2 FY27": "Operational challenges from Q1 were resolved and operations largely normalised, alongside stronger volumes and improved realisations."
+   },
+   "growth": {
+    "Q2 FY27": "Export revenue rose 78.3% year on year to ₹140.9cr, supported by healthy domestic tractor demand."
+   }
+  },
+  "Pennar Industries": {
+   "opm": {
+    "Q2 FY27": "Temporary raw material inflation squeezed gross margins sequentially, as price-variation pass-throughs lag input cost hikes. Employee costs also rose 20% on US hiring and a triennial workmen's pay revision."
+   },
+   "npm": {
+    "Q2 FY27": "Net profit was dampened by a ₹1.8cr prior-year tax adjustment compared with last quarter."
+   }
+  }
+ },
+ "updates": {
+  "Pennar Industries": {
+   "capex": {
+    "quarter": "Q2 FY27",
+    "text": "Fixed assets rose ₹48.7cr to ₹986.2cr on BIW capex and buying previously leased US land, while phase 1 hot stamping finished."
    }
   }
  }

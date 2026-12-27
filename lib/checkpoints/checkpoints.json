@@ -8416,8 +8416,13 @@
    "text": "Segment profit figures published, as promised for Q2",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
-   "silentOn": "Q2 FY27"
+   "status": "missed",
+   "promise": true,
+   "actual": "Delayed one quarter to Q3 FY27",
+   "outcome": "Segment EBITDA and ROCE were not published; management cited overhead allocation work and asked for one more quarter.",
+   "resolvedOn": "2026-12-27",
+   "resolvedBy": "call",
+   "evidence": "Q2 FY27 call: Again, last quarter, I said there would be progress on this. There has been internal. I do request for one more quarter, and we will get our ducks lined up and get that across to you."
   },
   {
    "id": "pennar-industries-q2fy27-2",
@@ -8432,7 +8437,9 @@
    "status": "met",
    "actual": "12.0%",
    "resolvedOn": "2026-12-23",
-   "resolvedBy": "auto"
+   "resolvedBy": "auto",
+   "promise": true,
+   "outcome": "Growth was driven by Custom Design Building Solutions rising 21% YoY and US engineering services, offsetting declining legacy steel and railway units."
   },
   {
    "id": "pennar-industries-q2fy27-3",
@@ -8441,8 +8448,12 @@
    "text": "Debt to equity staying at or below 0.7",
    "due": "Q2 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
-   "silentOn": "Q2 FY27"
+   "status": "missed",
+   "actual": "0.95 (down from 0.98)",
+   "outcome": "Gross debt to equity improved slightly to 0.95 but missed the 0.7 ceiling; management now targets 0.8 in the medium term.",
+   "resolvedOn": "2026-12-27",
+   "resolvedBy": "call",
+   "evidence": "Q2 FY27 call: Gross debt at the debt to equity for us has been improved from 0.95 -- to 0.95 from 0.98. Our stated goal is to reach 0.8 in the medium term."
   },
   {
    "id": "sterling-and-wilson-q2fy27-1",
@@ -15131,7 +15142,15 @@
    "due": "Q4 FY27",
    "ifMet": "Would change my view for the better",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "pending",
+   "promise": true,
+   "revisions": [
+    {
+     "on": "2026-11-03",
+     "kind": "kept",
+     "text": "Still targeting ₹15/kg EBITDA, though commodity and sea freight volatility could spoil it."
+    }
+   ]
   },
   {
    "id": "nelcast-q4fy27-2",
@@ -15140,7 +15159,15 @@
    "text": "Three new large-casting programmes at ₹200–250cr a year by Q4 FY27",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "pending",
+   "promise": true,
+   "revisions": [
+    {
+     "on": "2026-11-03",
+     "kind": "delayed",
+     "text": "₹250cr annualised run-rate pushed out to about two years, not Q4 FY27."
+    }
+   ]
   },
   {
    "id": "synergy-green-q2fy27-1",
@@ -35650,7 +35677,15 @@
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
    "status": "pending",
-   "project": "pennar-industries-biw-plant"
+   "project": "pennar-industries-biw-plant",
+   "promise": true,
+   "revisions": [
+    {
+     "on": "2026-11-16",
+     "kind": "delayed",
+     "text": "BIW revenue now projected to increase in Q4 FY27 after phase 1 starts; phase 2 by March 2027."
+    }
+   ]
   },
   {
    "id": "solarworld-energy-so-cell-plant-m1",
@@ -38077,7 +38112,15 @@
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
    "status": "pending",
-   "project": "nelcast-pedapariya"
+   "project": "nelcast-pedapariya",
+   "promise": true,
+   "revisions": [
+    {
+     "on": "2026-11-03",
+     "kind": "delayed",
+     "text": "₹250cr annualised run-rate pushed out to about two years, not Q4 FY27."
+    }
+   ]
   },
   {
    "id": "synergy-green-45kt-foundry-m1",
@@ -57181,7 +57224,15 @@
    "sector": "Auto Related",
    "text": "Ponneri at 60,000 t a year with the new furnace running (from January 2027)",
    "due": "Q4 FY27",
-   "project": "nelcast-ponneri"
+   "project": "nelcast-ponneri",
+   "promise": true,
+   "revisions": [
+    {
+     "on": "2026-11-03",
+     "kind": "kept",
+     "text": "New furnace installed; waiting for power supply enhancement expected within a month or two."
+    }
+   ]
   },
   {
    "createdOn": "2026-12-23",
@@ -74347,6 +74398,59 @@
    "status": "pending",
    "project": "wework-india-hyderabad-managed-office-for",
    "promise": true
+  },
+  {
+   "id": "nelcast-q2fy29-1",
+   "company": "Nelcast",
+   "sector": "Auto Related",
+   "text": "New large-casting programmes at ₹250cr a year run-rate",
+   "due": "Q2 FY29",
+   "replaces": "nelcast-q4fy27-2",
+   "promise": true,
+   "source": "call",
+   "createdOn": "2026-12-27",
+   "status": "pending"
+  },
+  {
+   "id": "pennar-industries-q4fy27-1",
+   "company": "Pennar Industries",
+   "sector": "Construction",
+   "text": "BIW revenue ramps up as new orders and phase 1 hot stamping commence production",
+   "due": "Q4 FY27",
+   "replaces": "pennar-industries-biw-plant-m1",
+   "promise": true,
+   "source": "call",
+   "project": "pennar-industries-biw-plant",
+   "createdOn": "2026-12-27",
+   "status": "pending"
+  },
+  {
+   "id": "pennar-industries-q3fy27-1",
+   "company": "Pennar Industries",
+   "sector": "Construction",
+   "text": "Segmental EBIT, capital employed and ROCE table published in Q3 FY27 presentation (not published in Q2)",
+   "due": "Q3 FY27",
+   "ifMet": "Improves transparency on profitable units versus legacy drag.",
+   "ifMissed": "Repeated disclosure delays weaken confidence in capital-allocation discipline.",
+   "promise": true,
+   "source": "call",
+   "evidence": "Q2 FY27 call: Again, last quarter, I said there would be progress on this. There has been internal. I do request for one more quarter, and we will get our ducks lined up and get that across to you.",
+   "createdOn": "2026-12-27",
+   "status": "pending"
+  },
+  {
+   "id": "pennar-industries-q3fy27-2",
+   "company": "Pennar Industries",
+   "sector": "Construction",
+   "text": "Both Phase 1 hot stamping BIW projects commence production in Q3 FY27",
+   "due": "Q3 FY27",
+   "ifMet": "Unlocks new Hyundai volume orders ahead of Q4 ramp-up.",
+   "ifMissed": "Further delays stall BIW scaling after earlier Stellantis weakness.",
+   "promise": true,
+   "source": "call",
+   "evidence": "Q2 FY27 call: In BIW, the first phase of hot stamping capex has been successfully completed, completed what's called as the LP2 status with Hyundai. Both the projects will be commencing production over the next few weeks.",
+   "createdOn": "2026-12-27",
+   "status": "pending"
   }
  ]
 }
