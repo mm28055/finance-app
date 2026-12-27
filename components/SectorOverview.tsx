@@ -192,11 +192,13 @@ function useDashboardOrder(overview: SectorOverviewData, companies: EnrichedComp
  * Supplies today's figures to the note's text ({pe:Company|38.7} and friends,
  * see RichText), from the same live valuation the table uses.
  */
-function SingleSectorOverview({ overview, companies, lookup }: {
+function SingleSectorOverview({ overview, companies, lookup, gridOnly }: {
     overview: SectorOverviewData;
     companies: EnrichedCompany[];
     /** Every company on the dashboard, so a company moved to another sector keeps its live figures here. */
     lookup?: EnrichedCompany[];
+    /** Just the chart grid (a sub-sector's view). */
+    gridOnly?: boolean;
 }) {
     overview = useDashboardOrder(overview, companies);
     const resolve = React.useMemo<LiveTextResolver>(() => {
@@ -233,15 +235,16 @@ function SingleSectorOverview({ overview, companies, lookup }: {
     }, [overview, companies, lookup]);
     return (
         <LiveTextContext.Provider value={resolve}>
-            <SingleSectorOverviewBody overview={overview} companies={companies} lookup={lookup} />
+            <SingleSectorOverviewBody overview={overview} companies={companies} lookup={lookup} gridOnly={gridOnly} />
         </LiveTextContext.Provider>
     );
 }
 
-function SingleSectorOverviewBody({ overview, companies, lookup }: {
+function SingleSectorOverviewBody({ overview, companies, lookup, gridOnly }: {
     overview: SectorOverviewData;
     companies: EnrichedCompany[];
     lookup?: EnrichedCompany[];
+    gridOnly?: boolean;
 }) {
     const byName = React.useMemo(() => {
         const m = new Map<string, EnrichedCompany>();
@@ -618,6 +621,15 @@ function SingleSectorOverviewBody({ overview, companies, lookup }: {
         </section>
     );
 
+    // A sub-sector's view: the chart grid alone, without the margin and quality-vs-price charts.
+    if (gridOnly) return (
+        <div className="px-4 py-3 bg-white">
+            {gridSeries.length > 0
+                ? <MetricsGrid series={gridSeries} verdicts={overview.verdicts} labels={labels} hideGroupNames />
+                : <div className="py-2 text-xs text-gray-400">No charts for this group yet.</div>}
+        </div>
+    );
+
     // The sector page: the chart grid, then the margin and quality-vs-price charts. The written
     // analysis and the company profiles are not shown (the profiles are on each company's card).
     if (overview.format === 'ranked') {
@@ -717,17 +729,43 @@ function onlyShown(note: SectorOverviewData, shown: (company: string) => boolean
     };
 }
 
+/** Drops the columns in which no company has a figure (they belong to companies not on show). */
+function trimPeriods<T extends { periods: string[]; values: Record<string, (number | null)[]> }>(grid: T): T {
+    const rows = Object.values(grid.values);
+    const used = grid.periods.map((_, i) => rows.some(r => (r[i] ?? null) !== null));
+    return {
+        ...grid,
+        periods: grid.periods.filter((_, i) => used[i]),
+        values: Object.fromEntries(Object.entries(grid.values).map(([c, r]) => [c, grid.periods.map((_, i) => r[i] ?? null).filter((_, i) => used[i])])),
+    };
+}
+
+/** One business group of a note: its companies, and only the charts and columns that have figures for them. */
+function onlySegment(note: SectorOverviewData, segment: string): SectorOverviewData {
+    const members = new Set(note.verdicts.filter(v => (v.segment || 'Other') === segment).map(v => v.company));
+    const part = onlyShown(note, c => members.has(c));
+    return {
+        ...part,
+        metrics: part.metrics?.map(m => {
+            const yearly = m.yearly && trimPeriods(m.yearly);
+            return { ...trimPeriods(m), yearly: yearly?.periods.length ? yearly : undefined };
+        }).filter(m => m.periods.length > 0),
+    };
+}
+
 /**
  * Large sectors are split into a few business-model groups ("buckets"), each a
  * complete note with its own two tabs. The page shows one tab per group above
  * the note; a plain sector renders its single note directly.
  */
-export function SectorOverview({ overview: fullNote, companies, lookup, hiddenNames }: {
+export function SectorOverview({ overview: fullNote, companies, lookup, hiddenNames, segment }: {
     overview: SectorOverviewData;
     companies: EnrichedCompany[];
     lookup?: EnrichedCompany[];
     /** Companies to leave out of the charts (hidden, while "Show hidden" is off). */
     hiddenNames?: string[];
+    /** Show only this business group's chart grid (the sub-sector view). */
+    segment?: string;
 }) {
     // A company removed from the database stays written in the note but leaves the charts (and
     // returns if it is added back). `lookup` is every company in the database, whatever its sector.
@@ -739,6 +777,12 @@ export function SectorOverview({ overview: fullNote, companies, lookup, hiddenNa
     }, [fullNote, hiddenNames, lookup]);
     const buckets = overview.buckets;
     const [active, setActive] = React.useState(0);
+    const parts = React.useMemo(() => segment === undefined ? null
+        : (overview.buckets?.length ? overview.buckets.map(b => b.note) : [overview])
+            .map(n => onlySegment(n, segment)).filter(n => n.verdicts.length > 0), [overview, segment]);
+    if (parts) return parts.length
+        ? <>{parts.map((n, i) => <SingleSectorOverview key={i} overview={n} companies={companies} lookup={lookup} gridOnly />)}</>
+        : <div className="px-4 py-5 text-xs text-gray-400">No charts for this group yet.</div>;
     if (!buckets?.length) return <SingleSectorOverview overview={overview} companies={companies} lookup={lookup} />;
     const current = buckets[Math.min(active, buckets.length - 1)];
     return (

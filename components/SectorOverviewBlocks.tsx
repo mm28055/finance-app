@@ -467,10 +467,12 @@ const UPDATE_DOT = '#F59E0B';
 
 interface Hover { left: number; top: number; company: string; period: string; value: number | null; note?: string; update?: string }
 
-export function MetricsGrid({ series, verdicts, labels }: {
+export function MetricsGrid({ series, verdicts, labels, hideGroupNames }: {
     series: MetricSeries[];
     verdicts: CompanyVerdict[];
     labels: Map<string, string>;
+    /** Leaves out the group name rows, where the page already names the one group on show. */
+    hideGroupNames?: boolean;
 }) {
     const [active, setActive] = React.useState('opm');
     const [byYear, setByYear] = React.useState(false);
@@ -643,11 +645,11 @@ export function MetricsGrid({ series, verdicts, labels }: {
                         <tbody>
                             {groups.map(g => (
                                 <React.Fragment key={g.segment}>
-                                    <tr>
+                                    {!hideGroupNames && <tr>
                                         <td colSpan={s.periods.length + 1 + (compared ? 1 : 0)} className="bg-white pt-2 pb-0.5 px-2 text-[9.5px] font-semibold uppercase tracking-wide text-[#6B9FCC]">
                                             <span className="sticky left-2 inline-block">{g.segment}</span>
                                         </td>
-                                    </tr>
+                                    </tr>}
                                     {g.rows.map(v => {
                                         const row = s.values[v.company] ?? [];
                                         return (

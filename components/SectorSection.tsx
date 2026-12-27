@@ -26,9 +26,12 @@ interface SectorSectionProps {
     hiddenNames?: string[];
     children: React.ReactNode;
     defaultOpen?: boolean;
+    /** One sub-sector is on show with its charts; the sector's own tabs and that view replace each other. */
+    subView?: boolean;
+    onLeaveSubView?: () => void;
 }
 
-export function SectorSection({ name, hasNote = false, count, companies = [], allCompanies, hiddenNames, children, defaultOpen = false }: SectorSectionProps) {
+export function SectorSection({ name, hasNote = false, count, companies = [], allCompanies, hiddenNames, children, defaultOpen = false, subView = false, onLeaveSubView }: SectorSectionProps) {
     // ZPortfolio opens, and shows its buttons, only when signed in (owner's request, 24 Dec 2026).
     const { isAdminMode } = useAdmin();
     const label = sectorLabel(name);
@@ -37,6 +40,7 @@ export function SectorSection({ name, hasNote = false, count, companies = [], al
     const isOpen = open && !locked;
     // Snapshot and Overview behave as tabs: at most one is open at a time.
     const [panel, setPanel] = useState<'none' | 'snapshot' | 'overview'>('none');
+    useEffect(() => { if (subView) setPanel('none'); }, [subView]);
     const { openChat } = useSectorChat();
     const { openSectorNotes } = useNotes();
 
@@ -57,6 +61,7 @@ export function SectorSection({ name, hasNote = false, count, companies = [], al
 
     const togglePanel = (next: 'snapshot' | 'overview') => (e: React.MouseEvent) => {
         e.stopPropagation();
+        onLeaveSubView?.();
         setPanel(p => (p === next ? 'none' : next));
         if (!isOpen) setIsOpen(true);
     };
@@ -84,10 +89,11 @@ export function SectorSection({ name, hasNote = false, count, companies = [], al
             <button
                 disabled={locked}
                 title={locked ? 'Sign in to open' : undefined}
-                // One click on the sector name always lands on the plain company list. With an Overview
-                // or results table open, the click closes that tab and keeps the sector
+                // One click on the sector name always lands on the plain company list. With an Overview,
+                // results table or sub-sector view open, the click closes that and keeps the sector
                 // open; otherwise it opens or closes the sector.
                 onClick={() => {
+                    if (isOpen && subView) { onLeaveSubView?.(); return; }
                     if (isOpen && panel !== 'none') { setPanel('none'); return; }
                     setPanel('none');
                     setIsOpen(!isOpen);
