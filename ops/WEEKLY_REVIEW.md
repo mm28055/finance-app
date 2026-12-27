@@ -63,7 +63,10 @@ For each entry, by its `subject`/`why`:
 - **Call drift: …** (old entries only; the check was retired on 16 Dec 2026): mark handled with `"handled": "Calls removed"`, nothing else.
 - **Shareholding** (promoter holding fell 5+ points, or pledges jumped 20+ points): find out why from NSE filings
   (promoter sale, share issue/dilution, merger, pledge for a loan …). Work it into the company's risks or watch items
-  only if it matters (rewrite the item; never tack a sentence onto the end).
+  only if it matters (rewrite the item; never tack a sentence onto the end). For a promoter fall, always also add the reason to
+  `lib/holding-reasons.json`, under the company's name and the period the fall first showed in (the entry's subject, "Dec 2026"): the
+  card shows it under the figure. One or two plain sentences, no jargon, opening with what it was: "Not a sale: new shares were
+  issued to …", "A sale: … sold 6% …", or "Mostly new shares: …" when it was both. Keep earlier periods' reasons.
 - **Demerger** / new listing: update the company's section to describe the business as it now is; add a newly
   listed company only if the entry asks for it (it will already be on the dashboard in that sector).
 - **Moved sector** / **Not in the <sector> note**: follow `tools/notes/docs/ADD_COMPANY_BRIEF.md` (research, card data

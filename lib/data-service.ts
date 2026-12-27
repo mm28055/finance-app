@@ -16,7 +16,8 @@ import { PORTFOLIO_SECTOR } from './portfolio';
 import { ANALYSIS_WINDOW, TRANSCRIPT_WINDOW, FINANCIALS_WINDOW, GENERAL_ANALYSIS_WINDOW, isStaleGeneral } from './retention';
 import { quarterScore, GENERAL_Q } from './quarters';
 import { generalDocLabel, generalSlotDate } from './doc-label';
-import { holdingNotes, holdingWarnings, toHoldingRow, type HoldingRow } from './shareholding';
+import { holdingNotes, holdingWarnings, toHoldingRow, type HoldingReasons, type HoldingRow } from './shareholding';
+import holdingReasons from './holding-reasons.json';
 
 type RawHolding = {
     companyId: string; period: string; periodEnd: Date; promoter: unknown; fii: unknown; dii: unknown;
@@ -529,7 +530,7 @@ export async function getCompanyDetail(id: string): Promise<EnrichedCompany | nu
         period: latestHolding.period,
         promoter: latestHolding.promoter,
         pledged: [...holdingRows].reverse().find(r => r.pledged !== null)?.pledged ?? null,
-        notes: holdingNotes(holdingRows),
+        notes: holdingNotes(holdingRows, new Date(), (holdingReasons as Record<string, HoldingReasons>)[co.name.trim()] || {}),
         rows: holdingRows,
     } : undefined;
 

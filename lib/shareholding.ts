@@ -28,7 +28,13 @@ export interface HoldingNote {
     kind: 'promoter' | 'pledge' | 'fii' | 'dii';
     tone: 'watch' | 'good';
     text: string;
+    /** Promoter falls on the company card: why it fell (lib/holding-reasons.json), or that nobody has checked yet. */
+    reason?: string;
 }
+
+/** Why a company's promoter holding fell, by the period the fall first showed in ("Dec 2026"). */
+export type HoldingReasons = Record<string, string>;
+const UNCHECKED = 'Reason not checked yet.';
 
 export const HOLDING_RULES = {
     // Set so that only real moves show: at looser levels a third of all companies carried
@@ -52,8 +58,9 @@ const pts = (v: number) => `${v > 0 ? '+' : '−'}${Math.abs(v).toFixed(1)} pts`
 /**
  * Notes for a company, from its rows (any order). Empty when there is nothing
  * to say. Wording is plain English, e.g. "Promoter −2.1 pts in a year (54.3% → 52.2%)".
+ * With `reasons` (the company card), each promoter fall also says why.
  */
-export function holdingNotes(input: HoldingRow[], today = new Date()): HoldingNote[] {
+export function holdingNotes(input: HoldingRow[], today = new Date(), reasons?: HoldingReasons): HoldingNote[] {
     const rows = [...input].sort((a, b) => t(a.periodEnd) - t(b.periodEnd));
     const latest = rows[rows.length - 1];
     if (!latest || today.getTime() - t(latest.periodEnd) > HOLDING_RULES.staleDays * DAY) return [];
@@ -61,11 +68,12 @@ export function holdingNotes(input: HoldingRow[], today = new Date()): HoldingNo
     const notes: HoldingNote[] = [];
 
     // Promoter: a fall since the previous period, or over a year.
-    let quarterDrop = 0;
+    let quarterDrop = 0, quarterSaid = false;
     if (prev) {
         quarterDrop = prev.promoter - latest.promoter;
         if (quarterDrop >= HOLDING_RULES.promoterQuarterDrop - 1e-9) {
-            notes.push({ kind: 'promoter', tone: 'watch', text: `Promoter ${pts(-quarterDrop)} since ${prev.period} (${pct(prev.promoter)} → ${pct(latest.promoter)})` });
+            quarterSaid = true;
+            notes.push({ kind: 'promoter', tone: 'watch', ...(reasons ? { reason: reasons[latest.period] || UNCHECKED } : {}), text: `Promoter ${pts(-quarterDrop)} since ${prev.period} (${pct(prev.promoter)} → ${pct(latest.promoter)})` });
         }
     }
     // A year earlier: the newest period at least ~11 months before the latest.
@@ -74,7 +82,11 @@ export function holdingNotes(input: HoldingRow[], today = new Date()): HoldingNo
         const yearDrop = yearAgo.promoter - latest.promoter;
         // Said once: when the quarter's fall already tells the story, the year is left out.
         if (yearDrop >= HOLDING_RULES.promoterYearDrop - 1e-9 && yearDrop > quarterDrop + 0.5) {
-            notes.push({ kind: 'promoter', tone: 'watch', text: `Promoter ${pts(-yearDrop)} in a year (${pct(yearAgo.promoter)} → ${pct(latest.promoter)})` });
+            // The year's falls, oldest first; the latest one is left out when the line above has just explained it.
+            const why = rows.filter(r => t(r.periodEnd) > t(yearAgo.periodEnd) && !(quarterSaid && r === latest))
+                .flatMap(r => reasons?.[r.period] ? [reasons[r.period]] : []).join(' ');
+            const reason = why || (quarterSaid ? 'Earlier part of the fall: reason not checked yet.' : UNCHECKED);
+            notes.push({ kind: 'promoter', tone: 'watch', ...(reasons ? { reason } : {}), text: `Promoter ${pts(-yearDrop)} in a year (${pct(yearAgo.promoter)} → ${pct(latest.promoter)})` });
         }
     }
 

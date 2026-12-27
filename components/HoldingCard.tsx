@@ -74,9 +74,12 @@ export function HoldingCard({ holding, companyId }: { holding: NonNullable<Enric
                         <li className="text-[10px] font-semibold uppercase tracking-wide text-[#6B3FA0]">⚠ Holding change</li>
                     )}
                     {holding.notes.map((n, i) => (
-                        <li key={i} className="flex items-center gap-2 text-xs text-gray-700">
-                            <span className={`w-1.5 h-1.5 rounded-full flex-shrink-0 ${TONE_STYLE[n.tone].dot}`} aria-hidden="true" />
-                            {n.text}
+                        <li key={i} className="flex items-start gap-2 text-xs text-gray-700">
+                            <span className={`w-1.5 h-1.5 mt-[5px] rounded-full flex-shrink-0 ${TONE_STYLE[n.tone].dot}`} aria-hidden="true" />
+                            <span>
+                                {n.text}
+                                {n.reason && <span className="block text-gray-500">{n.reason}</span>}
+                            </span>
                         </li>
                     ))}
                 </ul>
