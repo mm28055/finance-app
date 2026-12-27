@@ -2,10 +2,11 @@
 import React from 'react';
 import { displayCase, shortName } from '@/lib/display-name';
 import type { CompanyFigures } from '@/lib/peers';
+import type { BusinessMeasures, Measure, MeasureValue } from '@/lib/business-measures';
 
 // The company card's "Price assumes" and "Peers" tabs, both fed by /api/companies/[id]/peers.
 
-type PeerData = { self: CompanyFigures; peers: CompanyFigures[]; fromNote: boolean; segment?: string | null };
+type PeerData = { self: CompanyFigures; peers: CompanyFigures[]; fromNote: boolean; segment?: string | null; business?: BusinessMeasures | null };
 
 // One request per company per page view, shared by both tabs.
 const cache = new Map<string, Promise<PeerData>>();
@@ -172,6 +173,45 @@ export function PriceAssumes({ companyId }: { companyId: string }) {
     );
 }
 
+/** Rupee rates are shown in thousands, so five columns fit side by side; the note carries the exact figure. */
+const measureText = (m: Measure, v: MeasureValue) => (m.unit === 'pct' ? pct(v.value) : m.unit === 'rupees' ? (v.value / 1000).toFixed(1) : v.value.toLocaleString('en-IN'));
+const measureNote = (m: Measure, v: MeasureValue) => [m.unit === 'rupees' && `₹${v.value.toLocaleString('en-IN')}.`, `${v.when[0].toUpperCase()}${v.when.slice(1)}.`, v.note, `From the ${v.source}.`].filter(Boolean).join(' ');
+/** A figure older than nine months is greyed, so it is not read as current. */
+const isOld = (v: MeasureValue) => Date.now() - Date.parse(v.asOf) > 275 * 86400000;
+
+/** "The business" rows: the operating figures that matter for this kind of company. A figure's date and source show on
+ *  hover, and on a tap in a line under its row. No best or worst is marked: more is not always better here. */
+function BusinessRows({ business, cos }: { business: BusinessMeasures; cos: CompanyFigures[] }) {
+    const [open, setOpen] = React.useState<string | null>(null);
+    return (
+        <>
+            <tr><td colSpan={cos.length + 1} className="pt-3 pb-1 text-[10px] font-semibold uppercase tracking-wider text-gray-400">The business</td></tr>
+            {business.measures.map(m => {
+                const shown = cos.find(c => open === `${m.key}:${c.id}`);
+                const picked = shown && business.values[shown.id]?.[m.key];
+                return (
+                    <React.Fragment key={m.key}>
+                        <tr className="border-t border-gray-50">
+                            <td title={m.hint} className="py-1 pr-1 text-gray-600 leading-tight sticky left-0 bg-white cursor-help">{m.label}</td>
+                            {cos.map(c => {
+                                const v = business.values[c.id]?.[m.key], id = `${m.key}:${c.id}`;
+                                return (
+                                    <td key={c.id} className={`py-1 px-0.5 text-right whitespace-nowrap tracking-tight ${c.self ? 'bg-[#F0F7FF]' : ''} ${v && !isOld(v) ? 'text-gray-700' : 'text-gray-400'}`}>
+                                        {v ? <button type="button" title={measureNote(m, v)} aria-expanded={open === id} onClick={() => setOpen(open === id ? null : id)} className={`cursor-help ${open === id ? 'underline underline-offset-2' : ''}`}>{measureText(m, v)}</button> : <span title="Not disclosed on the latest call or slides">–</span>}
+                                    </td>
+                                );
+                            })}
+                        </tr>
+                        {shown && picked && (
+                            <tr><td colSpan={cos.length + 1} className="pb-1.5 text-[10px] text-gray-500 leading-relaxed"><div className="sticky left-0 max-md:max-w-[290px]">{displayCase(shown.name)}: {measureNote(m, picked)}</div></td></tr>
+                        )}
+                    </React.Fragment>
+                );
+            })}
+        </>
+    );
+}
+
 type Better = 'high' | 'low';
 export function PeerTable({ companyId }: { companyId: string }) {
     const data = usePeers(companyId);
@@ -224,6 +264,7 @@ export function PeerTable({ companyId }: { companyId: string }) {
                         </tr>
                     </thead>
                     <tbody>
+                        {data.business && <BusinessRows business={data.business} cos={cos} />}
                         {rows.map(r => {
                             const top = best(r);
                             return (
@@ -248,7 +289,7 @@ export function PeerTable({ companyId }: { companyId: string }) {
             </div>
             <p className="text-[10px] text-gray-400 mt-2 leading-relaxed">
                 {cos.some(c => c.unread) && <span className="text-amber-600">Screener could not be read for {cos.filter(c => c.unread).map(c => displayCase(c.name)).join(', ')} just now; reopen the card in a minute. </span>}
-                {data.segment ? `Rivals in the same segment of the sector note (${data.segment.split(' — ')[0]}).` : data.fromNote ? 'Rivals from the same group in the sector note, the same segment first, then closest in size.' : 'Rivals from the same sector, closest in size.'} Green marks the best in each row. Figures from each company&apos;s filings via Screener.
+                {data.segment ? `Rivals in the same segment of the sector note (${data.segment.split(' — ')[0]}).` : data.fromNote ? 'Rivals from the same group in the sector note, the same segment first, then closest in size.' : 'Rivals from the same sector, closest in size.'} Green marks the best in each row. Figures from each company&apos;s filings via Screener.{data.business && ' "The business" is from their latest results calls and presentations; hover or tap a figure for its date and source.'}
             </p>
         </div>
     );

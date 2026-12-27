@@ -1,0 +1,250 @@
+{
+ "updated": "2026-12-27",
+ "groups": {
+  "hospitals": {
+   "measures": [
+    {
+     "key": "beds",
+     "label": "Beds open",
+     "hint": "Beds in use or ready for patients today, not beds still being built",
+     "unit": "count"
+    },
+    {
+     "key": "occupancy",
+     "label": "Occupancy",
+     "hint": "Share of beds filled on an average day. Some hospitals count every open bed and some only overnight beds; see the note on each figure",
+     "unit": "pct"
+    },
+    {
+     "key": "arpob",
+     "label": "Revenue per bed a day (₹ ’000)",
+     "hint": "Hospital revenue for each occupied bed, per day (ARPOB)",
+     "unit": "rupees"
+    },
+    {
+     "key": "planned",
+     "label": "Beds after expansion",
+     "hint": "Total beds the company says it will have once its announced projects are done",
+     "unit": "count"
+    }
+   ],
+   "companies": {
+    "Yatharth Hospital": {
+     "beds": { "value": 1820, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Overnight beds only. Full capacity is 2,800+, including 250 still being built in Gurugram." },
+     "occupancy": { "value": 72, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Of the 1,820 overnight beds now open." },
+     "arpob": { "value": 35948, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "planned": { "value": 3255, "asOf": "2026-09-30", "when": "announced projects", "source": "Q2 FY27 results presentation", "note": "Next target is 5,000 beds in 3–4 years." }
+    },
+    "Artemis Medicare": {
+     "beds": { "value": 800, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "About 800 across the group; the main Gurugram hospital has 700 beds, 550 of them in operation." },
+     "occupancy": { "value": 68.1, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Gurugram hospital." },
+     "arpob": { "value": 86631, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Gurugram hospital." },
+     "planned": { "value": 2000, "asOf": "2026-09-30", "when": "by about 2030", "source": "Q2 FY27 results presentation", "note": "The slides say both 2029 and 2030; the call says 3–5 years." }
+    },
+    "GPT Healthcare (Agilus)": {
+     "beds": { "value": 719, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "occupancy": { "value": 50.3, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "59.8% without the new Raipur hospital." },
+     "arpob": { "value": 40721, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "planned": { "value": 1000, "asOf": "2026-09-30", "when": "within two years", "source": "Q2 FY27 results presentation", "note": "A target. Only the 155-bed Jamshedpur hospital is signed so far." }
+    },
+    "Jupiter Life Line Hospitals": {
+     "beds": { "value": 1259, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "1,063 overnight beds and 196 others." },
+     "occupancy": { "value": 59.5, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation", "note": "Of overnight beds. 64.8% without the new Dombivli hospital." },
+     "arpob": { "value": 71800, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "planned": { "value": 2900, "asOf": "2026-09-30", "when": "by 2031", "source": "Q2 FY27 results presentation", "note": "Dombivli, Pune II, Mira-Bhayandar and BKC." }
+    },
+    "Shalby": {
+     "beds": { "value": 1365, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "occupancy": { "value": 52, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "55% without PK Healthcare." },
+     "arpob": { "value": 42581, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" }
+    },
+    "Park Medi World": {
+     "beds": { "value": 4090, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "occupancy": { "value": 56, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call", "note": "68% a year earlier; 1,040 new beds pulled it down." },
+     "arpob": { "value": 30646, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call" },
+     "planned": { "value": 6590, "asOf": "2026-09-30", "when": "by December 2028", "source": "Q2 FY27 results presentation", "note": "Some projects still need approvals." }
+    },
+    "Paras Healthcare": {
+     "beds": { "value": 1502, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Full capacity is 2,211 beds." },
+     "occupancy": { "value": 76.3, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call" },
+     "arpob": { "value": 48900, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" },
+     "planned": { "value": 3011, "asOf": "2026-09-30", "when": "by 2028", "source": "Q2 FY27 results presentation", "note": "Gurugram (300) and Ludhiana (500)." }
+    },
+    "Narayana Hrudayalaya": {
+     "beds": { "value": 6119, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Includes 165 in the Cayman Islands and 330 in the UK." },
+     "arpob": { "value": 53400, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "India hospitals. The company gives ₹1.95 crore per bed a year; divided here by 365." },
+     "planned": { "value": 7834, "asOf": "2026-09-30", "when": "by FY30", "source": "Q2 FY27 results presentation" }
+    },
+    "Global Health (Medanta)": {
+     "beds": { "value": 3811, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "All installed beds." },
+     "occupancy": { "value": 67, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Of 3,115 overnight beds." },
+     "planned": { "value": 7605, "asOf": "2026-09-30", "when": "announced projects", "source": "Q2 FY27 results presentation" }
+    },
+    "Krishna Inst.Medi": {
+     "beds": { "value": 5605, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Group capacity is 7,459 beds; the rest are not open yet." },
+     "occupancy": { "value": 54.3, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Of all open beds, including day-care beds, so it reads lower than at rivals." },
+     "arpob": { "value": 48277, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "planned": { "value": 10000, "asOf": "2026-09-30", "when": "announced projects", "source": "Q2 FY27 results presentation", "note": "The company says 10,000+, counting hospitals it runs for others." }
+    }
+   }
+  },
+  "hotels": {
+   "measures": [
+    {
+     "key": "rooms",
+     "label": "Rooms open",
+     "hint": "Rooms operating today, owned and managed together unless the note says otherwise",
+     "unit": "count"
+    },
+    {
+     "key": "occupancy",
+     "label": "Occupancy",
+     "hint": "Share of rooms filled on an average night",
+     "unit": "pct"
+    },
+    {
+     "key": "rate",
+     "label": "Room rate (₹ ’000 a night)",
+     "hint": "Average price of a sold room (ARR or ADR)",
+     "unit": "rupees"
+    },
+    {
+     "key": "revpar",
+     "label": "Revenue per room (₹ ’000 a night)",
+     "hint": "Room rate × occupancy: what each room earns, filled or not (RevPAR)",
+     "unit": "rupees"
+    },
+    {
+     "key": "pipeline",
+     "label": "Rooms to come",
+     "hint": "Rooms signed or being built, not yet open",
+     "unit": "count"
+    }
+   ],
+   "companies": {
+    "Lemon Tree Hotels": {
+     "rooms": { "value": 12131, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "occupancy": { "value": 76.1, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Owned and leased hotels only." },
+     "rate": { "value": 6751, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Owned and leased hotels only." },
+     "revpar": { "value": 5137, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Owned and leased hotels only." },
+     "pipeline": { "value": 11930, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Mostly managed and franchised." }
+    },
+    "Royal Orchid Hotels": {
+     "rooms": { "value": 7945, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "occupancy": { "value": 67.8, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Its own and leased hotels; managed hotels 55.9%." },
+     "rate": { "value": 6209, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Its own and leased hotels." },
+     "pipeline": { "value": 3500, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call", "note": "More than 3,500 rooms in over 50 hotels." }
+    },
+    "Mahindra Holi.&Resor": {
+     "rooms": { "value": 5762, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Holiday-club resorts." },
+     "occupancy": { "value": 75.6, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "pipeline": { "value": 1000, "asOf": "2026-09-30", "when": "projects under way", "source": "Q2 FY27 results presentation", "note": "About 1,000. The aim is 10,000 rooms by FY30." }
+    },
+    "Samhi Hotels": {
+     "rooms": { "value": 4899, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "occupancy": { "value": 78.6, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Hotels open in both years." },
+     "revpar": { "value": 5746, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Hotels open in both years." },
+     "pipeline": { "value": 1669, "asOf": "2026-09-30", "when": "through FY31", "source": "Q2 FY27 results presentation" }
+    },
+    "Viceroy Hotels": {
+     "rooms": { "value": 538, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Marriott 295, Courtyard 168 and 75 executive apartments, all in Hyderabad." },
+     "occupancy": { "value": 79.2, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call", "note": "Marriott and Courtyard together. 56.9% a year earlier, during renovation." },
+     "rate": { "value": 6655, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call", "note": "Marriott and Courtyard together." },
+     "revpar": { "value": 5272, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call", "note": "Marriott and Courtyard together." },
+     "pipeline": { "value": 200, "asOf": "2026-09-30", "when": "planned", "source": "Q2 FY27 results presentation", "note": "One new Courtyard hotel." }
+    },
+    "Brigade Hotel Ven.": {
+     "rooms": { "value": 1600, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "About 1,600." },
+     "occupancy": { "value": 75.2, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "rate": { "value": 7876, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "revpar": { "value": 5922, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "pipeline": { "value": 1700, "asOf": "2026-09-30", "when": "by FY30", "source": "Q2 FY27 results presentation", "note": "About 1,700; designs not final." }
+    },
+    "Chalet Hotels": {
+     "rooms": { "value": 3389, "asOf": "2026-09-30", "when": "30 September 2026", "source": "December 2026 analyst-meet presentation" },
+     "revpar": { "value": 8702, "asOf": "2026-09-30", "when": "July–September 2026", "source": "December 2026 analyst-meet presentation" },
+     "pipeline": { "value": 2036, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" }
+    },
+    "EIH": {
+     "rooms": { "value": 4209, "asOf": "2026-06-30", "when": "June 2026", "source": "Q1 FY27 call", "note": "3,801 in India and 408 abroad, managed hotels included." },
+     "occupancy": { "value": 71, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "All hotels in India, managed ones included. 74% without rooms shut for renovation." },
+     "rate": { "value": 19216, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "All hotels in India, managed ones included." },
+     "revpar": { "value": 13598, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "All hotels in India, managed ones included." },
+     "pipeline": { "value": 3000, "asOf": "2026-09-30", "when": "by 2030–31", "source": "Q2 FY27 call", "note": "Almost 1,100 owned and 1,900 managed." }
+    },
+    "Juniper Hotels": {
+     "rooms": { "value": 2133, "asOf": "2026-09-30", "when": "November 2026", "source": "Q2 FY27 results presentation", "note": "Includes 238 rooms at Westin Bengaluru, opened in October." },
+     "occupancy": { "value": 75, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call" },
+     "rate": { "value": 11514, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call" },
+     "pipeline": { "value": 1495, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Includes Novotel Imagicaa (287 rooms), a running hotel it is buying." }
+    },
+    "Leela Palaces Hotels": {
+     "rooms": { "value": 4162, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Owned and managed." },
+     "occupancy": { "value": 68.8, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Owned hotels in India." },
+     "rate": { "value": 25046, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Owned hotels in India." },
+     "revpar": { "value": 17225, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Owned hotels in India." },
+     "pipeline": { "value": 1095, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" }
+    },
+    "Ventive Hospitality": {
+     "rooms": { "value": 2199, "asOf": "2026-09-30", "when": "30 September 2026", "source": "November 2026 investor presentation", "note": "1,684 in India and 515 in the Maldives." },
+     "occupancy": { "value": 68, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call", "note": "India hotels; Maldives 57%." },
+     "rate": { "value": 12629, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call", "note": "India hotels." },
+     "revpar": { "value": 8606, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call", "note": "India hotels." },
+     "pipeline": { "value": 1500, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call", "note": "More than 1,500." }
+    }
+   }
+  },
+  "building-contractors": {
+   "measures": [
+    {
+     "key": "orderBook",
+     "label": "Order book (₹cr)",
+     "hint": "Work won and still to be done",
+     "unit": "count"
+    },
+    {
+     "key": "inflow",
+     "label": "New orders this year (₹cr)",
+     "hint": "Orders won since April 2026",
+     "unit": "count"
+    },
+    {
+     "key": "government",
+     "label": "Government share",
+     "hint": "Share of the order book from government clients",
+     "unit": "pct"
+    },
+    {
+     "key": "residential",
+     "label": "Residential share",
+     "hint": "Share of the order book that is housing",
+     "unit": "pct"
+    }
+   ],
+   "companies": {
+    "Ahluwalia Contr.": {
+     "orderBook": { "value": 19628, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "To be done over 3–3.5 years." },
+     "inflow": { "value": 558, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation", "note": "It is being choosy and cut its full-year aim to about ₹4,000 crore." },
+     "government": { "value": 36.1, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Central 27.3%, state 8.3%, overseas 0.5%." },
+     "residential": { "value": 40.1, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" }
+    },
+    "Capacite Infraproj.": {
+     "orderBook": { "value": 13013, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "inflow": { "value": 2487, "asOf": "2026-09-30", "when": "April to early November 2026", "source": "Q2 FY27 results presentation", "note": "Full-year target ₹4,500–5,000 crore." },
+     "government": { "value": 54, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "residential": { "value": 64, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" }
+    },
+    "PSP Projects": {
+     "orderBook": { "value": 12872, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "About 72% is from the Adani group." },
+     "inflow": { "value": 1305, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "government": { "value": 23, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "residential": { "value": 36, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" }
+    },
+    "Glass Wall Systems": {
+     "orderBook": { "value": 957, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Makes and fits glass fronts for buildings. To be done over 18–24 months." },
+     "inflow": { "value": 291, "asOf": "2026-09-30", "when": "April to early November 2026", "source": "Q2 FY27 call", "note": "Expects about ₹500 crore more by March." }
+    }
+   }
+  }
+ }
+}

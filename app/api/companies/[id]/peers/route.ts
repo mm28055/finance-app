@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { peerSet, companyFigures } from '@/lib/peers';
+import { businessMeasures } from '@/lib/business-measures';
 
 // GET /api/companies/[id]/peers
 // The company and its closest rivals with the figures that compare them (growth, margins,
@@ -25,7 +26,7 @@ export async function GET(_req: NextRequest, { params }: { params: Promise<{ id:
         // refreshes in the background), so the tab opens at once; one with unread companies is not kept.
         const complete = all.every(c => c && !c.unread);
         return NextResponse.json(
-            { self, peers: peers.filter(Boolean), fromNote: set.fromNote, segment: set.segment },
+            { self, peers: peers.filter(Boolean), fromNote: set.fromNote, segment: set.segment, business: businessMeasures([set.self, ...set.peers]) },
             { headers: { 'Cache-Control': complete ? 'public, max-age=600, s-maxage=21600, stale-while-revalidate=86400' : 'no-store' } },
         );
     } catch {
