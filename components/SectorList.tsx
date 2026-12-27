@@ -8,7 +8,7 @@ import { AnalysisResult } from '@/lib/ai-analyst';
 import { SectorSection } from './SectorSection';
 import { SubSectorCharts } from './SubSectorCharts';
 import { loadSectorNote } from '@/lib/sector-notes-client';
-import { BookOpen, ChevronDown, ChevronUp, Search } from 'lucide-react';
+import { ChevronDown, ChevronUp, Search } from 'lucide-react';
 import { meetsGuidanceThreshold, GUIDANCE_GROWTH_THRESHOLD } from '@/lib/guidance';
 import { isPortfolioSector } from '@/lib/portfolio';
 import { useTags } from '@/context/TagsContext';
@@ -203,7 +203,7 @@ export const SectorList = ({ sectors, noteIndex, hiddenNames, toolbarExtras }: {
     const [byBusiness, setByBusiness] = useState(false);
     useEffect(() => { if (localStorage.getItem('dashboard-by-business') === '1') setByBusiness(true); }, []);
     const toggleByBusiness = () => setByBusiness(v => { localStorage.setItem('dashboard-by-business', v ? '0' : '1'); return !v; });
-    // The one sub-sector shown on its own with its charts (the book sign beside a business group's name).
+    // The one sub-sector shown on its own with its charts (the company count beside a business group's name opens it).
     const [subSector, setSubSector] = useState<{ sector: string; label: string } | null>(null);
     // The groups above disappear or come back, so the page is scrolled to keep the clicked heading where it was.
     const toggleSubSector = (button: HTMLElement, next: { sector: string; label: string } | null) => {
@@ -613,18 +613,18 @@ export const SectorList = ({ sectors, noteIndex, hiddenNames, toolbarExtras }: {
                     return (focused ? [focused] : groups).map(g => (
                         <React.Fragment key={`group:${g.label}`}>
                             <div className="px-3 pt-3 pb-1 bg-[#F7FAFD] border-y border-gray-100 text-[10px] font-semibold uppercase tracking-wide text-[#4A7AAF]">
-                                {g.label} <span className="font-normal text-gray-400 normal-case tracking-normal">· {g.companies.length}</span>
+                                {g.label} <span className="font-normal text-gray-400 normal-case tracking-normal">· {g.label === NO_GROUP && g.companies.length}</span>
                                 {g.label !== NO_GROUP && (
                                     <button
                                         type="button"
                                         onClick={e => toggleSubSector(e.currentTarget, focused ? null : { sector: s.sector, label: g.label })}
                                         onPointerEnter={() => { loadSectorNote(s.sector).catch(() => {}); }}
                                         aria-pressed={!!focused}
-                                        aria-label={focused ? 'Back to the whole sector' : `Only ${g.label}, with charts`}
+                                        aria-label={focused ? 'Back to the whole sector' : `${g.companies.length} companies: only ${g.label}, with charts`}
                                         title={focused ? 'Back to the whole sector' : 'Show only this sub-sector, with its charts'}
-                                        className={`ml-1.5 p-1 rounded align-middle transition-all ${focused ? 'text-[#6B9FCC] bg-[#D4E5F7]' : 'text-gray-400 hover:text-[#6B9FCC] hover:bg-[#D4E5F7]'}`}
+                                        className={`-ml-0.5 px-1.5 py-0.5 rounded font-normal tabular-nums cursor-pointer transition-all ${focused ? 'text-[#4A7AAF] bg-[#D4E5F7]' : 'text-gray-400 hover:text-[#4A7AAF] hover:bg-[#D4E5F7]'}`}
                                     >
-                                        <BookOpen className="w-3 h-3" />
+                                        {g.companies.length}
                                     </button>
                                 )}
                             </div>
