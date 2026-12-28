@@ -8,7 +8,9 @@ import { AnalysisResult } from '@/lib/ai-analyst';
 import { SectorSection } from './SectorSection';
 import { SubSectorCharts } from './SubSectorCharts';
 import { loadSectorNote } from '@/lib/sector-notes-client';
-import { ChevronDown, ChevronUp, Search } from 'lucide-react';
+import { ChevronDown, ChevronUp, MessageSquare, Search } from 'lucide-react';
+import { useSectorChat } from '@/context/SectorChatContext';
+import { chatScope, NO_GROUP } from '@/lib/chat-scope';
 import { meetsGuidanceThreshold, GUIDANCE_GROWTH_THRESHOLD } from '@/lib/guidance';
 import { isPortfolioSector } from '@/lib/portfolio';
 import { useTags } from '@/context/TagsContext';
@@ -18,9 +20,6 @@ import type { ThemesStore, ThemeCompany } from '@/lib/themes/types';
 // Investment themes (lib/themes): companies whose own calls show something concrete behind the theme.
 const THEMES = (themesStore as unknown as ThemesStore);
 import type { NoteIndex } from '@/lib/sector-overviews/shared';
-
-/** Heading for companies the sector note does not place in a business group. */
-const NO_GROUP = 'Not in a group yet';
 
 export const COLOR_THEMES = {
     blue: { name: 'Blue', bg: 'bg-[#D4E5F7]', text: 'text-[#4A7AAF]', dot: 'bg-[#4A7AAF]' },
@@ -197,6 +196,7 @@ export const SectorList = ({ sectors, noteIndex, hiddenNames, toolbarExtras }: {
     }, []);
 
 
+    const { openChat } = useSectorChat();
     const [sortBy, setSortBy] = useState<'marketCap' | 'gemini'>('gemini');
     // "By business": inside each sector, companies sit under the business groups of the sector
     // note (the groups its charts use). Remembered on this device.
@@ -627,6 +627,15 @@ export const SectorList = ({ sectors, noteIndex, hiddenNames, toolbarExtras }: {
                                         {g.companies.length}
                                     </button>
                                 )}
+                                <button
+                                    type="button"
+                                    onClick={() => openChat(chatScope(s.sector, g.label))}
+                                    aria-label={`Chat with only ${g.label}`}
+                                    title="Chat with only the companies in this group"
+                                    className="ml-1 p-1 align-middle rounded text-gray-400 hover:text-[#6B9FCC] hover:bg-[#D4E5F7] cursor-pointer transition-all"
+                                >
+                                    <MessageSquare className="w-3 h-3" />
+                                </button>
                             </div>
                             {focused && (
                                 <SubSectorCharts sector={s.sector} segment={g.label} companies={s.companies} lookup={allCompanies} hiddenNames={hiddenNames} />

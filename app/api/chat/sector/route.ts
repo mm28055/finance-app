@@ -4,6 +4,8 @@ import { authOptions } from '@/lib/auth';
 import { prisma } from '@/lib/prisma';
 import { geminiPro } from '@/lib/gemini';
 import { sectorCompanyWhere } from '@/lib/portfolio';
+import { parseChatScope } from '@/lib/chat-scope';
+import { groupCompanyIds } from '@/lib/chat-group';
 import { ALL_SECTORS, researchContext, sectorsInQuestion, partsForQuestion } from '@/lib/chat-context';
 
 // Answers over a whole sector (or every sector) take 30–60s on Gemini Pro.
@@ -13,11 +15,20 @@ export async function POST(req: NextRequest) {
     const session = await getServerSession(authOptions);
     if (!session) return NextResponse.json({ error: 'Sign in to use the chat' }, { status: 401 });
     try {
-        const { sector, message } = await req.json();
+        const { sector: chatKey, message } = await req.json();
+        // A chat is about a whole sector, or one group of it ("Construction › Road builders …").
+        const { sector, group } = parseChatScope(chatKey || '');
 
         if (!sector || !message) {
             return NextResponse.json({ error: "Sector and Message required" }, { status: 400 });
         }
+
+        const groupIds = group ? await groupCompanyIds(sector, group) : undefined;
+        if (groupIds && groupIds.length === 0) {
+            return NextResponse.json({ content: `No companies are listed under **${group}** any more. The groups may have changed; reload the page and try again.` });
+        }
+        const companyWhere = groupIds ? { id: { in: groupIds } } : sectorCompanyWhere(sector);
+        const scopeName = group ? `"${group}" group of the ${sector} sector` : `${sector} sector`;
 
         // Questions about the dashboard's own research (capacity, projects, capex, management, holders,
         // expectations, calls, valuation) are answered from that research alone: it is compact and
@@ -32,8 +43,8 @@ export async function POST(req: NextRequest) {
                 const named = sectorsInQuestion(message, all);
                 if (named.length) { scope = { sectors: named }; about = `The question is about: ${named.join(', ')}.`; compact = named.length > 3; }
             } else {
-                scope = { ids: (await prisma.company.findMany({ where: sectorCompanyWhere(sector), select: { id: true } })).map(c => c.id) };
-                about = `The question is about the ${sector} sector; every company in it is below.`;
+                scope = { ids: (await prisma.company.findMany({ where: companyWhere, select: { id: true } })).map(c => c.id) };
+                about = `The question is about the ${scopeName}; every company in it is below.`;
                 compact = false;
             }
             const research = await researchContext(scope, compact, partsForQuestion(message));
@@ -56,7 +67,7 @@ INSTRUCTIONS:
 
         // Fetch companies in this sector with their analyses
         const companies = await prisma.company.findMany({
-            where: sectorCompanyWhere(sector),
+            where: companyWhere,
             include: {
                 analyses: {
                     include: { quarter: true },
@@ -86,7 +97,7 @@ INSTRUCTIONS:
 
         if (slicedAnalyses.length === 0) {
             return NextResponse.json({
-                content: `No analyzed transcripts available for **${sector}** sector yet. Please sync concall data first.`
+                content: `No analyzed transcripts available for **${group ?? `${sector} sector`}** yet. Please sync concall data first.`
             });
         }
 
@@ -144,7 +155,7 @@ ${content}
 
         try {
             const { searchSectorTranscriptsBalanced } = await import('@/lib/rag');
-            const ragResults = await searchSectorTranscriptsBalanced(sector, message, 300, requestedQuarter); // Pass quarter for strict filtering
+            const ragResults = await searchSectorTranscriptsBalanced(sector, message, 300, requestedQuarter, groupIds); // Pass quarter for strict filtering
             totalChunksFound = ragResults.length;
 
             if (ragResults.length > 0) {
@@ -170,7 +181,7 @@ ${ragResults.map((r, i) => `
         // --- RAG INTEGRATION END ---
 
         const prompt = `
-You are a **Senior Equity Research Analyst** at a top-tier institutional investment firm, covering the **${sector}** sector in India.
+You are a **Senior Equity Research Analyst** at a top-tier institutional investment firm, covering the **${scopeName}** in India.
 Your audience is a **medium-to-long-term investor** (1-3 year holding period). Answer from an **investor's perspective**, focusing on:
 - **Investment Thesis Validation**: Is this quarter supportive or breaking of the investment thesis?
 - **Key Risk/Reward Changes**: Has the risk/reward shifted?

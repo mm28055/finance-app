@@ -3,7 +3,7 @@ import React, { useState, useRef, useEffect, useCallback } from 'react';
 import { X, Send, Bot, Sparkles, Trash2, Minus } from 'lucide-react';
 import { useSectorChat } from '@/context/SectorChatContext';
 import { useAdmin } from '@/context/AdminContext';
-import { sectorLabel } from '@/lib/portfolio';
+import { chatScopeLabel } from '@/lib/chat-scope';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 
@@ -53,19 +53,24 @@ export function SectorChat() {
     const [isTyping, setIsTyping] = useState(false);
     const [isLoadingHistory, setIsLoadingHistory] = useState(false);
     const messagesEndRef = useRef<HTMLDivElement>(null);
+    // The chat on screen now: an answer or history that arrives after switching chats is not shown in the new one.
+    const shownChat = useRef<string | null>(null);
+    useEffect(() => { shownChat.current = activeSector; }, [activeSector]);
 
     // Load history when sector changes
     useEffect(() => {
         if (isOpen && activeSector) {
+            let cancelled = false;
             setMessages([]); // Clear previous state first
             setIsLoadingHistory(true);
             fetch(`/api/chat/history?sector=${encodeURIComponent(activeSector)}`)
                 .then(res => res.json())
                 .then(data => {
-                    if (Array.isArray(data)) setMessages(data);
+                    if (!cancelled && Array.isArray(data)) setMessages(data);
                 })
                 .catch(err => console.error("Failed to load history:", err))
-                .finally(() => setIsLoadingHistory(false));
+                .finally(() => { if (!cancelled) setIsLoadingHistory(false); });
+            return () => { cancelled = true; };
         }
     }, [isOpen, activeSector]);
 
@@ -133,7 +138,7 @@ export function SectorChat() {
                 content: data.content,
                 timestamp: aiTimestamp
             };
-            setMessages(prev => [...prev, botMsg]);
+            if (shownChat.current === activeSector) setMessages(prev => [...prev, botMsg]);
 
             // 3. Save AI Message to DB
             await fetch('/api/chat/history', {
@@ -150,7 +155,7 @@ export function SectorChat() {
                 content: "Sorry, I had trouble connecting. Please try again.",
                 timestamp: Date.now()
             };
-            setMessages(prev => [...prev, errorMsg]);
+            if (shownChat.current === activeSector) setMessages(prev => [...prev, errorMsg]);
         } finally {
             setIsTyping(false);
         }
@@ -171,7 +176,7 @@ export function SectorChat() {
                         <h3 className="text-sm font-semibold text-gray-800">Sector Intelligence</h3>
                         <p className="text-[10px] text-gray-500 flex items-center gap-1">
                             <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                            <span className="font-medium text-[#6B9FCC]">{sectorLabel(activeSector ?? '')}</span>
+                            <span className="font-medium text-[#6B9FCC]">{chatScopeLabel(activeSector ?? '')}</span>
                         </p>
                     </div>
                 </div>
@@ -204,7 +209,7 @@ export function SectorChat() {
                 {!isLoadingHistory && messages.length === 0 && (
                     <div className="text-center text-gray-400 text-xs mt-24">
                         <Bot className="w-10 h-10 mx-auto mb-3 text-gray-300" />
-                        <p className="text-sm text-gray-500">Ask about <strong className="text-[#6B9FCC]">{sectorLabel(activeSector ?? '')}</strong></p>
+                        <p className="text-sm text-gray-500">Ask about <strong className="text-[#6B9FCC]">{chatScopeLabel(activeSector ?? '')}</strong></p>
                         <div className="mt-3 space-y-1 text-[11px] text-gray-400">
                             {activeSector === 'All sectors' ? (<>
                                 <p>"Which Auto companies are adding more capacity than their sales?"</p>
@@ -270,7 +275,7 @@ export function SectorChat() {
                 <div className="relative">
                     <input
                         type="text"
-                        placeholder={isAdminMode ? `Ask about ${sectorLabel(activeSector ?? '')}...` : 'Sign in to chat'}
+                        placeholder={isAdminMode ? `Ask about ${chatScopeLabel(activeSector ?? '')}...` : 'Sign in to chat'}
                         disabled={!isAdminMode}
                         className="w-full bg-gray-50 border border-gray-200 text-gray-800 rounded-xl pl-4 pr-12 py-3 text-sm focus:outline-none focus:border-[#A5C4E2] focus:ring-2 focus:ring-[#D4E5F7] focus:bg-white placeholder:text-gray-400 transition-all"
                         value={input}

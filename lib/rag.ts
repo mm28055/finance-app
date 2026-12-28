@@ -23,7 +23,9 @@ export interface RagResult {
 
 // Chunks carry their company's sector, but ZPortfolio isn't one, so its chunks
 // are picked out by company instead.
-async function chunkScope(sector: string): Promise<Prisma.Sql> {
+// A chat about one group of a sector passes its companies' ids.
+async function chunkScope(sector: string, ids?: string[]): Promise<Prisma.Sql> {
+    if (ids) return ids.length > 0 ? Prisma.sql`"companyId" IN (${Prisma.join(ids)})` : Prisma.sql`FALSE`;
     if (!isPortfolioSector(sector)) return Prisma.sql`sector = ${sector}`;
     const held = await prisma.company.findMany({ where: sectorCompanyWhere(sector), select: { id: true } });
     return held.length > 0
@@ -36,11 +38,12 @@ async function chunkScope(sector: string): Promise<Prisma.Sql> {
  * Uses pgvector cosine distance definition (<=>).
  */
 // Helper to get recent quarter IDs for a sector to filter RAG
-async function getRecentQuarterIds(sector: string): Promise<string[]> {
+async function getRecentQuarterIds(sector: string, ids?: string[]): Promise<string[]> {
+    const inScope: Prisma.CompanyWhereInput = ids ? { id: { in: ids } } : sectorCompanyWhere(sector);
     // We use the Transcript table because RAG searches raw transcripts.
     // Finding the latest 2 quarters that actually HAVE transcripts for each company in the sector.
     const companies = await prisma.company.findMany({
-        where: sectorCompanyWhere(sector),
+        where: inScope,
         select: {
             id: true,
             // The two latest QUARTERS. General slots are excluded from this take(2)
@@ -69,7 +72,7 @@ async function getRecentQuarterIds(sector: string): Promise<string[]> {
     const generalTranscripts = await prisma.transcript.findMany({
         where: {
             quarter: { q: GENERAL_Q },
-            company: sectorCompanyWhere(sector)
+            company: inScope
         },
         select: { quarterId: true }
     });
@@ -115,10 +118,10 @@ export async function searchSectorTranscripts(sector: string, query: string, lim
  * Phase 1: Get 1 most relevant chunk per company (guaranteed coverage)
  * Phase 2: Fill remaining budget with global best matches
  */
-export async function searchSectorTranscriptsBalanced(sector: string, query: string, totalLimit = 125, targetQuarter?: string): Promise<RagResult[]> {
+export async function searchSectorTranscriptsBalanced(sector: string, query: string, totalLimit = 125, targetQuarter?: string, ids?: string[]): Promise<RagResult[]> {
     // 1. Get allowed quarters and company list
     const companies = await prisma.company.findMany({
-        where: sectorCompanyWhere(sector),
+        where: ids ? { id: { in: ids } } : sectorCompanyWhere(sector),
         select: { id: true }
     });
     const companyIds = companies.map(c => c.id);
@@ -130,15 +133,15 @@ export async function searchSectorTranscriptsBalanced(sector: string, query: str
             where: { name: { contains: targetQuarter, mode: 'insensitive' } },
             orderBy: { year: 'desc' }
         });
-        allowedQuarterIds = targetQ ? [targetQ.id] : await getRecentQuarterIds(sector);
+        allowedQuarterIds = targetQ ? [targetQ.id] : await getRecentQuarterIds(sector, ids);
     } else {
-        allowedQuarterIds = await getRecentQuarterIds(sector);
+        allowedQuarterIds = await getRecentQuarterIds(sector, ids);
     }
 
     if (allowedQuarterIds.length === 0 || companyIds.length === 0) return [];
 
     const vector = await generateEmbedding(query);
-    const scope = await chunkScope(sector);
+    const scope = await chunkScope(sector, ids);
 
     // Phase 1: Get 1 best chunk per company (guaranteed representation)
     const guaranteedChunks = await prisma.$queryRaw`
