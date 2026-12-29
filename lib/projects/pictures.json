@@ -31224,8 +31224,8 @@
   },
   {
    "company": "Saatvik Green",
-   "fingerprint": "ad32b13a85297b8c",
-   "checkedOn": "2026-12-23",
+   "fingerprint": "8b046f40f538c2a6",
+   "checkedOn": "2026-12-30",
    "lines": {
     "heading": "How full the module line is (Q1 FY27)",
     "items": [
@@ -31240,30 +31240,30 @@
    },
    "adds": [
     {
-     "heading": "What Odisha phase 1 adds (modules: about 1.3 GW in commercial production from 2 Nov 2026, the rest in later phases; cells still ramping up)",
+     "heading": "What Odisha phase 1 adds (modules: about 1.3 GW in commercial production from 2 Nov 2026, the rest in later phases; cells: 2.4 GW in commercial production from 29 Dec 2026)",
      "projectId": "saatvik-green-odisha-1",
      "bars": [
       {
        "name": "Modules",
-       "sub": "to 8.8 GW a year; about 1.3 GW of the 4 GW running from 2 Nov 2026",
+       "sub": "to 8.8 GW a year; about 1.3 GW of the 4 GW running from 2 Nov 2026, making 6.1 GW today",
        "base": 4.8,
        "add": 4,
-       "baseLabel": "today 4.8 GW",
+       "baseLabel": "Ambala 4.8 GW",
        "addLabel": "+4 GW",
        "right": "+83%"
       },
       {
        "name": "Cells",
-       "sub": "a new step: 2.4 GW, about 200 MW a month",
+       "sub": "a new step: 2.4 GW, about 200 MW a month; in commercial production from 29 Dec 2026",
        "base": 0,
        "add": 2.4,
-       "baseLabel": "none today",
+       "baseLabel": "none before phase 1",
        "addLabel": "+2.4 GW",
        "right": "new"
       }
      ],
      "notes": [
-      "Integrated cell and module plant on 57 acres; civil work done, trial runs and stabilisation under way. Management sees 18–20% margins on DCR cells"
+      "Integrated cell and module plant on 57 acres; civil work done, cell line in commercial production from 29 Dec 2026 after trial runs. Management sees 18–20% margins on DCR cells"
      ]
     },
     {
@@ -31353,7 +31353,7 @@
       "saatvik-green-odisha-1-m1",
       "saatvik-green-odisha-2-m1"
      ],
-     "text": "Odisha cell ramp-up from end-August or early September; module line nearing ramp-up",
+     "text": "The plan had been: Odisha cell ramp-up from end-August or early September; module line nearing ramp-up",
      "sub": "ALMM inspection planned for September 2026. Earlier the target was cell production in Q4 FY27"
     },
     {
@@ -31363,9 +31363,15 @@
      "sub": "Exchange filing; the Q1 FY27 call had described the whole module line as nearing ramp-up"
     },
     {
+     "when": "29 Dec 2026",
+     "tone": "done",
+     "text": "Commercial production began on the 2.4 GW cell line in Odisha",
+     "sub": "Exchange filing; in Q3 FY27, against a recorded start of Q2 FY27"
+    },
+    {
      "when": "Q3 FY27",
      "tone": "next",
-     "text": "Cell production running (management hopes), lifting second-half margins"
+     "text": "Management had hoped to have cell production running, lifting second-half margins"
     },
     {
      "when": "Q4 FY27",
@@ -31397,7 +31403,7 @@
     "Debt about ₹1,250cr (Aug 2026), mostly for the Odisha plant",
     "Management plans to expand Melcon's manufacturing too; an announcement is due"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Gopalpur filing 2 Nov 2026 (NSE), Q4 FY26 call (May 2026) and sector note"
+   "source": "Exchange filing, 29 December 2026; earlier: Q1 FY27 call (Aug 2026), Gopalpur filing 2 Nov 2026 (NSE), Q4 FY26 call (May 2026) and sector note"
   },
   {
    "company": "Sagility",
@@ -45159,8 +45165,8 @@
   },
   {
    "company": "Juniper Green Energy",
-   "fingerprint": "00528752e97d19e4",
-   "checkedOn": "2026-11-07",
+   "fingerprint": "dace46884bb34800",
+   "checkedOn": "2026-12-30",
    "adds": [
     {
      "heading": "What the FY27 build adds (2 GWp in the year; about 3.9 GWp by March 2027)",
@@ -45168,17 +45174,17 @@
      "bars": [
       {
        "name": "Solar and wind running",
-       "sub": "to about 3.9 GWp by March 2027",
-       "base": 2.8,
-       "add": 1.1,
-       "baseLabel": "today about 2.8 GWp",
-       "addLabel": "+about 1.1 GWp",
-       "right": "about +39%"
+       "sub": "to about 3.9 GWp by March 2027; about 2.8 GWp was running at 22 October 2026, about 1.1 GWp (about 39%) short of that",
+       "base": 3,
+       "add": 0.9,
+       "baseLabel": "December 2026: more than 3 GWp",
+       "addLabel": "+under 0.9 GWp",
+       "right": "under +30%"
       }
      ],
      "notes": [
       "1,036 MWp added in April–October 2026 (494 MWp solar, 542 MW wind, including 51 Envision 5 MW turbines) and about 500 MWh of batteries; 316 MWp and about 100 MWh in Q2 alone, against 250–300 MWp guided",
-      "Batteries: 1.7 GWh to be added in FY27; run-rate EBITDA about ₹2,750cr on 3.9 GWp, against about ₹1,900cr on today's 2.8 GWp"
+      "Batteries: 1.7 GWh to be added in FY27; run-rate EBITDA about ₹2,750cr on 3.9 GWp, against about ₹1,900cr on 2.8 GWp (running capacity passed 3 GWp by December 2026)"
      ]
     },
     {
@@ -45196,12 +45202,12 @@
       },
       {
        "name": "Batteries",
-       "sub": "to 10 GWh by March 2028; about 4.5 GWh by June 2027, all ordered from Envision",
-       "base": 0.6,
-       "add": 9.4,
-       "baseLabel": "today about 0.6 GWh",
-       "addLabel": "+about 9.4 GWh",
-       "right": "about 17 times today"
+       "sub": "to 10 GWh by March 2028; about 4.5 GWh by June 2027, all ordered from Envision; about 0.6 GWh was running at 22 October 2026, with about 9.4 GWh to add (10 GWh is about 17 times that)",
+       "base": 0.7,
+       "add": 9.3,
+       "baseLabel": "today about 0.7 GWh",
+       "addLabel": "+about 9.3 GWh",
+       "right": "about 14 times today"
       }
      ],
      "notes": [
@@ -45272,11 +45278,11 @@
     }
    ],
    "notes": [
-    "Portfolio about 11.2 GWp plus 9 GWh of batteries; 6.1 GWp operating or with signed PPAs, the rest awarded but unsigned. 86% contracted with central agencies and GUVNL; 98% with buyers rated A or better",
+    "Portfolio more than 11 GWp plus 9 GWh of batteries; more than 7 GWp and 4.4 GWh of batteries contracted (operating or with signed PPAs), against 6.1 GWp given earlier; the rest awarded but unsigned. 86% contracted with central agencies and GUVNL; 98% with buyers rated A or better",
     "Load factor 27% in Q2 FY27 and 28.5% in H1 (24.1% a year earlier); wind about 50%; plant availability 98.7%",
     "Capex ₹2,600cr in Q2; the Q1 FY27 call had put total capex at about ₹22,000cr by March 2027, now about ₹24,000cr. Net debt ₹11,600cr at September; more than 5 GW of spare grid connections for future bids"
    ],
-   "source": "Q2 FY27 call (2 Nov 2026), Q1 FY27 call (Aug 2026), NSE filings of 22 and 31 Oct 2026"
+   "source": "Exchange filing, 29 December 2026; earlier: Q2 FY27 call (2 Nov 2026), Q1 FY27 call (Aug 2026), NSE filings of 22 and 31 Oct 2026"
   },
   {
    "company": "Jyoti Resins",
@@ -49972,7 +49978,7 @@
        "right": "about +20%"
       }
      ],
-     "caveat": "Management calls the newbuild Suezmax 'insurance' in case cheap second-hand ships cannot be bought; 'replace, not expand' holds unless ship prices fall, though the two MR tankers ordered in December 2026 are for fleet expansion"
+     "caveat": "Management calls the newbuild Suezmax 'insurance' in case cheap second-hand ships cannot be bought; 'replace, not expand' holds unless ship prices fall, though the two MR tankers ordered in December 2026 are for fleet expansion, as are the two platform supply vessels ordered by a Greatship subsidiary"
     },
     {
      "heading": "What the two newbuild MR tankers add (delivery in calendar 2030)",
@@ -49992,6 +49998,24 @@
       "About 0.1 mn dwt in total, roughly 3% of today's 3.46 mn dwt fleet"
      ],
      "caveat": "The company says the purpose of this order is to expand the fleet"
+    },
+    {
+     "heading": "What the two newbuild platform supply vessels add (delivery H1 FY2029–30)",
+     "projectId": "great-eastern-shipping-two-newbuild-platform-supply",
+     "bars": [
+      {
+       "name": "Offshore support vessels",
+       "sub": "Platform supply vessels carry supplies to offshore oil installations",
+       "base": 19,
+       "add": 2,
+       "baseLabel": "19 in Greatship's fleet today",
+       "addLabel": "+2 newbuild platform supply vessels (4,400 dwt each)",
+       "right": "about +11%"
+      }
+     ],
+     "notes": [
+      "Multi-purpose vessels with battery-hybrid diesel-electric propulsion"
+     ]
     }
    ],
    "money": {
@@ -50017,6 +50041,13 @@
       "right": "cost not disclosed",
       "status": "building",
       "projectId": "great-eastern-shipping-two-newbuild-mr-product"
+     },
+     {
+      "name": "Two newbuild platform supply vessels (Greatship)",
+      "sub": "Ordered by a Greatship subsidiary from an Indian shipyard (announced December 2026); to be paid partly from internal accruals and partly by debt",
+      "right": "cost not disclosed",
+      "status": "building",
+      "projectId": "great-eastern-shipping-two-newbuild-platform-supply"
      }
     ]
    },
@@ -50056,6 +50087,13 @@
      ]
     },
     {
+     "when": "H1 FY30",
+     "tone": "later",
+     "milestones": [
+      "great-eastern-shipping-two-newbuild-platform-supply-m1"
+     ]
+    },
+    {
      "when": "CY 2030",
      "tone": "later",
      "text": "Two newbuild MR product tankers due for delivery"
@@ -50067,9 +50105,9 @@
     "Q3 FY27 days already priced: crude 58%, product 60%, LPG 100%, dry bulk 61%; rigs 72%, support vessels 89–100%",
     "No capex budget: purchases are ship by ship from cash; management says it may need to deploy over $1bn when ship prices fall"
    ],
-   "source": "Exchange filing, 23 December 2026; earlier: Q2 FY27 call (11 Nov 2026) and presentation; Q1 FY27 call (4 Aug 2026); FY26 annual report; BSE filings of 18 and 21 Dec 2026; CARE (June 2026)",
-   "fingerprint": "475a20bae0d46852",
-   "checkedOn": "2026-12-27"
+   "source": "Exchange filing, 29 December 2026; earlier: Exchange filing, 23 December 2026, Q2 FY27 call (11 Nov 2026) and presentation; Q1 FY27 call (4 Aug 2026); FY26 annual report; BSE filings of 18 and 21 Dec 2026; CARE (June 2026)",
+   "fingerprint": "ff8f75f130f11467",
+   "checkedOn": "2026-12-30"
   },
   {
    "company": "Garden Reach Shipbuilders",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "checkpoints": [
   {
    "id": "krishna-defence-and-allied-industries-q3fy27-1",
@@ -68831,9 +68831,13 @@
    "ifMissed": "Cell integration timeline slips, hurting margin recovery.",
    "promise": true,
    "source": "call",
-   "evidence": "Q2 FY27 call: On the cell manufacturing side, the 2.4 gigawatt line has moved from installation to trial run, which has commenced, and we are targeting production ramp-up by December 2026.",
+   "evidence": "exchange filing, 2026-12-29: has commenced commercial production of solar cell manufacturing facility at Gopalpur Industrial Park, Ganjam district, Odisha, with effect from today i.e. December 29, 2026.",
    "createdOn": "2026-12-23",
-   "status": "pending"
+   "status": "met",
+   "actual": "Cell line began commercial production on 29 December 2026.",
+   "outcome": "The 2.4 GW TOPCon cell line at Gopalpur, the group's first, has started commercial production.",
+   "resolvedOn": "2026-12-30",
+   "resolvedBy": "news"
   },
   {
    "id": "quality-power-el-q4fy27-3",
@@ -74508,6 +74512,17 @@
    "source": "news",
    "createdOn": "2026-12-29",
    "status": "pending"
+  },
+  {
+   "id": "great-eastern-shipping-two-newbuild-platform-supply-m1",
+   "company": "Great Eastern Shipping",
+   "sector": "Logistics",
+   "text": "Two newbuild platform supply vessels delivered to Greatship's subsidiary",
+   "due": "H1 FY30",
+   "createdOn": "2026-12-30",
+   "status": "pending",
+   "project": "great-eastern-shipping-two-newbuild-platform-supply",
+   "promise": true
   }
  ]
 }

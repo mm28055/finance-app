@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "capacity": [
   {
    "company": "Krishna Defence & Allied Industries",
@@ -4974,10 +4974,10 @@
   {
    "company": "Saatvik Green",
    "sector": "Solar PV Cells EPC",
-   "today": "4.8 GW of modules at Ambala; 2 GW of encapsulant; Odisha: about 1.3 GW of the 4 GW module line in commercial production from 2 Nov 2026, the rest in later phases; 2.4 GW of cells in trial runs",
+   "today": "6.1 GW of modules (4.8 GW at Ambala; about 1.3 GW of the 4 GW Odisha line, in commercial production from 2 Nov 2026, the rest in later phases); 2.4 GW of cells in Odisha in commercial production from 29 Dec 2026; 2 GW of encapsulant",
    "utilisation": "Over 84% in FY26, but only 334 MW sold in Q1 FY27 (about 28% of 4.8 GW annualised)",
-   "capexStatus": "Odisha phase 1 (₹1,850cr) finishing; phase 2 of 3.6 GW more cells (₹1,600–1,700cr) by end-FY28; 6 GW ingots and wafers (about ₹2,500cr) by FY29; encapsulant to 5 GW",
-   "source": "NSE filing 2 Nov 2026, Q1 FY27 call (Aug 2026), Q4 FY26 call and sector note"
+   "capexStatus": "Odisha phase 1 (₹1,850cr): 2.4 GW cell line in commercial production from 29 Dec 2026; module line partly running, the rest to come. Then phase 2 of 3.6 GW more cells (₹1,600–1,700cr) by end-FY28; 6 GW ingots and wafers (about ₹2,500cr) by FY29; encapsulant to 5 GW",
+   "source": "exchange filing, 2026-12-29; earlier: NSE filing 2 Nov 2026, Q1 FY27 call (Aug 2026), Q4 FY26 call and sector note"
   },
   {
    "company": "BLS International",
@@ -5323,10 +5323,10 @@
   {
    "company": "Fujiyama Power Systems",
    "sector": "Solar PV Cells EPC",
-   "today": "Solar panels 3.5 GW (about 1.6 GW at the older plants plus 2 GW at Ratlam, started 14 May 2026); inverters and other power electronics 4 GW (including 2 GW at Ratlam, started August 2026); Mono-PERC solar cells 1 GW; lithium-ion batteries 500 MWh at Greater Noida; tubular batteries 0.5 GWh at Hathras, started December 2026. Hathras replaces the 1.3 GWh tubular battery plant at Bawal, destroyed by fire on 6 May 2026, after which the company bought tubular batteries outside",
+   "today": "Solar panels 3.5 GW (about 1.6 GW at the older plants plus 2 GW at Ratlam, started 14 May 2026); inverters and other power electronics 4 GW (including 2 GW at Ratlam, started August 2026); Mono-PERC solar cells 1 GW; lithium-ion batteries about 2.5 GWh (500 MWh at Greater Noida and 2 GWh at Ratlam, commissioned December 2026; a further 1 GWh at Ratlam is still to be commissioned); tubular batteries 0.5 GWh at Hathras, started December 2026. Hathras replaces the 1.3 GWh tubular battery plant at Bawal, destroyed by fire on 6 May 2026, after which the company bought tubular batteries outside",
    "utilisation": "Cell plant above 80%; panel plants other than Ratlam about 70–80% (Q1 FY27 call, 14 Aug 2026). Ratlam runs one shift for now; management expects about 40–50% use of the Ratlam capacity this year",
-   "capexStatus": "About ₹500cr of capex in FY27 (₹200cr debt, about ₹100cr of remaining IPO money, the rest own cash), taking gross block including work in progress from about ₹800cr to about ₹1,300cr: the Ratlam lithium-ion lines (2 GWh plus 1 GWh, due Q2 FY27), a 1.2 GW TOPCon cell line (₹350cr, Q1 FY28), a 1 GWh tubular battery plant at Hathras (₹20cr; first 0.5 GWh started December 2026, no date given for the rest), plus a solar park and BESS. Separately about ₹180–200cr in the 50%-owned Zayo component companies (Fujiyama's equity about ₹50cr). No new equity planned this year",
-   "source": "exchange filing, 2026-12-23; earlier: Q1 FY27 call (Aug 2026), board filings of 26 May and 25 Aug 2026, IPO prospectus (Nov 2025)"
+   "capexStatus": "About ₹500cr of capex in FY27 (₹200cr debt, about ₹100cr of remaining IPO money, the rest own cash), taking gross block including work in progress from about ₹800cr to about ₹1,300cr: the Ratlam lithium-ion lines (2 GWh commissioned December 2026; no date given for the further 1 GWh), a 1.2 GW TOPCon cell line (₹350cr, Q1 FY28), a 1 GWh tubular battery plant at Hathras (₹20cr; first 0.5 GWh started December 2026, no date given for the rest), plus a solar park and BESS. Separately about ₹180–200cr in the 50%-owned Zayo component companies (Fujiyama's equity about ₹50cr). No new equity planned this year",
+   "source": "exchange filing, 2026-12-29; earlier: exchange filing, 2026-12-23"
   },
   {
    "company": "Gaudium IVF",
@@ -5420,11 +5420,11 @@
   {
    "company": "Juniper Green Energy",
    "sector": "Utilities",
-   "today": "About 2.8 GWp of solar and wind running plus about 600 MWh of batteries (2,844 MWp and 603 MWh at 22 October 2026). Portfolio about 11.2 GWp plus 9 GWh of batteries, of which 6.1 GWp is operating or under signed PPAs; 84% is firm-power (FDRE) and hybrid",
+   "today": "More than 3 GWp of solar and wind running plus about 700 MWh of batteries (December 2026). Portfolio more than 11 GWp plus 9 GWh of batteries, of which more than 7 GWp and 4.4 GWh of batteries are contracted (operating or under signed PPAs); 84% is firm-power (FDRE) and hybrid",
    "utilisation": "Fleet load factor (CUF) 27% in Q2 FY27 and 28.5% in H1 (24.1% in H1 FY26); wind about 50%; plant availability 98.7%, grid availability 99.5%. Curtailment about 2.5% of revenue last quarter, only on plants on temporary grid access",
-   "fullUse": "Run-rate EBITDA about ₹1,900cr on today's 2.8 GWp; about ₹2,750cr on about 3.9 GWp at March 2027; about ₹4,500cr on about 6 GWp in FY28 (Q1 FY27 call)",
+   "fullUse": "Run-rate EBITDA about ₹1,900cr on 2.8 GWp (running capacity passed 3 GWp by December 2026); about ₹2,750cr on about 3.9 GWp at March 2027; about ₹4,500cr on about 6 GWp in FY28 (Q1 FY27 call)",
    "capexStatus": "About ₹19,000cr spent in all by 30 September 2026 (₹2,600cr in Q2, ₹3,800cr in H1); about ₹5,000cr more in H2 takes it to about ₹24,000cr by March 2027 (the Q1 FY27 call had said about ₹22,000cr). Net debt ₹11,600cr at September",
-   "source": "Q2 FY27 call (2 Nov 2026), Q1 FY27 call (Aug 2026), NSE filings of 22 and 31 Oct 2026"
+   "source": "exchange filing, 2026-12-29; earlier: Q2 FY27 call (2 Nov 2026), Q1 FY27 call (Aug 2026), NSE filings of 22 and 31 Oct 2026"
   },
   {
    "company": "Jyoti Resins",
@@ -5942,8 +5942,8 @@
    "today": "43 owned ships of 3.46m dwt (18 Dec 2026): 26 tankers (5 crude carriers, 16 product carriers, 5 LPG carriers) and 17 dry-bulk carriers (2 Capesize, 12 Kamsarmax, 1 Ultramax, 2 Supramax), average age about 14.4 years, plus chartered-in tonnage (184 revenue days in Q2 FY27). Offshore arm Greatship (India): 4 jack-up rigs and 19 offshore support vessels (15 in India, 4 abroad)",
    "utilisation": "The company calls fleet utilisation 'close to 100%' (December 2026); the swing is in day rates, as about 75–80% of shipping capacity trades on the spot market. Days already priced for Q3 FY27: crude 58%, product 60%, LPG 100%, dry bulk 61%; offshore rigs 72%, support vessels 89–100%",
    "fullUse": "Already fully used; growth comes only from adding ships. Two rigs lose 60–90 days each to turnarounds before three-year Indian contracts that start within six months of November 2026",
-   "capexStatus": "'Replace, not expand' unless ship prices fall, though the company gives fleet expansion as the purpose of its latest order. Contracted: a 2013-built MR tanker (joins Q4 FY27, from internal accruals), a newbuild Suezmax (delivery H2 FY2028–29) and two newbuild MR tankers of about 50,000 dwt each (ordered December 2026, delivery in calendar 2030, currently proposed to be paid from internal accruals, price not disclosed); selling the 2007 MR Jag Pushpa in Q4 FY27. No capex budget; FY26 gross capex ₹2,372cr (about ₹1,200cr net of ship sales); management says it may need to deploy over $1bn when prices suit",
-   "source": "exchange filing, 2026-12-23; earlier: Q2 FY27 call (11 Nov 2026) and presentation; Q1 FY27 call (4 Aug 2026); FY26 annual report; BSE filings of 18 and 21 Dec 2026; CARE (June 2026)"
+   "capexStatus": "'Replace, not expand' unless ship prices fall, though the company gives fleet expansion as the purpose of its latest tanker orders. Contracted: a 2013-built MR tanker (joins Q4 FY27, from internal accruals), a newbuild Suezmax (delivery H2 FY2028–29), two newbuild MR tankers of about 50,000 dwt each (ordered December 2026, delivery in calendar 2030, currently proposed to be paid from internal accruals, price not disclosed) and, through a subsidiary of its offshore arm Greatship, two newbuild platform supply vessels (offshore supply ships) of 4,400 dwt from an Indian shipyard (announced December 2026, delivery H1 FY2029–30, to be paid partly from internal accruals and partly by debt, price not disclosed); selling the 2007 MR Jag Pushpa in Q4 FY27. No capex budget; FY26 gross capex ₹2,372cr (about ₹1,200cr net of ship sales); management says it may need to deploy over $1bn when prices suit",
+   "source": "exchange filing, 2026-12-29; earlier: exchange filing, 2026-12-23"
   },
   {
    "company": "PI Industries",

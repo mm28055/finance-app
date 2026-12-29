@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "projects": [
   {
    "id": "azad-engineering-dedicated-plants-ramp",
@@ -13584,13 +13584,17 @@
    "expectedStart": "Q2 FY27",
    "adds": "About 200 MW of cells a month once running; 18–20% margins on DCR cells (management)",
    "status": "started",
-   "source": "NSE filing 2 Nov 2026: commercial module production began at Gopalpur under Phase I, about 1.3 GW of the 4 GW; Q1 FY27 call (Aug 2026)",
-   "updatedOn": "2026-12-23",
+   "source": "exchange filing, 2026-12-29",
+   "updatedOn": "2026-12-30",
    "capacityAdd": "+2.4 GW of cells (new) and +4 GW of modules (4.8 to 8.8 GW, +83%)",
    "revisions": [
     {
      "on": "2026-11-02",
      "text": "Commercial module production began on 2 Nov 2026 with about 1.3 GW of the 4 GW; the rest is to be commissioned in later phases, with no dates given (the Q1 FY27 call had described the whole module line as nearing ramp-up)."
+    },
+    {
+     "on": "2026-12-29",
+     "text": "The 2.4 GW cell line began commercial production on 29 December 2026 (Q3 FY27), against a recorded start of Q2 FY27."
     }
    ]
   },
@@ -14829,9 +14833,15 @@
    "cost": "about ₹5cr for the extra 1 GWh (internal accruals); the first 2 GWh not stated separately",
    "expectedStart": "Q2 FY27",
    "capacityAdd": "+3 GWh lithium-ion batteries (to about 3.5 GWh from 500 MWh, about seven times)",
-   "status": "building",
-   "source": "Q1 FY27 call (Aug 2026): 'on track' for Q2 FY27, already pushed back from earlier plans; board filing 25 Aug 2026. Commissioning not yet confirmed",
-   "updatedOn": "2026-11-07"
+   "status": "started",
+   "source": "exchange filing, 2026-12-29",
+   "updatedOn": "2026-12-30",
+   "revisions": [
+    {
+     "on": "2026-12-29",
+     "text": "First 2 GWh commissioned December 2026 (Q3 FY27), earlier due Q2 FY27; no date given for the remaining 1 GWh."
+    }
+   ]
   },
   {
    "id": "fujiyama-power-systems-topcon",
@@ -17927,6 +17937,33 @@
    "status": "building",
    "source": "exchange filing, 2026-12-28",
    "updatedOn": "2026-12-29"
+  },
+  {
+   "id": "physicswallah-noida-tech-campus-pw",
+   "company": "Physicswallah",
+   "sector": "Platform Cos",
+   "name": "Noida tech campus (PW Tech-Integrated Learning Space)",
+   "what": "An owner-run campus on about 19 acres of 90-year leased land in Noida, bringing together content studios, warehouse, technology and AI research teams now spread across leased sites.",
+   "cost": "₹272.55cr for land and one-time lease rent; total project cost not disclosed",
+   "adds": "Expected to replace several leased facilities and improve operating efficiency over time",
+   "capacityAdd": "About 8.5 lakh sq. ft. of built-up space",
+   "status": "planned",
+   "source": "exchange filing, 2026-12-29",
+   "updatedOn": "2026-12-30"
+  },
+  {
+   "id": "great-eastern-shipping-two-newbuild-platform-supply",
+   "company": "Great Eastern Shipping",
+   "sector": "Logistics",
+   "name": "Two newbuild platform supply vessels (Greatship)",
+   "what": "Two new multi-purpose platform supply vessels of 4,400 dwt, which carry supplies to offshore oil installations, with battery-hybrid diesel-electric propulsion. A Greatship subsidiary ordered them from an Indian shipyard to expand the fleet, funded partly by its own cash and partly by debt.",
+   "cost": "not disclosed",
+   "expectedStart": "H1 FY30",
+   "adds": "two support vessels to Greatship's fleet of 19",
+   "capacityAdd": "+2 support vessels on 19 (about +11%)",
+   "status": "building",
+   "source": "exchange filing, 2026-12-29",
+   "updatedOn": "2026-12-30"
   }
  ]
 }

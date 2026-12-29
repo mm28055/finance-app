@@ -1,7 +1,12 @@
 {
+ "Fujiyama Power Systems": {
+  "fingerprint": "e385fc90f287e2cc",
+  "nights": 1,
+  "why": "adds \"Lithium-ion batteries\": says about +600% in all, from 500 MWh but 1/2.5 = +40.0%"
+ },
  "Nelcast": {
   "fingerprint": "cb2a6537e08d146f",
-  "nights": 1,
+  "nights": 2,
   "why": "\"source\" is not a place that can be edited"
  }
 }
