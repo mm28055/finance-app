@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-29",
  "checkpoints": [
   {
    "id": "krishna-defence-and-allied-industries-q3fy27-1",
@@ -54488,8 +54488,13 @@
    "due": "Q4 FY27",
    "project": "sudeep-pharma-battery",
    "createdOn": "2026-11-08",
-   "status": "pending",
-   "promise": true
+   "status": "met",
+   "promise": true,
+   "actual": "Binding South Korean supply agreement announced on 28 December 2026.",
+   "outcome": "One agreement, worth an estimated USD 300–400 million over 2028–2030; delivery still needs the plant under construction.",
+   "resolvedOn": "2026-12-29",
+   "resolvedBy": "news",
+   "evidence": "exchange filing, 2026-12-28: has signed a binding Head of Agreement (HoA) with a leading South Korean global player in battery materials for the long-term supply of Iron Phosphate (pCAM)"
   },
   {
    "id": "paramount-communications-q4fy27-4",
@@ -69891,7 +69896,14 @@
    "source": "call",
    "evidence": "Q2 FY27 call: to begin with, in the leadership role, a new CFO should be, with us, and, you know, it's all finalized, should be with us, and, by the end of December.",
    "createdOn": "2026-12-23",
-   "status": "pending"
+   "status": "pending",
+   "revisions": [
+    {
+     "on": "2026-12-28",
+     "kind": "delayed",
+     "text": "New CFO Rajesh Kumar's appointment takes effect on 4 January 2027."
+    }
+   ]
   },
   {
    "id": "sharda-cropchem-q3fy27-1",
@@ -74450,6 +74462,51 @@
    "source": "call",
    "evidence": "Q2 FY27 call: In BIW, the first phase of hot stamping capex has been successfully completed, completed what's called as the LP2 status with Hyundai. Both the projects will be commencing production over the next few weeks.",
    "createdOn": "2026-12-27",
+   "status": "pending"
+  },
+  {
+   "id": "sona-blw-precision-reducer-gear-capacity-expansion-m1",
+   "company": "Sona BLW Precision",
+   "sector": "Auto Related",
+   "text": "Add capacity of 397,000 reducer gears a year",
+   "due": "Q4 FY28",
+   "createdOn": "2026-12-29",
+   "status": "pending",
+   "project": "sona-blw-precision-reducer-gear-capacity-expansion",
+   "promise": true
+  },
+  {
+   "id": "sastasundar-ventures-bihta-bihar-projects-m1",
+   "company": "Sastasundar Ventures",
+   "sector": "Retail",
+   "text": "First Bihta project operational (\"early next year\")",
+   "due": "Q4 FY27",
+   "createdOn": "2026-12-29",
+   "status": "pending",
+   "project": "sastasundar-ventures-bihta-bihar-projects",
+   "promise": true
+  },
+  {
+   "id": "sastasundar-ventures-bihta-bihar-projects-m2",
+   "company": "Sastasundar Ventures",
+   "sector": "Retail",
+   "text": "Second project, 48,000 sq ft, operational within six months of December 2026",
+   "due": "Q1 FY28",
+   "createdOn": "2026-12-29",
+   "status": "pending",
+   "project": "sastasundar-ventures-bihta-bihar-projects",
+   "promise": true
+  },
+  {
+   "id": "shivalik-bimetal-q4fy27-1",
+   "company": "Shivalik Bimetal",
+   "sector": "Iron and Steel",
+   "text": "Rajesh Kumar takes office as Chief Financial Officer on 4 January 2027",
+   "due": "Q4 FY27",
+   "replaces": "shivalik-bimetal-q3fy27-1",
+   "promise": true,
+   "source": "news",
+   "createdOn": "2026-12-29",
    "status": "pending"
   }
  ]

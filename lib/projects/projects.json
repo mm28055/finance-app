@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-29",
  "projects": [
   {
    "id": "azad-engineering-dedicated-plants-ramp",
@@ -9558,9 +9558,9 @@
    "cost": "about ₹65cr",
    "expectedStart": "Q2 FY27",
    "adds": "about 150,000 tonnes and ₹1,300–1,350cr of revenue in FY27; ₹1,700–1,750cr in FY28",
-   "status": "building",
-   "source": "exchange filing, 2026-12-16",
-   "updatedOn": "2026-12-24",
+   "status": "started",
+   "source": "exchange filing, 2026-12-28",
+   "updatedOn": "2026-12-29",
    "capacityAdd": "+150,000 t, colour coating from 86,000 to 236,000 t a year (+174%)",
    "revisions": [
     {
@@ -17899,6 +17899,34 @@
    "status": "planned",
    "source": "exchange filing, 2026-12-25",
    "updatedOn": "2026-12-26"
+  },
+  {
+   "id": "sona-blw-precision-reducer-gear-capacity-expansion",
+   "company": "Sona BLW Precision",
+   "sector": "Auto Related",
+   "name": "Reducer gear capacity expansion",
+   "what": "Adds reducer gear capacity in the Driveline Business to expand from electric commercial vehicles into electric passenger cars.",
+   "cost": "₹149cr",
+   "expectedStart": "By FY28",
+   "adds": "397,000 reducer gears a year",
+   "capacityAdd": "397,000 a year, on 3,000 a year now",
+   "status": "planned",
+   "source": "exchange filing, 2026-12-28",
+   "updatedOn": "2026-12-29"
+  },
+  {
+   "id": "sastasundar-ventures-bihta-bihar-projects",
+   "company": "Sastasundar Ventures",
+   "sector": "Retail",
+   "name": "Bihta (Bihar) projects",
+   "what": "Two projects at Bihta, Bihar, with an AI health research centre and a startup incubation centre. The company has not said whether this overlaps the planned Patna warehouse.",
+   "cost": "₹200cr announced for Bihar",
+   "expectedStart": "Q4 FY27",
+   "adds": "More than 1,000 direct jobs expected; no revenue estimate given",
+   "capacityAdd": "About 2 acres of land for the first project and a 48,000 sq ft ready-built facility for the second",
+   "status": "building",
+   "source": "exchange filing, 2026-12-28",
+   "updatedOn": "2026-12-29"
   }
  ]
 }

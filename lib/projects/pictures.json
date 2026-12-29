@@ -23807,8 +23807,8 @@
   },
   {
    "company": "Manaksia Coated Metals",
-   "fingerprint": "84a6c23f2be6fb33",
-   "checkedOn": "2026-12-27",
+   "fingerprint": "3cfec77be1f543e3",
+   "checkedOn": "2026-12-29",
    "lines": {
     "heading": "How full each line is (Q1 FY27)",
     "items": [
@@ -23824,19 +23824,19 @@
       "note": "Teething troubles of a new line, improving every month; 27,941 t in Q1"
      },
      {
-      "name": "Colour-coating line, Kutch",
+      "name": "First colour-coating line, Kutch",
       "size": "86,000 t a year",
       "usedPct": 95.4,
       "usedLabel": "95.4% used",
       "tight": true,
-      "tightLabel": "essentially full; demand already waiting for the second line",
-      "note": "20,510 t in Q1"
+      "tightLabel": "essentially full; demand was already waiting for the second line",
+      "note": "20,510 t in Q1. Second line (1,50,000 t a year) began commercial production in December 2026, taking colour coating to 2,36,000 t a year; no use figure yet"
      }
     ]
    },
    "adds": [
     {
-     "heading": "What the second colour-coating line adds (commissioning targeted for Q3 FY27, earlier Q2 FY27)",
+     "heading": "What the second colour-coating line adds (commercial production began December 2026, Q3 FY27; target had moved from Q2 FY27)",
      "projectId": "manaksia-coated-metals-colour-line-2",
      "bars": [
       {
@@ -23844,7 +23844,7 @@
        "sub": "to 236,000 t a year",
        "base": 86000,
        "add": 150000,
-       "baseLabel": "today 86,000 t",
+       "baseLabel": "before 86,000 t",
        "addLabel": "+150,000 t",
        "right": "+174%"
       }
@@ -23879,7 +23879,7 @@
       "name": "Second colour-coating line",
       "total": 65,
       "right": "about ₹65cr",
-      "status": "building",
+      "status": "started",
       "projectId": "manaksia-coated-metals-colour-line-2"
      },
      {
@@ -23929,11 +23929,11 @@
     },
     {
      "when": "Q3 FY27",
-     "tone": "next",
+     "tone": "done",
      "milestones": [
       "manaksia-coated-metals-colour-line-2-m1"
      ],
-     "sub": "Moved from Q2 FY27 (exchange filing, 16 December 2026)"
+     "sub": "Moved from Q2 FY27 (exchange filing, 16 December 2026); commercial production began December 2026 (exchange filing, 28 December 2026)"
     },
     {
      "when": "Q4 FY27",
@@ -23958,7 +23958,7 @@
      "sub": "Next after the current projects; 'within FY28', no date fixed yet (Jul call)"
     }
    ],
-   "source": "Exchange filing, 16 December 2026; earlier: Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026) and sector note"
+   "source": "Exchange filing, 28 December 2026; earlier: Exchange filing, 16 December 2026, Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026) and sector note"
   },
   {
    "company": "Manorama Industries",
@@ -27872,8 +27872,8 @@
   },
   {
    "company": "Pennar Industries",
-   "fingerprint": "14f7dd5b6916edc1",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "98a0f69fdecd10bd",
+   "checkedOn": "2026-12-29",
    "lines": {
     "heading": "How full the steel buildings line is (Q4 FY26)",
     "items": [
@@ -27909,20 +27909,33 @@
      "sub": "Q4 FY26 call had said completion in the next two to three months"
     },
     {
+     "when": "By Nov 2026",
+     "tone": "done",
+     "text": "First phase of hot stamping (pressing heated steel) complete"
+    },
+    {
      "when": "Q3 FY27",
      "tone": "next",
      "milestones": [
       "pennar-industries-biw-plant-m1"
      ],
      "sub": "Should double the car-body unit's revenue (+100%; tonnes not given)"
+    },
+    {
+     "when": "Q4 FY27",
+     "tone": "next",
+     "milestones": [
+      "pennar-industries-q4fy27-1"
+     ],
+     "sub": "A second phase of hot and cold stamping is due by March 2027"
     }
    ],
    "notes": [
     "14 plants: steel buildings in India and three US plants (Tennessee, Alabama), precision tubes, boilers, hydraulics, car-body parts and a shrinking steel and rail line",
     "Room to fill in the US plants",
-    "Capex under ₹100cr in FY27, mostly the new car-body plant, then automation (robots); no new capital for the steel and rail lines"
+    "Capex under ₹100cr planned for FY27, mostly the new car-body plant, then automation (robots); no new capital for the steel and rail lines. Management also plans more boiler fabrication capacity."
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), both official transcripts (NSE), and sector note",
+   "source": "Q2 FY27 call (2026-11-16); earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), both official transcripts (NSE), and sector note",
    "recheck": {
     "changes": []
    }
@@ -32718,8 +32731,8 @@
   },
   {
    "company": "Sastasundar Ventures",
-   "fingerprint": "1957da1e48f8dc34",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "752899d4abffa398",
+   "checkedOn": "2026-12-29",
    "lines": {
     "heading": "How full the warehouses are (Q1 FY27)",
     "items": [
@@ -32763,6 +32776,14 @@
       "right": "₹234cr",
       "status": "building",
       "projectId": "sastasundar-ventures-warehouses"
+     },
+     {
+      "name": "Bihta (Bihar) projects",
+      "sub": "Announced for Bihar in December 2026. The company has not said how it will be funded, when it will be spent, or whether it overlaps the Patna warehouse.",
+      "total": 200,
+      "right": "₹200cr announced",
+      "status": "building",
+      "projectId": "sastasundar-ventures-bihta-bihar-projects"
      }
     ]
    },
@@ -32790,9 +32811,17 @@
      "when": "Q4 FY27",
      "tone": "next",
      "milestones": [
-      "sastasundar-ventures-warehouses-m2"
+      "sastasundar-ventures-warehouses-m2",
+      "sastasundar-ventures-bihta-bihar-projects-m1"
      ],
      "sub": "About 4 lakh sq ft more then starts being built"
+    },
+    {
+     "when": "Q1 FY28",
+     "tone": "next",
+     "milestones": [
+      "sastasundar-ventures-bihta-bihar-projects-m2"
+     ]
     },
     {
      "when": "In about two years",
@@ -32802,9 +32831,10 @@
     }
    ],
    "notes": [
-    "Asset-light online distributor: warehouses are rented first, then owned space is built where demand is proven"
+    "Asset-light online distributor: warehouses are rented first, then owned space is built where demand is proven",
+    "Bihta (Bihar): two projects, with an AI health research centre and a startup incubation centre. They have about 2 acres of land for the first and a 48,000 sq ft ready-built facility for the second. More than 1,000 direct jobs are expected; no revenue estimate has been given."
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (Jun 2026) and sector note"
+   "source": "Exchange filing, 28 December 2026; earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call (Jun 2026) and sector note"
   },
   {
    "company": "Scoda Tubes",

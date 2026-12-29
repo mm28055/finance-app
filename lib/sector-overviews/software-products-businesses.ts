@@ -61,7 +61,7 @@ const intro: OverviewSection[] = [
 const profiles: BusinessProfile[] = [
     {
         company: 'Newgen Software',
-        inShort: ["**Document, workflow and loan-origination software for banks, insurers and governments** in about 79 countries, sold as licences in India and the Middle East and as subscriptions in the US, UK and Australia.", "**Good:** annuity revenue grew 15% in Q2 FY27 and SaaS 36%, with a five-year record of 24–28% return on capital and ₹1,076cr of net cash. **Bad:** Q2 revenue grew only 5.4% as Indian licence deals slipped, debtor days of 144 are above the rating agency's downgrade trigger, the chief executive resigned in June and the founder-chairman is unwell, and interest on cash was about 44% of Q1 pre-tax profit.", "**Verdict:** The price needs about {need:Newgen Software|13}% a year of earnings growth, which is not much to ask."],
+        inShort: ["**Document, workflow and loan-origination software for banks, insurers and governments** in about 79 countries, sold as licences in India and the Middle East and as subscriptions in the US, UK and Australia.", "**Good:** annuity revenue grew 15% in Q2 FY27 and SaaS 36%, with a five-year record of 24–28% return on capital and ₹1,076cr of net cash. **Bad:** Q2 revenue grew only 5.4% as Indian licence deals slipped, debtor days of 144 are above the rating agency's downgrade trigger, the chief executive resigned in June and the founder-chairman died in December 2026, and interest on cash was about 44% of Q1 pre-tax profit.", "**Verdict:** The price needs about {need:Newgen Software|13}% a year of earnings growth, which is not much to ask."],
         tagline: "India's leading document, workflow and loan-origination software company, selling to banks, insurers and governments in about 79 countries.",
         revenue: '₹1,574cr (FY26, consolidated)',
         products: [
@@ -84,7 +84,7 @@ const profiles: BusinessProfile[] = [
         competitors: [{ name: 'Pega, Appian', note: 'Global low-code and business-process automation vendors that set the price ceiling in the US and Europe.' }, { name: 'Oracle Flexcube, Temenos', note: 'Larger core-banking vendors competing for some of the same bank technology budgets.' }],
         position: "**A Forrester Wave Leader in content platforms**, with about 500 active customers in 79 countries and one of the largest annuity revenue bases among Indian-owned banking-software companies.",
         money: "Screener puts net cash at **₹1,076cr**, against a market value of {mcap:Newgen Software|₹6,740cr}; borrowings are ₹39cr of leases. It paid a ₹6 dividend for FY26 (28% payout) and has discussed a buyback with its board without acting on one. Promoters hold **53.45%**, down from 55.16% three years ago; no pledge.",
-        watch: ["Debtor days back below 130 by Q3 (144 in Q2).", "The Indian licence deals that slipped from Q2 closing in Q3.", "Leadership while founder-chairman Diwakar Nigam is unwell (filed 23 Oct 2026) and new CEO Tarun Nandwani settles in.", "The first disclosure of ARR or remaining contract value."],
+        watch: ["Debtor days back below 130 by Q3 (144 in Q2).", "The Indian licence deals that slipped from Q2 closing in Q3.", "Who takes over as chairman and managing director after founder Diwakar Nigam's death on 26 December 2026, what happens to the promoter holding, and how new CEO Tarun Nandwani settles in.", "The first disclosure of ARR or remaining contract value."],
         charts: softwareCharts['Newgen Software'],
     },
     {

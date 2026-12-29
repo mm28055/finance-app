@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-29",
  "companies": [
   {
    "company": "Krishna Defence & Allied Industries",
@@ -31890,15 +31890,6 @@
    "styleNote": "Founded in 1992 by Diwakar Nigam and T.S. Varadarajan, who are still Chairman & MD and Whole-time Director. Nigam's wife Priyadarshini is also a whole-time director, and their daughter Shubhi Nigam joined the board as a non-executive director in Nov 2025. Day-to-day operations are run by long-serving hired managers: Tarun Nandwani (at Newgen since 1993) became CEO on 1 Aug 2026. Promoters own about 53.5%.",
    "people": [
     {
-     "name": "Diwakar Nigam",
-     "role": "Chairman & Managing Director",
-     "since": "1992 (co-founder); on the board since 1993",
-     "family": true,
-     "relation": "Co-founder; husband of Whole-time Director Priyadarshini Nigam; father of non-executive director Shubhi Nigam",
-     "stake": "22.03% (31 Mar 2026, FY26 annual report); with his wife 31.26%; promoters together about 53.5%",
-     "bio": "Holds a B.Sc. from the University of Allahabad, an M.Sc. in mathematics from IIT Delhi and an M.Tech. in computer science from IIT Madras. Before Newgen he founded Softek and was with it for 12 years. He co-founded Newgen in 1992 and has been on its board since 1993, with over 40 years in the IT industry. He is a founding member of NASSCOM, the IT industry body, and sat on its anti-piracy task group. He is 71."
-    },
-    {
      "name": "T.S. Varadarajan",
      "role": "Vice Chairman & Whole-time Director",
      "since": "1992 (co-founder); on the board since incorporation",
@@ -31945,7 +31936,7 @@
      "bio": "Holds an M.A. in social work from Jamia Millia Islamia and a Ph.D. from Chandigarh University. Before Newgen he worked with Eicher Goodearth, SRF Nippondenso, PCS Data Products and Semiconductor Complex Limited. He joined in 1993 and runs HR strategy and global operations; he is listed among the company's key management personnel. He is 68."
     }
    ],
-   "changes": "CEO Virender Jeet (at Newgen since 1992, CEO since 2021) resigned on 9 Jun 2026, effective 31 Aug 2026; COO Tarun Nandwani became CEO from 1 Aug 2026 and Pramod Kumar was named Chief Growth Officer. Shubhi Nigam joined the board as a non-executive director in Nov 2025. On 23 Oct 2026 the company disclosed that CMD Diwakar Nigam remains indisposed and unable to discharge his duties regularly, with arrangements in place for business continuity.",
+   "changes": "Founder, Chairman & Managing Director Diwakar Nigam died on 26 December 2026. CEO Virender Jeet (at Newgen since 1992, CEO since 2021) resigned on 9 Jun 2026, effective 31 Aug 2026; COO Tarun Nandwani became CEO from 1 Aug 2026 and Pramod Kumar was named Chief Growth Officer. Shubhi Nigam joined the board as a non-executive director in Nov 2025. On 23 Oct 2026 the company disclosed that CMD Diwakar Nigam remains indisposed and unable to discharge his duties regularly, with arrangements in place for business continuity.",
    "sources": [
     "https://landing.newgensoft.com/hubfs/Newgen%20Annual%20Report%202025-26%20v2.pdf",
     "https://newgensoft.com/company/leadership/",
@@ -31953,9 +31944,10 @@
     "https://www.medianews4u.com/newgen-elevates-tarun-nandwani-as-ceo-names-pramod-kumar-as-chief-growth-officer/",
     "https://www.exchange4media.com/people-movement-news/newgen-software-promotes-tarun-nandwani-to-ceo-for-18-month-tenure-156001.html",
     "https://www.fintechfutures.com/job-cuts-new-hires/tarun-nandwani-named-newgen-software-ceo",
-    "https://nsearchives.nseindia.com/corporate/NEWGEN2_23102026154407_Diwakar_nigam_unavailability.pdf"
+    "https://nsearchives.nseindia.com/corporate/NEWGEN2_23102026154407_Diwakar_nigam_unavailability.pdf",
+    "https://nsearchives.nseindia.in/corporate/NEWGEN2_27122026151644_DIWAKARNIGAMSIGNED.pdf"
    ],
-   "updatedOn": "2026-10-25"
+   "updatedOn": "2026-12-29"
   },
   {
    "company": "Intellect Design Arena",
@@ -36151,12 +36143,6 @@
      "bio": "Spent 31 years at Shell before joining Cairn, where he rose from head of exploration geoscience to deputy chief and then chief of exploration before being made interim CEO. He leads the turn of Cairn Oil & Gas into the listed Vedanta Oil & Gas."
     },
     {
-     "name": "Arpit Mundra",
-     "role": "Chief Financial Officer",
-     "family": false,
-     "bio": "CFO of the oil and gas business; presented the Q1 FY27 results and the AA+ ratings from CRISIL and ICRA. His background was not in the material I read."
-    },
-    {
      "name": "Pulak Modi",
      "role": "Vice Chairman (Non-Executive Director)",
      "since": "Vice Chairman since 29 July 2026",
@@ -36164,15 +36150,16 @@
      "bio": "A non-executive director designated Vice Chairman of the board on 29 July 2026; his background and any link to the promoter group were not in the material I read."
     }
    ],
-   "changes": "Listed 15 June 2026 after the Vedanta demerger. Pulak Modi made Vice Chairman on 29 July 2026. CEO post held on an interim basis by Jim Gast (Nick Walker had been CEO from January 2023). Company Secretary is Shivangi Dhanuka.",
+   "changes": "CFO Arpit Mundra resigned to pursue opportunities outside the Vedanta Group, last day 28 December 2026. Listed 15 June 2026 after the Vedanta demerger. Pulak Modi made Vice Chairman on 29 July 2026. CEO post held on an interim basis by Jim Gast (Nick Walker had been CEO from January 2023). Company Secretary is Shivangi Dhanuka.",
    "sources": [
     "Vedanta group Q1 FY27 combined earnings call, 30 July 2026, and VOGL investor presentation with corrigendum (database)",
     "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/VedantaOilandGasLimited_July 16_ 2026_RR_399341.html",
     "https://www.psuconnect.in/corporate-news/vedanta-oil-and-gas-approves-esop-espp-2026-names-pulak-modi-vice-chairman",
     "https://www.cxodigitalpulse.com/?p=53852 (Jim Gast)",
-    "Screener saved page (VOGL consolidated), shareholding September 2026"
+    "Screener saved page (VOGL consolidated), shareholding September 2026",
+    "https://nsearchives.nseindia.in/corporate/VOGL1_28122026190641_FinalSE.pdf"
    ],
-   "updatedOn": "2026-10-21"
+   "updatedOn": "2026-12-29"
   },
   {
    "company": "Fujiyama Power Systems",

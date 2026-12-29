@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-29",
  "capacity": [
   {
    "company": "Krishna Defence & Allied Industries",
@@ -331,11 +331,11 @@
   {
    "company": "Sona BLW Precision",
    "sector": "Auto Related",
-   "today": "Differential-gear and driveline plants plus about 1 million EV traction motors a year (usable across customers), and the railway plants bought from Escorts Kubota",
+   "today": "Differential-gear and driveline plants, about 1 million EV traction motors a year (usable across customers), 3,000 reducer gears (speed-reducing gears) a year, and the railway plants bought from Escorts Kubota",
    "utilisation": "Motor capacity built 'ahead of the markets'; 'we are not the bottleneck'",
    "fullUse": "₹8–12 of revenue per ₹1 of motor capex; company fixed assets turned 2.9 times in FY26 after new capitalisation",
-   "capexStatus": "No listed project: FY26 capex ₹369cr plus ₹110cr of land, with capacity already built ahead of demand; new growth through Denso joint ventures, which need little capital",
-   "source": "Q1 FY27 call (Jul 2026), Q4 FY26 call and sector note"
+   "capexStatus": "₹149cr approved in December 2026 to add 397,000 reducer gears a year by FY28. FY26 capex was ₹369cr plus ₹110cr of land, with capacity already built ahead of demand; new growth through Denso joint ventures, which need little capital",
+   "source": "exchange filing, 2026-12-28; earlier: Q1 FY27 call (Jul 2026), Q4 FY26 call and sector note"
   },
   {
    "company": "Sedemac Mechatronics",
@@ -579,10 +579,10 @@
   {
    "company": "Sharda Motor",
    "sector": "Auto Related",
-   "today": "Nine backward-integrated Indian plants (own tube mills, 50+ stamping presses) for car and light-truck exhausts, plus the new Chakan-3 control-arm plant (modular)",
+   "today": "Nine backward-integrated Indian plants (own tube mills, 50+ stamping presses) for car and light-truck exhausts, plus the new Chakan-3 control-arm plant (modular) and a new Haridwar plant, in commercial production since 28 December 2026",
    "utilisation": "Emissions capacity is easy to add, with 'very limited' capex (May 2026 call); Chakan-3 filling as control-arm orders ramp",
-   "capexStatus": "₹90–110cr in FY27 plus about ₹20cr for an Uttarakhand plant next to a relocating customer; investment kept modular and tied to confirmed programmes",
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call and sector note"
+   "capexStatus": "₹90–110cr in FY27 plus about ₹20cr for an Uttarakhand plant next to a relocating customer, which began commercial production at Haridwar on 28 December 2026; investment kept modular and tied to confirmed programmes",
+   "source": "exchange filing, 2026-12-28; earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call and sector note"
   },
   {
    "company": "NDR Auto Components",
@@ -1412,8 +1412,8 @@
    "sector": "Construction",
    "today": "14 plants: steel buildings in India and three US plants (Tennessee, Alabama), precision tubes, boilers, hydraulics, car-body parts and a shrinking steel and rail line",
    "utilisation": "Steel buildings India about 70% in Q4 FY26 and rising; room to fill in the US",
-   "capexStatus": "Under ₹100cr in FY27, mostly the new car-body plant, then automation (robots); no new capital for the steel and rail lines",
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call and sector note"
+   "capexStatus": "Under ₹100cr planned for FY27, mostly the new car-body plant, then automation (robots); no new capital for the steel and rail lines. The first phase of hot stamping (pressing heated steel) was complete by November 2026; a second phase of hot and cold stamping is due by March 2027. Management also plans more boiler fabrication capacity.",
+   "source": "Q2 FY27 call (2026-11-16); earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call and sector note"
   },
   {
    "company": "Sterling and Wilson",
@@ -2455,10 +2455,10 @@
    "company": "Nelcast",
    "sector": "Auto Related",
    "today": "Three iron foundries (Gudipadu, Ponneri, Pedapariya): about 160,000 t a year (an analyst said 180,000 t on the Q1 call)",
-   "utilisation": "65% overall in FY26; Q1 FY27 Gudipadu 53%, Ponneri 100%, Pedapariya 21% (stoppage for changes); full use seen in two to three years",
+   "utilisation": "65% overall in FY26; Ponneri just above 100% in H1 FY27; Q1 FY27 Gudipadu 53%, Ponneri 100%, Pedapariya 21% (stoppage for changes); Q2 FY27 sales volume 26,178 t; management expects about 80% overall use in about three years (November 2026)",
    "fullUse": "About ₹2,300cr of sales at full use, at FY26's roughly ₹1,340cr on 91,300 t",
-   "capexStatus": "Big Pedapariya build done; now filling it; about ₹35cr of maintenance and improvement capex guided for FY27 while term loans fall, before the board approved a ₹75cr machining division at Gudur (5 Oct 2026); an extra Ponneri furnace (40,000 to 60,000 t, from January 2027, awaiting more sanctioned power) noted by the board on 2 Nov 2026",
-   "source": "NSE filing 2 Nov 2026, Q1 FY27 call (Aug 2026), Q4 FY26 call and sector note"
+   "capexStatus": "Big Pedapariya build done; now filling it; about ₹35cr of maintenance and improvement capex guided for FY27 while term loans fall; a ₹75cr machining division at Gudur approved (5 Oct 2026); extra Ponneri furnace installed (40,000 to 60,000 t, from January 2027), awaiting more sanctioned power; about 20,000 t more possible at Pedapariya later, when demand calls for it",
+   "source": "Q2 FY27 call (2026-11-03); earlier: NSE filing 2 Nov 2026, Q1 FY27 call (Aug 2026), Q4 FY26 call and sector note"
   },
   {
    "company": "Synergy Green",
@@ -2669,8 +2669,8 @@
    "today": "Asset-light online distributor: about 2.5 lakh sq ft of warehouses (Kolkata region, Noida, Guwahati and others)",
    "utilisation": "Existing warehouses about 90% used (Q1 FY27)",
    "fullUse": "Existing space plus add-ons covers ₹2,500–3,000cr of revenue a year (about ₹1,760cr run-rate in Q1 FY27)",
-   "capexStatus": "₹234cr (₹134cr from bank loans) for 5.52 lakh sq ft of new warehouses in Udaipur, Lucknow, Patna, Guwahati and West Bengal",
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call and sector note"
+   "capexStatus": "₹234cr (₹134cr from bank loans) for 5.52 lakh sq ft of new warehouses in Udaipur, Lucknow, Patna, Guwahati and West Bengal. A ₹200cr Bihar investment was announced in December 2026; the company did not say how it will be funded, when it will be spent, or whether it overlaps the Patna warehouse.",
+   "source": "exchange filing, 2026-12-28; earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call and sector note"
   },
   {
    "company": "Yatharth Hospital",
@@ -3228,11 +3228,11 @@
   {
    "company": "Manaksia Coated Metals",
    "sector": "Iron and Steel",
-   "today": "Kutch plant: Alu-Zinc coating line 1,80,000 t a year (upgraded Dec 2025); colour-coating line 86,000 t",
-   "utilisation": "Q1 FY27: Alu-Zinc 62% and rising; colour coating 95.4% (full)",
+   "today": "Kutch plant: Alu-Zinc coating line 1,80,000 t a year (upgraded Dec 2025); colour-coating lines 2,36,000 t a year (second line, 1,50,000 t, started Dec 2026)",
+   "utilisation": "Q1 FY27: Alu-Zinc 62% and rising; first colour-coating line 95.4% (full). Second colour line began commercial production in December 2026; no use figure yet",
    "fullUse": "Guided ₹1,300–1,350cr of revenue in FY27 and ₹1,700–1,750cr in FY28 with the second colour line",
-   "capexStatus": "About ₹140cr done (Alu-Zinc upgrade and more); second colour line (~₹65cr) now targeted for Q3 FY27 (earlier Q2 FY27) and 7 MW solar (~₹30cr) was due Q2 FY27; next about ₹350cr for cold rolling and a second Alu-Zinc line within FY28; a non-binding December 2026 MoU with Gujarat proposes ₹545cr for more capacity, backward integration and products at Kutch",
-   "source": "exchange filing, 2026-12-16; earlier: Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026) and sector note"
+   "capexStatus": "About ₹140cr done (Alu-Zinc upgrade and more); second colour line (~₹65cr) began commercial production in December 2026 (Q3 FY27) and 7 MW solar (~₹30cr) was due Q2 FY27; next about ₹350cr for cold rolling and a second Alu-Zinc line within FY28; a non-binding December 2026 MoU with Gujarat proposes ₹545cr for more capacity, backward integration and products at Kutch",
+   "source": "exchange filing, 2026-12-28; earlier: exchange filing, 2026-12-16"
   },
   {
    "company": "Sambhv Steel Tubes",
