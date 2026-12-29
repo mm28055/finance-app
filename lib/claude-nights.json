@@ -179,5 +179,84 @@
     "failed": 0
    }
   }
+ },
+ {
+  "ended": "2026-12-29 05:49",
+  "ok": true,
+  "plan": {
+   "fiveHour": {
+    "used": 20,
+    "at": 20
+   },
+   "week": {
+    "used": 1,
+    "at": 20
+   }
+  },
+  "steps": {
+   "Filings": {
+    "claude": 64,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 24
+   },
+   "News and share moves": {
+    "claude": 32,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 26
+   },
+   "Dates": {
+    "claude": 1,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 0
+   },
+   "AGMs and special calls": {
+    "claude": 1,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 1
+   },
+   "AGM and special call write-ups": {
+    "claude": 1,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 4
+   },
+   "Cards from filings and news": {
+    "claude": 25,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 23
+   },
+   "Cards from calls": {
+    "claude": 4,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 11
+   },
+   "Capacity pictures": {
+    "claude": 12,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 6
+   },
+   "Profiles": {
+    "claude": 2,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 5
+   }
+  }
  }
 ]
