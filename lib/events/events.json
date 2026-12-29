@@ -1,284 +1,6 @@
 {
- "updated": "2026-12-29T00:10:54.965Z",
+ "updated": "2026-12-29T21:43:45.678Z",
  "events": [
-  {
-   "company": "Aartech Solonics",
-   "sector": "Defence",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_21713_WebXMLFile_20261104_165743982.xml"
-  },
-  {
-   "company": "Ahluwalia Contr.",
-   "sector": "Construction",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_3005_WebXMLFile_20261106_170414169.xml"
-  },
-  {
-   "company": "Allcargo Global",
-   "sector": "Logistics",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_27943_WebXMLFile_20261104_181124932.xml"
-  },
-  {
-   "company": "Anondita Medicare",
-   "sector": "Health Products",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_25013_WebXMLFile_20261103_132132674.xml"
-  },
-  {
-   "company": "Apsis Aerocom",
-   "sector": "Aerospace",
-   "kind": "call",
-   "date": "2026-11-14",
-   "time": "12:00 pm",
-   "url": "https://nsearchives.nseindia.com/corporate/APSIS2025_11112026213956_NSEintimation_Earningscall_30092026.pdf"
-  },
-  {
-   "company": "Behari Lal Engineering",
-   "sector": "Industrials",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_27008_WebXMLFile_20261104_125936512.xml"
-  },
-  {
-   "company": "Black Box",
-   "sector": "Software",
-   "kind": "call",
-   "date": "2026-11-14",
-   "time": "10:00 am",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/BBOX_09112026100520_SE_EarningsCall_Intimation_Q2FY27.pdf"
-  },
-  {
-   "company": "Brainbees Solutions",
-   "sector": "Retail",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_23045_WebXMLFile_20261106_183435590.xml"
-  },
-  {
-   "company": "CMS Info Systems",
-   "sector": "Commercial Services",
-   "kind": "call",
-   "date": "2026-11-14",
-   "time": "2:00 pm",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/CMSINFO_10112026182826_InvestorCallQ22027.pdf"
-  },
-  {
-   "company": "DEE Development",
-   "sector": "Industrials",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_22583_WebXMLFile_20261111_111837908.xml"
-  },
-  {
-   "company": "Expleo Solutions",
-   "sector": "Software",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2923_WebXMLFile_20261105_111012768.xml"
-  },
-  {
-   "company": "Freshara Agro",
-   "sector": "Food Products",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_24152_WebXMLFile_20261111_180243534.xml"
-  },
-  {
-   "company": "Genus Power",
-   "sector": "Electrical Equipment",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2303_WebXMLFile_20261107_144844732.xml"
-  },
-  {
-   "company": "Gufic Biosciences",
-   "sector": "Pharma",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2242_WebXMLFile_20261106_185633414.xml"
-  },
-  {
-   "company": "Hexagon Nutrition",
-   "sector": "Pharma Others",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_20301_WebXMLFile_20261106_115721897.xml"
-  },
-  {
-   "company": "Jeena Sikho Lifecare",
-   "sector": "Pharma Others",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_20048_WebXMLFile_20261103_140619132.xml"
-  },
-  {
-   "company": "Kaynes Technology",
-   "sector": "EMS & Electronics",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_20675_WebXMLFile_20261109_185053636.xml"
-  },
-  {
-   "company": "Krishana Phoschem",
-   "sector": "Agrochemical & Fertilizers",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_14570_WebXMLFile_20261106_163904062.xml"
-  },
-  {
-   "company": "Madhya Bharat Agro Products",
-   "sector": "Agrochemical & Fertilizers",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_14179_WebXMLFile_20261106_170950605.xml"
-  },
-  {
-   "company": "Maharashtra Seamless",
-   "sector": "Iron and Steel",
-   "kind": "call",
-   "date": "2026-11-14",
-   "time": "11:00 am",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/MAHSEAMLES_10112026154233_InvestorMeet14112026.pdf"
-  },
-  {
-   "company": "Maxvolt Energy Indus",
-   "sector": "EMS & Electronics",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_24842_WebXMLFile_20261111_004650830.xml"
-  },
-  {
-   "company": "Orchid Pharma",
-   "sector": "Pharma API",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_18871_WebXMLFile_20261111_173522890.xml"
-  },
-  {
-   "company": "Park Medi World",
-   "sector": "Hospitals",
-   "kind": "call",
-   "date": "2026-11-14",
-   "time": "10:00 am",
-   "url": "https://nsearchives.nseindia.com/corporate/PARKMEDIWORLD2025_06112026153945_investorcall0611.pdf"
-  },
-  {
-   "company": "RHI Magnesita",
-   "sector": "Elect and Refrac",
-   "kind": "call",
-   "date": "2026-11-14",
-   "time": "11:00 am",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/RHIM_04112026144234_Intimationofconferencecall.pdf"
-  },
-  {
-   "company": "RMC Switchgears",
-   "sector": "Electrical Equipment",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_27859_WebXMLFile_20261104_125156808.xml"
-  },
-  {
-   "company": "Sahasra Electronic",
-   "sector": "EMS & Electronics",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_23958_WebXMLFile_20261106_105743860.xml"
-  },
-  {
-   "company": "Sastasundar Ventures",
-   "sector": "Retail",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_3600_WebXMLFile_20261106_181302165.xml"
-  },
-  {
-   "company": "Sequent Scientific",
-   "sector": "Pharma Others",
-   "kind": "call",
-   "date": "2026-11-14",
-   "time": "11:00 am",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/SEQUENT2_02112026185743_Earning_Call_Intimation_Q2_FY27.pdf"
-  },
-  {
-   "company": "Skyways Air Services",
-   "sector": "Logistics",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_26444_WebXMLFile_20261107_161510405.xml"
-  },
-  {
-   "company": "Solex Energy",
-   "sector": "Solar PV Cells EPC",
-   "kind": "call",
-   "date": "2026-11-14",
-   "time": "11:00 am",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/SOLEX_07112026170942_Intimation_3.pdf"
-  },
-  {
-   "company": "TAC Security (Tac Infosec)",
-   "sector": "Software",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/TAC_07112026210747_Intimation.pdf"
-  },
-  {
-   "company": "TIL",
-   "sector": "Vehicles",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_480_WebXMLFile_20261106_110910117.xml"
-  },
-  {
-   "company": "TVS Electronics",
-   "sector": "Hardware",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2163_WebXMLFile_20261027_152045899.xml"
-  },
-  {
-   "company": "Vikram Solar",
-   "sector": "Solar PV Cells EPC",
-   "kind": "results",
-   "date": "2026-11-14",
-   "quarter": "Q2 FY27",
-   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_20603_WebXMLFile_20261111_180420716.xml"
-  },
   {
    "company": "Ahluwalia Contr.",
    "sector": "Construction",
@@ -930,6 +652,14 @@
    "url": "https://nsearchives.nseindia.in/corporate/TAC_20112026131314_30th_November_2026_analyst_meet.pdf"
   },
   {
+   "company": "HEG",
+   "sector": "Elect and Refrac",
+   "kind": "results",
+   "date": "2027-01-01",
+   "quarter": "Q2 FY27",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_1202_WebXMLFile_20261229_205649705.xml"
+  },
+  {
    "company": "Tata Technologies",
    "sector": "Software",
    "kind": "results",
@@ -1032,6 +762,14 @@
    "date": "2027-01-29",
    "quarter": "Q3 FY27",
    "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_129_WebXMLFile_20261228_155221999.xml"
+  },
+  {
+   "company": "Insecticides (India)",
+   "sector": "Agrochemical & Fertilizers",
+   "kind": "results",
+   "date": "2027-02-01",
+   "quarter": "Q3 FY27",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2603_WebXMLFile_20261229_112600964.xml"
   },
   {
    "company": "Dr Lal PathLabs",
