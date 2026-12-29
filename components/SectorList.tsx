@@ -8,7 +8,7 @@ import { AnalysisResult } from '@/lib/ai-analyst';
 import { SectorSection } from './SectorSection';
 import { SubSectorCharts } from './SubSectorCharts';
 import { loadSectorNote } from '@/lib/sector-notes-client';
-import { ChevronDown, ChevronUp, MessageSquare, Search } from 'lucide-react';
+import { ChevronDown, ChevronUp, Search } from 'lucide-react';
 import { useSectorChat } from '@/context/SectorChatContext';
 import { chatScope, NO_GROUP } from '@/lib/chat-scope';
 import { meetsGuidanceThreshold, GUIDANCE_GROWTH_THRESHOLD } from '@/lib/guidance';
@@ -613,7 +613,16 @@ export const SectorList = ({ sectors, noteIndex, hiddenNames, toolbarExtras }: {
                     return (focused ? [focused] : groups).map(g => (
                         <React.Fragment key={`group:${g.label}`}>
                             <div className="px-3 pt-3 pb-1 bg-[#F7FAFD] border-y border-gray-100 text-[10px] font-semibold uppercase tracking-wide text-[#4A7AAF]">
-                                {g.label} <span className="font-normal text-gray-400 normal-case tracking-normal">· {g.label === NO_GROUP && g.companies.length}</span>
+                                <button
+                                    type="button"
+                                    onClick={() => openChat(chatScope(s.sector, g.label))}
+                                    aria-label={`Chat with only ${g.label}`}
+                                    title="Chat with only the companies in this group"
+                                    className="font-semibold uppercase tracking-wide text-left cursor-pointer hover:underline underline-offset-2"
+                                >
+                                    {g.label}
+                                </button>
+                                {' '}<span className="font-normal text-gray-400 normal-case tracking-normal">· {g.label === NO_GROUP && g.companies.length}</span>
                                 {g.label !== NO_GROUP && (
                                     <button
                                         type="button"
@@ -627,15 +636,6 @@ export const SectorList = ({ sectors, noteIndex, hiddenNames, toolbarExtras }: {
                                         {g.companies.length}
                                     </button>
                                 )}
-                                <button
-                                    type="button"
-                                    onClick={() => openChat(chatScope(s.sector, g.label))}
-                                    aria-label={`Chat with only ${g.label}`}
-                                    title="Chat with only the companies in this group"
-                                    className="ml-1 p-1 align-middle rounded text-gray-400 hover:text-[#6B9FCC] hover:bg-[#D4E5F7] cursor-pointer transition-all"
-                                >
-                                    <MessageSquare className="w-3 h-3" />
-                                </button>
                             </div>
                             {focused && (
                                 <SubSectorCharts sector={s.sector} segment={g.label} companies={s.companies} lookup={allCompanies} hiddenNames={hiddenNames} />
