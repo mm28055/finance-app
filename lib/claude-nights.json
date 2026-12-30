@@ -323,5 +323,56 @@
     "share": 14
    }
   }
+ },
+ {
+  "ended": "2026-12-31 02:44",
+  "ok": true,
+  "plan": {
+   "fiveHour": {
+    "used": 23,
+    "at": 23
+   },
+   "week": {
+    "used": 2,
+    "at": 36
+   }
+  },
+  "steps": {
+   "Filings": {
+    "claude": 121,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 40
+   },
+   "News and share moves": {
+    "claude": 30,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 19
+   },
+   "Dates": {
+    "claude": 1,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 0
+   },
+   "Cards from filings and news": {
+    "claude": 35,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 28
+   },
+   "Capacity pictures": {
+    "claude": 24,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 13
+   }
+  }
  }
 ]
