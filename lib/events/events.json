@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:43:45.678Z",
+ "updated": "2026-12-30T21:09:54.065Z",
  "events": [
   {
    "company": "Ahluwalia Contr.",
@@ -698,6 +698,14 @@
    "date": "2027-01-22",
    "quarter": "Q3 FY27",
    "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_158_WebXMLFile_20261217_151354396.xml"
+  },
+  {
+   "company": "Rane (Madras)",
+   "sector": "Auto Related",
+   "kind": "results",
+   "date": "2027-01-25",
+   "quarter": "Q3 FY27",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_2317_WebXMLFile_20261230_194900454.xml"
   },
   {
    "company": "Bikaji Foods",
