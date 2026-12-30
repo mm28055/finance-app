@@ -358,7 +358,7 @@ const profiles: BusinessProfile[] = [
         "watch": [
             "Quartz volumes against the 10,000-tonne-a-month mark and breakeven in Q3.",
             "Receivable days coming down from 129.",
-            "Any dealings between the listed company and the promoter's magnet company in Indonesia."
+            "Any dealings between the listed company and the promoter's magnet company in Indonesia. Also any official curbs on the Chimakurthy granite mine after a rock fall killed three workers on 29 December 2026."
         ],
         charts: miningCharts["Midwest"],
     },

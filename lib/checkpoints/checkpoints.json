@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "checkpoints": [
   {
    "id": "krishna-defence-and-allied-industries-q3fy27-1",
@@ -8323,8 +8323,12 @@
    "due": "Q2 FY27",
    "ifMissed": "View worsens",
    "createdOn": "2026-09-29",
-   "status": "pending",
-   "outcome": "Show-cause notices propose ₹35.66cr in additions across FY19–FY26, but the proceedings are contested and no final assessment order has been passed."
+   "status": "met",
+   "outcome": "The block assessment has ended with a small demand, which the company disputes and intends to appeal.",
+   "actual": "Final order on 30 December 2026: ₹8.55cr tax demand.",
+   "resolvedOn": "2026-12-31",
+   "resolvedBy": "news",
+   "evidence": "exchange filing, 2026-12-30: raised a consequential tax demand of ₹8,54,86,042/- (Rupees Eight Crore Fifty-Four Lakh Eighty-Six Thousand and Forty-Two only)"
   },
   {
    "id": "interarch-building-q2fy27-3",
@@ -14674,7 +14678,12 @@
    "due": "Q3 FY27",
    "ifMissed": "Low tax rate at risk",
    "createdOn": "2026-09-29",
-   "status": "pending"
+   "status": "met",
+   "actual": "Tribunal order of 24 December 2026 upheld relief for the company.",
+   "outcome": "The ₹69.59cr demand for 2023-24, raised mainly over the farm-income exemption, does not stand.",
+   "resolvedOn": "2026-12-31",
+   "resolvedBy": "news",
+   "evidence": "exchange filing, 2026-12-30: The Hon'ble Income Tax Appellate Tribunal has Dismissed the appeal filed by the Income Tax Department and upheld the order of the Commissioner of Income Tax (Appeals)"
   },
   {
    "id": "kaveri-seed-company-q2fy27-1",
@@ -44676,7 +44685,7 @@
    "text": "AURIC goes live",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
+   "status": "met",
    "project": "ather-energy-auric-1",
    "promise": true,
    "revisions": [
@@ -44685,7 +44694,12 @@
      "kind": "kept",
      "text": "AURIC Phase 1 trial production starting in next few weeks, on track for Q3 FY27"
     }
-   ]
+   ],
+   "actual": "AURIC trial production began, announced 30 December 2026.",
+   "outcome": "The factory is running on trial; commercial production will ramp up in stages after testing, with no date given.",
+   "resolvedOn": "2026-12-31",
+   "resolvedBy": "news",
+   "evidence": "exchange filing, 2026-12-30: today announced the commencement of trial production at its new factory in AURIC, Chhatrapati Sambhajinagar, Maharashtra."
   },
   {
    "id": "ather-energy-auric-1-m2",

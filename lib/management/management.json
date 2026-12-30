@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "companies": [
   {
    "company": "Krishna Defence & Allied Industries",
@@ -14361,22 +14361,16 @@
      "since": "Whole-time Director from April 2025",
      "family": false,
      "bio": "An electronics engineer with about a decade in the electronics industry; he is a certified PMP, a Chartered Engineer and a Lean Six Sigma Green Belt. He leads sales, customer growth and project delivery, and wrote a shareholder letter in the FY26 annual report for the first time. He was an allottee in the 2024 pre-IPO share issue."
-    },
-    {
-     "name": "Nikita Shah",
-     "role": "Chief Financial Officer",
-     "since": "October 2023 (joined 2021)",
-     "family": false,
-     "bio": "Holds a Master of Commerce in accounting and financial management from the Maharaja Sayajirao University of Baroda (2010). She joined Aimtron in 2021 as a senior accounts executive and was made CFO in October 2023, before the IPO. She handles the company's overall finances. The prospectus gives no earlier employers."
     }
    ],
-   "changes": "Mukesh Vasani moved from non-executive Chairman to Chairman & Managing Director from 1 August 2026 (approved at the 17 August 2026 AGM, which also approved a new ESOP). Sneh Shah became a whole-time director on 23 April 2025. Dr Ashwani Kumar Srivastava, a whole-time director at the 2024 IPO, no longer appears on the board in the FY26 annual report.",
+   "changes": "CFO Nikita Shah resigned for personal reasons, effective 31 December 2026; the filing names no successor. Mukesh Vasani moved from non-executive Chairman to Chairman & Managing Director from 1 August 2026 (approved at the 17 August 2026 AGM, which also approved a new ESOP). Sneh Shah became a whole-time director on 23 April 2025. Dr Ashwani Kumar Srivastava, a whole-time director at the 2024 IPO, no longer appears on the board in the FY26 annual report.",
    "sources": [
     "https://nsearchives.nseindia.com/annual_reports/SME_AR_29986_AIMTRON_2025_2026_A_15217082_24072026172456.pdf (FY26 annual report: board and KMP profiles, promoter holdings, related parties)",
     "https://nsearchives.nseindia.com/emerge/corporates/content/AimtronElectronicsLimited_PROSP.pdf (2024 prospectus: director bios, family relationships, CFO profile)",
-    "https://nsearchives.nseindia.com/corporate/AIMTRON_18082026154416_Intimation_Reg_30_Updates_18-08-2026.pdf (MD appointment, August 2026)"
+    "https://nsearchives.nseindia.com/corporate/AIMTRON_18082026154416_Intimation_Reg_30_Updates_18-08-2026.pdf (MD appointment, August 2026)",
+    "https://nsearchives.nseindia.in/corporate/AIMTRON_30122026162659_Intimation_of_Resignation_of_CFO.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-31"
   },
   {
    "company": "Syrma SGS Tech.",
@@ -26590,7 +26584,7 @@
     },
     {
      "name": "Ghanshyam Arjanbhai Patel",
-     "role": "Managing Director and Chief Financial Officer",
+     "role": "Non-Executive Director",
      "since": "Promoter and founder; re-appointed as MD to May 2029",
      "family": true,
      "relation": "Promoter",
@@ -26599,7 +26593,7 @@
     },
     {
      "name": "Nitin Jasvantbhai Patel",
-     "role": "Whole-time Director (Technical Director)",
+     "role": "Managing Director",
      "since": "Promoter and director since inception; re-appointed to May 2029",
      "family": true,
      "relation": "Promoter",
@@ -26616,13 +26610,14 @@
      "bio": "An arts graduate who started on the shop floor. He has 20–25 years in pharmaceutical excipients and helped launch the business's operations across India in 2002. He built and ran the first plant at Pirana, handles industrial relations and leads CSR work."
     }
    ],
-   "changes": "Independent director Chintan Bhatt resigned on 29 Jun 2026; Pooja Shah joined as an independent director on 6 Jul 2026.",
+   "changes": "Board moved him from Executive Director to Managing Director on 30 December 2026, subject to shareholder approval. Gave up the CFO post on 30 December 2026; move from MD to Non-Executive Director needs shareholder approval. Independent director Chintan Bhatt resigned on 29 Jun 2026; Pooja Shah joined as an independent director on 6 Jul 2026.",
    "sources": [
     "https://nsearchives.nseindia.com/annual_reports/SME_AR_29644_ACCENTMIC_2025_2026_A_5826821_08072026112035.pdf",
     "https://nsearchives.nseindia.com/corporate/ACCENT_30062026104951_Resignation_Chintan_bhatt.pdf",
-    "https://nsearchives.nseindia.com/corporate/xbrl/SHP_1692886_15072026121608_WEB.xml"
+    "https://nsearchives.nseindia.com/corporate/xbrl/SHP_1692886_15072026121608_WEB.xml",
+    "https://nsearchives.nseindia.in/corporate/ACCENT_30122026120132_Change_in_Management.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2026-12-31"
   },
   {
    "company": "Sequent Scientific",
@@ -33528,14 +33523,6 @@
      "bio": "A commerce graduate from the University of Bombay and a chartered accountant (ICAI member). He has over three decades in engineering, solar and oil businesses, including as a director of Waaree Instruments. He has been a director in the Waaree group since 2011 and is also a whole-time director of parent Waaree Energies. Here he guides finance, governance and group-level work."
     },
     {
-     "name": "Sunil Rathi",
-     "role": "Non-Executive Director (whole-time director until 12 Dec 2026)",
-     "since": "Board since March 2023; Whole-time Director since August 2025",
-     "family": false,
-     "stake": "nil (FY26 AGM notice)",
-     "bio": "An electronics engineer (BE) with an MBA in marketing from ITM, Mumbai. He has over three decades in sales and marketing, with past roles at Vikram Solar, Waaree Energies, Powernetics, Control Prints and Aplab. He brings sales and customer knowledge to the board. He is 55."
-    },
-    {
      "name": "Manmohan Sharma",
      "role": "Chief Financial Officer",
      "since": "April 2025",
@@ -33565,14 +33552,15 @@
      "bio": "An engineering-projects executive with more than 34 years in capital projects, who has handled projects worth over ₹45,000cr; previously Chief of Operations for Tata Projects’ large EPC portfolio (company filing, 12 Dec 2026)."
     }
    ],
-   "changes": "Madhavan V. Raghavan, ex-Tata Projects, became CEO on 14 Dec 2026, the company’s first CEO below the MD. Whole-time director Sunil Rathi stepped down as a whole-time director on 12 Dec 2026 to take a managerial role at another group company and stays on the board as a non-executive director. Kamlesh Harchandani, CEO of the new data-centre business, resigned effective 9 Jan 2026. No KMP changes since the annual report.",
+   "changes": "Sunil Rathi resigned from the board, last day 30 December 2026, citing pre-occupancy. Madhavan V. Raghavan, ex-Tata Projects, became CEO on 14 Dec 2026, the company’s first CEO below the MD. Whole-time director Sunil Rathi stepped down as a whole-time director on 12 Dec 2026 to take a managerial role at another group company and stays on the board as a non-executive director. Kamlesh Harchandani, CEO of the new data-centre business, resigned effective 9 Jan 2026. No KMP changes since the annual report.",
    "sources": [
     "https://nsearchives.nseindia.com/annual_reports/AR_30942_WAAREERTL_2025_2026_A_8829723_31082026212354.pdf",
     "https://nsearchives.nseindia.com/corporate/WAAREERTL_10012026210730_Resignation.pdf",
     "https://waaree.com/upload/media/waaree_energies_limited_prospectus_1755519127.pdf",
-    "https://nsearchives.nseindia.in/corporate/WAAREERTL_12122026122420_Intimation-s.pdf"
+    "https://nsearchives.nseindia.in/corporate/WAAREERTL_12122026122420_Intimation-s.pdf",
+    "https://nsearchives.nseindia.in/corporate/WAAREERTL_30122026154103_Outcome-s.pdf"
    ],
-   "updatedOn": "2026-12-16"
+   "updatedOn": "2026-12-31"
   },
   {
    "company": "Oriana Power",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "capacity": [
   {
    "company": "Krishna Defence & Allied Industries",
@@ -60,10 +60,10 @@
   {
    "company": "Unimech Aerospace",
    "sector": "Aerospace",
-   "today": "Precision machining and tooling plants with a free-trade warehouse, plus Hobel Bellows' 200,000 sq ft plant and 20,000 sq ft warehouse in the Visakhapatnam SEZ",
+   "today": "Precision machining and tooling plants with a free-trade warehouse, a 30,000 sq ft special process cell for anodising, plating and other surface treatment in Bengaluru (commissioned December 2026), plus Hobel Bellows' 200,000 sq ft plant and 20,000 sq ft warehouse in the Visakhapatnam SEZ",
    "utilisation": "About 58% in Q1 FY27 plus about 10% used for qualification work; Hobel 50–60%",
    "capexStatus": "The Saudi joint venture (about $10m) roughly doubles gross block by March 2027. In December 2026 work began on a ₹320cr, 250,000 sq ft semiconductor plant in Bengaluru that will more than double precision parts space. No completion date has been given.",
-   "source": "exchange filing, 2026-12-17; earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note"
+   "source": "exchange filing, 2026-12-30; earlier: exchange filing, 2026-12-17"
   },
   {
    "company": "Zen Technologies",
@@ -1384,11 +1384,11 @@
   {
    "company": "EPack Prefab Techno.",
    "sector": "Construction",
-   "today": "Steel buildings 1,58,422 t a year across five plants after Ghiloth started (28 Oct 2026; 1,47,122 t before); insulated sandwich panels about 21.1 lakh m² a year (13.1 lakh before), including 8 lakh m² continuous lines at Mambattu and Ghiloth",
-   "utilisation": "Steel buildings 75%-plus in Q1 FY27, with all four plants then near full (83% in Q4 FY26); Mambattu panel line 47–48% in Q2 FY27 (about 35% in Q1 by the Q2 call, 25% in FY26)",
+   "today": "Steel buildings 1,70,722 t a year across five plants after the last 12,300 t was added at Mambattu (30 Dec 2026; 1,58,422 t after Ghiloth started on 28 Oct 2026; 1,47,122 t before that); insulated sandwich panels about 21.1 lakh m² a year (13.1 lakh before Ghiloth), including 8 lakh m² continuous lines at Mambattu and Ghiloth",
+   "utilisation": "Steel buildings about 77.5% (Mambattu plant 74.9%) before the 30 December 2026 addition (filing; period not stated); 75%-plus in Q1 FY27, with all four plants then near full (83% in Q4 FY26); Mambattu panel line 47–48% in Q2 FY27 (about 35% in Q1 by the Q2 call, 25% in FY26)",
    "fullUse": "About ₹2,800–3,000cr of peak revenue once today’s plants, Ghiloth and the Gujarat plant are full (Q2 FY27 call; ₹2,700–2,900cr earlier; FY26: ₹1,525cr)",
-   "capexStatus": "About ₹150cr in FY27 for three plants: Ghiloth started October 2026 (₹100cr, IPO money); Mambattu fabrication line; 50,000 t first phase of the Gujarat plant to be commissioned in Q4 FY27. No new capex planned for FY28. ₹75cr earmarked for a data-centre products unit, still under discussion",
-   "source": "Q2 FY27 call (4 Nov 2026), Ghiloth filing (28 Oct 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call and sector note"
+   "capexStatus": "About ₹150cr in FY27 for three plants: Ghiloth started October 2026 (₹100cr, IPO money); Mambattu steel-building expansion completed 30 December 2026 (25,500 t a year in all; around ₹58cr for the whole expansion, IPO money); 50,000 t first phase of the Gujarat plant to be commissioned in Q4 FY27. No new capex planned for FY28. ₹75cr earmarked for a data-centre products unit, still under discussion",
+   "source": "exchange filing, 2026-12-30; earlier: Q2 FY27 call (4 Nov 2026), Ghiloth filing (28 Oct 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call and sector note"
   },
   {
    "company": "Interarch Building",
@@ -1750,8 +1750,8 @@
    "sector": "Consumer Durables",
    "today": "Assembles all its shoes in-house (about 31 million pairs a year, down from 36 million two years ago after 4–5 million of old DIP capacity was shut); new upper plants at Pantnagar and Paonta Sahib making about 2 lakh uppers a month; 300 own-brand stores",
    "utilisation": "No capacity shortage, management says; festive demand exceeds a quarter's output, so it builds stock ahead",
-   "capexStatus": "FY26 was the big year (about ₹155cr, including buying Pantnagar); FY27 lower (30–35 own stores, moulds, IT), with Pantnagar expanded in phases over three years",
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note"
+   "capexStatus": "FY26 was the big year (about ₹155cr, including buying Pantnagar); FY27 lower (30–35 own stores, moulds, IT), with Pantnagar expanded in phases over three years. CRISIL reported in December 2026 that a further, self-funded investment is planned to raise footwear assembly capacity from 30.7 million to 37 million pairs a year; it gave no date or cost.",
+   "source": "exchange filing, 2026-12-30; earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note"
   },
   {
    "company": "Wakefit Innovations",
@@ -3007,8 +3007,8 @@
    "today": "Glass-lined equipment plants in India and Thaletec (Germany), filtration and drying, Kinam heat exchangers, and Omeras tanks (Germany)",
    "utilisation": "India glass-lined about 75% and heat exchangers 70–75% (May 2026); Thaletec about 60% (Nov 2025)",
    "fullUse": "Thaletec about ₹450cr and Kinam about ₹300cr of peak sales without major capex (earlier guidance)",
-   "capexStatus": "About ₹35cr Omeras tank plant in India; more heat-exchanger capacity from next year; Thaletec needs no big capex for 2–3 years",
-   "source": "Q4 FY26 call (May 2026), Q2 FY26 call (Nov 2025) and sector note"
+   "capexStatus": "About ₹35cr Omeras tank plant in India; more heat-exchanger capacity from next year; Thaletec needs no big capex for 2–3 years; Kinam to build a heavy engineering unit at Adas, Gujarat, for up to ₹80–85cr (December 2026; earlier up to ₹45cr)",
+   "source": "exchange filing, 2026-12-30; earlier: Q4 FY26 call (May 2026), Q2 FY26 call (Nov 2025) and sector note"
   },
   {
    "company": "Standard Glass",
@@ -5091,10 +5091,10 @@
   {
    "company": "Ather Energy",
    "sector": "Vehicles",
-   "today": "Hosur factory: 35,000 scooters a month (4.2 lakh a year), going to 4.95 lakh a year by December 2026; AURIC (Aurangabad) factory phase 1 (5 lakh a year) starting in phases from December 2026",
+   "today": "Hosur factory: 35,000 scooters a month (4.2 lakh a year), going to 4.95 lakh a year by December 2026; AURIC (Aurangabad) factory phase 1 (planned 5 lakh a year) in trial production since 30 December 2026, with commercial output still to ramp up",
    "utilisation": "Hosur 98% at peak production in Q2 FY27 ('at its tether's end'); output averaged 33,000 a month in Q2 (about 94%, worked out) against 28,000 in Q1; management estimates about 20,000 a month of retail demand it cannot serve",
-   "capexStatus": "AURIC phase 1 (+5 lakh a year) in trial production from Q3 FY27, capex installed by Q4 FY27; ₹122cr approved 26 Oct 2026 to add 75,000 a year at Hosur (by December 2026) and 1.5 lakh at AURIC (by Q2 FY28), for about 11.4 lakh a year in all; phase 2 (+5 lakh) not yet started; funded partly by a ₹2,500cr raise",
-   "source": "Q2 FY27 call (Oct 2026), board filing and press release (26 Oct 2026), Q1 FY27 call (Aug 2026) and sector note"
+   "capexStatus": "AURIC phase 1 (+5 lakh a year) in trial production since 30 December 2026, commercial output to ramp up in stages (no date given), capex installed by Q4 FY27; ₹122cr approved 26 Oct 2026 to add 75,000 a year at Hosur (by December 2026) and 1.5 lakh at AURIC (installation by Q2 FY28, ramp-up to follow), for about 11.4 lakh a year in all; phase 2 (+5 lakh) not yet started; funded partly by a ₹2,500cr raise",
+   "source": "exchange filing, 2026-12-30; earlier: Q2 FY27 call (Oct 2026), board filing and press release (26 Oct 2026), Q1 FY27 call (Aug 2026) and sector note"
   },
   {
    "company": "Indo Farm",
@@ -5325,8 +5325,8 @@
    "sector": "Solar PV Cells EPC",
    "today": "Solar panels 3.5 GW (about 1.6 GW at the older plants plus 2 GW at Ratlam, started 14 May 2026); inverters and other power electronics 4 GW (including 2 GW at Ratlam, started August 2026); Mono-PERC solar cells 1 GW; lithium-ion batteries about 2.5 GWh (500 MWh at Greater Noida and 2 GWh at Ratlam, commissioned December 2026; a further 1 GWh at Ratlam is still to be commissioned); tubular batteries 0.5 GWh at Hathras, started December 2026. Hathras replaces the 1.3 GWh tubular battery plant at Bawal, destroyed by fire on 6 May 2026, after which the company bought tubular batteries outside",
    "utilisation": "Cell plant above 80%; panel plants other than Ratlam about 70–80% (Q1 FY27 call, 14 Aug 2026). Ratlam runs one shift for now; management expects about 40–50% use of the Ratlam capacity this year",
-   "capexStatus": "About ₹500cr of capex in FY27 (₹200cr debt, about ₹100cr of remaining IPO money, the rest own cash), taking gross block including work in progress from about ₹800cr to about ₹1,300cr: the Ratlam lithium-ion lines (2 GWh commissioned December 2026; no date given for the further 1 GWh), a 1.2 GW TOPCon cell line (₹350cr, Q1 FY28), a 1 GWh tubular battery plant at Hathras (₹20cr; first 0.5 GWh started December 2026, no date given for the rest), plus a solar park and BESS. Separately about ₹180–200cr in the 50%-owned Zayo component companies (Fujiyama's equity about ₹50cr). No new equity planned this year",
-   "source": "exchange filing, 2026-12-29; earlier: exchange filing, 2026-12-23"
+   "capexStatus": "About ₹500cr of capex in FY27 (₹200cr debt, about ₹100cr of remaining IPO money, the rest own cash), taking gross block including work in progress from about ₹800cr to about ₹1,300cr: the Ratlam lithium-ion lines (2 GWh commissioned December 2026; no date given for the further 1 GWh), a 1.2 GW TOPCon cell line (₹350cr, Q1 FY28), a 1 GWh tubular battery plant at Hathras (₹20cr; first 0.5 GWh started December 2026, no date given for the rest), plus a solar park and BESS (battery energy storage). Separately about ₹180–200cr in the 50%-owned Zayo component companies (Fujiyama's equity about ₹50cr). A 30 December 2026 filing set out plans for 25 MW of solar plants to power its own factories: 15 MW at Banda (about ₹57cr from own cash, Q4 FY27 to Q1 FY28) and 10 MW at Ratlam. No new equity planned this year",
+   "source": "exchange filing, 2026-12-30; earlier: exchange filing, 2026-12-29"
   },
   {
    "company": "Gaudium IVF",
@@ -5969,8 +5969,8 @@
    "today": "Eight hospitals with 2,211 capacity beds (559 ICU) at Sep 2026, about 1,500 of them open: Gurugram 300, Patna 392, Panchkula 284, Darbhanga 100 (mature); Ranchi 300, Udaipur 200 (emerging); Srinagar 200, Kanpur 435 (new; only about half of Kanpur open)",
    "utilisation": "73.0% of open beds in H1 FY27 (59.0% a year earlier); Q2 FY27 76.3%. H1 by cohort: mature 76.5%, emerging 68.6%, new 68.4%; Kanpur 78.4%, Srinagar 60.4%. Gurugram has little headroom",
    "fullUse": "FY26 revenue ₹1,606cr at 62% occupancy and ₹47,398 ARPOB; opening the 200–250 unopened beds at Kanpur and Ranchi takes open beds to about 1,800 at little cost",
-   "capexStatus": "Asset-light expansion in landlord-built buildings: Gurugram II (300 beds, due by end-FY27) and Ludhiana (500 beds, FY28), about ₹300cr of fit-out capex over three years (CRISIL) plus ₹1,055cr of future lease payments; ~3,011 beds by 2028. Varanasi 500-bed hospital on 60-year railway land awarded Dec 2026, first 250 beds in 2031, cost not given. Land bought next to Panchkula for a later expansion. H1 FY27 capex ₹90cr",
-   "source": "Q2 FY27 call and presentation (6 Nov 2026), RHP (Oct 2026), CRISIL (Oct 2026), Varanasi press release (12 Dec 2026)"
+   "capexStatus": "Asset-light expansion in landlord-built buildings: Gurugram II (300 beds, due by end-FY27) and Ludhiana (500 beds, FY28), about ₹300cr of fit-out capex over three years (CRISIL) plus ₹1,055cr of future lease payments; ~3,011 beds by 2028. Varanasi 500-bed hospital on 60-year railway land awarded and approved in December 2026, first 250 beds in 2031; company estimates about ₹475cr over 4–8 years, from its own earnings and borrowing. Land bought next to Panchkula for a later expansion. H1 FY27 capex ₹90cr",
+   "source": "exchange filing, 2026-12-30; earlier: Q2 FY27 call and presentation (6 Nov 2026), RHP (Oct 2026), CRISIL (Oct 2026), Varanasi press release (12 Dec 2026)"
   },
   {
    "company": "HD Fire Protect",

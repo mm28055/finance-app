@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "projects": [
   {
    "id": "azad-engineering-dedicated-plants-ramp",
@@ -14028,9 +14028,9 @@
    "what": "Factory 3.0 at AURIC, Chhatrapati Sambhajinagar: 5 lakh scooters a year (42,000 a month), mainly the new EL platform, with battery packs, transmissions, paint and electronics in-house",
    "expectedStart": "Q3 FY27",
    "adds": "total capacity from 4.2 lakh to 9.2 lakh units a year",
-   "status": "building",
-   "source": "Q2 FY27 call (Oct 2026): trial production 'in the next few weeks', on track for Q3 FY27; commercial output in phases from December 2026; capex installed by Q4 FY27; the 42,000-a-month base takes about two quarters to ramp",
-   "updatedOn": "2026-11-07",
+   "status": "started",
+   "source": "exchange filing, 2026-12-30",
+   "updatedOn": "2026-12-31",
    "capacityAdd": "+5 lakh scooters a year (42,000 a month): total from 4.2 lakh to 9.2 lakh (about +120%)"
   },
   {
@@ -17964,6 +17964,17 @@
    "status": "building",
    "source": "exchange filing, 2026-12-29",
    "updatedOn": "2026-12-30"
+  },
+  {
+   "id": "hle-glascoat-adas-heavy-engineering-unit",
+   "company": "HLE Glascoat",
+   "sector": "Industrials",
+   "name": "Adas heavy engineering unit (Kinam)",
+   "what": "New unit at Adas, Anand district, Gujarat, to make heavy engineering and allied products, to be built by subsidiary Kinam Engineering Industries.",
+   "cost": "up to ₹80–85cr",
+   "status": "planned",
+   "source": "exchange filing, 2026-12-30",
+   "updatedOn": "2026-12-31"
   }
  ]
 }

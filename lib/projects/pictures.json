@@ -5079,8 +5079,8 @@
   },
   {
    "company": "Ather Energy",
-   "fingerprint": "66a9c4791bd8778d",
-   "checkedOn": "2026-11-07",
+   "fingerprint": "acbf55015d40e97f",
+   "checkedOn": "2026-12-31",
    "lines": {
     "heading": "How full the factory is (Q2 FY27)",
     "items": [
@@ -5097,7 +5097,7 @@
    },
    "adds": [
     {
-     "heading": "What AURIC (Aurangabad) phase 1 adds (trial output Q3 FY27, commercial output in phases from December 2026; capex installed by Q4 FY27, then about two quarters to ramp)",
+     "heading": "What AURIC (Aurangabad) phase 1 adds (trial output Q3 FY27, under way since 30 December 2026; commercial output to ramp up in stages, no date given; capex installed by Q4 FY27. Earlier guidance: commercial output in phases from December 2026, then about two quarters to ramp)",
      "projectId": "ather-energy-auric-1",
      "bars": [
       {
@@ -5115,7 +5115,7 @@
      ]
     },
     {
-     "heading": "What the ₹122cr boost adds (board approved 26 Oct 2026: Hosur by December 2026, AURIC by Q2 FY28)",
+     "heading": "What the ₹122cr boost adds (board approved 26 Oct 2026: Hosur by December 2026; AURIC installation by Q2 FY28, ramp-up to follow)",
      "projectId": "ather-energy-capacity-boost",
      "bars": [
       {
@@ -5168,7 +5168,7 @@
       "name": "AURIC phase 1",
       "sub": "5 lakh scooters a year",
       "right": "cost not given",
-      "status": "building",
+      "status": "started",
       "projectId": "ather-energy-auric-1"
      },
      {
@@ -5211,7 +5211,7 @@
       "ather-energy-auric-1-m1",
       "ather-energy-capacity-boost-m1"
      ],
-     "text": "AURIC trial production 'in the next few weeks' (October); commercial output in phases from December 2026",
+     "text": "AURIC trial production began 30 December 2026; commercial output still to ramp up in stages (no date given). In October, trial production was due 'in the next few weeks' and commercial output in phases from December 2026",
      "sub": "Paint shop under trial in August. The August call had said reliable daily output from 1 January"
     },
     {
@@ -5247,7 +5247,7 @@
      "text": "AURIC phase 2: the August call expected a firmer timeline within one or two quarters"
     }
    ],
-   "source": "Q2 FY27 call (Oct 2026), board filing and press release (26 Oct 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note"
+   "source": "Exchange filing, 30 December 2026; earlier: Q2 FY27 call (Oct 2026), board filing and press release (26 Oct 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note"
   },
   {
    "company": "Atlanta Electricals",
@@ -7225,8 +7225,8 @@
   },
   {
    "company": "Campus Activewear",
-   "fingerprint": "a9708b7922866e3d",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "91a6c9eb7518186f",
+   "checkedOn": "2026-12-31",
    "adds": [
     {
      "heading": "What the new upper plants add (output to double by end FY27)",
@@ -7245,6 +7245,23 @@
      "notes": [
       "Further out: Pantnagar can reach 6 lakh pairs a month after two phases, and the second Haridwar unit is already at its 2 lakh pairs; 8–9 lakh pairs a month targeted in all, built in phases over about three years (May call)",
       "About ₹155cr of capex in FY26, including about ₹65cr for the Pantnagar plant, held on a 71-year lease from the state government"
+     ]
+    },
+    {
+     "heading": "What a further planned investment adds to footwear assembly (no date given)",
+     "bars": [
+      {
+       "name": "Footwear assembly",
+       "sub": "from 30.7 million to 37 million pairs a year, self-funded",
+       "base": 30.7,
+       "add": 6.3,
+       "baseLabel": "30.7 million pairs a year",
+       "addLabel": "+6.3 million planned",
+       "right": "to 37 million"
+      }
+     ],
+     "notes": [
+      "CRISIL reported the planned investment in December 2026; it gave no date or cost"
      ]
     }
    ],
@@ -7278,7 +7295,7 @@
     "No capacity shortage, management says; festive demand exceeds a quarter's output, so it builds stock ahead (Aug call)",
     "FY27 capex lower than FY26: 30–35 own (COCO) stores, moulds, plant upkeep and IT; 300 own-brand stores at FY26 end"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
+   "source": "Exchange filing, 30 December 2026; earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
    "recheck": {
     "changes": []
    }
@@ -12155,21 +12172,21 @@
   },
   {
    "company": "EPack Prefab Techno.",
-   "fingerprint": "68165f3606554e8c",
-   "checkedOn": "2026-12-09",
+   "fingerprint": "7240086305eaf8c1",
+   "checkedOn": "2026-12-31",
    "lines": {
-    "heading": "How full each line is (steel buildings Q1 FY27; panels Q2 FY27)",
+    "heading": "How full each line is (steel buildings before the 30 Dec 2026 addition; panels Q2 FY27)",
     "items": [
      {
       "name": "Steel buildings",
-      "size": "1,47,122 t a year across four plants",
-      "usedPct": 75,
-      "usedLabel": "75%-plus used",
-      "note": "All four plants running at almost full capacity; 83% in Q4 FY26 (May call; the Aug call recalled it as above 90%). Management calls 75–80% typical"
+      "size": "1,70,722 t a year across five plants (1,58,422 t after Ghiloth started on 28 Oct 2026; 1,47,122 t across four plants before that)",
+      "usedPct": 77.5,
+      "usedLabel": "about 77.5% used before the 30 Dec addition",
+      "note": "About 77.5% used (Mambattu plant 74.9%) before the 30 Dec 2026 addition (filing; period not stated). 75%-plus in Q1 FY27, with all four plants then running at almost full capacity; 83% in Q4 FY26 (May call; the Aug call recalled it as above 90%). Management calls 75–80% typical"
      },
      {
       "name": "Sandwich-panel line (Mambattu)",
-      "size": "continuous line of about 8 lakh m² a year (about 13.1 lakh m² of panel capacity in all)",
+      "size": "continuous line of about 8 lakh m² a year (about 21.1 lakh m² of panel capacity in all with Ghiloth; 13.1 lakh before)",
       "usedPct": 48,
       "usedLabel": "47–48% used in Q2",
       "marker": {
@@ -12182,30 +12199,30 @@
    },
    "adds": [
     {
-     "heading": "What the new steel-building lines add (Ghiloth started October 2026; Mambattu second line Q3 FY27; Gujarat commissioned in Q4 FY27)",
+     "heading": "What the new steel-building lines add (Ghiloth started October 2026; Mambattu second line, due Q3 FY27, completed 30 December 2026; Gujarat commissioned in Q4 FY27)",
      "projectId": "epack-prefab-techno-gujarat-peb",
      "bars": [
       {
        "name": "Mambattu second line and Ghiloth",
-       "sub": "to about 1,70,000 t a year",
+       "sub": "to 1,70,722 t a year on 30 Dec 2026 (earlier about 1,70,000 t)",
        "base": 147122,
        "add": 23600,
-       "baseLabel": "today 1,47,122 t",
+       "baseLabel": "before Ghiloth 1,47,122 t",
        "addLabel": "+23,600 t",
        "right": "about +16%"
       },
       {
        "name": "Gujarat plant",
        "sub": "to about 2,20,000 t a year",
-       "base": 170000,
+       "base": 170722,
        "add": 50000,
-       "baseLabel": "about 1,70,000 t after Q2 FY27",
+       "baseLabel": "today 1,70,722 t (earlier: about 1,70,000 t after Q2 FY27)",
        "addLabel": "+50,000 t",
        "right": "about +29%"
       }
      ],
      "notes": [
-      "The Gujarat (Vithalapur) plant alone adds about 34% on today's 1,47,122 t; it serves Gujarat and Maharashtra, and could bring ₹500–600cr of sales at peak (May call)",
+      "The Gujarat (Vithalapur) plant alone adds about 29% on today's 1,70,722 t (about 34% on the 1,47,122 t before Ghiloth); it serves Gujarat and Maharashtra, and could bring ₹500–600cr of sales at peak (May call)",
       "With all three new plants, peak revenue of ₹2,800–3,000cr (Q2 call; ₹2,700–2,900cr earlier) against ₹1,525cr in FY26",
       "Ghiloth's share is 11,300 t (filing, 28 Oct 2026), taking capacity to 1,58,422 t",
       "The Gujarat site is designed for 80,000 t-plus with four to five lines; the first phase has two lines and 50,000 t (Q2 call)"
@@ -12220,7 +12237,7 @@
        "sub": "to about 21.1 lakh m² a year",
        "base": 13.1,
        "add": 8,
-       "baseLabel": "today about 13.1 lakh m²",
+       "baseLabel": "before Ghiloth about 13.1 lakh m²",
        "addLabel": "+8 lakh m²",
        "right": "about +61%"
       }
@@ -12240,6 +12257,13 @@
       "status": "started",
       "projectId": "epack-prefab-techno-ghiloth",
       "total": 100
+     },
+     {
+      "name": "Mambattu steel-building expansion",
+      "sub": "25,500 t a year in all; completed 30 December 2026, with the last 12,300 t added then; IPO money",
+      "total": 58,
+      "right": "around ₹58cr for the whole expansion",
+      "status": "started"
      },
      {
       "name": "Gujarat steel-building plant",
@@ -12275,7 +12299,7 @@
     {
      "when": "Q3 FY27",
      "tone": "done",
-     "text": "Ghiloth in commercial production (28 Oct 2026): steel buildings to 1,58,422 t and panels to about 21.1 lakh m²; Mambattu second fabrication line due this quarter",
+     "text": "Ghiloth in commercial production (28 Oct 2026): steel buildings to 1,58,422 t and panels to about 21.1 lakh m²; Mambattu second fabrication line, due this quarter, completed with the expansion on 30 Dec 2026: steel buildings to 1,70,722 t",
      "milestones": [
       "epack-prefab-techno-ghiloth-m1",
       "epack-prefab-techno-gujarat-peb-m1"
@@ -12297,7 +12321,7 @@
      "sub": "FY27 target ₹1,900cr-plus; 25%-plus growth a year for the next couple of years (Q2 call)"
     }
    ],
-   "source": "Q2 FY27 call (4 Nov 2026), Ghiloth filing (28 Oct 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
+   "source": "Exchange filing, 30 December 2026; earlier: Q2 FY27 call (4 Nov 2026), Ghiloth filing (28 Oct 2026), Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note",
    "recheck": {
     "changes": [
      "Removed the Q4 FY26 utilisation correction (83% → above 90%): the official May transcript gives 83% (58/77/67/83% by quarter, 'about 83%-84%'); the Aug call's 'above 90%' was an offhand recollection, so the stored 83% stands and the line note and Q4 FY26 stop show 83% with the Aug wording as an aside",
@@ -17415,8 +17439,8 @@
   },
   {
    "company": "HLE Glascoat",
-   "fingerprint": "1f409dccd2a8eec4",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "fed293e270a4b8f6",
+   "checkedOn": "2026-12-31",
    "lines": {
     "heading": "How full each business is (Q4 FY26; Thaletec as of Nov 2025)",
     "items": [
@@ -17451,6 +17475,13 @@
       "right": "about ₹35cr",
       "status": "planned",
       "projectId": "hle-glascoat-omeras-india"
+     },
+     {
+      "name": "Adas heavy engineering unit (Kinam)",
+      "sub": "New unit at Adas, Anand district, Gujarat, to make heavy engineering and allied products, to be built by subsidiary Kinam Engineering Industries (December 2026; earlier up to ₹45cr)",
+      "right": "up to ₹80–85cr",
+      "status": "planned",
+      "projectId": "hle-glascoat-adas-heavy-engineering-unit"
      }
     ]
    },
@@ -17473,7 +17504,7 @@
     "Other plants: filtration and drying, and Omeras tanks in Germany",
     "The peak-sales figures for Thaletec and Kinam are earlier guidance"
    ],
-   "source": "Q4 FY26 call (May 2026), Q2 FY26 call (Nov 2025) and sector note; no Q1 FY27 call held"
+   "source": "Exchange filing, 30 December 2026; earlier: Q4 FY26 call (May 2026), Q2 FY26 call (Nov 2025) and sector note; no Q1 FY27 call held"
   },
   {
    "company": "ICE Make Refrig.",
@@ -40401,8 +40432,8 @@
   },
   {
    "company": "Unimech Aerospace",
-   "fingerprint": "88d6e6a2d8a4c3ca",
-   "checkedOn": "2026-12-27",
+   "fingerprint": "ed7fb4334fa6f643",
+   "checkedOn": "2026-12-31",
    "lines": {
     "heading": "How full the plants are (Q1 FY27)",
     "items": [
@@ -40475,6 +40506,11 @@
      "text": "Work began on the Bengaluru semiconductor plant"
     },
     {
+     "when": "Dec 2026",
+     "tone": "done",
+     "text": "30,000 sq ft special process cell commissioned in Bengaluru for anodising, plating and other surface treatment"
+    },
+    {
      "when": "Q4 FY27",
      "tone": "next",
      "milestones": [
@@ -40493,7 +40529,7 @@
     "Before the semiconductor plant began in December 2026, no big core capex had been planned for FY27, though the Q1 FY27 call said some capacity spending was being brought forward as qualification programmes turn into serial orders",
     "New since the stored facts: AS9100 aerospace certification started for the Vizag (Hobel) plant, target Q4 FY27 (Q1 FY27 call)"
    ],
-   "source": "Exchange filing, 17 December 2026; earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), Saudi joint-venture investment filings 1 Oct 2026 (NSE) and sector note",
+   "source": "Exchange filing, 30 December 2026; earlier: Exchange filing, 17 December 2026, Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), Saudi joint-venture investment filings 1 Oct 2026 (NSE) and sector note",
    "recheck": {
     "changes": []
    }
@@ -44091,8 +44127,8 @@
   },
   {
    "company": "Fujiyama Power Systems",
-   "fingerprint": "701493f040b847fe",
-   "checkedOn": "2026-12-27",
+   "fingerprint": "347990a28305418c",
+   "checkedOn": "2026-12-31",
    "lines": {
     "heading": "How full each line is (Q1 FY27)",
     "items": [
@@ -44122,21 +44158,22 @@
    },
    "adds": [
     {
-     "heading": "What the Ratlam lithium-ion lines add (promised for Q2 FY27, not yet confirmed)",
+     "heading": "What the Ratlam lithium-ion lines still add (first 2 GWh commissioned December 2026; no date for the further 1 GWh)",
      "projectId": "fujiyama-power-systems-ratlam-battery",
      "bars": [
       {
        "name": "Lithium-ion batteries",
-       "sub": "to about 3.5 GWh: 2 GWh first, then 1 GWh more approved in August 2026",
-       "base": 0.5,
-       "add": 3,
-       "baseLabel": "today 0.5 GWh (Greater Noida)",
-       "addLabel": "+3 GWh",
-       "right": "about +600%"
+       "sub": "to about 3.5 GWh: first 2 GWh commissioned December 2026 (had been due in Q2 FY27); 1 GWh more, approved in August 2026, still to be commissioned",
+       "base": 2.5,
+       "add": 1,
+       "baseLabel": "today about 2.5 GWh (Greater Noida and Ratlam)",
+       "addLabel": "+1 GWh",
+       "right": "to about 3.5 GWh"
       }
      ],
      "notes": [
-      "Ratlam will then make panels, power electronics and batteries on one site. Large-scale BESS plans to come 'in the coming quarters'"
+      "Ratlam now makes panels, power electronics and batteries on one site. Large-scale BESS plans to come 'in the coming quarters'",
+      "In all, the Ratlam lines are +3 GWh on Greater Noida's 0.5 GWh, about +600%; 2 GWh of this was commissioned in December 2026"
      ]
     },
     {
@@ -44170,9 +44207,9 @@
      },
      {
       "name": "Ratlam lithium-ion lines",
-      "sub": "the extra 1 GWh about ₹5cr; first 2 GWh not given separately",
+      "sub": "first 2 GWh commissioned December 2026 (had been due in Q2 FY27), no date given for the further 1 GWh; the extra 1 GWh about ₹5cr; first 2 GWh not given separately",
       "right": "cost not stated",
-      "status": "building",
+      "status": "started",
       "projectId": "fujiyama-power-systems-ratlam-battery"
      },
      {
@@ -44209,7 +44246,7 @@
     {
      "when": "Q2 FY27",
      "tone": "done",
-     "text": "Ratlam 2 GW power-electronics plant started (August); lithium-ion lines were due this quarter",
+     "text": "Ratlam 2 GW power-electronics plant started (August); lithium-ion lines were due this quarter (the first 2 GWh came in December 2026)",
      "milestones": [
       "utlsolar-q2fy27-2"
      ]
@@ -44221,7 +44258,7 @@
       "fujiyama-power-systems-ratlam-battery-m1",
       "fujiyama-power-systems-hathras-m1"
      ],
-     "sub": "Hathras started its first 0.5 GWh of tubular batteries (December 2026)"
+     "sub": "Hathras started its first 0.5 GWh of tubular batteries (December 2026); Ratlam commissioned its first 2 GWh of lithium-ion batteries (December 2026)"
     },
     {
      "when": "Q4 FY27",
@@ -44249,9 +44286,10 @@
    ],
    "notes": [
     "FY27 capex about ₹500cr: ₹200cr debt, about ₹100cr of remaining IPO money, the rest own cash; no equity this year. Gross block including work in progress about ₹800cr at the start of FY27, about ₹1,300cr by its end, also covering a solar park and BESS",
-    "Bawal fire (6 May 2026): ₹143.6cr written off as an exceptional item; tubular batteries were bought outside after the fire, costing under half a point of gross margin"
+    "Bawal fire (6 May 2026): ₹143.6cr written off as an exceptional item; tubular batteries were bought outside after the fire, costing under half a point of gross margin",
+    "A 30 December 2026 filing set out plans for 25 MW of solar plants to power the company's own factories: 15 MW at Banda (about ₹57cr from own cash, Q4 FY27 to Q1 FY28) and 10 MW at Ratlam"
    ],
-   "source": "Exchange filing, 23 December 2026; earlier: Q1 FY27 call (Aug 2026), board filings of 26 May and 25 Aug 2026, IPO prospectus (Nov 2025)"
+   "source": "Exchange filings, 29 and 30 December 2026; earlier: Exchange filing, 23 December 2026, Q1 FY27 call (Aug 2026), board filings of 26 May and 25 Aug 2026, IPO prospectus (Nov 2025)"
   },
   {
    "company": "Gaudium IVF",
@@ -50402,7 +50440,7 @@
     }
    ],
    "money": {
-    "heading": "About ₹300cr of fit-out capex for the two leased hospitals over three years (CRISIL), funded by cash and loans; Varanasi cost not given",
+    "heading": "About ₹300cr of fit-out capex for the two leased hospitals over three years (CRISIL), funded by cash and loans; Varanasi about ₹475cr over 4–8 years (company estimate)",
     "items": [
      {
       "name": "Gurugram II and Ludhiana fit-out",
@@ -50414,10 +50452,11 @@
      },
      {
       "name": "Varanasi hospital",
-      "sub": "500 beds on 60-year leased railway land",
-      "right": "cost not disclosed",
+      "sub": "500 beds on 60-year leased railway land; to be funded from the company's own earnings and borrowing",
+      "right": "about ₹475cr over 4–8 years (company estimate)",
       "status": "planned",
-      "projectId": "paras-healthcare-varanasi"
+      "projectId": "paras-healthcare-varanasi",
+      "total": 475
      }
     ]
    },
@@ -50435,7 +50474,7 @@
     {
      "when": "Dec 2026",
      "tone": "done",
-     "text": "Varanasi Letter of Acceptance from the Rail Land Development Authority (11 Dec)"
+     "text": "Varanasi Letter of Acceptance from the Rail Land Development Authority (11 Dec); the hospital was also approved in December 2026"
     },
     {
      "when": "Q4 FY27",
@@ -50465,9 +50504,9 @@
     "Land bought next to the Panchkula hospital for a later expansion (board approval July 2024); no size or date given",
     "H1 FY27 capex ₹90cr across existing units and Gurugram II payments"
    ],
-   "source": "Q2 FY27 call and presentation (6 Nov 2026), RHP (Oct 2026), CRISIL (19 Oct 2026), press release (12 Dec 2026)",
-   "fingerprint": "d40248fc348235c4",
-   "checkedOn": "2026-12-23"
+   "source": "Exchange filing, 30 December 2026; earlier: Q2 FY27 call and presentation (6 Nov 2026), RHP (Oct 2026), CRISIL (19 Oct 2026), press release (12 Dec 2026)",
+   "fingerprint": "935b82b6e65c2838",
+   "checkedOn": "2026-12-31"
   },
   {
    "company": "HD Fire Protect",
