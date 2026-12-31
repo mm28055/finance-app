@@ -8662,8 +8662,8 @@
   },
   {
    "company": "Chemplast Sanmar",
-   "fingerprint": "8c2f8aa04f02a8ba",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "5b9c0cce1c843c22",
+   "checkedOn": "2027-01-01",
    "lines": {
     "heading": "How full the lines run (paste PVC through FY26; custom chemicals in Q1 FY27)",
     "items": [
@@ -8686,7 +8686,7 @@
    },
    "adds": [
     {
-     "heading": "What the new R-32 plant adds (online by end-FY27; full ramp-up Q4 FY27 to Q1 FY28)",
+     "heading": "What the new R-32 plant adds (Mettur commercial production announced 31 December 2026; earlier guidance: online by end-FY27, full ramp-up Q4 FY27 to Q1 FY28)",
      "projectId": "chemplast-sanmar-r32",
      "bars": [
       {
@@ -8694,14 +8694,14 @@
        "sub": "to 14,000 t a year",
        "base": 2000,
        "add": 12000,
-       "baseLabel": "today 2,000 t (Mettur swing plant)",
+       "baseLabel": "before the new plant: 2,000 t (Mettur swing plant)",
        "addLabel": "+12,000 t",
        "right": "7x"
       }
      ],
      "notes": [
       "Built before India allots HFC quotas; management expects a quota and says it should be clear during 2027 (the baseline survey runs to end-2026). Hydrofluoric acid is bought in",
-      "To be sold in India and abroad; partnerships to be tied up by the time the plant is online"
+      "To be sold in India and abroad; earlier guidance was to tie up partnerships by the time the plant was online"
      ]
     },
     {
@@ -8762,12 +8762,18 @@
      "sub": "On track for October 2026 (Q1 FY27 call)"
     },
     {
+     "when": "Q3 FY27",
+     "tone": "done",
+     "text": "R-32 commercial production at Mettur announced on 31 December 2026",
+     "sub": "The filing does not say how much capacity started"
+    },
+    {
      "when": "Q4 FY27",
      "tone": "next",
      "milestones": [
       "chemplast-sanmar-r32-m1"
      ],
-     "sub": "Commissioning of the new plant under way, in phases; full ramp-up Q4 FY27 to Q1 FY28. The Q4 FY26 call had said 14,000 t by end of calendar 2026"
+     "sub": "The Q1 FY27 call (7 Aug 2026) had said commissioning of the new plant was under way, in phases; full ramp-up Q4 FY27 to Q1 FY28. The Q4 FY26 call had said 14,000 t by end of calendar 2026"
     },
     {
      "when": "2027",
@@ -8779,7 +8785,7 @@
     "Today: suspension PVC 3.31 lakh t (Cuddalore); caustic soda 1.19 lakh t, running at 1–1.2 lakh t as older cells lose efficiency; chloromethanes and hydrogen peroxide",
     "Over ₹1,000cr already invested in custom chemicals (sector note)"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), Karaikal restart filing 26 Sep 2026 (NSE) and sector note",
+   "source": "Exchange filing, 31 December 2026; earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), Karaikal restart filing 26 Sep 2026 (NSE) and sector note",
    "recheck": {
     "changes": [
      "All figures confirmed in the official transcripts; the kept VCM correction now quotes the official text exactly"
@@ -14214,8 +14220,8 @@
   },
   {
    "company": "GK Energy",
-   "fingerprint": "79e68adb34e68381",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "ef958b06b3fc0980",
+   "checkedOn": "2027-01-01",
    "lines": {
     "heading": "How busy the installation crews were (Q1 FY27)",
     "items": [
@@ -14252,6 +14258,11 @@
      "sub": "Letter of award, exchange filing"
     },
     {
+     "when": "Dec 2026",
+     "tone": "done",
+     "text": "A second battery project it would own, for Jodhpur's distributor, reached letter-of-intent stage; its cost is not disclosed"
+    },
+    {
      "when": "FY27",
      "tone": "next",
      "text": "Aims to double installations from the 60,000-plus of FY26"
@@ -14260,7 +14271,7 @@
    "notes": [
     "Asset-light: no factory and no plant capex; uses partner makers' idle capacity under long-term agreements"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), letter of award 21 Sep 2026 (NSE) and sector note"
+   "source": "Exchange filing, 31 December 2026; earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), letter of award 21 Sep 2026 (NSE) and sector note"
   },
   {
    "company": "Gland Pharma",
@@ -14809,8 +14820,8 @@
   },
   {
    "company": "Godavari Power",
-   "fingerprint": "e095dffaed363486",
-   "checkedOn": "2026-12-27",
+   "fingerprint": "3917cff033bc9d1c",
+   "checkedOn": "2027-01-01",
    "lines": {
     "heading": "How full each line is (Q1 FY27)",
     "items": [
@@ -14905,10 +14916,10 @@
       "projectId": "godavari-power-beneficiation"
      },
      {
-      "name": "1 Mt integrated steel plant",
-      "sub": "structural steel and wire rods, board-approved; shelved after delays in water allocation and the final environmental clearance",
-      "right": "on hold",
-      "status": "on hold",
+      "name": "2.2 Mt integrated steel plant, Sarora, Raipur",
+      "sub": "structural steel and wire rods, board-approved as a 1 Mt plant; earlier shelved after delays in water allocation and the final environmental clearance. Environmental clearance came on 31 December 2026, for 2.2 Mt a year; financing is not yet closed",
+      "right": "no cost or start date given",
+      "status": "planned",
       "projectId": "godavari-power-steel-plant"
      }
     ]
@@ -14957,15 +14968,15 @@
     {
      "when": "No date",
      "tone": "maybe",
-     "text": "1 Mt steel plant on hold",
-     "sub": "In May construction was to begin in October 2026"
+     "text": "2.2 Mt steel plant planned; no start date",
+     "sub": "Environmental clearance came on 31 December 2026; it was earlier on hold as a 1 Mt plant. In May construction was to begin in October 2026"
     }
    ],
    "notes": [
     "Today: pellets 4.7 Mt a year (three plants); Ari Dongri mine permit 6 Mt and Boria Tibbu 0.7 Mt; Ari Dongri ore crushing and upgrading plant raised from 0.72 to 6 Mt (operating consent 21 December 2026, starting trial runs); sponge iron cleared to 0.65 Mt and HB wire to 0.115 Mt; 190 MW captive solar and 49 MW waste-heat power",
     "Capex left of about ₹2,000cr: about ₹1,000cr on the cold-rolling mill and ₹700–800cr on the battery factory, plus solar; the 6 Mt ore upgrading plant is built (operating consent 21 December 2026) and starting trial runs"
    ],
-   "source": "Exchange filing, 22 December 2026; earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), environmental clearance filing 6 Oct 2026 (NSE) consent-to-operate filing 22 Dec 2026 (NSE) and sector note"
+   "source": "Exchange filing, 31 December 2026; earlier: Exchange filing, 22 December 2026, Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), environmental clearance filing 6 Oct 2026 (NSE) consent-to-operate filing 22 Dec 2026 (NSE) and sector note"
   },
   {
    "company": "Godrej Agrovet",
@@ -30278,8 +30289,8 @@
   },
   {
    "company": "Raymond",
-   "fingerprint": "7483f85fe0fff26d",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "8e2bae3d905d1e6f",
+   "checkedOn": "2027-01-01",
    "money": {
     "heading": "₹1,000cr five-year plan: ₹510cr aerospace, ₹430cr auto",
     "items": [
@@ -30331,7 +30342,7 @@
     "Existing aerospace plant has room for about 25% a year growth until the new plant opens (Q4 FY26 call)",
     "About ₹100cr a year of capex in each of the two businesses (Q4 FY26 call)"
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), brownfield plant release 12 Oct 2026 (NSE) and sector note",
+   "source": "Exchange filing, 31 December 2026; earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), brownfield plant release 12 Oct 2026 (NSE) and sector note",
    "recheck": {
     "changes": [
      "Auto share of the ₹1,000cr plan corrected ₹413cr → ₹430cr: the official Aug 2026 transcript says ₹430cr (correction added, heading fixed)",

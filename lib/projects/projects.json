@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "projects": [
   {
    "id": "azad-engineering-dedicated-plants-ramp",
@@ -3148,9 +3148,9 @@
    "name": "R-32 refrigerant to 14,000 tonnes",
    "what": "R-32 capacity from the 2,000-tonne Mettur swing plant (commercial since May 2026) to 14,000 tonnes, before India allots HFC quotas; HF bought in",
    "expectedStart": "Q4 FY27",
-   "status": "building",
-   "source": "Q1 FY27 call (7 Aug 2026): new plant commissioning under way; online by end of this fiscal year",
-   "updatedOn": "2026-09-29",
+   "status": "started",
+   "source": "exchange filing, 2026-12-31",
+   "updatedOn": "2027-01-01",
    "capacityAdd": "R-32 from 2,000 t to 14,000 t (7x)"
   },
   {
@@ -10069,10 +10069,16 @@
    "sector": "Iron and Steel",
    "name": "1 million tonne integrated steel plant",
    "what": "Board-approved plant for structural steel and wire rods, shelved after delays in water allocation and the final environmental clearance",
-   "status": "on hold",
-   "source": "Q1 FY27 call (Aug 2026); in May construction was to begin in October 2026",
-   "updatedOn": "2026-09-29",
-   "capacityAdd": "1 Mt a year of steel (on hold)"
+   "status": "planned",
+   "source": "exchange filing, 2026-12-31",
+   "updatedOn": "2027-01-01",
+   "capacityAdd": "1 Mt a year of steel (on hold)",
+   "revisions": [
+    {
+     "on": "2026-12-31",
+     "text": "Environmental clearance on 31 December 2026 is for 2.2 Mt a year at Sarora, Raipur, against the 1 Mt plant recorded earlier as on hold."
+    }
+   ]
   },
   {
    "id": "20-microns-malaysia",

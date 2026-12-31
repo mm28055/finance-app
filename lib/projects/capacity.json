@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "capacity": [
   {
    "company": "Krishna Defence & Allied Industries",
@@ -45,8 +45,8 @@
    "sector": "Aerospace",
    "today": "Aerospace (JK Maini Global Aerospace) and precision and auto component plants; no capacity figure given",
    "utilisation": "Existing aerospace plant has room for about 25% a year growth until the new plant opens (Q4 FY26 call)",
-   "capexStatus": "₹1,000cr five-year plan (₹510cr aerospace, ₹430cr auto), including the Gudipalli greenfield aerospace plant for late 2027",
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note"
+   "capexStatus": "₹1,000cr five-year plan (₹510cr aerospace, ₹430cr auto), including the Gudipalli greenfield aerospace plant for late 2027. An extra brownfield (existing-site) facility in Andhra Pradesh was announced in October 2026 to handle added demand in FY27.",
+   "source": "exchange filing, 2026-12-31; earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026) and sector note"
   },
   {
    "company": "Azad Engineering",
@@ -943,8 +943,8 @@
    "sector": "Chemicals",
    "today": "Suspension PVC 3.31 lakh t (Cuddalore); paste PVC 1.07 lakh t; caustic soda 1.19 lakh t plus chloromethanes and hydrogen peroxide; custom-chemicals plants about 5,400 t; R-32 2,000 t at Mettur",
    "utilisation": "Paste PVC 100% in FY26; custom-chemicals blocks 60–70% used before MPP3 Phase 3 (Q1 FY27); caustic soda runs at 1–1.2 lakh t; the Karaikal plant was shut by a 17 July fire and restarted in late September",
-   "capexStatus": "R-32 to 14,000 t by March 2027, 7,000 t paste-PVC debottleneck (Oct 2026) and custom-chemicals MPP3 Phase 3 (done); over ₹1,000cr already in custom chemicals",
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call and sector note"
+   "capexStatus": "R-32 to 14,000 t by March 2027 (Mettur commercial production announced on 31 December 2026; the filing does not say how much capacity started), 7,000 t paste-PVC debottleneck (Oct 2026) and custom-chemicals MPP3 Phase 3 (done); over ₹1,000cr already in custom chemicals",
+   "source": "exchange filing, 2026-12-31; earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call and sector note"
   },
   {
    "company": "Vishnu Chemicals",
@@ -1404,8 +1404,8 @@
    "sector": "Pumps Comp & Eng",
    "today": "Asset-light: no factory; installs solar pumps with its own crews (1,500-plus people, 40-plus vehicles), capacity about 15,000 systems a month; 164,500 systems (726 MW) installed so far",
    "utilisation": "24,118 systems installed in Q1 FY27, about 8,000 a month, roughly half of capacity in the slow season",
-   "capexStatus": "No plant capex: uses partner makers' idle capacity; the new 150 MW / 300 MWh battery project for the Maharashtra distributor is its first owned asset",
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call and sector note"
+   "capexStatus": "No plant capex: uses partner makers' idle capacity; the new 150 MW / 300 MWh battery project for the Maharashtra distributor is its first owned asset. A second battery project it would own, for Jodhpur's distributor, reached letter-of-intent stage in December 2026; its cost is not disclosed",
+   "source": "exchange filing, 2026-12-31; earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call and sector note"
   },
   {
    "company": "Pennar Industries",
@@ -3343,8 +3343,8 @@
    "sector": "Iron and Steel",
    "today": "Iron-ore pellets 4.7 Mt a year (three plants); Ari Dongri mine permit 6 Mt and Boria Tibbu 0.7 Mt; Ari Dongri ore crushing and upgrading plant raised from 0.72 to 6 Mt (operating consent 21 December 2026, starting trial runs); sponge iron cleared to 0.65 Mt and HB wire to 0.115 Mt; 190 MW captive solar and 49 MW waste-heat power",
    "utilisation": "Pellets 77% in Q1 FY27 (80–85% hoped for FY27, but one 2 Mt plant shut in July as costly market ore and gas were unviable at low pellet prices); Boria Tibbu mine 0.2–0.3 Mt against its 0.7 Mt permit",
-   "capexStatus": "About ₹2,000cr left over FY27–FY28: about ₹1,000cr on the cold-rolling mill and ₹700–800cr on the battery factory, plus solar; the 6 Mt ore upgrading plant is built (operating consent 21 December 2026) and starting trial runs; the 1 Mt steel plant is on hold",
-   "source": "exchange filing, 2026-12-22; earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call and sector note"
+   "capexStatus": "About ₹2,000cr left over FY27–FY28: about ₹1,000cr on the cold-rolling mill and ₹700–800cr on the battery factory, plus solar; the 6 Mt ore upgrading plant is built (operating consent 21 December 2026) and starting trial runs. A 2.2 Mt integrated steel plant in Raipur got environmental clearance on 31 December 2026; its financing is not yet closed, and no cost or start date is given",
+   "source": "exchange filing, 2026-12-31; earlier: exchange filing, 2026-12-22"
   },
   {
    "company": "Pondy Oxides & Chem.",

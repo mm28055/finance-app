@@ -1,7 +1,7 @@
 {
  "Nelcast": {
   "fingerprint": "cb2a6537e08d146f",
-  "nights": 3,
-  "why": "wrong: \"Q1 FY27 call (Jul 2026)\" in the picture's source line conflicts with the updated source fact, which dates that call to Aug 2026."
+  "nights": 4,
+  "why": "\"source\" is not a place that can be edited"
  }
 }
