@@ -12264,5 +12264,13 @@
     "why": "Special call 24 Dec 2026 (held after the note was written). Add any new guidance, targets or plans to this company's section.",
     "addedOn": "2026-12-30",
     "handled": "2026-12-31: Read by the night job; the card was changed only if something on it was out of date"
+  },
+  {
+    "company": "Avalon Tech",
+    "sector": "EMS & Electronics",
+    "exDate": null,
+    "subject": "Shareholding Sep 2026",
+    "why": "Promoter holding fell 6 pts (44.4% in Jun 2026 → 38.4% in Sep 2026) — find out why (sale, dilution, pledge) and update the sector note",
+    "addedOn": "2026-12-31"
   }
 ]
