@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "projects": [
   {
    "id": "azad-engineering-dedicated-plants-ramp",
@@ -1680,9 +1680,16 @@
    "what": "51% joint venture with Titagarh making rail wheels against an 80,000-wheel Indian Railways order; capacity about 2 lakh wheels; trial production started",
    "adds": "about ₹400–450cr from 40,000 wheels promised in FY27",
    "status": "started",
-   "source": "Q1 FY27 call (Jul 2026): trial production running; only samples shipped",
-   "updatedOn": "2026-09-29",
-   "capacityAdd": "About 2 lakh rail wheels a year (new product)"
+   "source": "exchange filing, 2027-01-01",
+   "updatedOn": "2027-01-02",
+   "capacityAdd": "About 2 lakh rail wheels a year (new product)",
+   "cost": "₹2,181cr across two phases",
+   "revisions": [
+    {
+     "on": "2027-01-01",
+     "text": "Commercial production began on 1 January 2027; capacity is stated as 2,28,000 wheels a year on completion of phase 1."
+    }
+   ]
   },
   {
    "id": "ramkrishna-forgings-castings",
@@ -9214,9 +9221,15 @@
    "expectedStart": "Q1 FY27",
    "adds": "about ₹1 lakh a wheel, so over ₹2,000cr of venture sales at full use",
    "status": "started",
-   "source": "Q1 FY27 call (Aug 2026): trial wheels being made; phase 2 due from April 2027",
-   "updatedOn": "2026-09-29",
-   "capacityAdd": "228,000 wheels a year (80,000 contracted by Railways); over ₹2,000cr of venture sales at full use"
+   "source": "exchange filing, 2027-01-01",
+   "updatedOn": "2027-01-02",
+   "capacityAdd": "228,000 wheels a year (80,000 contracted by Railways); over ₹2,000cr of venture sales at full use",
+   "revisions": [
+    {
+     "on": "2027-01-01",
+     "text": "Commercial production began 1 January 2027 (Q4 FY27); the recorded start was Q1 FY27."
+    }
+   ]
   },
   {
    "id": "titagarh-railsystems-aluminium-coaches",
@@ -14770,13 +14783,17 @@
    "what": "About 8,200 Nvidia B300 GPUs in Australia, bought as managed capacity from SharonAI for about US$1.25bn over five years (two-year extension option) and resold to one overseas customer, who has paid about ₹1,177cr in advance",
    "expectedStart": "Q3 FY27",
    "adds": "Revenue from Q3 FY27 at a targeted 15–20% net margin; will dominate reported revenue",
-   "status": "building",
-   "source": "Q1 FY27 call (Sep 2026): go-live in early November 2026 (had been October), billing from Q3 FY27; Q2 FY27 results (Nov 2026) still say revenue from Q3 FY27",
-   "updatedOn": "2026-11-07",
+   "status": "started",
+   "source": "exchange filing, 2027-01-01",
+   "updatedOn": "2027-01-02",
    "revisions": [
     {
      "on": "2026-11-07",
      "text": "Q1 FY27 call (Sep 2026): go-live moved to early November 2026 from October"
+    },
+    {
+     "on": "2027-01-01",
+     "text": "Services began on 1 January 2027 (Q4 FY27), later than the Q3 FY27 start and early November 2026 go-live recorded earlier."
     }
    ]
   },

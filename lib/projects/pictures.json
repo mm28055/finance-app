@@ -30057,8 +30057,8 @@
   },
   {
    "company": "Ramkrishna Forgings",
-   "fingerprint": "8746d92c62855394",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "c99b55f28cc134d6",
+   "checkedOn": "2027-01-02",
    "lines": {
     "heading": "How full each line is (Q1 FY27; cold forging Q4 FY26)",
     "items": [
@@ -30121,10 +30121,11 @@
      },
      {
       "name": "Rail-wheel plant (Titagarh JV)",
-      "sub": "51% JV; about 2 lakh wheels a year (new product)",
-      "right": "cost not given; first-stage investment almost done, ₹20–30cr more from the company this year",
+      "sub": "51% JV; 2.28 lakh wheels a year on completion of phase 1 (new product), earlier given as about 2 lakh; commercial production since January 2027",
+      "right": "₹2,181cr across two phases; earlier, first-stage investment was almost done, with ₹20–30cr more from the company this year",
       "status": "started",
-      "projectId": "ramkrishna-forgings-rail-wheels"
+      "projectId": "ramkrishna-forgings-rail-wheels",
+      "total": 2181
      }
     ]
    },
@@ -30141,18 +30142,18 @@
      "sub": "Focus now on 'sweating these assets'"
     },
     {
-     "when": "Aug–Oct 2026",
-     "tone": "next",
-     "text": "First 300 sample wheels to Indian Railways in August; bulk supply to start by September or October at the latest",
-     "sub": "Q4 FY26 call had said samples in June or July"
-    },
-    {
      "when": "Q3 FY27",
      "tone": "next",
      "text": "Mexico revenue to become significant",
      "milestones": [
       "ramkrishna-forgings-presses-m1"
      ]
+    },
+    {
+     "when": "1 Jan 2027",
+     "tone": "done",
+     "text": "Rail-wheel JV began commercial production; capacity stated as 2.28 lakh wheels a year on completion of phase 1",
+     "sub": "Earlier plan for Aug–Oct 2026: first 300 sample wheels to Indian Railways in August, bulk supply to start by September or October at the latest; Q4 FY26 call had said samples in June or July"
     },
     {
      "when": "Q4 FY27",
@@ -30173,10 +30174,10 @@
    ],
    "notes": [
     "Revenue only about 1.1 times fixed assets today",
-    "Rail wheels: the 80,000-wheel Indian Railways order, plus about 1.2–1.25 lakh wheels the JV partner must take, would roughly fill the 2 lakh capacity (Q1 FY27 call)",
+    "Rail wheels: the 80,000-wheel Indian Railways order, plus about 1.2–1.25 lakh wheels the JV partner must take, would roughly fill the 2 lakh capacity (Q1 FY27 call); capacity is now stated as 2.28 lakh on completion of phase 1",
     "Management expects 75–80% use across the company before the next capex is needed; a further press line takes four to five quarters to put in (Q1 FY27 call)"
    ],
-   "source": "Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026) and sector note"
+   "source": "Exchange filing, 1 January 2027; earlier: Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026) and sector note"
   },
   {
    "company": "Rane (Madras)",
@@ -31821,8 +31822,8 @@
   },
   {
    "company": "Sai Silks (Kalamandir)",
-   "fingerprint": "c15380d7f6d1e55f",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "2dc04fea160a84a2",
+   "checkedOn": "2027-01-02",
    "adds": [
     {
      "heading": "What the FY27 store-space target adds (net, during FY27)",
@@ -31838,7 +31839,7 @@
       }
      ],
      "notes": [
-      "By September about 35,000 sq ft net had been added (8.20 lakh less 7.85 lakh, worked out)",
+      "By December 2026, 69,291 sq ft of new space had been added in FY27; by September about 35,000 sq ft net had been added (8.20 lakh less 7.85 lakh, worked out)",
       "Management may add a little more than 1 lakh sq ft before the year ends; Karnataka leads the expansion, mainly Kalamandir and Varamahalakshmi stores"
      ]
     }
@@ -31861,9 +31862,14 @@
      "sub": "Business update 1 Oct 2026 (NSE). The total implies some space closed or downsized in the quarter (not stated)"
     },
     {
+     "when": "Q3 FY27",
+     "tone": "done",
+     "text": "Three stores opened, 13,321 sq ft (one Kalamandir and two Desi Sitara): total about 8.34 lakh sq ft at December 2026"
+    },
+    {
      "when": "H2 FY27",
      "tone": "next",
-     "text": "About 40,000 sq ft targeted in Q3 and Q4, perhaps 10,000–15,000 sq ft more in Q4; one KLM Fashion Mall store to be closed",
+     "text": "About 40,000 sq ft targeted in Q3 and Q4 (13,321 sq ft opened in Q3), perhaps 10,000–15,000 sq ft more in Q4; one KLM Fashion Mall store to be closed",
      "sub": "Valli Silks openings paused for one to three quarters (small 3,000–4,000 sq ft stores with high rents); next wave from Q4"
     },
     {
@@ -31873,9 +31879,9 @@
     }
    ],
    "notes": [
-    "Today: 83–85 large saree stores (about 9,800 sq ft each) in four southern states"
+    "Today: about 8.34 lakh sq ft at December 2026, in four southern states; earlier: 83–85 large saree stores (about 9,800 sq ft each)"
    ],
-   "source": "Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026), Q2 business update 1 Oct 2026 (NSE) and sector note"
+   "source": "Exchange filing, 1 January 2027; earlier: Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026), Q2 business update 1 Oct 2026 (NSE) and sector note"
   },
   {
    "company": "Sakar Healthcare",
@@ -39801,8 +39807,8 @@
   },
   {
    "company": "Titagarh Railsystems",
-   "fingerprint": "37cc6826d11c864c",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "ada05d367a69ad8a",
+   "checkedOn": "2027-01-02",
    "lines": {
     "heading": "How full the wagon plant is (Q1 FY27)",
     "items": [
@@ -39840,7 +39846,7 @@
      ]
     },
     {
-     "heading": "What the wheel venture adds (phase 2 from April 2027)",
+     "heading": "What the wheel venture adds (commercial production began 1 January 2027; the August 2026 call had said phase 2 from April 2027)",
      "projectId": "titagarh-railsystems-wheel-jv",
      "bars": [
       {
@@ -39901,6 +39907,11 @@
     },
     {
      "when": "Q4 FY27",
+     "tone": "done",
+     "text": "Wheel venture's 228,000-wheel-a-year plant began commercial production on 1 January 2027; the recorded start was Q1 FY27"
+    },
+    {
+     "when": "Q4 FY27",
      "tone": "next",
      "milestones": [
       "titagarh-railsystems-coach-capacity-m1",
@@ -39928,7 +39939,7 @@
      "text": "Coach capacity 850+ a year"
     }
    ],
-   "source": "Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), BHEL venture filing 15 Sep 2026 (NSE) and sector note"
+   "source": "Exchange filing, 1 January 2027; earlier: Q1 FY27 call (Aug 2026), Q4 FY26 call (May 2026), BHEL venture filing 15 Sep 2026 (NSE) and sector note"
   },
   {
    "company": "Transformers & Rect",
@@ -40649,8 +40660,8 @@
   },
   {
    "company": "V-Mart Retail",
-   "fingerprint": "9a810ef0c76e6800",
-   "checkedOn": "2026-10-23",
+   "fingerprint": "3c828706ffe193fe",
+   "checkedOn": "2027-01-02",
    "adds": [
     {
      "heading": "What the FY27 store roll-out adds (during FY27)",
@@ -40702,6 +40713,12 @@
      "sub": "Business update, 1 Oct 2026 (NSE)"
     },
     {
+     "when": "Q3 FY27",
+     "tone": "done",
+     "text": "24 stores opened, one closed: 636 stores at December 2026; 62 opened and 3 closed in the nine months",
+     "sub": "Exchange filing, 1 Jan 2027"
+    },
+    {
      "when": "Q4 FY27",
      "tone": "next",
      "milestones": [
@@ -40709,7 +40726,7 @@
      ]
     }
    ],
-   "source": "Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026), Q2 business update 1 Oct 2026 (NSE) and sector note"
+   "source": "Exchange filing, 1 January 2027; earlier: Q1 FY27 call (Jul 2026), Q4 FY26 call (May 2026), Q2 business update 1 Oct 2026 (NSE) and sector note"
   },
   {
    "company": "V2 Retail",
@@ -44035,8 +44052,8 @@
   },
   {
    "company": "ESDS Software",
-   "fingerprint": "695f3d712b946ad5",
-   "checkedOn": "2026-11-07",
+   "fingerprint": "bc462a58089fa0d0",
+   "checkedOn": "2027-01-02",
    "adds": [
     {
      "heading": "What the IPO-funded GPUs add (deployed January–February 2027)",
@@ -44071,19 +44088,19 @@
      },
      {
       "name": "Australian 8,200-GPU cluster",
-      "sub": "paid to SharonAI over five years; the customer advanced about ₹1,177cr",
+      "sub": "paid to SharonAI over five years; the customer advanced about ₹1,177cr; 8,208 Nvidia B300 GPUs (8,064 in production, 144 spare)",
       "right": "about US$1.25bn commitment, not own capex",
-      "status": "building",
+      "status": "started",
       "projectId": "esds-software-australia-gpu"
      }
     ]
    },
    "timeline": [
     {
-     "when": "Q3 FY27",
-     "tone": "next",
-     "text": "Australian cluster live and billing",
-     "sub": "Go-live early November 2026; the Q1 FY27 call moved it from October"
+     "when": "Q4 FY27",
+     "tone": "done",
+     "text": "Australian cluster live (1 January 2027)",
+     "sub": "Later than the Q3 FY27 start recorded earlier; go-live had been put at early November 2026, after the Q1 FY27 call moved it from October"
     },
     {
      "when": "Q4 FY27",
@@ -44102,7 +44119,7 @@
     "Management puts its international GPU pipeline above 50,000 GPUs",
     "The SharonAI contract needs US$140m of letters of credit or guarantees and cannot be cancelled for 36 months; capex of about ₹3,000cr in all to be funded by customer advances, debt and IPO money in roughly equal parts"
    ],
-   "source": "Q1 FY27 call (Sep 2026) as recorded in the sector note, Q2 FY27 results (Nov 2026)"
+   "source": "Exchange filing, 1 January 2027; earlier: Q1 FY27 call (Sep 2026) as recorded in the sector note, Q2 FY27 results (Nov 2026)"
   },
   {
    "company": "Excelsoft Technologies",
@@ -48926,8 +48943,8 @@
   },
   {
    "company": "Bansal Wire Industries",
-   "fingerprint": "f50db927ffc30257",
-   "checkedOn": "2026-11-11",
+   "fingerprint": "4c64129654dce332",
+   "checkedOn": "2027-01-02",
    "lines": {
     "heading": "How full the plants are (Q2 FY27)",
     "items": [
@@ -48940,7 +48957,7 @@
        "pct": 85,
        "label": "85–90% aim"
       },
-      "note": "66% in Q1 FY27 and 68% in FY26 (4.58 lakh t sold); 128,867 t sold in Q2 FY27. The company starts each year with 20–25% spare capacity"
+      "note": "66% in Q1 FY27 and 68% in FY26 (4.58 lakh t sold); 128,867 t sold in Q2 FY27. Q3 FY27 sales were 122,451 t, about 5% below Q2; no capacity-use figure for Q3 has been given. The company starts each year with 20–25% spare capacity"
      }
     ]
    },
@@ -49084,7 +49101,7 @@
     "OHT: \"hopefully in the 3rd Quarter or, if it stretches, maybe in the 4th Quarter\" (23 Oct 2026 call); the presentation says Q4 FY27",
     "Steel cord: Indian demand 2.5–3 lakh t a year, mostly imported; price about ₹130–140 a kg; the MD expects one of three customers to \"click within the next six months\"; supply to a new customer starts slowly for two quarters, and no customer is to take more than 20–25% of cord sales"
    ],
-   "source": "Q2 FY27 call (23 Oct 2026) and presentation, Q1 FY27 call (23 Jul 2026) and presentation, FY26 annual report (MD&A, note 38.1), Screener"
+   "source": "Exchange filing, 1 January 2027; earlier: Q2 FY27 call (23 Oct 2026) and presentation, Q1 FY27 call (23 Jul 2026) and presentation, FY26 annual report (MD&A, note 38.1), Screener"
   },
   {
    "company": "MMP Industries",

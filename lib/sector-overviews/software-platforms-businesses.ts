@@ -245,7 +245,7 @@ const profiles: BusinessProfile[] = [
                 "text": "SWARAJ security and monitoring tools, eMagic, government and lending software and a low-code platform; **14.9% of FY26 revenue**, 17.5% in Q1 FY27, the most profitable line."
             }
         ],
-        "revenueText": "**By customer type in FY26, enterprises were 55.1% of revenue, government 27.4% and banks and financial firms 17.5%**, against 47.7%, 34.0% and 18.3% in FY24. It had 2,501 customers in FY26, revenue retention of 94.9%, and existing customers gave 72.6% of revenue. Q1 FY27 revenue was ₹134cr, up 7% but down 20% from Q4 because the ₹85cr one-off did not recur. From Q3 FY27 the Australian GPU contract will dominate reported revenue.",
+        "revenueText": "**By customer type in FY26, enterprises were 55.1% of revenue, government 27.4% and banks and financial firms 17.5%**, against 47.7%, 34.0% and 18.3% in FY24. It had 2,501 customers in FY26, revenue retention of 94.9%, and existing customers gave 72.6% of revenue. Q1 FY27 revenue was ₹134cr, up 7% but down 20% from Q4 because the ₹85cr one-off did not recur. The Australian GPU cluster went live on 1 January 2027, and from Q4 FY27 this contract is expected to dominate reported revenue.",
         "mixes": [
             {
                 "caption": "Revenue by segment, FY26 (company, via broker)",
@@ -293,7 +293,7 @@ const profiles: BusinessProfile[] = [
         "moat": "Government and bank empanelments, a sovereign 'SWARAJ' cloud and sticky managed-service contracts give it a defensible domestic niche. Against hyperscalers (AWS, Azure) and big Indian data-centre owners it is small, and in GPU renting it is a middleman.",
         "salesDrivers": [
             "**India's cloud and data-sovereignty push**: government and banks moving workloads to local clouds; the domestic order book is about ₹3,000cr over three years, growing 30–40% a year, management says.",
-            "**AI computing**: the Australian 8,200-GPU cluster (billing from Q3 FY27) and an international pipeline it puts above 50,000 GPUs; its own GPUs rise to about 1,500 by early 2027.",
+            "**AI computing**: the Australian 8,200-GPU cluster (live since 1 January 2027) and an international pipeline it puts above 50,000 GPUs; its own GPUs rise to about 1,500 by early 2027.",
             "**GPU rental prices** (US$5–6 per GPU-hour, per management) and global chip shortages.",
             "**One-off design and build fees**, such as the ₹85cr booked in FY26, which make quarters lumpy."
         ],
@@ -316,7 +316,7 @@ const profiles: BusinessProfile[] = [
         "position": "**A mid-sized Indian cloud and managed-services provider** with five Tier III data centres and 2,501 customers; small next to hyperscalers and the large Indian data-centre builders.",
         "money": "Screener shows **₹96cr of borrowings** at March 2026 and the company held about ₹1,253cr of cash, almost all of it the **₹1,177cr advance from the overseas GPU customer**, which is owed back as service; excluding it, net debt was about ₹20cr. FY26 operating cash of ₹1,368cr is inflated by that advance; without it, five-year operating cash was about 81% of operating profit. The **September 2026 IPO raised ₹720cr of new money at ₹429** (listed at ₹757), mostly for servers, GPUs and data-centre equipment. Management plans about ₹3,000cr of capex including the GPU build-out, funded by customer advances, debt and IPO money in roughly equal parts. The SharonAI contract obliges it to post US$140m of letters of credit or guarantees and cannot be cancelled for 36 months. Promoters hold **39.46%**, with no pledge shown. It lost money in FY22 and FY23.",
         "watch": [
-            "The Australian cluster billing on time from Q3 FY27, and how much profit it actually adds.",
+            "How much revenue and profit the Australian cluster, live since 1 January 2027, actually adds from Q4 FY27.",
             "Whether the overseas customer keeps paying; ESDS owes SharonAI regardless for three years.",
             "Domestic revenue growing 30% or more without the one-offs."
         ],

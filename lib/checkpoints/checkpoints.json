@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-02",
  "checkpoints": [
   {
    "id": "krishna-defence-and-allied-industries-q3fy27-1",
@@ -8657,7 +8657,7 @@
    "text": "FY27 order inflow above ₹30,000cr, as guided",
    "due": "Q4 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
+   "status": "met",
    "promise": true,
    "revisions": [
     {
@@ -8665,7 +8665,12 @@
      "kind": "raised",
      "text": "Full-year FY27 order inflow guidance raised to ₹35,000–36,000cr"
     }
-   ]
+   ],
+   "actual": "FY27 order inflows about ₹31,000cr, announced 1 January 2027",
+   "outcome": "Cumulative new orders in FY27 have reached a record of about ₹31,000cr, above the ₹30,000cr mark.",
+   "resolvedOn": "2027-01-02",
+   "resolvedBy": "news",
+   "evidence": "exchange filing, 2027-01-01: take our cumulative order inflows to a record level of approx. ₹31,000 crores in FY27"
   },
   {
    "id": "kalpataru-proj-q4fy27-2",
@@ -26837,8 +26842,13 @@
    "text": "Strong Q3 festive same-store growth (guide mid-to-high single digit)",
    "due": "Q3 FY27",
    "createdOn": "2026-09-29",
-   "status": "pending",
-   "promise": true
+   "status": "met",
+   "promise": true,
+   "actual": "Q3 FY27 same-store sales up 14%, filed 1 January 2027.",
+   "outcome": "Growth was strong but helped by festive timing; Q2 and Q3 combined grew 9%.",
+   "resolvedOn": "2027-01-02",
+   "resolvedBy": "news",
+   "evidence": "exchange filing, 2027-01-01: The same store sales growth (SSSG) stood at 14% for the quarter, with V-Mart at 13% and Unlimited at 22%"
   },
   {
    "id": "v-mart-retail-q4fy27-1",
@@ -40088,9 +40098,14 @@
    "text": "Phase 2 starts, taking capacity to 228,000 wheels",
    "due": "Q1 FY28",
    "createdOn": "2026-09-29",
-   "status": "pending",
+   "status": "met",
    "project": "titagarh-railsystems-wheel-jv",
-   "promise": true
+   "promise": true,
+   "actual": "Commercial production began 1 January 2027; installed capacity 228,000 wheels a year.",
+   "outcome": "The wheel plant is now producing commercially with 228,000 wheels of installed capacity; actual output and sales are still to be shown.",
+   "resolvedOn": "2027-01-02",
+   "resolvedBy": "news",
+   "evidence": "exchange filing, 2027-01-01: with effect from Friday i.e. January 1, 2027. The plant has an installed capacity of 2,28,000 wheels per annum."
   },
   {
    "id": "titagarh-railsystems-aluminium-coaches-m1",
@@ -55077,8 +55092,13 @@
    "ifMet": "The 20% growth plan is back on track after H1 grew 10%",
    "ifMissed": "Growth stays nearer 10–15%; my 16% estimate is at risk",
    "createdOn": "2026-11-11",
-   "status": "pending",
-   "promise": true
+   "status": "missed",
+   "promise": true,
+   "actual": "Q3 FY27 volume 122,451 t, up 0.6% year on year (1 January 2027).",
+   "outcome": "Volume was nearly flat on a year earlier and about 5% below the record set in Q2 FY27.",
+   "resolvedOn": "2027-01-02",
+   "resolvedBy": "news",
+   "evidence": "exchange filing, 2027-01-01: Q3 volume was 1,22,451 MT against 1,21,702 MT a year earlier (up about 0.6%) and a record 1,28,867 MT in Q2 (down about 5%)."
   },
   {
    "id": "bansal-wire-industries-q3fy27-2",

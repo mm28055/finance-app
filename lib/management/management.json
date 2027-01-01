@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-02",
  "companies": [
   {
    "company": "Krishna Defence & Allied Industries",
@@ -2102,18 +2102,26 @@
      "since": "CFO and KMP in FY26",
      "family": false,
      "bio": "He is the company's CFO and a Key Managerial Personnel, signs the financial statements with the CEO and sits on the risk management committee. He is also the contact for investor queries. The annual report and filings give no further details of his background."
+    },
+    {
+     "name": "Vikas Marwah",
+     "role": "Chief Executive Officer",
+     "since": "April 2027",
+     "family": false,
+     "bio": "Vikas Marwah has more than three decades of professional experience, mainly in the Indian automotive industry. He has been with the Lumax Group since 2018, first as Chief Strategy Officer, and has been CEO of Lumax Auto Technologies since 2020."
     }
    ],
-   "changes": "From 28 May 2026 Deepak Jain moved from Chairman & MD to Chairman and Anmol Jain from Joint MD to MD (approved at the 26 August 2026 AGM). In July 2026 Norihisa Sato (EVP, Global Relations) ceased to be senior management and four new senior managers were named, including CTOs for four-wheelers (C.S. Singh) and electronics (Suva Ranjan Das).",
+   "changes": "Announced on 1 January 2027: Vikas Marwah becomes CEO from 1 April 2027. Announced on 1 January 2027: CEO Raju Bhauso Ketkale ceases to hold office at close of business on 31 March 2027. From 28 May 2026 Deepak Jain moved from Chairman & MD to Chairman and Anmol Jain from Joint MD to MD (approved at the 26 August 2026 AGM). In July 2026 Norihisa Sato (EVP, Global Relations) ceased to be senior management and four new senior managers were named, including CTOs for four-wheelers (C.S. Singh) and electronics (Suva Ranjan Das).",
    "sources": [
     "https://nsearchives.nseindia.com/annual_reports/AR_30136_LUMAXIND_2025_2026_A_8044882_01082026222626.pdf",
     "https://nsearchives.nseindia.com/corporate/LUMAXIND_01082026223006_LILNoticeFY202526.pdf",
     "https://nsearchives.nseindia.com/corporate/LUMAXIND_28052026190055_LILBMOutcome28052026.pdf",
     "https://nsearchives.nseindia.com/corporate/LUMAXIND_08062024125646_LILBMOutcomes08062024.pdf",
     "https://nsearchives.nseindia.com/corporate/LUMAXIND_20072026182601_LILSMP.pdf",
-    "https://nsearchives.nseindia.com/corporate/xbrl/SHP_1697077_20072026052152_WEB.xml"
+    "https://nsearchives.nseindia.com/corporate/xbrl/SHP_1697077_20072026052152_WEB.xml",
+    "https://nsearchives.nseindia.in/corporate/LUMAXIND_01012027163221_LILBMOutcome01012027.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2027-01-02"
   },
   {
    "company": "Pricol",
@@ -3769,7 +3777,7 @@
     },
     {
      "name": "Chaitanya Jalan",
-     "role": "Whole-time Director",
+     "role": "Joint Managing Director",
      "since": "Joined 2017; employed as whole-time director since Nov 2019",
      "family": true,
      "relation": "Son of MD Naresh Jalan; grandson of founder Mahabir Prasad Jalan",
@@ -3807,13 +3815,14 @@
      "bio": "A chartered accountant with 21 years of experience, all at the company since September 2005. He heads accounts and finance under the CFO and is listed on the company's leadership page. He is 48."
     }
    ],
-   "changes": "No change in key managerial personnel in FY26. Independent directors Partha Sarathi Bhattacharyya and Sandipan Chakravortty completed their terms on 20–21 May 2026; Chetan Desai joined as an independent director on 29 Apr 2026.",
+   "changes": "Chaitanya Jalan is titled Joint Managing Director in the 1 January 2027 press release; no change date given. No change in key managerial personnel in FY26. Independent directors Partha Sarathi Bhattacharyya and Sandipan Chakravortty completed their terms on 20–21 May 2026; Chetan Desai joined as an independent director on 29 Apr 2026.",
    "sources": [
     "https://nsearchives.nseindia.com/annual_reports/AR_30215_RKFORGE_2025_2026_A_6751431_05082026210237.pdf",
     "https://ramkrishnaforgings.com/board-of-directors/",
-    "https://ramkrishnaforgings.com/our-leadership/"
+    "https://ramkrishnaforgings.com/our-leadership/",
+    "https://nsearchives.nseindia.in/corporate/RKFORGE_01012027144248_StExcPressrelease1Jan27.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2027-01-02"
   },
   {
    "company": "Tenneco Clean Air",
@@ -4078,9 +4087,16 @@
      "since": "July 2025 (with the Lumax group since August 2011)",
      "family": false,
      "bio": "He is a commerce graduate with an MBA in finance and more than 18 years in corporate finance and banking. He joined the Lumax group in August 2011 and was its Financial Controller and Treasury Head before becoming CFO on 1 July 2025. He replaced Ashish Dubey, who retired as CFO and moved to a larger group role. He is about 40."
+    },
+    {
+     "name": "Sunil Shantaram Koparkar",
+     "role": "Chief Executive Officer",
+     "since": "April 2027",
+     "family": false,
+     "bio": "Currently CEO of the Intelligent Ambient Comfort (IAC) division, with over 40 years in automotive and plastics across North America, Europe and Asia. He has held senior roles at Magna International, ABC Group and the IAC Group."
     }
    ],
-   "changes": "Deepak Jain became non-executive Vice Chairman on 29 May 2026. Sunil Koparkar, CEO of the Intelligent Ambient Comfort (IAC) division, was named senior management on 22 July 2026. Chief Technology Officer Satish Sundaresan resigned on 25 September 2026, and Sanjay Bhagat, Senior EVP for the aftermarket division, retires on 30 September 2026. Pooja Minocha joined as CHRO in March 2026.",
+   "changes": "Announced 1 January 2027: Sunil Koparkar becomes CEO from 1 April 2027, succeeding Vikas Marwah. Announced 1 January 2027: Vikas Marwah stops being CEO after 31 March 2027 and moves to a new Lumax Group role. Deepak Jain became non-executive Vice Chairman on 29 May 2026. Sunil Koparkar, CEO of the Intelligent Ambient Comfort (IAC) division, was named senior management on 22 July 2026. Chief Technology Officer Satish Sundaresan resigned on 25 September 2026, and Sanjay Bhagat, Senior EVP for the aftermarket division, retires on 30 September 2026. Pooja Minocha joined as CHRO in March 2026.",
    "sources": [
     "https://nsearchives.nseindia.com/annual_reports/AR_30135_LUMAXTECH_2025_2026_A_9808596_01082026222622.pdf",
     "https://www.lumaxworld.in/lumaxautotech/board-of-directors.html",
@@ -4088,9 +4104,11 @@
     "https://www.marketscreener.com/insider/VIKAS-MARWAH-A0LDAR/",
     "https://autotechinsight.spglobal.com/news/5245010/lumax-group-appoints-vikas-marwah-as-executive-vice-president-chief-strategy-officer-",
     "https://nsearchives.nseindia.com/corporate/LUMAXTECH_25092026163612_LATLChangesinSMP25092026.pdf",
-    "https://nsearchives.nseindia.com/corporate/LUMAXTECH_22072026220840_LATLIntimationChange_in_SMP22072026.pdf"
+    "https://nsearchives.nseindia.com/corporate/LUMAXTECH_22072026220840_LATLIntimationChange_in_SMP22072026.pdf",
+    "https://nsearchives.nseindia.in/corporate/LUMAXTECH_01012027170526_LATLBMOutcome01012027.pdf",
+    "https://nsearchives.nseindia.in/corporate/LUMAXTECH_01012027162949_LATLBMOutcome01012027.pdf"
    ],
-   "updatedOn": "2026-09-29"
+   "updatedOn": "2027-01-02"
   },
   {
    "company": "Suprajit Engineering",
@@ -36660,7 +36678,7 @@
    "people": [
     {
      "name": "Dhananjay Mirlay Srinivas",
-     "role": "Executive Director (heads the Buildpro business)",
+     "role": "Managing Director",
      "family": true,
      "relation": "Promoter family (shares the founder's surname; exact relation not stated in the sources read)",
      "bio": "Led the opening presentation on the Q1 FY27 call and is described as head of Buildpro. He moved from whole-time to non-executive director at the old Shankara Building Products in October 2025 as the businesses separated."
@@ -36672,16 +36690,17 @@
      "bio": "CFO of the trading business, previously CFO of Shankara Building Products before the demerger (the old company appointed a new CFO in October 2025). Education and earlier career not found."
     }
    ],
-   "changes": "Founder and Managing Director Sukumar Srinivas died on 30 Oct 2026 and ceased to be classed as a promoter; no successor named in the filing. Earlier: With the demerger, the old Shankara Building Products appointed a new CFO (Satyanarayana J W) and moved Dhananjay Srinivas to a non-executive role there in October 2025; Alex Varghese stayed with Buildpro. A five-for-one share split (record date 8 October 2026) has been done.",
+   "changes": "Named as Managing Director in the 1 January 2027 release; no appointment date given. Founder and Managing Director Sukumar Srinivas died on 30 Oct 2026 and ceased to be classed as a promoter; no successor named in the filing. Earlier: With the demerger, the old Shankara Building Products appointed a new CFO (Satyanarayana J W) and moved Dhananjay Srinivas to a non-executive role there in October 2025; Alex Varghese stayed with Buildpro. A five-for-one share split (record date 8 October 2026) has been done.",
    "sources": [
     "Q1 FY27 earnings call transcript, 7 Aug 2026 (database)",
     "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/ShankaraBuildproLtd_December 31_ 2025_RR_381129.html",
     "https://hdfcsky.com/news/shankara-building-products-fixes-record-date-for-demerger-share-allotment",
     "https://filingreader.com/news-wire/mumbai/2025-10-09/shankara-building-products-announces-new-cfo-and-company-secretary",
     "https://www.sahi.com/news/shankara-build-sets-october-8-record-date-to-split-10-shares-into-five-2-shares",
-    "https://nsearchives.nseindia.com/corporate/BUILDPRO_30102026195541_Letter.pdf"
+    "https://nsearchives.nseindia.com/corporate/BUILDPRO_30102026195541_Letter.pdf",
+    "https://nsearchives.nseindia.in/corporate/BUILDPRO_01012027200339_Letter1_merged.pdf"
    ],
-   "updatedOn": "2026-12-24"
+   "updatedOn": "2027-01-02"
   },
   {
    "company": "Safe Enterprises Retail Fixtures",
