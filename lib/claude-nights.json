@@ -425,5 +425,49 @@
     "share": 10
    }
   }
+ },
+ {
+  "ended": "2027-01-02 03:17",
+  "ok": true,
+  "plan": {
+   "fiveHour": {
+    "used": 21,
+    "at": 21
+   },
+   "week": {
+    "used": 1,
+    "at": 40
+   }
+  },
+  "steps": {
+   "Filings": {
+    "claude": 76,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 26
+   },
+   "News and share moves": {
+    "claude": 40,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 33
+   },
+   "Cards from filings and news": {
+    "claude": 33,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 29
+   },
+   "Capacity pictures": {
+    "claude": 23,
+    "gemini": 0,
+    "failed": 0,
+    "model": "sonnet",
+    "share": 12
+   }
+  }
  }
 ]
