@@ -174,7 +174,11 @@ export function PriceAssumes({ companyId }: { companyId: string }) {
 }
 
 /** Rupee rates are shown in thousands, so five columns fit side by side; the note carries the exact figure. */
-const measureText = (m: Measure, v: MeasureValue) => (m.unit === 'pct' ? pct(v.value) : m.unit === 'rupees' ? (v.value / 1000).toFixed(1) : v.value.toLocaleString('en-IN'));
+const measureText = (m: Measure, v: MeasureValue) => {
+    if (m.unit === 'rupees') return (v.value / 1000).toFixed(1);
+    const digits = m.decimals ?? 0;
+    return `${v.value.toLocaleString('en-IN', { minimumFractionDigits: digits, maximumFractionDigits: digits })}${m.unit === 'pct' ? '%' : ''}`;
+};
 const measureNote = (m: Measure, v: MeasureValue) => [m.unit === 'rupees' && `₹${v.value.toLocaleString('en-IN')}.`, `${v.when[0].toUpperCase()}${v.when.slice(1)}.`, v.note, `From the ${v.source}.`].filter(Boolean).join(' ');
 /** A figure older than nine months is greyed, so it is not read as current. */
 const isOld = (v: MeasureValue) => Date.now() - Date.parse(v.asOf) > 275 * 86400000;

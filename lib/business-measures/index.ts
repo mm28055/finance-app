@@ -3,7 +3,7 @@
 // latest results call and presentation; a figure a company does not disclose is left out, never estimated.
 import data from './measures.json';
 
-export interface Measure { key: string; label: string; hint: string; unit: 'count' | 'pct' | 'rupees' }
+export interface Measure { key: string; label: string; hint: string; unit: 'count' | 'pct' | 'rupees'; /** Decimal places to show; whole numbers when left out. */ decimals?: number }
 export interface MeasureValue {
     value: number;
     /** ISO date the figure belongs to; it is greyed once old. */

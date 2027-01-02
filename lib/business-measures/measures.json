@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2027-01-02",
  "groups": {
   "hospitals": {
    "measures": [
@@ -243,6 +243,816 @@
     "Glass Wall Systems": {
      "orderBook": { "value": 957, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Makes and fits glass fronts for buildings. To be done over 18–24 months." },
      "inflow": { "value": 291, "asOf": "2026-09-30", "when": "April to early November 2026", "source": "Q2 FY27 call", "note": "Expects about ₹500 crore more by March." }
+    }
+   }
+  },
+  "developers": {
+   "measures": [
+    {
+     "key": "sales",
+     "label": "Homes sold, half year (₹cr)",
+     "hint": "Value of homes booked by buyers from April to September 2026 (pre-sales). Revenue follows only when homes are handed over",
+     "unit": "count"
+    },
+    {
+     "key": "growth",
+     "label": "Change on last year",
+     "hint": "Value of homes booked, April to September, against the same months a year earlier",
+     "unit": "pct"
+    },
+    {
+     "key": "collections",
+     "label": "Cash collected (₹cr)",
+     "hint": "Money received from buyers, April to September 2026",
+     "unit": "count"
+    },
+    {
+     "key": "price",
+     "label": "Average price (₹ a sq ft)",
+     "hint": "Average price of what was sold. Some companies quote it on carpet area and others on the larger saleable area, so compare with care",
+     "unit": "count"
+    },
+    {
+     "key": "target",
+     "label": "Full-year sales target (₹cr)",
+     "hint": "What the company says it will sell in the year to March 2027",
+     "unit": "count"
+    }
+   ],
+   "companies": {
+    "Arvind SmartSpaces": {
+     "sales": { "value": 1338, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "growth": { "value": 120, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "collections": { "value": 754, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" },
+     "target": { "value": 2600, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call", "note": "₹2,600–2,700 crore, raised from ₹2,100–2,200 crore." }
+    },
+    "Shriram Properties": {
+     "sales": { "value": 1067, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "collections": { "value": 795, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" }
+    },
+    "Keystone Realtors": {
+     "sales": { "value": 2041, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "collections": { "value": 1141, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "target": { "value": 5000, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call" }
+    },
+    "Sunteck Realty": {
+     "sales": { "value": 1611, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "growth": { "value": 19, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "collections": { "value": 780, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" }
+    },
+    "Raymond Realty": {
+     "sales": { "value": 1602, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" },
+     "growth": { "value": 111, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" },
+     "collections": { "value": 1233, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" }
+    },
+    "Sri Lotus": {
+     "sales": { "value": 879, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "growth": { "value": 176, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "collections": { "value": 209, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation", "note": "Money comes in as building stages are finished." },
+     "target": { "value": 1800, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 results presentation", "note": "₹1,800–2,000 crore." }
+    },
+    "Suraj Estate": {
+     "sales": { "value": 347, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" },
+     "growth": { "value": 48, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" },
+     "collections": { "value": 190, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" },
+     "target": { "value": 700, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call" }
+    },
+    "Marathon NextgenReal": {
+     "sales": { "value": 240, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation", "note": "Counts 40% of Monte South; ₹359 crore including the businesses being merged in." },
+     "collections": { "value": 244, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "price": { "value": 21181, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation", "note": "Homes only; offices ₹39,928." }
+    },
+    "Kalpataru": {
+     "sales": { "value": 2587, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "growth": { "value": 0.4, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "collections": { "value": 2554, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "target": { "value": 6500, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call" }
+    },
+    "Mahindra Life. Dev": {
+     "sales": { "value": 1988, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "growth": { "value": 66, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "collections": { "value": 1152, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" }
+    },
+    "Brigade Enterprises": {
+     "sales": { "value": 2888, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "collections": { "value": 3489, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation", "note": "All businesses, including offices and hotels." },
+     "price": { "value": 14019, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "target": { "value": 9000, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call" }
+    },
+    "Sobha": {
+     "sales": { "value": 5862, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation", "note": "Sobha’s own share is ₹4,874 crore." },
+     "growth": { "value": 47.2, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" },
+     "collections": { "value": 3678, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "price": { "value": 15604, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" }
+    },
+    "Puravankara": {
+     "sales": { "value": 4200, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call", "note": "Includes ₹626 crore from selling an office building." },
+     "collections": { "value": 2500, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" },
+     "price": { "value": 11607, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call" },
+     "target": { "value": 11200, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call" }
+    },
+    "Ashiana Housing": {
+     "sales": { "value": 1192, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" },
+     "growth": { "value": 62, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" },
+     "collections": { "value": 896, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" },
+     "price": { "value": 9119, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" }
+    },
+    "Max Estates": {
+     "sales": { "value": 3184, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "collections": { "value": 1051, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "price": { "value": 24704, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" }
+    },
+    "Eldeco Housing & Ind": {
+     "sales": { "value": 201, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "growth": { "value": -35.1, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "collections": { "value": 257, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "price": { "value": 7840, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" }
+    },
+    "Signatureglobal Ind.": {
+     "sales": { "value": 3800, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "growth": { "value": -18.5, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "collections": { "value": 1680, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "price": { "value": 17122, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "target": { "value": 10000, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call" }
+    },
+    "Ajmera Realty": {
+     "sales": { "value": 370, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation", "note": "No new launches in the half." },
+     "growth": { "value": -55, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "collections": { "value": 363, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "price": { "value": 31689, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation", "note": "On carpet area." },
+     "target": { "value": 2200, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call", "note": "Depends on about eight launches." }
+    },
+    "Arkade": {
+     "sales": { "value": 306, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "collections": { "value": 347, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "price": { "value": 30268, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation", "note": "On carpet area." }
+    },
+    "Arihant Superstruct.": {
+     "sales": { "value": 346, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" },
+     "collections": { "value": 316, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" },
+     "price": { "value": 7650, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" }
+    },
+    "Runwal Enterprises": {
+     "sales": { "value": 1093, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "growth": { "value": 6.5, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "collections": { "value": 1126, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "price": { "value": 14143, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation", "note": "On saleable area." },
+     "target": { "value": 2500, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call", "note": "₹2,500–3,000 crore." }
+    }
+   }
+  },
+  "retailers": {
+   "measures": [
+    {
+     "key": "stores",
+     "label": "Stores",
+     "hint": "Stores open at the end of the quarter",
+     "unit": "count"
+    },
+    {
+     "key": "added",
+     "label": "Stores added, half year",
+     "hint": "Stores opened less stores closed, April to September 2026",
+     "unit": "count"
+    },
+    {
+     "key": "space",
+     "label": "Shop space (million sq ft)",
+     "hint": "Total floor space of the stores",
+     "unit": "count",
+     "decimals": 1
+    },
+    {
+     "key": "sssg",
+     "label": "Same-store sales growth",
+     "hint": "Change in sales at stores open more than a year, July to September 2026 against a year earlier. Most of the festive season fell later this year, which pulls this quarter down",
+     "unit": "pct",
+     "decimals": 1
+    }
+   ],
+   "companies": {
+    "V2 Retail": {
+     "stores": { "value": 427, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "added": { "value": 102, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call", "note": "106 opened, 4 closed." },
+     "space": { "value": 4.6, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "sssg": { "value": -14.9, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "+0.5% after adjusting for the later festive season." }
+    },
+    "V-Mart Retail": {
+     "stores": { "value": 613, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "added": { "value": 36, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation", "note": "38 opened, 2 closed." },
+     "space": { "value": 5.2, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "sssg": { "value": 3, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "11% after adjusting for the later festive season." }
+    },
+    "Brainbees Solutions": {
+     "stores": { "value": 1188, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "FirstCry and BabyHug; much of its sales are online." }
+    },
+    "Patel Retail": {
+     "stores": { "value": 54, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "space": { "value": 0.254, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "sssg": { "value": 7, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call", "note": "Management said 7–8%, without naming the exact period." }
+    },
+    "Aditya Birla Lifesty": {
+     "stores": { "value": 3434, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "added": { "value": 86, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "space": { "value": 5.1, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "sssg": { "value": 5.3, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" }
+    },
+    "Arvind Fashions": {
+     "stores": { "value": 1044, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "sssg": { "value": 7.3, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "10% after adjusting for the later festive season." }
+    },
+    "Sai Silks (Kalamandir)": {
+     "stores": { "value": 86, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "space": { "value": 0.82, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "sssg": { "value": -10.6, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call" }
+    },
+    "Vedant Fashions (Manyavar)": {
+     "stores": { "value": 497, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "In India." },
+     "space": { "value": 1.67, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "In India." },
+     "sssg": { "value": -5.8, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "−0.3% for the half year." }
+    },
+    "Shoppers Stop": {
+     "stores": { "value": 119, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Department stores only; it also has 82 Intune shops and 73 beauty shops." },
+     "space": { "value": 4.6, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "All formats." },
+     "sssg": { "value": 2, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call", "note": "Department stores; 7% after adjusting for the later festive season." }
+    },
+    "Go Fashion (India) (GoColors)": {
+     "stores": { "value": 737, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "added": { "value": -65, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call", "note": "24 opened, 89 closed; small shops are giving way to larger ones." },
+     "space": { "value": 0.44, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "sssg": { "value": -0.2, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" }
+    },
+    "Aditya Birla Fashion & Retail": {
+     "stores": { "value": 1268, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "space": { "value": 7.8, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "sssg": { "value": -7, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Pantaloons only." }
+    },
+    "Metro Brands": {
+     "stores": { "value": 1053, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "added": { "value": 21, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call", "note": "34 opened, 13 closed." }
+    },
+    "Bata India": {
+     "stores": { "value": 2043, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Own and franchise stores." }
+    },
+    "Purple Style Labs": {
+     "stores": { "value": 14, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" }
+    }
+   }
+  },
+  "lenders": {
+   "measures": [
+    {
+     "key": "loans",
+     "label": "Loans (₹ ’000 cr)",
+     "hint": "Everything lent out at the end of the quarter. For some lenders this includes loans they manage for partners",
+     "unit": "count",
+     "decimals": 1
+    },
+    {
+     "key": "growth",
+     "label": "Loan growth",
+     "hint": "Change in loans on a year earlier",
+     "unit": "pct",
+     "decimals": 1
+    },
+    {
+     "key": "margin",
+     "label": "Lending margin",
+     "hint": "Interest earned less interest paid, as a share of assets or loans (net interest margin). Definitions differ a little between lenders",
+     "unit": "pct",
+     "decimals": 2
+    },
+    {
+     "key": "bad",
+     "label": "Bad loans",
+     "hint": "Share of loans more than 90 days overdue, before provisions (gross NPA or stage 3)",
+     "unit": "pct",
+     "decimals": 2
+    },
+    {
+     "key": "cost",
+     "label": "Cost of bad loans",
+     "hint": "Money set aside for bad loans in the quarter, as a yearly share of loans (credit cost)",
+     "unit": "pct",
+     "decimals": 2
+    },
+    {
+     "key": "capital",
+     "label": "Capital cushion",
+     "hint": "The lender’s own capital as a share of its risk-weighted loans (capital adequacy)",
+     "unit": "pct",
+     "decimals": 1
+    }
+   ],
+   "companies": {
+    "ICICI Bank": {
+     "loans": { "value": 1831.58, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "growth": { "value": 30, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "24.1% without the loans its foreign branches made against special foreign-currency deposits." },
+     "margin": { "value": 4.18, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "bad": { "value": 1.2, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "cost": { "value": 0.2, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Provisions as a share of average loans." },
+     "capital": { "value": 16.68, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" }
+    },
+    "HDFC Bank": {
+     "loans": { "value": 3219.5, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "growth": { "value": 16.3, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "margin": { "value": 3.16, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "On total assets; 3.32% on interest-earning assets." },
+     "bad": { "value": 1.11, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "cost": { "value": 0.44, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "capital": { "value": 18.9, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" }
+    },
+    "State Bank of India": {
+     "loans": { "value": 5208.344, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "growth": { "value": 17.84, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "margin": { "value": 2.94, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Whole bank; 3.11% in India." },
+     "bad": { "value": 1.39, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "cost": { "value": 0.22, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "capital": { "value": 16.09, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" }
+    },
+    "Northern ARC Capital": {
+     "loans": { "value": 19.003, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "growth": { "value": 34, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "margin": { "value": 9.3, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call" },
+     "bad": { "value": 1.3, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Loans on its own books only." },
+     "cost": { "value": 2.6, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "capital": { "value": 21, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call", "note": "“Around 21%”." }
+    },
+    "OnEMI Technology": {
+     "loans": { "value": 9.317, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "₹5,118 crore of this sits with partner lenders." },
+     "growth": { "value": 68.4, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "bad": { "value": 2.18, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "cost": { "value": 6.2, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call" },
+     "capital": { "value": 34.76, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" }
+    },
+    "SG Finserve": {
+     "loans": { "value": 5.694, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "growth": { "value": 98, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "bad": { "value": 0, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "No bad loans reported." },
+     "capital": { "value": 27, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "“About 27%”." }
+    },
+    "Paisalo Digital": {
+     "loans": { "value": 7.266, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "growth": { "value": 33, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "margin": { "value": 5.7, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call" },
+     "bad": { "value": 0.66, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "cost": { "value": 0.4, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call" },
+     "capital": { "value": 30.7, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" }
+    },
+    "Manba Finance": {
+     "loans": { "value": 1.811, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "growth": { "value": 21, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "margin": { "value": 12.28, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "bad": { "value": 2.96, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "capital": { "value": 24.69, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" }
+    },
+    "Moneyview": {
+     "loans": { "value": 23.892, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Includes loans that partner lenders hold." },
+     "growth": { "value": 28.4, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "bad": { "value": 2.42, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "cost": { "value": 4.9, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call" },
+     "capital": { "value": 21.7, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Its lending subsidiary only." }
+    }
+   }
+  },
+  "contractors": {
+   "measures": [
+    {
+     "key": "book",
+     "label": "Order book (₹cr)",
+     "hint": "Work won and still to be done",
+     "unit": "count"
+    },
+    {
+     "key": "inflow",
+     "label": "New orders this year (₹cr)",
+     "hint": "Orders won since April 2026. Some companies count up to September and others to the day of the call; the date shows on hover",
+     "unit": "count"
+    },
+    {
+     "key": "target",
+     "label": "Full-year order target (₹cr)",
+     "hint": "New orders the company aims to win in the year to March 2027",
+     "unit": "count"
+    }
+   ],
+   "companies": {
+    "Engineers India": {
+     "book": { "value": 20421, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "inflow": { "value": 7428, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" },
+     "target": { "value": 8000, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call", "note": "Management expects to cross it." }
+    },
+    "NBCC": {
+     "book": { "value": 126181, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Mostly government housing and redevelopment, where it earns a fee." },
+     "inflow": { "value": 5159, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" }
+    },
+    "Rites": {
+     "book": { "value": 9388, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" }
+    },
+    "Ircon Intl.": {
+     "book": { "value": 21296, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "inflow": { "value": 1000, "asOf": "2026-09-30", "when": "April to early November 2026", "source": "Q2 FY27 call", "note": "Only about ₹200 crore of it came by 30 September." },
+     "target": { "value": 9000, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call", "note": "₹9,000–10,000 crore." }
+    },
+    "IRB Infra.Devl.": {
+     "book": { "value": 43400, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call", "note": "Almost all is running and looking after toll roads; building work is only about ₹1,200 crore." }
+    },
+    "Welspun Enterp": {
+     "book": { "value": 18708, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "inflow": { "value": 450, "asOf": "2026-09-30", "when": "April to early November 2026", "source": "Q2 FY27 call" },
+     "target": { "value": 8000, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call", "note": "₹8,000–10,000 crore." }
+    },
+    "GR Infraprojects": {
+     "book": { "value": 24577, "asOf": "2026-10-01", "when": "1 October 2026", "source": "Q2 FY27 call" },
+     "target": { "value": 20000, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call", "note": "Depends on government tenders opening on time." }
+    },
+    "Ceigall India": {
+     "book": { "value": 22681, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "inflow": { "value": 5400, "asOf": "2026-09-30", "when": "April to early November 2026", "source": "Q2 FY27 call" },
+     "target": { "value": 6000, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call" }
+    },
+    "KNR Constructions": {
+     "book": { "value": 11709, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call", "note": "₹16,355 crore with three projects won later." },
+     "target": { "value": 4000, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call", "note": "₹4,000–5,000 crore." }
+    },
+    "Dilip Buildcon": {
+     "book": { "value": 33081, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "inflow": { "value": 7589, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call", "note": "Another ₹1,300 crore since." },
+     "target": { "value": 10000, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call", "note": "₹10,000–12,000 crore." }
+    },
+    "PNC Infratech": {
+     "book": { "value": 18000, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call", "note": "“Over ₹18,000 crore”, 63% of it highways. Leaves out ₹2,000 crore of battery projects." },
+     "inflow": { "value": 4260, "asOf": "2026-09-30", "when": "April to October 2026", "source": "Q2 FY27 call" },
+     "target": { "value": 12000, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call", "note": "₹12,000–15,000 crore." }
+    },
+    "H.G. Infra Engg.": {
+     "book": { "value": 13685, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call", "note": "₹8,792 crore of it roads." },
+     "inflow": { "value": 5500, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" },
+     "target": { "value": 10000, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call", "note": "₹10,000–11,000 crore." }
+    },
+    "Ashoka Buildcon": {
+     "book": { "value": 15964, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call", "note": "Another ₹1,257 crore won since." },
+     "inflow": { "value": 2328, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" }
+    },
+    "J Kumar Infra": {
+     "book": { "value": 22711, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "inflow": { "value": 5547, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "target": { "value": 8000, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call", "note": "₹8,000–10,000 crore." }
+    },
+    "Cemindia Projects": {
+     "book": { "value": 32715, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "inflow": { "value": 12005, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" }
+    },
+    "Patel Engineering": {
+     "book": { "value": 13546, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "inflow": { "value": 700, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" }
+    },
+    "Afcons Infra": {
+     "book": { "value": 43836, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "inflow": { "value": 16000, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call", "note": "Close to ₹19,500 crore by the day of the call." },
+     "target": { "value": 30000, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call" }
+    },
+    "Power Mech Proj.": {
+     "book": { "value": 17486, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call", "note": "Leaves out ₹39,243 crore of long coal-mining contracts." },
+     "inflow": { "value": 4801, "asOf": "2026-09-30", "when": "April to mid-November 2026", "source": "Q2 FY27 call" },
+     "target": { "value": 12000, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call" }
+    },
+    "GPT Infraprojects": {
+     "book": { "value": 5373, "asOf": "2026-11-05", "when": "5 November 2026", "source": "Q2 FY27 call" },
+     "inflow": { "value": 1491, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "target": { "value": 3000, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call", "note": "At least this much." }
+    },
+    "E to E Transportation": {
+     "book": { "value": 1200, "asOf": "2026-11-16", "when": "16 November 2026", "source": "Q2 FY27 call", "note": "Includes GST, which most others leave out." },
+     "inflow": { "value": 700, "asOf": "2026-09-30", "when": "April to mid-November 2026", "source": "Q2 FY27 call" }
+    },
+    "NCC": {
+     "book": { "value": 80167, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "inflow": { "value": 11108, "asOf": "2026-09-30", "when": "April to October 2026", "source": "Q2 FY27 call" },
+     "target": { "value": 22000, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call", "note": "₹22,000–25,000 crore." }
+    },
+    "SPML Infra": {
+     "book": { "value": 5056, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "target": { "value": 5000, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call" }
+    },
+    "LCC Projects": {
+     "book": { "value": 8154, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "inflow": { "value": 1641, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" }
+    },
+    "EPack Prefab Techno.": {
+     "book": { "value": 1462, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "inflow": { "value": 1124, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" },
+     "target": { "value": 2000, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call" }
+    },
+    "M & B Engineer.": {
+     "book": { "value": 1109, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "inflow": { "value": 703, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" }
+    },
+    "Interarch Building": {
+     "book": { "value": 2011, "asOf": "2026-10-31", "when": "31 October 2026", "source": "Q2 FY27 results presentation" }
+    },
+    "Pennar Industries": {
+     "book": { "value": 1008, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call", "note": "Indian steel buildings only; it also has $93 million in the US and ₹152 crore for boilers." }
+    },
+    "Pace Digitek": {
+     "book": { "value": 10735, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call", "note": "₹8,528 crore of it solar and batteries." },
+     "inflow": { "value": 2437, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" }
+    },
+    "Transrail Lighting": {
+     "book": { "value": 14218, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call", "note": "Another ₹1,747 crore won since." },
+     "inflow": { "value": 1638, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 results presentation" },
+     "target": { "value": 10000, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call", "note": "More than this." }
+    },
+    "Skipper": {
+     "book": { "value": 10066, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "inflow": { "value": 3786, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call" },
+     "target": { "value": 7500, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call" }
+    },
+    "Karamtara Engineering": {
+     "book": { "value": 6500, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call", "note": "About 57% from the US." }
+    },
+    "Kalpataru Proj.": {
+     "book": { "value": 71846, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "inflow": { "value": 24000, "asOf": "2026-09-30", "when": "April to early November 2026", "source": "Q2 FY27 call" },
+     "target": { "value": 35000, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call", "note": "₹35,000–36,000 crore, raised from ₹30,000 crore." }
+    },
+    "KEC International": {
+     "book": { "value": 40000, "asOf": "2026-11-03", "when": "3 November 2026", "source": "Q2 FY27 call", "note": "A further ₹3,500 crore is close to being won." },
+     "inflow": { "value": 13500, "asOf": "2026-09-30", "when": "April to early November 2026", "source": "Q2 FY27 call" }
+    },
+    "Techno Electric &Eng": {
+     "book": { "value": 10100, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call", "note": "“Over ₹10,100 crore”." },
+     "inflow": { "value": 2200, "asOf": "2026-09-30", "when": "first half of FY27 (April–September 2026)", "source": "Q2 FY27 call", "note": "Another ₹311 crore since." },
+     "target": { "value": 4000, "asOf": "2026-09-30", "when": "year to March 2027", "source": "Q2 FY27 call" }
+    },
+    "Om Power Transmission": {
+     "book": { "value": 566, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call", "note": "₹839 crore with October’s wins." }
+    },
+    "Vikran Engineering": {
+     "book": { "value": 6421, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "₹6,257 crore by 31 October." }
+    },
+    "Viviana Power Tech": {
+     "book": { "value": 1800, "asOf": "2026-11-06", "when": "6 November 2026", "source": "Q2 FY27 call", "note": "“Over ₹1,800 crore”, batteries included." }
+    }
+   }
+  },
+  "diagnostics": {
+   "measures": [
+    {
+     "key": "patients",
+     "label": "Patients (million)",
+     "hint": "Patients served, July to September 2026",
+     "unit": "count",
+     "decimals": 2
+    },
+    {
+     "key": "growth",
+     "label": "Change in patients",
+     "hint": "July to September 2026 against a year earlier",
+     "unit": "pct",
+     "decimals": 1
+    },
+    {
+     "key": "tests",
+     "label": "Tests (million)",
+     "hint": "Tests done, July to September 2026. Companies count differently (samples, tests, or each reading within a test), so compare each with its own past",
+     "unit": "count",
+     "decimals": 1
+    },
+    {
+     "key": "revenue",
+     "label": "Revenue per patient (₹)",
+     "hint": "Average bill per patient, July to September 2026. Scans cost more than blood tests, so chains with more scanning show more",
+     "unit": "count"
+    },
+    {
+     "key": "sites",
+     "label": "Labs or centres",
+     "hint": "Laboratories for blood-test chains, diagnostic centres for those that also do scans",
+     "unit": "count"
+    }
+   ],
+   "companies": {
+    "Dr Lal PathLabs": {
+     "patients": { "value": 9, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "growth": { "value": 9, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "tests": { "value": 28.8, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Counted as samples." },
+     "revenue": { "value": 976, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call" },
+     "sites": { "value": 312, "asOf": "2026-03-31", "when": "31 March 2026", "source": "Q2 FY27 results presentation", "note": "Laboratories." }
+    },
+    "Metropolis Health.": {
+     "patients": { "value": 4.07, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "growth": { "value": 10, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "tests": { "value": 8.68, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "revenue": { "value": 1221, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "sites": { "value": 213, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Laboratories." }
+    },
+    "Thyrocare Technologies": {
+     "patients": { "value": 5.7, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Mostly sent by other labs and partners." },
+     "growth": { "value": 14, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "tests": { "value": 61.6, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Counts each reading within a test, so it is not comparable with the others." },
+     "sites": { "value": 49, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Laboratories, one of them in Tanzania." }
+    },
+    "Vijaya Diagnostic Centre": {
+     "patients": { "value": 1.37, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Counted as footfalls." },
+     "growth": { "value": 14.5, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "tests": { "value": 4.98, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "revenue": { "value": 1865, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call" },
+     "sites": { "value": 168, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Centres." }
+    },
+    "Suraksha Diagnostic": {
+     "patients": { "value": 0.42, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "tests": { "value": 2.4, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "revenue": { "value": 2348, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call" },
+     "sites": { "value": 77, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Centres." }
+    },
+    "Krsnaa Diagnostics": {
+     "patients": { "value": 7.3, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Mostly government contracts." },
+     "growth": { "value": 35, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "tests": { "value": 30.3, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation" },
+     "sites": { "value": 259, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Pathology laboratories; it also runs 196 CT and MRI centres." }
+    }
+   }
+  },
+  "office-space": {
+   "measures": [
+    {
+     "key": "space",
+     "label": "Space open (million sq ft)",
+     "hint": "Office space open for use at the end of the quarter",
+     "unit": "count",
+     "decimals": 1
+    },
+    {
+     "key": "seats",
+     "label": "Seats (’000)",
+     "hint": "Desks across its centres",
+     "unit": "count"
+    },
+    {
+     "key": "occupancy",
+     "label": "Space or seats filled",
+     "hint": "Share taken by paying clients, all centres",
+     "unit": "pct"
+    },
+    {
+     "key": "mature",
+     "label": "Filled, older centres",
+     "hint": "The same for centres open more than about a year, which shows where new ones should settle",
+     "unit": "pct"
+    },
+    {
+     "key": "coming",
+     "label": "Space to come (million sq ft)",
+     "hint": "Signed but not yet open",
+     "unit": "count",
+     "decimals": 1
+    }
+   ],
+   "companies": {
+    "Nirlon": {
+     "space": { "value": 3.08, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Nirlon Knowledge Park, Mumbai. It owns its offices; the others rent and re-let." },
+     "occupancy": { "value": 99.8, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call" }
+    },
+    "Awfis Space Solutions": {
+     "space": { "value": 8.7, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Includes centres still being fitted out." },
+     "seats": { "value": 164, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "occupancy": { "value": 76.2, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "mature": { "value": 84.1, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" }
+    },
+    "EFC (I)": {
+     "seats": { "value": 88.9, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "mature": { "value": 90, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "“More than 90%”." }
+    },
+    "WeWork India": {
+     "space": { "value": 9.8, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "seats": { "value": 145.3, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "occupancy": { "value": 83.7, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "mature": { "value": 87.7, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "coming": { "value": 3.2, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Total of 13.0 million less 9.8 million open." }
+    },
+    "Indiqube Spaces": {
+     "space": { "value": 8.2, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "seats": { "value": 241, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Includes centres not yet open." },
+     "occupancy": { "value": 86, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "mature": { "value": 91, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "coming": { "value": 2.67, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call", "note": "To open over 12–18 months." }
+    },
+    "Smartworks Coworking": {
+     "space": { "value": 10.9, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "seats": { "value": 249, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "occupancy": { "value": 81, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "mature": { "value": 88, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "coming": { "value": 6.6, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Total of 17.5 million less 10.9 million open; 4.3 million is being fitted out or handed over." }
+    }
+   }
+  },
+  "solar": {
+   "measures": [
+    {
+     "key": "modules",
+     "label": "Panel capacity (GW)",
+     "hint": "Solar panels (modules) it can make in a year",
+     "unit": "count",
+     "decimals": 1
+    },
+    {
+     "key": "cells",
+     "label": "Cell capacity (GW)",
+     "hint": "Solar cells it can make in a year, running now. Government-backed projects now need Indian-made cells, so cells earn more than panels",
+     "unit": "count",
+     "decimals": 1
+    },
+    {
+     "key": "coming",
+     "label": "Cells to come (GW)",
+     "hint": "Cell capacity being built or in trial runs",
+     "unit": "count",
+     "decimals": 1
+    },
+    {
+     "key": "use",
+     "label": "Panel lines in use",
+     "hint": "Share of panel capacity used, July to September 2026",
+     "unit": "pct"
+    },
+    {
+     "key": "bookGw",
+     "label": "Order book (GW)",
+     "hint": "Orders in hand, for panel makers that report them in gigawatts",
+     "unit": "count",
+     "decimals": 1
+    },
+    {
+     "key": "book",
+     "label": "Order book (₹cr)",
+     "hint": "Orders in hand, for companies that report them in rupees",
+     "unit": "count"
+    }
+   ],
+   "companies": {
+    "Emmvee Photovoltaic Power Ltd": {
+     "modules": { "value": 10.3, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "cells": { "value": 2.94, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "coming": { "value": 6, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Due by early FY28." },
+     "use": { "value": 44, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Its cell lines ran at 89%." },
+     "bookGw": { "value": 10.4, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" }
+    },
+    "Websol Energy System Ltd": {
+     "modules": { "value": 0.55, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "cells": { "value": 1.2, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "coming": { "value": 4, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Planned in two phases; land allotted." },
+     "use": { "value": 68, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 results presentation", "note": "Its cell lines ran at 91%." },
+     "book": { "value": 1280, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" }
+    },
+    "Waaree Renewables": {
+     "book": { "value": 5500, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call", "note": "“More than ₹5,500 crore”: solar and battery projects ₹3,300 crore, power lines ₹2,200 crore." }
+    },
+    "Oriana Power": {
+     "book": { "value": 9000, "asOf": "2026-12-01", "when": "1 December 2026", "source": "1 December 2026 investor call", "note": "“Almost ₹9,000 crore”, including income over many years from projects it will own." }
+    },
+    "Sterling and Wilson": {
+     "book": { "value": 12481, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call", "note": "56% in India." }
+    },
+    "Solarworld Energy So": {
+     "modules": { "value": 1.552, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "coming": { "value": 2.4, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Joint venture, due June 2027." },
+     "book": { "value": 3856, "asOf": "2026-10-31", "when": "31 October 2026", "source": "Q2 FY27 call", "note": "Nearly 30% is battery projects." }
+    },
+    "Alpex Solar": {
+     "modules": { "value": 2.4, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "coming": { "value": 2.2, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Opened in September; all lines were due to run by the end of November 2026." },
+     "book": { "value": 1600, "asOf": "2026-11-14", "when": "November 2026", "source": "Q2 FY27 call", "note": "₹1,600–1,700 crore." }
+    },
+    "Solex Energy": {
+     "modules": { "value": 4, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "coming": { "value": 2.2, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Planned." },
+     "book": { "value": 1050, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Confirmed orders with advances paid. It quotes ₹4,000 crore, but about ₹3,000 crore of that is not yet signed." }
+    },
+    "Australian Prem": {
+     "modules": { "value": 1.2, "asOf": "2026-10-13", "when": "13 October 2026", "source": "Q2 FY27 call", "note": "Includes 0.4 GW started that day." },
+     "use": { "value": 60, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call", "note": "60–65%, before the new line." }
+    },
+    "Vikram Solar": {
+     "modules": { "value": 15.5, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "coming": { "value": 9, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "First cells due December 2026, full production March 2027." },
+     "bookGw": { "value": 8.2, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" }
+    },
+    "Insolation Energy": {
+     "modules": { "value": 5.5, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "coming": { "value": 4.5, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "Due January–March 2027." },
+     "use": { "value": 60, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call", "note": "“Over 60%”." },
+     "bookGw": { "value": 2.2, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" }
+    },
+    "Saatvik Green": {
+     "modules": { "value": 6.1, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" },
+     "coming": { "value": 6, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation", "note": "2.4 GW in trial runs; 3.6 GW due by the start of FY28." },
+     "use": { "value": 58.5, "asOf": "2026-09-30", "when": "July–September 2026", "source": "Q2 FY27 call" },
+     "bookGw": { "value": 6.68, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 results presentation" }
+    },
+    "Fujiyama Power Systems": {
+     "modules": { "value": 3.5, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call", "note": "It sells home solar kits, panels included." },
+     "cells": { "value": 1, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call" },
+     "coming": { "value": 1.2, "asOf": "2026-09-30", "when": "30 September 2026", "source": "Q2 FY27 call", "note": "Due April–June 2027." }
     }
    }
   }
